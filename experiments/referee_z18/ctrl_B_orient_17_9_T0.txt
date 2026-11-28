@@ -1,0 +1,21 @@
+Written by an AI model (z18), not read by a person.  ctrl_B_orient.py, T = (-17, 0)
+E_T: y^2 = x(x^2 + 86 x + 81) (b a square: True); E' side = E: a' = -172, b' = 7072
+  first descent: E side (d | b) [1, -1]; E' side (d' | b') [1, 2, 13, 17, 26, 34, 221, 442]
+  classes of rational points of E (X-classes on the E' side): [1, 2, 17, 26, 442]
+  lift 2: C3 lam = 1, xi = 3; cone fields Q(sqrt 221), Q(sqrt 2)
+    level-4 twists: [-1]
+    Xi = -1: Theta_4(2, z) for z = [-1]: +1  (K5 agrees; |S| = 15)
+  lift 13: no level-3 lift (no level-3 lift found for 13 (E' side) at t11_lib.py:178)
+  lift 17: no level-3 lift (no level-3 lift found for 17 (E' side) at t11_lib.py:178)
+  lift 26: C3 lam = -1, xi = 1; cone fields Q(sqrt 17), Q(sqrt 26)
+    level-4 twists: [-1, 1]
+    Xi = -1: Theta_4(26, z) for z = [-1]: +1  (K5 agrees; |S| = 15)
+    Xi = 1: Theta_4(26, z) for z = [-1]: +1  (K5 agrees; |S| = 15)
+  lift 34: no level-3 lift (no level-3 lift found for 34 (E' side) at t11_lib.py:178)
+  lift 221: C3 lam = 1, xi = 39; cone fields Q(sqrt 2), Q(sqrt 221)
+    level-4 twists: [-2, 2]
+    Xi = -2: Theta_4(221, z) for z = [-1]: +1  (K5 agrees; |S| = 15)
+    Xi = 2: Theta_4(221, z) for z = [-1]: +1  (K5 agrees; |S| = 15)
+  lift 442: no level-3 lift (no level-3 lift found for 442 (E' side) at t11_lib.py:178)
+SUMMARY: 5 level-4 computations, 0 with a non-zero value (expected: all 0 (rank 2)); 22 s
+# matches

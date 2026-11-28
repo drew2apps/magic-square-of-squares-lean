@@ -1,0 +1,10 @@
+stored pairings: {'t4': 136, 'on mixed': 136, 'exactly the four mixed maps': 94, 'on 08 or LU': 36, 't5': 56, 't5 on a centre curve': 56, 't5 on all four centre maps': 40}
+|Cand| = 1 on a side: 13 of 25 (both sides: 1); exactly one candidate in the radical on a side: 21; the others: [(2632, 727, 2, 2, 32, 16), (3359, 1905, 2, 2, 32, 16), (4424, 115, 2, 4, 2, 0), (4539, 4309, 4, 2, 2, 0)]
+all 25 |Cand| (ratio; partner) recomputed with my Cand: equal
+good primes p = 1 (4) < 200 killing a four-form tuple (from the txt): between 5 and 15 per tuple
+(1225,528): Cand [66]; partner (1753, 697) [1, 41, 29801, 1221841]; 4-tuples 2, 5-tuples 0; my good-prime kill lists equal to the txt for 2 of 2 tuples
+(1488,487): Cand [186]; partner (1975, 1001) [11297, 79079]; 4-tuples 4, 5-tuples 4; my good-prime kill lists equal to the txt for 4 of 4 tuples
+(2632,727): Cand [1, 5089]; partner (3359, 1905) [15, 6398895]; 4-tuples 32, 5-tuples 16; my good-prime kill lists equal to the txt for 32 of 32 tuples
+(3887,3512): Cand [1]; partner (7399, 375) [2265]; 4-tuples 4, 5-tuples 0; my good-prime kill lists equal to the txt for 4 of 4 tuples
+(4728,3329): Cand [591, 1967439]; partner (8057, 1399) [1]; 4-tuples 4, 5-tuples 0; my good-prime kill lists equal to the txt for 4 of 4 tuples
+# matches

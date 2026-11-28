@@ -1,0 +1,5 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+ratios m <= 5000: {'pass tier A': 3566, 'not covered': 484, 'not covered, no residual four-form tuple': 459, 'covered by E or G': 3082, 'not covered, with a residual four-form tuple': 25, 'their four-form tuples': 136, 'not covered, with a residual five-form tuple': 8, 'their five-form tuples': 56}
+not covered, with a residual four-form tuple: [(1225, 528), (1240, 69), (1309, 1171), (1488, 487), (1753, 697), (1975, 1001), (2632, 727), (2744, 305), (2975, 2256), (3040, 2529), (3049, 2439), (3095, 336), (3359, 1905), (3431, 2759), (3528, 535), (3656, 1071), (3887, 3512), (4063, 2993), (4209, 3640), (4424, 115), (4539, 4309), (4683, 4072), (4716, 1213), (4727, 2585), (4728, 3329)]
+not covered, with a residual five-form tuple: [(1488, 487), (1975, 1001), (2632, 727), (3095, 336), (3359, 1905), (3431, 2759), (3656, 1071), (4727, 2585)]
+# matches

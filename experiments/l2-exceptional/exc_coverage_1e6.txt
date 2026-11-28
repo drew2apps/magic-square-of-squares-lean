@@ -1,0 +1,6 @@
+check: on the box 300 x 300 (2052 pairs, the trivial ones left out) e = c w, b^2 + h^2 = d^2 + f^2 = 2 e^2, and gcd(b, d, f, h) = 1
+box X=1000000 Y=1000000: ratios=178601 t=126288 pairs=22555163088 (with the trivial ones)
+  nontrivial pairs with centre root e = c w > 10^9: 22357861230 (0.991 of the nontrivial pairs)
+  nontrivial pairs with centre root e = c w > 10^14: 0 (0 of the nontrivial pairs)
+  largest e in the box: 1410206341265
+  every nontrivial pair of the family with e <= 3536584 is in the box (least c outside: 1001113, least w outside: 707317; least c, w inside: 5, 5)

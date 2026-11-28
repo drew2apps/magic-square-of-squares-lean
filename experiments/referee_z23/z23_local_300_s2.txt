@@ -1,0 +1,17 @@
+ratios: 300
+    (iv): d0 d8 alone non-square here: 52192
+    both odd: local class of d0 d8 (mod +-sq) nontrivial: 0
+  (i) cases: 2436806
+  (i) holds: 2436806
+  (ii) cases, p = +-3 (8): 274532
+  (ii) holds: 274532
+  (iii) cases, both odd: 41592
+  (iii) cases, opposite parity: 19200
+  (iii) holds, both odd: 41592
+  (iii) holds, opposite parity: 19200
+  (iv) cases: 616402
+  (iv) holds: 616402
+  local points: 3332034
+  p | mn, p = +-1 (8), v_p(d0 d8) odd (law is not vacuous): 360292
+failures: [] 0
+# matches

@@ -1,0 +1,11 @@
+  outside S: 94 primes 47 <= p < 600 not in S, 6120 Hensel-certified points; a term -1 at: no prime
+Written by an AI model (z18), not read by a person.  hensel_recheck.py B: Xi = -23, |S| = 18, y in [521, 2]
+    p = 2: 79 certified points; terms 521:+1 2:-1
+    p = 11: 227 certified points; terms 521:+1 2:-1
+    p = 23: 130 certified points; terms 521:-1 2:+1
+    p = 10039: 94 certified points; terms 521:-1 2:+1
+    p = 2821601: 58 certified points; terms 521:-1 2:+1
+  y = 521: product over the primes of S of Hensel-certified terms (own symbols) -1; pipeline (with R) -1
+  y = 2: product over the primes of S of Hensel-certified terms (own symbols) +1; pipeline (with R) +1
+  2075 Hensel-certified points in all
+# matches

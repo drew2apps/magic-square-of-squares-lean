@@ -1,0 +1,95 @@
+local_bf.py --selftest: lemma sq against the full list of squares, and the P^1 x (Z_p*/Z_p*^2) enumeration against a literal enumeration of every primitive pair mod p^N. Written by an AI model; not read by a person.
+  lemma sq at 3^1 (inert): agrees with the list
+  lemma sq at 3^2 (inert): agrees with the list
+  lemma sq at 3^3 (inert): agrees with the list
+  lemma sq at 5^2 (split): agrees with the list
+  lemma sq at 5^3 (split): agrees with the list
+  lemma sq at 7^2 (inert): agrees with the list
+  lemma sq at 11^2 (inert): agrees with the list
+  lemma sq at 13^2 (split): agrees with the list
+  lemma sq at 7^3 (inert): agrees with the list
+  lemma sq at 19^2 (inert): agrees with the list
+  (195,28) four p = 2, N = 6: 56 class tuples from P^1 x units, 56 from every primitive pair: same
+  (195,28) four p = 3, N = 2: 5 class tuples from P^1 x units, 5 from every primitive pair: same
+  (195,28) four p = 5, N = 2: 68 class tuples from P^1 x units, 68 from every primitive pair: same
+  (195,28) four p = 7, N = 2: 6 class tuples from P^1 x units, 6 from every primitive pair: same
+  (195,28) four p = 11, N = 1: 8 class tuples from P^1 x units, 8 from every primitive pair: same
+  (195,28) four p = 13, N = 2: 76 class tuples from P^1 x units, 76 from every primitive pair: same
+  (195,28) four p = 17, N = 1: 82 class tuples from P^1 x units, 82 from every primitive pair: same
+  (195,28) four p = 29, N = 1: 102 class tuples from P^1 x units, 102 from every primitive pair: same
+  (195,28) five p = 2, N = 6: 56 class tuples from P^1 x units, 56 from every primitive pair: same
+  (195,28) five p = 3, N = 2: 5 class tuples from P^1 x units, 5 from every primitive pair: same
+  (195,28) five p = 5, N = 2: 88 class tuples from P^1 x units, 88 from every primitive pair: same
+  (195,28) five p = 7, N = 2: 6 class tuples from P^1 x units, 6 from every primitive pair: same
+  (195,28) five p = 11, N = 1: 8 class tuples from P^1 x units, 8 from every primitive pair: same
+  (195,28) five p = 13, N = 2: 100 class tuples from P^1 x units, 100 from every primitive pair: same
+  (195,28) five p = 17, N = 1: 94 class tuples from P^1 x units, 94 from every primitive pair: same
+  (195,28) five p = 29, N = 1: 118 class tuples from P^1 x units, 118 from every primitive pair: same
+  (609,200) four p = 2, N = 7: 64 class tuples from P^1 x units, 64 from every primitive pair: same
+  (609,200) four p = 3, N = 2: 5 class tuples from P^1 x units, 5 from every primitive pair: same
+  (609,200) four p = 5, N = 3: 80 class tuples from P^1 x units, 80 from every primitive pair: same
+  (609,200) four p = 7, N = 2: 6 class tuples from P^1 x units, 6 from every primitive pair: same
+  (609,200) four p = 11, N = 1: 8 class tuples from P^1 x units, 8 from every primitive pair: same
+  (609,200) four p = 13, N = 2: 78 class tuples from P^1 x units, 78 from every primitive pair: same
+  (609,200) four p = 17, N = 1: 82 class tuples from P^1 x units, 82 from every primitive pair: same
+  (609,200) four p = 29, N = 2: 80 class tuples from P^1 x units, 80 from every primitive pair: same
+  (609,200) five p = 2, N = 7: 64 class tuples from P^1 x units, 64 from every primitive pair: same
+  (609,200) five p = 3, N = 2: 5 class tuples from P^1 x units, 5 from every primitive pair: same
+  (609,200) five p = 5, N = 3: 100 class tuples from P^1 x units, 100 from every primitive pair: same
+  (609,200) five p = 7, N = 2: 6 class tuples from P^1 x units, 6 from every primitive pair: same
+  (609,200) five p = 11, N = 1: 8 class tuples from P^1 x units, 8 from every primitive pair: same
+  (609,200) five p = 13, N = 2: 92 class tuples from P^1 x units, 92 from every primitive pair: same
+  (609,200) five p = 17, N = 1: 94 class tuples from P^1 x units, 94 from every primitive pair: same
+  (609,200) five p = 29, N = 2: 104 class tuples from P^1 x units, 104 from every primitive pair: same
+  (861,620) four p = 2, N = 6: 56 class tuples from P^1 x units, 56 from every primitive pair: same
+  (861,620) four p = 3, N = 2: 5 class tuples from P^1 x units, 5 from every primitive pair: same
+  (861,620) four p = 5, N = 2: 68 class tuples from P^1 x units, 68 from every primitive pair: same
+  (861,620) four p = 7, N = 2: 6 class tuples from P^1 x units, 6 from every primitive pair: same
+  (861,620) four p = 11, N = 1: 8 class tuples from P^1 x units, 8 from every primitive pair: same
+  (861,620) four p = 13, N = 2: 78 class tuples from P^1 x units, 78 from every primitive pair: same
+  (861,620) four p = 17, N = 1: 82 class tuples from P^1 x units, 82 from every primitive pair: same
+  (861,620) four p = 29, N = 1: 102 class tuples from P^1 x units, 102 from every primitive pair: same
+  (861,620) five p = 2, N = 6: 56 class tuples from P^1 x units, 56 from every primitive pair: same
+  (861,620) five p = 3, N = 2: 5 class tuples from P^1 x units, 5 from every primitive pair: same
+  (861,620) five p = 5, N = 2: 88 class tuples from P^1 x units, 88 from every primitive pair: same
+  (861,620) five p = 7, N = 2: 6 class tuples from P^1 x units, 6 from every primitive pair: same
+  (861,620) five p = 11, N = 1: 8 class tuples from P^1 x units, 8 from every primitive pair: same
+  (861,620) five p = 13, N = 2: 92 class tuples from P^1 x units, 92 from every primitive pair: same
+  (861,620) five p = 17, N = 1: 94 class tuples from P^1 x units, 94 from every primitive pair: same
+  (861,620) five p = 29, N = 1: 120 class tuples from P^1 x units, 120 from every primitive pair: same
+  (991,263) four p = 2, N = 8: 56 class tuples from P^1 x units, 56 from every primitive pair: same
+  (991,263) four p = 3, N = 2: 5 class tuples from P^1 x units, 5 from every primitive pair: same
+  (991,263) four p = 7, N = 2: 6 class tuples from P^1 x units, 6 from every primitive pair: same
+  (991,263) four p = 11, N = 2: 6 class tuples from P^1 x units, 6 from every primitive pair: same
+  (991,263) four p = 13, N = 2: 76 class tuples from P^1 x units, 76 from every primitive pair: same
+  (991,263) four p = 17, N = 1: 82 class tuples from P^1 x units, 82 from every primitive pair: same
+  (991,263) five p = 2, N = 7: 56 class tuples from P^1 x units, 56 from every primitive pair: same
+  (991,263) five p = 3, N = 2: 5 class tuples from P^1 x units, 5 from every primitive pair: same
+  (991,263) five p = 7, N = 2: 6 class tuples from P^1 x units, 6 from every primitive pair: same
+  (991,263) five p = 11, N = 2: 6 class tuples from P^1 x units, 6 from every primitive pair: same
+  (991,263) five p = 13, N = 2: 100 class tuples from P^1 x units, 100 from every primitive pair: same
+  (991,263) five p = 17, N = 1: 94 class tuples from P^1 x units, 94 from every primitive pair: same
+  (820,799) four p = 2, N = 6: 56 class tuples from P^1 x units, 56 from every primitive pair: same
+  (820,799) four p = 3, N = 2: 5 class tuples from P^1 x units, 5 from every primitive pair: same
+  (820,799) four p = 5, N = 2: 68 class tuples from P^1 x units, 68 from every primitive pair: same
+  (820,799) four p = 7, N = 2: 6 class tuples from P^1 x units, 6 from every primitive pair: same
+  (820,799) four p = 11, N = 1: 8 class tuples from P^1 x units, 8 from every primitive pair: same
+  (820,799) four p = 13, N = 2: 78 class tuples from P^1 x units, 78 from every primitive pair: same
+  (820,799) four p = 17, N = 2: 78 class tuples from P^1 x units, 78 from every primitive pair: same
+  (820,799) four p = 29, N = 1: 102 class tuples from P^1 x units, 102 from every primitive pair: same
+  (820,799) five p = 2, N = 6: 56 class tuples from P^1 x units, 56 from every primitive pair: same
+  (820,799) five p = 3, N = 2: 5 class tuples from P^1 x units, 5 from every primitive pair: same
+  (820,799) five p = 5, N = 2: 88 class tuples from P^1 x units, 88 from every primitive pair: same
+  (820,799) five p = 7, N = 2: 6 class tuples from P^1 x units, 6 from every primitive pair: same
+  (820,799) five p = 11, N = 1: 8 class tuples from P^1 x units, 8 from every primitive pair: same
+  (820,799) five p = 13, N = 2: 92 class tuples from P^1 x units, 92 from every primitive pair: same
+  (820,799) five p = 17, N = 2: 102 class tuples from P^1 x units, 102 from every primitive pair: same
+  (820,799) five p = 29, N = 1: 120 class tuples from P^1 x units, 120 from every primitive pair: same
+  (195,28) four: disc partition and full list of points mod p^N give the same class tuples at all 46 odd primes tried (p <= 200 and the bad primes with p^N <= 50000000)
+  (195,28) five: disc partition and full list of points mod p^N give the same class tuples at all 46 odd primes tried (p <= 200 and the bad primes with p^N <= 50000000)
+  (440,279) four: disc partition and full list of points mod p^N give the same class tuples at all 46 odd primes tried (p <= 200 and the bad primes with p^N <= 50000000)
+  (440,279) five: disc partition and full list of points mod p^N give the same class tuples at all 46 odd primes tried (p <= 200 and the bad primes with p^N <= 50000000)
+  (861,620) four: disc partition and full list of points mod p^N give the same class tuples at all 47 odd primes tried (p <= 200 and the bad primes with p^N <= 50000000)
+  (861,620) five: disc partition and full list of points mod p^N give the same class tuples at all 47 odd primes tried (p <= 200 and the bad primes with p^N <= 50000000)
+  (820,799) five forms, left after 2, 3, 5, ...: 4096 1024 128 128 128 0 (GAUSS_DESCENT.md section 3: 4096 1024 128 128 128 0): same
+  (889,320) five forms, left after 2, 3, 5, ...: 4096 1024 512 384 384 128 0 (GAUSS_DESCENT.md section 3: 4096 1024 512 384 384 128 0): same

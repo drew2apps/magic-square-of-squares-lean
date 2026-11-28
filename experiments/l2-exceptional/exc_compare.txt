@@ -1,0 +1,9 @@
+L2 comparison: exc_search.c against exc_brute.py. Written by an AI model; not read by a person. Experiment, not counted.
+exc_search.c sha256 a336bc6b93877e9447bc952b81af5d27b7268f29ac0b19bdba32e6b246cdf712
+brute force (exc_brute.py), box 6000 x 6000: hits=1831 (degenerate 1831), nondegenerate pairs with 0/1/2/3/4 squares 811674/270/0/0/0; patterns 0001:37 0010:96 0100:40 1000:97
+exc_search 6000 6000 (filtered): hits=1831 (degenerate 1831), nondegenerate pairs with 0/1/2/3/4 squares 811674/270/0/0/0: same as the brute force
+exc_search 6000 6000 --exact (no filter): hits=1831 (degenerate 1831), nondegenerate pairs with 0/1/2/3/4 squares 811674/270/0/0/0: same as the brute force
+exc_search 6000 6000 in 4 parts, summed: hits=1831 (degenerate 1831), nondegenerate pairs with 0/1/2/3/4 squares 811674/270/0/0/0: same as the brute force
+exc_search --lo=3000,2000 plus the box 3000 x 2000: hits=1831 (degenerate 1831), nondegenerate pairs with 0/1/2/3/4 squares 811674/270/0/0/0: same as the brute force
+exc_search 6000 6000 --min2: hits=1831 (degenerate 1831), pairs with 2/3/4 squares 0/0/0: same as the brute force
+all runs agree with the brute force

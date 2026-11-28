@@ -1,0 +1,10 @@
+E = +1, sin-cos: candidate satisfies the equation identically: True; equation not identically 0: True
+E = +1, cos-sin: candidate satisfies the equation identically: True; equation not identically 0: True
+E = -1, sin-cos: candidate satisfies the equation identically: True; equation not identically 0: True
+E = -1, cos-sin: candidate satisfies the equation identically: True; equation not identically 0: True
+E = +1: the direction as printed in S2(d), (2(x1^2-x2^2) - E x1 p^2) + i x2 p^2, solves cos-sin: True
+E = -1: the direction as printed in S2(d), (2(x1^2-x2^2) - E x1 p^2) + i x2 p^2, solves cos-sin: False
+exact: 2250 Gaussian primes pi (norm < 20000, both of each conjugate pair), both signs:
+  gcd(Re S, Im S) values: [1]  (sin-cos: S primitive, so sigma^4 = +-S)
+  gcd(Re T, Im T) values with counts: [(1, 2250), (3, 2250)]; equals 3 exactly when x1 = -E (mod 3), as predicted
+# matches

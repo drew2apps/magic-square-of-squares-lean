@@ -1,0 +1,50 @@
+forms: F0, F8 as in G1_FULL_SYSTEM; L, U = 4 * repository L, U; (x+)(x-) = m^2+n^2; F4 = 2(m^2+n^2)(u^2+v^2) ~ repository F4 * 4
+exact: every pair of distinct graphs meets in 2 distinct points (discriminant != 0): 28 pairs; graph/fibre and x-fibre/t-fibre pairs meet in 1 point (intersection number 1); same-direction fibres are disjoint
+exact: points common to three graphs: 0
+exact: (graph, graph, fibre) triples through a common point: 16
+       pairs involved: [('0', '8'), ('L', 'U')]
+exact: graphs through an x-fibre ∩ t-fibre point: 0
+numerical incidence (agrees with every exact pair count): 60 points, multiplicities {2: 44, 3: 16}
+   curves of types ('0', '0'): 2 points
+   curves of types ('0', '8', 't'): 4 points
+   curves of types ('0', '8', 'x'): 4 points
+   curves of types ('0', 'L'): 8 points
+   curves of types ('0', 'U'): 8 points
+   curves of types ('8', '8'): 2 points
+   curves of types ('8', 'L'): 8 points
+   curves of types ('8', 'U'): 8 points
+   curves of types ('L', 'L'): 2 points
+   curves of types ('L', 'U', 't'): 4 points
+   curves of types ('L', 'U', 'x'): 4 points
+   curves of types ('U', 'U'): 2 points
+   curves of types ('t', 'x'): 4 points
+
+X5: |G| = 32; h^0, h^1, h^2 of O_X (normal cover, Pardini) = [1, 0, 111]; q = 0, p_g = 111, chi = 112
+   characters with h^1(-L_T) != 0: 0
+   K = pull-back of O(3,3); K^2 = 576; A1 points: 256; e(normal) = 512; e(resolution) = c2 = 768; 12 chi - K^2 = 768  -> Noether holds
+X_exc: |G| = 64; h^0, h^1, h^2 of O_X (normal cover, Pardini) = [1, 0, 207]; q = 0, p_g = 207, chi = 208
+   characters with h^1(-L_T) != 0: 0
+   K = pull-back of O(3,3); K^2 = 1152; A1 points: 384; e(normal) = 960; e(resolution) = c2 = 1344; 12 chi - K^2 = 1344  -> Noether holds
+X_max: |G| = 1024; h^0, h^1, h^2 of O_X (normal cover, Pardini) = [1, 0, 2815]; q = 0, p_g = 2815, chi = 2816
+   characters with h^1(-L_T) != 0: 0
+   K = pull-back of O(3,3); K^2 = 18432; A1 points: 2048; e(normal) = 13312; e(resolution) = c2 = 15360; 12 chi - K^2 = 15360  -> Noether holds
+
+Riemann-Hurwitz, (Z/2)^5 cover of P^1 with 10 branch points: genus 49
+                 (Z/2)^4 with 16: 49; (Z/2)^5 with 16: 97; (Z/2)^5 with 18: 113
+
+pencils of (1,1)-curves with two base points among the special points, not on a common fibre: 1566
+   genus 49 on X5, 97 on X_exc: 4
+   genus 49 on X5, 113 on X_exc: 2
+   genus 97 on X5, 193 on X_exc: 200
+   genus 97 on X5, 209 on X_exc: 64
+   genus 105 on X5, 209 on X_exc: 768
+   genus 105 on X5, 225 on X_exc: 128
+   genus 113 on X5, 225 on X_exc: 400
+   genus 49 on X5: ['0+', '0-'] ['0+', '0-'] -> X_exc genus 97
+   genus 49 on X5: ['8+', '8-'] ['8+', '8-'] -> X_exc genus 97
+   genus 49 on X5: ['L+', 'L-'] ['L+', 'L-'] -> X_exc genus 97
+   genus 49 on X5: ['U+', 'U-'] ['U+', 'U-'] -> X_exc genus 97
+   genus 49 on X5: ['t+', 'x+'] ['t-', 'x-'] -> X_exc genus 113
+   genus 49 on X5: ['t-', 'x+'] ['t+', 'x-'] -> X_exc genus 113
+X5: x-ruling: 10 branch points, group rank 5, genus 49
+X_exc: x-ruling: 10 branch points, group rank 5, genus 49

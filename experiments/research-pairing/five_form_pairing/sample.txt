@@ -1,0 +1,5 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+ratios937.txt: 937 ratios; pass both tier-A tests: 71
+sample: coprime ratios looked at 1612681 (m from 15001 to 15176,8635); outside the 484 classes 4484; first 800 non-degenerate ones passing both tests kept; degenerate ones met: 53
+degenerate controls: 60 with m <= 200, 20 with m >= 15001; all pass both tier-A tests: True
+# matches

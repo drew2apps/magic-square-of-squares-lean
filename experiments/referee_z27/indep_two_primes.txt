@@ -1,0 +1,6 @@
+primes = 1 (mod 4) below 3000: 211
+e = pq, p < q < 3000: 22155 centre roots; method A = method B and |X| as predicted in all: True; brute force (method C) on 4594 of them; non-degenerate relations: 0; degenerate (x, 2x): 0
+e = p^2 q, p != q < 500 (covers p q^2 with the roles exchanged): 1892 centre roots; method A = method B and |X| as predicted in all: True; brute force (method C) on 256 of them; non-degenerate relations: 0; degenerate (x, 2x): 0
+e = p^k, p < 200, k <= 6: 126 centre roots; method A = method B and |X| as predicted in all: True; brute force (method C) on 55 of them; non-degenerate relations: 0; degenerate (x, 2x): 0
+e = p^k q^l, p != q < 100, k, l <= 3: 990 centre roots; method A = method B and |X| as predicted in all: True; brute force (method C) on 298 of them; non-degenerate relations: 0; degenerate (x, 2x): 0
+# matches

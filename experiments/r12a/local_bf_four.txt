@@ -1,0 +1,38 @@
+local_bf.py four: the local step of the second descent by exhaustion of primitive pairs modulo p^N, primes up to 200 and the bad primes (of 2mn(m^2-n^2)(m^2+n^2)). Written by an AI model; not read by a person. Experiment, not counted; tier D.
+(195,28) four: |D_j| = [32, 32, 8, 8], 65536 tuples; exponents 2^6 3^2 5^2 7^2 13^2 37^2 157^2 167^2 197^3 223^2
+  left after each prime where the count changed: 2:2048 3:512 5:32 7:16 17:8 37:4 61:2; last change at 61
+  survivors (2): (1, 2, 223, 334); (1, 2, 334, 223)
+  the degenerate tuples: (1, 2, 334, 223); (1, 2, 223, 334); survivors == degenerate tuples: True
+(223,167) four: |D_j| = [8, 8, 32, 32], 65536 tuples; exponents 2^8 3^2 5^2 7^2 13^2 37^2 157^2 167^2 197^3 223^2
+  left after each prime where the count changed: 2:2048 3:512 5:32 7:16 17:8 37:4 61:2; last change at 61
+  survivors (2): (223, 167, 1, 1); (334, 446, 1, 1)
+  the degenerate tuples: (223, 167, 1, 1); (334, 446, 1, 1); survivors == degenerate tuples: True
+(440,279) four: |D_j| = [32, 32, 16, 16], 262144 tuples; exponents 2^7 3^3 5^2 7^2 11^2 13^3 23^2 31^2 157^2 521^3 719^2
+  left after each prime where the count changed: 2:8192 3:2048 5:256 7:192 13:32 17:16 31:8 37:4 41:2; last change at 41
+  survivors (2): (2, 1, 322, 719); (2, 1, 719, 322)
+  the degenerate tuples: (2, 1, 322, 719); (2, 1, 719, 322); survivors == degenerate tuples: True
+(609,200) four: |D_j| = [32, 32, 8, 8], 65536 tuples; exponents 2^7 3^2 5^3 7^2 13^2 29^2 409^2 641^3 809^2
+  left after each prime where the count changed: 2:2048 3:512 5:128 7:96 13:8 17:4 53:2; last change at 53
+  survivors (2): (1, 2, 809, 818); (1, 2, 818, 809)
+  the degenerate tuples: (1, 2, 818, 809); (1, 2, 809, 818); survivors == degenerate tuples: True
+(627,364) four: |D_j| = [64, 64, 8, 8], 262144 tuples; exponents 2^6 3^2 5^5 7^2 11^2 13^2 19^2 29^3 37^2 181^2 263^2 991^2
+  left after each prime where the count changed: 2:8192 3:2048 5:512 7:384 11:96 13:16 17:8 37:4 41:2; last change at 41
+  survivors (2): (1, 2, 526, 991); (1, 2, 991, 526)
+  the degenerate tuples: (1, 2, 526, 991); (1, 2, 991, 526); survivors == degenerate tuples: True
+(719,161) four: |D_j| = [16, 16, 32, 32], 262144 tuples; exponents 2^9 3^3 5^2 7^2 11^2 13^3 23^2 31^2 157^2 521^3 719^2
+  left after each prime where the count changed: 2:8192 3:2048 5:256 7:192 13:32 17:16 31:8 37:4 41:2; last change at 41
+  survivors (2): (322, 1438, 2, 2); (719, 161, 2, 2)
+  the degenerate tuples: (719, 161, 2, 2); (322, 1438, 2, 2); survivors == degenerate tuples: True
+(809,409) four: |D_j| = [8, 8, 32, 32], 65536 tuples; exponents 2^9 3^2 5^3 7^2 13^2 29^2 409^2 641^3 809^2
+  left after each prime where the count changed: 2:2048 3:512 5:128 7:96 13:8 17:4 53:2; last change at 53
+  survivors (2): (809, 409, 1, 1); (818, 1618, 1, 1)
+  the degenerate tuples: (809, 409, 1, 1); (818, 1618, 1, 1); survivors == degenerate tuples: True
+(861,620) four: |D_j| = [64, 64, 8, 8], 262144 tuples; exponents 2^6 3^2 5^2 7^2 13^2 31^2 37^2 41^2 61^2 193^2 241^2 1061^3 1481^2
+  left after each prime where the count changed: 2:8192 3:2048 5:1024 7:512 13:64 29:16 31:12 37:2; last change at 37
+  survivors (2): (1, 2, 482, 1481); (1, 2, 1481, 482)
+  the degenerate tuples: (1, 2, 482, 1481); (1, 2, 1481, 482); survivors == degenerate tuples: True
+(991,263) four: |D_j| = [8, 8, 64, 64], 262144 tuples; exponents 2^8 3^2 5^5 7^2 11^2 13^2 19^2 29^3 37^2 181^2 263^2 991^2
+  left after each prime where the count changed: 2:8192 3:2048 5:512 7:384 11:96 13:16 17:8 37:4 41:2; last change at 41
+  survivors (2): (526, 1982, 1, 1); (991, 263, 1, 1)
+  the degenerate tuples: (991, 263, 1, 1); (526, 1982, 1, 1); survivors == degenerate tuples: True
+all ratios: exactly the two degenerate tuples survive: True

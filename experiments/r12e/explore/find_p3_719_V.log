@@ -1,0 +1,18 @@
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+  ***   Warning: new maximum stack size = 6000001024 (5722.047 Mbytes).
+  finder E440phi3#719|E'|V V: L = Q(sqrt 719), class group []; N(A2) 39 digits, N(B2) 1 digits (0.1s)
+    prime over 5 (f 1, e 1): v(A) 1, v(B) 0
+    prime over 19 (f 1, e 1): v(A) 1, v(B) 0
+    prime over 521 (f 1, e 1): v(A) 1, v(B) 0
+    prime over 521 (f 1, e 1): v(A) 1, v(B) 0
+    prime over 523 (f 1, e 1): v(A) 1, v(B) 0
+    prime over 3727 (f 1, e 1): v(A) 1, v(B) 0
+    prime over 88516843 (f 1, e 1): v(A) 1, v(B) 0
+    prime over 25310286299719901 (f 1, e 1): v(A) 1, v(B) 0
+  lattice index 39 digits (N(m) bound 39 digits)
+  LLL diag digits [13, 15, 32, 33, 51, 52]
+  trial 0: 3000 short vectors
+  zero found at trial 0, vector 0
+  point found (0.1s)
+E440phi3#719|E'|V {'D0': 719, 'm': 12969516, 'Z': ['0', '0'], 'c': ['678736224893196467507/2147910747983178909460631421240', '893862927595406437/6179539221947605722518236598907480'], 'd': ['-521/4979539992583632', '-719/14927834294126959853088']} 1 s
+rechecked: False True 1 s

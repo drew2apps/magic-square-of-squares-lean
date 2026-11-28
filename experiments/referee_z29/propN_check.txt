@@ -1,0 +1,9 @@
+A: tuples at 4:3 from the definition: (1,1) -> (2, 1, 1, 7), (-1,1) -> (2, 1, 14, 2)
+B: P = 61, M has 26 digits, 40 ratios: 1440 of 1440 (ratio, prime, tuple) cases soluble at the point (+-1, 1)
+B: P = 101, M has 42 digits, 40 ratios: 2080 of 2080 (ratio, prime, tuple) cases soluble at the point (+-1, 1)
+controls (mutated tuples at the point (1,1), ratio (4,3)+M(2,1)): primes where the point fails: [((1, 1, 1, 7), [2, 5, 13, 29, 37, 53, 61]), ((2, 1, 1, 1), [5, 7, 13, 17, 41, 61]), ((2, 2, 1, 7), [2, 5, 13, 29, 37, 53, 61]), ((2, 1, 1, 14), [2, 5, 13, 29, 37, 53, 61]), ((2, 3, 1, 7), [2, 3, 5, 17, 29, 41, 53])]
+control: modulus with 5^1 in place of the stated power: the point (1,1) fails for tau+ at [5] (some of 5 ratios)
+control: modulus with 2^2 in place of the stated power: the point (1,1) fails for tau+ at [2] (some of 5 ratios)
+control: modulus with 7^1 in place of the stated power: the point (1,1) fails for tau+ at [] (some of 5 ratios)
+C: kills at good p = 1 (4), 61 < p < 3000: between 8 and 21 per (ratio, tuple), mean 16.4; first kill: 73:20 89:16 101:2 173:2
+# matches

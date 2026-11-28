@@ -1,0 +1,5 @@
+s = +1, sign +1: identity holds: True
+s = +1, sign -1: identity holds: False
+s = -1, sign +1: identity holds: False
+s = -1, sign -1: identity holds: True
+# matches

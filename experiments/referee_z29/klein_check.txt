@@ -1,0 +1,8 @@
+identities of s2.2: [True, True, True, True, True, True, True, True]
+p = 17: 12 good residues; s_p 0.1667, loss00 1.0000, loss11 1.0000, loss01 0.6667, empty 8; Klein-invariant: True; good_model.txt: (0.1667, 1.0, 1.0, 0.6667, 8)
+p = 29: 24 good residues; s_p 0.2917, loss00 0.8333, loss11 0.6667, loss01 0.6667, empty 0; Klein-invariant: True; good_model.txt: (0.2917, 0.8333, 0.6667, 0.6667, 0)
+p = 37: 24 good residues; s_p 0.3750, loss00 0.8333, loss11 0.3333, loss01 0.6667, empty 0; Klein-invariant: True; good_model.txt: (0.375, 0.8333, 0.3333, 0.6667, 0)
+p = 41: 36 good residues; s_p 0.2639, loss00 0.8333, loss11 0.7778, loss01 0.6667, empty 8; Klein-invariant: True; good_model.txt: (0.2639, 0.8333, 0.7778, 0.6667, 8)
+p = 53: 48 good residues; s_p 0.3750, loss00 0.6667, loss11 0.8333, loss01 0.5000, empty 0; Klein-invariant: True; good_model.txt: (0.375, 0.6667, 0.8333, 0.5, 0)
+p = 101: 96 good residues; s_p 0.4375, loss00 0.6667, loss11 0.5833, loss01 0.5000, empty 0; Klein-invariant: True; good_model.txt: (0.4375, 0.6667, 0.5833, 0.5, 0)
+# matches

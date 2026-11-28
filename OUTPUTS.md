@@ -305,5 +305,74 @@ and 12 of class D (before release 0.6.0: 106, that is 41, 30, 24 and 11).
 | `experiments/referee_z15/` (`*order*.txt`, `s80_*`, `sample80_*`, `session_data/`), `experiments/referee_z16/` (`ratios*`, `data/`, `sess/`), `experiments/referee_z17/` (`ci/`, `neither/`), `experiments/roadmap-i/` (`i8/neither/`, `i8_first360_summary.txt`, the `i2` lists, the `i4` records), `experiments/referee_z14/e3_rank0_rerun.txt` | D | inputs, job lists, copies of a session's records and the reviewers' intermediate records, read by the scripts of the same folder | research (some read) |  |
 | the `times.txt` files and `logs/` of runs 6–11 | C | notes of the runs as they were made (times, logs); no program regenerates them | none |  |
 
-**Counts, all tables, after run 11.** The ten tables list 205 rows: 89 of class A, 67 of class B, 30 of class C and 19
-of class D (181 after run 10, 176 after run 9, 171 after run 8, 168 after run 7, 146 after run 6, 117 before run 6).
+**Added on 28 November 2026 (UTC), run 13, after release 0.7.0 (not released)** (written by an AI model, the integrator I13; not read by a person). Research rounds 6 and 7 of a separate AI research session, checkpoints 1–2 of a separate long-running AI session, build agent B2's `experiments/ea_dm/`, and the checks of reviews z18 to z26. Paths from the repository root. Under PARI 2.17.4 (CI's version) every class-A output here matches. Some CI lines of this run pass on a script's own verdict, with the expected values written into the script, not on a committed file: `ctrl_B_orient.py`, `z19_sym.py`, `z19_thmA.py` and the twelve `z23_*.py` of review z23. Each tests computed values (the expected tuples of `z23_g.py` and `z23_classes.py` are the numbers of `LEDGER.md`), so none is vacuous, but such a check is weaker than a comparison with a committed file (noted by the pre-publication review of run 13; added by the integrator I13b).
+
+| File | Class | Command | CI job | Time |
+|---|---|---|---|---|
+| `experiments/research-pairing/theta4_440_279/theta4_E1.txt`, `theta4_controls.txt` | A | `python3 -I theta4_E1.py` (resp. `theta4_controls.py`) in the folder; compared with the file (their `# matches` is on the result) | research | 15 s, 60 s |
+| `experiments/research-pairing/theta4_440_279/theta4_E1_detail.txt`, `bsd_class.txt` | B | written by `theta4_E1.py` in the session's run (detail); `bsd_class.py` is floating point (a guide) and prints PARI's stack notice on stdout | none | 2 s |
+| `experiments/research-pairing/theta4_440_279/theta4_E1_hints.json` | D | conic points found by the finder (two keys tagged `z18` added by review z18's `hensel_recheck.py`); read and re-checked exactly by `theta4_E1.py`; a missing key would be written | research (read) |  |
+| `experiments/r12e/e_theta.txt`, `e_theta_negative.txt` | A | `python3 -I e_theta.py` (resp. `--negative`) in `r12e/`, `# matches` against the file | research | 65 s, 3 s |
+| `experiments/r12e/e_hints.json`, `e_ri_hints.json` | D | hints read by `e_theta.py` (a missing hint is refused) | research (read) |  |
+| `experiments/research-pairing/five_form_pairing/check_curves.txt`, `analyse.txt`, `analyse2.txt` | A | `python3 -I <script>.py` in the folder, PARI's stack notice removed on both sides | research | 5 s, 1 s, 0.1 s |
+| `experiments/research-pairing/five_form_pairing/out_71.jsonl`, `out_deg.jsonl`, `out_sample_*.jsonl`, `out_sample2_*.jsonl`, `sample.txt`, `sample2.txt`, `ratios*.txt` | B | `run5.py` on the ratio lists (it writes into the folder: run it from a copy); review z19 reran all five data files (identical apart from `time`) | none | 1–7 min each |
+| `experiments/research-pairing/family_theorem/lawb_check.txt`, `shapes_family.txt` | A | `python3 -I lawb_check.py 4000`, `shapes_family.py 10` in the folder (PARI's stack notice removed) | research | 5 s, 2 min |
+| `experiments/research-pairing/note4/h2_check.txt`, `prior_art_curves.txt` | A | `python3 -I h2_check.py`, `prior_art_curves.py` in `note4/` | research | 3 s, 0.1 s |
+| `experiments/research-pairing/explore_rev/rank0.txt` | A | `python3 -I rank0.py` in `explore_rev/` (PARI's stack notice removed) | research | 15 s |
+| `experiments/research-pairing/sunit_theorem/sunit_check.txt` | A | `python3 -I sunit_check.py` in the folder | research | 2 s |
+| `experiments/research-pairing/pairing_conjecture/laws_check.txt`, `leftover.txt`, `family_counts.txt`, `family_verify.txt` | A | `python3 -I <script>.py` in the folder (PARI's stack notice removed) | research | 3 s, 28 s, 70 s, 3.5 min |
+| `experiments/research-pairing/pairing_conjecture/keepers57.txt` | D | the 57 five-form keepers of `five_form_pairing/`; read by `family_counts.py` and review z23 | research (read) |  |
+| `experiments/research-pairing/xexc_geometry/branch.txt`, `qcheck.txt`, `fibres.txt` | A | `python3 -I <script>.py` in the folder (`fibres.txt` holds PARI's `ellrank` bounds: version-sensitive) | research | 1 s, 1 s, 6 s |
+| `experiments/r12a/local_bf_selftest.txt`, `local_bf_four.txt`, `local_bf_five.txt`, `local_bf_mutation.txt`, `local_bf_compare.txt` | A | `python3 -I local_bf.py --selftest` (resp. `four`, `five`, `--mutation`), `local_bf_compare.py`, from the root; `# matches` against the file | research | 150, 136, 245, 159, 275 s |
+| `experiments/r12c/close_18313_exact.txt`, `close_18313_exact_negative.txt` | A | `python3 -I close_18313_exact.py` (resp. `--negative`) | research | 42 s, 115 s |
+| `experiments/r12c/t11_theta_*.txt`, `t11_theta_negative.txt`, `t11_hints.json`; `experiments/conductor-t11/t11_theta_Sigp_18313_120.txt` | A (D for the hints) | the patched t11 code (byte-identical in both folders since run 13); CI runs the curve and the negative test from `conductor-t11/` | research | 125 s for the new curve |
+| `experiments/r12c/explore/`, `experiments/r12e/explore/` | B | the sessions' finders and exploration scripts; nothing rests on them | none | hours |
+| `experiments/roadmap-i/i8/i8_tierA.txt` | A | `python3 -I i8_tierA.py` in `i8/`, `# matches` | research | 2 s |
+| `experiments/roadmap-i/i8/i8_order_r12.txt`, `i8_tierA_done.jsonl`, `i8_tierA_summary.txt`, `i8/neither/neither_log.txt` | B | `i8_tierA_merge.py` and the session's workers (the worker files are not committed); review z21 recomputed every count from `i8_tierA_done.jsonl` | none | hours |
+| `experiments/referee_z18/` outputs (`check_B_class_*.txt`, `hensel_recheck_*.txt`, `selmer_own.txt`, `ctrl_B_orient_*_T*.txt`; for these CI reruns the control and checks its verdict (`# matches`), not the file, whose SUMMARY line carries a run time) | A | as in `referee_z18/README.md` | research | about 10 minutes together |
+| `experiments/referee_z18/ctrl_hints_*.json` | D | conic data found by PARI's `qfsolve` for `ctrl_B_orient.py` (a missing key would be written) | research (read) |  |
+| `experiments/referee_z19/z19_lemma3.txt` | A | `python3 -I z19_lemma3.py` in the folder (produced by the integrator) | research | 70 s |
+| `experiments/referee_z20/z20_prior_art.txt`, `indep.jsonl` | A | `python3 -I z20_prior_art.py`; `drive_indep.py OUT` writes OUT, compared with `indep.jsonl` | research | 1 s, 20 s |
+| `experiments/referee_z20/z20_pairing_725_497_LU.txt` | C | an output kept by the reviewer; no checker | none |  |
+| `experiments/referee_z21/my_five.txt`, `my_four.txt` | A | `python3 -I my_local.py five` (resp. `four`) on the nine open ratios | research | 6 s, 5 s |
+| `experiments/referee_z21/my_tierA_kept.txt`, `dm58391/out.jsonl` | B | `my_tierA.py` (arguments in `README.md`); `experiments/census2000/dm_pari.py` on `dm58391/pairs.json` (PARI's `ellrank`; not byte for byte across versions) | none | 2 s; 36 s |
+| `experiments/referee_z22/r1_check.txt`, `indep_search_20000.txt` | A | `python3 -I r1_check.py`, `indep_search.py 20000` | research | 2 s each |
+| `experiments/referee_z22/search_1e6.txt` | B | `python3 -I indep_search.py 1000000` | none | 72 s |
+| `experiments/referee_z23/passers_5000.txt`, `brute4_1000_300.txt` | A | written by `z23_g.py 5000 0` (CI's `git diff` checks it); `brute4 1000 300` (C, `gcc -O2`), compared | research | 10 s; 20 s |
+| `experiments/referee_z23/brute4_300_1500.txt`, `brute3_300_300.txt`, `z23_local_300_s2.txt` | B | `brute4 300 1500`, `brute3 300 300`, `z23_local.py 300 2` | none | about 1.5 min each |
+| `experiments/referee_z24/indep.txt`, `magic_check.txt`, `qgcd2_43_59.txt` | A | `python3 -I indep.py`, `magic_check.py`, `qgcd2.py 43 59` (produced by the integrator) | research | 3 s, 1 s, 1 s |
+| `experiments/referee_z25/dsets_check.txt` | A | `python3 -I dsets_check.py ../../scripts/second_descent/indep_class.py ../../scripts/gauss_descent/gauss_descent.py` in the folder | research | 1 s |
+| `experiments/referee_z25/brunori_1e6.txt` | B | `python3 -I brunori_search.py 1000000` | none | about 25 minutes |
+| `experiments/ea_dm/ea_dm.txt`, `ea_dm_negative.txt`, `ea_rank_z7.txt`, `ea_rank_table.txt` | A | `python3 -I ea_dm.py` (resp. `--negative`), `ea_rank_z7.py`, `ea_rank_table.py` in `ea_dm/`, each `# matches` against its file (`ea_rank_table.py` takes its lower bounds' points from PARI) | research | 10 s, 60 s, 6 s, 12 s |
+| `experiments/ea_dm/ea_dm_hints.json` | D | PARI's points and minimal-model changes, checked exactly by `ea_dm.py` (a missing key would be found and written) | research (read) | |
+| `experiments/referee_z26/iso195_exact.txt` | A | `python3 -I iso195_exact.py` in the folder (produced by the integrator) | research | 10 s |
+| `experiments/referee_z26/forge.txt`, `plant_search.out`, `anrank.out` | B | `forge.py` (65 s), `plant_search.py`, `anrank.py` (333 s; numerical) | none | minutes |
+| `experiments/r12a/times.txt`, `experiments/r12c/times.txt`, `experiments/r12c/run_all.sh`, `experiments/roadmap-i/i4/resume_18000.sh` | C | notes of the session's runs and its drivers; no program regenerates them | none |  |
+
+**Added on 28 November 2026 (UTC), run 14, after release 0.7.0 (not released)** (written by an AI model, the integrator I14; not read by a person). Research round 8 of a separate AI research session, checkpoints 1–4 of a separate long-running AI session (round 14), and the checks of reviews z27, z28, z29 and z31 (review z30's scripts are not committed). Paths from the repository root; the job `research` runs every class-A file below from the root with `python3 -I -B` or in the folder named. Under PARI 2.17.4 (CI's version) every class-A output here matches on a clean dry run of the new lines (`CHANGES.md`, *Fourteenth run*). `l4_brute.py`, `exc_compare.py` and `l3_table.py` compare themselves with their committed files and print `# <file> matches`; CI checks that line.
+
+| File | Class | Command | CI job | Time |
+|---|---|---|---|---|
+| `experiments/research-pairing/sunit_r1/s1_check.txt`, `p2q_identity.txt` | A | `python3 -I -B <script>.py` | research | 0.4 s, 1 s |
+| `experiments/research-pairing/sunit_r2/s2_setup_check.txt`, `s2_patterns.txt`, `s2_rule_checks.txt`, `s2_p2q.txt`, `s2_search.txt` | A | `python3 -I -B <script>.py` (the whole output of `s2_patterns.py` is compared: its `# matches` checks only `e = pq`, review z28; PARI's stack notice removed for `s2_rule_checks`) | research | 0.1 s, 0.7 s, 4 s, 3 s, 31 s |
+| `experiments/research-pairing/good_prime_mechanism/crt_check.txt`, `g2_dist.txt`, `uncovered25.txt`, `good_direct.txt`, `good_model.txt` | A | `python3 -I -B <script>.py` (PARI's stack notice removed on both sides) | research | 5 s, 0.1 s, 2 s, 13 s, 18 s |
+| `experiments/research-pairing/good_prime_mechanism/theorem_e_t1.txt`, `theorem_e_t2b.txt` | A | `python3 -I -B theorem_e.py t1` (resp. `t2b`) | research | 5 s, 30 s |
+| `experiments/research-pairing/good_prime_mechanism/theorem_e_t2a.txt` | B | `python3 -I -B theorem_e.py t2a` (rerun by review z29: identical) | none | 166 s |
+| `experiments/research-pairing/good_prime_mechanism/uncovered25_list.txt` | D | the 25 uncovered ratios; input of `five_form_pairing/run5.py` | none |  |
+| `experiments/research-pairing/good_prime_mechanism/uncovered25_pairings.jsonl` | B | `five_form_pairing/run5.py` on `uncovered25_list.txt` (it writes into its folder: run it from a copy); regenerated by review z29, 25 of 25 records identical (time field aside); read by `uncovered25.py` | research (read) | 11 s |
+| `experiments/research-pairing/xexc_curves/specialise.txt` | A | `python3 -I -B specialise.py` (PARI's `ellrank` bounds: version-sensitive) | research | 3 s |
+| `experiments/research-pairing/xexc_curves/curves_scan.txt`, `emix_rank.txt`, `emix_exc_ranks.txt` | B | `python3 -I <script>.py` (each run once by the session; not rerun by review z30) | none | 94 s, 180 s, 117 s |
+| `experiments/l2-exceptional/exc_compare.txt` | A | `python3 -I -B exc_compare.py` (compiles `exc_search.c` in a temporary folder; compares itself with the file) | research | 10 s |
+| `experiments/l2-exceptional/exc_coverage_1e6.txt` | A | `python3 -I -B exc_coverage.py 1000000 1000000` (produced by the integrator; review z31's [fix]) | research | 2 s |
+| `experiments/l2-exceptional/l2_runs.txt` | C | the SUMMARY lines of the session's runs (the part files are not committed; review z31 checked every number against them) and z31's rerun of the `2·10⁵` box | none |  |
+| `experiments/l3-killing-prime/l3_table.txt`, `l3_plot.svg` | A | `python3 -I -B l3_table.py` (compares itself with both files) | research | 0.1 s |
+| `experiments/l4-few-primes/l4_brute.txt` | A | `python3 -I -B l4_brute.py` (compiles `l4_search.c` in a temporary folder; compares itself with the file) | research | 45 s |
+| `experiments/l4-few-primes/l4_runs.txt` | C | the SUMMARY lines, times and exact checks of the session's runs (the run outputs are not committed; review z31 audited every part file) | none |  |
+| `experiments/referee_z27/certify_ruleE.txt`, `indep_two_primes.txt`, `p2q_reduction.txt`, `rank_check.txt`, `rules_PQ_indep.txt`, `supports_indep.txt` | A | `python3 -I -B <script>.py` in the folder (PARI's stack notice removed on both sides) | research | about 2.5 min in all |
+| `experiments/referee_z28/z28_patterns.txt`, `z28_search.txt`, `z28_ultra.txt`, `z28_sieve.txt` | A | `python3 -I -B <script>.py` in the folder | research | about 40 s in all |
+| `experiments/referee_z29/propN_check.txt`, `klein_check.txt`, `branch_effect.txt`, `hw_threshold.txt`, `disc8.txt`, `law_q.txt`, `spot25.txt`, `my_cand_400.txt`, `my_t1_100_200.txt`, `gen_f0f8_500_100000.txt`, `my_t2b.txt` | A | `python3 -I -B <script>.py [arguments in the file name]` in the folder; `my_t2.py b` (PARI's stack notice removed) | research | about 1 min in all |
+| `experiments/referee_z29/my_t2a.txt` | B | `python3 -I -B my_t2.py a` in the folder | none | 224 s |
+| `experiments/referee_z31/z31_indep_two_600_3_3.txt`, `z31_indep_one_3000_12.txt`, `z31_plant_twop_60_3_3.txt`, `z31_plant_two_20_3_3.txt` | A | `python3 -I -B z31_indep.py two 600 3 3` (resp. `one 3000 12`); `z31_plant.c` compiled with `gcc -O2` in a temporary folder, run with `twop 60 3 3` (resp. `two 20 3 3`); produced by the integrator | research | 4 s, 1 s |
+
+**Counts, all tables, after run 14.** The twelve tables list 264 rows: 125 of class A, 80 of class B, 34 of class C and 25
+of class D (244 after run 13, 205 after run 11, 181 after run 10, 176 after run 9, 171 after run 8, 168 after run 7, 146 after run 6, 117 before run 6).

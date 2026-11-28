@@ -1,0 +1,32 @@
+ea_dm.py: Demjanenko-Manin on y^2 = F0 F8 F4 through E_a (two maps), exact arithmetic. Written by an AI model (b2); not read by a person. Experiment, not counted.
+(1) the two maps C -> E_a and the identification of E_a: identities in Z[m, n, t] checked (sympy)
+(223,167): S = 77618, c = 2 S m^2 n^2 = 215295579086116; E_a: Y^2 = (X + 215295579086116)(X + 383894505087076)(X + 120741989686756)
+  (2) torsion E_a[2] = Z/2 x Z/2 exactly (gcd of #E(F_q) = 4 over 159 good primes 17 <= q < 1000)
+  (3) complete 2-descent: bad primes [2, 3, 5, 7, 13, 167, 197, 223], dim Sel^2 = 5; Cassels-Tate pairing of rank 2 (symmetric, alternating, the same with other tangent points, point images in its kernel) => rank <= 1; the Kummer image of G is outside that of E[2] => rank >= 1
+  (4) G = (664016404453484, 26890672390120409083200); 2.698587 <= hhat(G) <= 2.700823 (2^8 G exact; B <= 76.121, U <= 70.404 on this model)
+  (5) minimal model [0, 0, 0, -2880335829141225, 27641195133815333070000] (x = 2483776 x' + -239977357953316; integral, minimal at every bad prime); m = lcm(12, n_p) = 12; no x = a/e^2 with |a|, e^2 <= 49 is a point => every point of infinite order has hhat >= hi/100^2 => G = k G1 + T, k <= 100
+  (6) G saturated at 2 (Kummer image) and at every odd prime <= 97 (auxiliary primes up to 2207) => G generates E_a(Q) mod torsion
+  (7) |(a^2 - a'^2) hhat(G)| <= B + U + 2 log c <= 212.531; |a| != |a'| => max(|a|, |a'|) <= 39; 160 candidate X (listing and |a| = |a'| roots)
+      t with X/c a square: 3; points of C among them: t=0 (a=2); non-degenerate points of C: none
+      five forms square at: t=0 degenerate; SOLUTION: none
+  => every t with F0, F8, F4, L, U square at (223,167) is degenerate (t in {0, +-1, infinity}); so also at the partner (195, 28) for t != 1 (G1.partner_forms / partner_forms_half in Lean assume t - 1 != 0), and t = 1 is degenerate
+(609,200): S = 410881, c = 2 S m^2 n^2 = 12191036492880000; E_a: Y^2 = (X + 12191036492880000)(X + 113035595137895682)(X + 1314819200000000)
+  (2) torsion E_a[2] = Z/2 x Z/2 exactly (gcd of #E(F_q) = 4 over 158 good primes 17 <= q < 1000)
+  (3) complete 2-descent: bad primes [2, 3, 5, 7, 29, 409, 641, 809], dim Sel^2 = 5; Cassels-Tate pairing of rank 2 (symmetric, alternating, the same with other tangent points, point images in its kernel) => rank <= 1; the Kummer image of G is outside that of E[2] => rank >= 1
+  (4) G = (12191036492880000, 6421621670026176972960000); 6.685869 <= hhat(G) <= 6.696225 (2^7 G exact; B <= 87.955, U <= 81.709 on this model)
+  (5) minimal model [0, -1, 0, -22478594376491089250561, 1251843481687511393024292171925761] (x = 410881 x' + -42180483610395521; integral, minimal at every bad prime); m = lcm(12, n_p) = 24; no x = a/e^2 with |a|, e^2 <= 259 is a point => every point of infinite order has hhat >= hi/100^2 => G = k G1 + T, k <= 100
+  (6) G saturated at 2 (Kummer image) and at every odd prime <= 97 (auxiliary primes up to 2003) => G generates E_a(Q) mod torsion
+  (7) |(a^2 - a'^2) hhat(G)| <= B + U + 2 log c <= 243.743; |a| != |a'| => max(|a|, |a'|) <= 18; 75 candidate X (listing and |a| = |a'| roots)
+      t with X/c a square: 3; points of C among them: t=-1 (a=1 and |a|=|a'|), t=1 (a=1 and |a|=|a'|); non-degenerate points of C: none
+      five forms square at: t=-1 degenerate, t=1 degenerate; SOLUTION: none
+  => every t with F0, F8, F4, L, U square at (609,200) is degenerate (t in {0, +-1, infinity}); so also at the partner (809, 409) for t != 1 (G1.partner_forms / partner_forms_half in Lean assume t - 1 != 0), and t = 1 is degenerate
+(809,409): S = 821762, c = 2 S m^2 n^2 = 179936682704271364; E_a: Y^2 = (X + 179936682704271364)(X + 703995911268908164)(X + 45990621911794564)
+  (2) torsion E_a[2] = Z/2 x Z/2 exactly (gcd of #E(F_q) = 4 over 158 good primes 17 <= q < 1000)
+  (3) complete 2-descent: bad primes [2, 3, 5, 7, 29, 409, 641, 809], dim Sel^2 = 3; Cassels-Tate pairing of rank 0 (symmetric, alternating, the same with other tangent points, point images in its kernel) => rank <= 1; the Kummer image of G is outside that of E[2] => rank >= 1
+  (4) G = (85007970550285436, 165481886954124933534720000); 3.341943 <= hhat(G) <= 3.344656 (2^8 G exact; B <= 92.352, U <= 85.434 on this model)
+  (5) minimal model [0, 0, 0, -279797842709231364, 47605639684442184571564800] (x = 657409600 x' + -309974405294991364; integral, minimal at every bad prime); m = lcm(12, n_p) = 12; no x = a/e^2 with |a|, e^2 <= 63 is a point => every point of infinite order has hhat >= hi/100^2 => G = k G1 + T, k <= 100
+  (6) G saturated at 2 (Kummer image) and at every odd prime <= 97 (auxiliary primes up to 1489) => G generates E_a(Q) mod torsion
+  (7) |(a^2 - a'^2) hhat(G)| <= B + U + 2 log c <= 257.249; |a| != |a'| => max(|a|, |a'|) <= 38; 156 candidate X (listing and |a| = |a'| roots)
+      t with X/c a square: 3; points of C among them: t=0 (a=2); non-degenerate points of C: none
+      five forms square at: t=0 degenerate; SOLUTION: none
+  => every t with F0, F8, F4, L, U square at (809,409) is degenerate (t in {0, +-1, infinity}); so also at the partner (609, 200) for t != 1 (G1.partner_forms / partner_forms_half in Lean assume t - 1 != 0), and t = 1 is degenerate

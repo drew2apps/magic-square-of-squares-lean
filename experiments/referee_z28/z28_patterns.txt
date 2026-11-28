@@ -1,0 +1,5 @@
+supports 102228 ; per shape:rule [('2a:E+P', 6), ('2a:F', 72), ('2a:P+E', 6), ('2a:P+Q', 66), ('2a:Q+P', 66), ('2a:open', 846), ('2b:I', 1712), ('2b:L', 72), ('2b:open', 808), ('2c:C', 2268), ('U:U', 96306)]
+support-by-support differences with s2_patterns.classify: 0
+SUNIT_R2.md counts (computed, stated): [(102228, 102228), (96306, 96306), (2268, 2268), (1654, 1654), (0, 0), (2, 2), (2, 2), (6, 6), (8, 8), (162, 162)]
+smallest k with a rule-P exception: (23, 18)
+# matches

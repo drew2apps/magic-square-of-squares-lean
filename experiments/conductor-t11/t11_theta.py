@@ -92,6 +92,25 @@ def plan_10512m(C, Rd, rec, dims, say=say):
             'not closed (the next pairing, Theta\'_5, is beyond Fisher Sect. 7)')
 PLANS['E1(10512,145)-'] = dict(run=plan_10512m)
 
+def plan_18313(C, Rd, rec, dims, say=say):
+    """Round 12 (written by an AI model, not read by a person): E+ of (18313,120), the closure of (18433,18193)."""
+    kn = sorted(rec['E']['known'], key=abs)
+    zs = [2, 4300728497] + [k for k in kn if k != 1]
+    say('  type A: two open classes on the E side (S\'_2 = <known (dim 2), 2, 4300728497>), the E\' side all known: '
+        'Theta_2 = 0, S\'_3 = S\'_2; Theta\'_3 is alternating on S\'_3 with the known classes in its kernel, so it is '
+        'fixed by Theta\'_3(2, 4300728497)')
+    r1 = theta3_row(C, Rd, 'E', 2, 'V', zs, 'Sig+(18313,120)#2', say=say)
+    b0 = RI.sqfree_part(C['b'])
+    say('  control: the coset partner 2 b0 (another C3, its U pair over Q(sqrt 2)); Theta\'_3(2 b0, .) = Theta\'_3(2, .)')
+    r2 = theta3_row(C, Rd, 'E', RI.sqfree_part(2 * b0), 'U', zs, 'Sig+(18313,120)#2b0', say=say)
+    assert r1 == r2, 'the two lifts disagree'
+    assert r1[2] == 1 and all(r1[k] == 1 for k in kn if k != 1), \
+        'CONTROL FAILED: Theta_3(y, y) or a pairing with a known class is not 0'
+    if r1[4300728497] == -1:
+        return 'Theta\'_3(2, 4300728497) != 0: S\'_4 = known (dim 2), S_4 = S_3 (dim 1); rank <= 2 + 1 - 2 = 1 (Lemma 2.2)'
+    return 'Theta\'_3(2, 4300728497) = 0: Theta\'_3 = 0; the bound stays 3'
+PLANS['Sig+(18313,120)'] = dict(run=plan_18313)
+
 def plan_8249(C, Rd, rec, dims, say=say):
     say('  type C: two open classes on each side.  Theta_2 first (rational: no quadratic field)')
     M = theta2(C, Rd, 'E', [13278577, 755496193], [113, 2991753233, -1, 108415202], say=say)

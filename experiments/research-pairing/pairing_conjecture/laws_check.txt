@@ -1,0 +1,7 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+A/B. E on a side: 0, G on a side: 608, G on a side and pass tier A: 54, G08 killed on E_08: 3520, G08 tuples: 3520, GLU killed on E_LU: 1358, GLU tuples: 1358, L1 cases: 9770, L1 holds: 9770, L1' cases: 13562, L1' holds: 13562, L2 holds: 6904, L3 holds: 6904, delta08 in radical, killed on E_08 all the same (by a class with b_r != 1): 330, delta08 not in radical: 4250, delta08 not in radical, killed on E_08: 4250, deltaLU in radical, killed on E_LU all the same: 528, deltaLU not in radical: 2594, deltaLU not in radical, killed on E_LU: 2594, pass tier A: 71, ratios: 937, ratios with H2: 937, tuples: 6904
+   the ratios of keepers57.txt (tier-A passers that keep a five-form tuple at the bad primes): {'ratios': 57, 'E on a side': 0, 'G on a side': 40}
+C. w^2 = g^2 + (A u v)^2 = k^2 + (C u v)^2: True; (w+g)(w+k) = u^2 (m f0 + n f8)^2: True; x - A^2 = (w+g)(g+k)/(uv)^2 and x - C^2 = (w+k)(g+k)/(uv)^2: True; g + k = 2 m n u^2: True; (g - ih + w)^2 = 2 (g + w)(g - ih): True; gamma0 gamma8 = g - ih: True
+D. opposite parity, 4 | mn, m <= 700, primes of C all 1 (8), no prime 5 (8) in A: {'ratios': 4661, 'degenerate': 32, 'Theta(2, sqf(mn)) = -1 iff mn = 4 (8)': 4661, 'mn = 4 (8)': 2352, 'degenerate with mn = 4 (8) (must be 0)': 0}
+   membership in S' (note2's Sprime), opposite parity, 4 | mn, m <= 150: {'ratios': 2278, "2 in S' iff no 5 (8) in AC": 2278, "sqf(2mn) in S' iff no 5 (8) in A": 2278, "sqf(mn) in S' iff C all 1 (8)": 2278}
+# matches

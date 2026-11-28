@@ -1,0 +1,243 @@
+Written by an AI model, not read by a person.  Output of theta4_controls.py.
+72,65 E+: E: y^2 = x(x^2 + a x + b), a = 3245490309884, b = 2746837205836913019317764;  E': a' = -6490980619768, b' = -454141471796709729177600
+  (1) first descent, bad primes [2, 3, 5, 7, 13, 97, 137, 79553041, 97505521], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, 2, 79553041, 97505521, 159106082, 195011042, 7756860709839361, 15513721419678722];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, -1, 2, -2]
+      2-isogeny descent bound: 3 + 2 - 2 = 3
+  (2) level 2, class 2 of S_1: 8 lifts D_lam survive the local tests
+      on each of them Theta_2(2, z) = +1 for every z in S'_1 (local points at every bad place of D_lam and at R), and the level-3 Selmer set is non-empty with a C3 checked locally soluble: True
+  (3) cone fields of C3': Q(sqrt -2) for the U-pair, Q(sqrt 2) for the V-pair; the same field: False
+  (4) C4 = {C3', Xi W^2 = f0} with a point found at R and at every prime of S (S contains [2, 3, 5, 7, 13, 97, 137, 79553041, 97505521], every prime < 47, the primes of the pencil discriminant, of Xi, of y and the degenerate primes); the exact checks (I1)-(I4) pass
+RESULT 72,65 E+: Theta_4(2, 2) = 1/2 (non-zero) (product of local symbols -1); K2 (the classes [7756860709839361, 195011042] of rational points pair to 0), K3 (the same value on the other level-4 twists tried: at least one), K5 (other k_1, k_3) agree
+control (-17,9): E: y^2 = x(x^2 + a x + b), a = 8, b = -153;  E': a' = -16, b' = 676
+  (1) first descent, bad primes [2, 3, 13, 17], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 17, -17];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 2, 13, 26]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class 2 of S_1: 4 lifts D_lam survive the local tests
+      on each of them Theta_2(2, z) = +1 for every z in S'_1 (local points at every bad place of D_lam and at R), and the level-3 Selmer set is non-empty with a C3 checked locally soluble: True
+  (3) cone fields of C3': Q(sqrt 2) for the U-pair, Q(sqrt 2) for the V-pair; the same field: True
+  choice (lift 0, seed 1) refused by an exact check (l_1 and conj(l_1) have a common zero on C3')
+control (-17,9): E: y^2 = x(x^2 + a x + b), a = 8, b = -153;  E': a' = -16, b' = 676
+  (1) first descent, bad primes [2, 3, 13, 17], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 17, -17];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 2, 13, 26]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class 2 of S_1: 4 lifts D_lam survive the local tests
+      on each of them Theta_2(2, z) = +1 for every z in S'_1 (local points at every bad place of D_lam and at R), and the level-3 Selmer set is non-empty with a C3 checked locally soluble: True
+  (3) cone fields of C3': Q(sqrt 2) for the U-pair, Q(sqrt 2) for the V-pair; the same field: True
+  choice (lift 1, seed 1) refused by an exact check (('the 8 points do not impose 7 conditions', 5))
+control (-17,9): E: y^2 = x(x^2 + a x + b), a = 8, b = -153;  E': a' = -16, b' = 676
+  (1) first descent, bad primes [2, 3, 13, 17], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 17, -17];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 2, 13, 26]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class 2 of S_1: 4 lifts D_lam survive the local tests
+      on each of them Theta_2(2, z) = +1 for every z in S'_1 (local points at every bad place of D_lam and at R), and the level-3 Selmer set is non-empty with a C3 checked locally soluble: True
+  (3) cone fields of C3': Q(sqrt 2) for the U-pair, Q(sqrt 2) for the V-pair; the same field: True
+  choice (lift 2, seed 1) refused by an exact check (('the 8 points do not impose 7 conditions', 5))
+control (-17,9): E: y^2 = x(x^2 + a x + b), a = 8, b = -153;  E': a' = -16, b' = 676
+  (1) first descent, bad primes [2, 3, 13, 17], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 17, -17];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 2, 13, 26]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class 2 of S_1: 4 lifts D_lam survive the local tests
+      on each of them Theta_2(2, z) = +1 for every z in S'_1 (local points at every bad place of D_lam and at R), and the level-3 Selmer set is non-empty with a C3 checked locally soluble: True
+  (3) cone fields of C3': Q(sqrt 2) for the U-pair, Q(sqrt 2) for the V-pair; the same field: True
+  (4) C4 = {C3', Xi W^2 = f0} with a point found at R and at every prime of S (S contains [2, 3, 13, 17], every prime < 47, the primes of the pencil discriminant, of Xi, of y and the degenerate primes); the exact checks (I1)-(I4) pass
+RESULT control (-17,9): Theta_4(2, -1) = 0 (product of local symbols +1); K2 (the classes [-1, 17, -17] of rational points pair to 0), K3 (the same value on the other level-4 twists tried: at least one), K5 (other k_1, k_3) agree
+control (17,26): E: y^2 = x(x^2 + a x + b), a = -43, b = 442;  E': a' = 86, b' = 81
+  (1) first descent, bad primes [2, 3, 13, 17], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, 2, 13, 17, 26, 34, 221, 442];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, -1]
+      2-isogeny descent bound: 3 + 1 - 2 = 2
+  (2) level 2, class -1 of S_1: 8 lifts D_lam survive the local tests
+      on each of them Theta_2(-1, z) = +1 for every z in S'_1 (local points at every bad place of D_lam and at R), and the level-3 Selmer set is non-empty with a C3 checked locally soluble: True
+  (3) cone fields of C3': Q(sqrt -1) for the U-pair, Q(sqrt -1) for the V-pair; the same field: True
+  choice (lift 0, seed 1) refused by an exact check (l_3 and conj(l_3) have a common zero on C3')
+control (17,26): E: y^2 = x(x^2 + a x + b), a = -43, b = 442;  E': a' = 86, b' = 81
+  (1) first descent, bad primes [2, 3, 13, 17], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, 2, 13, 17, 26, 34, 221, 442];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, -1]
+      2-isogeny descent bound: 3 + 1 - 2 = 2
+  (2) level 2, class -1 of S_1: 8 lifts D_lam survive the local tests
+      on each of them Theta_2(-1, z) = +1 for every z in S'_1 (local points at every bad place of D_lam and at R), and the level-3 Selmer set is non-empty with a C3 checked locally soluble: True
+  (3) cone fields of C3': Q(sqrt -1) for the U-pair, Q(sqrt -1) for the V-pair; the same field: True
+  (4) C4 = {C3', Xi W^2 = f0} with a point found at R and at every prime of S (S contains [2, 3, 13, 17], every prime < 47, the primes of the pencil discriminant, of Xi, of y and the degenerate primes); the exact checks (I1)-(I4) pass
+RESULT control (17,26): Theta_4(-1, 2) = 0 (product of local symbols +1); K2 (the classes [2, 13, 17, 26, 34, 221, 442] of rational points pair to 0), K3 (the same value on the other level-4 twists tried: at least one), K5 (other k_1, k_3) agree
+control (202,9): E: y^2 = x(x^2 + a x + b), a = -211, b = 1818;  E': a' = 422, b' = 37249
+  (1) first descent, bad primes [2, 3, 101, 193], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, 2, 101, 202];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, -1, 193, -193]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class -1 of S_1: 4 lifts D_lam survive the local tests
+      on each of them Theta_2(-1, z) = +1 for every z in S'_1 (local points at every bad place of D_lam and at R), and the level-3 Selmer set is non-empty with a C3 checked locally soluble: True
+  (3) cone fields of C3': Q(sqrt -1) for the U-pair, Q(sqrt -1) for the V-pair; the same field: True
+  (4) C4 = {C3', Xi W^2 = f0} with a point found at R and at every prime of S (S contains [2, 3, 101, 193], every prime < 47, the primes of the pencil discriminant, of Xi, of y and the degenerate primes); the exact checks (I1)-(I4) pass
+RESULT control (202,9): Theta_4(-1, 2) = 1/2 (non-zero) (product of local symbols -1); K2 (the classes [202] of rational points pair to 0), K3 (the same value on the other level-4 twists tried: at least one), K5 (other k_1, k_3) agree
+control (-13,199): E: y^2 = x(x^2 + a x + b), a = -186, b = -2587;  E': a' = 372, b' = 44944
+  (1) first descent, bad primes [2, 13, 53, 199], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 13, -13, 199, -199, 2587, -2587];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 53]
+      2-isogeny descent bound: 3 + 1 - 2 = 2
+  (2) level 2, class 53 of S_1: 8 lifts D_lam survive the local tests
+      on each of them Theta_2(53, z) = +1 for every z in S'_1 (local points at every bad place of D_lam and at R), and the level-3 Selmer set is non-empty with a C3 checked locally soluble: True
+  (3) cone fields of C3': Q(sqrt 53) for the U-pair, Q(sqrt 53) for the V-pair; the same field: True
+  (4) C4 = {C3', Xi W^2 = f0} with a point found at R and at every prime of S (S contains [2, 13, 53, 199], every prime < 47, the primes of the pencil discriminant, of Xi, of y and the degenerate primes); the exact checks (I1)-(I4) pass
+RESULT control (-13,199): Theta_4(53, -1) = 1/2 (non-zero) (product of local symbols -1); K2 (the classes [-13, 199, -2587] of rational points pair to 0), K3 (the same value on the other level-4 twists tried: at least one), K5 (other k_1, k_3) agree
+control (-26,-9): E: y^2 = x(x^2 + a x + b), a = 35, b = 234;  E': a' = -70, b' = 289
+  (1) first descent, bad primes [2, 3, 13, 17], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 2, -2, 13, -13, 26, -26];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 17]
+      2-isogeny descent bound: 3 + 1 - 2 = 2
+  (2) level 2, class 17 of S_1: 8 lifts D_lam survive the local tests
+  choice (lift 0, seed 1) refused by an exact check (a real zero of a tangent line)
+control (-26,-9): E: y^2 = x(x^2 + a x + b), a = 35, b = 234;  E': a' = -70, b' = 289
+  (1) first descent, bad primes [2, 3, 13, 17], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 2, -2, 13, -13, 26, -26];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 17]
+      2-isogeny descent bound: 3 + 1 - 2 = 2
+  (2) level 2, class 17 of S_1: 8 lifts D_lam survive the local tests
+  choice (lift 1, seed 1) refused by an exact check (a real zero of a tangent line)
+control (-26,-9): E: y^2 = x(x^2 + a x + b), a = 35, b = 234;  E': a' = -70, b' = 289
+  (1) first descent, bad primes [2, 3, 13, 17], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 2, -2, 13, -13, 26, -26];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 17]
+      2-isogeny descent bound: 3 + 1 - 2 = 2
+  (2) level 2, class 17 of S_1: 8 lifts D_lam survive the local tests
+  choice (lift 2, seed 1) refused by an exact check (a real zero of a tangent line)
+control (-26,-9): E: y^2 = x(x^2 + a x + b), a = 35, b = 234;  E': a' = -70, b' = 289
+  (1) first descent, bad primes [2, 3, 13, 17], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 2, -2, 13, -13, 26, -26];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 17]
+      2-isogeny descent bound: 3 + 1 - 2 = 2
+  (2) level 2, class 17 of S_1: 8 lifts D_lam survive the local tests
+  choice (lift 3, seed 1) refused by an exact check (a real zero of a tangent line)
+control (-26,-9): E: y^2 = x(x^2 + a x + b), a = 35, b = 234;  E': a' = -70, b' = 289
+  (1) first descent, bad primes [2, 3, 13, 17], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 2, -2, 13, -13, 26, -26];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 17]
+      2-isogeny descent bound: 3 + 1 - 2 = 2
+  (2) level 2, class 17 of S_1: 8 lifts D_lam survive the local tests
+  choice (lift 0, seed 5) refused by an exact check (a real zero of a tangent line)
+control (-26,-9): E: y^2 = x(x^2 + a x + b), a = 35, b = 234;  E': a' = -70, b' = 289
+  (1) first descent, bad primes [2, 3, 13, 17], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 2, -2, 13, -13, 26, -26];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 17]
+      2-isogeny descent bound: 3 + 1 - 2 = 2
+  (2) level 2, class 17 of S_1: 8 lifts D_lam survive the local tests
+  choice (lift 1, seed 5) refused by an exact check (a real zero of a tangent line)
+control (-26,-9): E: y^2 = x(x^2 + a x + b), a = 35, b = 234;  E': a' = -70, b' = 289
+  (1) first descent, bad primes [2, 3, 13, 17], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 2, -2, 13, -13, 26, -26];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 17]
+      2-isogeny descent bound: 3 + 1 - 2 = 2
+  (2) level 2, class 17 of S_1: 8 lifts D_lam survive the local tests
+  choice (lift 2, seed 5) refused by an exact check (a real zero of a tangent line)
+control (-26,-9): E: y^2 = x(x^2 + a x + b), a = 35, b = 234;  E': a' = -70, b' = 289
+  (1) first descent, bad primes [2, 3, 13, 17], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 2, -2, 13, -13, 26, -26];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 17]
+      2-isogeny descent bound: 3 + 1 - 2 = 2
+  (2) level 2, class 17 of S_1: 8 lifts D_lam survive the local tests
+  choice (lift 3, seed 5) refused by an exact check (a real zero of a tangent line)
+  control (-26,-9): not computed (every choice tried was refused)
+control (29,8): E: y^2 = x(x^2 + a x + b), a = -37, b = 232;  E': a' = 74, b' = 441
+  (1) first descent, bad primes [2, 3, 7, 29], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, 2, 29, 58];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, -1, 7, -7]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class -1 of S_1: 4 lifts D_lam survive the local tests
+  choice (lift 0, seed 1) refused by an exact check (a real zero of a tangent line)
+control (29,8): E: y^2 = x(x^2 + a x + b), a = -37, b = 232;  E': a' = 74, b' = 441
+  (1) first descent, bad primes [2, 3, 7, 29], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, 2, 29, 58];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, -1, 7, -7]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class -1 of S_1: 4 lifts D_lam survive the local tests
+  choice (lift 1, seed 1) refused by an exact check (a real zero of a tangent line)
+control (29,8): E: y^2 = x(x^2 + a x + b), a = -37, b = 232;  E': a' = 74, b' = 441
+  (1) first descent, bad primes [2, 3, 7, 29], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, 2, 29, 58];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, -1, 7, -7]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class -1 of S_1: 4 lifts D_lam survive the local tests
+  choice (lift 2, seed 1) refused by an exact check (a real zero of a tangent line)
+control (29,8): E: y^2 = x(x^2 + a x + b), a = -37, b = 232;  E': a' = 74, b' = 441
+  (1) first descent, bad primes [2, 3, 7, 29], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, 2, 29, 58];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, -1, 7, -7]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class -1 of S_1: 4 lifts D_lam survive the local tests
+  choice (lift 3, seed 1) refused by an exact check (a real zero of a tangent line)
+control (29,8): E: y^2 = x(x^2 + a x + b), a = -37, b = 232;  E': a' = 74, b' = 441
+  (1) first descent, bad primes [2, 3, 7, 29], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, 2, 29, 58];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, -1, 7, -7]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class -1 of S_1: 4 lifts D_lam survive the local tests
+  choice (lift 0, seed 5) refused by an exact check (a real zero of a tangent line)
+control (29,8): E: y^2 = x(x^2 + a x + b), a = -37, b = 232;  E': a' = 74, b' = 441
+  (1) first descent, bad primes [2, 3, 7, 29], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, 2, 29, 58];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, -1, 7, -7]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class -1 of S_1: 4 lifts D_lam survive the local tests
+  choice (lift 1, seed 5) refused by an exact check (a real zero of a tangent line)
+control (29,8): E: y^2 = x(x^2 + a x + b), a = -37, b = 232;  E': a' = 74, b' = 441
+  (1) first descent, bad primes [2, 3, 7, 29], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, 2, 29, 58];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, -1, 7, -7]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class -1 of S_1: 4 lifts D_lam survive the local tests
+  choice (lift 2, seed 5) refused by an exact check (a real zero of a tangent line)
+control (29,8): E: y^2 = x(x^2 + a x + b), a = -37, b = 232;  E': a' = 74, b' = 441
+  (1) first descent, bad primes [2, 3, 7, 29], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, 2, 29, 58];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, -1, 7, -7]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class -1 of S_1: 4 lifts D_lam survive the local tests
+  choice (lift 3, seed 5) refused by an exact check (a real zero of a tangent line)
+  control (29,8): not computed (every choice tried was refused)
+control (-9,193): E: y^2 = x(x^2 + a x + b), a = -184, b = -1737;  E': a' = 368, b' = 40804
+  (1) first descent, bad primes [2, 3, 101, 193], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 193, -193];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 2, 101, 202]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class 2 of S_1: 4 lifts D_lam survive the local tests
+      on each of them Theta_2(2, z) = +1 for every z in S'_1 (local points at every bad place of D_lam and at R), and the level-3 Selmer set is non-empty with a C3 checked locally soluble: True
+  (3) cone fields of C3': Q(sqrt 2) for the U-pair, Q(sqrt 2) for the V-pair; the same field: True
+  choice (lift 0, seed 1) refused by an exact check (no level-4 twist found)
+control (-9,193): E: y^2 = x(x^2 + a x + b), a = -184, b = -1737;  E': a' = 368, b' = 40804
+  (1) first descent, bad primes [2, 3, 101, 193], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 193, -193];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 2, 101, 202]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class 2 of S_1: 4 lifts D_lam survive the local tests
+      on each of them Theta_2(2, z) = +1 for every z in S'_1 (local points at every bad place of D_lam and at R), and the level-3 Selmer set is non-empty with a C3 checked locally soluble: True
+  (3) cone fields of C3': Q(sqrt 2) for the U-pair, Q(sqrt 2) for the V-pair; the same field: True
+  choice (lift 1, seed 1) refused by an exact check (no level-4 twist found)
+control (-9,193): E: y^2 = x(x^2 + a x + b), a = -184, b = -1737;  E': a' = 368, b' = 40804
+  (1) first descent, bad primes [2, 3, 101, 193], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 193, -193];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 2, 101, 202]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class 2 of S_1: 4 lifts D_lam survive the local tests
+      on each of them Theta_2(2, z) = +1 for every z in S'_1 (local points at every bad place of D_lam and at R), and the level-3 Selmer set is non-empty with a C3 checked locally soluble: True
+  (3) cone fields of C3': Q(sqrt 2) for the U-pair, Q(sqrt 2) for the V-pair; the same field: True
+  choice (lift 2, seed 1) refused by an exact check (no level-4 twist found)
+control (-9,193): E: y^2 = x(x^2 + a x + b), a = -184, b = -1737;  E': a' = 368, b' = 40804
+  (1) first descent, bad primes [2, 3, 101, 193], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 193, -193];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 2, 101, 202]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class 2 of S_1: 4 lifts D_lam survive the local tests
+      on each of them Theta_2(2, z) = +1 for every z in S'_1 (local points at every bad place of D_lam and at R), and the level-3 Selmer set is non-empty with a C3 checked locally soluble: True
+  (3) cone fields of C3': Q(sqrt 2) for the U-pair, Q(sqrt 2) for the V-pair; the same field: True
+  choice (lift 3, seed 1) refused by an exact check (no level-4 twist found)
+control (-9,193): E: y^2 = x(x^2 + a x + b), a = -184, b = -1737;  E': a' = 368, b' = 40804
+  (1) first descent, bad primes [2, 3, 101, 193], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 193, -193];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 2, 101, 202]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class 2 of S_1: 4 lifts D_lam survive the local tests
+      on each of them Theta_2(2, z) = +1 for every z in S'_1 (local points at every bad place of D_lam and at R), and the level-3 Selmer set is non-empty with a C3 checked locally soluble: True
+  (3) cone fields of C3': Q(sqrt 2) for the U-pair, Q(sqrt 2) for the V-pair; the same field: True
+  choice (lift 0, seed 5) refused by an exact check (no level-4 twist found)
+control (-9,193): E: y^2 = x(x^2 + a x + b), a = -184, b = -1737;  E': a' = 368, b' = 40804
+  (1) first descent, bad primes [2, 3, 101, 193], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 193, -193];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 2, 101, 202]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class 2 of S_1: 4 lifts D_lam survive the local tests
+      on each of them Theta_2(2, z) = +1 for every z in S'_1 (local points at every bad place of D_lam and at R), and the level-3 Selmer set is non-empty with a C3 checked locally soluble: True
+  (3) cone fields of C3': Q(sqrt 2) for the U-pair, Q(sqrt 2) for the V-pair; the same field: True
+  choice (lift 1, seed 5) refused by an exact check (no level-4 twist found)
+control (-9,193): E: y^2 = x(x^2 + a x + b), a = -184, b = -1737;  E': a' = 368, b' = 40804
+  (1) first descent, bad primes [2, 3, 101, 193], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 193, -193];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 2, 101, 202]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class 2 of S_1: 4 lifts D_lam survive the local tests
+      on each of them Theta_2(2, z) = +1 for every z in S'_1 (local points at every bad place of D_lam and at R), and the level-3 Selmer set is non-empty with a C3 checked locally soluble: True
+  (3) cone fields of C3': Q(sqrt 2) for the U-pair, Q(sqrt 2) for the V-pair; the same field: True
+  choice (lift 2, seed 5) refused by an exact check (no level-4 twist found)
+control (-9,193): E: y^2 = x(x^2 + a x + b), a = -184, b = -1737;  E': a' = 368, b' = 40804
+  (1) first descent, bad primes [2, 3, 101, 193], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 193, -193];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 2, 101, 202]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class 2 of S_1: 4 lifts D_lam survive the local tests
+      on each of them Theta_2(2, z) = +1 for every z in S'_1 (local points at every bad place of D_lam and at R), and the level-3 Selmer set is non-empty with a C3 checked locally soluble: True
+  (3) cone fields of C3': Q(sqrt 2) for the U-pair, Q(sqrt 2) for the V-pair; the same field: True
+  choice (lift 3, seed 5) refused by an exact check (no level-4 twist found)
+  control (-9,193): not computed (every choice tried was refused)
+controls: 5 curves-with-isogeny as expected ['72,65 E+', '(-17,9)', '(17,26)', '(202,9)', '(-13,199)'], 0 not as expected, 3 not computed ['(-26,-9)', '(29,8)', '(-9,193)']
+# matches

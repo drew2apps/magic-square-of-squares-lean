@@ -1,0 +1,112 @@
+## 1. Base curves on which two of the nine cells coincide
+   bidegree (0, 1)  tt                                  cells: (mu+nv)^2=(mu-nv)^2; (mu+nv)^2=F8; (mu-nv)^2=F8; (nu+mv)^2=(nu-mv)^2; (nu+mv)^2=F0; (nu-mv)^2=F0; F4=L; F4=U; L=U
+   bidegree (0, 1)  tt + 1                              cells: (mu+nv)^2=(nu+mv)^2; (mu+nv)^2=U; (mu-nv)^2=(nu-mv)^2; (mu-nv)^2=L; (nu+mv)^2=U; (nu-mv)^2=L; F0=F8; F0=F4; F8=F4
+   bidegree (0, 1)  tt - 1                              cells: (mu+nv)^2=(nu+mv)^2; (mu+nv)^2=U; (mu-nv)^2=(nu-mv)^2; (mu-nv)^2=L; (nu+mv)^2=U; (nu-mv)^2=L; F0=F8; F0=F4; F8=F4
+   bidegree (1, 0)  x                                   cells: (mu+nv)^2=(mu-nv)^2; (mu+nv)^2=F8; (mu-nv)^2=F8; (nu+mv)^2=(nu-mv)^2; (nu+mv)^2=F0; (nu-mv)^2=F0; F4=L; F4=U; L=U
+   bidegree (1, 0)  x + 1                               cells: (mu+nv)^2=(nu+mv)^2; (mu+nv)^2=U; (mu-nv)^2=(nu-mv)^2; (mu-nv)^2=L; (nu+mv)^2=U; (nu-mv)^2=L; F0=F8; F0=F4; F8=F4
+   bidegree (1, 0)  x - 1                               cells: (mu+nv)^2=(nu+mv)^2; (mu+nv)^2=U; (mu-nv)^2=(nu-mv)^2; (mu-nv)^2=L; (nu+mv)^2=U; (nu-mv)^2=L; F0=F8; F0=F4; F8=F4
+   bidegree (1, 1)  (tt + 1)*x + (-tt + 1)              cells: (mu+nv)^2=(nu-mv)^2; (mu+nv)^2=F4; (nu-mv)^2=F4; F0=U; F8=L
+   bidegree (1, 1)  (tt + 1)*x + (tt - 1)               cells: (mu-nv)^2=(nu+mv)^2; (mu-nv)^2=F4; (nu+mv)^2=F4; F0=L; F8=U
+   bidegree (1, 1)  (tt - 1)*x + (-tt - 1)              cells: (mu-nv)^2=(nu+mv)^2; (mu-nv)^2=F4; (nu+mv)^2=F4; F0=L; F8=U
+   bidegree (1, 1)  (tt - 1)*x + (tt + 1)               cells: (mu+nv)^2=(nu-mv)^2; (mu+nv)^2=F4; (nu-mv)^2=F4; F0=U; F8=L
+   bidegree (2, 2)  (tt^2 - 1)*x^2 + 2*tt*x + (-tt^2 + 1)  cells: (mu+nv)^2=F0; (nu-mv)^2=F8
+   bidegree (2, 2)  (tt^2 - 1)*x^2 + 8*tt*x + (-tt^2 + 1)  cells: (mu+nv)^2=L; (nu-mv)^2=U
+   bidegree (2, 2)  (tt^2 - 1)*x^2 - 2*tt*x + (-tt^2 + 1)  cells: (mu-nv)^2=F0; (nu+mv)^2=F8
+   bidegree (2, 2)  (tt^2 - 1)*x^2 - 8*tt*x + (-tt^2 + 1)  cells: (mu-nv)^2=U; (nu+mv)^2=L
+   number of distinct factors by bidegree: {(0, 1): 3, (1, 0): 3, (1, 1): 4, (2, 2): 4}
+ok   degenerate base locus: fibres x = 0, 1, -1 and (at infinity) x = oo; t = 0, 1, -1, oo; four graphs t = +-c(x), +-c^-1(x), c(x) = (x-1)/(x+1); four irreducible (2,2)-curves
+
+## 2. Fibres x = c
+   x = 0                  X5: b=2 r=1 genus 0 x 16 comp.;  X_exc: b=2 r=1 genus 0 x 32 comp.; pairs of equal cells: 9
+   x = oo                 X5: b=2 r=1 genus 0 x 16 comp.;  X_exc: b=2 r=1 genus 0 x 32 comp.; pairs of equal cells: 9
+   x = 1                  X5: b=2 r=1 genus 0 x 16 comp.;  X_exc: b=2 r=1 genus 0 x 32 comp.; pairs of equal cells: 9
+   x = -1                 X5: b=2 r=1 genus 0 x 16 comp.;  X_exc: b=2 r=1 genus 0 x 32 comp.; pairs of equal cells: 9
+   x = i                  X5: b=4 r=2 genus 1 x 4 comp.;  X_exc: b=6 r=3 genus 5 x 4 comp.  [vanishing: Sx]; pairs of equal cells: 0
+   x = -i                 X5: b=4 r=2 genus 1 x 4 comp.;  X_exc: b=6 r=3 genus 5 x 4 comp.  [vanishing: Sx]; pairs of equal cells: 0
+   x = zeta8^1            X5: b=10 r=5 genus 49 x 1 comp.;  X_exc: b=10 r=5 genus 49 x 2 comp.; pairs of equal cells: 0
+   x = zeta8^3            X5: b=10 r=5 genus 49 x 1 comp.;  X_exc: b=10 r=5 genus 49 x 2 comp.; pairs of equal cells: 0
+   x = zeta8^5            X5: b=10 r=5 genus 49 x 1 comp.;  X_exc: b=10 r=5 genus 49 x 2 comp.; pairs of equal cells: 0
+   x = zeta8^7            X5: b=10 r=5 genus 49 x 1 comp.;  X_exc: b=10 r=5 genus 49 x 2 comp.; pairs of equal cells: 0
+   x = 1+1*sqrt2          X5: b=10 r=5 genus 49 x 1 comp.;  X_exc: b=10 r=5 genus 49 x 2 comp.; pairs of equal cells: 0
+   x = i*(1+1*sqrt2)      X5: b=10 r=5 genus 49 x 1 comp.;  X_exc: b=10 r=5 genus 49 x 2 comp.; pairs of equal cells: 0
+   x = 1-1*sqrt2          X5: b=10 r=5 genus 49 x 1 comp.;  X_exc: b=10 r=5 genus 49 x 2 comp.; pairs of equal cells: 0
+   x = i*(1-1*sqrt2)      X5: b=10 r=5 genus 49 x 1 comp.;  X_exc: b=10 r=5 genus 49 x 2 comp.; pairs of equal cells: 0
+   x = -1+1*sqrt2         X5: b=10 r=5 genus 49 x 1 comp.;  X_exc: b=10 r=5 genus 49 x 2 comp.; pairs of equal cells: 0
+   x = i*(-1+1*sqrt2)     X5: b=10 r=5 genus 49 x 1 comp.;  X_exc: b=10 r=5 genus 49 x 2 comp.; pairs of equal cells: 0
+   x = -1-1*sqrt2         X5: b=10 r=5 genus 49 x 1 comp.;  X_exc: b=10 r=5 genus 49 x 2 comp.; pairs of equal cells: 0
+   x = i*(-1-1*sqrt2)     X5: b=10 r=5 genus 49 x 1 comp.;  X_exc: b=10 r=5 genus 49 x 2 comp.; pairs of equal cells: 0
+   x = (1+1i)/(sqrt3+1)   X5: b=6 r=4 genus 9 x 2 comp.;  X_exc: b=6 r=4 genus 9 x 4 comp.; pairs of equal cells: 0
+   x = (1+1i)/(sqrt3-1)   X5: b=6 r=4 genus 9 x 2 comp.;  X_exc: b=6 r=4 genus 9 x 4 comp.; pairs of equal cells: 0
+   x = (1-1i)/(sqrt3+1)   X5: b=6 r=4 genus 9 x 2 comp.;  X_exc: b=6 r=4 genus 9 x 4 comp.; pairs of equal cells: 0
+   x = (1-1i)/(sqrt3-1)   X5: b=6 r=4 genus 9 x 2 comp.;  X_exc: b=6 r=4 genus 9 x 4 comp.; pairs of equal cells: 0
+   x = (-1+1i)/(sqrt3+1)  X5: b=6 r=4 genus 9 x 2 comp.;  X_exc: b=6 r=4 genus 9 x 4 comp.; pairs of equal cells: 0
+   x = (-1+1i)/(sqrt3-1)  X5: b=6 r=4 genus 9 x 2 comp.;  X_exc: b=6 r=4 genus 9 x 4 comp.; pairs of equal cells: 0
+   x = (-1-1i)/(sqrt3+1)  X5: b=6 r=4 genus 9 x 2 comp.;  X_exc: b=6 r=4 genus 9 x 4 comp.; pairs of equal cells: 0
+   x = (-1-1i)/(sqrt3-1)  X5: b=6 r=4 genus 9 x 2 comp.;  X_exc: b=6 r=4 genus 9 x 4 comp.; pairs of equal cells: 0
+ok   x = 0, oo, 1, -1: 16 conics on X5, 32 on X_exc each (cells repeated)
+ok   x = i, -i (centre F4 = 0): 4 curves of genus 1 on X5 each, with nine distinct cells; their preimages on X_exc are 4 curves of genus 5 each
+ok   the other 20 special fibres: genus 49 (edge points) or 9 (face points, 2 components on X5)
+   rational c = p/q, |p|, q <= 12, c not 0, 1, -1: (genus X5, comp., genus X_exc, comp.) -> count: {(49, 1, 49, 2): 180}
+ok   every other rational fibre of height <= 12 has genus 49
+
+## 3. Graphs of the octahedral group
+ok   the group generated by x -> i x and c has 24 elements
+   t = (0 x + 1)/(-1 x + 0)           X5: b=8 r=2 genus 5 x 8 comp.;  X_exc: b=10 r=3 genus 13 x 8 comp.; equal cells: 0
+   t = (0 x + 1)/(-i x + 0)           X5: b=12 r=3 genus 17 x 2 comp.;  X_exc: b=12 r=4 genus 33 x 2 comp.  [vanishing: F8]; equal cells: 0
+   t = (0 x + 1)/(1 x + 0)            X5: b=8 r=2 genus 5 x 8 comp.;  X_exc: b=10 r=3 genus 13 x 8 comp.; equal cells: 0
+   t = (0 x + 1)/(i x + 0)            X5: b=12 r=3 genus 17 x 2 comp.;  X_exc: b=12 r=4 genus 33 x 2 comp.  [vanishing: F8]; equal cells: 0
+   t = (1 x + -1)/(-1 x + -1)         X5: b=8 r=2 genus 5 x 8 comp.;  X_exc: b=10 r=3 genus 13 x 8 comp.; equal cells: 5
+   t = (1 x + -1)/(-i x + -i)         X5: b=12 r=5 genus 65 x 1 comp.;  X_exc: b=12 r=6 genus 129 x 1 comp.; equal cells: 0
+   t = (1 x + -1)/(1 x + 1)           X5: b=8 r=2 genus 5 x 8 comp.;  X_exc: b=10 r=3 genus 13 x 8 comp.; equal cells: 5
+   t = (1 x + -1)/(i x + i)           X5: b=12 r=5 genus 65 x 1 comp.;  X_exc: b=12 r=6 genus 129 x 1 comp.; equal cells: 0
+   t = (1 x + -i)/(-1 x + -i)         X5: b=12 r=5 genus 65 x 1 comp.;  X_exc: b=12 r=6 genus 129 x 1 comp.; equal cells: 0
+   t = (1 x + -i)/(-i x + 1)          X5: b=12 r=3 genus 17 x 2 comp.;  X_exc: b=12 r=4 genus 33 x 2 comp.  [vanishing: L]; equal cells: 0
+   t = (1 x + -i)/(1 x + i)           X5: b=12 r=5 genus 65 x 1 comp.;  X_exc: b=12 r=6 genus 129 x 1 comp.; equal cells: 0
+   t = (1 x + -i)/(i x + -1)          X5: b=12 r=3 genus 17 x 2 comp.;  X_exc: b=12 r=4 genus 33 x 2 comp.  [vanishing: U]; equal cells: 0
+   t = (1 x + 0)/(0 x + -1)           X5: b=8 r=2 genus 5 x 8 comp.;  X_exc: b=10 r=3 genus 13 x 8 comp.; equal cells: 0
+   t = (1 x + 0)/(0 x + -i)           X5: b=12 r=3 genus 17 x 2 comp.;  X_exc: b=12 r=4 genus 33 x 2 comp.  [vanishing: F0]; equal cells: 0
+   t = (1 x + 0)/(0 x + 1)            X5: b=8 r=2 genus 5 x 8 comp.;  X_exc: b=10 r=3 genus 13 x 8 comp.; equal cells: 0
+   t = (1 x + 0)/(0 x + i)            X5: b=12 r=3 genus 17 x 2 comp.;  X_exc: b=12 r=4 genus 33 x 2 comp.  [vanishing: F0]; equal cells: 0
+   t = (1 x + 1)/(-1 x + 1)           X5: b=8 r=2 genus 5 x 8 comp.;  X_exc: b=10 r=3 genus 13 x 8 comp.; equal cells: 5
+   t = (1 x + 1)/(-i x + i)           X5: b=12 r=5 genus 65 x 1 comp.;  X_exc: b=12 r=6 genus 129 x 1 comp.; equal cells: 0
+   t = (1 x + 1)/(1 x + -1)           X5: b=8 r=2 genus 5 x 8 comp.;  X_exc: b=10 r=3 genus 13 x 8 comp.; equal cells: 5
+   t = (1 x + 1)/(i x + -i)           X5: b=12 r=5 genus 65 x 1 comp.;  X_exc: b=12 r=6 genus 129 x 1 comp.; equal cells: 0
+   t = (1 x + i)/(-1 x + i)           X5: b=12 r=5 genus 65 x 1 comp.;  X_exc: b=12 r=6 genus 129 x 1 comp.; equal cells: 0
+   t = (1 x + i)/(-i x + -1)          X5: b=12 r=3 genus 17 x 2 comp.;  X_exc: b=12 r=4 genus 33 x 2 comp.  [vanishing: U]; equal cells: 0
+   t = (1 x + i)/(1 x + -i)           X5: b=12 r=5 genus 65 x 1 comp.;  X_exc: b=12 r=6 genus 129 x 1 comp.; equal cells: 0
+   t = (1 x + i)/(i x + 1)            X5: b=12 r=3 genus 17 x 2 comp.;  X_exc: b=12 r=4 genus 33 x 2 comp.  [vanishing: L]; equal cells: 0
+   (branch curve, genus X5, comp., genus X_exc, comp., cells repeated) -> count: {(False, 5, 8, 13, 8, False): 4, (True, 17, 2, 33, 2, False): 8, (False, 5, 8, 13, 8, True): 4, (False, 65, 1, 129, 1, False): 8}
+ok   eight branch graphs; no octahedral graph has a component of genus <= 1
+
+## 4. Numerical screen of graphs of Moebius maps
+   (a) Gaussian integer matrices, entries in the box [-3,3]^2, up to units: 1432544 graphs (branch graphs excluded)
+      b on X5  -> count: {8: 96, 12: 832, 13: 128, 14: 1504, 15: 384, 16: 69088, 17: 3200, 18: 387936, 20: 969376}
+      b on X_exc -> count: {10: 96, 12: 832, 14: 736, 15: 1280, 16: 56256, 17: 14976, 18: 355488, 19: 33504, 20: 969376}
+ok   (a): the 96 graphs with b <= 8 recomputed exactly over Q(zeta_24): same b
+ok   (a): minimum b is 8 on X5 (genus >= 5) and 10 on X_exc; none has b <= 4
+   (b) integer matrices, entries in [-12,12], primitive, up to sign: 175728 graphs (branch graphs excluded)
+      b on X5  -> count: {8: 8, 16: 3320, 18: 33536, 20: 138864}
+      b on X_exc -> count: {10: 8, 16: 2960, 18: 33896, 20: 138864}
+ok   (b): the 8 graphs with b <= 8 recomputed exactly: same b
+ok   (b): minimum b is 8 on X5 and 10 on X_exc; none has b <= 4
+ok   the branch curves cross at 60 points (found numerically: 60)
+   (c) irreducible (1,1)-curves through three of the 60 crossing points (with repetitions): 20528 graphs (branch graphs excluded)
+      b on X5  -> count: {8: 560, 12: 2102, 13: 104, 14: 7754, 15: 3685, 16: 5933, 17: 390}
+      b on X_exc -> count: {10: 560, 12: 1942, 13: 38, 14: 6264, 15: 4079, 16: 6359, 17: 1286}
+ok   (c): minimum b is 8 on X5 and 10 on X_exc; none has b <= 4
+      distinct graphs with b = 8 on X5 in (c): 8
+      of which graphs of the dihedral group <c, x -> -x> (t = +-x^+-1, +-c(x), +-c^-1(x)): 8
+ok   all eight dihedral graphs occur in (c) with b = 8
+
+## 5. Graphs t = N(x)/D(x) of degree 2 over Q, coefficients in [-2, 2] (exact)
+   6464 graphs of degree exactly 2
+      b on X5  -> count: {18: 8, 20: 16, 22: 296, 24: 648, 26: 1288, 28: 2352, 30: 1856}
+      b on X_exc -> count: {18: 8, 20: 16, 22: 216, 24: 600, 26: 1400, 28: 2368, 30: 1856}
+ok   no graph of degree 2 in this box has b <= 4 (minimum on X5: 18, on X_exc: 18)
+
+## 6. Summary
+   curves of the base examined: 26 special and 180 rational fibres; 24 octahedral graphs; 1432544 + 175728 + 20528 graphs of
+   Moebius maps (numerical screen; (c) counts triples, not distinct curves); 6464 graphs of degree 2.
+   components of genus <= 1 found: over x = 0, oo, 1, -1 (and t = 0, oo, 1, -1 by the exchange): conics;
+   over x = i, -i (and t = i, -i): 4 curves of genus 1 each on X5, none on X_exc.  Nothing else.
+# matches

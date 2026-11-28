@@ -1,0 +1,18 @@
+L2 runs (exc_search.c sha256 a336bc6b93877e9447bc952b81af5d27b7268f29ac0b19bdba32e6b246cdf712, gcc -O2 -Wall -o exc_search exc_search.c -lm, gcc 13.3.0).
+Written by an AI model; not read by a person. Experiment, not counted.
+
+box X = Y = 10^6, full counts, 4 parts (129 s wall, 2 at a time):
+  ratios 178,601, t 126,288, pairs 22,555,163,088 (with the trivial ones)
+  hits 304,888, all degenerate; nondegenerate 0
+  nondegenerate pairs with exactly one square: 5,665 (F0 1,913, F8 944, L 1,881, U 927); with 2, 3 or 4 squares: 0
+box X = Y = 2*10^5, full counts, 1 part (15 s, rerun by review z31 in run 14):
+  pairs 902,480,608, hits 60,985, all degenerate; nondegenerate pairs with exactly one square 2,375 (F0 797, F8 408,
+  L 790, U 380); with two or more 0.
+box X = Y = 10^7, --min2, 16 parts (1,427 to 2,269 s each, 4 at a time, about 2 h wall):
+  ratios 1,786,012, t 1,262,893, pairs 2,255,542,052,716
+  hits 3,048,904 = ratios + t - 1, all degenerate; nondegenerate 0
+  nondegenerate pairs with 2, 3 or 4 squares: 0 (no near miss of 3 of 4, no pair of 2 of 4)
+  (--min2 does not count the pairs with exactly one square; the "1:" count it prints, 20 in all, is the few pairs
+   that passed the filter with two candidate forms and had one exact square)
+coverage (exc_coverage.py 10000000 10000000, 14 s): every nontrivial pair of the family with centre root e <= 35,357,344
+  is in the box; 99.99% of its pairs have e > 10^9 and 3,722,786,035 (0.165%) have e > 10^14; largest e 141,322,156,002,637.

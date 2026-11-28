@@ -1,0 +1,17 @@
+Written by an AI model (z18), not read by a person.  ctrl_B_orient.py, T = (0, 0)
+E_T: y^2 = x(x^2 + 422 x + 37249) (b a square: True); E' side = E: a' = -844, b' = 29088
+  first descent: E side (d | b) [1, -1, 193, -193]; E' side (d' | b') [1, 2, 101, 202]
+  classes of rational points of E (X-classes on the E' side): [1, 202]
+  lift 2: C3 lam = 1, xi = -1; cone fields Q(sqrt 101), Q(sqrt 2)
+    level-4 twists: [1, 193]
+    Xi = 1: Theta_4(2, z) for z = [-1, 193, -193]: -1 -1 +1  (K5 agrees; |S| = 17)
+    Xi = 193: Theta_4(2, z) for z = [-1, 193, -193]: -1 -1 +1  (K5 agrees; |S| = 17)
+  lift 101: C3 lam = 1, xi = 21; cone fields Q(sqrt 2), Q(sqrt 101)
+    level-4 twists: [-2, 2, -386, 386]
+    Xi = -2: Theta_4(101, z) for z = [-1, 193, -193]: -1 -1 +1  (K5 agrees; |S| = 16)
+    Xi = 2: Theta_4(101, z) for z = [-1, 193, -193]: -1 -1 +1  (K5 agrees; |S| = 16)
+    Xi = -386: Theta_4(101, z) for z = [-1, 193, -193]: -1 -1 +1  (K5 agrees; |S| = 16)
+    Xi = 386: Theta_4(101, z) for z = [-1, 193, -193]: -1 -1 +1  (K5 agrees; |S| = 16)
+  lift 202: rank_fisher5 refuses C3 ( at rank_fisher5.py:88)
+SUMMARY: 6 level-4 computations, 6 with a non-zero value (expected: non-zero against the non-torsion class (BSD prediction)); 21 s
+# matches

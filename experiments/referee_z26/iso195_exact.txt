@@ -1,0 +1,13 @@
+torsion E[2] exactly (159 primes)
+F: Y^2 = X (X - -11562287752)(X - -444176846280832), 2-isogenous to E_a by Velu (kernel (e2, 0)); phi(kG) on F for k <= 30
+seed 1: F bad primes [2, 3, 5, 7, 13, 167, 197, 223], dim Sel^2 = 5, pairing rank 2 => rank F <= 1; images of phi(G), F[2] span 3 => rank >= 1
+seed 2: F bad primes [2, 3, 5, 7, 13, 167, 197, 223], dim Sel^2 = 5, pairing rank 2 => rank F <= 1; images of phi(G), F[2] span 3 => rank >= 1
+rank E_a(Q) = rank F(Q) = 1 (isogeny invariance, quoted)
+5.495184 <= hhat(G) <= 5.503775; B <= 72.919, U <= 67.834
+minimal model (-1, -2730008080301772481, 1733737779992217570725273281), m = 12, search to 424: index <= 100
+saturated at every odd prime <= 97 (aux primes up to 2069), at 2 by Kummer
+  (7) |(a^2 - a'^2) hhat(G)| <= B + U + 2 log c <= 197.693; |a| != |a'| => max(|a|, |a'|) <= 18; 75 candidate X (listing and |a| = |a'| roots)
+      t with X/c a square: 3; points of C among them: t=-1 (a=1 and |a|=|a'|), t=1 (a=1 and |a|=|a'|); non-degenerate points of C: none
+      five forms square at: t=-1 degenerate, t=1 degenerate; SOLUTION: none
+  => every t with F0, F8, F4, L, U square at (195,28) is degenerate (t in {0, +-1, infinity}); so also at the partner (223, 167) for t != 1 (G1.partner_forms / partner_forms_half in Lean assume t - 1 != 0), and t = 1 is degenerate
+status: closed

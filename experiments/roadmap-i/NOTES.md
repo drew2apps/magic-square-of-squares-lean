@@ -56,3 +56,34 @@ Each script prints `# matches` or `# DIFFERS` and exits 0 either way, so CI runs
 `--compare50`, and z17's `z17_i8count.py`, `z17_i8compare.py`, `z17_i2check.py`, `z17_neither.py a b c e`. Longer, not
 in CI: `i5_rank.py` (3–8 minutes), `i3_scan.py 13` (1.5–5 minutes), `z17_neither.py d` (2–4 minutes).
 `i8_checkpoint.py 360 3` needs the session's worker files and does not run from the bundle.
+
+## Round 12, checkpoints 1 and 2 (run 13, 28 November 2026, UTC)
+
+Written by an AI model (the conductor's integrator, I13); not read by a person. The session's notes
+`NOTE_FOR_CONDUCTOR_R12_CP1.md` and `_CP2.md` are committed unchanged apart from a banner line; in checkpoint 2, `i8/`
+and `i4/` were at the top level and sit here. Its other round-12 work is in `../r12a/`, `../r12c/`, `../r12e/`, each
+with its own `NOTES.md`. Reviewed by separate hostile AI agents: z21 (`reviews/review_z21.md`, items 3–4; its checks
+in `../referee_z21/`) and z18 (r12e). **Experiment, not counted; tier D.** Nothing here changes the census.
+
+- **`i1/i1_negative.py`** (checkpoint 1): the only change is `sys.path.insert(0, HERE)`, so that it runs under
+  `python3 -I`; it prints `# matches` (5 s; z21: holds). CI now runs it with `-I`.
+- **I8, the tier-A order and merge** (`i8/i8_tierA.py`, `i8_tierA.txt`, `i8_order_r12.txt`, `i8_tierA_merge.py`,
+  `i8_tierA_done.jsonl`, `i8_tierA_summary.txt`): of I8's 3,876 lines, 387 pass tier A (the 484 residue classes and
+  the test for a prime `≡ 5 (mod 8)` to an odd power in `m² + n²`, for the ratio and its partner). **z21: holds with
+  gaps.** The 387 and every number of the summary and of the CP2 note's section B were recomputed (`i8_tierA.py` 2 s,
+  `# matches`; the merge from `i8_tierA_done.jsonl`: 4,284 tuples, 4,282 killed by the pairing, 2 "neither", the tuple
+  sets equal I2's at all 387 ratios). Per distinct case: the 387 ratios are **294 problems up to the partner map**,
+  and the two ratios that a pair curve of rank 0 excludes on its own, (16569,367) by `E_08` and (8468,8101) by `E_LU`,
+  are partners of each other. The summary's line 3 ("ratio excluded by a rank-0 pair curve 0") counts tuple verdicts,
+  its line 9 ratios. The column "passes itself but its partner does not" is 0 by construction. `i8_tierA_merge.py`
+  needs the session's worker files and does not run from the bundle.
+- **The one "neither" ratio that passes tier A, (58391,4960)** (two tuples that the pairing leaves: `08` to `8U`
+  kernel, `LU` image): **the four-class local test removes both at the good prime 37** (I2's residual set; review
+  z21's own implementation agrees), so the ratio is excluded by the descent itself; the pairing does not account for
+  that removal. The CP2 note's "closed (conditional, rank 1) by E and Sig−" is a second route, conditional on rank 1
+  by PARI's `ellrank`, PARI's saturation at primes `≤ 1000` and floating-point heights: Demjanenko–Manin on `E` and
+  `Sig−` of (58391,4960) and on `D1` and `Sig+` of its partner (63351,53431). The session committed no record for it;
+  z21 reran `../census2000/dm_pari.py` (36 s): `../referee_z21/dm58391/out.jsonl`. It is the only tier-A line of the
+  six in `i8/neither/neither_log.txt` (the other five lie in the 484 classes).
+- **`i4/resume_18000.sh`**: a script to resume I4's chunk 18000–19000 on one core (it appends to `sd_18000_*.jsonl`);
+  not run here and not reviewed; I4 stays interim.

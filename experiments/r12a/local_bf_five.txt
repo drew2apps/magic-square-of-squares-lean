@@ -1,0 +1,38 @@
+local_bf.py five: the local step of the second descent by exhaustion of primitive pairs modulo p^N, primes up to 200 and the bad primes (of 2mn(m^2-n^2)(m^2+n^2)). Written by an AI model; not read by a person. Experiment, not counted; tier D.
+(195,28) five: |D_j| = [32, 32, 2, 8, 8], 131072 tuples; exponents 2^6 3^2 5^2 7^2 13^2 37^2 157^2 167^2 197^3 223^2
+  left after each prime where the count changed: 2:2048 3:512 5:16 7:8 17:4 37:2; last change at 37
+  survivors (2): (1, i, 1+i, -167+167i, 223+223i); (1, i, -1+i, 223+223i, -167+167i)
+  the degenerate tuples: (1, i, 1+i, -167+167i, 223+223i); (1, i, -1+i, 223+223i, -167+167i); survivors == degenerate tuples: True
+(223,167) five: |D_j| = [8, 8, 2, 32, 32], 131072 tuples; exponents 2^7 3^2 5^2 7^2 13^2 37^2 157^2 167^2 197^3 223^2
+  left after each prime where the count changed: 2:2048 3:512 5:16 7:8 17:4 37:2; last change at 37
+  survivors (2): (223, 167, i, 1+i, 1+i); (167i, 223i, 1, 1+i, 1+i)
+  the degenerate tuples: (223, 167, i, 1+i, 1+i); (167i, 223i, 1, 1+i, 1+i); survivors == degenerate tuples: True
+(440,279) five: |D_j| = [32, 32, 2, 16, 16], 524288 tuples; exponents 2^7 3^3 5^2 7^2 11^2 13^3 23^2 31^2 157^2 521^3 719^2
+  left after each prime where the count changed: 2:8192 3:2048 5:128 7:96 13:16 17:4 41:2; last change at 41
+  survivors (2): (i, 1, 1+i, -161+161i, 719+719i); (i, 1, -1+i, 719+719i, -161+161i)
+  the degenerate tuples: (i, 1, 1+i, -161+161i, 719+719i); (i, 1, -1+i, 719+719i, -161+161i); survivors == degenerate tuples: True
+(609,200) five: |D_j| = [32, 32, 2, 8, 8], 131072 tuples; exponents 2^7 3^2 5^3 7^2 13^2 29^2 409^2 641^3 809^2
+  left after each prime where the count changed: 2:2048 3:512 5:64 7:32 13:8 17:4 29:2; last change at 29
+  survivors (2): (1, i, 1+i, -409+409i, 809+809i); (1, i, -1+i, 809+809i, -409+409i)
+  the degenerate tuples: (1, i, 1+i, -409+409i, 809+809i); (1, i, -1+i, 809+809i, -409+409i); survivors == degenerate tuples: True
+(627,364) five: |D_j| = [64, 64, 2, 8, 8], 524288 tuples; exponents 2^6 3^2 5^5 7^2 11^2 13^2 19^2 29^3 37^2 181^2 263^2 991^2
+  left after each prime where the count changed: 2:8192 3:2048 5:256 7:192 11:48 13:8 17:4 37:2; last change at 37
+  survivors (2): (1, i, 1+i, -263+263i, 991+991i); (1, i, -1+i, 991+991i, -263+263i)
+  the degenerate tuples: (1, i, 1+i, -263+263i, 991+991i); (1, i, -1+i, 991+991i, -263+263i); survivors == degenerate tuples: True
+(719,161) five: |D_j| = [16, 16, 2, 32, 32], 524288 tuples; exponents 2^8 3^3 5^2 7^2 11^2 13^3 23^2 31^2 157^2 521^3 719^2
+  left after each prime where the count changed: 2:8192 3:2048 5:128 7:96 13:16 17:4 41:2; last change at 41
+  survivors (2): (719, 161, i, -1+i, -1+i); (161i, 719i, 1, -1+i, -1+i)
+  the degenerate tuples: (719, 161, i, -1+i, -1+i); (161i, 719i, 1, -1+i, -1+i); survivors == degenerate tuples: True
+(809,409) five: |D_j| = [8, 8, 2, 32, 32], 131072 tuples; exponents 2^8 3^2 5^3 7^2 13^2 29^2 409^2 641^3 809^2
+  left after each prime where the count changed: 2:2048 3:512 5:64 7:32 13:8 17:4 29:2; last change at 29
+  survivors (2): (809, 409, i, 1+i, 1+i); (409i, 809i, 1, 1+i, 1+i)
+  the degenerate tuples: (809, 409, i, 1+i, 1+i); (409i, 809i, 1, 1+i, 1+i); survivors == degenerate tuples: True
+(861,620) five: |D_j| = [64, 64, 2, 8, 8], 524288 tuples; exponents 2^6 3^2 5^2 7^2 13^2 31^2 37^2 41^2 61^2 193^2 241^2 1061^3 1481^2
+  left after each prime where the count changed: 2:8192 3:2048 5:1024 7:512 13:64 17:32 29:8 31:6 37:2; last change at 37
+  survivors (2): (1, i, 1+i, -241+241i, 1481+1481i); (1, i, -1+i, 1481+1481i, -241+241i)
+  the degenerate tuples: (1, i, 1+i, -241+241i, 1481+1481i); (1, i, -1+i, 1481+1481i, -241+241i); survivors == degenerate tuples: True
+(991,263) five: |D_j| = [8, 8, 2, 64, 64], 524288 tuples; exponents 2^7 3^2 5^5 7^2 11^2 13^2 19^2 29^3 37^2 181^2 263^2 991^2
+  left after each prime where the count changed: 2:8192 3:2048 5:256 7:192 11:48 13:8 17:4 37:2; last change at 37
+  survivors (2): (991, 263, i, 1+i, 1+i); (263i, 991i, 1, 1+i, 1+i)
+  the degenerate tuples: (991, 263, i, 1+i, 1+i); (263i, 991i, 1, 1+i, 1+i); survivors == degenerate tuples: True
+all ratios: exactly the two degenerate tuples survive: True

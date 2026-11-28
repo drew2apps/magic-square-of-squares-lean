@@ -1,0 +1,7 @@
+1. product formulas: 2000 random points, largest defect 1.3e-15
+2. rule Q: 441 cases (p, A, a) with a/gcd(A,a) odd, gcd = 1 in all: True; cases with a/gcd(A,a) even and gcd > 1: 147
+3. rule P: 21 primes, 1344 pairs (p, n, n') checked: True
+4. E   v^2 = 16c^4 - 23c^2 + 8            (k=3, c=(2,0), cos-sin type): conductor 34, torsion order 6, rank between 0 and 0; rational c = r/s with |r|, s <= 2000: [(-1, 1), (1, 1)]
+4. E21a v^2 = -16c^4 + 8c^3 + 16c^2 - 8c + 1 (e = p^2 q, sin-cos type): conductor 1132, torsion order 1, rank between 2 and 2; rational c = r/s with |r|, s <= 300: 22 points, first [(-77, 145), (-16, 173), (-3, 4), (-3, 10), (-2, 13), (-1, 1), (0, 1), (1, 1)]
+4. E21b v^2 = 16c^4 - 8c^3 - 16c^2 + 4c + 5  (e = p^2 q, cos-sin type): conductor 1832, torsion order 1, rank between 2 and 2; rational c = r/s with |r|, s <= 300: 16 points, first [(-31, 45), (-29, 64), (-19, 80), (-11, 15), (-1, 1), (-1, 2), (-1, 11), (1, 1)]
+# matches

@@ -1,0 +1,8 @@
+opposite 08 quotient formula holds: True | scale factors 4 4
+opposite LU quotient formula holds: True | scale factors 1 1
+both odd 08 quotient formula holds: True | scale factors 1 1
+both odd LU quotient formula holds: True | scale factors 1/4 1/4
+symbolic part ok: True
+Gamma_{A^h,B^h} (h=1,2,3) vs E_08, E_LU, E+, E-: separated by a good prime with a_p^2 different: {'separated': 600, 'not separated': 0} largest p needed 79
+square type: Gamma_{m,n}, Gamma_{m^3,n^3} vs ours: {'separated': 64, 'not separated': 0} | census curve a_p = E_08 a_p on 200 good primes at 8 of 8 square-type ratios
+# matches

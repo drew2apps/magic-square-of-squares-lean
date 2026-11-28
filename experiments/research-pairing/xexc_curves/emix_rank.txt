@@ -1,0 +1,114 @@
+## 1. Fibres and the bound rank <= 10 chi - rank(trivial lattice)
+   E_mix / x-line                           12 I_2                     e = 24, chi = 2, trivial rank 14, dim T = 8, rank <= 6
+   R / w-line                               6 I_2                      e = 12, chi = 1, trivial rank 8, dim T = 2, rank <= 2
+   R' = R twisted by w^2+4 / w-line         2 I*_0 + 6 I_2             e = 24, chi = 2, trivial rank 16, dim T = 6, rank <= 4
+   E'' = E_mix twisted by x^2+1 / x-line    2 I*_0 + 12 I_2            e = 36, chi = 3, trivial rank 22, dim T = 12, rank <= 8
+   E_c1 / x-line                            2 I*_0 + 2 I_2 + 2 I_4     e = 24, chi = 2, trivial rank 18, dim T = 4, rank <= 2
+   E_c1 twisted by x^2+1 / x-line           2 I_2 + 2 I_4              e = 12, chi = 1, trivial rank 10, dim T = 0, rank <= 0
+   E_c2 / x-line                            2 I*_0 + 2 I_2 + 2 I_4     e = 24, chi = 2, trivial rank 18, dim T = 4, rank <= 2
+   E_c2 twisted by x^2+1 / x-line           2 I_2 + 2 I_4              e = 12, chi = 1, trivial rank 10, dim T = 0, rank <= 0
+ok   E_mix: K3, twelve I_2, rank <= 6 = 2 (R, rational: exact) + 4 (R', K3);  E'': chi = 3, rank <= 8;  so rank E_mix over C(y) <= 14
+ok   E_c1, E_c2: K3 over the x-line, rank <= 2; their twists by x^2+1 are rational elliptic surfaces of rank 0 (exact), so E_c(Q(y)) (x) Q = E_c(Q(x)) (x) Q
+
+## 2. Descent to w = x - 1/x, and the partner
+ok   H+- = x^2 (w^2 -+ 2w + 4) and w^2 + 4 = ((x^2+1)/x)^2
+ok   x((y-1)/(y+1)) = -1/x(y) and the square of y -> (y-1)/(y+1) is y -> -1/y: Q(y)/Q(w) is cyclic of degree 4, so the rank of E''(Q(x)) is even (it is a module over Z[i])
+ok   E_mix at (m+n, m-n) is Q-isomorphic to E_mix at (m, n): 8 of 8 ratios (identity: C'^2 -+ A'B' = 4 (C^2 -+ AB)); so the two types of exceptional ratio give the same curves
+
+## 3. Frobenius on T (upper bounds)
+   R / w-line (dim T = 2)
+      p = 5: prod(1 - u T) = [x - 1, 2]);  multiplicity of u = 1: 2;  roots of unity: 2;  class of p^(chi-1) prod_{u != 1}(1 - u): 1
+      p = 7: prod(1 - u T) = [x + 1, 2]);  multiplicity of u = 1: 0;  roots of unity: 2;  class of p^(chi-1) prod_{u != 1}(1 - u): 1
+      p = 11: prod(1 - u T) = [x + 1, 2]);  multiplicity of u = 1: 0;  roots of unity: 2;  class of p^(chi-1) prod_{u != 1}(1 - u): 1
+      p = 13: prod(1 - u T) = [x + 1, 2]);  multiplicity of u = 1: 0;  roots of unity: 2;  class of p^(chi-1) prod_{u != 1}(1 - u): 1
+      p = 17: prod(1 - u T) = [x + 1, 2]);  multiplicity of u = 1: 0;  roots of unity: 2;  class of p^(chi-1) prod_{u != 1}(1 - u): 1
+      p = 19: prod(1 - u T) = [x - 1, 2]);  multiplicity of u = 1: 2;  roots of unity: 2;  class of p^(chi-1) prod_{u != 1}(1 - u): 1
+      p = 23: prod(1 - u T) = [x - 1, 2]);  multiplicity of u = 1: 2;  roots of unity: 2;  class of p^(chi-1) prod_{u != 1}(1 - u): 1
+      p = 29: prod(1 - u T) = [x - 1, 2]);  multiplicity of u = 1: 2;  roots of unity: 2;  class of p^(chi-1) prod_{u != 1}(1 - u): 1
+      p = 31: prod(1 - u T) = [x + 1, 2]);  multiplicity of u = 1: 0;  roots of unity: 2;  class of p^(chi-1) prod_{u != 1}(1 - u): 1
+      p = 37: prod(1 - u T) = [x + 1, 2]);  multiplicity of u = 1: 0;  roots of unity: 2;  class of p^(chi-1) prod_{u != 1}(1 - u): 1
+      p = 41: prod(1 - u T) = [x + 1, 2]);  multiplicity of u = 1: 0;  roots of unity: 2;  class of p^(chi-1) prod_{u != 1}(1 - u): 1
+      p = 43: prod(1 - u T) = [x - 1, 2]);  multiplicity of u = 1: 2;  roots of unity: 2;  class of p^(chi-1) prod_{u != 1}(1 - u): 1
+      => rank over Q(base) <= 0, over an algebraic closure <= 2
+   R' = R twisted by w^2+4 / w-line (dim T = 6)
+      p = 5: prod(1 - u T) = [x - 1, 2; x + 1, 2; 5*x^2 + 2*x + 5, 1];  multiplicity of u = 1: 2;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 3
+      p = 7: prod(1 - u T) = [x - 1, 2; x + 1, 2; 7*x^2 + 6*x + 7, 1];  multiplicity of u = 1: 2;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 5
+      p = 11: prod(1 - u T) = [x - 1, 4; 11*x^2 + 18*x + 11, 1];  multiplicity of u = 1: 4;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 10
+      p = 13: prod(1 - u T) = [x - 1, 2; x + 1, 2; 13*x^2 - 10*x + 13, 1];  multiplicity of u = 1: 2;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 1
+      p = 17: prod(1 - u T) = [x - 1, 2; x + 1, 2; 17*x^2 - 2*x + 17, 1];  multiplicity of u = 1: 2;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 2
+      p = 19: prod(1 - u T) = [x - 1, 2; x + 1, 2; 19*x^2 - 30*x + 19, 1];  multiplicity of u = 1: 2;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 2
+      p = 23: prod(1 - u T) = [x - 1, 2; x + 1, 2; 23*x^2 + 18*x + 23, 1];  multiplicity of u = 1: 2;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 1
+      p = 47: prod(1 - u T) = [x - 1, 4; x + 1, 2];  multiplicity of u = 1: 4;  roots of unity: 6;  class of p^(chi-1) prod_{u != 1}(1 - u): 47
+      p = 71: prod(1 - u T) = [x - 1, 2; x + 1, 2; 71*x^2 - 78*x + 71, 1];  multiplicity of u = 1: 2;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 1
+      => rank over Q(base) <= 2, over an algebraic closure <= 4
+   E'' = E_mix twisted by x^2+1 / x-line (dim T = 12)
+      p = 5: prod(1 - u T) = [x - 1, 2; x + 1, 2; 5*x^4 + 2*x^2 + 5, 2];  multiplicity of u = 1: 2;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 1
+      p = 7: prod(1 - u T) = [x - 1, 4; 7*x^4 + 8*x^3 + 6*x^2 + 8*x + 7, 2];  multiplicity of u = 1: 4;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 1
+      => rank over Q(base) <= 2, over an algebraic closure <= 4
+   E_c1 / x-line (dim T = 4)
+      p = 5: prod(1 - u T) = [x - 1, 2; x + 1, 2];  multiplicity of u = 1: 2;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 5
+      p = 7: prod(1 - u T) = [x - 1, 2; x + 1, 2];  multiplicity of u = 1: 2;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 7
+      p = 11: prod(1 - u T) = [x - 1, 2; 11*x^2 - 14*x + 11, 1];  multiplicity of u = 1: 2;  roots of unity: 2;  class of p^(chi-1) prod_{u != 1}(1 - u): 2
+      p = 13: prod(1 - u T) = [x - 1, 2; x + 1, 2];  multiplicity of u = 1: 2;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 13
+      p = 17: prod(1 - u T) = [x - 1, 2; 17*x^2 - 2*x + 17, 1];  multiplicity of u = 1: 2;  roots of unity: 2;  class of p^(chi-1) prod_{u != 1}(1 - u): 2
+      p = 19: prod(1 - u T) = [x - 1, 2; 19*x^2 + 34*x + 19, 1];  multiplicity of u = 1: 2;  roots of unity: 2;  class of p^(chi-1) prod_{u != 1}(1 - u): 2
+      p = 23: prod(1 - u T) = [x - 1, 2; x + 1, 2];  multiplicity of u = 1: 2;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 23
+      p = 29: prod(1 - u T) = [x - 1, 2; x + 1, 2];  multiplicity of u = 1: 2;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 29
+      p = 31: prod(1 - u T) = [x - 1, 2; x + 1, 2];  multiplicity of u = 1: 2;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 31
+      => rank over Q(base) <= 2, over an algebraic closure <= 2
+   E_c2 / x-line (dim T = 4)
+      p = 5: prod(1 - u T) = [x - 1, 2; x + 1, 2];  multiplicity of u = 1: 2;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 5
+      p = 7: prod(1 - u T) = [x - 1, 2; x + 1, 2];  multiplicity of u = 1: 2;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 7
+      p = 11: prod(1 - u T) = [x - 1, 2; 11*x^2 - 14*x + 11, 1];  multiplicity of u = 1: 2;  roots of unity: 2;  class of p^(chi-1) prod_{u != 1}(1 - u): 2
+      p = 13: prod(1 - u T) = [x - 1, 2; x + 1, 2];  multiplicity of u = 1: 2;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 13
+      p = 17: prod(1 - u T) = [x - 1, 2; 17*x^2 - 2*x + 17, 1];  multiplicity of u = 1: 2;  roots of unity: 2;  class of p^(chi-1) prod_{u != 1}(1 - u): 2
+      p = 19: prod(1 - u T) = [x - 1, 2; 19*x^2 + 34*x + 19, 1];  multiplicity of u = 1: 2;  roots of unity: 2;  class of p^(chi-1) prod_{u != 1}(1 - u): 2
+      p = 23: prod(1 - u T) = [x - 1, 2; x + 1, 2];  multiplicity of u = 1: 2;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 23
+      p = 29: prod(1 - u T) = [x - 1, 2; x + 1, 2];  multiplicity of u = 1: 2;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 29
+      p = 31: prod(1 - u T) = [x - 1, 2; x + 1, 2];  multiplicity of u = 1: 2;  roots of unity: 4;  class of p^(chi-1) prod_{u != 1}(1 - u): 31
+      => rank over Q(base) <= 2, over an algebraic closure <= 2
+
+## 4. Sections and their height pairings at specialisations (lower bounds)
+   (a) ratios with m^2+n^2 not a square and not twice a square: the four sections S_ij = [P0' - P0]
+      rank of the span of the four S_ij at 10 ratios: [1]
+      smallest accepted pivot >= 1e+00, largest rejected pivot <= 1e-37 (relative)
+ok   the Jacobians of the four quartics y^2 = F_i F_j have the minimal model of E_mix at the 10 ratios
+ok   the four sections S_ij span a group of rank 1 at each of the 10 ratios: rank E_mix(Q(x)) >= 1
+   (b) ratios with m^2+n^2 a square: S_ij and the points T_ij(+-1) = [P(t = +-1) - P0]
+      (4,3): rank of the span of S: 1; of S and T(1): 3; of S, T(1), T(-1): 3; of T alone: 2
+      (12,5): rank of the span of S: 1; of S and T(1): 3; of S, T(1), T(-1): 3; of T alone: 2
+      (15,8): rank of the span of S: 1; of S and T(1): 3; of S, T(1), T(-1): 3; of T alone: 2
+      (24,7): rank of the span of S: 1; of S and T(1): 3; of S, T(1), T(-1): 3; of T alone: 2
+      (21,20): rank of the span of S: 1; of S and T(1): 3; of S, T(1), T(-1): 3; of T alone: 2
+      (35,12): rank of the span of S: 1; of S and T(1): 3; of S, T(1), T(-1): 3; of T alone: 2
+      (40,9): rank of the span of S: 1; of S and T(1): 3; of S, T(1), T(-1): 3; of T alone: 2
+      (45,28): rank of the span of S: 1; of S and T(1): 3; of S, T(1), T(-1): 3; of T alone: 2
+      (55,48): rank of the span of S: 1; of S and T(1): 3; of S, T(1), T(-1): 3; of T alone: 2
+      (56,33): rank of the span of S: 1; of S and T(1): 3; of S, T(1), T(-1): 3; of T alone: 2
+      smallest accepted pivot >= 1e-01, largest rejected pivot <= 1e-18 (relative)
+ok   S and T together span a group of rank 3 at each of the 10 ratios: rank E_mix(Q(y)) >= 3
+   (c) centre curves: sections from t = +-1 (F0 F4, F8 F4) and t = 0 (L F4, U F4), defined over Q(x)
+      E_c1: rank of the span at 10 ratios: [1]
+      E_c2: rank of the span at 10 ratios: [1]
+ok   the Jacobians of y^2 = F_j F4 have the minimal models of E_c1 (j = 0, 8) and E_c2 (j = L, U)
+ok   rank E_c1(Q(x)) >= 1 and rank E_c2(Q(x)) >= 1
+
+## 5. Comparison of discriminants (van Luijk's argument) and conclusions
+   If NS over Q had the same rank as NS over F_p for two primes p, p' (same Galois orbits of fibre
+   components, and Mordell-Weil rank equal to the multiplicity m of u = 1), the two discriminants would
+   agree up to squares.  By the Artin-Tate formula the class of disc NS(X/F_p) is, up to the sign
+   (-1)^(rho-1) and a power of 2 from the swapped pairs of components (2^6 in each case below), the class
+   printed in section 3.
+   R' (w-line), primes p = 23 mod 24 (inert in Q(i) and Q(sqrt -3)) with m = 2: classes {23: 1, 71: 1}
+   the classes agree: the comparison gives no conclusion for R'
+   E_c1 / x-line, primes p = 3 mod 4 with m = 2: classes {7: 7, 11: 2, 19: 2, 23: 23, 31: 31}
+   E_c2 / x-line, primes p = 3 mod 4 with m = 2: classes {7: 7, 11: 2, 19: 2, 23: 23, 31: 31}
+ok   two classes differ for each centre curve: rank E_c1(Q(x)) <= 1 and rank E_c2(Q(x)) <= 1
+   E_mix over Q(x):   1 <= rank <= 2   (R: 0, R': 2)
+   E_mix over Q(y):   3 <= rank <= 4   (E'': <= 2)
+   E_mix over Qbar(x): rank <= 2 + 4;  over Qbar(y): rank <= 2 + 4 + 4
+   E_c1, E_c2 over Q(x) and over Q(y): 1 <= rank <= 1
+ok   rank E_mix(Q(x)) is 1 or 2 (specialise.py decides: 1)
+ok   rank E_mix(Q(y)) is 3 or 4 (specialise.py decides: 3)
+ok   rank E_c1(Q(y)) = rank E_c2(Q(y)) = 1 = N - 1 for N = 2
+# matches

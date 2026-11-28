@@ -1,0 +1,7 @@
+part 1: 12 centre roots e = p^k q^l, 89 values x; brute-force list of x equals the formula list: True
+part 2: 28512 (primes, exponents, pattern, signs) cases; equivalence p^{2g} | E <=> p^{2g} | R holds in all: True; the divisibility itself holds in 224 of them
+part 3: Bremner's square, centre root 425 = 5^2 * 17. Full lines 97104, 138600 have exponents (alpha, beta) = [(2, 0), (1, -1)]
+        the other two deviations 41496 = 138600 - 97104 and 180096 are full lines: [False, False] (so it has two full lines, not three)
+        all 7 deviations of full lines for e = 425: [54600, 72384, 97104, 138600, 150000, 173400, 180576]
+        smallest |x1 + x2 - x3| over them: 1704 at (54600, 97104, 150000)
+# matches

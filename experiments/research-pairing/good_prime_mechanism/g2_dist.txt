@@ -1,0 +1,21 @@
+g2_997_all.txt: 997 ratios; 101 need a good prime (tuples left by the bad primes: 598 in all, largest 40); good primes = 3 (mod 4) in a kill set: 0
+  number of good primes in the kill set: {1: 86, 2: 15}
+  smallest good prime of the kill set: 17:7 29:52 37:21 41:8 53:4 61:6 101:3
+  largest good prime of the kill set:  17:5 29:42 37:24 41:10 53:6 61:6 73:2 89:1 101:5
+    kill sets whose largest good prime is <= 17: 5 of 101
+    kill sets whose largest good prime is <= 29: 47 of 101
+    kill sets whose largest good prime is <= 41: 81 of 101
+    kill sets whose largest good prime is <= 61: 93 of 101
+    kill sets whose largest good prime is <= 101: 101 of 101
+    kill sets whose largest good prime is <= 181: 101 of 101
+g2_15000_all.txt: 8739 ratios; 836 need a good prime (tuples left by the bad primes: 6306 in all, largest 270); good primes = 3 (mod 4) in a kill set: 0
+  number of good primes in the kill set: {1: 693, 2: 126, 3: 15, 4: 2}
+  smallest good prime of the kill set: 17:74 29:420 37:135 41:87 53:29 61:41 73:13 89:15 97:4 101:9 109:2 113:3 157:2 173:2
+  largest good prime of the kill set:  17:36 29:359 37:158 41:98 53:47 61:62 73:14 89:17 97:14 101:16 109:5 113:1 157:4 173:3 181:2
+    kill sets whose largest good prime is <= 17: 36 of 836
+    kill sets whose largest good prime is <= 29: 395 of 836
+    kill sets whose largest good prime is <= 41: 651 of 836
+    kill sets whose largest good prime is <= 61: 760 of 836
+    kill sets whose largest good prime is <= 101: 821 of 836
+    kill sets whose largest good prime is <= 181: 836 of 836
+# matches

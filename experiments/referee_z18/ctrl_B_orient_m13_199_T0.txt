@@ -1,0 +1,31 @@
+Written by an AI model (z18), not read by a person.  ctrl_B_orient.py, T = (0, 0)
+E_T: y^2 = x(x^2 + 372 x + 44944) (b a square: True); E' side = E: a' = -744, b' = -41392
+  first descent: E side (d | b) [1, 53]; E' side (d' | b') [1, -1, 13, -13, 199, -199, 2587, -2587]
+  classes of rational points of E (X-classes on the E' side): [-13, 199, -2587]
+  lift -1: C3 lam = 2, xi = 1; cone fields Q(sqrt 2587), Q(sqrt -1)
+    level-4 twists: [-2, -106]
+    Xi = -2: Theta_4(-1, z) for z = [53]: -1  (K5 agrees; |S| = 17)
+    Xi = -106: Theta_4(-1, z) for z = [53]: -1  (K5 agrees; |S| = 17)
+  lift 13: C3 lam = 1, xi = 2; cone fields Q(sqrt -199), Q(sqrt 13)
+    level-4 twists: [1, 53]
+    Xi = 1: Theta_4(13, z) for z = [53]: -1  (K5 agrees; |S| = 17)
+    Xi = 53: Theta_4(13, z) for z = [53]: -1  (K5 agrees; |S| = 17)
+  lift -13: C3 lam = 106, xi = 2; cone fields Q(sqrt 199), Q(sqrt -13)
+    level-4 twists: [-2, -106]
+    Xi = -2: Theta_4(-13, z) for z = [53]: +1  (K5 agrees; |S| = 17)
+    Xi = -106: Theta_4(-13, z) for z = [53]: +1  (K5 agrees; |S| = 17)
+  lift 199: C3 lam = 106, xi = -106; cone fields Q(sqrt -13), Q(sqrt 199)
+    level-4 twists: [2, 106]
+    Xi = 2: Theta_4(199, z) for z = [53]: +1  (K5 agrees; |S| = 17)
+    Xi = 106: Theta_4(199, z) for z = [53]: +1  (K5 agrees; |S| = 17)
+  lift -199: C3 lam = -1, xi = -2; cone fields Q(sqrt 13), Q(sqrt -199)
+    level-4 twists: [1, 53]
+    Xi = 1: Theta_4(-199, z) for z = [53]: -1  (K5 agrees; |S| = 17)
+    Xi = 53: Theta_4(-199, z) for z = [53]: -1  (K5 agrees; |S| = 17)
+  lift 2587: C3 lam = 2, xi = 2; cone fields Q(sqrt -1), Q(sqrt 2587)
+    level-4 twists: [1, 53]
+    Xi = 1: Theta_4(2587, z) for z = [53]: -1  (K5 agrees; |S| = 17)
+    Xi = 53: Theta_4(2587, z) for z = [53]: -1  (K5 agrees; |S| = 17)
+  lift -2587: rank_fisher5 refuses C3 ( at rank_fisher5.py:88)
+SUMMARY: 12 level-4 computations, 8 with a non-zero value (expected: non-zero against the non-torsion class (BSD prediction)); 48 s
+# matches

@@ -9,6 +9,7 @@
 usage: i1_negative.py [--write]   (i1_negative.txt)"""
 import sys, os
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)   # z17: under python3 -I the script's folder is not on the path
 argv = sys.argv; sys.argv = [argv[0]]
 import i1_hunt as I
 sys.argv = argv

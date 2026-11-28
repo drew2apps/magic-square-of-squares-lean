@@ -42,3 +42,6 @@ import MagicSquareOfSquares.TwoDescentMap
 import MagicSquareOfSquares.TwoDescentCertificates
 import MagicSquareOfSquares.Exchange
 import MagicSquareOfSquares.ExchangeCensus
+import MagicSquareOfSquares.Brunori
+import MagicSquareOfSquares.GaussValuation
+import MagicSquareOfSquares.FewSplitPrimes

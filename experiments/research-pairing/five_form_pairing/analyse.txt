@@ -1,0 +1,72 @@
+THE 71 (of the 937 of EXPLORATION_4): 71 ratios pass tier A
+   four-form residual (bad primes): 71 ratios keep a tuple, 688 4-tuples; survivors of the six old pairings: 0 4-tuples at 0 ratios
+   five-form residual (bad primes): 29 ratios keep a tuple, 260 5-tuples (186 4-tuples extend)
+   5-tuples left after the six old pairings on (d0,d8,dL,dU): 0 at 0 ratios
+   5-tuples left after the four new pairings alone: 0 at 0 ratios;  kills per curve: {'04': 208, '84': 208, 'L4': 220, 'U4': 220}
+   5-tuples left after all ten: 0 at 0 ratios
+   flags "outside Sel^2": 0;  5-tuples whose new flags differ between the two signs of y: 0
+   expected (z16_ghost.txt): 71 ratios, 688 4-tuples, 0 old survivors, 29 ratios with a 5-tuple, 186 extend, 260 5-tuples: True
+   control: the six old flags of every 4-tuple equal EXPLORATION_4's out_*.jsonl at all 71 ratios: True
+   control: the 5-tuples equal the reviewer's out937.jsonl at all 71 ratios: True
+   cross-check of the recipe of five.py on the six old curves (own base points and constants): 0 of 4128 flags differ from pipeline.py's classes
+   no flag "outside", no dependence on the sign of y: True
+   per ratio with a 5-tuple (n4 / n5 / left after old six / left after new four alone / left after all; dims of Sel^2 on E_c1, E_c2):
+      (3448,105)       2   4   0   0   0   6 5
+      (3553,3343)      2   4   0   0   0   5 6
+      (6204,3841)     24   4   0   0   0   5 7
+      (6947,4140)      2   4   0   0   0   7 8
+      (7927,5040)      2   4   0   0   0   7 5
+      (8993,7348)     24   8   0   0   0   6 5
+      (9300,8159)      4   4   0   0   0   6 5
+      (9511,3320)      8   8   0   0   0   6 7
+      (10045,2363)    24   4   0   0   0   7 5
+      (10060,589)      4   8   0   0   0   6 7
+      (10296,8455)    50   8   0   0   0   7 7
+      (10637,3140)     6   4   0   0   0   7 6
+      (10649,9471)     4   8   0   0   0   7 6
+      (10859,1820)     2   4   0   0   0   7 5
+      (10920,10327)    4   4   0   0   0   7 5
+      (11087,2807)     2   4   0   0   0   8 7
+      (11431,800)     36  36   0   0   0   8 7
+      (12231,10631)   36  36   0   0   0   7 8
+      (12679,9039)     2   4   0   0   0   5 7
+      (12831,6191)     8   8   0   0   0   7 6
+      (12852,12263)    4   4   0   0   0   7 5
+      (12920,453)     20  12   0   0   0   7 5
+      (12967,2887)     2   4   0   0   0   5 7
+      (13193,8892)   120  32   0   0   0   5 7
+      (13297,2040)     2   4   0   0   0   7 8
+      (13373,12467)   20  12   0   0   0   5 7
+      (13777,7497)     6   4   0   0   0   6 7
+      (14616,2495)     4   4   0   0   0   6 7
+      (14729,1324)    32  16   0   0   0   5 6
+
+sample: 800 records, errors 0, all pass tier A and are non-degenerate: True
+SAMPLE m >= 15001 (first 800 tier-A passers, sample.py): 800 ratios pass tier A
+   four-form residual (bad primes): 15 ratios keep a tuple, 110 4-tuples; survivors of the six old pairings: 0 4-tuples at 0 ratios
+   five-form residual (bad primes): 7 ratios keep a tuple, 84 5-tuples (70 4-tuples extend)
+   5-tuples left after the six old pairings on (d0,d8,dL,dU): 0 at 0 ratios
+   5-tuples left after the four new pairings alone: 0 at 0 ratios;  kills per curve: {'04': 82, '84': 82, 'L4': 68, 'U4': 68}
+   5-tuples left after all ten: 0 at 0 ratios
+   flags "outside Sel^2": 0;  5-tuples whose new flags differ between the two signs of y: 0
+      (15001,12239): n4 6, old survivors 0; n5 0, left after new alone 0, after all 0
+      (15008,6753): n4 56, old survivors 0; n5 56, left after new alone 0, after all 0
+      (15009,4831): n4 2, old survivors 0; n5 4, left after new alone 0, after all 0
+      (15009,14560): n4 2, old survivors 0; n5 4, left after new alone 0, after all 0
+      (15057,6103): n4 2, old survivors 0; n5 0, left after new alone 0, after all 0
+      (15065,3284): n4 4, old survivors 0; n5 0, left after new alone 0, after all 0
+      (15065,5928): n4 4, old survivors 0; n5 0, left after new alone 0, after all 0
+      (15080,11797): n4 10, old survivors 0; n5 4, left after new alone 0, after all 0
+      (15088,2975): n4 6, old survivors 0; n5 4, left after new alone 0, after all 0
+      (15100,8211): n4 4, old survivors 0; n5 8, left after new alone 0, after all 0
+      (15109,1820): n4 2, old survivors 0; n5 0, left after new alone 0, after all 0
+      (15113,1927): n4 4, old survivors 0; n5 0, left after new alone 0, after all 0
+      (15121,4361): n4 2, old survivors 0; n5 4, left after new alone 0, after all 0
+      (15131,3875): n4 4, old survivors 0; n5 0, left after new alone 0, after all 0
+      (15157,12740): n4 2, old survivors 0; n5 0, left after new alone 0, after all 0
+
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+DEGENERATE CONTROLS: 80 ratios (errors 0), 160 tuples of degenerate solutions: missing from the residual set 0; killed or outside on one of the ten curves (either sign) 0
+   other 5-tuples at these ratios: 24, of which killed by one of the ten: 14; not killed, per ratio: {(72, 65): 2, (137, 7): 2, (180, 19): 2, (199, 161): 2, (15015, 4712): 2}
+   recipe against pipeline.py on the six old curves at these ratios: 0 of 1572 flags differ
+# matches

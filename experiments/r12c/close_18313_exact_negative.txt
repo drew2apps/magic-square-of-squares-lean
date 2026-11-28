@@ -1,0 +1,6 @@
+close_18313_exact.py --negative: forged generators that must be refused (2G, 3G, 5G, a point off the curve). Written by an AI model; not read by a person.
+  2G: refused (('saturation')
+  3G: refused (('saturation')
+  5G: refused (('saturation')
+  G + (0, 1): refused (G not on the model)
+all refused: True

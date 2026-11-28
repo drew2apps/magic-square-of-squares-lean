@@ -1,0 +1,8 @@
+local_bf.py --selftest exit=1 14 s
+local_bf.py four (nine ratios) exit=137 145 s  (killed: the old file, before the disc partition; superseded)
+local_bf.py --selftest exit=0 102 s
+local_bf.py four (nine ratios) exit=0 100 s
+local_bf.py five (nine ratios) exit=0 124 s
+local_bf_compare.py --write exit=0 105 s
+local_bf.py --mutation --write exit=0 111 s
+local_bf.py --mutation --write exit=0 114 s (with the per-prime check)

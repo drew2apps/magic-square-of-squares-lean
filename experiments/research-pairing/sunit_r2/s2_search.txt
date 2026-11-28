@@ -1,0 +1,5 @@
+tier 1: 147 primes = 1 (mod 4) below 2000, 10731 pairs (p, q), exponents up to K = 6, L = 6 (84 values x per pair); solutions x1 + x2 = x3: 0; nearest miss |x1+x2-x3|/N^2 = 3.994e-14 at (p, q) = (401, 1949)
+tier 2: 29 primes = 1 (mod 4) below 300, 406 pairs (p, q), exponents up to K = 14, L = 14 (420 values x per pair); solutions x1 + x2 = x3: 0; nearest miss |x1+x2-x3|/N^2 = 5.736e-17 at (p, q) = (241, 269)
+tier 3: 11 primes = 1 (mod 4) below 100, 55 pairs (p, q), exponents up to K = 30, L = 30 (1860 values x per pair); solutions x1 + x2 = x3: 0; nearest miss |x1+x2-x3|/N^2 = 1.995e-16 at (p, q) = (5, 37)
+tier 4: 63 primitive Gaussian integers of norm <= 400, 1948 pairs with no coincident values (1673 with coprime norms), K = L = 6; solutions: 0; nearest miss 5.547e-14 at xi = (5, 2), eta = (17, 10)
+# matches

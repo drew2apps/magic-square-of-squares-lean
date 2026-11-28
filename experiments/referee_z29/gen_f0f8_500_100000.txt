@@ -1,0 +1,4 @@
+pairs (a, b) <= 500: 101530 Pythagorean ratios, 5688 distinct points (m, n, u, v), each with both signs of u
+cases: {'points': 11376, 'mn even, u or v even (L0(i) excludes via L)': 6688, 'L1': 10752, 'L2': 27192, 'L6': 41144, 'L6 q|u': 2532, 'mn odd': 2344, 'L5 u even': 1172, 'L5 u even, s = 2': 726, 'L5 v even': 1172, 'L4': 2344}
+failures: {} {}
+# matches

@@ -61,6 +61,23 @@ the machines the agents ran on.
 | `review_z17.md` | run 11: roadmap I, parts 1–2 (`experiments/roadmap-i/`); `experiments/referee_z17/` |
 | `panel_p1.md`, `panel_p2.md`, `panel_p3.md` | the release panel of 0.7.0: the maths referee (the new written proofs), the claims editor, the reproducibility and Lean-statement auditor |
 | `referee_run12.md` | run 12 (the changes after the release candidate `c8b677a`: every parameter in Lean, the `covers.py` tolerance, the text after outside reviews), before publication; it could not build the Lean (its fixes are in `CHANGES.md`, *Twelfth run*; its scratch folder is not committed) |
+| `review_z18.md` | run 13: Fisher's `Θ₄` on the curve of (440,279), (719,161), two computations (`experiments/research-pairing/theta4_440_279/`, `experiments/r12e/`); its scripts are in `experiments/referee_z18/` (paths in the review are the reviewer's scratch folder) |
+| `review_z19.md` | run 13: the pairing on the five-form problem and the family theorem (`five_form_pairing/`, `family_theorem/`); `experiments/referee_z19/` (three of its scripts) |
+| `review_z20.md` | run 13: revision 4 of the pairing note, the corrected explorations, the Fisher 2017 check (`note4/`, `explore_rev/`, `fisher2017_check/`); `experiments/referee_z20/` |
+| `review_z21.md` | run 13: the long-running session's checkpoints 1–2: the local step by exhaustion (`r12a/`), (18313,120) (`r12c/`), I8's tier-A ratios, `i1_negative.py`; `experiments/referee_z21/` |
+| `review_z22.md` | run 13: Theorem S (`sunit_theorem/`), and the reviewer's Lemma R1 (`r ≤ 1` empty); `experiments/referee_z22/` |
+| `review_z23.md` | run 13: the pairing conjecture (`pairing_conjecture/`: Theorems E and G, the coverage, the reduction of round 7 §0); `experiments/referee_z23/` |
+| `review_z24.md` | run 13: the X_exc geometry and its prior art (`xexc_geometry/`, `xexc_prior_art/`); `experiments/referee_z24/` |
+| `review_z25.md` | run 13: the Lean files `Brunori.lean` and `GaussValuation.lean` (build agent L1), a statement audit; `experiments/referee_z25/` |
+| `review_z26.md` | run 13: build agent B2's Demjanenko–Manin on `E_a` (`experiments/ea_dm/`); `experiments/referee_z26/` |
+| `review_z27.md` | run 14: Theorems S1 and S2 of research round 8 (`research-pairing/sunit_r1/`, `sunit_r2/`), line by line; the second sign case of `e = p²q` reduced; its scripts are in `experiments/referee_z27/` (paths in the review are the reviewer's scratch folder) |
+| `review_z28.md` | run 14: an independent re-implementation of round 8's two-prime classification (`sunit_r2/`: supports, Step U, rules, searches); `experiments/referee_z28/` |
+| `review_z29.md` | run 14: Proposition N, the good-prime model and Theorem E over ℤ (`research-pairing/good_prime_mechanism/`); `experiments/referee_z29/` (eleven of its scripts, paths made relative) |
+| `review_z30.md` | run 14: the curves of genus ≤ 1 on X5 and X_exc and the generic rank of `E_mix` (`research-pairing/xexc_curves/`); its scripts are not committed (they print without a check of their own; see `CHANGES.md`, *Fourteenth run*) |
+| `review_z31.md` | run 14: the long-running session's checkpoints 1–4 (`experiments/l2-exceptional/`, `l3-killing-prime/`, `l4-few-primes/`), reproducibility and an independent re-implementation; `experiments/referee_z31/` (two of its programs) |
+| `review_z32.md` | run 14: a statement audit of `FewSplitPrimes.lean` (build agent L2): the five headline theorems against Lemma R1, `BrunoriStatement` and `OpenStatement`; no Lean was built by the reviewer; its scripts are not committed |
+| `findings_w1_run13.md` | run 13: not a review; the findings of W1, the AI agent that wrote the checking sheets in `audit/` (applied in run 13) |
+| `referee_run13.md` | run 13 (the diff `90161ee..5f81f3d` and the counts of `1674781`: research rounds 6–7, checkpoints 1–2, the Lean files of L1, the sheets of W1, B2's `ea_dm`, reviews z18–z26, CI), before publication: ready after fixes; it did not build the Lean or run the whole `research` job (its fixes, applied by the integrator I13b, are in `CHANGES.md`, *Thirteenth run*; its scratch folder is not committed) |
 | `referee_run9.md` | the integrated diff of run 9 (after release 0.6.0), before publication (its fixes are in `CHANGES.md`) |
 | `referee_run10.md` | the integrated diff of run 10 (after release 0.6.0), before publication (its fixes are in `CHANGES.md`; its scratch folder is not committed) |
 

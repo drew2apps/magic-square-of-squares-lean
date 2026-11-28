@@ -1,0 +1,8 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+(725, 497) LU (A,C)= (360325, 386317) H2 fails dim Sel2 4 formula (2): agree 32 disagree 32 undefined 0 engine undecided 0 | S' = {b_r = 1}: True | Theta: agree 16 disagree 0 | as expected: True
+(725, 497) 08 (A,C)= (139308, 386317) H2 dim Sel2 4 formula (2): agree 64 disagree 0 undefined 0 engine undecided 0 | S' = {b_r = 1}: True | Theta: agree 16 disagree 0 | as expected: True
+(535, 23) 08 (A,C)= (142848, 143377) H2 dim Sel2 4 formula (2): agree 64 disagree 0 undefined 0 engine undecided 0 | S' = {b_r = 1}: True | Theta: agree 16 disagree 0 | as expected: True
+(465, 416) LU (A,C)= (386880, 389281) H2 dim Sel2 6 formula (2): agree 256 disagree 0 undefined 0 engine undecided 0 | S' = {b_r = 1}: True | Theta: agree 16 disagree 0 | as expected: True
+(465, 416) 08 (A,C)= (43169, 389281) H2 dim Sel2 5 formula (2): agree 512 disagree 0 undefined 0 engine undecided 0 | S' = {b_r = 1}: True | Theta: agree 256 disagree 0 | as expected: True
+# matches

@@ -1,0 +1,17 @@
+PARI stack size set to 200000000 bytes, maximum size set to 200003584
+rule E: v^2 = 16c^4 - 23c^2 + 8
+  minimal model [1, 0, 0, -43, 105], conductor 34, Cremona label not in PARI's elldata
+  torsion [6, [6]]; ellrank [r, R, s] = [0, 0, 0]; analytic rank (numerical guide) 0, leading value 0.749277
+E21a: v^2 = -16c^4 + 8c^3 + 16c^2 - 8c + 1
+  minimal model [0, 1, 0, -5, 4], conductor 1132, Cremona label not in PARI's elldata
+  torsion [1, []]; ellrank [r, R, s] = [2, 2, 0]; analytic rank (numerical guide) 2, leading value 3.72896
+E21a mirror (c -> -c)
+  minimal model [0, 1, 0, -5, 4], conductor 1132, Cremona label not in PARI's elldata
+  torsion [1, []]; ellrank [r, R, s] = [2, 2, 0]; analytic rank (numerical guide) 2, leading value 3.72896
+E21b: v^2 = 16c^4 - 8c^3 - 16c^2 + 4c + 5
+  minimal model [0, -1, 0, -27, 64], conductor 1832, Cremona label not in PARI's elldata
+  torsion [1, []]; ellrank [r, R, s] = [2, 2, 0]; analytic rank (numerical guide) 2, leading value 4.9747
+E21b other sign
+  minimal model [0, -1, 0, -27, 64], conductor 1832, Cremona label not in PARI's elldata
+  torsion [1, []]; ellrank [r, R, s] = [2, 2, 0]; analytic rank (numerical guide) 2, leading value 4.9747
+# matches

@@ -1,0 +1,9 @@
+Lemma 3: 644 ratios (coprime m <= 80, mn = 2 mod 4): found image = G and the explicit points have the stated classes: 644 of 644; C = 5 mod 8 at all
+   ratios with a class outside G or G not filled: []
+Remark (1), all coprime m <= 40 (K = 12):
+   2mod4              decided            no 2-adic point    163
+   4|mn               decided            has 2-adic point   148
+   4|mn               undecided classes  has 2-adic point   20
+   odd, m=+-n mod 8   decided            has 2-adic point   41
+   odd, m=+-n mod 8   undecided classes  has 2-adic point   37
+   odd, not H2        decided            no 2-adic point    80

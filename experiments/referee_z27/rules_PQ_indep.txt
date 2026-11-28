@@ -1,0 +1,5 @@
+rule P: 147 primes p < 2000: pi^4 = 1 (mod 8), v_2(x2) >= 3, x1 = p^2 (mod 2^(2 lambda - 1)): True
+        Im(pi^4n) = n x1^(n-1) x2 (1 + 2^(2 lambda) rho), n <= 40: 5880 cases; Re(pi^4n) = p^2n (mod 32): 5880 cases
+        R / (2k/alpha) = 1 (mod 32) 2-adically: 2119320 cases (p != q < 300, k <= 30, alpha < k, l <= 6): True
+rule Q: gcd(Re pi^4k, Im pi^4a) = 1 whenever a/gcd(k, a) is odd: 19404 cases (p < 2000, a < k <= 20): True; with a/gcd even, gcd > 1 in 8526 of 8526 cases
+# matches

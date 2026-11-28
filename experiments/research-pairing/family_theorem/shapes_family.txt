@@ -1,0 +1,16 @@
+A. 6904 residual tuples at 937 ratios
+   (a1): holds in 9358 of 9358 (tuple, prime) cases
+   (a2): holds in 13112 of 13112 (tuple, prime) cases
+   (b1): holds in 29476 of 29476 (tuple, prime) cases
+   (b2): holds in 30592 of 30592 (tuple, prime) cases
+   shape S1 = (sqf(2mn), 1) at 333 ratios; opposite parity and every odd prime of m^2-n^2 is +-1 mod 8, or 3 mod 8 to an even power: 333
+   shape S2 = (1, sqf(2(m^2-n^2))) at 166 ratios; both odd and the same for mn: 166
+   shape (1,1) at 2 ratios [(11431, 800), (12231, 10631)]; every odd prime of odd exponent in mn(m^2-n^2) is +-1 mod 8: 2
+B. the 937 ratios with residual tuples (m <= 15000): {'ratios': 937, 'H2': 937, 'F08': 117, 'FLU': 66, 'F08 or FLU': 177, "F08 with S' = {+-1}": 0, "FLU with S' = {+-1}": 0, 'not excluded by the two tier-A tests': 71, 'F08 or FLU, not excluded by the two tier-A tests': 19}
+   conclusion against EXPLORATION_4's tables: {'tuples at family ratios': 1204, 'F08: tuples': 876, 'F08: delta08 != 1': 876, 'F08: killed on E_08 (table)': 876, 'killed on E_08 or E_LU (table)': 1204, 'FLU: tuples': 348, 'FLU: deltaLU != 1': 348, 'FLU: killed on E_LU (table)': 348}
+B. the 9736 class-keeping four-form ratios m <= 15000 (g2_*_all.txt): {'ratios': 9736, 'H2': 9736, 'F08': 1544, 'FLU': 1401, 'F08 or FLU': 2625, "F08 with S' = {+-1}": 495, "FLU with S' = {+-1}": 707, 'not excluded by the two tier-A tests': 680, 'F08 or FLU, not excluded by the two tier-A tests': 121}
+B. 3000 distinct random coprime non-degenerate ratios m <= 5000 (seed 77): {'ratios': 3000, 'H2': 1592, 'F08': 406, 'FLU': 463, 'F08 or FLU': 725, "F08 with S' = {+-1}": 247, "FLU with S' = {+-1}": 347, 'not excluded by the two tier-A tests': 2, 'F08 or FLU, not excluded by the two tier-A tests': 0}
+B. 910 degenerate ratios m <= 3000 (Theorem F must give no hit): {'ratios': 910, 'H2': 910, 'F08': 0, 'FLU': 0, 'F08 or FLU': 0, "F08 with S' = {+-1}": 0, "FLU with S' = {+-1}": 0, 'not excluded by the two tier-A tests': 910}
+B. all 548 coprime non-degenerate ratios m <= 2000 that pass both tier-A tests: {'ratios': 548, 'H2': 548, 'F08': 56, 'FLU': 38, 'F08 or FLU': 89, "F08 with S' = {+-1}": 9, "FLU with S' = {+-1}": 12, 'not excluded by the two tier-A tests': 548, 'F08 or FLU, not excluded by the two tier-A tests': 89}
+   live pipeline on the first 10 family ratios of the 937 that pass both tier-A tests [(5500, 2051), (7551, 3449), (8468, 8101), (9220, 6539), (10060, 589), (10332, 793), (10637, 3140), (10649, 9471), (11125, 9539), (11476, 3399)]: {'ratios': 10, 'same residual set as the table': 10, 'tuples': 38, 'killed on the curve(s) named by Theorem F': 38, 'in Sel^2 on both curves': 38}
+# matches

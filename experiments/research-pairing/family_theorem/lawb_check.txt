@@ -1,0 +1,10 @@
+1. mn = 2 (mod 4), all coprime m <= 60: 366 ratios; 2-adic image = {(a,b): a in {1,5}, b odd} and the three explicit points have the stated classes: 366 of 366
+2. law (b), 4000 distinct random coprime ratios m < 3000 (seed 2711), C not a square: rule agrees on 4000 of 4000
+     4 | mn         no prime 5 mod 8 | m^2-n^2     in Sel^2      413
+     4 | mn         prime 5 mod 8 | m^2-n^2        not in Sel^2  944
+     both odd       no prime 5 mod 8 | m^2-n^2     not in Sel^2  455
+     both odd       prime 5 mod 8 | m^2-n^2        not in Sel^2  850
+     mn = 2 mod 4   no prime 5 mod 8 | m^2-n^2     in Sel^2      387
+     mn = 2 mod 4   prime 5 mod 8 | m^2-n^2        not in Sel^2  951
+3. mn = 2 (mod 4), all coprime m <= 200: 4047 ratios; C = 5 (mod 8) and note2's S' has no even element: 4047 of 4047
+# matches

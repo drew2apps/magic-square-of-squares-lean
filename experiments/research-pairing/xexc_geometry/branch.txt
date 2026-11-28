@@ -1,0 +1,313 @@
+## 1. Points where at least two of the twelve branch curves meet
+(completeness is asserted inside all_points(): two graphs meet in exactly 2 distinct points, a graph and a
+ fibre in exactly 1, an x-fibre and a t-fibre in 1; hence every crossing is transversal and every singular
+ point of the total branch curve is an ordinary multiple point)
+total number of such points: 60
+multiplicity 3, divisors 0+8+t: 4 points
+     curves 0+,8+,t+               minpoly(x) = T - 1                            minpoly(t) = T^2 + 1
+     curves 0+,8+,t-               minpoly(x) = T + 1                            minpoly(t) = T^2 + 1
+     curves 0-,8-,t+               minpoly(x) = T + 1                            minpoly(t) = T^2 + 1
+     curves 0-,8-,t-               minpoly(x) = T - 1                            minpoly(t) = T^2 + 1
+multiplicity 3, divisors 0+8+x: 4 points
+     curves 0+,8-,x+               minpoly(x) = T^2 + 1                          minpoly(t) = T + 1
+     curves 0+,8-,x-               minpoly(x) = T^2 + 1                          minpoly(t) = T - 1
+     curves 0-,8+,x+               minpoly(x) = T^2 + 1                          minpoly(t) = T - 1
+     curves 0-,8+,x-               minpoly(x) = T^2 + 1                          minpoly(t) = T + 1
+multiplicity 3, divisors L+U+t: 4 points
+     curves L+,U+,t+               minpoly(x) = T                                minpoly(t) = T^2 + 1
+     curves L+,U+,t-               minpoly(x) = oo                               minpoly(t) = T^2 + 1
+     curves L-,U-,t+               minpoly(x) = oo                               minpoly(t) = T^2 + 1
+     curves L-,U-,t-               minpoly(x) = T                                minpoly(t) = T^2 + 1
+multiplicity 3, divisors L+U+x: 4 points
+     curves L+,U-,x+               minpoly(x) = T^2 + 1                          minpoly(t) = oo
+     curves L+,U-,x-               minpoly(x) = T^2 + 1                          minpoly(t) = T
+     curves L-,U+,x+               minpoly(x) = T^2 + 1                          minpoly(t) = T
+     curves L-,U+,x-               minpoly(x) = T^2 + 1                          minpoly(t) = oo
+multiplicity 2, divisors 0: 2 points
+     curves 0+,0-                  minpoly(x) = T                                minpoly(t) = T
+     curves 0+,0-                  minpoly(x) = oo                               minpoly(t) = oo
+multiplicity 2, divisors 0+L: 8 points
+     curves 0+,L+                  minpoly(x) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1    minpoly(t) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1
+     curves 0+,L+                  minpoly(x) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1    minpoly(t) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1
+     curves 0+,L-                  minpoly(x) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1    minpoly(t) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1
+     curves 0+,L-                  minpoly(x) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1    minpoly(t) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1
+     curves 0-,L+                  minpoly(x) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1    minpoly(t) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1
+     curves 0-,L+                  minpoly(x) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1    minpoly(t) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1
+     curves 0-,L-                  minpoly(x) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1    minpoly(t) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1
+     curves 0-,L-                  minpoly(x) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1    minpoly(t) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1
+multiplicity 2, divisors 0+U: 8 points
+     curves 0+,U+                  minpoly(x) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1    minpoly(t) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1
+     curves 0+,U+                  minpoly(x) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1    minpoly(t) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1
+     curves 0+,U-                  minpoly(x) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1    minpoly(t) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1
+     curves 0+,U-                  minpoly(x) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1    minpoly(t) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1
+     curves 0-,U+                  minpoly(x) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1    minpoly(t) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1
+     curves 0-,U+                  minpoly(x) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1    minpoly(t) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1
+     curves 0-,U-                  minpoly(x) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1    minpoly(t) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1
+     curves 0-,U-                  minpoly(x) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1    minpoly(t) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1
+multiplicity 2, divisors 8: 2 points
+     curves 8+,8-                  minpoly(x) = T                                minpoly(t) = oo
+     curves 8+,8-                  minpoly(x) = oo                               minpoly(t) = T
+multiplicity 2, divisors 8+L: 8 points
+     curves 8+,L+                  minpoly(x) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1    minpoly(t) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1
+     curves 8+,L+                  minpoly(x) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1    minpoly(t) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1
+     curves 8+,L-                  minpoly(x) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1    minpoly(t) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1
+     curves 8+,L-                  minpoly(x) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1    minpoly(t) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1
+     curves 8-,L+                  minpoly(x) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1    minpoly(t) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1
+     curves 8-,L+                  minpoly(x) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1    minpoly(t) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1
+     curves 8-,L-                  minpoly(x) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1    minpoly(t) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1
+     curves 8-,L-                  minpoly(x) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1    minpoly(t) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1
+multiplicity 2, divisors 8+U: 8 points
+     curves 8+,U+                  minpoly(x) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1    minpoly(t) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1
+     curves 8+,U+                  minpoly(x) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1    minpoly(t) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1
+     curves 8+,U-                  minpoly(x) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1    minpoly(t) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1
+     curves 8+,U-                  minpoly(x) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1    minpoly(t) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1
+     curves 8-,U+                  minpoly(x) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1    minpoly(t) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1
+     curves 8-,U+                  minpoly(x) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1    minpoly(t) = T^4 - 2*T^3 + 2*T^2 + 2*T + 1
+     curves 8-,U-                  minpoly(x) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1    minpoly(t) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1
+     curves 8-,U-                  minpoly(x) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1    minpoly(t) = T^4 + 2*T^3 + 2*T^2 - 2*T + 1
+multiplicity 2, divisors L: 2 points
+     curves L+,L-                  minpoly(x) = T + 1                            minpoly(t) = T + 1
+     curves L+,L-                  minpoly(x) = T - 1                            minpoly(t) = T - 1
+multiplicity 2, divisors U: 2 points
+     curves U+,U-                  minpoly(x) = T + 1                            minpoly(t) = T - 1
+     curves U+,U-                  minpoly(x) = T - 1                            minpoly(t) = T + 1
+multiplicity 2, divisors t+x: 4 points
+     curves t+,x+                  minpoly(x) = T^2 + 1                          minpoly(t) = T^2 + 1
+     curves t+,x-                  minpoly(x) = T^2 + 1                          minpoly(t) = T^2 + 1
+     curves t-,x+                  minpoly(x) = T^2 + 1                          minpoly(t) = T^2 + 1
+     curves t-,x-                  minpoly(x) = T^2 + 1                          minpoly(t) = T^2 + 1
+ok   multiplicities: 16 ordinary triple points and 44 nodes, nothing worse: {2: 44, 3: 16}
+
+## 2. Covers.  A cover is given by its group of characters = a group of even subsets T of the 12 curves.
+ok   orders of the character groups: 32, 64, 1024
+X5: |G| = 32, characters != 1: 31
+   sum over characters: p_g = 111, q = 0, chi(O) = 112
+   K = pull-back of O(3,3) (no correction: max discrepancy coefficient c_p = 0), K^2 = 576
+   singular points of the normal cover: 256, all of type A1
+   c_2 of the minimal resolution by Noether: 768
+   quotient double covers Y_T by type (a,b = half bidegree of the branch curve):
+      (a,b)=(1,1) chi=1 p_g=0 q=0  rational                       x 5
+      (a,b)=(2,2) chi=2 p_g=1 q=0  K3                             x 10
+      (a,b)=(3,3) chi=5 p_g=4 q=0  general type                   x 10
+      (a,b)=(4,4) chi=10 p_g=9 q=0  general type                   x 5
+      (a,b)=(5,5) chi=17 p_g=16 q=0  general type                   x 1
+      T={0}              (a,b)=(1,1) chi=1 p_g=0 q=0 rational
+      T={8}              (a,b)=(1,1) chi=1 p_g=0 q=0 rational
+      T={L}              (a,b)=(1,1) chi=1 p_g=0 q=0 rational
+      T={U}              (a,b)=(1,1) chi=1 p_g=0 q=0 rational
+      T={0,8}            (a,b)=(2,2) chi=2 p_g=1 q=0 K3
+      T={0,L}            (a,b)=(2,2) chi=2 p_g=1 q=0 K3
+      T={0,U}            (a,b)=(2,2) chi=2 p_g=1 q=0 K3
+      T={8,L}            (a,b)=(2,2) chi=2 p_g=1 q=0 K3
+      T={8,U}            (a,b)=(2,2) chi=2 p_g=1 q=0 K3
+      T={L,U}            (a,b)=(2,2) chi=2 p_g=1 q=0 K3
+      T={x,t}            (a,b)=(1,1) chi=1 p_g=0 q=0 rational
+      T={0,8,L}          (a,b)=(3,3) chi=5 p_g=4 q=0 general type
+      T={0,8,U}          (a,b)=(3,3) chi=5 p_g=4 q=0 general type
+      T={0,L,U}          (a,b)=(3,3) chi=5 p_g=4 q=0 general type
+      T={0,x,t}          (a,b)=(2,2) chi=2 p_g=1 q=0 K3
+      T={8,L,U}          (a,b)=(3,3) chi=5 p_g=4 q=0 general type
+      T={8,x,t}          (a,b)=(2,2) chi=2 p_g=1 q=0 K3
+      T={L,x,t}          (a,b)=(2,2) chi=2 p_g=1 q=0 K3
+      T={U,x,t}          (a,b)=(2,2) chi=2 p_g=1 q=0 K3
+      T={0,8,L,U}        (a,b)=(4,4) chi=10 p_g=9 q=0 general type
+      T={0,8,x,t}        (a,b)=(3,3) chi=5 p_g=4 q=0 general type
+      T={0,L,x,t}        (a,b)=(3,3) chi=5 p_g=4 q=0 general type
+      T={0,U,x,t}        (a,b)=(3,3) chi=5 p_g=4 q=0 general type
+      T={8,L,x,t}        (a,b)=(3,3) chi=5 p_g=4 q=0 general type
+      T={8,U,x,t}        (a,b)=(3,3) chi=5 p_g=4 q=0 general type
+      T={L,U,x,t}        (a,b)=(3,3) chi=5 p_g=4 q=0 general type
+      T={0,8,L,x,t}      (a,b)=(4,4) chi=10 p_g=9 q=0 general type
+      T={0,8,U,x,t}      (a,b)=(4,4) chi=10 p_g=9 q=0 general type
+      T={0,L,U,x,t}      (a,b)=(4,4) chi=10 p_g=9 q=0 general type
+      T={8,L,U,x,t}      (a,b)=(4,4) chi=10 p_g=9 q=0 general type
+      T={0,8,L,U,x,t}    (a,b)=(5,5) chi=17 p_g=16 q=0 general type
+ok   X5: p_g = 111, q = 0, K^2 = 576, 256 nodes
+X_exc: |G| = 64, characters != 1: 63
+   sum over characters: p_g = 207, q = 0, chi(O) = 208
+   K = pull-back of O(3,3) (no correction: max discrepancy coefficient c_p = 0), K^2 = 1152
+   singular points of the normal cover: 384, all of type A1
+   c_2 of the minimal resolution by Noether: 1344
+   quotient double covers Y_T by type (a,b = half bidegree of the branch curve):
+      (a,b)=(0,1) chi=1 p_g=0 q=0  rational                       x 1
+      (a,b)=(1,0) chi=1 p_g=0 q=0  rational                       x 1
+      (a,b)=(1,1) chi=1 p_g=0 q=0  rational                       x 5
+      (a,b)=(1,2) chi=1 p_g=0 q=0  rational                       x 4
+      (a,b)=(2,1) chi=1 p_g=0 q=0  rational                       x 4
+      (a,b)=(2,2) chi=2 p_g=1 q=0  K3                             x 10
+      (a,b)=(2,3) chi=3 p_g=2 q=0  properly elliptic (kappa = 1)  x 6
+      (a,b)=(3,2) chi=3 p_g=2 q=0  properly elliptic (kappa = 1)  x 6
+      (a,b)=(3,3) chi=5 p_g=4 q=0  general type                   x 10
+      (a,b)=(3,4) chi=7 p_g=6 q=0  general type                   x 4
+      (a,b)=(4,3) chi=7 p_g=6 q=0  general type                   x 4
+      (a,b)=(4,4) chi=10 p_g=9 q=0  general type                   x 5
+      (a,b)=(4,5) chi=13 p_g=12 q=0  general type                   x 1
+      (a,b)=(5,4) chi=13 p_g=12 q=0  general type                   x 1
+      (a,b)=(5,5) chi=17 p_g=16 q=0  general type                   x 1
+      T={0}              (a,b)=(1,1) chi=1 p_g=0 q=0 rational
+      T={8}              (a,b)=(1,1) chi=1 p_g=0 q=0 rational
+      T={L}              (a,b)=(1,1) chi=1 p_g=0 q=0 rational
+      T={U}              (a,b)=(1,1) chi=1 p_g=0 q=0 rational
+      T={t}              (a,b)=(0,1) chi=1 p_g=0 q=0 rational
+      T={x}              (a,b)=(1,0) chi=1 p_g=0 q=0 rational
+      T={0,8}            (a,b)=(2,2) chi=2 p_g=1 q=0 K3
+      T={0,L}            (a,b)=(2,2) chi=2 p_g=1 q=0 K3
+      T={0,U}            (a,b)=(2,2) chi=2 p_g=1 q=0 K3
+      T={0,t}            (a,b)=(1,2) chi=1 p_g=0 q=0 rational
+      T={0,x}            (a,b)=(2,1) chi=1 p_g=0 q=0 rational
+      T={8,L}            (a,b)=(2,2) chi=2 p_g=1 q=0 K3
+      T={8,U}            (a,b)=(2,2) chi=2 p_g=1 q=0 K3
+      T={8,t}            (a,b)=(1,2) chi=1 p_g=0 q=0 rational
+      T={8,x}            (a,b)=(2,1) chi=1 p_g=0 q=0 rational
+      T={L,U}            (a,b)=(2,2) chi=2 p_g=1 q=0 K3
+      T={L,t}            (a,b)=(1,2) chi=1 p_g=0 q=0 rational
+      T={L,x}            (a,b)=(2,1) chi=1 p_g=0 q=0 rational
+      T={U,t}            (a,b)=(1,2) chi=1 p_g=0 q=0 rational
+      T={U,x}            (a,b)=(2,1) chi=1 p_g=0 q=0 rational
+      T={x,t}            (a,b)=(1,1) chi=1 p_g=0 q=0 rational
+      T={0,8,L}          (a,b)=(3,3) chi=5 p_g=4 q=0 general type
+      T={0,8,U}          (a,b)=(3,3) chi=5 p_g=4 q=0 general type
+      T={0,8,t}          (a,b)=(2,3) chi=3 p_g=2 q=0 properly elliptic (kappa = 1)
+      T={0,8,x}          (a,b)=(3,2) chi=3 p_g=2 q=0 properly elliptic (kappa = 1)
+      T={0,L,U}          (a,b)=(3,3) chi=5 p_g=4 q=0 general type
+      T={0,L,t}          (a,b)=(2,3) chi=3 p_g=2 q=0 properly elliptic (kappa = 1)
+      T={0,L,x}          (a,b)=(3,2) chi=3 p_g=2 q=0 properly elliptic (kappa = 1)
+      T={0,U,t}          (a,b)=(2,3) chi=3 p_g=2 q=0 properly elliptic (kappa = 1)
+      T={0,U,x}          (a,b)=(3,2) chi=3 p_g=2 q=0 properly elliptic (kappa = 1)
+      T={0,x,t}          (a,b)=(2,2) chi=2 p_g=1 q=0 K3
+      T={8,L,U}          (a,b)=(3,3) chi=5 p_g=4 q=0 general type
+      T={8,L,t}          (a,b)=(2,3) chi=3 p_g=2 q=0 properly elliptic (kappa = 1)
+      T={8,L,x}          (a,b)=(3,2) chi=3 p_g=2 q=0 properly elliptic (kappa = 1)
+      T={8,U,t}          (a,b)=(2,3) chi=3 p_g=2 q=0 properly elliptic (kappa = 1)
+      T={8,U,x}          (a,b)=(3,2) chi=3 p_g=2 q=0 properly elliptic (kappa = 1)
+      T={8,x,t}          (a,b)=(2,2) chi=2 p_g=1 q=0 K3
+      T={L,U,t}          (a,b)=(2,3) chi=3 p_g=2 q=0 properly elliptic (kappa = 1)
+      T={L,U,x}          (a,b)=(3,2) chi=3 p_g=2 q=0 properly elliptic (kappa = 1)
+      T={L,x,t}          (a,b)=(2,2) chi=2 p_g=1 q=0 K3
+      T={U,x,t}          (a,b)=(2,2) chi=2 p_g=1 q=0 K3
+      T={0,8,L,U}        (a,b)=(4,4) chi=10 p_g=9 q=0 general type
+      T={0,8,L,t}        (a,b)=(3,4) chi=7 p_g=6 q=0 general type
+      T={0,8,L,x}        (a,b)=(4,3) chi=7 p_g=6 q=0 general type
+      T={0,8,U,t}        (a,b)=(3,4) chi=7 p_g=6 q=0 general type
+      T={0,8,U,x}        (a,b)=(4,3) chi=7 p_g=6 q=0 general type
+      T={0,8,x,t}        (a,b)=(3,3) chi=5 p_g=4 q=0 general type
+      T={0,L,U,t}        (a,b)=(3,4) chi=7 p_g=6 q=0 general type
+      T={0,L,U,x}        (a,b)=(4,3) chi=7 p_g=6 q=0 general type
+      T={0,L,x,t}        (a,b)=(3,3) chi=5 p_g=4 q=0 general type
+      T={0,U,x,t}        (a,b)=(3,3) chi=5 p_g=4 q=0 general type
+      T={8,L,U,t}        (a,b)=(3,4) chi=7 p_g=6 q=0 general type
+      T={8,L,U,x}        (a,b)=(4,3) chi=7 p_g=6 q=0 general type
+      T={8,L,x,t}        (a,b)=(3,3) chi=5 p_g=4 q=0 general type
+      T={8,U,x,t}        (a,b)=(3,3) chi=5 p_g=4 q=0 general type
+      T={L,U,x,t}        (a,b)=(3,3) chi=5 p_g=4 q=0 general type
+      T={0,8,L,U,t}      (a,b)=(4,5) chi=13 p_g=12 q=0 general type
+      T={0,8,L,U,x}      (a,b)=(5,4) chi=13 p_g=12 q=0 general type
+      T={0,8,L,x,t}      (a,b)=(4,4) chi=10 p_g=9 q=0 general type
+      T={0,8,U,x,t}      (a,b)=(4,4) chi=10 p_g=9 q=0 general type
+      T={0,L,U,x,t}      (a,b)=(4,4) chi=10 p_g=9 q=0 general type
+      T={8,L,U,x,t}      (a,b)=(4,4) chi=10 p_g=9 q=0 general type
+      T={0,8,L,U,x,t}    (a,b)=(5,5) chi=17 p_g=16 q=0 general type
+ok   X_exc: p_g = 207, q = 0, K^2 = 1152, 384 nodes
+X_max: |G| = 1024, characters != 1: 1023
+   sum over characters: p_g = 2815, q = 0, chi(O) = 2816
+   K = pull-back of O(3,3) (no correction: max discrepancy coefficient c_p = 0), K^2 = 18432
+   singular points of the normal cover: 2048, all of type A1
+   c_2 of the minimal resolution by Noether: 15360
+   quotient double covers Y_T by type (a,b = half bidegree of the branch curve):
+      (a,b)=(0,1) chi=1 p_g=0 q=0  rational                       x 1
+      (a,b)=(1,0) chi=1 p_g=0 q=0  rational                       x 1
+      (a,b)=(1,1) chi=1 p_g=0 q=0  rational                       x 61
+      (a,b)=(1,2) chi=1 p_g=0 q=0  rational                       x 28
+      (a,b)=(2,1) chi=1 p_g=0 q=0  rational                       x 28
+      (a,b)=(2,2) chi=2 p_g=1 q=0  K3                             x 322
+      (a,b)=(2,3) chi=3 p_g=2 q=0  properly elliptic (kappa = 1)  x 70
+      (a,b)=(3,2) chi=3 p_g=2 q=0  properly elliptic (kappa = 1)  x 70
+      (a,b)=(3,3) chi=5 p_g=4 q=0  general type                   x 322
+      (a,b)=(3,4) chi=7 p_g=6 q=0  general type                   x 28
+      (a,b)=(4,3) chi=7 p_g=6 q=0  general type                   x 28
+      (a,b)=(4,4) chi=10 p_g=9 q=0  general type                   x 61
+      (a,b)=(4,5) chi=13 p_g=12 q=0  general type                   x 1
+      (a,b)=(5,4) chi=13 p_g=12 q=0  general type                   x 1
+      (a,b)=(5,5) chi=17 p_g=16 q=0  general type                   x 1
+ok   X_max: 2048 nodes (over the 16 triple points)
+ok   X_max: q = 0 (so q = 0 for every (Z/2)^k cover branched on the twelve curves)
+   X_max: p_g = 2815
+
+## 3. Symmetries of the branch configuration inside (PGL2 x PGL2) . 2
+ok   the group generated by x -> ix and c has order 24 (octahedral)
+number of (alpha, beta, swap) with alpha, beta octahedral preserving {i,-i} and the eight graphs: 64
+ok   the symmetry group of the branch configuration (inside octahedral x octahedral . 2) has order 64
+induced permutations of (D0, D8, DL, DU), by swap flag, with multiplicities:
+   swap=0  (0,8,L,U) -> ('0', '8', 'L', 'U')   x 4
+   swap=0  (0,8,L,U) -> ('0', '8', 'U', 'L')   x 4
+   swap=0  (0,8,L,U) -> ('8', '0', 'L', 'U')   x 4
+   swap=0  (0,8,L,U) -> ('8', '0', 'U', 'L')   x 4
+   swap=0  (0,8,L,U) -> ('L', 'U', '0', '8')   x 4
+   swap=0  (0,8,L,U) -> ('L', 'U', '8', '0')   x 4
+   swap=0  (0,8,L,U) -> ('U', 'L', '0', '8')   x 4
+   swap=0  (0,8,L,U) -> ('U', 'L', '8', '0')   x 4
+   swap=1  (0,8,L,U) -> ('0', '8', 'L', 'U')   x 4
+   swap=1  (0,8,L,U) -> ('0', '8', 'U', 'L')   x 4
+   swap=1  (0,8,L,U) -> ('8', '0', 'L', 'U')   x 4
+   swap=1  (0,8,L,U) -> ('8', '0', 'U', 'L')   x 4
+   swap=1  (0,8,L,U) -> ('L', 'U', '0', '8')   x 4
+   swap=1  (0,8,L,U) -> ('L', 'U', '8', '0')   x 4
+   swap=1  (0,8,L,U) -> ('U', 'L', '0', '8')   x 4
+   swap=1  (0,8,L,U) -> ('U', 'L', '8', '0')   x 4
+image in Sym{0,8,L,U}: 8 permutations
+
+## 4. Pencils of (1,1)-curves containing at least two of the eight branch graphs
+distinct lines through >= 2 graphs: 28
+ok   no line of the P^3 of (1,1)-forms contains three of the eight graphs
+genus of the general fibre component: 2g-2 = |G| * (M.C)/ncomp with M.C = 6 - sum of c_p at the two base points
+   pencil <0+,0->  base points multiplicities [2, 2]   X5: M.C=6 ncomp=2 genus=49 ; X_exc: M.C=6 ncomp=2 genus=97
+   pencil <0+,8+>  base points multiplicities [3, 3]   X5: M.C=6 ncomp=1 genus=97 ; X_exc: M.C=6 ncomp=1 genus=193
+   pencil <0+,8->  base points multiplicities [3, 3]   X5: M.C=6 ncomp=1 genus=97 ; X_exc: M.C=6 ncomp=1 genus=193
+   pencil <0+,L+>  base points multiplicities [2, 2]   X5: M.C=7 ncomp=1 genus=113 ; X_exc: M.C=7 ncomp=1 genus=225
+   pencil <0+,L->  base points multiplicities [2, 2]   X5: M.C=7 ncomp=1 genus=113 ; X_exc: M.C=7 ncomp=1 genus=225
+   pencil <0+,U+>  base points multiplicities [2, 2]   X5: M.C=7 ncomp=1 genus=113 ; X_exc: M.C=7 ncomp=1 genus=225
+   pencil <0+,U->  base points multiplicities [2, 2]   X5: M.C=7 ncomp=1 genus=113 ; X_exc: M.C=7 ncomp=1 genus=225
+   pencil <0-,8+>  base points multiplicities [3, 3]   X5: M.C=6 ncomp=1 genus=97 ; X_exc: M.C=6 ncomp=1 genus=193
+   pencil <0-,8->  base points multiplicities [3, 3]   X5: M.C=6 ncomp=1 genus=97 ; X_exc: M.C=6 ncomp=1 genus=193
+   pencil <0-,L+>  base points multiplicities [2, 2]   X5: M.C=7 ncomp=1 genus=113 ; X_exc: M.C=7 ncomp=1 genus=225
+   pencil <0-,L->  base points multiplicities [2, 2]   X5: M.C=7 ncomp=1 genus=113 ; X_exc: M.C=7 ncomp=1 genus=225
+   pencil <0-,U+>  base points multiplicities [2, 2]   X5: M.C=7 ncomp=1 genus=113 ; X_exc: M.C=7 ncomp=1 genus=225
+   pencil <0-,U->  base points multiplicities [2, 2]   X5: M.C=7 ncomp=1 genus=113 ; X_exc: M.C=7 ncomp=1 genus=225
+   pencil <8+,8->  base points multiplicities [2, 2]   X5: M.C=6 ncomp=2 genus=49 ; X_exc: M.C=6 ncomp=2 genus=97
+   pencil <8+,L+>  base points multiplicities [2, 2]   X5: M.C=7 ncomp=1 genus=113 ; X_exc: M.C=7 ncomp=1 genus=225
+   pencil <8+,L->  base points multiplicities [2, 2]   X5: M.C=7 ncomp=1 genus=113 ; X_exc: M.C=7 ncomp=1 genus=225
+   pencil <8+,U+>  base points multiplicities [2, 2]   X5: M.C=7 ncomp=1 genus=113 ; X_exc: M.C=7 ncomp=1 genus=225
+   pencil <8+,U->  base points multiplicities [2, 2]   X5: M.C=7 ncomp=1 genus=113 ; X_exc: M.C=7 ncomp=1 genus=225
+   pencil <8-,L+>  base points multiplicities [2, 2]   X5: M.C=7 ncomp=1 genus=113 ; X_exc: M.C=7 ncomp=1 genus=225
+   pencil <8-,L->  base points multiplicities [2, 2]   X5: M.C=7 ncomp=1 genus=113 ; X_exc: M.C=7 ncomp=1 genus=225
+   pencil <8-,U+>  base points multiplicities [2, 2]   X5: M.C=7 ncomp=1 genus=113 ; X_exc: M.C=7 ncomp=1 genus=225
+   pencil <8-,U->  base points multiplicities [2, 2]   X5: M.C=7 ncomp=1 genus=113 ; X_exc: M.C=7 ncomp=1 genus=225
+   pencil <L+,L->  base points multiplicities [2, 2]   X5: M.C=6 ncomp=2 genus=49 ; X_exc: M.C=6 ncomp=2 genus=97
+   pencil <L+,U+>  base points multiplicities [3, 3]   X5: M.C=6 ncomp=1 genus=97 ; X_exc: M.C=6 ncomp=1 genus=193
+   pencil <L+,U->  base points multiplicities [3, 3]   X5: M.C=6 ncomp=1 genus=97 ; X_exc: M.C=6 ncomp=1 genus=193
+   pencil <L-,U+>  base points multiplicities [3, 3]   X5: M.C=6 ncomp=1 genus=97 ; X_exc: M.C=6 ncomp=1 genus=193
+   pencil <L-,U->  base points multiplicities [3, 3]   X5: M.C=6 ncomp=1 genus=97 ; X_exc: M.C=6 ncomp=1 genus=193
+   pencil <U+,U->  base points multiplicities [2, 2]   X5: M.C=6 ncomp=2 genus=49 ; X_exc: M.C=6 ncomp=2 genus=97
+for comparison, the fibres x = const (or t = const): M.C = 3; X5: ncomp = 1, genus 49; X_exc: ncomp = 2, genus 49
+
+## 5. All pencils of (1,1)-curves with two base points among the 60 crossing points (not on one fibre)
+(the general member C is a smooth (1,1)-curve; a character T is trivial on C iff every graph of T is a member
+ of the pencil, every fibre of T passes through a base point, and at each base point the number of curves of T
+ through it is even; ncomp = number of such T)
+ok   at most two of the eight graphs pass through any point (so on the (y,w)-base of X_exc every singular point of the branch curve is a double point: nodes and tacnodes only)
+number of such pencils by (genus on X5, genus on X_exc):
+   genus 49 on X5, 97 on X_exc: 4 pencils
+   genus 49 on X5, 113 on X_exc: 2 pencils
+   genus 97 on X5, 193 on X_exc: 200 pencils
+   genus 97 on X5, 209 on X_exc: 64 pencils
+   genus 105 on X5, 209 on X_exc: 768 pencils
+   genus 105 on X5, 225 on X_exc: 128 pencils
+   genus 113 on X5, 225 on X_exc: 400 pencils
+   genus-49 pencil on X5 (genus 97 on X_exc): base points on curves ('0+', '0-') and ('0+', '0-'); minimal polynomials of their coordinates: (T, T) and (oo, oo)
+   genus-49 pencil on X5 (genus 97 on X_exc): base points on curves ('8+', '8-') and ('8+', '8-'); minimal polynomials of their coordinates: (T, oo) and (oo, T)
+   genus-49 pencil on X5 (genus 97 on X_exc): base points on curves ('L+', 'L-') and ('L+', 'L-'); minimal polynomials of their coordinates: (T - 1, T - 1) and (T + 1, T + 1)
+   genus-49 pencil on X5 (genus 97 on X_exc): base points on curves ('U+', 'U-') and ('U+', 'U-'); minimal polynomials of their coordinates: (T - 1, T + 1) and (T + 1, T - 1)
+   genus-49 pencil on X5 (genus 113 on X_exc): base points on curves ('t+', 'x+') and ('t-', 'x-'); minimal polynomials of their coordinates: (T^2 + 1, T^2 + 1) and (T^2 + 1, T^2 + 1)
+   genus-49 pencil on X5 (genus 113 on X_exc): base points on curves ('t-', 'x+') and ('t+', 'x-'); minimal polynomials of their coordinates: (T^2 + 1, T^2 + 1) and (T^2 + 1, T^2 + 1)
+ok   six (1,1)-pencils of genus 49 on X5 (with the two rulings: eight fibrations of genus 49); on X_exc every (1,1)-pencil of this kind has genus >= 97, the two rulings have genus 49
+# matches

@@ -1,0 +1,6 @@
+(18313,120): 2 tuple(s) [[1, 2, 1, 335351569], [1, 2, 670703138, 2]], killing good primes [61]; closed (conditional) by: Sig+ of (18313,120); Sig+ exact bound: rank <= 3
+(20056,19825): 2 tuple(s) [[2, 1, 1, 1], [2, 1, 2, 2]], killing good primes [17]; closed (conditional) by: Sig- of (20056,19825), E of (39881,231); Sig- exact bound: rank <= 3
+(18433,18193): 2 tuple(s) [[2, 670703138, 2, 1], [335351569, 1, 2, 1]], killing good primes [61]; closed (conditional) by: Sig+ of (18313,120)
+(23725,12348): 2 tuple(s) [[1, 2, 2, 820805042], [1, 2, 410402521, 1]], killing good primes [61]; closed (conditional) by: Sig- of (23725,12348), D1 of (36073,11377), Sig+ of (36073,11377); Sig- exact bound: rank <= 1
+(26125,20301): 8 tuple(s) [[1, 1, 2, 7], [1, 1, 2, 167], [1, 1, 14, 1], [1, 1, 334, 1], [2, 2, 2, 7], [2, 2, 2, 167], [2, 2, 14, 1], [2, 2, 334, 1]], killing good primes [37, 61]; closed (conditional) by: E of (23213,2912)
+(58391,4960): 2 tuple(s) [[1, 2, 15266, 98546], [1, 2, 49273, 7633]], killing good primes [37]; closed (conditional) by: E of (58391,4960), Sig- of (58391,4960), D1 of (63351,53431), Sig+ of (63351,53431); Sig- exact bound: rank <= 5

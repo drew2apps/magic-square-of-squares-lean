@@ -1,0 +1,25 @@
+E_08 = W_{B,A}, E_LU = W_{A,B}, E_LU = twist of E_08 by -1: at all 10 ratios: True
+Gamma_{A,B}      against E_08: not isogenous, also not up to twist  (10 of 10 ratios)
+Gamma_{A,B}      against E_LU: not isogenous, also not up to twist  (10 of 10 ratios)
+Gamma_{A,B}      against E+  : not isogenous, also not up to twist  (10 of 10 ratios)
+Gamma_{A,B}      against E-  : not isogenous, also not up to twist  (10 of 10 ratios)
+Gamma_{A^2,B^2}  against E_08: not isogenous, also not up to twist  (10 of 10 ratios)
+Gamma_{A^2,B^2}  against E_LU: not isogenous, also not up to twist  (10 of 10 ratios)
+Gamma_{A^2,B^2}  against E+  : not isogenous, also not up to twist  (10 of 10 ratios)
+Gamma_{A^2,B^2}  against E-  : not isogenous, also not up to twist  (10 of 10 ratios)
+Gamma_{A^3,B^3}  against E_08: not isogenous, also not up to twist  (10 of 10 ratios)
+Gamma_{A^3,B^3}  against E_LU: not isogenous, also not up to twist  (10 of 10 ratios)
+Gamma_{A^3,B^3}  against E+  : not isogenous, also not up to twist  (10 of 10 ratios)
+Gamma_{A^3,B^3}  against E-  : not isogenous, also not up to twist  (10 of 10 ratios)
+E+ and E- have exactly one rational point of order 2 at every ratio tested; E_08, E_LU, Gamma have three.
+Y^2 = X(X + m^4)(X + n^4) is the quotient of E_08 by (0,0) and lies in the isogeny class of E_08: 12 of 12 ratios
+square-type ratios among them: [(4, 3), (12, 5), (15, 8), (24, 7), (21, 20)] ; torsion of Gamma_{m^2,n^2} there: [(8, 2), (8, 2), (8, 2), (8, 2), (8, 2)]
+Gamma_{m^1,n^1} against E+   at the 5 square-type ratios: not isogenous, also not up to twist
+Gamma_{m^1,n^1} against E-   at the 5 square-type ratios: not isogenous, also not up to twist
+Gamma_{m^1,n^1} against E_08 at the 5 square-type ratios: not isogenous, also not up to twist
+Gamma_{m^1,n^1} against E_LU at the 5 square-type ratios: not isogenous, also not up to twist
+Gamma_{m^3,n^3} against E+   at the 5 square-type ratios: not isogenous, also not up to twist
+Gamma_{m^3,n^3} against E-   at the 5 square-type ratios: not isogenous, also not up to twist
+Gamma_{m^3,n^3} against E_08 at the 5 square-type ratios: not isogenous, also not up to twist
+Gamma_{m^3,n^3} against E_LU at the 5 square-type ratios: not isogenous, also not up to twist
+# matches

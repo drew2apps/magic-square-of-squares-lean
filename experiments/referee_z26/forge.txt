@@ -1,0 +1,14 @@
+RAN    : (223, 167): G + T1 (also a generator) -> status closed amax 39 onC ['0']
+RAN    : (223, 167): -G -> status closed amax 39 onC ['0']
+REFUSED: (223, 167): 5G + T2 -> ('saturation not shown at', [5])
+REFUSED: (223, 167): 101G (index exactly at the bound) -> the height search would go beyond 50000: refused (need too large)
+RAN    : (223, 167): classifier calls t=+-1 a SOLUTION -> status ALERT amax 39 onC ['0']
+RAN    : (609, 200): G + T1 (also a generator) -> status closed amax 18 onC ['-1', '1']
+RAN    : (609, 200): -G -> status closed amax 18 onC ['-1', '1']
+REFUSED: (609, 200): 5G + T2 -> the height search would go beyond 50000: refused (need too large)
+REFUSED: (609, 200): 101G (index exactly at the bound) -> the height search would go beyond 50000: refused (need too large)
+RAN    : (609, 200): classifier calls t=+-1 a SOLUTION -> status ALERT amax 18 onC ['-1', '1']
+REFUSED: (861, 620): other open ratio / partner -> ('rank not shown to be 1', 1, 3)
+REFUSED: (627, 364): other open ratio / partner -> ('rank not shown to be 1', 1, 2)
+REFUSED: (440, 279): other open ratio / partner -> ('rank not shown to be 1', 1, 4)
+REFUSED: (1481, 241): other open ratio / partner -> ('rank not shown to be 1', 1, 3)

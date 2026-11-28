@@ -1,0 +1,31 @@
+local_bf.py --mutation: the same descent WITHOUT the scaling by units of Z_p (only lam = 1). A degenerate tuple removed means the unscaled test is unsound. Written by an AI model; not read by a person.
+  (195,28) four without scaling: 2 survivors; degenerate tuples removed: 0 of 2
+  (195,28) five without scaling: 2 survivors; degenerate tuples removed: 0 of 2
+  (223,167) four without scaling: 2 survivors; degenerate tuples removed: 0 of 2
+  (223,167) five without scaling: 2 survivors; degenerate tuples removed: 0 of 2
+  (440,279) four without scaling: 2 survivors; degenerate tuples removed: 0 of 2
+  (440,279) five without scaling: 2 survivors; degenerate tuples removed: 0 of 2
+  (609,200) four without scaling: 2 survivors; degenerate tuples removed: 0 of 2
+  (609,200) five without scaling: 2 survivors; degenerate tuples removed: 0 of 2
+  (627,364) four without scaling: 2 survivors; degenerate tuples removed: 0 of 2
+  (627,364) five without scaling: 2 survivors; degenerate tuples removed: 0 of 2
+  (719,161) four without scaling: 2 survivors; degenerate tuples removed: 0 of 2
+  (719,161) five without scaling: 2 survivors; degenerate tuples removed: 0 of 2
+  (809,409) four without scaling: 2 survivors; degenerate tuples removed: 0 of 2
+  (809,409) five without scaling: 2 survivors; degenerate tuples removed: 0 of 2
+  (861,620) four without scaling: 2 survivors; degenerate tuples removed: 0 of 2
+  (861,620) five without scaling: 2 survivors; degenerate tuples removed: 0 of 2
+  (991,263) four without scaling: 2 survivors; degenerate tuples removed: 0 of 2
+  (991,263) five without scaling: 2 survivors; degenerate tuples removed: 0 of 2
+  so on these nine ratios the end result does not show the scaling: the degenerate points (1, 1), (-1, 1), (0, 1), (1, 0) need no unit. Where it does show, one prime at a time (the selftest's ratios and primes):
+    (195,28) four: class tuples of every primitive pair missing without scaling: 2: 28 of 56; 5: 34 of 68; 13: 38 of 76; 17: 40 of 82; 29: 49 of 102
+    (195,28) five: class tuples of every primitive pair missing without scaling: 2: 28 of 56; 5: 44 of 88; 13: 50 of 100; 17: 46 of 94; 29: 59 of 118
+    (609,200) four: class tuples of every primitive pair missing without scaling: 2: 32 of 64; 5: 39 of 80; 13: 37 of 78; 17: 40 of 82; 29: 40 of 80
+    (609,200) five: class tuples of every primitive pair missing without scaling: 2: 32 of 64; 5: 49 of 100; 13: 44 of 92; 17: 46 of 94; 29: 52 of 104
+    (861,620) four: class tuples of every primitive pair missing without scaling: 2: 28 of 56; 5: 34 of 68; 13: 37 of 78; 17: 40 of 82; 29: 49 of 102
+    (861,620) five: class tuples of every primitive pair missing without scaling: 2: 28 of 56; 5: 44 of 88; 13: 44 of 92; 17: 46 of 94; 29: 60 of 120
+    (991,263) four: class tuples of every primitive pair missing without scaling: 2: 24 of 56; 13: 34 of 76; 17: 40 of 82
+    (991,263) five: class tuples of every primitive pair missing without scaling: 2: 24 of 56; 13: 46 of 100; 17: 46 of 94
+    (820,799) four: class tuples of every primitive pair missing without scaling: 2: 28 of 56; 5: 34 of 68; 13: 38 of 78; 17: 39 of 78; 29: 49 of 102
+    (820,799) five: class tuples of every primitive pair missing without scaling: 2: 28 of 56; 5: 44 of 88; 13: 45 of 92; 17: 51 of 102; 29: 60 of 120
+  the unscaled allowed set is smaller than the true one at 46 of 76 (ratio, system, prime) tried

@@ -1,0 +1,8 @@
+(i),(ii) hypotenuses m*p^k tested: 2840 ok
+(iii) y = +-i rho^(even n) on 282 points: ok
+(iv) brute force, c <= 3000 with at most one prime = 1 mod 4: 2659 hypotenuses ok
+(v) c = 65: 4 distinct 2*areas (not covered by Lemma R1)
+(v) c = 325: 7 distinct 2*areas (not covered by Lemma R1)
+(v) c = 1105: 13 distinct 2*areas (not covered by Lemma R1)
+(v) c = 5525: 22 distinct 2*areas (not covered by Lemma R1)
+# matches

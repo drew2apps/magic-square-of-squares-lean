@@ -1,0 +1,4 @@
+box m <= 100, |u|, v <= 200: cases {'pts L square': 123094, 'L0a': 45232, 'L1': 129208, 'pts F0,F8 squares': 9745, 'v = 0 points': 6086, 'L6': 25794, 'L6 q|u': 8214, 'u = 0 points': 3043, 'L0c': 3141, 'L5': 3141, 'L5 v even': 2072, 'L5 u even': 1069, 'L5 s=2': 34, 'L0b': 17766, 'pts F0,F8 with uv != 0': 616, 'L5 uv!=0': 132, 'L6 uv!=0': 1566, 'L4': 164, 'L2': 1216, 'pts all four': 72, 'L0d': 27008, 'L3': 24308}
+failures: {}; first examples: {}
+L8 identities: [True, True, True, True]
+# matches

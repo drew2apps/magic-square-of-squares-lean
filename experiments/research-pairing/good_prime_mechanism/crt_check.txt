@@ -1,0 +1,5 @@
+M = 82101866951584879688289000 (26 digits); tuples of t = 1, -1 at the ratio 4:3: [(2, 1, 1, 7), (2, 1, 14, 2)]
+local test at the 18 primes <= 61, 20 ratios, 2 tuples: 720 of 720 (ratio, prime, tuple) cases allowed
+good primes p = 1 (4), 61 < p < 3000, that kill the tuple: between 8 and 21 per (ratio, tuple), mean 16.4
+first good prime above 61 that kills: 73:20 89:16 101:2 173:2
+# matches

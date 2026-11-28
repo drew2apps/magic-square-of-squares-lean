@@ -704,10 +704,16 @@ jobs:
     # Run 11 (tiers C and D, not counted): a separate AI research session's pairing notes and explorations with their
     # reviews (experiments/research-pairing/note2, explore3-5; referee_z13 to z16), the genus-3 quotient (genus3), Fisher's
     # pairings on I5's curves (conductor-t11), the (627,364) search over Q(i) (conductor-t13) and roadmap I with review
-    # z17 (roadmap-i, referee_z17). A job of its own so that descents stays under its time limit. About 30 minutes.
+    # z17 (roadmap-i, referee_z17). A job of its own so that descents stays under its time limit. Run 13 adds research
+    # rounds 6 and 7, the long-running session's checkpoints 1-2 and build agent B2's ea_dm, with reviews z18 to z26
+    # (about 27 minutes more here). The whole job took 37 minutes on a clean dry run here (2198 s at 6f9598b); the part
+    # before run 13 took about 10 minutes here and was noted as about 30 minutes for GitHub's runner, so at that ratio
+    # the job could take about 110 minutes there (37 x 3): the limit was 90 minutes and is 180 now. Run 14 adds research
+    # round 8, checkpoints 1-4 of round 14 and reviews z27 to z31 (395 s on a clean dry run of the new lines here, at
+    # 644b980, so about 44 minutes in all here; the limit stays 180).
     if: github.event_name != 'push' || startsWith(github.ref, 'refs/tags/') || contains(github.event.head_commit.message, '[full ci]')
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
@@ -717,6 +723,8 @@ jobs:
         shell: bash
         run: |
           set -e -o pipefail
+          # the committed outputs were made with sympy's gmpy ground types (as in descents; this job installs no python-flint)
+          export SYMPY_GROUND_TYPES=gmpy
           pip install -q -r scripts/g1_full/requirements.txt
           pip install -q sympy==1.14.0
           W="$GITHUB_WORKSPACE"
@@ -746,8 +754,8 @@ jobs:
           d $G genus3_rank_upper.txt -I genus3_rank_upper.py
           for s in verify_swap_and_genus3 genus3_ranks kcurve_not_qcurve; do d $G/session $s.txt -I $s.py; done
           d $G/session isogeny_classes_627_364.txt -I isogeny_classes.py
-          # Fisher's pairings on the nine curves of I5 (build agent t11; each prints '# matches')
-          for c in "E1(10512,145)-" "Sig+(22057,2351)" "E1(4440,2231)" "E1(8249,3720)" "E1(3540,2581)" "D1(12007,1799)" "E1(6480,4961)" "Sig+(12204,9853)" "E1(10512,145)+"; do
+          # Fisher's pairings on the nine curves of I5 (build agent t11) and, since run 13, Sig+(18313,120) (r12c); each prints '# matches'
+          for c in "E1(10512,145)-" "Sig+(22057,2351)" "E1(4440,2231)" "E1(8249,3720)" "E1(3540,2581)" "D1(12007,1799)" "E1(6480,4961)" "Sig+(12204,9853)" "E1(10512,145)+" "Sig+(18313,120)"; do
             hm experiments/conductor-t11 -I t11_theta.py "$c"
           done
           hm experiments/conductor-t11 -I t11_theta.py --negative
@@ -761,7 +769,7 @@ jobs:
           d $T certify.txt certify.py search_E_H50000_coset.json search_E3_H50000_coset.json search_E3_H100000_from50000_cosetA.json search_E3_H100000_from50000_cosetB.json search_E_alt_H10000_coset.json search_E3_alt_H10000_coset.json search_E_H2000_torsion.json search_E3_H2000_torsion.json search_E_alt_H2000_torsion.json search_E3_alt_H2000_torsion.json
           # roadmap I (a separate long-running AI session) and review z17
           R=experiments/roadmap-i
-          hm $R/i1 i1_laws.py; hm $R/i1 i1_laws.py --negative; hm $R/i1 i1_negative.py
+          hm $R/i1 i1_laws.py; hm $R/i1 i1_laws.py --negative; hm $R/i1 -I i1_negative.py
           hm $R/i2 i2_residual.py --negative
           hm $R/i3 i3_scan.py --negative
           hm $R/i4 i4_exchange.py --negative
@@ -771,9 +779,106 @@ jobs:
           for p in a b c e; do hm experiments/referee_z17 -I z17_neither.py $p; done
           # review z15 (exploration 4: the 937 ratios, the ghost shape, cosets, tier A)
           for s in z15_shapes z15_shapes2 z15_shapes3 z15_partners z15_tierA z15_compare z15_ghostsample z15_rankbound z15_residual_all; do d experiments/referee_z15 $s.txt -I $s.py; done
+          # ---- run 13 (not released; tiers C and D, not counted): research rounds 6 and 7, the long-running session's
+          # checkpoints 1-2, and their reviews z18 to z25 (reviews/review_z18.md ... review_z25.md; experiments/referee_z18 ... z25).
+          # Times are this machine's (shared cores); every script below takes under 5 minutes.
+          # dp DIR EXPECTED ARGS...: as d, with PARI's stack notice also removed from EXPECTED (some committed outputs contain it)
+          dp() { local dir="$1" out="$2"; shift 2; (cd "$W/$dir" && python3 "$@" 2>/tmp/d.err | grep -v 'PARI stack' | diff - <(grep -v 'PARI stack' "$out")) || { echo "== $dir: $*"; tail -40 /tmp/d.err; exit 1; }; }
+          RP=experiments/research-pairing
+          # review z18: Fisher's Theta_4 on y^2 = x(x+161^2)(x-719^2), the curve of (440,279) and (719,161) (round 6 and r12e)
+          A=$RP/theta4_440_279
+          d $A theta4_E1.txt -I theta4_E1.py                     # 15 s ('# matches' there is on the result, so the file is compared)
+          d $A theta4_controls.txt -I theta4_controls.py         # 60 s
+          hm experiments/r12e -I e_theta.py                      # 65 s
+          hm experiments/r12e -I e_theta.py --negative           # 3 s
+          Z=experiments/referee_z18
+          for w in phi2 phi1; do d $Z check_B_class_$w.txt -I check_B_class.py $w; done            # 5 s, 8 s
+          for w in A B phi2 phi1; do d $Z hensel_recheck_$w.txt -I hensel_recheck.py $w 600; done  # 50-85 s each
+          d $Z selmer_own.txt -I selmer_own.py                                                     # 80 s
+          for a in "1 17_9" "0 17_9" "2 17_9" "0 202_9" "0 m13_199"; do hm $Z -I ctrl_B_orient.py $a; done   # 14-48 s each
+          # review z19: the pairing on the five-form problem; law (b), Theorems A and F (round 6)
+          F=$RP/five_form_pairing; T=$RP/family_theorem
+          dp $F check_curves.txt -I check_curves.py              # 5 s
+          dp $F analyse.txt -I analyse.py; dp $F analyse2.txt -I analyse2.py
+          dp $T lawb_check.txt -I lawb_check.py 4000             # 5 s
+          dp $T shapes_family.txt -I shapes_family.py 10         # 2 min
+          hm experiments/referee_z19 -I z19_sym.py; hm experiments/referee_z19 -I z19_thmA.py
+          d experiments/referee_z19 z19_lemma3.txt -I z19_lemma3.py   # 70 s
+          # review z20: revision 4 of the pairing note, the corrected explorations (round 6)
+          dp $RP/note4 h2_check.txt -I h2_check.py                # 3 s
+          d $RP/note4 prior_art_curves.txt -I prior_art_curves.py
+          dp $RP/explore_rev rank0.txt -I rank0.py                # 15 s
+          Z=experiments/referee_z20
+          test "$(cd "$W" && python3 -I $Z/z20_h2_negative.py 2>/dev/null | tail -1)" = '# negative tests refused'      # 16 s
+          test "$(cd "$W" && python3 -I $Z/z20_rank0_negative.py 2>/dev/null | tail -1)" = '# negative tests refused'   # 40 s
+          d $Z z20_prior_art.txt -I z20_prior_art.py
+          TD=$(mktemp -d); hm $Z -I drive_indep.py "$TD/indep.jsonl"; diff "$TD/indep.jsonl" "$W/$Z/indep.jsonl"; rm -rf "$TD"   # 20 s
+          # review z21: the local step by exhaustion (r12a), (18313,120) (r12c; its t11 curve is in the loop above), I8's tier A
+          for a in --selftest four five --mutation; do hm experiments/r12a -I local_bf.py $a; done   # 150, 136, 245, 159 s
+          hm experiments/r12a -I local_bf_compare.py              # 275 s (runs tuple_descent.py and indep_class.py)
+          hm experiments/r12c -I close_18313_exact.py             # 42 s
+          hm experiments/r12c -I close_18313_exact.py --negative  # 115 s
+          hm $R/i8 -I i8_tierA.py                                 # 2 s
+          N9="195,28 223,167 440,279 609,200 627,364 719,161 809,409 861,620 991,263"
+          d experiments/referee_z21 my_five.txt -I my_local.py five $N9; d experiments/referee_z21 my_four.txt -I my_local.py four $N9   # 6 s, 5 s
+          # review z22: Theorem S and Lemma R1 (round 7)
+          dp $RP/sunit_theorem sunit_check.txt -I sunit_check.py  # 2 s
+          d experiments/referee_z22 r1_check.txt -I r1_check.py; d experiments/referee_z22 indep_search_20000.txt -I indep_search.py 20000
+          # review z23: the pairing conjecture, Theorems E and G (round 7)
+          P=$RP/pairing_conjecture
+          dp $P laws_check.txt -I laws_check.py; dp $P leftover.txt -I leftover.py   # 3 s, 28 s
+          dp $P family_counts.txt -I family_counts.py             # 70 s
+          dp $P family_verify.txt -I family_verify.py             # 3.5 min
+          Z=experiments/referee_z23
+          for s in "z23_sym.py" "z23_exc.py 3000" "z23_local.py 30 1" "z23_local_selftest.py" "z23_g.py 5000 0" "z23_cmp.py 300" "z23_excG.py 20000" "z23_fam.py 100000 1000" "z23_937.py" "z23_937g.py" "z23_classcrit.py" "z23_classes.py"; do hm $Z -I $s; done   # about 1 min
+          TD=$(mktemp -d); gcc -O2 -o "$TD/brute4" "$W/$Z/brute4.c" -lm; "$TD/brute4" 1000 300 2>/dev/null | diff - "$W/$Z/brute4_1000_300.txt"; rm -rf "$TD"   # 20 s
+          test "$(cd "$W/$Z" && python3 -I z23_brute_check.py brute4_1000_300.txt 2>/dev/null | tail -1)" = 'non-trivial or failing: [] 0'
+          # review z24: the X_exc geometry (round 7)
+          X=$RP/xexc_geometry
+          for s in branch qcheck fibres; do d $X $s.txt -I $s.py; done   # 1 s, 1 s, 6 s (fibres prints PARI's ellrank bounds: version-sensitive)
+          Z=experiments/referee_z24
+          d $Z indep.txt -I indep.py; d $Z magic_check.txt -I magic_check.py; d $Z qgcd2_43_59.txt -I qgcd2.py 43 59
+          # review z25: the sets D_j of GaussValuation.lean against the programs' sets
+          Z=experiments/referee_z25
+          d $Z dsets_check.txt -I dsets_check.py ../../scripts/second_descent/indep_class.py ../../scripts/gauss_descent/gauss_descent.py
+          test "$(cd "$W/$Z" && python3 -I dsets_neg.py dsets_check.py 2>/dev/null | tail -1)" = 'negative tests OK'
+          # build agent B2: Demjanenko-Manin on E_a with two maps (experiments/ea_dm/; review z26: holds)
+          for a in "ea_dm.py" "ea_dm.py --negative" "ea_rank_z7.py" "ea_rank_table.py"; do hm experiments/ea_dm -I $a; done   # 10 s, 60 s, 6 s, 12 s
+          d experiments/referee_z26 iso195_exact.txt -I iso195_exact.py   # 10 s: (195,28) directly, review z26
+          # ---- run 14 (not released; tiers C and D, not counted): research round 8 (sunit_r1, sunit_r2, good_prime_mechanism,
+          # xexc_curves) and the long-running session's checkpoints 1-4 (l2-exceptional, l3-killing-prime, l4-few-primes), with
+          # their reviews z27 to z31 (reviews/review_z27.md ... review_z31.md; experiments/referee_z27, z28, z29, z31). Run with -B
+          # (no __pycache__ in the tree). FewSplitPrimes.lean (tier A, review z32) is in the jobs build and audit, not here.
+          S1=$RP/sunit_r1; S2=$RP/sunit_r2; GP=$RP/good_prime_mechanism; L2=experiments/l2-exceptional; L4=experiments/l4-few-primes
+          d . $S1/s1_check.txt -I -B $S1/s1_check.py; d . $S1/p2q_identity.txt -I -B $S1/p2q_identity.py        # 0.4 s, 1 s
+          d . $S2/s2_setup_check.txt -I -B $S2/s2_setup_check.py    # 0.1 s
+          d . $S2/s2_patterns.txt -I -B $S2/s2_patterns.py          # 0.7 s ('# matches' there checks only e = pq, so the whole file is compared; review z28)
+          dp . $S2/s2_rule_checks.txt -I -B $S2/s2_rule_checks.py   # 4 s
+          d . $S2/s2_p2q.txt -I -B $S2/s2_p2q.py                    # 3 s
+          d . $S2/s2_search.txt -I -B $S2/s2_search.py              # 31 s
+          dp . $GP/crt_check.txt -I -B $GP/crt_check.py             # 5 s
+          for a in g2_dist uncovered25 good_direct good_model; do dp . $GP/$a.txt -I -B $GP/$a.py; done   # 38 s
+          dp . $GP/theorem_e_t1.txt -I -B $GP/theorem_e.py t1; dp . $GP/theorem_e_t2b.txt -I -B $GP/theorem_e.py t2b   # 35 s (t2a, 166 s, in no job)
+          d . $RP/xexc_curves/specialise.txt -I -B $RP/xexc_curves/specialise.py   # 3 s (PARI's ellrank bounds: version-sensitive)
+          test "$(cd "$W" && python3 -I -B $L4/l4_brute.py 2>/dev/null | tail -1)" = '# l4_brute.txt matches'        # 45 s (compiles l4_search.c in a temporary folder)
+          test "$(cd "$W" && python3 -I -B $L2/exc_compare.py 2>/dev/null | tail -1)" = '# exc_compare.txt matches'   # 10 s (compiles exc_search.c in a temporary folder)
+          d . $L2/exc_coverage_1e6.txt -I -B $L2/exc_coverage.py 1000000 1000000   # 2 s
+          test "$(cd "$W" && python3 -I -B experiments/l3-killing-prime/l3_table.py 2>/dev/null | tail -2 | tr '\n' ' ')" = '# l3_table.txt matches # l3_plot.svg matches '   # 0.1 s
+          Z=experiments/referee_z27
+          for s in p2q_reduction supports_indep rank_check certify_ruleE rules_PQ_indep indep_two_primes; do dp $Z $s.txt -I -B $s.py; done   # about 2.5 min
+          Z=experiments/referee_z28
+          for s in z28_patterns z28_search z28_ultra z28_sieve; do d $Z $s.txt -I -B $s.py; done   # about 40 s
+          Z=experiments/referee_z29
+          for s in propN_check klein_check branch_effect hw_threshold disc8 law_q spot25; do d $Z $s.txt -I -B $s.py; done   # about 20 s
+          d $Z my_cand_400.txt -I -B my_cand.py 400; d $Z my_t1_100_200.txt -I -B my_t1.py 100 200; d $Z gen_f0f8_500_100000.txt -I -B gen_f0f8.py 500 100000   # 14 s
+          dp $Z my_t2b.txt -I -B my_t2.py b                          # 26 s (my_t2.py a, 224 s, in no job)
+          Z=experiments/referee_z31
+          d $Z z31_indep_two_600_3_3.txt -I -B z31_indep.py two 600 3 3; d $Z z31_indep_one_3000_12.txt -I -B z31_indep.py one 3000 12   # 4 s
+          TD=$(mktemp -d); gcc -O2 -o "$TD/plant" "$W/$Z/z31_plant.c" -lm; for a in "twop 60 3 3" "two 20 3 3"; do "$TD/plant" $a | diff - "$W/$Z/z31_plant_${a// /_}.txt"; done; rm -rf "$TD"   # 1 s
           cd "$W"
-          # no program of this job may rewrite a committed file
+          # no program of this job may rewrite a committed file, or leave a new file (git diff does not see untracked files)
           git diff --exit-code
+          test -z "$(git status --porcelain)" || { git status --porcelain; exit 1; }
 
   last-pair:
     # LAST_PAIR.md: the argument for (627,364) and (991,263). An experiment, not counted in the census. This job reruns every

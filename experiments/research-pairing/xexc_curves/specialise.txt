@@ -1,0 +1,44 @@
+## E_mix over Q(x)
+   irreducible non-constant factors of (e1-e2)(e1-e3)(e2-e3): ['x - 1', 'x', 'x + 1', 'x^4 - 2*x^3 + 2*x^2 + 2*x + 1', 'x^4 + 2*x^3 + 2*x^2 - 2*x + 1']; content 32
+ok   the content is, up to sign, a power of 2
+   specialisations x = a/b meeting the criterion, examined in order until five have rank <= 1: 11
+   x = 5/2 (ratio 5:2): criterion holds, PARI upper bound for the rank over Q: 1
+   x = 6/1 (ratio 6:1): criterion holds, PARI upper bound for the rank over Q: 1
+   x = 7/3 (ratio 7:3): criterion holds, PARI upper bound for the rank over Q: 1
+   x = 7/5 (ratio 7:5): criterion holds, PARI upper bound for the rank over Q: 1
+   x = 10/7 (ratio 10:7): criterion holds, PARI upper bound for the rank over Q: 1
+ok   E_mix over Q(x): rank over the function field <= 1 (five specialisations)
+## E_mix over Q(y)
+   irreducible non-constant factors of (e1-e2)(e1-e3)(e2-e3): ['x - 1', 'x', 'x + 1', 'x^2 - 2*x - 1', 'x^2 + 2*x - 1', 'x^8 - 4*x^7 + 4*x^6 + 28*x^5 + 6*x^4 - 28*x^3 + 4*x^2 + 4*x + 1', 'x^8 + 4*x^7 + 4*x^6 - 28*x^5 + 6*x^4 + 28*x^3 + 4*x^2 - 4*x + 1']; content 64
+ok   the content is, up to sign, a power of 2
+   specialisations y = a/b meeting the criterion, examined in order until five have rank <= 3: 17
+   y = 7/6 (ratio 13:84): criterion holds, PARI upper bound for the rank over Q: 3
+   y = 10/7 (ratio 51:140): criterion holds, PARI upper bound for the rank over Q: 3
+   y = 12/1 (ratio 143:24): criterion holds, PARI upper bound for the rank over Q: 3
+   y = 12/11 (ratio 23:264): criterion holds, PARI upper bound for the rank over Q: 3
+   y = 13/10 (ratio 69:260): criterion holds, PARI upper bound for the rank over Q: 3
+ok   E_mix over Q(y): rank over the function field <= 3 (five specialisations)
+## E_c1 over Q(x)
+   irreducible non-constant factors of (e1-e2)(e1-e3)(e2-e3): ['x - 1', 'x', 'x + 1', 'x^2 + 1']; content 32
+ok   the content is, up to sign, a power of 2
+   specialisations x = a/b meeting the criterion, examined in order until five have rank <= 1: 11
+   x = 5/2 (ratio 5:2): criterion holds, PARI upper bound for the rank over Q: 1
+   x = 6/5 (ratio 6:5): criterion holds, PARI upper bound for the rank over Q: 1
+   x = 7/3 (ratio 7:3): criterion holds, PARI upper bound for the rank over Q: 1
+   x = 7/6 (ratio 7:6): criterion holds, PARI upper bound for the rank over Q: 1
+   x = 10/7 (ratio 10:7): criterion holds, PARI upper bound for the rank over Q: 1
+ok   E_c1 over Q(x): rank over the function field <= 1 (five specialisations)
+## E_c2 over Q(x)
+   irreducible non-constant factors of (e1-e2)(e1-e3)(e2-e3): ['x - 1', 'x', 'x + 1', 'x^2 + 1']; content 4096
+ok   the content is, up to sign, a power of 2
+   specialisations x = a/b meeting the criterion, examined in order until five have rank <= 1: 10
+   x = 5/2 (ratio 5:2): criterion holds, PARI upper bound for the rank over Q: 1
+   x = 7/3 (ratio 7:3): criterion holds, PARI upper bound for the rank over Q: 1
+   x = 7/6 (ratio 7:6): criterion holds, PARI upper bound for the rank over Q: 1
+   x = 8/5 (ratio 8:5): criterion holds, PARI upper bound for the rank over Q: 1
+   x = 10/3 (ratio 10:3): criterion holds, PARI upper bound for the rank over Q: 1
+ok   E_c2 over Q(x): rank over the function field <= 1 (five specialisations)
+
+Given the criterion and the lower bounds of emix_rank.py: rank E_mix(Q(x)) = 1, rank E_mix(Q(y)) = 3,
+rank E_c1(Q(x)) = rank E_c2(Q(x)) = 1 (and the same over Q(y), emix_rank.py section 1).
+# matches

@@ -1,7 +1,7 @@
 import sys, os, io, contextlib
 from fractions import Fraction as Fr
 from math import isqrt
-REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..'))
 sys.path.insert(0, os.path.join(REPO, 'experiments', 'census-wide')); sys.path.insert(0, os.path.join(REPO, 'scripts', 'g1_full'))
 sys.path.insert(0, os.path.join(REPO, 'experiments', 'census2000'))
 _argv = sys.argv; sys.argv = [sys.argv[0]]
@@ -15,7 +15,7 @@ CURVES = [('E1(3540,2581)', 'E1', 3540, 2581, -11740078), ('E1(4440,2231)', 'E1'
           ('E1(6480,4961)', 'E1', 6480, 4961, 709342), ('E1(8249,3720)', 'E1', 8249, 3720, -108415202),
           ('E1(10512,145)+', 'E1', 10512, 145, 220962238), ('E1(10512,145)-', 'E1', 10512, 145, -220962238),
           ('D1(12007,1799)', 'D1', 12007, 1799, None), ('Sig+(12204,9853)', 'Sig+', 12204, 9853, None),
-          ('Sig+(22057,2351)', 'Sig+', 22057, 2351, None)]
+          ('Sig+(22057,2351)', 'Sig+', 22057, 2351, None), ('Sig+(18313,120)', 'Sig+', 18313, 120, None)]
 for lab, src, m, n, d in CURVES:
     if src == 'E1':
         Q, r = SD.family(m, n)['+13']; ain, A = SD.weierstrass(d * Q, r)

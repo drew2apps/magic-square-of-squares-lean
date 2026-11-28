@@ -170,3 +170,13 @@ Each line prints `# matches` against its committed output.
   were still running when the time ran out. The norm of the reduced coefficient was 134 digits; most of that time
   is probably PARI factoring norms.
 - **E1(6480,4961)** was not attempted (time). Its real field ℚ(√34129302) has a regulator of about 490.
+
+## Run 13: the patch of round 12 C
+
+Written by an AI model (the integrator I13), not read by a person. The long-running AI session's patch
+`../r12c/t11_r12.patch` is applied here (28 November 2026, not released; `patch -p1`): `explore/explore_models.py`
+gets the right repository path (`'..', '..', '..'`), and `t11_lib.py`, `t11_theta.py` and `t11_hints.json` get a tenth
+curve, `Sig+(18313,120)` (`E⁺` of (18313,120)), on which `Θ′₃(2, 4300728497) = −1` gives rank ≤ 1 (`../r12c/NOTES.md`;
+review z21: holds, conditional on Fisher's Lemma 2.2 / `Θ′₃` as implemented here). Its output
+`t11_theta_Sigp_18313_120.txt` is copied from `../r12c/`. No other committed output changes (each depends on its own
+curve; the negative file is the same). The four files are byte-identical to `../r12c/`'s.

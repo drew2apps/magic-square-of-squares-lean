@@ -76,3 +76,24 @@ each other from their own folder, so run them without `-I`):
 `natural_points_627.py` is the session's search for points of small height on the four quartics `L·L·M·M` of
 (627,364) over `ℚ(i)` (1,910 candidates; square values only at `s = ±i`; not reviewed; not used here; the session's
 suggested search on explicit 4-coverings was not done).
+
+## Later rounds of the session (runs 11 and 13)
+
+Written by an AI model (the conductor; run 13, integrator I13); not read by a person. Each folder has its own
+`NOTES.md`; from run 13 on, each opens with a conductor's note giving the review's verdict. Rounds 1 to 5 of the
+session (run 11): `note2/`, `explore3/`, `explore4/`, `explore5/`, reviews z13 to z16. Rounds 6 and 7 (run 13, not
+released; summaries `ROUND6_NOTES_2026-11-27.md` and `ROUND7_NOTES_2026-11-27.md`, each with a conductor's note on
+top):
+
+| Folder | Review | Verdict, in short |
+|---|---|---|
+| `note4/` | z20 | revision 4 of the pairing note: formula (2), `S′`, `Θ` hold given T1–T4 (tier C); 23,152 of 23,152 new pairs agree; prior-art corrections |
+| `explore_rev/` | z20 | corrected explorations 3–5: holds; `rank0.py` now refuses a partial factorisation |
+| `fisher2017_check/` | z20 | the 23 citations of Fisher 2017 checked: holds; no difference changes a computed result |
+| `five_form_pairing/` | z19 | the pairing on the five-form problem (ten pair curves): holds (tier D); a written proof of the class map by z19; counts per partner class; the good prime 17 already decides (15409,11440) |
+| `family_theorem/` | z19 | law (b) in all cases, Theorem A (tier C), Theorem F (tier C, conditional on formula (3)); no new exclusion, none of the nine open ratios |
+| `theta4_440_279/` | z18 | `Θ₄ ≠ 0` on the curve of (440,279), (719,161): holds with gaps (tier C, beside the `L`-value route; same code as `../r12e/`) |
+| `sunit_theorem/` | z22 | Theorem S holds given Evertse–Schlickewei–Schmidt (tier C); Lemma R1 (`r ≤ 1` empty) added by the review |
+| `pairing_conjecture/` | z23 | Theorem E holds (tier C); Theorem G conditional on formula (3); coverage per partner class; the reduction holds |
+| `xexc_geometry/` | z24 | the geometry of X5, X_exc holds; X5 ≅ Auel–Singer's V; `q = 0` for covers branched on the twelve curves only; `E_a` multiplicity 2 |
+| `xexc_prior_art/` | z24 | holds where opened; Auel–Singer is an unrefereed preprint |

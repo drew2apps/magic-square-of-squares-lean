@@ -1,0 +1,8 @@
+{"pair": [58391, 4960], "curve": "E", "rank": [1, 1], "hG": 11.179111244996038, "B": 103.11386545045451, "amax": 28, "gens": "pari, saturated at primes <= 1000 (conditional)", "ntors": 4, "ncand": 115, "nt": 57, "t": {}, "status": "closed", "sec": 1.7, "of": [58391, 4960]}
+{"pair": [58391, 4960], "curve": "D1", "rank": [1, 3], "status": "rank not 1", "sec": 3.3, "of": [58391, 4960]}
+{"pair": [58391, 4960], "curve": "Sig+", "rank": [2, 2], "status": "rank not 1", "sec": 1.0, "of": [58391, 4960]}
+{"pair": [58391, 4960], "curve": "Sig-", "rank": [1, 1], "hG": 7.425856313503676, "B": 168.97151204665138, "amax": 57, "gens": "pari, saturated at primes <= 1000 (conditional)", "ntors": 2, "ncand": 117, "nt": 1, "t": {}, "status": "closed", "sec": 2.6, "of": [58391, 4960]}
+{"pair": [63351, 53431], "curve": "E-partner", "rank": [1, 3], "status": "rank not 1", "sec": 4.3, "of": [58391, 4960]}
+{"pair": [63351, 53431], "curve": "D1-partner", "rank": [1, 1], "hG": 22.023235440572517, "B": 203.96532731212187, "amax": 20, "gens": "pari, saturated at primes <= 1000 (conditional)", "ntors": 2, "ncand": 41, "nt": 0, "t": {}, "status": "closed", "sec": 13.1, "of": [58391, 4960]}
+{"pair": [63351, 53431], "curve": "Sig+-partner", "rank": [1, 1], "hG": 7.318460273280031, "B": 172.20103377534292, "amax": 59, "gens": "pari, saturated at primes <= 1000 (conditional)", "ntors": 2, "ncand": 121, "nt": 1, "t": {}, "status": "closed", "sec": 4.9, "of": [58391, 4960]}
+{"pair": [63351, 53431], "curve": "Sig--partner", "rank": [1, 3], "status": "rank not 1", "sec": 4.5, "of": [58391, 4960]}

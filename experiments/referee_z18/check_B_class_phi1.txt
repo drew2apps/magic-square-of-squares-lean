@@ -1,0 +1,14 @@
+Written by an AI model (z18), not read by a person.  check_B_class.py phi1
+phi1: working curve E_T: y^2 = x(x^2 + 1137606 x + 267248675521) (b a square: True); C4 = double cover of the level-3 lift of 521, Xi = -2; S has 21 primes
+  my product over the primes of S of (g0(P_p), -719)_p: +1; the pipeline (with R): -1
+  my product over the primes of S of (g0(P_p), 719)_p: -1; the pipeline (with R): -1
+  my product over the primes of S of (g0(P_p), -1)_p: -1; the pipeline (with R): +1
+  T_1 = (-25921, 0): not excluded (every ratio of g0-classes pairs to +1 with every sampled class of the dual image)
+  T_2 = (0, 0): EXCLUDED at p = [2, 521] (first witness: ratio class (1, 5), z class (1, 1))
+  T_3 = (516961, 0): not excluded (every ratio of g0-classes pairs to +1 with every sampled class of the dual image)
+    p = 2: classes of g0 on C4(Q_p): [(0, 7), (1, 3)]
+    p = 7: classes of g0 on C4(Q_p): [(1, 0), (1, 1)]
+    p = 23: classes of g0 on C4(Q_p): [(1, 1)]
+    p = 521: classes of g0 on C4(Q_p): [(0, 0), (0, 1), (1, 0), (1, 1)]
+    p = 719: classes of g0 on C4(Q_p): [(0, 1)]
+# matches

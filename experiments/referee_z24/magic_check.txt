@@ -1,0 +1,4 @@
+arrangements (corners, edges) giving a magic square with centre F4: 8
+example: (('F0', 'L', 'U', 'F8'), ('e1', 'e2', 'e2p', 'e1p'))
+m/n recovered: True ; a/b recovered: True
+edge relation r1^2 - r2^2 = r3^2 - r4^2 holds identically: True

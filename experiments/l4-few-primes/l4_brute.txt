@@ -1,0 +1,15 @@
+L4 brute force (l4_brute.py). Written by an AI model; not read by a person. Experiment, not counted.
+every centre root e <= 20000: 13211 have a nonzero deviation; exact relations x1 + x2 = x3: nondegenerate 0, degenerate 0
+e <= 20000 with one or two primes = 1 (mod 4): 13027; enumerated deviation set = g^2 D(p^a q^b) for 13027 of them
+l4_search.c sha256 c03a616e6ee0f1aa51419967ff48642dfc56bfd42154954c4861d41f4493fe55
+one 1000 1: centres 80, checksum 13962629089152, candidates 0/0/0; enumerating s: centres 80, checksum 13962629089152: same
+one 150 2: centres 32, checksum 1059324992915583744, candidates 0/0/0; enumerating s: centres 32, checksum 1059324992915583744: same
+one 60 3: centres 21, checksum 1920242878457429153, candidates 0/0/0; enumerating s: centres 21, checksum 1920242878457429153: same
+one 20 4: centres 12, checksum 2037130323568655960, candidates 0/0/0; enumerating s: centres 12, checksum 2037130323568655960: same
+two 60 1 1: centres 21, checksum 238992466519296, candidates 0/0/0; enumerating s: centres 21, checksum 238992466519296: same
+two 30 2 2: centres 24, checksum 228989971831991909, candidates 0/0/0; enumerating s: centres 24, checksum 228989971831991909: same
+two 40 1 2: centres 20, checksum 961535822828322825, candidates 0/0/0; enumerating s: centres 20, checksum 961535822828322825: same
+plant 200 8 (positive control, one planted sum per centre with a >= 2): candidates 147 of 147: all found
+twopplant 100 6 6 (positive control of the pruned mode, one planted sum per centre): candidates 1980 of 1980: all found
+two and twop 100 6 6: centres 1980 and 1980, candidates 0 and 0; twop CASE3 flags 29, exact relations among them 0: consistent
+all checks agree

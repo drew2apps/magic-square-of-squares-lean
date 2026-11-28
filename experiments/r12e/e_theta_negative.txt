@@ -1,0 +1,9 @@
+e_theta.py --negative: forged inputs that must be refused.  Written by an AI model, not read by a person.
+  refused: E_T with b + 1 (not the isogenous curve) (the E' side of E_T is not E (x -> 4x))
+  refused: a level-3 lift of 3 (not in the E' side's Selmer group) (('class not locally soluble', 3, 2))
+  refused: Theta_4 paired with 3 (not in the E side's Selmer group) (3 is not in the local image at 2)
+  refused: a pushout conic point moved off its cone (Z -> Z + 1) (P1 is not on the cone over Gamma_1)
+  refused: a forged level-4 twist Xi = -6 (outside the coset of level-4 twists) (no solution of X^2 - 1042 Y^2 = -4513662865304391894 Z^2)
+  refused: Theta_3(521, 3) on phi3 (3 not in the Selmer group) (the term (f0(P), 3)_3 depends on the point P: {1, -1} (f is not a pushout for this pairing))
+  refused: a conic point with no hint (no finder in the checked run) (missing conic hint conic 7 11 13 (run the finders))
+negative tests: 7 of 7 refused

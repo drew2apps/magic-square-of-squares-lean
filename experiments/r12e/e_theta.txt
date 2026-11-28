@@ -1,0 +1,45 @@
+e_theta.py: Fisher's higher descents on the three 2-isogenies of y^2 = x(x + 161^2)(x - 719^2) (the curve of (440,279), (719,161)), with conductor-t11's pipeline.  Written by an AI model, not read by a person.  Experiment, not counted.  Conditional on Fisher's Thm 2.1, Thm 3.1, Lemma 2.2 as t11 implements them.
+phi1: T = (-25921, 0); E_T: y^2 = x(x^2 + 1137606 x + 267248675521), E' side y^2 = x(x^2 + -2275212 x + 225152709152) = E (checked)
+  (1) rank_indep (exact first and second descent): dim S'_2 <= 2 (E side, d | b), dim S_2 <= 2 (E' side); known (torsion) classes: E side [1, -1], E' side [1, 2]; open cosets: E side [-719], E' side [521]; bound 2 + 2 - 2 = 2
+  (2) Theta_2 = 0: Theta_2(-719, z) = +1 for z in [521, 2] (E side lifts), Theta_2(521, z) = +1 for z in [-719, -1] (E' side lifts); two checked level-2 lifts each, the same values
+  (3) Theta_3, Theta'_3 alternating, the known classes in the kernel, one open class on each side: 0 (Fisher Thm 2.1); S_4 = S_2, S'_4 = S'_2 (dim 2 each)
+  (4) lift of 521 (E' side): C3 with lam = 1, xi = 1 (rank_fisher5 (1)-(8) checked; L = Q(sqrt 1042), L' = Q(sqrt 521)); pencil primes [2, 3, 7, 23, 463, 521, 719]; level-4 twists of the sampler: [-2, -1438]
+      Xi = -2: C4 has a found point at R and at every prime of S (21 primes, largest 536051); Theta_4(521, z) for z = [-719, 719, -1]: -1 -1 +1; (K5) the same with another g0
+      Xi = -1438: not used (no usable point of C4(Q_719) found by the sampler)
+  (4) lift of 1042 (E' side): C3 with lam = 1, xi = 335363 (rank_fisher5 (1)-(8) checked; L = Q(sqrt 521), L' = Q(sqrt 1042)); pencil primes [2, 3, 7, 23, 521, 719, 2083]; level-4 twists of the sampler: [-1, 1, -719, 719]
+      Xi = -1: C4 has a found point at R and at every prime of S (21 primes, largest 16848577); Theta_4(1042, z) for z = [-719, 719, -1]: -1 -1 +1; (K5) the same with another g0
+      Xi = 1: C4 has a found point at R and at every prime of S (21 primes, largest 16848577); Theta_4(1042, z) for z = [-719, 719, -1]: -1 -1 +1; (K5) the same with another g0
+      Xi = -719: not used (no usable point of C4(Q_719) found by the sampler)
+      Xi = 719: not used (no usable point of C4(Q_719) found by the sampler)
+  (K2) the known class(es) [-1] pair to 0; 3 level-4 lifts (C3 lifts ['1042', '521']) give the same values
+  RESULT phi1: Theta_4(521, -719) != 0: S_5 = S'_5 = the known classes (dim 1 each); Lemma 2.2: rank <= 1 + 1 - 2 = 0
+phi2: T = (0, 0); E_T: y^2 = x(x^2 + 982080 x + 294720865924), E' side y^2 = x(x^2 + -1964160 x + -214402337296) = E (checked)
+  (1) rank_indep (exact first and second descent): dim S'_2 <= 2 (E side, d | b), dim S_2 <= 2 (E' side); known (torsion) classes: E side [1, 2], E' side [1, -1]; open cosets: E side [521], E' side [-719]; bound 2 + 2 - 2 = 2
+  (2) Theta_2 = 0: Theta_2(521, z) = +1 for z in [-719, -1] (E side lifts), Theta_2(-719, z) = +1 for z in [521, 2] (E' side lifts); two checked level-2 lifts each, the same values
+  (3) Theta_3, Theta'_3 alternating, the known classes in the kernel, one open class on each side: 0 (Fisher Thm 2.1); S_4 = S_2, S'_4 = S'_2 (dim 2 each)
+  (4) lift of 719 (E' side): C3 with lam = 1, xi = 1 (rank_fisher5 (1)-(8) checked; L = Q(sqrt -719), L' = Q(sqrt 719)); pencil primes [2, 5, 7, 11, 23, 521, 719]; level-4 twists of the sampler: [7, 14, 3647, 7294]
+      Xi = 7: not used (no usable point of C4(Q_5) found by the sampler)
+      Xi = 14: C4 has a found point at R and at every prime of S (16 primes, largest 719); Theta_4(719, z) for z = [521, 1042, 2]: -1 -1 +1; (K5) the same with another g0
+      Xi = 3647: not used (no usable point of C4(Q_5) found by the sampler)
+      Xi = 7294: not used (no usable point of C4(Q_521) found by the sampler)
+  (4) lift of 719 (E' side): C3 with lam = 1, xi = -1 (rank_fisher5 (1)-(8) checked; L = Q(sqrt -719), L' = Q(sqrt 719)); pencil primes [2, 5, 7, 11, 23, 521, 719]; level-4 twists of the sampler: [35, 70, 18235, 36470]
+      Xi = 35: not used (no usable point of C4(Q_5) found by the sampler)
+      Xi = 70: C4 has a found point at R and at every prime of S (16 primes, largest 719); Theta_4(719, z) for z = [521, 1042, 2]: -1 -1 +1; (K5) the same with another g0
+      Xi = 18235: not used (no usable point of C4(Q_5) found by the sampler)
+      Xi = 36470: not used (no usable point of C4(Q_521) found by the sampler)
+  (K2) the known class(es) [2] pair to 0; 2 level-4 lifts (C3 lifts ['719', '719x-1']) give the same values
+  RESULT phi2: Theta_4(719, 521) != 0: S_5 = S'_5 = the known classes (dim 1 each); Lemma 2.2: rank <= 1 + 1 - 2 = 0
+phi3: T = (516961, 0); E_T: y^2 = x(x^2 + -2119686 x + 671898241), E' side y^2 = x(x^2 + 4239372 x + 4490381145632) = E (checked)
+  (1) rank_indep (exact first and second descent): dim S'_2 <= 0 (E side, d | b), dim S_2 <= 4 (E' side); known (torsion) classes: E side [1], E' side [1, -1, 2, -2]; open cosets: E side [], E' side [521, -719, -374599]; bound 0 + 4 - 2 = 2
+  type A': the E side is trivial (dim 0), so Theta_2 = 0 and Theta_4 = 0 (they pair with it); the E' side has the open part <521, 719> over the known <-1, 2>; Theta_3 is alternating on S_3 = S_2 with the known classes in its kernel, so it is fixed by Theta_3(521, 719)
+  (3) Theta_3(521, z) through the U pushout on its level-3 lift, z = [521, 719, 374599, -1, 2, -521]: +1 +1 +1 +1 +1 +1
+  (3) Theta_3(521, z) through the V pushout on its level-3 lift, z = [521, 719, 374599, -1, 2, -521]: +1 +1 +1 +1 +1 +1
+  (3) Theta_3(719, z) through the U pushout on its level-3 lift, z = [521, 719, 374599, -1, 2, -521]: +1 +1 +1 +1 +1 +1
+  (3) Theta_3(719, z) through the V pushout on its level-3 lift, z = [521, 719, 374599, -1, 2, -521]: +1 +1 +1 +1 +1 +1
+  controls: Theta_3(y, y) = 0, the known classes -1, 2 pair to 0, the U and V pushouts agree, Theta_3(521, 719) = Theta_3(719, 521)
+  RESULT phi3: Theta_3(521, 719) = 0: Theta_3 = 0 on S_3; S_4 = S_3 (dim 4), Theta_4 = 0 (the other side is trivial); the bound stays 2 through level 4
+
+SUMMARY (per 2-isogeny; every bound is for rank E):
+  phi1 (T = (-25921, 0)): 2 after the descents (rank_indep); 2 after Theta_2, Theta_3; 0 after Theta_4
+  phi2 (T = (0, 0)): 2 after the descents; 2 after Theta_2, Theta_3; 0 after Theta_4
+  phi3 (T = (516961, 0)): 2 after the descents; 2 after Theta_3; Theta_2, Theta_4 are 0 (the E side is trivial)

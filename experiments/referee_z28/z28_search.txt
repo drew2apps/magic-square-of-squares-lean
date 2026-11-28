@@ -1,0 +1,7 @@
+primes = 1 (mod 4) below 300: 29; centre roots p^k q^l, k, l <= 4: 6496; count != 2kl+k+l: 0; PARI set != formula set: 0; solutions x1 + x2 = x3: 0
+nearest miss 1.231477e-09 at (p, q, k, l) = (197, 277, 3, 4)
+s2_search.search() at K = L = 4 on the same pairs: nearest miss 1.231477e-09 at (197, 277); equal to the above (exactly): True
+committed nearest miss at (401, 1949), k = l = 6: recomputed 3.994e-14 from 84 PARI deviations, 0 solutions; stated 3.994e-14
+committed nearest miss at (241, 269), k = l = 14: recomputed 5.736e-17 from 420 PARI deviations, 0 solutions; stated 5.736e-17
+committed nearest miss at (5, 37), k = l = 30: recomputed 1.995e-16 from 1860 PARI deviations, 0 solutions; stated 1.995e-16
+# matches

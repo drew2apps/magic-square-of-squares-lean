@@ -1,0 +1,11 @@
+ea_rank_table.py: exact rank bounds of E_a at the nine open ratios and their partners. Written by an AI model (b2); not read by a person.
+(195,28) [open]: torsion Z/2 x Z/2; dim Sel^2 = 5, pairing rank 0 => 1 <= rank E_a(Q) <= 3
+(223,167) [open]: torsion Z/2 x Z/2; dim Sel^2 = 5, pairing rank 2 => 1 <= rank E_a(Q) <= 1   <- rank 1: Demjanenko-Manin applies (ea_dm.py)
+(440,279) [open]: torsion Z/2 x Z/2; dim Sel^2 = 6, pairing rank 0 => 2 <= rank E_a(Q) <= 4
+(719,161) [open]: torsion Z/2 x Z/2; dim Sel^2 = 4, pairing rank 0 => 2 <= rank E_a(Q) <= 2
+(609,200) [open]: torsion Z/2 x Z/2; dim Sel^2 = 5, pairing rank 2 => 1 <= rank E_a(Q) <= 1   <- rank 1: Demjanenko-Manin applies (ea_dm.py)
+(809,409) [open]: torsion Z/2 x Z/2; dim Sel^2 = 3, pairing rank 0 => 1 <= rank E_a(Q) <= 1   <- rank 1: Demjanenko-Manin applies (ea_dm.py)
+(627,364) [open]: torsion Z/2 x Z/2; dim Sel^2 = 4, pairing rank 0 => 1 <= rank E_a(Q) <= 2
+(991,263) [open]: torsion Z/2 x Z/2; dim Sel^2 = 4, pairing rank 0 => 2 <= rank E_a(Q) <= 2
+(861,620) [open]: torsion Z/2 x Z/2; dim Sel^2 = 5, pairing rank 0 => 1 <= rank E_a(Q) <= 3
+(1481,241) [partner of an open ratio]: torsion Z/2 x Z/2; dim Sel^2 = 5, pairing rank 0 => 1 <= rank E_a(Q) <= 3

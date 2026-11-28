@@ -1,0 +1,13 @@
+I8 tier-A merge: the Cassels-Tate pairing test of conductor-t10 on the 387 lines of i2_needgood_list.txt whose ratio and partner both pass tier A (i8_tierA.txt; records of both tags, i8_* and i8r12_*). Written by an AI model; not read by a person. Experiment, not counted; tier D.
+ratios: 387 done (residual tuples from i2_residual 387), 0 not done
+residual tuples: 4284; pairing-killed 4282; ratio excluded by a rank-0 pair curve 0; neither 2; undecided 0
+ratios all of whose tuples are pairing-killed: 386 of 387
+pairing kills per pair curve (a tuple counts once on each curve that kills it): 08:2938 0L:4157 0U:4157 8L:4157 8U:4157 LU:2266
+tuples pairing-killed only on the mixed curves 0L, 0U, 8L, 8U (not on 08 or LU): 584
+  NEITHER: (58391,4960) [1, 2, 15266, 98546], killing good prime 37; per curve: 08:kernel 0L:kernel 0U:kernel 8L:kernel 8U:kernel LU:image
+  NEITHER: (58391,4960) [1, 2, 49273, 7633], killing good prime 37; per curve: 08:kernel 0L:kernel 0U:kernel 8L:kernel 8U:kernel LU:image
+ratios that a pair curve of rank 0 excludes on its own (dim Sel^2 = 2, torsion complete, every point over t in {0, +-1, inf}): 2
+  (16569,367) by E_08
+  (8468,8101) by E_LU
+ratios with a tuple left by the pairing (neither/neither_log.txt), all lines: 6; of them tier-A lines: 1
+  (58391,4960): 2 tuple(s) [[1, 2, 15266, 98546], [1, 2, 49273, 7633]], killing good primes [37]; closed (conditional) by: E of (58391,4960), Sig- of (58391,4960), D1 of (63351,53431), Sig+ of (63351,53431); Sig- exact bound: rank <= 5

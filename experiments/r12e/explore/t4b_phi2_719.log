@@ -1,0 +1,7 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+C3 xi 1 twists [7, 14, 3647, 7294]
+Xi 7 kmul False FAILED no usable point of C4(Q_5) found
+Xi 14 kmul False values {521: -1, 2: 1}
+Xi 14 kmul True values {521: -1, 2: 1}
+Xi 3647 kmul False FAILED no usable point of C4(Q_5) found
+Xi 7294 kmul False FAILED no usable point of C4(Q_521) found

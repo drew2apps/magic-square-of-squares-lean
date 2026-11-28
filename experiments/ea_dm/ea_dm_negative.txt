@@ -1,0 +1,21 @@
+ea_dm.py: Demjanenko-Manin on y^2 = F0 F8 F4 through E_a (two maps), exact arithmetic. Written by an AI model (b2); not read by a person. Experiment, not counted.
+(1) the two maps C -> E_a and the identification of E_a: identities in Z[m, n, t] checked (sympy)
+forged inputs on (809,409):
+  refused: 3G in place of G (not saturated at 3) (saturation not shown at)
+  refused: 2G in place of G (not saturated at 2) (rank not shown to be 1)
+  refused: 2G + T1 in place of G (in 2E(Q) + E[2]) (rank not shown to be 1)
+  refused: 11G in place of G (not saturated at 11) (saturation not shown at)
+  refused: 97G in place of G (refused by the height search: need = hhat(97G)/100^2 is too large) (the height search would go beyond 50000: refused (need too large))
+  refused: the model E_a itself (u = 1, r = 0; not minimal at 2, 5, 641) as the minimal-model hint (not minimal at)
+  refused: a point that is not on E_a (G is not on E_a)
+  refused: a torsion point as G (rank not shown to be 1)
+  refused: a non-integral minimal-model hint (the minimal-model hint is not integral)
+  refused: the height search on y^2 = x^3 - 2, which has the point (3, 5) of small height (points of small height found)
+  refused: the rank step on (195,28), where the exact bound is 3, not 1 (rank not shown to be 1)
+  classifier forged to call t = 0 a solution: status ALERT (must be ALERT)
+controls:
+  (609,200): the known degenerate points of C ['-1', '1'] must be found: found ['-1', '1'] (-1: a=1 and |a|=|a'|, 1: a=1 and |a|=|a'|); status closed
+  (223,167): the known degenerate points of C ['0'] must be found: found ['0'] (0: a=2); status closed
+  (809,409): the known degenerate points of C ['0'] must be found: found ['0'] (0: a=2); status closed
+  planted non-degenerate point: (11,2), twist d = 171601 (the class of F0 F8 F4 at t0 = 3): t0 = 3 found by the listing (a=1) and reported as a non-degenerate point of C_d: True
+negative checks: all as required (16 of 16)

@@ -1,0 +1,21 @@
+local_bf_compare.py: local_bf.py (written from the prose) against tuple_descent.py and indep_class.py at primes up to 200 (and each program's own bad primes), on the nine ratios of priority A. Written by an AI model; not read by a person. Experiment, not counted; tier D.
+(195,28) four: form map checked on the coefficients: True; tuple_descent: [(1, 2, 167, 223), (1, 2, 446, 334)], 2 left, "exactly the known points": True; local_bf (mapped): [(1, 2, 167, 223), (1, 2, 446, 334)]; same: True
+(195,28) five: indep_class change points 2:2048 3:512 5:16 7:8 17:4 37:2; local_bf 2:2048 3:512 5:16 7:8 17:4 37:2; survivors the same square classes: True; same: True
+(223,167) four: form map checked on the coefficients: True; tuple_descent: [(223, 167, 2, 1), (334, 446, 2, 1)], 2 left, "exactly the known points": True; local_bf (mapped): [(223, 167, 2, 1), (334, 446, 2, 1)]; same: True
+(223,167) five: indep_class change points 2:2048 3:512 5:16 7:8 17:4 37:2; local_bf 2:2048 3:512 5:16 7:8 17:4 37:2; survivors the same square classes: True; same: True
+(440,279) four: form map checked on the coefficients: True; tuple_descent: [(2, 1, 161, 719), (2, 1, 1438, 322)], 2 left, "exactly the known points": True; local_bf (mapped): [(2, 1, 161, 719), (2, 1, 1438, 322)]; same: True
+(440,279) five: indep_class change points 2:8192 3:2048 5:128 7:96 13:16 17:4 41:2; local_bf 2:8192 3:2048 5:128 7:96 13:16 17:4 41:2; survivors the same square classes: True; same: True
+(609,200) four: form map checked on the coefficients: True; tuple_descent: [(1, 2, 409, 809), (1, 2, 1618, 818)], 2 left, "exactly the known points": True; local_bf (mapped): [(1, 2, 409, 809), (1, 2, 1618, 818)]; same: True
+(609,200) five: indep_class change points 2:2048 3:512 5:64 7:32 13:8 17:4 29:2; local_bf 2:2048 3:512 5:64 7:32 13:8 17:4 29:2; survivors the same square classes: True; same: True
+(627,364) four: form map checked on the coefficients: True; tuple_descent: [(1, 2, 263, 991), (1, 2, 1982, 526)], 2 left, "exactly the known points": True; local_bf (mapped): [(1, 2, 263, 991), (1, 2, 1982, 526)]; same: True
+(627,364) five: indep_class change points 2:8192 3:2048 5:256 7:192 11:48 13:8 17:4 37:2; local_bf 2:8192 3:2048 5:256 7:192 11:48 13:8 17:4 37:2; survivors the same square classes: True; same: True
+(719,161) four: form map checked on the coefficients: True; tuple_descent: [(322, 1438, 1, 2), (719, 161, 1, 2)], 2 left, "exactly the known points": True; local_bf (mapped): [(322, 1438, 1, 2), (719, 161, 1, 2)]; same: True
+(719,161) five: indep_class change points 2:8192 3:2048 5:128 7:96 13:16 17:4 41:2; local_bf 2:8192 3:2048 5:128 7:96 13:16 17:4 41:2; survivors the same square classes: True; same: True
+(809,409) four: form map checked on the coefficients: True; tuple_descent: [(809, 409, 2, 1), (818, 1618, 2, 1)], 2 left, "exactly the known points": True; local_bf (mapped): [(809, 409, 2, 1), (818, 1618, 2, 1)]; same: True
+(809,409) five: indep_class change points 2:2048 3:512 5:64 7:32 13:8 17:4 29:2; local_bf 2:2048 3:512 5:64 7:32 13:8 17:4 29:2; survivors the same square classes: True; same: True
+(861,620) four: form map checked on the coefficients: True; tuple_descent: [(1, 2, 241, 1481), (1, 2, 2962, 482)], 2 left, "exactly the known points": True; local_bf (mapped): [(1, 2, 241, 1481), (1, 2, 2962, 482)]; same: True
+(861,620) five: indep_class change points 2:8192 3:2048 5:1024 7:512 13:64 17:32 29:8 31:6 37:2; local_bf 2:8192 3:2048 5:1024 7:512 13:64 17:32 29:8 31:6 37:2; survivors the same square classes: True; same: True
+(991,263) four: form map checked on the coefficients: True; tuple_descent: [(526, 1982, 2, 1), (991, 263, 2, 1)], 2 left, "exactly the known points": True; local_bf (mapped): [(526, 1982, 2, 1), (991, 263, 2, 1)]; same: True
+(991,263) five: indep_class change points 2:8192 3:2048 5:256 7:192 11:48 13:8 17:4 37:2; local_bf 2:8192 3:2048 5:256 7:192 11:48 13:8 17:4 37:2; survivors the same square classes: True; same: True
+all nine ratios, both systems, both programs: the same survivors (and, five, the same counts): True
+controls: a survivor with one class times 3 is seen as different: True; a repeated survivor: True; the same set in another order is seen as the same: True

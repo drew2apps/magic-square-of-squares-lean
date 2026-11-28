@@ -1,0 +1,8 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+(a) coprime non-degenerate ratios m <= 5000: {'E1': 522451, 'E1 or E2': 860241, 'E1 or E2 or G1': 892274, 'E1 or E2 or G1, not in the 484 classes': 1059, 'E1 or E2 or G1, pass tier A': 295, 'E1, pass tier A': 239, 'E2': 392344, 'E2, pass tier A': 22, 'G1': 131491, 'G1, pass tier A': 134, 'H2': 3799489, 'degenerate': 1523, 'degenerate, explicit corollary (must be 0)': 0, 'degenerate, in the 484 classes (must be 0)': 0, 'pass tier A': 3566, 'ratios': 7598934}
+    (famlib.explicit recomputed on 2000 of the covered ratios)
+(b) the ratios m <= 5000 passing both tier-A tests: {'E on a side': 1851, 'E or G on E_08 of the partner': 1120, 'E or G on E_08 of the ratio': 2079, 'E or G on a side': 3082, 'H2': 3566, 'm <= 2000': 548, 'm <= 2000, E on a side': 283, 'm <= 2000, E or G on a side': 487, 'ratios': 3566}
+(c) coprime non-degenerate ratios m <= 1000: {'E on a side': 103113, 'E or G on a side': 130356, 'H2': 151846, 'ratios': 303885}
+(d) degenerate ratios m <= 3000: {'ratios': 910, 'E or G on a side': 0, 'explicit corollary': 0}
+(e) the ratios (p, 4): {'primes p = +-3 (8), 5 <= p < 10^5': 4807, 'p = +-1 (5)  (Corollary E1 by Dirichlet)': 2403, 'a prime 5 (8) divides p^2-16  (E1)': 3797, 'every prime of p^2+16 is 1 (8)  (G1)': 1097, 'E1 or G1': 3798, '(p,4) passes tier A': 1, '(p,4) passes tier A and E1 or G1': 1, 'p^2+16 prime': 510}; first tier-A passers covered: p = [63059]
+# matches

@@ -1,0 +1,19 @@
+Written by an AI model (z18), not read by a person.  ctrl_B_orient.py, T = (0, 0)
+E_T: y^2 = x(x^2 + -16 x + 676) (b a square: True); E' side = E: a' = 32, b' = -2448
+  first descent: E side (d | b) [1, 2, 13, 26]; E' side (d' | b') [1, -1, 17, -17]
+  classes of rational points of E (X-classes on the E' side): [1, -1, -17]
+  lift -1: C3 lam = 2, xi = 2; cone fields Q(sqrt 17), Q(sqrt -1)
+    level-4 twists: [-1, -2, -13, -26]
+    Xi = -1: not used (l_3 and conj(l_3) have a common zero on C3')
+    Xi = -2: not used (l_3 and conj(l_3) have a common zero on C3')
+    Xi = -13: not used (l_3 and conj(l_3) have a common zero on C3')
+    Xi = -26: not used (l_3 and conj(l_3) have a common zero on C3')
+  lift 17: C3 lam = -2, xi = 30; cone fields Q(sqrt -1), Q(sqrt 17)
+    level-4 twists: [5, 10, 65, 130]
+    Xi = 5: Theta_4(17, z) for z = [2, 13, 26]: +1 +1 +1  (K5 agrees; |S| = 15)
+    Xi = 10: Theta_4(17, z) for z = [2, 13, 26]: +1 +1 +1  (K5 agrees; |S| = 15)
+    Xi = 65: Theta_4(17, z) for z = [2, 13, 26]: +1 +1 +1  (K5 agrees; |S| = 15)
+    Xi = 130: Theta_4(17, z) for z = [2, 13, 26]: +1 +1 +1  (K5 agrees; |S| = 15)
+  lift -17: rank_fisher5 refuses C3 ( at rank_fisher5.py:88)
+SUMMARY: 4 level-4 computations, 0 with a non-zero value (expected: all 0 (rank 2)); 22 s
+# matches

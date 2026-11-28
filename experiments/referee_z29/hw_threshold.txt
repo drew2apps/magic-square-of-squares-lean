@@ -1,0 +1,7 @@
+four forms, points over branch excluded (8*64): G = 129, 4G^2 = 66564: holds for every integer p >= 67583; smallest prime >= it: 67589; smallest prime = 1 (4): 67589
+four forms, any F_p point (smooth model + Hensel): G = 129, 4G^2 = 66564: holds for every integer p >= 66562; smallest prime >= it: 66569; smallest prime = 1 (4): 66569
+five forms, 10*256 excluded: G = 769, 4G^2 = 2365444: holds for every integer p >= 2370560; smallest prime >= it: 2370569; smallest prime = 1 (4): 2370569
+five forms, any point: G = 769, 4G^2 = 2365444: holds for every integer p >= 2365442; smallest prime >= it: 2365457; smallest prime = 1 (4): 2365457
+C, genus 17, any point: G = 17, 4G^2 = 1156: holds for every integer p >= 1154; smallest prime >= it: 1163; smallest prime = 1 (4): 1181
+doc form (p - 511)^2 > 66564 p first holds at p = 67583; at 67,583: True; at 67,579: False
+# matches

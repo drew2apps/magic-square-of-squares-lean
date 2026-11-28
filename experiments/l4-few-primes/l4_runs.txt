@@ -1,0 +1,173 @@
+L4 runs (l4_search.c sha256 c03a616e6ee0f1aa51419967ff48642dfc56bfd42154954c4861d41f4493fe55, gcc -O2 -Wall -o l4_search l4_search.c -lm, gcc 13.3.0). Written by an AI model; not read by a person. Experiment, not counted.
+Each run's SUMMARY line(s), its time, and the exact check of its candidates by l4_check.py.
+
+one_1e6_60.txt:
+SUMMARY one P=1000000 A=60 primes=39175 centres=2350500 signed_values=143380500 checksum=114409960155977714 cand=0 deg=0 coll=0
+
+one_1p3e6_64.txt:
+SUMMARY one P=1300000 A=64 primes=49961 centres=3197504 signed_values=207837760 checksum=893242778145228680 cand=0 deg=0 coll=0
+
+  one 1000000 60: 14 s
+  one 1300000 64: 21 s
+
+twop1e4 (parts):
+SUMMARY twop Q=10000 A=30 B=30 part=7/8 primes=609 prime_pairs=23142 centres=20827800 values=2665958400 checksum=0 cand=0 deg=0 coll=0 case3=670
+SUMMARY twop Q=10000 A=30 B=30 part=3/8 primes=609 prime_pairs=23142 centres=20827800 values=2665958400 checksum=0 cand=0 deg=0 coll=0 case3=740
+SUMMARY twop Q=10000 A=30 B=30 part=4/8 primes=609 prime_pairs=23142 centres=20827800 values=2665958400 checksum=0 cand=0 deg=0 coll=0 case3=834
+SUMMARY twop Q=10000 A=30 B=30 part=1/8 primes=609 prime_pairs=23142 centres=20827800 values=2665958400 checksum=0 cand=0 deg=0 coll=0 case3=842
+SUMMARY twop Q=10000 A=30 B=30 part=0/8 primes=609 prime_pairs=23142 centres=20827800 values=2665958400 checksum=0 cand=0 deg=0 coll=0 case3=898
+SUMMARY twop Q=10000 A=30 B=30 part=5/8 primes=609 prime_pairs=23142 centres=20827800 values=2665958400 checksum=0 cand=0 deg=0 coll=0 case3=908
+SUMMARY twop Q=10000 A=30 B=30 part=2/8 primes=609 prime_pairs=23142 centres=20827800 values=2665958400 checksum=0 cand=0 deg=0 coll=0 case3=1073
+SUMMARY twop Q=10000 A=30 B=30 part=6/8 primes=609 prime_pairs=23142 centres=20827800 values=2665958400 checksum=0 cand=0 deg=0 coll=0 case3=1109
+  times: part 0: 78 s;part 1: 76 s;part 2: 77 s;part 3: 77 s;part 4: 79 s;part 5: 76 s;part 6: 78 s;part 7: 75 s;
+  summary lines added up: cand=0 case3=7074 centres=166622400 coll=0 deg=0 prime_pairs=185136 values=21327667200
+  candidate lines: CASE3=7074
+  distinct centres decided exactly: 7074
+  exact relations u + v = w found at these centres: none (nondegenerate 0, degenerate 0)
+
+twop1e5_10 (parts):
+SUMMARY twop Q=100000 A=10 B=10 part=7/8 primes=4783 prime_pairs=1429519 centres=142951900 values=6861691200 checksum=0 cand=0 deg=0 coll=0 case3=56
+SUMMARY twop Q=100000 A=10 B=10 part=3/8 primes=4783 prime_pairs=1429519 centres=142951900 values=6861691200 checksum=0 cand=0 deg=0 coll=0 case3=57
+SUMMARY twop Q=100000 A=10 B=10 part=6/8 primes=4783 prime_pairs=1429519 centres=142951900 values=6861691200 checksum=0 cand=0 deg=0 coll=0 case3=62
+SUMMARY twop Q=100000 A=10 B=10 part=5/8 primes=4783 prime_pairs=1429519 centres=142951900 values=6861691200 checksum=0 cand=0 deg=0 coll=0 case3=63
+SUMMARY twop Q=100000 A=10 B=10 part=1/8 primes=4783 prime_pairs=1429519 centres=142951900 values=6861691200 checksum=0 cand=0 deg=0 coll=0 case3=79
+SUMMARY twop Q=100000 A=10 B=10 part=4/8 primes=4783 prime_pairs=1429519 centres=142951900 values=6861691200 checksum=0 cand=0 deg=0 coll=0 case3=80
+SUMMARY twop Q=100000 A=10 B=10 part=2/8 primes=4783 prime_pairs=1429519 centres=142951900 values=6861691200 checksum=0 cand=0 deg=0 coll=0 case3=109
+SUMMARY twop Q=100000 A=10 B=10 part=0/8 primes=4783 prime_pairs=1429520 centres=142952000 values=6861696000 checksum=0 cand=0 deg=0 coll=0 case3=60
+  times: part 0: 300 s;part 1: 293 s;part 2: 300 s;part 3: 296 s;part 4: 302 s;part 5: 299 s;part 6: 294 s;part 7: 298 s;
+  summary lines added up: cand=0 case3=566 centres=1143615300 coll=0 deg=0 prime_pairs=11436153 values=54893534400
+  candidate lines: CASE3=566
+  distinct centres decided exactly: 566
+  exact relations u + v = w found at these centres: none (nondegenerate 0, degenerate 0)
+
+twop3e4_30 (parts):
+SUMMARY twop Q=30000 A=30 B=30 part=7/8 primes=1611 prime_pairs=162106 centres=145895400 values=18674611200 checksum=0 cand=0 deg=0 coll=0 case3=762
+SUMMARY twop Q=30000 A=30 B=30 part=3/8 primes=1611 prime_pairs=162107 centres=145896300 values=18674726400 checksum=0 cand=0 deg=0 coll=0 case3=974
+SUMMARY twop Q=30000 A=30 B=30 part=4/8 primes=1611 prime_pairs=162107 centres=145896300 values=18674726400 checksum=0 cand=0 deg=0 coll=0 case3=983
+SUMMARY twop Q=30000 A=30 B=30 part=0/8 primes=1611 prime_pairs=162107 centres=145896300 values=18674726400 checksum=0 cand=0 deg=0 coll=0 case3=998
+SUMMARY twop Q=30000 A=30 B=30 part=1/8 primes=1611 prime_pairs=162107 centres=145896300 values=18674726400 checksum=0 cand=0 deg=0 coll=0 case3=1034
+SUMMARY twop Q=30000 A=30 B=30 part=5/8 primes=1611 prime_pairs=162107 centres=145896300 values=18674726400 checksum=0 cand=0 deg=0 coll=0 case3=1045
+SUMMARY twop Q=30000 A=30 B=30 part=6/8 primes=1611 prime_pairs=162107 centres=145896300 values=18674726400 checksum=0 cand=0 deg=0 coll=0 case3=1231
+SUMMARY twop Q=30000 A=30 B=30 part=2/8 primes=1611 prime_pairs=162107 centres=145896300 values=18674726400 checksum=0 cand=0 deg=0 coll=0 case3=1398
+  times: part 0: 536 s;part 1: 537 s;part 2: 536 s;part 3: 542 s;part 4: 552 s;part 5: 553 s;part 6: 561 s;part 7: 554 s;
+  summary lines added up: cand=0 case3=8425 centres=1167169500 coll=0 deg=0 prime_pairs=1296855 values=149397696000
+  candidate lines: CASE3=8425
+  distinct centres decided exactly: 8425
+  exact relations u + v = w found at these centres: none (nondegenerate 0, degenerate 0)
+
+twop1e5_30 (parts, 32 parts on 4 cores, 38,909 core-seconds, about 2.7 h wall):
+SUMMARY twop Q=100000 A=30 B=30 part=0/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=250
+SUMMARY twop Q=100000 A=30 B=30 part=1/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=432
+SUMMARY twop Q=100000 A=30 B=30 part=2/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=571
+SUMMARY twop Q=100000 A=30 B=30 part=3/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=267
+SUMMARY twop Q=100000 A=30 B=30 part=4/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=229
+SUMMARY twop Q=100000 A=30 B=30 part=5/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=479
+SUMMARY twop Q=100000 A=30 B=30 part=6/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=330
+SUMMARY twop Q=100000 A=30 B=30 part=7/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=325
+SUMMARY twop Q=100000 A=30 B=30 part=8/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=263
+SUMMARY twop Q=100000 A=30 B=30 part=9/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=190
+SUMMARY twop Q=100000 A=30 B=30 part=10/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=234
+SUMMARY twop Q=100000 A=30 B=30 part=11/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=272
+SUMMARY twop Q=100000 A=30 B=30 part=12/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=320
+SUMMARY twop Q=100000 A=30 B=30 part=13/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=282
+SUMMARY twop Q=100000 A=30 B=30 part=14/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=432
+SUMMARY twop Q=100000 A=30 B=30 part=15/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=192
+SUMMARY twop Q=100000 A=30 B=30 part=16/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=239
+SUMMARY twop Q=100000 A=30 B=30 part=17/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=352
+SUMMARY twop Q=100000 A=30 B=30 part=18/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=566
+SUMMARY twop Q=100000 A=30 B=30 part=19/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=310
+SUMMARY twop Q=100000 A=30 B=30 part=20/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=210
+SUMMARY twop Q=100000 A=30 B=30 part=21/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=244
+SUMMARY twop Q=100000 A=30 B=30 part=22/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=262
+SUMMARY twop Q=100000 A=30 B=30 part=23/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=208
+SUMMARY twop Q=100000 A=30 B=30 part=24/32 primes=4783 prime_pairs=357380 centres=321642000 values=41170176000 checksum=0 cand=0 deg=0 coll=0 case3=372
+SUMMARY twop Q=100000 A=30 B=30 part=25/32 primes=4783 prime_pairs=357379 centres=321641100 values=41170060800 checksum=0 cand=0 deg=0 coll=0 case3=285
+SUMMARY twop Q=100000 A=30 B=30 part=26/32 primes=4783 prime_pairs=357379 centres=321641100 values=41170060800 checksum=0 cand=0 deg=0 coll=0 case3=157
+SUMMARY twop Q=100000 A=30 B=30 part=27/32 primes=4783 prime_pairs=357379 centres=321641100 values=41170060800 checksum=0 cand=0 deg=0 coll=0 case3=292
+SUMMARY twop Q=100000 A=30 B=30 part=28/32 primes=4783 prime_pairs=357379 centres=321641100 values=41170060800 checksum=0 cand=0 deg=0 coll=0 case3=518
+SUMMARY twop Q=100000 A=30 B=30 part=29/32 primes=4783 prime_pairs=357379 centres=321641100 values=41170060800 checksum=0 cand=0 deg=0 coll=0 case3=184
+SUMMARY twop Q=100000 A=30 B=30 part=30/32 primes=4783 prime_pairs=357379 centres=321641100 values=41170060800 checksum=0 cand=0 deg=0 coll=0 case3=434
+SUMMARY twop Q=100000 A=30 B=30 part=31/32 primes=4783 prime_pairs=357379 centres=321641100 values=41170060800 checksum=0 cand=0 deg=0 coll=0 case3=347
+  times: part 0: 1202 s;part 1: 1208 s;part 2: 1208 s;part 3: 1203 s;part 4: 1186 s;part 5: 1187 s;part 6: 1189 s;part 7: 1182 s;part 8: 1190 s;part 9: 1194 s;part 10: 1188 s;part 11: 1181 s;part 12: 1200 s;part 13: 1199 s;part 14: 1206 s;part 15: 1196 s;part 16: 1200 s;part 17: 1205 s;part 18: 1200 s;part 19: 1200 s;part 20: 1230 s;part 21: 1218 s;part 22: 1208 s;part 23: 1219 s;part 24: 1271 s;part 25: 1271 s;part 26: 1268 s;part 27: 1278 s;part 28: 1252 s;part 29: 1257 s;part 30: 1256 s;part 31: 1257 s;
+  summary lines added up: cand=0 case3=10048 centres=10292537700 coll=0 deg=0 prime_pairs=11436153 values=1317444825600
+  candidate lines: CASE3=10048
+  distinct centres decided exactly: 10048
+  exact relations u + v = w found at these centres: none (nondegenerate 0, degenerate 0)
+
+twop3e5_10 (parts, 32 parts on 4 cores, 20,398 core-seconds; resumed after a container restart at part 8):
+SUMMARY twop Q=300000 A=10 B=10 part=0/32 primes=12980 prime_pairs=2632304 centres=263230400 values=12635059200 checksum=0 cand=0 deg=0 coll=0 case3=16
+SUMMARY twop Q=300000 A=10 B=10 part=1/32 primes=12980 prime_pairs=2632304 centres=263230400 values=12635059200 checksum=0 cand=0 deg=0 coll=0 case3=44
+SUMMARY twop Q=300000 A=10 B=10 part=2/32 primes=12980 prime_pairs=2632304 centres=263230400 values=12635059200 checksum=0 cand=0 deg=0 coll=0 case3=46
+SUMMARY twop Q=300000 A=10 B=10 part=3/32 primes=12980 prime_pairs=2632304 centres=263230400 values=12635059200 checksum=0 cand=0 deg=0 coll=0 case3=14
+SUMMARY twop Q=300000 A=10 B=10 part=4/32 primes=12980 prime_pairs=2632304 centres=263230400 values=12635059200 checksum=0 cand=0 deg=0 coll=0 case3=12
+SUMMARY twop Q=300000 A=10 B=10 part=5/32 primes=12980 prime_pairs=2632304 centres=263230400 values=12635059200 checksum=0 cand=0 deg=0 coll=0 case3=26
+SUMMARY twop Q=300000 A=10 B=10 part=6/32 primes=12980 prime_pairs=2632304 centres=263230400 values=12635059200 checksum=0 cand=0 deg=0 coll=0 case3=14
+SUMMARY twop Q=300000 A=10 B=10 part=7/32 primes=12980 prime_pairs=2632304 centres=263230400 values=12635059200 checksum=0 cand=0 deg=0 coll=0 case3=13
+SUMMARY twop Q=300000 A=10 B=10 part=8/32 primes=12980 prime_pairs=2632304 centres=263230400 values=12635059200 checksum=0 cand=0 deg=0 coll=0 case3=12
+SUMMARY twop Q=300000 A=10 B=10 part=9/32 primes=12980 prime_pairs=2632304 centres=263230400 values=12635059200 checksum=0 cand=0 deg=0 coll=0 case3=12
+SUMMARY twop Q=300000 A=10 B=10 part=10/32 primes=12980 prime_pairs=2632304 centres=263230400 values=12635059200 checksum=0 cand=0 deg=0 coll=0 case3=14
+SUMMARY twop Q=300000 A=10 B=10 part=11/32 primes=12980 prime_pairs=2632304 centres=263230400 values=12635059200 checksum=0 cand=0 deg=0 coll=0 case3=19
+SUMMARY twop Q=300000 A=10 B=10 part=12/32 primes=12980 prime_pairs=2632304 centres=263230400 values=12635059200 checksum=0 cand=0 deg=0 coll=0 case3=19
+SUMMARY twop Q=300000 A=10 B=10 part=13/32 primes=12980 prime_pairs=2632304 centres=263230400 values=12635059200 checksum=0 cand=0 deg=0 coll=0 case3=17
+SUMMARY twop Q=300000 A=10 B=10 part=14/32 primes=12980 prime_pairs=2632303 centres=263230300 values=12635054400 checksum=0 cand=0 deg=0 coll=0 case3=17
+SUMMARY twop Q=300000 A=10 B=10 part=15/32 primes=12980 prime_pairs=2632303 centres=263230300 values=12635054400 checksum=0 cand=0 deg=0 coll=0 case3=12
+SUMMARY twop Q=300000 A=10 B=10 part=16/32 primes=12980 prime_pairs=2632303 centres=263230300 values=12635054400 checksum=0 cand=0 deg=0 coll=0 case3=12
+SUMMARY twop Q=300000 A=10 B=10 part=17/32 primes=12980 prime_pairs=2632303 centres=263230300 values=12635054400 checksum=0 cand=0 deg=0 coll=0 case3=10
+SUMMARY twop Q=300000 A=10 B=10 part=18/32 primes=12980 prime_pairs=2632303 centres=263230300 values=12635054400 checksum=0 cand=0 deg=0 coll=0 case3=53
+SUMMARY twop Q=300000 A=10 B=10 part=19/32 primes=12980 prime_pairs=2632303 centres=263230300 values=12635054400 checksum=0 cand=0 deg=0 coll=0 case3=18
+SUMMARY twop Q=300000 A=10 B=10 part=20/32 primes=12980 prime_pairs=2632303 centres=263230300 values=12635054400 checksum=0 cand=0 deg=0 coll=0 case3=1
+SUMMARY twop Q=300000 A=10 B=10 part=21/32 primes=12980 prime_pairs=2632303 centres=263230300 values=12635054400 checksum=0 cand=0 deg=0 coll=0 case3=12
+SUMMARY twop Q=300000 A=10 B=10 part=22/32 primes=12980 prime_pairs=2632303 centres=263230300 values=12635054400 checksum=0 cand=0 deg=0 coll=0 case3=7
+SUMMARY twop Q=300000 A=10 B=10 part=23/32 primes=12980 prime_pairs=2632303 centres=263230300 values=12635054400 checksum=0 cand=0 deg=0 coll=0 case3=10
+SUMMARY twop Q=300000 A=10 B=10 part=24/32 primes=12980 prime_pairs=2632303 centres=263230300 values=12635054400 checksum=0 cand=0 deg=0 coll=0 case3=25
+SUMMARY twop Q=300000 A=10 B=10 part=25/32 primes=12980 prime_pairs=2632303 centres=263230300 values=12635054400 checksum=0 cand=0 deg=0 coll=0 case3=17
+SUMMARY twop Q=300000 A=10 B=10 part=26/32 primes=12980 prime_pairs=2632303 centres=263230300 values=12635054400 checksum=0 cand=0 deg=0 coll=0 case3=5
+SUMMARY twop Q=300000 A=10 B=10 part=27/32 primes=12980 prime_pairs=2632303 centres=263230300 values=12635054400 checksum=0 cand=0 deg=0 coll=0 case3=6
+SUMMARY twop Q=300000 A=10 B=10 part=28/32 primes=12980 prime_pairs=2632303 centres=263230300 values=12635054400 checksum=0 cand=0 deg=0 coll=0 case3=55
+SUMMARY twop Q=300000 A=10 B=10 part=29/32 primes=12980 prime_pairs=2632303 centres=263230300 values=12635054400 checksum=0 cand=0 deg=0 coll=0 case3=9
+SUMMARY twop Q=300000 A=10 B=10 part=30/32 primes=12980 prime_pairs=2632303 centres=263230300 values=12635054400 checksum=0 cand=0 deg=0 coll=0 case3=34
+SUMMARY twop Q=300000 A=10 B=10 part=31/32 primes=12980 prime_pairs=2632303 centres=263230300 values=12635054400 checksum=0 cand=0 deg=0 coll=0 case3=28
+  times: part 0: 583 s;part 1: 580 s;part 2: 578 s;part 3: 575 s;part 4: 538 s;part 5: 532 s;part 6: 531 s;part 7: 536 s;part 8: 648 s;part 9: 648 s;part 10: 649 s;part 11: 652 s;part 12: 652 s;part 13: 654 s;part 14: 653 s;part 15: 658 s;part 16: 663 s;part 17: 663 s;part 18: 664 s;part 19: 665 s;part 20: 670 s;part 21: 670 s;part 22: 670 s;part 23: 671 s;part 24: 675 s;part 25: 673 s;part 26: 673 s;part 27: 674 s;part 28: 675 s;part 29: 677 s;part 30: 674 s;part 31: 674 s;
+  summary lines added up: cand=0 case3=609 centres=8423371000 coll=0 deg=0 prime_pairs=84233710 values=404321808000
+  candidate lines: CASE3=609
+  distinct centres decided exactly: 609
+  exact relations u + v = w found at these centres: none (nondegenerate 0, degenerate 0)
+
+twop1e6_4 (parts, 32 parts on 4 cores, 28,421 core-seconds):
+SUMMARY twop Q=1000000 A=4 B=4 part=0/32 primes=39175 prime_pairs=23978773 centres=383660368 values=9207848832 checksum=0 cand=0 deg=0 coll=0 case3=1
+SUMMARY twop Q=1000000 A=4 B=4 part=1/32 primes=39175 prime_pairs=23978773 centres=383660368 values=9207848832 checksum=0 cand=0 deg=0 coll=0 case3=5
+SUMMARY twop Q=1000000 A=4 B=4 part=2/32 primes=39175 prime_pairs=23978773 centres=383660368 values=9207848832 checksum=0 cand=0 deg=0 coll=0 case3=6
+SUMMARY twop Q=1000000 A=4 B=4 part=3/32 primes=39175 prime_pairs=23978773 centres=383660368 values=9207848832 checksum=0 cand=0 deg=0 coll=0 case3=0
+SUMMARY twop Q=1000000 A=4 B=4 part=4/32 primes=39175 prime_pairs=23978773 centres=383660368 values=9207848832 checksum=0 cand=0 deg=0 coll=0 case3=1
+SUMMARY twop Q=1000000 A=4 B=4 part=5/32 primes=39175 prime_pairs=23978773 centres=383660368 values=9207848832 checksum=0 cand=0 deg=0 coll=0 case3=0
+SUMMARY twop Q=1000000 A=4 B=4 part=6/32 primes=39175 prime_pairs=23978773 centres=383660368 values=9207848832 checksum=0 cand=0 deg=0 coll=0 case3=1
+SUMMARY twop Q=1000000 A=4 B=4 part=7/32 primes=39175 prime_pairs=23978773 centres=383660368 values=9207848832 checksum=0 cand=0 deg=0 coll=0 case3=1
+SUMMARY twop Q=1000000 A=4 B=4 part=8/32 primes=39175 prime_pairs=23978773 centres=383660368 values=9207848832 checksum=0 cand=0 deg=0 coll=0 case3=0
+SUMMARY twop Q=1000000 A=4 B=4 part=9/32 primes=39175 prime_pairs=23978773 centres=383660368 values=9207848832 checksum=0 cand=0 deg=0 coll=0 case3=0
+SUMMARY twop Q=1000000 A=4 B=4 part=10/32 primes=39175 prime_pairs=23978773 centres=383660368 values=9207848832 checksum=0 cand=0 deg=0 coll=0 case3=0
+SUMMARY twop Q=1000000 A=4 B=4 part=11/32 primes=39175 prime_pairs=23978773 centres=383660368 values=9207848832 checksum=0 cand=0 deg=0 coll=0 case3=0
+SUMMARY twop Q=1000000 A=4 B=4 part=12/32 primes=39175 prime_pairs=23978773 centres=383660368 values=9207848832 checksum=0 cand=0 deg=0 coll=0 case3=1
+SUMMARY twop Q=1000000 A=4 B=4 part=13/32 primes=39175 prime_pairs=23978773 centres=383660368 values=9207848832 checksum=0 cand=0 deg=0 coll=0 case3=0
+SUMMARY twop Q=1000000 A=4 B=4 part=14/32 primes=39175 prime_pairs=23978773 centres=383660368 values=9207848832 checksum=0 cand=0 deg=0 coll=0 case3=2
+SUMMARY twop Q=1000000 A=4 B=4 part=15/32 primes=39175 prime_pairs=23978773 centres=383660368 values=9207848832 checksum=0 cand=0 deg=0 coll=0 case3=0
+SUMMARY twop Q=1000000 A=4 B=4 part=16/32 primes=39175 prime_pairs=23978773 centres=383660368 values=9207848832 checksum=0 cand=0 deg=0 coll=0 case3=0
+SUMMARY twop Q=1000000 A=4 B=4 part=17/32 primes=39175 prime_pairs=23978773 centres=383660368 values=9207848832 checksum=0 cand=0 deg=0 coll=0 case3=0
+SUMMARY twop Q=1000000 A=4 B=4 part=18/32 primes=39175 prime_pairs=23978773 centres=383660368 values=9207848832 checksum=0 cand=0 deg=0 coll=0 case3=5
+SUMMARY twop Q=1000000 A=4 B=4 part=19/32 primes=39175 prime_pairs=23978773 centres=383660368 values=9207848832 checksum=0 cand=0 deg=0 coll=0 case3=3
+SUMMARY twop Q=1000000 A=4 B=4 part=20/32 primes=39175 prime_pairs=23978773 centres=383660368 values=9207848832 checksum=0 cand=0 deg=0 coll=0 case3=0
+SUMMARY twop Q=1000000 A=4 B=4 part=21/32 primes=39175 prime_pairs=23978772 centres=383660352 values=9207848448 checksum=0 cand=0 deg=0 coll=0 case3=0
+SUMMARY twop Q=1000000 A=4 B=4 part=22/32 primes=39175 prime_pairs=23978772 centres=383660352 values=9207848448 checksum=0 cand=0 deg=0 coll=0 case3=0
+SUMMARY twop Q=1000000 A=4 B=4 part=23/32 primes=39175 prime_pairs=23978772 centres=383660352 values=9207848448 checksum=0 cand=0 deg=0 coll=0 case3=0
+SUMMARY twop Q=1000000 A=4 B=4 part=24/32 primes=39175 prime_pairs=23978772 centres=383660352 values=9207848448 checksum=0 cand=0 deg=0 coll=0 case3=1
+SUMMARY twop Q=1000000 A=4 B=4 part=25/32 primes=39175 prime_pairs=23978772 centres=383660352 values=9207848448 checksum=0 cand=0 deg=0 coll=0 case3=0
+SUMMARY twop Q=1000000 A=4 B=4 part=26/32 primes=39175 prime_pairs=23978772 centres=383660352 values=9207848448 checksum=0 cand=0 deg=0 coll=0 case3=0
+SUMMARY twop Q=1000000 A=4 B=4 part=27/32 primes=39175 prime_pairs=23978772 centres=383660352 values=9207848448 checksum=0 cand=0 deg=0 coll=0 case3=0
+SUMMARY twop Q=1000000 A=4 B=4 part=28/32 primes=39175 prime_pairs=23978772 centres=383660352 values=9207848448 checksum=0 cand=0 deg=0 coll=0 case3=7
+SUMMARY twop Q=1000000 A=4 B=4 part=29/32 primes=39175 prime_pairs=23978772 centres=383660352 values=9207848448 checksum=0 cand=0 deg=0 coll=0 case3=3
+SUMMARY twop Q=1000000 A=4 B=4 part=30/32 primes=39175 prime_pairs=23978772 centres=383660352 values=9207848448 checksum=0 cand=0 deg=0 coll=0 case3=2
+SUMMARY twop Q=1000000 A=4 B=4 part=31/32 primes=39175 prime_pairs=23978772 centres=383660352 values=9207848448 checksum=0 cand=0 deg=0 coll=0 case3=2
+  times: part 0: 863 s;part 1: 870 s;part 2: 864 s;part 3: 863 s;part 4: 877 s;part 5: 878 s;part 6: 876 s;part 7: 880 s;part 8: 908 s;part 9: 908 s;part 10: 909 s;part 11: 916 s;part 12: 893 s;part 13: 899 s;part 14: 897 s;part 15: 897 s;part 16: 896 s;part 17: 893 s;part 18: 893 s;part 19: 894 s;part 20: 884 s;part 21: 883 s;part 22: 885 s;part 23: 883 s;part 24: 889 s;part 25: 888 s;part 26: 881 s;part 27: 885 s;part 28: 894 s;part 29: 891 s;part 30: 892 s;part 31: 892 s;
+  summary lines added up: cand=0 case3=41 centres=12277131600 coll=0 deg=0 prime_pairs=767320725 values=294651158400
+  candidate lines: CASE3=41
+  distinct centres decided exactly: 41
+  exact relations u + v = w found at these centres: none (nondegenerate 0, degenerate 0)

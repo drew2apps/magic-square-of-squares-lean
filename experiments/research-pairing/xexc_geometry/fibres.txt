@@ -1,0 +1,138 @@
+## 1. X_exc: pull-back by x = (y^2-1)/(2y), t = (z+1)/(z-1), z = (w^2-1)/(2w)
+ok   x^2 + 1 = ((y^2+1)/(2y))^2
+ok   2(t^2+1) = (2(w^2+1)/(w^2-2w-1))^2
+ok   F_0 = gamma * conj(gamma) with gamma bilinear
+   F_0 pulled back: bidegree (4,4), irreducible factors over Q: 1; gamma_0 pulled back: bidegree (2,2), discriminant in w squarefree of degree 3 or 4 in y (4 distinct zeros on P^1): True
+ok   D_0 on the (y,w)-base: irreducible over Q of bidegree (4,4), the sum of two conjugate (2,2)-curves of genus 1
+ok   F_8 = gamma * conj(gamma) with gamma bilinear
+   F_8 pulled back: bidegree (4,4), irreducible factors over Q: 1; gamma_8 pulled back: bidegree (2,2), discriminant in w squarefree of degree 3 or 4 in y (4 distinct zeros on P^1): True
+ok   D_8 on the (y,w)-base: irreducible over Q of bidegree (4,4), the sum of two conjugate (2,2)-curves of genus 1
+ok   F_L = gamma * conj(gamma) with gamma bilinear
+   F_L pulled back: bidegree (4,4), irreducible factors over Q: 1; gamma_L pulled back: bidegree (2,2), discriminant in w squarefree of degree 3 or 4 in y (4 distinct zeros on P^1): True
+ok   D_L on the (y,w)-base: irreducible over Q of bidegree (4,4), the sum of two conjugate (2,2)-curves of genus 1
+ok   F_U = gamma * conj(gamma) with gamma bilinear
+   F_U pulled back: bidegree (4,4), irreducible factors over Q: 1; gamma_U pulled back: bidegree (2,2), discriminant in w squarefree of degree 3 or 4 in y (4 distinct zeros on P^1): True
+ok   D_U on the (y,w)-base: irreducible over Q of bidegree (4,4), the sum of two conjugate (2,2)-curves of genus 1
+
+## 2. Cross-ratios of the ten branch points of the fibre over x
+ok   root 0+ of F_0
+ok   root 0- of F_0
+ok   root 8+ of F_8
+ok   root 8- of F_8
+ok   root L+ of F_L
+ok   root L- of F_L
+ok   root U+ of F_U
+ok   root U- of F_U
+ok   root 4+ of F_4
+ok   root 4- of F_4
+four-element subsets with constant j (isotrivial elliptic quotient of the fibre of X_max): 4 of 210
+   ('0+', '4+', '4-', '8+')  j = 1728
+   ('0-', '4+', '4-', '8-')  j = 1728
+   ('4+', '4-', 'L+', 'U+')  j = 1728
+   ('4+', '4-', 'L-', 'U-')  j = 1728
+ok   exactly four subsets, all with j = 1728, each {a, b, i, -i} with a b = -1 (a, b from different forms); none is a union of two conjugate pairs
+   consequence: a hyperelliptic quotient of the fibre of X5 or X_exc is branched on a union of >= 2 conjugate
+   pairs {j+, j-}, which contains the four points {j+, j-, k+, k-}, not in the list: none is isotrivial.
+   On X_max (over Q(i)) the fibre over x has exactly four isotrivial elliptic quotients, all with j = 1728.
+
+## 3. The ten pair curves
+   Jac(y^2 = F_0 F_8): same j as ['E_08', 'E_LU']; isomorphic over Q(x) to ['E_08']; j constant: False
+   Jac(y^2 = F_0 F_L): same j as ['E_mix']; isomorphic over Q(x) to ['E_mix']; j constant: False
+   Jac(y^2 = F_0 F_U): same j as ['E_mix']; isomorphic over Q(x) to ['E_mix']; j constant: False
+   Jac(y^2 = F_0 F_4): same j as ['E_c1']; isomorphic over Q(x) to ['E_c1']; j constant: False
+   Jac(y^2 = F_8 F_L): same j as ['E_mix']; isomorphic over Q(x) to ['E_mix']; j constant: False
+   Jac(y^2 = F_8 F_U): same j as ['E_mix']; isomorphic over Q(x) to ['E_mix']; j constant: False
+   Jac(y^2 = F_8 F_4): same j as ['E_c1']; isomorphic over Q(x) to ['E_c1']; j constant: False
+   Jac(y^2 = F_L F_U): same j as ['E_08', 'E_LU']; isomorphic over Q(x) to ['E_LU']; j constant: False
+   Jac(y^2 = F_L F_4): same j as ['E_c2']; isomorphic over Q(x) to ['E_c2']; j constant: False
+   Jac(y^2 = F_U F_4): same j as ['E_c2']; isomorphic over Q(x) to ['E_c2']; j constant: False
+ok   each of the ten pair curves is Q(x)-isomorphic to a model of the brief
+   multiplicities: {'E_08': 1, 'E_mix': 4, 'E_c1': 2, 'E_LU': 1, 'E_c2': 2}
+   Kodaira fibres, chi(O) of the elliptic surface, rank of the trivial lattice, Shioda-Tate bound
+   rank(C(base)) <= 10*chi - trivial rank  (uses rho <= h^{1,1} = 10 chi):
+   E_08   over the x-line: fibres 6 x I_4; e = 24, chi = 2, trivial rank 20, rank <= 0
+   E_08   over the y-line: fibres 8 x I_4, 2 x I_8; e = 48, chi = 4, trivial rank 40, rank <= 0
+   E_LU   over the x-line: fibres 6 x I_4; e = 24, chi = 2, trivial rank 20, rank <= 0
+   E_LU   over the y-line: fibres 8 x I_4, 2 x I_8; e = 48, chi = 4, trivial rank 40, rank <= 0
+   E_mix  over the x-line: fibres 12 x I_2; e = 24, chi = 2, trivial rank 14, rank <= 6
+   E_mix  over the y-line: fibres 24 x I_2; e = 48, chi = 4, trivial rank 26, rank <= 14
+   E_c1   over the x-line: fibres 2 x I_2, 2 x I_4, 2 x I*_0; e = 24, chi = 2, trivial rank 18, rank <= 2
+   E_c1   over the y-line: fibres 2 x I_0, 4 x I_2, 4 x I_4; e = 24, chi = 2, trivial rank 18, rank <= 2
+   E_c2   over the x-line: fibres 2 x I_2, 2 x I_4, 2 x I*_0; e = 24, chi = 2, trivial rank 18, rank <= 2
+   E_c2   over the y-line: fibres 2 x I_0, 4 x I_2, 4 x I_4; e = 24, chi = 2, trivial rank 18, rank <= 2
+ok   E_08 over the x-line: a K3 with rank 0 over C(x)
+ok   E_08 over the y-line (the base of X_exc): rank 0 over C(y)
+
+## 4. The pencil s = x/t (x = s t); p = x t is its image under t -> 1/t
+   F_0 restricted to x = s t: (s^2 + 1)^1 * (t)^2
+   F_8 restricted to x = s t: (s^2*t^4 + 1)^1
+   F_L restricted to x = s t: (s^2*t^4 + (s^2 - 4*s + 1)*t^2 + 1)^1
+   F_U restricted to x = s t: (s^2*t^4 + (s^2 + 4*s + 1)*t^2 + 1)^1
+   F_4 restricted to x = s t: (t^2 + 1)^1 * (s^2*t^2 + 1)^1
+   Jac(y^2 = 1 + s^2 t^4): j = 1728
+ok   on the pencil s = x/t the factor y^2 = F8 = 1 + s^2 t^4 is isotrivial with j = 1728
+ok   Jac(y^2 = 1 + s^2 t^4) is Q(s)-isomorphic to Y^2 = X^3 - 4 s^2 X (c6 = 0 and the ratio of c4 a fourth power)
+   (Y^2 = X^3 - 4 s^2 X is the twist of Y^2 = X^3 - X by 2s: the congruent-number curve of 2s.)
+
+## 5. The ten genus-2 quotients y^2 = F_i F_j F_k
+   number of non-trivial Moebius symmetries of the six branch points, at the ratios [(4, 3), (12, 5), (15, 8), (21, 20)];
+   and: for how many of the primes 11 <= p < 60 of good reduction is the characteristic polynomial of Frobenius
+   irreducible over Q (irreducible at one prime => the Jacobian is simple over Q)
+   {0,8,L}: Moebius symmetries [1, 1, 1, 1]; irreducible Frobenius polynomials ['0/12', '0/11', '0/9', '0/10']
+   {0,8,U}: Moebius symmetries [1, 1, 1, 1]; irreducible Frobenius polynomials ['0/12', '0/11', '0/9', '0/10']
+   {0,8,4}: Moebius symmetries [3, 3, 3, 3]; irreducible Frobenius polynomials ['0/13', '0/11', '0/11', '0/11']
+   {0,L,U}: Moebius symmetries [1, 1, 1, 1]; irreducible Frobenius polynomials ['0/12', '0/11', '0/9', '0/10']
+   {0,L,4}: Moebius symmetries [0, 0, 0, 0]; irreducible Frobenius polynomials ['6/12', '8/11', '5/9', '6/10']
+   {0,U,4}: Moebius symmetries [0, 0, 0, 0]; irreducible Frobenius polynomials ['6/12', '8/11', '5/9', '6/10']
+   {8,L,U}: Moebius symmetries [1, 1, 1, 1]; irreducible Frobenius polynomials ['0/12', '0/11', '0/9', '0/10']
+   {8,L,4}: Moebius symmetries [0, 0, 0, 0]; irreducible Frobenius polynomials ['6/12', '8/11', '5/9', '6/10']
+   {8,U,4}: Moebius symmetries [0, 0, 0, 0]; irreducible Frobenius polynomials ['6/12', '8/11', '5/9', '6/10']
+   {L,U,4}: Moebius symmetries [3, 3, 3, 3]; irreducible Frobenius polynomials ['0/13', '0/11', '0/11', '0/11']
+   with an extra involution at every sample (Jacobian splits into two elliptic curves): 6: [('0', '8', 'L'), ('0', '8', 'U'), ('0', '8', '4'), ('0', 'L', 'U'), ('8', 'L', 'U'), ('L', 'U', '4')]
+   with no Moebius symmetry at any sample: 4: [('0', 'L', '4'), ('0', 'U', '4'), ('8', 'L', '4'), ('8', 'U', '4')]
+ok   six of the ten genus-2 quotients split, four have no extra automorphism
+ok   the four without symmetry have a Q-simple Jacobian at every sample ratio
+ok   F0 F8 F4 = h(t^2)
+ok   T^3 h(1/T) = h(T): (T, y) -> (1/T, y/T^2) maps y^2 = T h(T) to y^2 = h(T)
+   hence Jac(y^2 = F0 F8 F4) is isogenous to E_a x E_a, E_a: y^2 = h(T); by the partner the same for F_L F_U F4
+ok   Frobenius polynomial of y^2 = F0 F8 F4 equals (X^2 - a_p(E_a) X + p)^2: 46 of 46 (ratio, prime) cases
+   E_a: j constant: False; same j as a pair curve: []
+
+## 6. Ranks at the exceptional ratios m:n = p^2-q^2 : 2pq, p <= 9 (PARI ellrank: [lower, upper])
+   18 ratios
+   (4,3)  E_08:[0,0]  E_LU:[0,0]  E_mix:[3,3]  E_c1:[1,1]  E_c2:[1,1]  E_a:[1,1]
+   (12,5)  E_08:[0,0]  E_LU:[0,0]  E_mix:[1,3]  E_c1:[2,2]  E_c2:[1,1]  E_a:[1,1]
+   (15,8)  E_08:[1,1]  E_LU:[2,2]  E_mix:[3,3]  E_c1:[1,1]  E_c2:[1,1]  E_a:[2,2]
+   (21,20)  E_08:[1,1]  E_LU:[1,1]  E_mix:[3,3]  E_c1:[1,1]  E_c2:[2,2]  E_a:[1,1]
+   (24,7)  E_08:[0,0]  E_LU:[1,1]  E_mix:[1,3]  E_c1:[1,1]  E_c2:[2,2]  E_a:[2,2]
+   (35,12)  E_08:[0,0]  E_LU:[0,0]  E_mix:[5,5]  E_c1:[2,2]  E_c2:[1,1]  E_a:[1,1]
+   (40,9)  E_08:[1,1]  E_LU:[0,0]  E_mix:[3,3]  E_c1:[1,1]  E_c2:[1,1]  E_a:[1,1]
+   (45,28)  E_08:[0,0]  E_LU:[0,0]  E_mix:[1,3]  E_c1:[2,2]  E_c2:[1,1]  E_a:[1,1]
+   (55,48)  E_08:[0,2]  E_LU:[0,0]  E_mix:[4,4]  E_c1:[1,1]  E_c2:[1,1]  E_a:[2,2]
+   (56,33)  E_08:[0,0]  E_LU:[0,0]  E_mix:[4,4]  E_c1:[1,1]  E_c2:[2,2]  E_a:[1,1]
+   (60,11)  E_08:[0,2]  E_LU:[0,0]  E_mix:[3,3]  E_c1:[1,1]  E_c2:[1,1]  E_a:[1,1]
+   (63,16)  E_08:[0,0]  E_LU:[0,0]  E_mix:[3,3]  E_c1:[2,2]  E_c2:[2,2]  E_a:[2,2]
+   (72,65)  E_08:[1,1]  E_LU:[1,1]  E_mix:[1,5]  E_c1:[2,2]  E_c2:[2,2]  E_a:[1,1]
+   (77,36)  E_08:[1,1]  E_LU:[0,0]  E_mix:[2,4]  E_c1:[2,2]  E_c2:[2,2]  E_a:[2,2]
+   (80,39)  E_08:[2,2]  E_LU:[0,0]  E_mix:[2,4]  E_c1:[3,3]  E_c2:[1,1]  E_a:[1,1]
+   (84,13)  E_08:[0,0]  E_LU:[1,1]  E_mix:[1,3]  E_c1:[1,1]  E_c2:[1,1]  E_a:[3,3]
+   (112,15)  E_08:[1,1]  E_LU:[0,2]  E_mix:[3,3]  E_c1:[1,1]  E_c2:[1,1]  E_a:[2,2]
+   (144,17)  E_08:[2,2]  E_LU:[0,0]  E_mix:[5,5]  E_c1:[2,2]  E_c2:[2,2]  E_a:[1,1]
+   ratios with at least one of these six curves of rank 0 (upper bound 0): 14 of 18
+   rank-0 counts by curve: {'E_08': 8, 'E_LU': 12}
+
+## 7. Degenerate fibres: the six functions restricted to x in {0, oo, 1, -1} and t in {0, oo, 1, -1}
+   (core = squarefree part as a polynomial in the remaining variable; X_exc needs x^2+1, 2(t^2+1) and
+    F0, F8, L, U squares; X5 needs F0, F8, L, U and 2(x^2+1)(t^2+1))
+   x = 0  : 0~(1)  8~(1)  L~(2*t^2 + 2)  U~(2*t^2 + 2)  x~1  t~(2*t^2 + 2)
+   x = oo : 0~(1)  8~(1)  L~(2*t^2 + 2)  U~(2*t^2 + 2)  x~1  t~(2*t^2 + 2)
+   x = 1  : 0~(t^2 + 1)  8~(t^2 + 1)  L~(1)  U~(1)  x~2  t~(2*t^2 + 2)
+   x = -1 : 0~(t^2 + 1)  8~(t^2 + 1)  L~(1)  U~(1)  x~2  t~(2*t^2 + 2)
+   t = 0  : 0~(1)  8~(1)  L~(2*x^2 + 2)  U~(2*x^2 + 2)  x~(x^2 + 1)  t~2
+   t = oo : 0~(1)  8~(1)  L~(2*x^2 + 2)  U~(2*x^2 + 2)  x~(x^2 + 1)  t~2
+   t = 1  : 0~(x^2 + 1)  8~(x^2 + 1)  L~(1)  U~(1)  x~(x^2 + 1)  t~1
+   t = -1 : 0~(x^2 + 1)  8~(x^2 + 1)  L~(1)  U~(1)  x~(x^2 + 1)  t~1
+   reading: on X_exc the fibres t = 1, -1 and x = 0, oo consist of conics k^2 = x^2+1, resp. k^2 = 2(t^2+1),
+   with rational points; the fibres t = 0, oo and x = 1, -1 need sqrt 2, so their components are defined over
+   Q(sqrt 2) and not over Q.  On X5 all eight fibres consist of conics over Q with rational points.
+# matches

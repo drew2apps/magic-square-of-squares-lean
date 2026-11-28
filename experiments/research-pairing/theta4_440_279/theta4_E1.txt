@@ -1,0 +1,25 @@
+Written by an AI model, not read by a person.  Output of theta4_E1.py.
+theta4_E1.py: E1: y^2 = x(x + 161^2)(x - 719^2), Fisher's Theta_4 for its two 2-isogenies to curves with torsion Z/4
+440,279 E1 (kernel of phi: (0, 0); isogeny A): E: y^2 = x(x^2 + a x + b), a = -491040, b = -13400146081;  E': a' = 982080, b' = 294720865924
+  (1) first descent, bad primes [2, 7, 23, 521, 719], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, -1, 719, -719];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, 2, 521, 1042]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class 521 of S_1: 4 lifts D_lam survive the local tests
+      on each of them Theta_2(521, z) = +1 for every z in S'_1 (local points at every bad place of D_lam and at R), and the level-3 Selmer set is non-empty with a C3 checked locally soluble: True
+  (3) cone fields of C3': Q(sqrt 521) for the U-pair, Q(sqrt 521) for the V-pair; the same field: True
+  (4) C4 = {C3', Xi W^2 = f0} with a point found at R and at every prime of S (S contains [2, 7, 23, 521, 719], every prime < 47, the primes of the pencil discriminant, of Xi, of y and the degenerate primes); the exact checks (I1)-(I4) pass
+RESULT 440,279 E1 (kernel of phi: (0, 0); isogeny A): Theta_4(521, 719) = 1/2 (non-zero) (product of local symbols -1); K2 (the classes [-1] of rational points pair to 0), K3 (the same value on the other level-4 twists tried: at least one), K5 (other k_1, k_3) agree
+  isogeny A: |S_1| = 4, |S'_1| = 4; classes of the rational torsion: [1, 2] in S_1, [1, -1] in S'_1; Theta_4(521, 719) != 0
+  => S_4 = S_1 and S'_4 = S'_1 (Theta_1, Theta'_1, Theta_3, Theta'_3 alternating with the torsion class in the kernel, on groups of order 4; Theta_2 = 0 computed), Theta_4 != 0, so S_5 and S'_5 are the torsion classes: rank E1(Q) <= 1 + 1 - 2 = 0 (Fisher Sect. 2; on the written arguments listed in NOTES.md)
+440,279 E1 (kernel of phi: (-25921, 0); isogeny B): E: y^2 = x(x^2 + a x + b), a = -568803, b = 14072044322;  E': a' = 1137606, b' = 267248675521
+  (1) first descent, bad primes [2, 7, 23, 521, 719], every local image certified (possible = certified at each prime):
+      S'_1 = S^(phihat)(E'/Q) (classes d | b): [1, 2, 521, 1042];  S_1 = S^(phi)(E/Q) (classes d' | b'): [1, -1, 719, -719]
+      2-isogeny descent bound: 2 + 2 - 2 = 2
+  (2) level 2, class 719 of S_1: 4 lifts D_lam survive the local tests
+      on each of them Theta_2(719, z) = +1 for every z in S'_1 (local points at every bad place of D_lam and at R), and the level-3 Selmer set is non-empty with a C3 checked locally soluble: True
+  (3) cone fields of C3': Q(sqrt 719) for the U-pair, Q(sqrt 719) for the V-pair; the same field: True
+  (4) C4 = {C3', Xi W^2 = f0} with a point found at R and at every prime of S (S contains [2, 7, 23, 521, 719], every prime < 47, the primes of the pencil discriminant, of Xi, of y and the degenerate primes); the exact checks (I1)-(I4) pass
+RESULT 440,279 E1 (kernel of phi: (-25921, 0); isogeny B): Theta_4(719, 521) = 1/2 (non-zero) (product of local symbols -1); K2 (the classes [2] of rational points pair to 0), K3 (the same value on the other level-4 twists tried: at least one), K5 (other k_1, k_3) agree
+  isogeny B: |S_1| = 4, |S'_1| = 4; classes of the rational torsion: [1, -1] in S_1, [1, 2] in S'_1; Theta_4(719, 521) != 0
+  => S_4 = S_1 and S'_4 = S'_1 (Theta_1, Theta'_1, Theta_3, Theta'_3 alternating with the torsion class in the kernel, on groups of order 4; Theta_2 = 0 computed), Theta_4 != 0, so S_5 and S'_5 are the torsion classes: rank E1(Q) <= 1 + 1 - 2 = 0 (Fisher Sect. 2; on the written arguments listed in NOTES.md)
+# matches
