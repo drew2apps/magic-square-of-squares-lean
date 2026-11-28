@@ -35,7 +35,7 @@ A 3×3 magic square of nine distinct squares contains one.
 - **Theorem S2 (`sunit_r2/`, written proof by the sub-agent; reviewed by z27 and z28: holds; unique factorisation in
   `ℤ[i]`, Fermat's `X⁴ − Y⁴ = Z²`, Fermat–Euler's four squares, and for rule E PARI's 2-descent).** No seven-square
   configuration has centre root `e = pq`.
-- **The two-prime theorem is not proved.** Proved for `e = p^k q^l`: every solution has one of two shapes (the
+- **The two-prime theorem is not proved.** Shown for `e = p^k q^l` by written proofs (tier C, read by no person; reviews z27, z28): every solution has one of two shapes (the
   coordinator's bounding-box argument; its first step is Lemma 3 of `experiments/l4-few-primes/NOTES_L4.md`);
   explicit divisibilities and inequalities (`p < 2q^l`, `q < 2p^k`, and more); seven closing rules, one of which uses
   a rank computed by PARI. With `k, l ≤ 6`, 1,654 of the 102,228 supports stay open, 845 up to `σ ↔ σ̄`.
@@ -54,10 +54,11 @@ A 3×3 magic square of nine distinct squares contains one.
   `k ≤ 4`, for nine squares). The prime-power case is Lemma R1 of run 13 (review z22). No outside source found for
   S1, S2 or the `p²q` reduction (searches listed in `sunit_r2/PRIOR_ART_S.md` and in review z27 §5).
 
-So the unconditional statement today is: **the centre root of a 3×3 magic square of nine distinct squares is not a
+So what is shown today without conditions is: **the centre root of a 3×3 magic square of nine distinct squares is not a
 prime power and not a product of two primes** (the first kernel-checked in Lean since run 14, as Lemma R1; the second a
-written proof, reviewed by z27 and z28 in run 14; the `pq` case does not use rule E or PARI). Necessary conditions
-only; nothing open is decided.
+written proof read by no person (tier C), reviewed by AI agents z27 and z28 in run 14; the `pq` case does not use rule E or PARI). Necessary conditions
+only; nothing open is decided. (Since run 14, for nine squares also Theorem 124: the centre root is not
+`p^k q^l` with `k, l ≤ 124`; `nine_two_primes/`, tier C, a written proof read only by AI agents.)
 
 ## 2. Why a good prime kills: there is no uniform mechanism (`good_prime_mechanism/`)
 
@@ -106,23 +107,23 @@ only; nothing open is decided.
   nine distinct cells, no real point). On X_exc they have genus 5. Nothing else found in about 1.6 million graphs
   and fibres (mostly a floating-point screen with tolerance 10⁻⁵; the 104 graphs with `b ≤ 8` were recomputed exactly,
   and review z30 recomputed 906 graphs exactly, 0 disagreements); this is a search, not a classification.
-- **The conditional statement** is proved from Faltings and non-density alone: if every curve of genus at most 1
+- **The conditional statement** (a written proof, tier C, read by no person) follows from Faltings and non-density alone: if every curve of genus at most 1
   over ℚ with infinitely many rational points lies in the locus of repeated cells, Bombieri–Lang gives only
   finitely many primitive magic squares of nine distinct squares. It is routine and not new in substance; the
   cuboid analogue is the remark after Stoll–Testa's question in §7 on curves of genus ≤ 1 (numbered 7.5 or 19
   depending on the version read); it was not found in the part of
   Auel–Singer that could be read. No novelty to claim.
-- **Generic rank of `E_mix`**: 1 over ℚ(x) and 3 over the base of X_exc (bounds proved from computations; equality by
+- **Generic rank of `E_mix`**: 1 over ℚ(x) and 3 over the base of X_exc (bounds from computations, tier D; equality by
   Gusić–Tadić's specialisation criterion, arXiv:1211.3851 Theorem 2.2, and PARI's upper bounds at five
   specialisations; the criterion was read and its hypotheses checked by review z30; lower bounds certified exactly by
   z30 at three ratios). `E_mix` occurs four times in the Jacobian of the fibre, so
   Demjanenko–Manin needs rank at most 3: the generic rank is exactly the limit. There is no slack and no uniform
   statement. At 331 exceptional ratios: `E_mix` has rank exactly 3 at 94 by PARI's upper bounds; one of `E_mix ≤ 3`, `E_c1 ≤ 1`, `E_c2 ≤ 1`
-  holds at 248. PARI's bounds are not certified.
+  holds at 248 by PARI's upper bounds and at most at 288 (by its lower bounds; review z30). PARI's bounds are not certified.
 
 ## 4. Where this leaves the three bets
 
-1. Theorem S: two real unconditional statements (prime power; `pq`), and the next case reduced to one explicit
+1. Theorem S: two unconditional statements (prime power, kernel-checked; `pq`, a written proof read by no person), and the next case reduced to one explicit
    equation. The general two-prime theorem needs a new tool for the 1,654 open supports (linear forms in
    logarithms or Chabauty on the curves they define were not tried).
 2. Good primes: there is no mechanism at the good primes alone. By Proposition N, for every finite set of primes

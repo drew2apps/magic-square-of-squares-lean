@@ -1,0 +1,53 @@
+PARI stack size set to 800000000 bytes, maximum size set to 800002048
+SOLUTION ('plant', 13, 29) 13 29 Mod(-120/169*y - 119/169, y^2 + 1) Mod(-840/841*y + 41/841, y^2 + 1)
+SOLUTION ('plant', 13, 29) 13 29 Mod(-120/169*y - 119/169, y^2 + 1) Mod(840/841*y + 41/841, y^2 + 1)
+SOLUTION ('plant', 13, 29) 13 29 Mod(120/169*y - 119/169, y^2 + 1) Mod(-840/841*y + 41/841, y^2 + 1)
+SOLUTION ('plant', 13, 29) 13 29 Mod(120/169*y - 119/169, y^2 + 1) Mod(840/841*y + 41/841, y^2 + 1)
+# plant 13 29 {'zroots_adm': 2, 'wroots_adm': 2, 'curves': 0, 'solutions': 4}
+CURVE ('plantcurve', 13, 29) z + (w + 3)
+SOLUTION ('plantcurve', 13, 29) 13 29 Mod(-120/169*y - 119/169, y^2 + 1) Mod(-840/841*y + 41/841, y^2 + 1)
+SOLUTION ('plantcurve', 13, 29) 13 29 Mod(-120/169*y - 119/169, y^2 + 1) Mod(840/841*y + 41/841, y^2 + 1)
+SOLUTION ('plantcurve', 13, 29) 13 29 Mod(120/169*y - 119/169, y^2 + 1) Mod(-840/841*y + 41/841, y^2 + 1)
+SOLUTION ('plantcurve', 13, 29) 13 29 Mod(120/169*y - 119/169, y^2 + 1) Mod(840/841*y + 41/841, y^2 + 1)
+SOLUTION ('planttors', 13, 29) 13 29 Mod(-120/169*y - 119/169, y^2 + 1) Mod(-840/841*y + 41/841, y^2 + 1)
+SOLUTION ('planttors', 13, 29) 13 29 Mod(-120/169*y - 119/169, y^2 + 1) Mod(840/841*y + 41/841, y^2 + 1)
+SOLUTION ('planttors', 13, 29) 13 29 Mod(120/169*y - 119/169, y^2 + 1) Mod(-840/841*y + 41/841, y^2 + 1)
+SOLUTION ('planttors', 13, 29) 13 29 Mod(120/169*y - 119/169, y^2 + 1) Mod(840/841*y + 41/841, y^2 + 1)
+SOLUTION ('plant', 5, 17) 5 17 Mod(-24/25*y - 7/25, y^2 + 1) Mod(-240/289*y + 161/289, y^2 + 1)
+SOLUTION ('plant', 5, 17) 5 17 Mod(-24/25*y - 7/25, y^2 + 1) Mod(240/289*y + 161/289, y^2 + 1)
+SOLUTION ('plant', 5, 17) 5 17 Mod(24/25*y - 7/25, y^2 + 1) Mod(-240/289*y + 161/289, y^2 + 1)
+SOLUTION ('plant', 5, 17) 5 17 Mod(24/25*y - 7/25, y^2 + 1) Mod(240/289*y + 161/289, y^2 + 1)
+# plant 5 17 {'zroots_adm': 2, 'wroots_adm': 2, 'curves': 0, 'solutions': 4}
+CURVE ('plantcurve', 5, 17) z + (w + 3)
+SOLUTION ('plantcurve', 5, 17) 5 17 Mod(-24/25*y - 7/25, y^2 + 1) Mod(-240/289*y + 161/289, y^2 + 1)
+SOLUTION ('plantcurve', 5, 17) 5 17 Mod(-24/25*y - 7/25, y^2 + 1) Mod(240/289*y + 161/289, y^2 + 1)
+SOLUTION ('plantcurve', 5, 17) 5 17 Mod(24/25*y - 7/25, y^2 + 1) Mod(-240/289*y + 161/289, y^2 + 1)
+SOLUTION ('plantcurve', 5, 17) 5 17 Mod(24/25*y - 7/25, y^2 + 1) Mod(240/289*y + 161/289, y^2 + 1)
+SOLUTION ('planttors', 5, 17) 5 17 Mod(-24/25*y - 7/25, y^2 + 1) Mod(-240/289*y + 161/289, y^2 + 1)
+SOLUTION ('planttors', 5, 17) 5 17 Mod(-24/25*y - 7/25, y^2 + 1) Mod(240/289*y + 161/289, y^2 + 1)
+SOLUTION ('planttors', 5, 17) 5 17 Mod(24/25*y - 7/25, y^2 + 1) Mod(-240/289*y + 161/289, y^2 + 1)
+SOLUTION ('planttors', 5, 17) 5 17 Mod(24/25*y - 7/25, y^2 + 1) Mod(240/289*y + 161/289, y^2 + 1)
+SOLUTION ('plant', 37, 41) 37 41 Mod(-840/1369*y + 1081/1369, y^2 + 1) Mod(-720/1681*y - 1519/1681, y^2 + 1)
+SOLUTION ('plant', 37, 41) 37 41 Mod(-840/1369*y + 1081/1369, y^2 + 1) Mod(720/1681*y - 1519/1681, y^2 + 1)
+SOLUTION ('plant', 37, 41) 37 41 Mod(840/1369*y + 1081/1369, y^2 + 1) Mod(-720/1681*y - 1519/1681, y^2 + 1)
+SOLUTION ('plant', 37, 41) 37 41 Mod(840/1369*y + 1081/1369, y^2 + 1) Mod(720/1681*y - 1519/1681, y^2 + 1)
+# plant 37 41 {'zroots_adm': 2, 'wroots_adm': 2, 'curves': 0, 'solutions': 4}
+CURVE ('plantcurve', 37, 41) z + (w + 3)
+SOLUTION ('plantcurve', 37, 41) 37 41 Mod(-840/1369*y + 1081/1369, y^2 + 1) Mod(-720/1681*y - 1519/1681, y^2 + 1)
+SOLUTION ('plantcurve', 37, 41) 37 41 Mod(-840/1369*y + 1081/1369, y^2 + 1) Mod(720/1681*y - 1519/1681, y^2 + 1)
+SOLUTION ('plantcurve', 37, 41) 37 41 Mod(840/1369*y + 1081/1369, y^2 + 1) Mod(-720/1681*y - 1519/1681, y^2 + 1)
+SOLUTION ('plantcurve', 37, 41) 37 41 Mod(840/1369*y + 1081/1369, y^2 + 1) Mod(720/1681*y - 1519/1681, y^2 + 1)
+SOLUTION ('planttors', 37, 41) 37 41 Mod(-840/1369*y + 1081/1369, y^2 + 1) Mod(-720/1681*y - 1519/1681, y^2 + 1)
+SOLUTION ('planttors', 37, 41) 37 41 Mod(-840/1369*y + 1081/1369, y^2 + 1) Mod(720/1681*y - 1519/1681, y^2 + 1)
+SOLUTION ('planttors', 37, 41) 37 41 Mod(840/1369*y + 1081/1369, y^2 + 1) Mod(-720/1681*y - 1519/1681, y^2 + 1)
+SOLUTION ('planttors', 37, 41) 37 41 Mod(840/1369*y + 1081/1369, y^2 + 1) Mod(720/1681*y - 1519/1681, y^2 + 1)
+# plant ok
+k=1 l=1 cases=192 curves=0 gcd_nontrivial=80 solutions=0 wroots_adm=0 zroots_adm=0  t=0s
+k=1 l=2 cases=576 curves=0 gcd_nontrivial=176 solutions=0 wroots_adm=0 zroots_adm=0  t=1s
+k=1 l=3 cases=960 curves=0 gcd_nontrivial=224 solutions=0 wroots_adm=0 zroots_adm=0  t=1s
+k=2 l=1 cases=576 curves=0 gcd_nontrivial=176 solutions=0 wroots_adm=0 zroots_adm=0  t=2s
+k=2 l=2 cases=1728 curves=0 gcd_nontrivial=272 solutions=0 wroots_adm=0 zroots_adm=0  t=5s
+k=2 l=3 cases=2880 curves=0 gcd_nontrivial=320 solutions=0 wroots_adm=0 zroots_adm=0  t=11s
+k=3 l=1 cases=960 curves=0 gcd_nontrivial=224 solutions=0 wroots_adm=0 zroots_adm=0  t=12s
+k=3 l=2 cases=2880 curves=0 gcd_nontrivial=320 solutions=0 wroots_adm=0 zroots_adm=0  t=19s
+k=3 l=3 cases=4800 curves=0 gcd_nontrivial=368 solutions=0 wroots_adm=0 zroots_adm=0  t=39s

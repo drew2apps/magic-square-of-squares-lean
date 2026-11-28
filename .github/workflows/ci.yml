@@ -710,7 +710,8 @@ jobs:
     # before run 13 took about 10 minutes here and was noted as about 30 minutes for GitHub's runner, so at that ratio
     # the job could take about 110 minutes there (37 x 3): the limit was 90 minutes and is 180 now. Run 14 adds research
     # round 8, checkpoints 1-4 of round 14 and reviews z27 to z31 (395 s on a clean dry run of the new lines here, at
-    # 644b980, so about 44 minutes in all here; the limit stays 180).
+    # 644b980, so about 44 minutes in all here; the limit stays 180), and agent N9's nine-square theorem with review z33
+    # (166 s on a clean dry run of those lines here, at 5127b31: about 47 minutes in all here).
     if: github.event_name != 'push' || startsWith(github.ref, 'refs/tags/') || contains(github.event.head_commit.message, '[full ci]')
     runs-on: ubuntu-latest
     timeout-minutes: 180
@@ -875,6 +876,21 @@ jobs:
           Z=experiments/referee_z31
           d $Z z31_indep_two_600_3_3.txt -I -B z31_indep.py two 600 3 3; d $Z z31_indep_one_3000_12.txt -I -B z31_indep.py one 3000 12   # 4 s
           TD=$(mktemp -d); gcc -O2 -o "$TD/plant" "$W/$Z/z31_plant.c" -lm; for a in "twop 60 3 3" "two 20 3 3"; do "$TD/plant" $a | diff - "$W/$Z/z31_plant_${a// /_}.txt"; done; rm -rf "$TD"   # 1 s
+          # ---- run 14: agent N9's "nine squares, two primes" (Theorem 124, tier C, not counted; research-pairing/nine_two_primes)
+          # and its review z33 (reviews/review_z33.md; experiments/referee_z33). n9's scripts end with '# matches' against their
+          # committed outputs. The theorem's two steps at full size are in no job: fs2_primes.py 248 (97 s), direct90.py 124 (193 s).
+          NT=$RP/nine_two_primes
+          for n in 66 120 180; do hm $NT -I -B fs2_primes.py $n; done    # 4 s: the table of p^2 | 2^n +- 1 to n = 180 (PARI isprime)
+          hm $NT -I -B direct90.py 40                                    # 7 s: pattern BB, k, l <= 40, with z33's positive control
+          hm $NT -I -B uniform.py 12; hm $NT -I -B uniform.py 6 --resultants   # 11 s, 20 s: the case analysis of section 4
+          hm $NT -I -B fs2_check.py 12; hm $NT -I -B extremes_check.py 3       # 20 s, 5 s
+          test "$(cd "$W/$NT" && python3 -I -B nine2.py --negative 2>/dev/null | tail -1)" = '# negative ok'       # 1 s: planted solution, curve, torsion
+          test "$(cd "$W/$NT" && python3 -I -B nine2fast.py --negative 2>/dev/null | tail -1)" = '# negative ok'   # 9 s
+          hm $NT -I -B nine2.py 3 3; hm $NT -I -B nine2fast.py 6 6       # 7 s, 17 s: the elimination, independent of FS2 and Proposition A
+          hm $NT -I -B crosscheck_probe9b.py 2                           # 60 s: case by case against the conductor's sympy probe
+          Z=experiments/referee_z33
+          d $Z z33_bb_40.txt -I -B z33_bb.py 40 40 --plant               # 4 s: the BB step, no FS2 filter, twelve pairs (124 124: 39 s, in no job)
+          (cd "$W/$Z" && python3 -I -B z33_elim.py 2 --plant 2>/dev/null | grep -v 'PARI stack' | sed 's/  t=[0-9]*s$//' | diff - <(grep -v 'PARI stack' z33_elim_2.txt | sed 's/  t=[0-9]*s$//'))   # 4 s (run times removed)
           cd "$W"
           # no program of this job may rewrite a committed file, or leave a new file (git diff does not see untracked files)
           git diff --exit-code

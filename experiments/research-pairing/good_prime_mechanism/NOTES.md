@@ -38,10 +38,10 @@ PARI's and may differ). `uncovered25_pairings.jsonl` was produced once, in the o
 repository, by `python3 -I experiments/research-pairing/five_form_pairing/run5.py <uncovered25_list.txt> 0 1 <out>`
 (10 s); that folder is not in this copy, so `uncovered25.py` reads the stored file and recomputes only the residual
 tuples (asserted equal to the stored ones).
-After the last edit of `theorem_e.py` (which touched only test T1) T2a was not rerun; T2b, `good_direct.py`,
+After the last edit of `theorem_e.py` (which touched only test T1) T2a was not rerun by the session (review z29 reran it: identical, OUTPUTS.md); T2b, `good_direct.py`,
 `crt_check.py`, `uncovered25.py`, `g2_dist.py` were rerun and gave identical outputs.
 
-## Proved (written out step by step in the two notes)
+## Written proofs (tier C, read by no person; written out step by step in the two notes)
 
 - Genus of the covers by Riemann–Hurwitz: four forms 17 and 129 (degree 8 over the fibre curve, `k = 3`); five forms
   49 and 769 (degree 16, `k = 4`). Depends on: the description of the tuple cover as the `(ℤ/2)⁷`- (resp. `(ℤ/2)⁹`-)

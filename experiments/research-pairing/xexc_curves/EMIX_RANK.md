@@ -155,13 +155,13 @@ both types.
 | [6, 6] | 5 |
 
 - Minimum observed rank: **3**, at every ratio at least 3 (the generic points span rank 3 at 331 of 331).
-- Rank `≤ 3` (so exactly 3): **94 of 331** proved by PARI's bounds; 52 more are 3 or 5 (root number −1 at all 52;
+- Rank `≤ 3` (so exactly 3): **94 of 331** by PARI's upper bounds (not certified by a second system); 52 more are 3 or 5 (root number −1 at all 52;
   the root number equals `(−1)^lower` at 331 of 331); rank `≥ 4`: 185 of 331. Root number −1 at 180, +1 at 151.
 - `E_c1`: [1,1] 138, [1,3] 3, [2,2] 156, [3,3] 34. `E_c2`: [0,2] 33, [1,1] 142, [1,3] 3, [2,2] 122, [3,3] 30,
   [4,4] 1 (no points were supplied for the centre curves, so a lower bound 0 only means that PARI found none;
   the generic section gives 1).
 - `E_c1` or `E_c2` of rank `≤ 1`: 217 of 331. `E_mix` of rank `≤ 3` while both centre curves have upper bound
-  `≥ 2`: **31 of 331**. At least one of the three conditions: 248 of 331; none: 83.
+  `≥ 2`: **31 of 331**. At least one of the three conditions, by PARI's upper bounds: 248 of 331; of the other 83, 40 undetermined and 43 surely not (by PARI's lower bounds; review z30).
 
 ## 7. What a Demjanenko–Manin statement on `E_mix⁴` can and cannot give
 

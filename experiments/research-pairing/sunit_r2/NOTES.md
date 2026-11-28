@@ -20,13 +20,13 @@ ends with `# matches`. Run times on this machine (2 cores): `s2_setup_check` 0.1
 `s2_patterns` 0.7 s, `s2_rule_checks` 5 s (needs `cypari2`), `s2_p2q` 3 s. `s2_search.py` was run twice with an earlier,
 smaller set of tiers and gave identical output both times; the final tiers were run once.
 
-## Proved (written out in SUNIT_R2.md; dependencies in brackets)
+## Written proofs (tier C, read by no person; reviews z27, z28; in SUNIT_R2.md; dependencies in brackets)
 
 - Step U and the two shapes 2a, 2b [unique factorisation in `ℤ[i]`; Theorem S1 for `A = 0` or `B = 0`].
 - The divisibilities and inequalities of S2(b), including `p < 2q^l`, `q < 2p^k`, and `p < q` when `l = 1`.
 - Rules C [Fermat–Euler, four squares in AP], L, F [Fermat, `X⁴ − Y⁴ = Z²`], I, P, Q [Fermat], E [PARI `ellrank`:
   conductor 34, rank 0, 6 points].
-- `e = pq` is impossible for seven-square configurations [unique factorisation, Fermat's `X⁴ − Y⁴ = Z²`, Fermat–Euler's four squares; Theorem S1 of round 8 or Lemma R1 if a prime is 2 or `≡ 3 (mod 4)`].
+- No seven-square configuration has centre root `e = pq` (written proof) [unique factorisation, Fermat's `X⁴ − Y⁴ = Z²`, Fermat–Euler's four squares; Theorem S1 of round 8 or Lemma R1 if a prime is 2 or `≡ 3 (mod 4)`].
 - For `e = p^k q` the list of possible supports; for `e = p²q` exactly one support remains (up to `σ ↔ σ̄`), and both sign types reduce to an explicit `σ⁴` (review z27).
 
 ## Tested (counts per distinct case)
@@ -52,7 +52,7 @@ smaller set of tiers and gave identical output both times; the final tiers were 
 - Supports with the third vector inside a side or inside the box (shape 2a) and shape 2b with `4gh < uu'`.
 - Genus-2/3 quotients for `p²q`; any Chabauty, Skolem or linear-forms-in-logarithms computation.
 - Rank-2 groups not of the form `⟨ξ/ξ̄, η/η̄⟩` with coprime norms are covered by the search only (275 pairs).
-- No second reading of the proofs; nothing in Lean. Papers were read through a summarising reader only; the form
+- The proofs were read by two further AI agents (reviews z27, z28) and by no person; nothing in Lean. Papers were read through a summarising reader only; the form
   of Evertse's bound and of the Beukers–Schlickewei bound is unresolved (PRIOR_ART_S.md §1).
 - The hint that coincident monomials lead to Fermat quartics `2X⁴ ± Y⁴ = κZ⁴` over `ℤ[i]` was not followed: rule C
   closes all coincident supports directly.

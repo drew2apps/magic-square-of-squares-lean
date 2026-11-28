@@ -1,0 +1,9 @@
+k=1 l=1 cases=192 ResB_nonzero=144 lo_equals_ResB=144 lo_equals_hi=192
+k=1 l=2 cases=576 ResB_nonzero=432 lo_equals_ResB=432 lo_equals_hi=576
+k=1 l=3 cases=960 ResB_nonzero=720 lo_equals_ResB=720 lo_equals_hi=960
+k=2 l=1 cases=576 ResB_nonzero=432 lo_equals_ResB=432 lo_equals_hi=576
+k=2 l=2 cases=1728 ResB_nonzero=1296 lo_equals_ResB=1296 lo_equals_hi=1728
+k=2 l=3 cases=2880 ResB_nonzero=2160 lo_equals_ResB=2160 lo_equals_hi=2880
+k=3 l=1 cases=960 ResB_nonzero=720 lo_equals_ResB=720 lo_equals_hi=960
+k=3 l=2 cases=2880 ResB_nonzero=2160 lo_equals_ResB=2160 lo_equals_hi=2880
+k=3 l=3 cases=4800 ResB_nonzero=3600 lo_equals_ResB=3600 lo_equals_hi=4800

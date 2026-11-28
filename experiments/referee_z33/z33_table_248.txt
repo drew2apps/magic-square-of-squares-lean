@@ -1,0 +1,9 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+N 248 cyclotomic values factored: d <= N and even d <= 2N prime factors 960 factors>2^64 (APRCL too) 171
+p 5 count 24 max_v 3 min_n 10 list [(10, '+', 2), (20, '-', 2), (30, '+', 2), (40, '-', 2), (50, '+', 3), (60, '-', 2), (70, '+', 2), (80, '-', 2), (90, '+', 2), (100, '-', 3), (110, '+', 2), (120, '-', 2), (130, '+', 2), (140, '-', 2), (150, '+', 3), (160, '-', 2), (170, '+', 2), (180, '-', 2), (190, '+', 2), (200, '-', 3), (210, '+', 2), (220, '-', 2), (230, '+', 2), (240, '-', 2)]
+p 13 count 3 max_v 2 min_n 78 list [(78, '+', 2), (156, '-', 2), (234, '+', 2)]
+p 17 count 3 max_v 2 min_n 68 list [(68, '+', 2), (136, '-', 2), (204, '+', 2)]
+p 1093 count 1 max_v 2 min_n 182 list [(182, '+', 2)]
+small-prime direct check (p <= 2N, p = 1 mod 4, p^2 | 2^n -+ 1 for some n <= N): [5, 13, 17]
+Wieferich primes among the factors: [1093]
+time factor 185.7 s, total 186.1 s

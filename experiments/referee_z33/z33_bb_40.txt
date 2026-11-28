@@ -1,0 +1,8 @@
+# ells [4611686018427388073, 4611686018427388081]
+# k 10 cases 606720 mod-zero-both-ells 0 exact 0 exact-zero 0
+# k 20 cases 1213440 mod-zero-both-ells 0 exact 0 exact-zero 0
+# k 30 cases 1820160 mod-zero-both-ells 0 exact 0 exact-zero 0
+# k 40 cases 2426880 mod-zero-both-ells 0 exact 0 exact-zero 0
+SUMMARY KMAX 40 LMAX 40 case*pair 2426880 vanish_mod_ell1 0 vanish_mod_both 0 exact_zero 0
+# plant: minimal-polynomial controls, failures = 0
+# done

@@ -19,7 +19,7 @@ file's `killing_prime`. Output: `l3_table.txt` (by dyadic range of m) and `l3_pl
   2¹²–2¹⁴, 229 at 2¹⁴–2¹⁵ (2,601 ratios), then at most 137 in the sampled ranges above m = 30000 (132 ratios, up to
   m ≈ 2·10⁸, largest P 137 at (1481431, 1153000)).
 - **What it doesn't show.** Above m = 30000 the ratios are H2's biased hunt, a few per range, so the table can't say
-  how large P gets there; No small cap on P is known. H3's "P ≤ 1153" (quoted in REPORT_H2) was withdrawn by
+  how large P gets there. No small cap on P is known. H3's "P ≤ 1153" (quoted in REPORT_H2) was withdrawn by
   review z8 (wrong curve: the curve of a label vector has genus 129). By z8's argument (Hasse–Weil, quoted;
   LEDGER.md) a good prime can remove a tuple only if p ≡ 1 (mod 4) and 17 ≤ p < 67,583, or empty a ratio only if
   p ≡ 7 (mod 8) and p < 1154, so P < 67,583 for every ratio that good primes empty; round 8's Proposition N

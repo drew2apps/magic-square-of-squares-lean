@@ -40,7 +40,7 @@ exactly two, distinct prime factors ≡ 1 (mod 4)? The other pattern of three co
   two primes ≡ 1 (mod 4), the enumerated set equals g²·D(p^a q^b) from the parametrisation. The search program's
   checksums agree with the enumeration on seven small ranges, and two planted controls are found every time.
 
-## How it works (each step proved here, elementary)
+## How it works (each step a written proof here, elementary, read by no person; review z31: holds)
 
 **Lemma 1 (the deviation set).** Let e = p^a·q^b (b = 0 allowed) with p = ππ′, q = σσ′ in ℤ[i]. A line through the
 centre is e² − x = s², e² + x = t², i.e. 2e² = s² + t², x = (t² − s²)/2. By unique factorisation,

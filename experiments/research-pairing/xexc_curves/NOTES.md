@@ -31,7 +31,7 @@ characteristic polynomials, not generators or points. Each script was run once t
 (`specialise.py` twice, identical); the `diff` commands above were not run a second time for the three long
 scripts.
 
-## Proved (arguments written in the two reports)
+## Written arguments (tiers C and D, read by no person; in the two reports)
 
 - The genus formula `g = 1 + 2^(r−2)(b − 4)` for the preimage of a rational base curve, and the criterion
   "genus ≤ 1 iff `b ≤ 4`" (`XEXC_CURVES.md` §1). Rests on Riemann–Hurwitz.
@@ -65,8 +65,8 @@ scripts.
 - The Gusić–Tadić criterion (Theorem 2.2 of arXiv:1211.3851; read by review z30 through a summarising reader,
   hypotheses checked). The exact ranks 1 and 3 depend on it.
 - Theorems of Checcoli–Veneziano–Viada, Viada, Veneziano–Viada: introductions through a reader (first part of
-  each ar5iv page). Auel–Singer: abstract and first part of the ar5iv page. Stoll–Testa: abstract only; Question
-  19 is taken from `xexc_prior_art/PRIOR_ART.md`.
+  each ar5iv page). Auel–Singer: abstract and first part of the ar5iv page. Stoll–Testa: abstract only here; the
+  question is numbered 7.5 in the arXiv PDF as read by review z30, 19 as read in `xexc_prior_art/PRIOR_ART.md`.
 - That rank 0 of `y² = x³ − x` over ℚ(i) is classical (used only for a remark).
 
 ## What failed, and corrections on the way
@@ -85,5 +85,6 @@ scripts.
 
 See `XEXC_CURVES.md` §3 ("Not done") and `EMIX_RANK.md` §8. In particular: no classification of the curves of
 genus ≤ 1 (only searches in stated boxes); no base curve of genus 1 or of bidegree (2,2) and higher; the exact
-rank statements rest on a criterion not re-read; nothing was certified by a second computer algebra system;
-no review.
+rank statements rest on Gusić–Tadić's Theorem 2.2 (read by review z30 through a summarising reader, hypotheses
+checked) and on PARI's upper bounds; nothing was certified by a second computer algebra system. Reviewed by z30
+(run 14).

@@ -69,7 +69,7 @@ repository the prime-power case is Lemma R1 of run 13 (review z22), kernel-check
 (run 14, eight more searches, `reviews/review_z27.md` §5) found no outside source beyond MathPages kmath417 (§2.1).
 Searches (WebSearch, 27 Nov 2026): (i) "magic square of squares 3x3 centre prime power OR at least three prime
 factors 4k+1 central entry cannot proof" — hits: MathPages kmath417, Hill arXiv:2510.08286 (a claimed proof of
-non-existence, already discussed in the repository's `HILL_NOTE.md`; not reopened), Rabern arXiv:1809.03067,
+non-existence, already discussed in the repository's `HILL_NOTE.md`; not reopened), Rabern arXiv:1809.03067 [integrator I14c, run 14: arXiv:1809.03067 is C. Woll's paper, not Rabern's; "Rabern's" under "Not opened" below is the same paper],
 Wikipedia, primepuzzles 79; (ii) "three arithmetic progressions of three squares common middle term differences
 a, b, a+b Pythagorean triangles same hypotenuse areas sum" — hits on congrua and on Pythagorean ratios in
 arithmetic progression (Glasgow Math. J.), none on this configuration; (iii) Amoroso–Viada bound; (iv) Evertse's

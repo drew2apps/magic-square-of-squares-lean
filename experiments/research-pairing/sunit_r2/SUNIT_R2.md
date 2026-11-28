@@ -7,7 +7,9 @@ two theorems of Fermat, and in one rule a rank computed by PARI). "Tested" means
 
 **The two-prime theorem is not proved.** What is proved is Theorem S2 below: the case `e = pq`, a classification
 of every possible solution into two shapes with explicit divisibilities and inequalities, and seven rules that
-close families of shapes. The first open case is `e = p²q`, where exactly one support survives.
+close families of shapes. The first open case is `e = p²q`, where exactly one support survives (for seven-square
+configurations; for magic squares of nine distinct squares `e = p^k q^l` with `k, l ≤ 124` is excluded by Theorem 124
+of run 14, `../nine_two_primes/`, tier C).
 
 ## 0. Set-up (checked)
 
@@ -261,7 +263,8 @@ up to both symmetries); 6 for `(3, 1)` (3 up to `σ ↔ σ̄`); 8 for `(2, 2)` (
 
 ## 6. Not done
 
-- The two-prime theorem. The strongest proved statement is Theorem S2; the first open centre root shape is `p²q`.
+- The two-prime theorem. The strongest proved statement is Theorem S2; the first open centre root shape is `p²q` (seven
+  squares; for nine squares see Theorem 124, `../nine_two_primes/`).
 - No linear forms in logarithms, no Skolem/Chabauty computation, no descent beyond PARI's `ellrank` on three curves.
 - The proofs were checked by two further AI agents (reviews z27 and z28, run 14), not in Lean. Rule E depends on PARI.
 - Rules P, Q, E were only worked out for a third vector on a coordinate axis.

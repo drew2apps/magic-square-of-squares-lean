@@ -66,6 +66,8 @@ Checked against Rabern (2003), read on 21 November 2026: property 1 is his Theor
 
 In the three reformulations the nine squares are required to be distinct. The informal statements leave this implicit. The curve uses Mathlib's `WeierstrassCurve.Affine.Point` and its group law. In the curve version `n` is any rational number: the statement does not say that `n` is a congruent number.
 
+Not in Lean (tier C: a written proof with exact scripts, read only by AI agents; since run 14, not released): in a 3×3 magic square of nine distinct squares the root `e` of the centre has at least three distinct prime factors `≡ 1 (mod 4)`, or exactly two with one of them to an exponent above 124 (Theorem 124 with Lemma R1, `experiments/research-pairing/nine_two_primes/`; reviewed by a separate AI agent, z33; above 124 open, and so is the seven-square case; `LEDGER.md`, tier C).
+
 ### Checks against published examples
 
 | Example | Theorem |

@@ -24,7 +24,7 @@ separate AI agent (z31, run 14, `reviews/review_z31.md`): holds; text fixes appl
 ## Comparison
 
 - **seven.c** (centre root to 10⁹) and **Chaffin** (to 10¹⁴) cover every square up to their bound; this box is
-  complete only up to e ≈ 3.5·10⁷, so it does not extend them as a complete search. What it adds: every pair of the exceptional
+  complete only up to e ≈ 3.5·10⁷. What it adds: every pair of the exceptional
   family to ratio height 10⁷ (ratio_pairs.c stops at 6000). The 3.7·10⁹ pairs with e > 10¹⁴ in the box are a thin
   sample of that range, so this does not extend Chaffin's search.
 - **ratio_pairs.c** searched all pairs to ratio height 6000; its 1,074 exceptional hits there are the degenerate ones.
