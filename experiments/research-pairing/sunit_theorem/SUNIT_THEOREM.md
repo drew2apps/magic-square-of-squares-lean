@@ -4,7 +4,11 @@ Written by an AI model, not read by a person. Tier D. Derived by the coordinator
 "Proved" below means: written out here step by step, given the cited theorem of Evertse, Schlickewei and Schmidt,
 whose statement the prior-art sub-agent confirmed from arXiv:math/0409604, Theorem 1.1, read through a summarising
 fetch tool (`xexc_prior_art/PRIOR_ART.md`, section 5). No source was found for Theorem S (6 web queries, 5 pages,
-keyword searches of the Kepler71 notes and of this repository). Closest prior art, to cite alongside: the Kepler71
+keyword searches of the Kepler71 notes and of this repository). [Added in run 15 by the integrator I15a, an AI
+model, after review z35:] The paired Gaussian S-unit equation of a seven-square configuration is in the
+AI-generated, unrefereed archive github.com/uwe-schwarz/magic-squares-of-squares (`hourglass-sunit.md` §3, 20 August
+2026 by its git log), with no finiteness theorem; Theorem S itself was not found there either (a bounded search, not a
+novelty claim). Closest prior art, to cite alongside: the Kepler71
 notes (unrefereed, AI-written) prove finiteness when one cell, or an opposite pair of cells, is an S-unit relative
 to the centre, by a two-term unit equation over `Q(i)` with the same Gaussian element of norm `2e²`; their
 hypothesis is on a cell and is not uniform in `|S|`, the one here is on the centre alone.

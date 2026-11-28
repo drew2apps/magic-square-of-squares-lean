@@ -2,7 +2,7 @@
 
 Written by an AI model (the conductor's integrator, I13); not read by a person. `NOTES_R12E.md`, `e_theta.py`,
 `explore_common.py`, the hints and `explore/` are the long-running AI session's round 12b, priority E (checkpoint 2),
-committed unchanged apart from the banner line of `NOTES_R12E.md`. Reviewed by a separate hostile AI agent (z18;
+committed unchanged apart from the banner line of `NOTES_R12E.md` and, since run 15, a note there on PARI versions. Reviewed by a separate hostile AI agent (z18;
 `reviews/review_z18.md`, its checks in `../referee_z18/`; also z20, part 3), not by a person. **Experiment, not
 counted; tier C.** Nothing here changes the census: (440,279) and (719,161) stay open.
 

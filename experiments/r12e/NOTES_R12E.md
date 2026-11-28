@@ -1,5 +1,5 @@
 > **Conductor's line (run 13): read `NOTES.md` of this folder and the review (`reviews/review_z18.md`) first; this
-> file is committed unchanged apart from this line.**
+> file is committed unchanged apart from this line and the integrator's note of run 15 under "PARI versions".**
 
 # Round 12b, priority E: Fisher's pairings on the three 2-isogenies of the curve of (440,279) / (719,161)
 
@@ -92,6 +92,11 @@ the known torsion class on each side. All the curves of the isogeny class have t
 - PARI 2.19.1 (cypari2): wrote the outputs. Run: 49–61 s; `--negative`: 3–4 s.
 - PARI 2.17.2 (cypari2 venv): both re-run without `--write` and print `# matches` (61 s and 4 s).
 - The machine: 4 cores, shared with the three I8 workers (load about 4).
+
+> **Integrator's note (run 15; I15a, an AI model; not read by a person).** The outputs are pinned to PARI 2.17.4,
+> the version of CI (`cypari2==2.2.9`, `REPRODUCE.md` §2); the session's lines above say they were written under
+> 2.19.1. Under PARI 2.19.1 the second-twist control of this folder differs (reported by an outside reviewer; not
+> reproduced here). CI's run is the reference.
 
 Proposed CI lines (with `hm`):
 

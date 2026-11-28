@@ -42,9 +42,14 @@ Remarks.
   would lie in one cyclic subgroup `⟨μ⟩`, and `μ = ξ/ξ̄` with `ξ = ∏ π_j^{m_j}` (a negative exponent written as a
   power of `π̄_j`), prime to `ξ̄`; rank 0 would give `y_x = ±i`, `x = 0`. So the three circle points generate, modulo
   torsion, a group of rank at least 2. This uses `y_x ∈ ±iΓ₀`; the theorem as stated treats the coset `±i` only.
-- Prior art: the prime-power statement is Lemma R1 of run 13 (review z22), with a valuation proof; z22 and z27 found
-  no outside source. MathPages kmath417 argues, by a case analysis given partly in outline, that the centre of a
-  nine-square magic square is not a sum of two squares in at most four ways; that covers `p^k` for `k ≤ 4` and `pq`
+- Prior art (corrected in run 15 by the integrator I15a, an AI model, after review z35): the prime-power statement
+  is in V. Voronsbekher's Zenodo preprint (doi:10.5281/zenodo.21910218, 13 August 2026, unrefereed), for seven
+  squares, by `p`-adic valuations (as described by a second source); in this repository it is Lemma R1 of run 13
+  (review z22), kernel-checked since run 14. Reviews z22 and z27 had found no outside source. The rank statement is
+  implied by the claim of github.com/uwe-schwarz/magic-squares-of-squares (`hourglass-sunit.md` §4, 20 August 2026
+  by its git log; AI-generated, unrefereed, not checked here) that no relation among three distinct offsets is
+  orientation-coherent; the proof here (Gauss's lemma) is different. MathPages kmath417 argues, by a case analysis
+  given partly in outline, that the centre of a nine-square magic square is not a sum of two squares in at most four ways; that covers `p^k` for `k ≤ 4` and `pq`
   for nine squares, not `p^k` in general and not the seven-square configuration.
 - The same proof shows more: `ε_a sin(n_a ψ) + ε_b sin(n_b ψ) = ε_c sin(n_c ψ)` has no solution in non-zero integers
   when `e^{iψ} = ξ/ξ̄` as above. No size condition on `k` or `p` is used.

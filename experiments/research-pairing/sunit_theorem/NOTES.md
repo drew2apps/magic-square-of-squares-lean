@@ -1,6 +1,6 @@
 > **Conductor's note (run 13, 28 November 2026; integrator I13; written by an AI model, not read by a person). Read
 > the review first: `reviews/review_z22.md` (its checks in `../../referee_z22/`). This folder is committed unchanged
-> apart from this note.**
+> apart from this note and, since run 15, one bracketed sentence on prior art in `SUNIT_THEOREM.md` (review z35).**
 >
 > **Verdict (z22).** **Theorem S holds, given Theorem 1.1 of Evertse–Schlickewei–Schmidt** (tier E; read through
 > summarising fetch tools only, three readings that agree): a written proof reviewed by one AI agent, so **tier C, not
@@ -9,11 +9,13 @@
 > numbers, so `e` is odd) and the group in step 4 (it must be the fixed group `G = φ(Γ³)` of rank `3r`, not a group
 > depending on the solution). Step 3 is complete.
 >
-> **New: Lemma R1 (review z22; a written proof, elementary, no computational step; tier C).** If the root `c` of the
+> **Added by review z22: Lemma R1 (a written proof, elementary, no computational step; tier C).** If the root `c` of the
 > centre has at most one prime factor `≡ 1 (mod 4)`, there are no `a, b` with `a, b, a + b ≠ 0` and `c² ± a`, `c² ±
 > b`, `c² ± (a + b)` all squares; so Theorem S holds with bound 0 when `r ≤ 1`, and Brunori's statement
 > (formal-conjectures #8274) holds for every hypotenuse with at most one prime `≡ 1 (mod 4)`. Tested exactly by
-> `../../referee_z22/r1_check.py`. No source found; it is easy, and may be known. `r = 2` is not closed (the valuation
+> `../../referee_z22/r1_check.py`. For prime-power centre roots it is in V. Voronsbekher's Zenodo preprint
+> (doi:10.5281/zenodo.21910218, 13 August 2026, unrefereed), for seven squares (review z35, run 15; this sentence
+> corrected by the integrator I15a, an AI model; it said "No source found"). `r = 2` is not closed (the valuation
 > argument gives only congruence conditions).
 >
 > **Corrections.** The sentence on cosets (lines 65–69): each `y_x` lies in `i·T(ℚ)²`, and the relation with the

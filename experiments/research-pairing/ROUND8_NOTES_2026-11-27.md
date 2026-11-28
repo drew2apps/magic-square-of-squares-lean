@@ -51,12 +51,17 @@ A 3×3 magic square of nine distinct squares contains one.
 - Constants: Evertse–Schlickewei–Schmidt's Theorem 1.1 is as used in round 7; Amoroso–Viada (Theorem 6.2, as read
   through a summarising fetch tool) improves the bound of Theorem S to `2·40^{7500r + 15000}`.
 - Prior art: MathPages kmath417 argues in outline for centres with at most four representations (`pq` and `p^k`,
-  `k ≤ 4`, for nine squares). The prime-power case is Lemma R1 of run 13 (review z22). No outside source found for
-  S1, S2 or the `p²q` reduction (searches listed in `sunit_r2/PRIOR_ART_S.md` and in review z27 §5).
+  `k ≤ 4`, for nine squares). The prime-power case is Lemma R1 of run 13 (review z22). [Corrected in run 15 by the
+  integrator I15a, an AI model, after review z35:] The prime-power case and `e = pq` for seven squares are in
+  V. Voronsbekher's Zenodo preprint (doi:10.5281/zenodo.21910218, 13 August 2026, unrefereed); S1's rank statement
+  is implied by a claim of the AI-generated, unrefereed archive github.com/uwe-schwarz/magic-squares-of-squares
+  (`hourglass-sunit.md` §4, 20 August 2026 by its git log; not checked here); no source found for S2's shapes and
+  rules I, P, Q, E or the `p²q` reduction (review z35; the searches in `sunit_r2/PRIOR_ART_S.md` §2).
 
 So what is shown today without conditions is: **the centre root of a 3×3 magic square of nine distinct squares is not a
 prime power and not a product of two primes** (the first kernel-checked in Lean since run 14, as Lemma R1; the second a
-written proof read by no person (tier C), reviewed by AI agents z27 and z28 in run 14; the `pq` case does not use rule E or PARI). Necessary conditions
+written proof read by no person (tier C), reviewed by AI agents z27 and z28 in run 14; the `pq` case does not use rule E or PARI;
+both statements, for seven squares, are earlier in Voronsbekher's preprint, see the prior-art bullet above). Necessary conditions
 only; nothing open is decided. (Since run 14, for nine squares also Theorem 124: the centre root is not
 `p^k q^l` with `k, l ≤ 124`; `nine_two_primes/`, tier C, a written proof read only by AI agents.)
 

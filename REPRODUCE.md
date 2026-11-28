@@ -8,7 +8,7 @@ For a reader who wants to rerun things, possibly on a machine without network ac
 python3 scripts/verify_manifest.py
 ```
 
-`MANIFEST.sha256` lists the SHA-256 of every file. The command needs only Python 3 and ends with `MANIFEST OK` when every file has the listed hash and no file is unlisted (build directories `.lake` and Python caches are ignored). CI runs it on every push, so no result file can change without the manifest changing in the same commit. The archived releases at Zenodo (doi:10.5281/zenodo.24435351) are copies of tagged commits; the last tag is `v0.7.0`.
+`MANIFEST.sha256` lists the SHA-256 of every file. The command needs only Python 3 and ends with `MANIFEST OK` when every file has the listed hash and no file is unlisted (build directories `.lake` and Python caches are ignored). CI runs it on every push, so no result file can change without the manifest changing in the same commit. The archived releases at Zenodo (doi:10.5281/zenodo.24435351) are copies of tagged commits; the last tag is `v0.6.0`. Release 0.7.0 (`CHANGES.md`) was published on `main` in commit `b7a3788`, which is not tagged yet (no tag `v0.7.0` exists).
 
 ## 2. Pinned versions
 
@@ -17,7 +17,7 @@ python3 scripts/verify_manifest.py
 | Lean | `leanprover/lean4:v4.33.1` | `lean-toolchain` |
 | Mathlib and its dependencies | commit `0df444a360eaa60ab8c11dca51a86af692955474` and the revisions of `lake-manifest.json` | `lake-manifest.json` |
 | Python | 3.13 | `.github/workflows/ci.yml` |
-| PARI (through `cypari2`), passagemath (Sage libraries, eclib) | `cypari2==2.2.9` (PARI 2.17.4), `passagemath-*==10.8.14` | `scripts/g1_full/requirements.txt`; `passagemath-eclib==10.8.14` is installed in the job `four-points` for `eclib_check.py` |
+| PARI (through `cypari2`), passagemath (Sage libraries, eclib) | `cypari2==2.2.9` (PARI 2.17.4), `passagemath-*==10.8.14` | `scripts/g1_full/requirements.txt`; `passagemath-eclib==10.8.14` is installed in the job `four-points` for `eclib_check.py`. The outputs are pinned to PARI 2.17.4: under PARI 2.19.1 the second-twist control of `experiments/r12e/` differs (reported by an outside reviewer; not reproduced here); CI's run is the reference |
 | sympy, python-flint, numpy | `sympy==1.14.0`, `python-flint==0.9.0`, `numpy==2.5.5`; with python-flint installed, set `SYMPY_GROUND_TYPES=gmpy` (the committed outputs were made with gmpy ground types; with flint ground types some review scripts stop with a `TypeError`, as `descents` did at `f0d7edc` and `25f4e0b`) | `.github/workflows/ci.yml` |
 | GitHub Actions | `actions/checkout`, `actions/setup-python`, `leanprover/lean-action`, each by commit hash | `.github/workflows/ci.yml` |
 | C compiler | `gcc` of the runner image `ubuntu-latest`, not pinned | — |

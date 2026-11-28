@@ -54,8 +54,10 @@ independently by review z33, the 171 factors above 2^64 also proved by APRCL alo
 proved here in general. Why 124: `5⁴ | 2^{250} + 1`, so from `l = 125` on `g = 2` is possible for `p = 5`, and the
 factor table beyond `n = 248` was not computed (PARI took 99 s up to 248; the Cunningham tables go much further).
 The method itself extends as long as complete factorisations of `2^n ± 1` are available; it does not give all `k, l`.
-Prior art (§7, and review z33 §4): no source found that proves the two-prime case or "at least three primes ≡ 1 (mod 4)";
-Weisenberg (RHUMJ 2023) has been read only in search extracts; no "first" claim.
+Prior art (§7; corrected in run 15 by the integrator I15a, an AI model, after review z35): an earlier AI-generated,
+unrefereed archive (github.com/uwe-schwarz/magic-squares-of-squares, `two-block-exponent-one.md`, 20 August 2026 by
+its git log) claims the two-prime case for all exponents with a written proof (not checked here); Theorem 124 is
+weaker and by a different method. Weisenberg (RHUMJ 2023) has been read only in search extracts; no "first" claim.
 
 ## 1. Set-up (Task A, steps 1–2 of the brief)
 
@@ -252,6 +254,10 @@ See `NOTES.md` for the complete list and the CI lines. Main outputs: `fs2_primes
   arithmetic statements concern centre 0; nothing on the primes of the centre. Weisenberg's PDF could not be fetched by
   z33 (abstract page and search extracts only: how primes divide entries, Theorem 2.10 on primes dividing the centre,
   and in §3 a proposed computation by the prime signature of the centre; no bound on the number of primes seen); it
-  must be read in full before any claim of novelty. Review z33 searched again (`reviews/review_z33.md` §4): no source
-  found proves the two-prime case, bounded or not.
+  must be read in full before any claim of novelty. Review z33 searched again (`reviews/review_z33.md` §4) and found
+  no source that proves the two-prime case; review z35 (run 15) found the AI-generated, unrefereed archive github.com/uwe-schwarz/magic-squares-of-squares
+  (`research/prime-support/two-block-exponent-one.md`, 20 August 2026 by its git log), which claims it for all
+  exponents with a written proof (nine squares; not checked here), MagicNumbers (labs.ofertiber.com, 9 September
+  2026), which restates it, and V. Voronsbekher's Zenodo preprint (13 August 2026, unrefereed) for `p^α` and `pq`,
+  seven squares (`REFERENCES.md`, run 15). [Corrected in run 15 by the integrator I15a, an AI model.]
 - **Not done.** `max(k, l) > 124`; the general two-prime statement; a reading by a person; Lean.
