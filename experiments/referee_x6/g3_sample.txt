@@ -5,8 +5,8 @@ ROW 12071,4889 twice [type ok] step=second descent | class +23 | computed; PARI 
 ROW 12697,10129 twice [type ok] step=Demjanenko-Manin | curve E-partner | computed (dm_pari.py); conditional on PARI generators (satur
     sd(12697, 10129): open by None bounds None t None
     sd(12697, 10129): open by None bounds None t None
-    dm(12697, 10129): closed on E rank [1, 1] ncand 245
     dm(12697, 10129): closed on E-partner rank [1, 1] ncand 245
+    dm(12697, 10129): closed on E rank [1, 1] ncand 245
     dm(12697, 10129): closed on E-partner rank [1, 1] ncand 245
     dm(12697, 10129): closed on E rank [1, 1] ncand 245
 ROW 12719,10001 twice [type ok] step=second descent | partner (11360, 1359): class 1356 | computed; PARI rank upper bounds

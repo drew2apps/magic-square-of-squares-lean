@@ -9,16 +9,16 @@ def partner(m, n):
     if a % 2 == 0 and b % 2 == 0: a, b = a//2, b//2
     g = math.gcd(a, b); return (max(a, b)//g, min(a, b)//g)
 sd = {}
-for f in glob.glob(os.path.join(D, 'sd_*_*.jsonl')):
+for f in sorted(glob.glob(os.path.join(D, 'sd_*_*.jsonl'))):
     for l in open(f):
         if l.startswith('{'):
             o = json.loads(l); sd.setdefault(tuple(o['pair']), []).append(o)
             if 'partner' in o: sd.setdefault(tuple(o['partner']['pair']), []).append(o['partner'])
 r0 = {}
-for f in glob.glob(os.path.join(D, 'r0_*_out*.json')):
+for f in sorted(glob.glob(os.path.join(D, 'r0_*_out*.json'))):
     for k, v in json.load(open(f)).items(): r0[tuple(map(int, k.split(',')))] = v
 dm = {}
-for f in glob.glob(os.path.join(D, 'dm_*_*.jsonl')):
+for f in sorted(glob.glob(os.path.join(D, 'dm_*_*.jsonl'))):
     for l in open(f):
         if l.startswith('{'):
             o = json.loads(l); dm.setdefault(tuple(o['pair']), []).append(o)

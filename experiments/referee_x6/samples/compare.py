@@ -9,7 +9,7 @@ def strip(o):
     if 'partner' in o: o['partner'] = strip(o['partner'])
     return o
 ref = {}
-for f in glob.glob(os.path.join(G3, 'sd_*_*.jsonl')):
+for f in sorted(glob.glob(os.path.join(G3, 'sd_*_*.jsonl'))):
     for l in open(f):
         if l.startswith('{'): o = json.loads(l); ref[tuple(o['pair'])] = o
 for l in open(os.path.join(D, 'sample_sd.jsonl')):
@@ -17,11 +17,11 @@ for l in open(os.path.join(D, 'sample_sd.jsonl')):
         o = json.loads(l); r = ref[tuple(o['pair'])]
         print('second descent', o['pair'], 'identical apart from sec' if strip(o) == strip(r) else 'DIFFERENT')
 r0 = {}
-for f in glob.glob(os.path.join(G3, 'r0_*_out*.json')): r0.update(json.load(open(f)))
+for f in sorted(glob.glob(os.path.join(G3, 'r0_*_out*.json'))): r0.update(json.load(open(f)))
 for k, v in json.load(open(os.path.join(D, 'r0_out.json'))).items():
     print('rank 0', k, 'identical' if v == r0.get(k) else 'DIFFERENT')
 dm = {}
-for f in glob.glob(os.path.join(G3, 'dm_*_*.jsonl')):
+for f in sorted(glob.glob(os.path.join(G3, 'dm_*_*.jsonl'))):
     for l in open(f):
         if l.startswith('{'): o = json.loads(l); dm.setdefault((tuple(o['pair']), o['curve'], tuple(o.get('of', []))), o)
 for l in open(os.path.join(D, 'dm_out.jsonl')):
