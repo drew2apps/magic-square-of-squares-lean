@@ -1,0 +1,20 @@
+KMAX=2 LMAX=34 primes=[17] MUT=''
+  (A) BB first-step instances p=17 n=68: 13440
+  (G) tests at need=1: 18432
+  (G) tests at need=2: 19584
+  (G) tests at need=3: 384
+  (H) full-precision instances (BB): 6528
+  cases searched: 12864
+  instances: 38400
+  max precision reached = 0 of 2: 3200
+  max precision reached = 0 of 4: 3200
+  max precision reached = 0 of 6: 3200
+  max precision reached = 1 of 2: 64
+  max precision reached = 1 of 4: 64
+  max precision reached = 1 of 6: 64
+  max precision reached = 2 of 2: 1024
+  max precision reached = 2 of 4: 1024
+  max precision reached = 2 of 6: 960
+  max precision reached = 3 of 6: 64
+failures: none
+# z34 local: OK

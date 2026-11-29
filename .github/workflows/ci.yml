@@ -711,7 +711,11 @@ jobs:
     # the job could take about 110 minutes there (37 x 3): the limit was 90 minutes and is 180 now. Run 14 adds research
     # round 8, checkpoints 1-4 of round 14 and reviews z27 to z31 (395 s on a clean dry run of the new lines here, at
     # 644b980, so about 44 minutes in all here; the limit stays 180), and agent N9's nine-square theorem with review z33
-    # (166 s on a clean dry run of those lines here, at 5127b31: about 47 minutes in all here).
+    # (166 s on a clean dry run of those lines here, at 5127b31: about 47 minutes in all here). Run 15 adds research rounds
+    # 9 to 11, the long-running session's rounds 15 and 16 and reviews z34, z36, z38, z39 (301 s on a clean dry run of
+    # the new lines here, at 3420c0d), and round 11's fixed cofactor with review z37 (25 s on a clean dry run of those
+    # lines here, at a2fa478). The whole job: 2586 s (43 minutes) on the conductor's clean dry run at dadebc1 (exit 0,
+    # tree clean); at the ratio above (x 3) about 130 of the 180 minutes on GitHub's runner; the limit stays 180.
     if: github.event_name != 'push' || startsWith(github.ref, 'refs/tags/') || contains(github.event.head_commit.message, '[full ci]')
     runs-on: ubuntu-latest
     timeout-minutes: 180
@@ -891,6 +895,74 @@ jobs:
           Z=experiments/referee_z33
           d $Z z33_bb_40.txt -I -B z33_bb.py 40 40 --plant               # 4 s: the BB step, no FS2 filter, twelve pairs (124 124: 39 s, in no job)
           (cd "$W/$Z" && python3 -I -B z33_elim.py 2 --plant 2>/dev/null | grep -v 'PARI stack' | sed 's/  t=[0-9]*s$//' | diff - <(grep -v 'PARI stack' z33_elim_2.txt | sed 's/  t=[0-9]*s$//'))   # 4 s (run times removed)
+          # ---- run 15 (not released; tiers C and D, not counted): research round 9 (nine_two_primes_all, nine_two_primes_check:
+          # Theorem T2; nine_three_primes: Theorems N3-P, N3-Q), rounds 10 and 11 (seven_two_primes, hourglass_long_shots,
+          # nine_ratios_sheets, hourglass_four_forms), the long-running session's rounds 15 and 16 (l4-few-primes, three primes;
+          # l6-els-sieve; l7-two-prime-supports), with reviews z34, z36, z38, z39 (reviews/; experiments/referee_z34, z36, z38,
+          # z39). Every output and binary goes to a temporary folder (review z36). In no job: search3.py (76 s), l4_brute3.py
+          # (70 s), small_search.py (72 s), c_generic.py (30 s), z34's full runs, the L4-3, L6, L7 and L1 runs.
+          cd "$W"; T15=$(mktemp -d)
+          ok() { python3 "$@" > "$T15/ok.out" 2>&1 || { echo "== $*"; tail -20 "$T15/ok.out"; exit 1; }; }
+          neg() { if python3 "$@" > /dev/null 2>&1; then echo "== negative control passed: $*"; exit 1; fi; }
+          N2=$RP/nine_two_primes_all; NC=$RP/nine_two_primes_check; N3=$RP/nine_three_primes
+          d . $N2/lemma_h_check.txt -I -B $N2/lemma_h_check.py; d . $NC/check_endgame.txt -I -B $NC/check_endgame.py   # 1 s
+          d . $NC/check_x_h.txt -I -B $NC/check_x_h.py                    # 19 s: Lemma X and the divisibility of M, M2 as identities
+          Z=experiments/referee_z34
+          ok -I -B $Z/z34_formal.py 6; ok -I -B $Z/z34_endgame.py         # 10 s (each exits 1 on a failure)
+          ok -I -B $Z/z34_numeric.py 4 8 30                                # 21 s
+          ok -I -B $Z/z34_local.py 2 4 5,13,17; ok -I -B $Z/z34_local.py 2 34 17 '' 34 BB   # 10 s
+          neg -I -B $Z/z34_numeric.py 2 2 5 k1; neg -I -B $Z/z34_local.py 2 3 5 k1         # 3 s: negative controls must fail
+          d . $N3/classify_3.txt -I -B $N3/classify.py 3                  # 12 s: the shapes for k <= 3
+          d . $N3/lemma_x3h3_check.txt -I -B $N3/lemma_x3h3_check.py      # 3 s
+          d . $N3/curves111.txt -I -B $N3/curves111.py                    # 64 s: Theorem N3-P's quartic, all 33,984 cases for k = (1,1,1), N3-Q's 64 patterns
+          (cd $W/experiments/referee_z36 && python3 -I -B curves_z36.py 2>/dev/null | sed 's/  Cremona .*$//' | diff - <(sed 's/  Cremona .*$//' curves_z36.txt))   # 1 s: five Jacobians, rank 0 (ellrank, L(E,1)); the label needs elldata
+          S7=$RP/seven_two_primes; HL=$RP/hourglass_long_shots
+          d . $S7/ident_check.txt -I -B $S7/ident_check.py; d . $S7/p4q_check.txt -I -B $S7/p4q_check.py   # 3 s
+          d . $S7/contents_12.txt -I -B $S7/contents.py 12                # 6 s
+          mkdir "$T15/rp"; cp -r $S7 $RP/sunit_r2 "$T15/rp/"                  # seven_rules.py rewrites its residual lists in place: run it on a copy
+          for kl in "6 6" "16 1" "10 2"; do python3 -I -B "$T15/rp/seven_two_primes/seven_rules.py" $kl | diff - $S7/seven_rules_${kl// /_}.txt; done   # 17 s
+          for f in residual_k6_l6 residual_k16_l1 residual_k10_l2; do cmp "$T15/rp/seven_two_primes/$f.txt" $S7/$f.txt; done
+          d . $HL/cyclo_sizes.txt -I -B $HL/cyclo_sizes.py; dp . $HL/curves_pari.txt -I -B $HL/curves_pari.py   # 3 s
+          d . $HL/side_search.txt -I -B $HL/side_search.py                # 14 s
+          Z=experiments/referee_z38
+          d $Z r66.txt -I -B resid.py 6 6; d $Z r66C.txt -I -B resid.py 6 6 --C       # 30 s: 155 and 131 in exact arithmetic
+          d $Z r10_2.txt -I -B resid.py 10 2; d $Z r16_1C.txt -I -B resid.py 16 1 --C # 14 s
+          d $Z thmC.txt -I -B thmC.py; d $Z p4q_direct.txt -I -B p4q_direct.py        # 1 s
+          (cd "$W/$Z" && for kl in "2 1" "4 1" "3 1" "2 2" "3 2" "2 3"; do python3 -I -B search.py 2000 $kl; done) > "$T15/s.out"; diff "$T15/s.out" $Z/search_2000.txt   # 6 s
+          hm . -I -B $RP/nine_ratios_sheets/cert_probe.py                  # 37 s
+          FF=$RP/hourglass_four_forms
+          for a in a_identities a_controls; do d . $FF/$a.txt -I -B $FF/$a.py; done   # 6 s (c_generic.py, 30 s, in no job)
+          Z=experiments/referee_z39
+          for s in check_identities cert_cost partner_check lean_targets_check dp_pointcount lambda_check triv_rank; do dp $Z $s.txt -I -B $s.py; done   # 3 s
+          L6=experiments/l6-els-sieve; L7=experiments/l7-two-prime-supports
+          python3 -I -B $L6/l6_tables.py 2,1,1,7 1153 "$T15/tab1153" --check 300 > "$T15/tab.out"; grep -q '300 of 300' "$T15/tab.out"   # 6 s
+          d experiments/referee_z36 tabcheck_200.txt -I -B tabcheck_z36.py "$T15/tab1153" '2,1,1,7;2,1,14,2' 200 100000 2   # 4 s
+          python3 -I -B $L6/l6_tables.py 2,1,1,7 113 "$T15/t113" > /dev/null; gcc -O2 -Wall -o "$T15/l6_sieve" $L6/l6_sieve.c
+          B=$(python3 -I -B $L6/l6_brute.py "$T15/t113" 2500 | grep -o 'sha256 [0-9a-f]*' | cut -d' ' -f2); test "$B" = 7bf9549012cd8ac207b5b105684302d47031ec2f402548894d407ee6a3194127
+          for NW in 1 3 5; do test "$("$T15/l6_sieve" "$T15/t113" 2500 0 1 $NW | awk '/^S /{print $2" "$3}' | sort -k1,1n -k2,2n | sha256sum | cut -d' ' -f1)" = "$B"; done   # sieve = brute force
+          ok -I -B $L6/l6_classes.py 2,1,1,7 --local 20; test "$(grep -c ': True$' "$T15/ok.out")" = 2   # 2 s: the 2/5 class rule, SAMPLED, not proved
+          d experiments/referee_z36 deep_z36.txt -I -B deep_z36.py        # the same rule at deep valuations (sampled)
+          gcc -O2 -Wall -o "$T15/l7_find" $L7/l7_find.c -lm
+          "$T15/l7_find" find 2 0 200000 > "$T15/F2"; ok -I -B $L7/l7_brute.py 2 200000 "$T15/F2"; grep -q AGREE "$T15/ok.out"   # 1 s
+          "$T15/l7_find" find 4 0 30000 > "$T15/F4"; ok -I -B $L7/l7_brute.py 4 30000 "$T15/F4"; grep -q AGREE "$T15/ok.out"     # 2 s
+          "$T15/l7_find" plant 4 0 3000 > "$T15/P4"; test "$(grep -c '^P ' "$T15/P4")" = "$(sed -n 's/.*planted=\([0-9]*\).*/\1/p' "$T15/P4")"
+          ok -I -B $L7/l7_check.py --plant "$T15/P4"; ok -I -B $L7/l7_check.py --selftest   # 1 s
+          # run 15, round 11's fixed cofactor (Theorem HC, tier C; (HC1), (HC2), tier D; research-pairing/hourglass_fixed_cofactor,
+          # hourglass_fixed_prime_power) and review z37 (reviews/review_z37.md, experiments/referee_z37; its section 9). The full
+          # sweeps are in no job: hgm_sweep to 10^7 (about 30 CPU-minutes; ten committed files), sweep.py to 10^9 (69 CPU-minutes).
+          HC=$RP/hourglass_fixed_cofactor; HP=$RP/hourglass_fixed_prime_power
+          hm . -I -B $HC/control_m.py                                       # 9 s: 600 planted solutions returned by solve_M
+          gcc -O2 -o "$T15/hgm_sweep" $HC/hgm_sweep.c -lm
+          "$T15/hgm_sweep" 0 4000 > "$T15/c4000.txt"; hm . -I -B $HC/compare_c.py "$T15/c4000.txt" 4000   # 1 s: twelve counters, C = Python
+          "$T15/hgm_sweep" 0 100000 | cmp - $HC/ci_0_100000.txt             # 3 s: the sweep (HC1) for M <= 10^5
+          hm . -I -B $HC/verify_flags.py $HC/sweep_*.txt; grep -q '^ranges: 0 to 10000000 contiguous ( 10 files )$' /tmp/hm.out; grep -q '^M 814182$' /tmp/hm.out   # 0.1 s: the ten committed ranges, contiguous to 10^7, no event
+          for s in brute_check control control_e2e; do hm . -I -B $HP/$s.py; done   # 3 s
+          python3 -I -B $HP/sweep.py 1000000 | cmp - $HP/ci_sweep_0_1e6.txt # 3 s: the sweep (HC2) for p^k <= 10^6
+          Z=experiments/referee_z37
+          hm $Z -I -B compare_hgm.py 2000                                   # 1 s: z37's own implementation = solve_M
+          gcc -O2 -o "$T15/lines" $Z/lines.c; "$T15/lines" 30000 > "$T15/lines.txt"
+          hm $Z -I -B brute_and_control.py "$T15/lines.txt" 30000 2,2,7 3,3,7 1,1,6 7,7,11 4,4,11 3,3,4   # 9 s: brute force, no relation for e <= 3*10^4
+          rm -rf "$T15"
           cd "$W"
           # no program of this job may rewrite a committed file, or leave a new file (git diff does not see untracked files)
           git diff --exit-code

@@ -1,0 +1,7 @@
+table tab1153 primes 11..200, up to 100000 good residues per prime, 2 lifts each, taus [(2, 1, 1, 7), (2, 1, 14, 2)]
+  p mod 4 = 1, exact_local allows = False, table keeps = False: 3952
+  p mod 4 = 1, exact_local allows = True, table keeps = True: 3440
+  p mod 4 = 3, exact_local allows = False, table keeps = False: 320
+  p mod 4 = 3, exact_local allows = True, table keeps = True: 8176
+  disagreements: 0 []
+# z36 tabcheck: OK

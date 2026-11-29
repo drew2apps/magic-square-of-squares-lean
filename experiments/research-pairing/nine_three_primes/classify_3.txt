@@ -1,0 +1,55 @@
+# classify.py KMAX = 3
+(1) literal Step U versus the structural description, all 4-subsets of classes, max(k) <= 2
+k=(1, 1, 1) classes=13 subsets=715 pass_literal=177 disagreements=0 structural_enumeration=177
+k=(1, 1, 2) classes=22 subsets=7315 pass_literal=445 disagreements=0 structural_enumeration=445
+k=(1, 2, 2) classes=37 subsets=66045 pass_literal=1105 disagreements=0 structural_enumeration=1105
+k=(2, 2, 2) classes=62 subsets=557845 pass_literal=2717 disagreements=0 structural_enumeration=2717
+(2) supports from the structural description
+k=(1, 1, 1) supports=177 orbits=15  shapes(all)={'EEEV': 32, 'EEVV': 72, 'EFVV': 36, 'EVVV': 24, 'FVVV': 12, 'VVVV': 1}  shapes(orbits)={'EEEV': 4, 'EEVV': 4, 'EFVV': 3, 'EVVV': 2, 'FVVV': 1, 'VVVV': 1}
+    rank={2: 6, 3: 171}  with_pm1_relation: supports=1 orbits=1  role_assigned_orbits=59 (not excluded by Theorem P: 58)  distinct |n| multisets=8 max|n|=4
+    excluded by Theorem P or Theorem Q: supports=101 orbits=9; open: supports=76 orbits=6; supports with some dependent triple: 100
+    orbit representatives for k=(1,1,1):
+      ((1, -1, -1), (1, -1, 1), (1, 1, -1), (1, 1, 1)) shape=VVVV rank=3 n=(1, -1, -1, 1) pm1=True
+      ((0, 0, 1), (1, -1, -1), (1, -1, 1), (1, 1, -1)) shape=FVVV rank=3 n=(-2, -1, 1, 0) pm1=False
+      ((0, 1, -1), (1, -1, -1), (1, -1, 1), (1, 1, -1)) shape=EVVV rank=3 n=(-2, 0, -1, 1) pm1=False
+      ((0, 1, -1), (1, -1, -1), (1, -1, 1), (1, 1, 1)) shape=EVVV rank=3 n=(-2, 1, -2, 1) pm1=False
+      ((0, 0, 1), (1, -1, -1), (1, -1, 0), (1, -1, 1)) shape=EFVV rank=2 n=None pm1=False
+      ((0, 0, 1), (1, -1, -1), (1, -1, 0), (1, 1, -1)) shape=EFVV rank=3 n=(-1, -1, 1, 0) pm1=False
+      ((0, 0, 1), (1, -1, 0), (1, 1, -1), (1, 1, 1)) shape=EFVV rank=3 n=(-2, 0, -1, 1) pm1=False
+      ((0, 1, -1), (1, -1, -1), (1, -1, 0), (1, -1, 1)) shape=EEVV rank=3 n=(0, 1, -2, 1) pm1=False
+      ((0, 1, -1), (1, -1, -1), (1, -1, 0), (1, 1, -1)) shape=EEVV rank=3 n=(-2, 1, -2, 1) pm1=False
+      ((0, 1, -1), (1, -1, -1), (1, -1, 0), (1, 1, 1)) shape=EEVV rank=3 n=(-2, 3, -4, 1) pm1=False
+      ((0, 1, -1), (1, -1, 0), (1, -1, 1), (1, 1, 1)) shape=EEVV rank=3 n=(-2, 2, -3, 1) pm1=False
+      ((0, 1, -1), (1, -1, -1), (1, -1, 0), (1, 0, -1)) shape=EEEV rank=3 n=(-1, 0, -1, 1) pm1=False
+      ((0, 1, -1), (1, -1, 0), (1, 0, -1), (1, 1, 1)) shape=EEEV rank=3 n=(-1, -1, 1, 0) pm1=False
+      ((0, 1, -1), (1, -1, -1), (1, -1, 0), (1, 0, 1)) shape=EEEV rank=3 n=(-1, 2, -3, 1) pm1=False
+      ((0, 1, -1), (1, -1, 0), (1, -1, 1), (1, 0, 1)) shape=EEEV rank=3 n=(-1, 1, -2, 1) pm1=False
+k=(1, 1, 2) supports=445 orbits=68  shapes(all)={'EEEV': 96, 'EEVV': 168, 'EFVV': 108, 'EVVV': 40, 'FVVV': 28, 'IVVV': 4, 'VVVV': 1}  shapes(orbits)={'EEEV': 16, 'EEVV': 22, 'EFVV': 17, 'EVVV': 7, 'FVVV': 4, 'IVVV': 1, 'VVVV': 1}
+    rank={2: 10, 3: 435}  with_pm1_relation: supports=1 orbits=1  role_assigned_orbits=362 (not excluded by Theorem P: 360)  distinct |n| multisets=32 max|n|=8
+    excluded by Theorem P or Theorem Q: supports=133 orbits=23; open: supports=312 orbits=45; supports with some dependent triple: 176
+k=(1, 1, 3) supports=713 orbits=106  shapes(all)={'EEEV': 160, 'EEVV': 264, 'EFVV': 180, 'EVVV': 56, 'FVVV': 44, 'IVVV': 8, 'VVVV': 1}  shapes(orbits)={'EEEV': 26, 'EEVV': 34, 'EFVV': 27, 'EVVV': 10, 'FVVV': 6, 'IVVV': 2, 'VVVV': 1}
+    rank={2: 14, 3: 699}  with_pm1_relation: supports=1 orbits=1  role_assigned_orbits=574 (not excluded by Theorem P: 572)  distinct |n| multisets=57 max|n|=12
+    excluded by Theorem P or Theorem Q: supports=165 orbits=28; open: supports=548 orbits=78; supports with some dependent triple: 252
+k=(1, 2, 2) supports=1105 orbits=156  shapes(all)={'EEEV': 288, 'EEVV': 360, 'EFVV': 324, 'EVVV': 56, 'FVVV': 60, 'IVVV': 16, 'VVVV': 1}  shapes(orbits)={'EEEV': 42, 'EEVV': 48, 'EFVV': 45, 'EVVV': 8, 'FVVV': 9, 'IVVV': 3, 'VVVV': 1}
+    rank={2: 18, 3: 1087}  with_pm1_relation: supports=1 orbits=1  role_assigned_orbits=870 (not excluded by Theorem P: 868)  distinct |n| multisets=63 max|n|=16
+    excluded by Theorem P or Theorem Q: supports=173 orbits=28; open: supports=932 orbits=128; supports with some dependent triple: 372
+k=(1, 2, 3) supports=1765 orbits=445  shapes(all)={'EEEV': 480, 'EEVV': 552, 'EFVV': 540, 'EVVV': 72, 'FVVV': 92, 'IVVV': 28, 'VVVV': 1}  shapes(orbits)={'EEEV': 120, 'EEVV': 138, 'EFVV': 138, 'EVVV': 18, 'FVVV': 23, 'IVVV': 7, 'VVVV': 1}
+    rank={2: 18, 3: 1747}  with_pm1_relation: supports=1 orbits=1  role_assigned_orbits=2655 (not excluded by Theorem P: 2652)  distinct |n| multisets=197 max|n|=24
+    excluded by Theorem P or Theorem Q: supports=213 orbits=57; open: supports=1552 orbits=388; supports with some dependent triple: 440
+k=(1, 3, 3) supports=2817 orbits=380  shapes(all)={'EEEV': 800, 'EEVV': 840, 'EFVV': 900, 'EVVV': 88, 'FVVV': 140, 'IVVV': 48, 'VVVV': 1}  shapes(orbits)={'EEEV': 110, 'EEVV': 110, 'EFVV': 119, 'EVVV': 12, 'FVVV': 20, 'IVVV': 8, 'VVVV': 1}
+    rank={2: 30, 3: 2787}  with_pm1_relation: supports=1 orbits=1  role_assigned_orbits=2178 (not excluded by Theorem P: 2176)  distinct |n| multisets=181 max|n|=36
+    excluded by Theorem P or Theorem Q: supports=261 orbits=40; open: supports=2556 orbits=340; supports with some dependent triple: 756
+k=(2, 2, 2) supports=2717 orbits=144  shapes(all)={'EEEV': 864, 'EEVV': 648, 'EFVV': 972, 'EVVV': 72, 'FVVV': 108, 'IVVV': 52, 'VVVV': 1}  shapes(orbits)={'EEEV': 50, 'EEVV': 30, 'EFVV': 47, 'EVVV': 5, 'FVVV': 6, 'IVVV': 5, 'VVVV': 1}
+    rank={2: 54, 3: 2663}  with_pm1_relation: supports=1 orbits=1  role_assigned_orbits=747 (not excluded by Theorem P: 746)  distinct |n| multisets=82 max|n|=30
+    excluded by Theorem P or Theorem Q: supports=221 orbits=16; open: supports=2496 orbits=128; supports with some dependent triple: 868
+k=(2, 2, 3) supports=4329 orbits=582  shapes(all)={'EEEV': 1440, 'EEVV': 936, 'EFVV': 1620, 'EVVV': 88, 'FVVV': 156, 'IVVV': 88, 'VVVV': 1}  shapes(orbits)={'EEEV': 198, 'EEVV': 120, 'EFVV': 213, 'EVVV': 14, 'FVVV': 21, 'IVVV': 15, 'VVVV': 1}
+    rank={2: 42, 3: 4287}  with_pm1_relation: supports=1 orbits=1  role_assigned_orbits=3346 (not excluded by Theorem P: 3344)  distinct |n| multisets=337 max|n|=48
+    excluded by Theorem P or Theorem Q: supports=269 orbits=42; open: supports=4060 orbits=540; supports with some dependent triple: 940
+k=(2, 3, 3) supports=6893 orbits=908  shapes(all)={'EEEV': 2400, 'EEVV': 1320, 'EFVV': 2700, 'EVVV': 104, 'FVVV': 220, 'IVVV': 148, 'VVVV': 1}  shapes(orbits)={'EEEV': 320, 'EEVV': 170, 'EFVV': 349, 'EVVV': 15, 'FVVV': 30, 'IVVV': 23, 'VVVV': 1}
+    rank={2: 50, 3: 6843}  with_pm1_relation: supports=1 orbits=1  role_assigned_orbits=5282 (not excluded by Theorem P: 5280)  distinct |n| multisets=540 max|n|=72
+    excluded by Theorem P or Theorem Q: supports=325 orbits=49; open: supports=6568 orbits=859; supports with some dependent triple: 1344
+k=(3, 3, 3) supports=10969 orbits=525  shapes(all)={'EEEV': 4000, 'EEVV': 1800, 'EFVV': 4500, 'EVVV': 120, 'FVVV': 300, 'IVVV': 248, 'VVVV': 1}  shapes(orbits)={'EEEV': 200, 'EEVV': 80, 'EFVV': 203, 'EVVV': 8, 'FVVV': 15, 'IVVV': 18, 'VVVV': 1}
+    rank={2: 150, 3: 10819}  with_pm1_relation: supports=1 orbits=1  role_assigned_orbits=2899 (not excluded by Theorem P: 2898)  distinct |n| multisets=313 max|n|=105
+    excluded by Theorem P or Theorem Q: supports=389 orbits=25; open: supports=10580 orbits=500; supports with some dependent triple: 2548
+coarse shapes that occur: ['EEEV', 'EEVV', 'EFVV', 'EVVV', 'FVVV', 'IVVV', 'VVVV']
+# matches

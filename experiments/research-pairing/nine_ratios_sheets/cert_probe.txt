@@ -1,0 +1,56 @@
+Written by an AI model, not read by a person.  Output of cert_probe.py.
+(A) the nine open ratios in structTable (CoverDescentTable.lean) and the recorded classes of the closing quartics
+  (195, 28): not in structTable; closing (curve, d) recorded: [('1356', '1')]
+  (223, 167): not in structTable; closing (curve, d) recorded: [('1356', '37241')]
+  (440, 279): in structTable, class 231518, test primes [13, 157, 241]; closing (curve, d) recorded: []
+  (609, 200): not in structTable; closing (curve, d) recorded: [('+14', '661762')]
+  (627, 364): in structTable, class 521266, test primes [5, 29, 37]; closing (curve, d) recorded: []
+  (719, 161): in structTable, class 231518, test primes [13, 157, 241]; closing (curve, d) recorded: []
+  (809, 409): not in structTable; closing (curve, d) recorded: [('+14', '661762')]
+  (861, 620): in structTable, class 713842, test primes [13, 37, 61, 1061]; closing (curve, d) recorded: [('+23', '713842')]
+  (991, 263): in structTable, class 521266, test primes [5, 29, 37]; closing (curve, d) recorded: []
+  in structTable: 5 of 9
+(B) the eight products of CoverDescent.lean against the eight quartics q(+-) L(1|2) L(3|4) at s = -i u/v
+  flags (conj P8, conj PL, conj PU) = (0, 0, 0): product = (-2*I) * conj v^4 q+ L2 L3; the constant is a square in Q(i): True
+  flags (conj P8, conj PL, conj PU) = (0, 0, 0): product = (-2*I) * v^4 q- L1 L4; the constant is a square in Q(i): True
+  flags (0, 0, 1): no quartic matches
+  flags (0, 1, 0): no quartic matches
+  flags (conj P8, conj PL, conj PU) = (0, 1, 1): product = (2*I) * v^4 q+ L1 L4; the constant is a square in Q(i): True
+  flags (conj P8, conj PL, conj PU) = (0, 1, 1): product = (2*I) * conj v^4 q- L2 L3; the constant is a square in Q(i): True
+  flags (conj P8, conj PL, conj PU) = (1, 0, 0): product = (-2*I) * conj v^4 q+ L2 L4; the constant is a square in Q(i): True
+  flags (conj P8, conj PL, conj PU) = (1, 0, 0): product = (-2*I) * v^4 q- L1 L3; the constant is a square in Q(i): True
+  flags (1, 0, 1): no quartic matches
+  flags (1, 1, 0): no quartic matches
+  flags (conj P8, conj PL, conj PU) = (1, 1, 1): product = (2*I) * v^4 q+ L1 L3; the constant is a square in Q(i): True
+  flags (conj P8, conj PL, conj PU) = (1, 1, 1): product = (2*I) * conj v^4 q- L2 L4; the constant is a square in Q(i): True
+  matches found: 8: four of the eight products are, up to the square constant, one q+ quartic (or its conjugate) and one q- quartic (or its conjugate); the other four are not of this form
+  reading: a class d with d * (each of the eight products) a Gaussian square, as in class_of_mem_structTable,
+  is the class of q+ L1 L4, q+ L2 L3 (chain step 4) and of Q1 = q+ L1 L3, Q2 = q+ L2 L4 (Theorem A) when the
+  constant printed above is a square in Q(i); the step from GSq over Z to 'a square in Q(i)' is one line by hand.
+(C) the certificate format of LeanRank.RankZeroGen (Cert.check) on three curves
+  closing curve of (195,28), y^2 = x(x + 223^2)(x - 167^2)
+    e2 = -49729, e3 = 27889: S1 = [167, 223], S2 = [2, 197, 223], classes 128, real place 64, mod 4 (p = 2): 16, mod 8 (p = 2): 8, mod 16 (p = 2): 8, mod 167 (p = 167): 16, mod 197 (p = 197): 8; left 8; closes in this format: False
+    e2 = 27889, e3 = -49729: S1 = [167, 223], S2 = [2, 167, 197], classes 128, real place 64, mod 4 (p = 2): 16, mod 8 (p = 2): 8, mod 16 (p = 2): 8, mod 167 (p = 167): 4, mod 197 (p = 197): 16, mod 223 (p = 223): 4; left 8; closes in this format: False
+    e2 = 49729, e3 = 77618: S1 = [2, 197, 223], S2 = [167, 223], classes 128, real place 64, mod 4 (p = 2): 16, mod 8 (p = 2): 8, mod 16 (p = 2): 8, mod 167 (p = 167): 16, mod 197 (p = 197): 8; left 8; closes in this format: False
+    e2 = 77618, e3 = 49729: S1 = [2, 197, 223], S2 = [2, 167, 197], classes 256, real place 128, mod 4 (p = 2): 80, mod 8 (p = 2): 16, mod 16 (p = 2): 8, mod 32 (p = 2): 8, mod 167 (p = 167): 8, mod 197 (p = 197): 4; left 4; closes in this format: True
+    e2 = -27889, e3 = -77618: S1 = [2, 167, 197], S2 = [167, 223], classes 128, real place 64, mod 4 (p = 2): 16, mod 8 (p = 2): 8, mod 16 (p = 2): 8, mod 167 (p = 167): 4, mod 197 (p = 197): 16, mod 223 (p = 223): 4; left 8; closes in this format: False
+    e2 = -77618, e3 = -27889: S1 = [2, 167, 197], S2 = [2, 197, 223], classes 256, real place 128, mod 4 (p = 2): 80, mod 8 (p = 2): 16, mod 16 (p = 2): 8, mod 32 (p = 2): 8, mod 167 (p = 167): 8, mod 197 (p = 197): 4; left 4; closes in this format: True
+    cheapest ordering that closes: e2 = 77618, e3 = 49729; good = [(1, 1), (1, -1), (2, 2), (2, -2)]; table entries 199 residues; work bound 17254312 residue tests
+    the classes left are exactly the images of the four rational 2-torsion points: True
+  curve of dim Sel^2 = 2 in the class of the closing curve of (223,167)
+    e2 = -1885325625, e3 = -1063640201: S1 = [3, 5, 13, 167, 223], S2 = [2, 3, 5, 7, 167, 197, 223], classes 16384, real place 8192, mod 4 (p = 2): 1024, mod 5 (p = 5): 576, mod 7 (p = 7): 392, mod 8 (p = 2): 2560, mod 9 (p = 3): 1568, mod 13 (p = 13): 504, mod 16 (p = 2): 896, mod 25 (p = 5): 224, mod 27 (p = 3): 112, mod 32 (p = 2): 168, mod 49 (p = 7): 48, mod 64 (p = 2): 30, mod 125 (p = 5): 24, mod 128 (p = 2): 18, mod 197 (p = 197): 12; left 36; closes in this format: False
+    e2 = -1063640201, e3 = -1885325625: S1 = [3, 5, 13, 167, 223], S2 = [2, 7, 13, 167, 197, 223], classes 8192, real place 4096, mod 3 (p = 3): 896, mod 4 (p = 2): 512, mod 5 (p = 5): 864, mod 7 (p = 7): 144, mod 8 (p = 2): 960, mod 13 (p = 13): 56, mod 16 (p = 2): 192, mod 32 (p = 2): 80, mod 49 (p = 7): 112, mod 64 (p = 2): 70, mod 128 (p = 2): 42, mod 169 (p = 13): 96, mod 197 (p = 197): 18, mod 2197 (p = 13): 18; left 36; closes in this format: False
+    e2 = 1885325625, e3 = 821685424: S1 = [2, 3, 5, 7, 167, 197, 223], S2 = [3, 5, 13, 167, 223], classes 16384, real place 8192, mod 4 (p = 2): 1024, mod 5 (p = 5): 576, mod 7 (p = 7): 392, mod 8 (p = 2): 2560, mod 9 (p = 3): 1568, mod 13 (p = 13): 504, mod 16 (p = 2): 896, mod 25 (p = 5): 224, mod 27 (p = 3): 112, mod 32 (p = 2): 168, mod 49 (p = 7): 48, mod 64 (p = 2): 30, mod 125 (p = 5): 24, mod 128 (p = 2): 18, mod 197 (p = 197): 12; left 36; closes in this format: False
+    e2 = 821685424, e3 = 1885325625: S1 = [2, 3, 5, 7, 167, 197, 223], S2 = [2, 7, 13, 167, 197, 223], classes 32768, real place 16384, mod 3 (p = 3): 1792, mod 4 (p = 2): 9216, mod 5 (p = 5): 2496, mod 8 (p = 2): 384, mod 13 (p = 13): 576, mod 16 (p = 2): 768, mod 32 (p = 2): 576, mod 49 (p = 7): 240, mod 64 (p = 2): 192, mod 343 (p = 7): 48; left 96; closes in this format: False
+    e2 = 1063640201, e3 = -821685424: S1 = [2, 7, 13, 167, 197, 223], S2 = [3, 5, 13, 167, 223], classes 8192, real place 4096, mod 3 (p = 3): 896, mod 4 (p = 2): 512, mod 5 (p = 5): 864, mod 7 (p = 7): 144, mod 8 (p = 2): 960, mod 13 (p = 13): 56, mod 16 (p = 2): 192, mod 32 (p = 2): 80, mod 49 (p = 7): 112, mod 64 (p = 2): 70, mod 128 (p = 2): 42, mod 169 (p = 13): 96, mod 197 (p = 197): 18, mod 2197 (p = 13): 18; left 36; closes in this format: False
+    e2 = -821685424, e3 = 1063640201: S1 = [2, 7, 13, 167, 197, 223], S2 = [2, 3, 5, 7, 167, 197, 223], classes 32768, real place 16384, mod 3 (p = 3): 1792, mod 4 (p = 2): 9216, mod 5 (p = 5): 2496, mod 8 (p = 2): 384, mod 13 (p = 13): 576, mod 16 (p = 2): 768, mod 32 (p = 2): 576, mod 49 (p = 7): 240, mod 64 (p = 2): 192, mod 343 (p = 7): 48; left 96; closes in this format: False
+    no ordering closes in this format with the moduli allowed
+  curve of (440,279)/(719,161), y^2 = x(x - 719^2)(x + 161^2) (control: must not close)
+    e2 = 516961, e3 = -25921: S1 = [7, 23, 719], S2 = [2, 521, 719], classes 256, real place 128, mod 4 (p = 2): 32, mod 7 (p = 7): 16, mod 8 (p = 2): 16, mod 16 (p = 2): 16, mod 23 (p = 23): 12, mod 521 (p = 521): 16, mod 719 (p = 719): 4; left 16; closes in this format: False
+    e2 = -25921, e3 = 516961: S1 = [7, 23, 719], S2 = [2, 7, 23, 521], classes 512, real place 256, mod 4 (p = 2): 64, mod 8 (p = 2): 32, mod 16 (p = 2): 32, mod 49 (p = 7): 64, mod 343 (p = 7): 32, mod 529 (p = 23): 16; left 16; closes in this format: False
+    e2 = -516961, e3 = -542882: S1 = [2, 521, 719], S2 = [7, 23, 719], classes 256, real place 128, mod 4 (p = 2): 32, mod 7 (p = 7): 16, mod 8 (p = 2): 16, mod 16 (p = 2): 16, mod 23 (p = 23): 12, mod 521 (p = 521): 16, mod 719 (p = 719): 4; left 16; closes in this format: False
+    e2 = -542882, e3 = -516961: S1 = [2, 521, 719], S2 = [2, 7, 23, 521], classes 512, real place 256, mod 4 (p = 2): 160, mod 7 (p = 7): 16, mod 8 (p = 2): 16, mod 16 (p = 2): 16, mod 23 (p = 23): 8, mod 719 (p = 719): 8; left 32; closes in this format: False
+    e2 = 25921, e3 = 542882: S1 = [2, 7, 23, 521], S2 = [7, 23, 719], classes 512, real place 256, mod 4 (p = 2): 64, mod 8 (p = 2): 32, mod 16 (p = 2): 32, mod 49 (p = 7): 64, mod 343 (p = 7): 32, mod 529 (p = 23): 16; left 16; closes in this format: False
+    e2 = 542882, e3 = 25921: S1 = [2, 7, 23, 521], S2 = [2, 521, 719], classes 512, real place 256, mod 4 (p = 2): 160, mod 7 (p = 7): 16, mod 8 (p = 2): 16, mod 16 (p = 2): 16, mod 23 (p = 23): 8, mod 719 (p = 719): 8; left 32; closes in this format: False
+    no ordering closes in this format with the moduli allowed
+  summary: (195,28) closing curve closes in the existing format: True; the (223,167) class curve: False; the control (440,279): False (expected True, not known in advance, False)

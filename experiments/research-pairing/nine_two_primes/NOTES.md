@@ -37,7 +37,7 @@ with `--write` (and `nine2*.py --details FILE`), and end with assertions and `# 
 - Theorem 124: written proof here, whose computational steps are `fs2_primes.py 248` and `direct90.py 124` (both run,
   `# matches`; the same for 90 with `fs2_primes.py 180`, `direct90.py 90`). Tier C. Reviewed by a separate AI agent
   (z33, `reviews/review_z33.md`): holds; the table and the BB step re-implemented independently
-  (`experiments/referee_z33/`). Not in Lean.
+  (`experiments/referee_z33/`). Not in Lean as stated; implied by `NineTwoPrimes.centre_three_split` (run 15, tier A).
 - Propositions A, FS, FS2, Lemma FS, Lemma S: written proofs, elementary (unique factorisation in `ℤ[i]`), all `k, l`.
 - `nine2.py` (k, l ≤ 5), `nine2fast.py` (k, l ≤ 12): exact computations, consistent with the theorem; each, with the written
   reduction of `NINE_TWO_PRIMES.md` §1–§2 (read only by AI agents), is by itself a proof for its range (nine2fast's

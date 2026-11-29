@@ -1,0 +1,11 @@
+p=5 m0   (valuation >= j of the named quantity): 1:x 2:x 3:x 4:x 5:x 6:x 7:x 8:x 9:x 10:x
+p=5 n0   (valuation >= j of the named quantity): 1:x 2:x 3:x 4:x 5:x 6:x 7:x 8:x 9:x 10:x
+p=5 m-n  (valuation >= j of the named quantity): 1:x 2:x 3:x 4:x 5:x 6:x 7:x 8:x 9:x 10:x
+p=5 m+n  (valuation >= j of the named quantity): 1:x 2:x 3:x 4:x 5:x 6:x 7:x 8:x 9:x 10:x
+p=5 i    (valuation >= j of the named quantity): 1:x 2:P 3:P 4:P 5:P 6:P 7:P 8:P 9:P 10:P
+p=2 m0   (valuation >= j of the named quantity): 1:xP 2:P 3:P 4:P 5:P 6:P 7:P 8:P 9:P 10:P 11:P 12:P 13:P 14:P 15:P 16:P
+p=2 n0   (valuation >= j of the named quantity): 1:x 2:x 3:x 4:x 5:x 6:x 7:x 8:x 9:x 10:x 11:x 12:x 13:x 14:x 15:x 16:x
+p=2 m-n  (valuation >= j of the named quantity): 1:x 2:x 3:x 4:x 5:x 6:x 7:x 8:x 9:x 10:x 11:x 12:x 13:x 14:x 15:x 16:x
+p=2 m+n  (valuation >= j of the named quantity): 1:x 2:x 3:x 4:x 5:x 6:x 7:x 8:x 9:x 10:x 11:x 12:x 13:x 14:x 15:x 16:x
+cases 684, disagreements with the rule 0
+# z36 deep: OK

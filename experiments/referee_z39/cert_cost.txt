@@ -1,0 +1,9 @@
+Written by an AI model (z39), not read by a person.  Output of cert_cost.py.
+(195,28) closing curve y^2 = x(x - 77618)(x - 49729); S1 = [2, 197, 223], S2 = [2, 167, 197]; good = [(1, 1), (1, -1), (2, 2), (2, -2)]; tables mod [4, 8, 16, 32, 167, 197]
+  Cert.check passes: True; classes not excluded and not in good: []
+  residue tests evaluated in Lean's order (exact count): 9264398
+  cert_probe.py's 'work bound' (excluding table only, 2|L|^3 per class): 17254312
+  good class (1, 1): excluded by some table? False; real place? False
+  good class (1, -1): excluded by some table? False; real place? False
+  good class (2, 2): excluded by some table? False; real place? False
+  good class (2, -2): excluded by some table? False; real place? False

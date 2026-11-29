@@ -1,0 +1,28 @@
+Written by an AI model (z39), not read by a person.  Output of check_identities.py.
+(1) eight products Q f of CoverDescent.lean vs c * (v^4 q L_i L_j) or c * conj(...), c in {+-1, +-i, +-2, +-2i}
+  f = (0, 0, 0): ['-2i * conj v^4 q+ L2 L3', '-2i * v^4 q- L1 L4']
+  f = (0, 0, 1): none
+  f = (0, 1, 0): none
+  f = (0, 1, 1): ['2i * v^4 q+ L1 L4', '2i * conj v^4 q- L2 L3']
+  f = (1, 0, 0): ['-2i * conj v^4 q+ L2 L4', '-2i * v^4 q- L1 L3']
+  f = (1, 0, 1): none
+  f = (1, 1, 0): none
+  f = (1, 1, 1): ['2i * v^4 q+ L1 L3', '2i * conj v^4 q- L2 L4']
+  total matches: 8
+(2) (861,620): S = 1125721 = 1061^2: True ; 2D = 713842 ; structTable class 713842; equal: True
+  (u,v) = (1,1) f = (0, 0, 0): 713842 * Q is a Gaussian square: True
+  (u,v) = (1,1) f = (0, 0, 1): 713842 * Q is a Gaussian square: True
+  (u,v) = (1,1) f = (0, 1, 0): 713842 * Q is a Gaussian square: True
+  (u,v) = (1,1) f = (0, 1, 1): 713842 * Q is a Gaussian square: True
+  (u,v) = (1,1) f = (1, 0, 0): 713842 * Q is a Gaussian square: True
+  (u,v) = (1,1) f = (1, 0, 1): 713842 * Q is a Gaussian square: True
+  (u,v) = (1,1) f = (1, 1, 0): 713842 * Q is a Gaussian square: True
+  (u,v) = (1,1) f = (1, 1, 1): 713842 * Q is a Gaussian square: True
+  (u,v) = (-1,1) f = (0, 0, 0): 713842 * Q is a Gaussian square: True
+  (u,v) = (-1,1) f = (0, 0, 1): 713842 * Q is a Gaussian square: True
+  (u,v) = (-1,1) f = (0, 1, 0): 713842 * Q is a Gaussian square: True
+  (u,v) = (-1,1) f = (0, 1, 1): 713842 * Q is a Gaussian square: True
+  (u,v) = (-1,1) f = (1, 0, 0): 713842 * Q is a Gaussian square: True
+  (u,v) = (-1,1) f = (1, 0, 1): 713842 * Q is a Gaussian square: True
+  (u,v) = (-1,1) f = (1, 1, 0): 713842 * Q is a Gaussian square: True
+  (u,v) = (-1,1) f = (1, 1, 1): 713842 * Q is a Gaussian square: True

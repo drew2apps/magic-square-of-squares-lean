@@ -1,0 +1,12 @@
+Written by an AI model (z39), not read by a person.  Output of lean_targets_check.py.
+V14: q0..q4 = [m*n*(m**2 + n**2), -m**4 - 2*m**3*n - 2*m**2*n**2 + 2*m*n**3 - n**4, 2*(m**2 + n**2)*(m**2 + m*n - n**2), -m**4 - 2*m**3*n - 2*m**2*n**2 + 2*m*n**3 - n**4, m*n*(m**2 + n**2)]
+V23: q0..q4 = [m*n*(m**2 + n**2), m**4 - 2*m**3*n + 2*m**2*n**2 + 2*m*n**3 + n**4, -2*(m**2 + n**2)*(m**2 - m*n - n**2), m**4 - 2*m**3*n + 2*m**2*n**2 + 2*m*n**3 + n**4, m*n*(m**2 + n**2)]
+V13: q0..q4 = [m*n*(m**2 + n**2), (m - n)**3*(m + n), -2*(m - n)**2*(m + n)**2, (m - n)*(m + n)**3, -m*n*(m**2 + n**2)]
+V24: q0..q4 = [m*n*(m**2 + n**2), -(m - n)*(m + n)**3, 2*(m - n)**2*(m + n)**2, -(m - n)**3*(m + n), -m*n*(m**2 + n**2)]
+V14 = coords_quartic_p14 right side: True ; V23 = coords_quartic_p23 right side: True
+Q f = (False, False, False): identity holds: True
+Q f = (False, True, True): identity holds: True
+Q f = (True, True, True): identity holds: True
+Q f = (True, False, False): identity holds: True
+of_gm_two: True
+of_gm_neg_two: True

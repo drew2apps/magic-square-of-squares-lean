@@ -1,0 +1,5 @@
+centre roots e <= 100000: with at least one line 68980, with at least three lines 21207, lines in all 161436
+(1) pairs of distinct deviations 351000, relations x1 + x2 = x3: 0
+(2) pairs (e, r), r = 2 or 3 mod 4, r | e: 174924, reduction fails: 0
+(3) pairs (e, q), q = 1 mod 4, q | e: 91476, Lemma 1 statement fails: 0
+# matches

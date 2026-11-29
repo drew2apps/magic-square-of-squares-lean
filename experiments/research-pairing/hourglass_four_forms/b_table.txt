@@ -1,0 +1,236 @@
+p k var | A B d | per curve: sel in kill ct known pari[lo,hi] tors w | trivial pts | verdict
+5 1 D | 73 -23 1 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 3 Y N 0 1 [1,1] 4x2 -1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 11 >= genus 5; undecided
+5 1 D' | 22 78 2 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 3 Y N 0 1 [1,1] 4x2 -1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 11 >= genus 5; undecided
+5 2 D | -47 1297 1 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 3 Y N 0 1 [1,1] 4x2 -1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 11 >= genus 5; undecided
+5 2 D' | -858 3358 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 14 >= genus 5; undecided
+5 3 D | -4967 36217 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 14 >= genus 5; undecided
+5 3 D' | 78262 -15762 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 16 >= genus 5; undecided
+13 1 D | 409 -71 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 14 >= genus 5; undecided
+13 1 D' | -138 814 2 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 3 Y N 0 1 [1,1] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 13 >= genus 5; undecided
+13 2 D | -28559 85681 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 14 >= genus 5; undecided
+13 2 D' | 56166 58078 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 6 Y N 2 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 16 >= genus 5; undecided
+13 3 D | 11566729 -1913111 1 | E1: 6 Y N 0 2 [4,4] 2x2 +1 | E3: 5 Y N 0 1 [1,3] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 17 >= genus 5; undecided
+13 3 D' | 23476182 -4168946 2 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 3 Y N 0 1 [1,1] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 13 >= genus 5; undecided
+17 1 D | 769 -191 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 6 Y N 2 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 16 >= genus 5; undecided
+17 1 D' | 1222 -66 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 14 >= genus 5; undecided
+17 2 D | 238081 -71039 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 6 Y N 2 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 16 >= genus 5; undecided
+17 2 D' | 40326 293758 2 | E1: 6 Y N 0 2 [4,4] 2x2 +1 | E3: 5 Y N 2 1 [1,1] 4x2 -1 | E4: 8 Y N 2 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 17 >= genus 5; undecided
+17 3 D | 33815809 14459329 1 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 5 Y N 0 1 [1,3] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 13 >= genus 5; undecided
+17 3 D' | -46314938 142865214 2 | E1: 6 Y N 0 2 [4,4] 2x2 +1 | E3: 3 Y N 0 1 [1,1] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 17 >= genus 5; undecided
+29 1 D | 2521 -839 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 16 >= genus 5; undecided
+29 1 D' | 1846 1518 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 16 >= genus 5; undecided
+29 2 D | 845041 569521 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 7 Y N 0 3 [3,5] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 14 >= genus 5; undecided
+29 2 D' | -1401114 4230238 2 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 5 Y N 0 1 [1,3] 4x2 -1 | E4: 7 Y N 2 3 [3,3] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 11 >= genus 5; undecided
+29 3 D | -582112439 1771759081 1 | E1: 6 Y N 0 2 [4,4] 2x2 +1 | E3: 5 Y N 0 1 [1,3] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 17 >= genus 5; undecided
+29 3 D' | 842767126 1536526158 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 16 >= genus 5; undecided
+37 1 D | 3049 -311 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 16 >= genus 5; undecided
+37 1 D' | 7062 -1586 2 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 5 Y N 0 1 [3,3] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 15 >= genus 5; undecided
+37 2 D | 5506321 -1757999 1 | E1: 6 Y N 0 2 [4,4] 2x2 +1 | E3: 5 Y N 0 1 [3,3] 4x2 -1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 17 >= genus 5; undecided
+37 2 D' | 5600166 1896478 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 16 >= genus 5; undecided
+37 3 D | 7269865849 -2138413031 1 | E1: 8 Y N 2 2 [4,4] 2x2 +1 | E3: 7 Y N 2 1 [1,3] 4x2 -1 | E4: 8 Y N 2 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 17 >= genus 5; undecided
+37 3 D' | 1031267382 9231638254 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 9 Y N 4 3 [3,3] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 14 >= genus 5; undecided
+41 1 D | 3121 241 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 6 Y N 2 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 16 >= genus 5; undecided
+41 1 D' | -2714 9438 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 3 Y N 0 1 [1,1] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 15 >= genus 5; undecided
+41 2 D | -1548959 7200481 1 | E1: 6 Y N 2 2 [2,2] 2x2 +1 | E3: 5 Y N 0 1 [1,3] 4x2 -1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 11 >= genus 5; undecided
+41 2 D' | 12807366 -1504322 2 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 6 Y N 2 1 [2,2] 4x2 +1 | E4: 7 Y N 0 3 [5,5] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 16 >= genus 5; undecided
+41 3 D | 13971407761 -4471199279 1 | E1: 6 Y N 2 2 [2,2] 2x2 +1 | E3: 7 Y N 2 1 [1,3] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 13 >= genus 5; undecided
+41 3 D' | 4930078246 14070338718 2 | E1: 7 Y N 2 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 16 >= genus 5; undecided
+53 1 D | 7849 -2231 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 14 >= genus 5; undecided
+53 1 D' | 10582 654 2 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 3 Y N 0 1 [1,1] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 13 >= genus 5; undecided
+53 2 D | 20399761 -4618799 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 16 >= genus 5; undecided
+53 2 D' | -3460314 35022238 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 7 Y N 2 3 [3,3] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 14 >= genus 5; undecided
+53 3 D | 13444369849 30884352409 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 16 >= genus 5; undecided
+53 3 D' | -42596472458 131253916974 2 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 3 Y N 0 1 [1,1] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 13 >= genus 5; undecided
+61 1 D | 6361 1081 1 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 3 Y N 0 1 [1,1] 4x2 -1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 11 >= genus 5; undecided
+61 1 D' | -6474 21358 2 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 5 Y N 2 1 [1,1] 4x2 -1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 11 >= genus 5; undecided
+61 2 D | -4523279 32214961 1 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 3 Y N 0 1 [1,1] 4x2 -1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 11 >= genus 5; undecided
+61 2 D' | 69135846 -13752482 2 | E1: 6 Y N 0 2 [4,4] 2x2 +1 | E3: 5 Y N 0 1 [3,3] 4x2 -1 | E4: 7 Y N 0 3 [5,5] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 21 >= genus 5; undecided
+61 3 D | 142779691081 -39738942359 1 | E1: 7 Y N 2 2 [3,3] 2x2 -1 | E3: 6 Y N 0 1 [2,4] 4x2 +1 | E4: 7 Y N 2 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 14 >= genus 5; undecided
+61 3 D' | 7350978966 198730518478 2 | E1: 6 Y N 2 2 [2,2] 2x2 +1 | E3: 5 Y N 0 1 [1,3] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 13 >= genus 5; undecided
+73 1 D | 15889 -5231 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 6 Y N 2 1 [2,2] 4x2 +1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 14 >= genus 5; undecided
+73 1 D' | 13542 7774 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 3 Y N 0 1 [1,1] 4x2 -1 | E4: 7 Y N 0 3 [5,5] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 17 >= genus 5; undecided
+73 2 D | 43625761 13170721 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 6 Y N 2 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 16 >= genus 5; undecided
+73 2 D' | -52637754 166230718 2 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 8 Y N 2 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 14 >= genus 5; undecided
+73 3 D | -126593114831 429261567409 1 | E1: 6 Y N 0 2 [2,4] 2x2 +1 | E3: 7 Y N 2 1 [1,3] 4x2 -1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 11 >= genus 5; undecided
+73 3 D' | 62963757222 542373147934 2 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 5 Y N 0 1 [1,3] 4x2 -1 | E4: 8 Y N 2 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 13 >= genus 5; undecided
+89 1 D | 20401 -4559 1 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 5 Y N 0 1 [3,3] 4x2 -1 | E4: 8 Y N 0 3 [6,6] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 19 >= genus 5; undecided
+89 1 D' | -3674 35358 2 | E1: 6 Y N 0 2 [4,4] 2x2 +1 | E3: 5 Y N 0 1 [3,3] 4x2 -1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 17 >= genus 5; undecided
+89 2 D | -59037599 184522081 1 | E1: 7 Y N 2 2 [3,3] 2x2 -1 | E3: 8 Y N 2 1 [2,4] 4x2 +1 | E4: 7 Y N 2 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 14 >= genus 5; undecided
+89 2 D' | 64952646 186016318 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 7 Y N 2 3 [3,3] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 14 >= genus 5; undecided
+89 3 D | 902285802001 91676779921 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 6 Y N 0 1 [2,4] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 16 >= genus 5; undecided
+89 3 D' | 2809109812966 -821184649122 2 | E1: 6 Y N 0 2 [2,4] 2x2 +1 | E3: 5 Y N 2 1 [1,1] 4x2 -1 | E4: 7 Y N 2 3 [3,3] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 11 >= genus 5; undecided
+97 1 D | 28129 -9311 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 6 Y N 2 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 16 >= genus 5; undecided
+97 1 D' | 14982 22654 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 7 Y N 2 3 [3,3] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 14 >= genus 5; undecided
+97 2 D | 52624321 124434241 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 6 Y N 2 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 16 >= genus 5; undecided
+97 2 D' | -169701114 523818238 2 | E1: 6 Y N 0 2 [4,4] 2x2 +1 | E3: 5 Y N 0 1 [1,3] 4x2 -1 | E4: 8 Y N 0 3 [6,6] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 21 >= genus 5; undecided
+97 3 D | -755430422111 2421374431969 1 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 5 Y N 2 1 [1,1] 4x2 -1 | E4: 7 Y N 2 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 11 >= genus 5; undecided
+97 3 D' | 2670627390342 661260629374 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 16 >= genus 5; undecided
+101 1 D | 18121 2281 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 14 >= genus 5; undecided
+101 1 D' | 58006 -17202 2 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 3 Y N 0 1 [1,1] 4x2 -1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 11 >= genus 5; undecided
+101 2 D | 252972241 -44851439 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 16 >= genus 5; undecided
+101 2 D' | 498909606 -82668002 2 | E1: 6 Y N 2 2 [2,2] 2x2 +1 | E3: 5 Y N 2 1 [1,1] 4x2 -1 | E4: 7 Y N 2 3 [3,3] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 11 >= genus 5; undecided
+101 3 D | 3037202190361 -914161889159 1 | E1: 6 Y N 2 2 [2,2] 2x2 +1 | E3: 5 Y N 0 1 [1,3] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 13 >= genus 5; undecided
+101 3 D' | 3677364074806 568716527598 2 | E1: 7 Y N 2 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 16 >= genus 5; undecided
+109 1 D | 33721 -9959 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 14 >= genus 5; undecided
+109 1 D' | 42486 5038 2 | E1: 6 Y N 0 2 [4,4] 2x2 +1 | E3: 5 Y N 2 1 [1,1] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 17 >= genus 5; undecided
+109 2 D | 345624241 -63307919 1 | E1: 6 Y N 0 2 [4,4] 2x2 +1 | E3: 5 Y N 0 1 [1,3] 4x2 -1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 15 >= genus 5; undecided
+109 2 D' | -107022234 671654878 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 16 >= genus 5; undecided
+109 3 D | 508417315561 2845782906121 1 | E1: 6 Y N 0 2 [2,4] 2x2 +1 | E3: 5 Y N 0 1 [1,3] 4x2 -1 | E4: 7 Y N 0 3 [3,5] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 11 >= genus 5; undecided
+109 3 D' | -2933832746154 9642233189518 2 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 3 Y N 0 1 [1,1] 4x2 -1 | E4: 9 Y N 2 3 [3,5] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 11 >= genus 5; undecided
+113 1 D | 19489 6049 1 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 5 Y N 2 1 [1,1] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 13 >= genus 5; undecided
+113 1 D' | -23738 74814 2 | E1: 6 Y N 0 2 [4,4] 2x2 +1 | E3: 3 Y N 0 1 [1,1] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 17 >= genus 5; undecided
+113 2 D | -2519999 328614721 1 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 5 Y N 0 1 [1,3] 4x2 -1 | E4: 8 Y N 2 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 13 >= genus 5; undecided
+113 2 D' | 887967366 -235777922 2 | E1: 7 Y N 0 2 [5,5] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 20 >= genus 5; undecided
+113 3 D | 5065522102369 -901618597151 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 6 Y N 2 1 [2,2] 4x2 +1 | E4: 7 Y N 0 3 [3,5] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 14 >= genus 5; undecided
+113 3 D' | -1645192937018 9972999947454 2 | E1: 6 Y N 2 2 [2,2] 2x2 +1 | E3: 5 Y N 2 1 [1,1] 4x2 -1 | E4: 7 Y N 2 3 [3,3] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 11 >= genus 5; undecided
+137 1 D | 55729 -18191 1 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 5 Y N 0 1 [3,3] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 15 >= genus 5; undecided
+137 1 D' | 50662 24414 2 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 5 Y N 0 1 [3,3] 4x2 -1 | E4: 8 Y N 0 3 [6,6] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 19 >= genus 5; undecided
+137 2 D | 594806881 109743841 1 | E1: 6 Y N 2 2 [2,2] 2x2 +1 | E3: 7 Y N 2 1 [1,3] 4x2 -1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 11 >= genus 5; undecided
+137 2 D' | -618431034 2027532478 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 16 >= genus 5; undecided
+137 3 D | -4816749257711 18040461758929 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 6 Y N 2 1 [2,2] 4x2 +1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 14 >= genus 5; undecided
+137 3 D' | -80955619418 26528380621854 2 | E1: 6 Y N 0 2 [2,4] 2x2 +1 | E3: 3 Y N 0 1 [1,1] 4x2 -1 | E4: 7 Y N 2 3 [3,3] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 11 >= genus 5; undecided
+149 1 D | 50761 -6359 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 14 >= genus 5; undecided
+149 1 D' | -23594 112398 2 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 3 Y N 0 1 [1,1] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 13 >= genus 5; undecided
+149 2 D | -478098479 1463867281 1 | E1: 6 Y N 2 2 [2,2] 2x2 +1 | E3: 5 Y N 0 1 [1,3] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 13 >= genus 5; undecided
+149 2 D' | 1325959206 645578398 2 | E1: 7 Y N 0 2 [5,5] 2x2 -1 | E3: 6 Y N 2 1 [2,2] 4x2 +1 | E4: 8 Y N 2 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 20 >= genus 5; undecided
+149 3 D | 29877224048281 -7992170875079 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 14 >= genus 5; undecided
+149 3 D' | 43833427548406 -63321202002 2 | E1: 6 Y N 2 2 [2,2] 2x2 +1 | E3: 5 Y N 2 1 [1,1] 4x2 -1 | E4: 7 Y N 0 3 [3,5] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 11 >= genus 5; undecided
+157 1 D | 69529 -20231 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 14 >= genus 5; undecided
+157 1 D' | 8502 90094 2 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 5 Y N 2 1 [1,1] 4x2 -1 | E4: 7 Y N 0 3 [5,5] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 15 >= genus 5; undecided
+157 2 D | -307889039 1523035441 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 14 >= genus 5; undecided
+157 2 D' | -382989594 2813282398 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 16 >= genus 5; undecided
+157 3 D | 6381785342089 23570358320809 1 | E1: 8 Y N 2 2 [2,4] 2x2 +1 | E3: 7 Y N 0 1 [1,5] 4x2 -1 | E4: 7 Y N 2 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 11 >= genus 5; undecided
+157 3 D' | 87337478017302 -27433190691506 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 7 Y N 2 3 [3,3] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 14 >= genus 5; undecided
+173 1 D | 64249 -4391 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 14 >= genus 5; undecided
+173 1 D' | 157942 -38226 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 8 Y N 2 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 16 >= genus 5; undecided
+173 2 D | 2578866481 -787376399 1 | E1: 8 Y N 2 2 [4,4] 2x2 +1 | E3: 7 Y N 2 1 [1,3] 4x2 -1 | E4: 7 Y N 2 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 15 >= genus 5; undecided
+173 2 D' | 3018745446 564234718 2 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 3 Y N 0 1 [1,1] 4x2 -1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 11 >= genus 5; undecided
+173 3 D | 78610425185449 -24992918521271 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 16 >= genus 5; undecided
+173 3 D' | 25946307624022 81288705704334 2 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 5 Y N 2 1 [1,1] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 13 >= genus 5; undecided
+181 1 D | 46441 19081 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 14 >= genus 5; undecided
+181 1 D' | -62634 193678 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 8 Y N 2 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 16 >= genus 5; undecided
+181 2 D | 196696081 1949870161 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 8 Y N 2 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 16 >= genus 5; undecided
+181 2 D' | 6065413926 -1772281442 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 7 Y N 0 3 [3,5] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 14 >= genus 5; undecided
+181 3 D | 76649259580921 -6325602926759 1 | E1: 6 Y N 0 2 [2,4] 2x2 +1 | E3: 5 Y N 0 1 [1,3] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 13 >= genus 5; undecided
+181 3 D' | -43240593586314 183887906894638 2 | E1: 6 Y N 2 2 [2,2] 2x2 +1 | E3: 5 Y N 2 1 [1,1] 4x2 -1 | E4: 9 Y N 4 3 [3,3] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 11 >= genus 5; undecided
+193 1 D | 101089 -26591 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 6 Y N 2 1 [2,2] 4x2 +1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 14 >= genus 5; undecided
+193 1 D' | -2298 151294 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 6 Y N 2 1 [2,2] 4x2 +1 | E4: 7 Y N 0 3 [5,5] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 18 >= genus 5; undecided
+193 2 D | -1063840319 3838816321 1 | E1: 6 Y N 0 2 [4,4] 2x2 +1 | E3: 7 Y N 2 1 [1,3] 4x2 -1 | E4: 7 Y N 0 3 [5,5] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 19 >= genus 5; undecided
+193 2 D' | 173836806 5376115198 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 9 Y N 2 3 [3,5] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 14 >= genus 5; undecided
+193 3 D | 57231411396769 46133669701729 1 | E1: 6 Y N 0 2 [2,4] 2x2 +1 | E3: 5 Y N 0 1 [1,3] 4x2 -1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 11 >= genus 5; undecided
+193 3 D' | 309797152471302 -103066990274306 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 6 Y N 0 1 [2,4] 4x2 +1 | E4: 7 Y N 0 3 [3,5] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 14 >= genus 5; undecided
+197 1 D | 60649 16969 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 5 Y N 0 3 [3,3] 2x2 -1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 14 >= genus 5; undecided
+197 1 D' | 226582 -71346 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 7 Y N 0 3 [5,5] 2x2 -1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 18 >= genus 5; undecided
+197 2 D | 3132825361 -120548399 1 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 8 Y N 2 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 16 >= genus 5; undecided
+197 2 D' | 8082859686 -2058305762 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 6 Y N 2 1 [2,2] 4x2 +1 | E4: 8 Y N 2 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 16 >= genus 5; undecided
+197 3 D | 146716556080249 -29813099461991 1 | E1: 4 Y N 0 2 [2,2] 2x2 +1 | E3: 3 Y N 0 1 [1,1] 4x2 -1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 32 | NOT EMPTY (32 trivial points); rank Jac >= 13 >= genus 5; undecided
+197 3 D' | 270210186383542 -36403273147026 2 | E1: 5 Y N 0 2 [3,3] 2x2 -1 | E3: 4 Y N 0 1 [2,2] 4x2 +1 | E4: 6 Y N 0 3 [4,4] 2x2 +1 | 48 | NOT EMPTY (48 trivial points); rank Jac >= 16 >= genus 5; undecided
+
+SUMMARY (p <= 200, k <= 3)
+   ('E1', "D'", 'rank = rank of known points', False) 40
+   ('E1', "D'", 'rank = rank of known points', True) 23
+   ('E1', 'D', 'rank = rank of known points', False) 47
+   ('E1', 'D', 'rank = rank of known points', True) 16
+   ('E1', 'class in Sel^2 and not killed', True) 126
+   ('E1', 'rank determined', False) 7
+   ('E1', 'rank determined', True) 119
+   ('E3', "D'", 'rank = rank of known points', False) 39
+   ('E3', "D'", 'rank = rank of known points', True) 24
+   ('E3', 'D', 'rank = rank of known points', False) 56
+   ('E3', 'D', 'rank = rank of known points', True) 7
+   ('E3', 'class in Sel^2 and not killed', True) 126
+   ('E3', 'rank determined', False) 26
+   ('E3', 'rank determined', True) 100
+   ('E4', "D'", 'rank = rank of known points', False) 45
+   ('E4', "D'", 'rank = rank of known points', True) 18
+   ('E4', 'D', 'rank = rank of known points', False) 32
+   ('E4', 'D', 'rank = rank of known points', True) 31
+   ('E4', 'class in Sel^2 and not killed', True) 126
+   ('E4', 'rank determined', False) 8
+   ('E4', 'rank determined', True) 118
+   ('cases', "D'") 63
+   ('cases', 'D') 63
+   ('min rank Jac lower bound', "D'", 11) 12
+   ('min rank Jac lower bound', "D'", 13) 8
+   ('min rank Jac lower bound', "D'", 14) 11
+   ('min rank Jac lower bound', "D'", 15) 3
+   ('min rank Jac lower bound', "D'", 16) 16
+   ('min rank Jac lower bound', "D'", 17) 6
+   ('min rank Jac lower bound', "D'", 18) 2
+   ('min rank Jac lower bound', "D'", 19) 1
+   ('min rank Jac lower bound', "D'", 20) 2
+   ('min rank Jac lower bound', "D'", 21) 2
+   ('min rank Jac lower bound', 'D', 11) 11
+   ('min rank Jac lower bound', 'D', 13) 8
+   ('min rank Jac lower bound', 'D', 14) 20
+   ('min rank Jac lower bound', 'D', 15) 3
+   ('min rank Jac lower bound', 'D', 16) 15
+   ('min rank Jac lower bound', 'D', 17) 4
+   ('min rank Jac lower bound', 'D', 19) 2
+rank distribution where determined (curve, variant, rank): count
+   ('E1', 'D', 2) 16
+   ('E1', 'D', 3) 35
+   ('E1', 'D', 4) 7
+   ('E1', "D'", 2) 23
+   ('E1', "D'", 3) 29
+   ('E1', "D'", 4) 7
+   ('E1', "D'", 5) 2
+   ('E3', 'D', 1) 7
+   ('E3', 'D', 2) 32
+   ('E3', 'D', 3) 3
+   ('E3', "D'", 1) 24
+   ('E3', "D'", 2) 30
+   ('E3', "D'", 3) 4
+   ('E4', 'D', 3) 31
+   ('E4', 'D', 4) 27
+   ('E4', 'D', 5) 1
+   ('E4', 'D', 6) 1
+   ('E4', "D'", 3) 18
+   ('E4', "D'", 4) 32
+   ('E4', "D'", 5) 6
+   ('E4', "D'", 6) 2
+rank profiles (variant, (r(E1), r(E3), r(E4))): count
+   ('D', ('2', '1', '3')) 5
+   ('D', ('2', '1', '4')) 2
+   ('D', ('2', '1-3', '3')) 2
+   ('D', ('2', '1-3', '4')) 5
+   ('D', ('2', '3', '4')) 1
+   ('D', ('2', '3', '6')) 1
+   ('D', ('2-4', '1-3', '3')) 2
+   ('D', ('2-4', '1-3', '3-5')) 1
+   ('D', ('2-4', '1-3', '4')) 1
+   ('D', ('2-4', '1-5', '3')) 1
+   ('D', ('3', '2', '3')) 16
+   ('D', ('3', '2', '3-5')) 2
+   ('D', ('3', '2', '4')) 14
+   ('D', ('3', '2-4', '3')) 2
+   ('D', ('3', '2-4', '4')) 1
+   ('D', ('4', '1-3', '3')) 2
+   ('D', ('4', '1-3', '4')) 3
+   ('D', ('4', '1-3', '5')) 1
+   ('D', ('4', '3', '3')) 1
+   ("D'", ('2', '1', '3')) 7
+   ("D'", ('2', '1', '3-5')) 2
+   ("D'", ('2', '1', '4')) 6
+   ("D'", ('2', '1', '5')) 1
+   ("D'", ('2', '1-3', '3')) 1
+   ("D'", ('2', '1-3', '4')) 2
+   ("D'", ('2', '2', '4')) 1
+   ("D'", ('2', '2', '5')) 1
+   ("D'", ('2', '3', '4')) 1
+   ("D'", ('2', '3', '6')) 1
+   ("D'", ('2-4', '1', '3')) 2
+   ("D'", ('3', '1', '4')) 1
+   ("D'", ('3', '1', '5')) 1
+   ("D'", ('3', '2', '3')) 7
+   ("D'", ('3', '2', '3-5')) 2
+   ("D'", ('3', '2', '4')) 15
+   ("D'", ('3', '2', '5')) 2
+   ("D'", ('3', '2-4', '3-5')) 1
+   ("D'", ('4', '1', '4')) 4
+   ("D'", ('4', '1-3', '6')) 1
+   ("D'", ('4', '3', '3')) 1
+   ("D'", ('4', '3', '5')) 1
+   ("D'", ('5', '2', '4')) 2
+verdicts: empty 0, undecided 126 (every D_P has rational points)
+# matches

@@ -45,3 +45,9 @@ import MagicSquareOfSquares.ExchangeCensus
 import MagicSquareOfSquares.Brunori
 import MagicSquareOfSquares.GaussValuation
 import MagicSquareOfSquares.FewSplitPrimes
+import MagicSquareOfSquares.NineTwoPrimes
+import MagicSquareOfSquares.NineTwoPrimesReduction
+import MagicSquareOfSquares.NineTwoPrimesEndgame
+import MagicSquareOfSquares.NineTwoPrimesLemmaH
+import MagicSquareOfSquares.NineTwoPrimesPatterns
+import MagicSquareOfSquares.NineTwoPrimesFinal

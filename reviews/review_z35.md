@@ -1,4 +1,4 @@
-> Integrator's note (conductor, run 15): committed with the prior-art corrections that rest on it (docs commit after 2a58aee). Its rows on the research session's round 9 (Theorem T2, Theorems P and Q, the three-prime folders) refer to material that is not yet published in this repository; paths under /home/claude/... are the reviewer's working copies. Written by an AI model, not read by a person.
+> Integrator's note (conductor, run 15): committed with the prior-art corrections that rest on it (docs commit after 2a58aee). Its rows on the research session's round 9 (Theorem T2, Theorems P and Q, the three-prime folders) refer to material that was not yet published when it was committed; that material is integrated later in run 15 (I15b: `experiments/research-pairing/nine_two_primes_all/`, `nine_three_primes/`; Theorems P and Q there are now called N3-P and N3-Q), with the §3.5 texts applied; paths under /home/claude/... are the reviewer's working copies. Written by an AI model, not read by a person.
 
 # z35: prior-art audit for the centre-prime results
 

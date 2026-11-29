@@ -1,0 +1,54 @@
+(1) Theorem P: quadratics in S = tan(psi) over all 16 sign patterns, with discriminants:
+    ('S**2 + S*(-2*T**3 + 2*T) + T**4', '4*T**2*(T**2 - T - 1)*(T**2 + T - 1)')
+    ('S**2 + S*(2*T**3 - 2*T) + T**4', '4*T**2*(T**2 - T - 1)*(T**2 + T - 1)')
+    Jacobian of y^2 = T^4 - 3T^2 + 1: conductor 80, ellrank (lower, upper) = (0, 0), torsion order 4
+    rational T of height <= 60 with T^4 - 3T^2 + 1 a square: [Fraction(0, 1)] (each gives 2 points; plus 2 points at infinity)
+(2) torsion factors prepared: 38
+    cases (support, roles, signs) for k = (1,1,1): 33984
+    excluded by Theorem P: 192; excluded by a planar triple (torsion, or genus 1 of rank 0 with only degenerate points, possibly after stage 2): 19200; planar triple, not excluded: 0; no planar triple: 14592
+    distinct planar curves F met: 32
+      kill  genus 1 rank 0, conductor 56, torsion 4 = points found, all degenerate [t1**2*t2 + 2*t1*t2**2 - 4*t1 - t2]
+      kill  genus 1 rank 0, conductor 56, torsion 4 = points found, all degenerate [t1**2*t2 + 4*t1*t2**2 - 2*t1 - t2]
+      kill  genus 1 rank 0, conductor 56, torsion 4 = points found, all degenerate [t1**2*t2 - 2*t1*t2**2 + 4*t1 - t2]
+      kill  genus 1 rank 0, conductor 56, torsion 4 = points found, all degenerate [t1**2*t2 - 4*t1*t2**2 + 2*t1 - t2]
+      kill  genus 0, bidegree (1,2); stage 2: y^2 = t2**4 + 10*t2**2 + 9 has genus 1, conductor 48, rank 0, torsion 4, points found 4, all degenerate [t1*t2**2 + 3*t1 + 2*t2]
+      kill  genus 0, bidegree (1,2); stage 2: y^2 = t2**4 + 10*t2**2 + 9 has genus 1, conductor 48, rank 0, torsion 4, points found 4, all degenerate [t1*t2**2 + 3*t1 - 2*t2]
+      kill  line without rational root [t2**2 - 3]; torsion [t1]
+      kill  torsion [t1 + t2]
+      kill  torsion [t1 - t2]
+      kill  genus 1 rank 0, conductor 80, torsion 4 = points found, all degenerate [2*t1**2*t2 + t1*t2**2 + t1 - 2*t2]
+      kill  torsion [t1]; genus 0, bidegree (1,2); stage 2: y^2 = t2**4 + 10*t2**2 + 9 has genus 1, conductor 48, rank 0, torsion 4, points found 4, all degenerate [2*t1*t2 + t2**2 + 3]
+      kill  torsion [t1]; torsion [t1*t2 + 1]
+      kill  torsion [t2]; torsion [t1]; torsion [t1 + t2]
+      kill  genus 1 rank 0, conductor 32, torsion 4 = points found, all degenerate [t1**2*t2 + t1*t2**2 + t1 - t2]
+      kill  torsion [t1]; genus 0, bidegree (1,2); stage 2: y^2 = 9*t2**4 + 10*t2**2 + 1 has genus 1, conductor 48, rank 0, torsion 4, points found 4, all degenerate [2*t1*t2 + 3*t2**2 + 1]
+      kill  genus 1 rank 0, conductor 80, torsion 4 = points found, all degenerate [2*t1**2*t2 - t1*t2**2 - t1 - 2*t2]
+      kill  torsion [t1]; genus 0, bidegree (1,2); stage 2: y^2 = t2**4 + 10*t2**2 + 9 has genus 1, conductor 48, rank 0, torsion 4, points found 4, all degenerate [2*t1*t2 - t2**2 - 3]
+      kill  torsion [t1]; torsion [t1*t2 - 1]
+      kill  torsion [t2]; torsion [t1]; torsion [t1 - t2]
+      kill  genus 1 rank 0, conductor 32, torsion 4 = points found, all degenerate [t1**2*t2 - t1*t2**2 - t1 - t2]
+      kill  torsion [t1]; genus 0, bidegree (1,2); stage 2: y^2 = 9*t2**4 + 10*t2**2 + 1 has genus 1, conductor 48, rank 0, torsion 4, points found 4, all degenerate [2*t1*t2 - 3*t2**2 - 1]
+      kill  torsion [t2]; torsion [t1*t2 + 1]
+      kill  torsion [t2]; torsion [t1*t2 - 1]
+      kill  genus 0, bidegree (2,1); stage 2: y^2 = 9*t1**4 - 14*t1**2 + 9 has genus 1, conductor 48, rank 0, torsion 8, points found 8, all degenerate [3*t1**2*t2 + 2*t1 - 3*t2]
+      kill  torsion [t2]; genus 0, bidegree (2,1); stage 2: y^2 = 9*t1**4 - 14*t1**2 + 9 has genus 1, conductor 48, rank 0, torsion 8, points found 8, all degenerate [3*t1**2 + 2*t1*t2 - 3]
+      kill  genus 0, bidegree (2,1); stage 2: y^2 = 9*t1**4 - 14*t1**2 + 9 has genus 1, conductor 48, rank 0, torsion 8, points found 8, all degenerate [3*t1**2*t2 - 2*t1 - 3*t2]
+      kill  torsion [t2]; genus 0, bidegree (2,1); stage 2: y^2 = 9*t1**4 - 14*t1**2 + 9 has genus 1, conductor 48, rank 0, torsion 8, points found 8, all degenerate [3*t1**2 - 2*t1*t2 - 3]
+      kill  genus 0, bidegree (1,2); stage 2: y^2 = 9*t2**4 + 10*t2**2 + 1 has genus 1, conductor 48, rank 0, torsion 4, points found 4, all degenerate [3*t1*t2**2 + t1 + 2*t2]
+      kill  genus 0, bidegree (1,2); stage 2: y^2 = 9*t2**4 + 10*t2**2 + 1 has genus 1, conductor 48, rank 0, torsion 4, points found 4, all degenerate [3*t1*t2**2 + t1 - 2*t2]
+      kill  line without rational root [3*t2**2 - 1]; torsion [t1]
+      kill  torsion [t1]
+      kill  torsion [t2]; torsion [t1]
+    supports (of 177) with every role/sign case excluded: 101
+(3) abstract planar triples (independent of the exponents and of the number of primes)
+    new: angles (A, B, A+B), coefficients (1, 2, 1), signs (1, 1, 1): genus 0, bidegree (2,1); stage 2: y^2 = t1**4 + 10*t1**2 + 9 has genus 1, conductor 48, rank 0, torsion 4, points found 4, all degenerate [t1**2*t2 + 2*t1 + 3*t2]
+    new: angles (A, B, A+B), coefficients (1, 2, 1), signs (1, 1, -1): torsion [t2]; genus 0, bidegree (2,1); stage 2: y^2 = 9*t1**4 + 10*t1**2 + 1 has genus 1, conductor 48, rank 0, torsion 4, points found 4, all degenerate [3*t1**2 + 2*t1*t2 + 1]
+    new: angles (A, B, A+B), coefficients (1, 2, 1), signs (1, -1, 1): genus 0, bidegree (2,1); stage 2: y^2 = 9*t1**4 + 10*t1**2 + 1 has genus 1, conductor 48, rank 0, torsion 4, points found 4, all degenerate [3*t1**2*t2 - 2*t1 + t2]
+    new: angles (A, B, A+B), coefficients (1, 2, 1), signs (1, -1, -1): torsion [t2]; genus 0, bidegree (2,1); stage 2: y^2 = t1**4 + 10*t1**2 + 9 has genus 1, conductor 48, rank 0, torsion 4, points found 4, all degenerate [t1**2 - 2*t1*t2 + 3]
+    new: angles (A, B, A+B), coefficients (1, 1, 2), signs (1, 1, 1): torsion [t1 + t2]; genus 0, bidegree (1,1); stage 3 (both 1+u^2 and 1+w^2 squares): y^2 = t2**4 + 10*t2**2 + 9 has genus 1, conductor 48, rank 0, torsion 4, points found 4, all degenerate [t1*t2 - 3]
+    new: angles (A, B, A+B), coefficients (1, 1, 2), signs (1, 1, -1): torsion [t1 + t2]; genus 0, bidegree (1,1); stage 3 (both 1+u^2 and 1+w^2 squares): y^2 = 9*t2**4 + 10*t2**2 + 1 has genus 1, conductor 48, rank 0, torsion 4, points found 4, all degenerate [3*t1*t2 - 1]
+    new: angles (A, B, A+B), coefficients (1, 1, 2), signs (1, -1, 1): torsion [t1*t2 - 1]; genus 0, bidegree (1,1); stage 3 (both 1+u^2 and 1+w^2 squares): y^2 = t2**4 + 10*t2**2 + 9 has genus 1, conductor 48, rank 0, torsion 4, points found 4, all degenerate [3*t1 + t2]
+    new: angles (A, B, A+B), coefficients (1, 1, 2), signs (1, -1, -1): genus 0, bidegree (1,1); stage 3 (both 1+u^2 and 1+w^2 squares): y^2 = 9*t2**4 + 10*t2**2 + 1 has genus 1, conductor 48, rank 0, torsion 4, points found 4, all degenerate [t1 + 3*t2]; torsion [t1*t2 - 1]
+    patterns: 64, distinct curves: 32, all excluded: True; curves not met in part (2): 8
+(4) brute force, 32 distinct curves, t1 of height <= 40: rational points 66852, of which not degenerate 23632, of which with 1+t1^2 and 1+t2^2 both squares (counterexamples): 0
+# matches

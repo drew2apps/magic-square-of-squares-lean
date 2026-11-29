@@ -171,3 +171,158 @@ SUMMARY twop Q=1000000 A=4 B=4 part=31/32 primes=39175 prime_pairs=23978772 cent
   candidate lines: CASE3=41
   distinct centres decided exactly: 41
   exact relations u + v = w found at these centres: none (nondegenerate 0, degenerate 0)
+
+twop1e6_6 (parts, 32 parts on 4 cores, 66660 core-seconds; run 14 to round 15; the last search of the seven-square two-prime case):
+SUMMARY twop Q=1000000 A=6 B=6 part=0/32 primes=39175 prime_pairs=23978773 centres=863235828 values=27623546496 checksum=0 cand=0 deg=0 coll=0 case3=4
+SUMMARY twop Q=1000000 A=6 B=6 part=1/32 primes=39175 prime_pairs=23978773 centres=863235828 values=27623546496 checksum=0 cand=0 deg=0 coll=0 case3=16
+SUMMARY twop Q=1000000 A=6 B=6 part=2/32 primes=39175 prime_pairs=23978773 centres=863235828 values=27623546496 checksum=0 cand=0 deg=0 coll=0 case3=17
+SUMMARY twop Q=1000000 A=6 B=6 part=3/32 primes=39175 prime_pairs=23978773 centres=863235828 values=27623546496 checksum=0 cand=0 deg=0 coll=0 case3=3
+SUMMARY twop Q=1000000 A=6 B=6 part=4/32 primes=39175 prime_pairs=23978773 centres=863235828 values=27623546496 checksum=0 cand=0 deg=0 coll=0 case3=6
+SUMMARY twop Q=1000000 A=6 B=6 part=5/32 primes=39175 prime_pairs=23978773 centres=863235828 values=27623546496 checksum=0 cand=0 deg=0 coll=0 case3=8
+SUMMARY twop Q=1000000 A=6 B=6 part=6/32 primes=39175 prime_pairs=23978773 centres=863235828 values=27623546496 checksum=0 cand=0 deg=0 coll=0 case3=2
+SUMMARY twop Q=1000000 A=6 B=6 part=7/32 primes=39175 prime_pairs=23978773 centres=863235828 values=27623546496 checksum=0 cand=0 deg=0 coll=0 case3=2
+SUMMARY twop Q=1000000 A=6 B=6 part=8/32 primes=39175 prime_pairs=23978773 centres=863235828 values=27623546496 checksum=0 cand=0 deg=0 coll=0 case3=1
+SUMMARY twop Q=1000000 A=6 B=6 part=9/32 primes=39175 prime_pairs=23978773 centres=863235828 values=27623546496 checksum=0 cand=0 deg=0 coll=0 case3=1
+SUMMARY twop Q=1000000 A=6 B=6 part=10/32 primes=39175 prime_pairs=23978773 centres=863235828 values=27623546496 checksum=0 cand=0 deg=0 coll=0 case3=2
+SUMMARY twop Q=1000000 A=6 B=6 part=11/32 primes=39175 prime_pairs=23978773 centres=863235828 values=27623546496 checksum=0 cand=0 deg=0 coll=0 case3=2
+SUMMARY twop Q=1000000 A=6 B=6 part=12/32 primes=39175 prime_pairs=23978773 centres=863235828 values=27623546496 checksum=0 cand=0 deg=0 coll=0 case3=5
+SUMMARY twop Q=1000000 A=6 B=6 part=13/32 primes=39175 prime_pairs=23978773 centres=863235828 values=27623546496 checksum=0 cand=0 deg=0 coll=0 case3=0
+SUMMARY twop Q=1000000 A=6 B=6 part=14/32 primes=39175 prime_pairs=23978773 centres=863235828 values=27623546496 checksum=0 cand=0 deg=0 coll=0 case3=6
+SUMMARY twop Q=1000000 A=6 B=6 part=15/32 primes=39175 prime_pairs=23978773 centres=863235828 values=27623546496 checksum=0 cand=0 deg=0 coll=0 case3=1
+SUMMARY twop Q=1000000 A=6 B=6 part=16/32 primes=39175 prime_pairs=23978773 centres=863235828 values=27623546496 checksum=0 cand=0 deg=0 coll=0 case3=2
+SUMMARY twop Q=1000000 A=6 B=6 part=17/32 primes=39175 prime_pairs=23978773 centres=863235828 values=27623546496 checksum=0 cand=0 deg=0 coll=0 case3=1
+SUMMARY twop Q=1000000 A=6 B=6 part=18/32 primes=39175 prime_pairs=23978773 centres=863235828 values=27623546496 checksum=0 cand=0 deg=0 coll=0 case3=18
+SUMMARY twop Q=1000000 A=6 B=6 part=19/32 primes=39175 prime_pairs=23978773 centres=863235828 values=27623546496 checksum=0 cand=0 deg=0 coll=0 case3=5
+SUMMARY twop Q=1000000 A=6 B=6 part=20/32 primes=39175 prime_pairs=23978773 centres=863235828 values=27623546496 checksum=0 cand=0 deg=0 coll=0 case3=0
+SUMMARY twop Q=1000000 A=6 B=6 part=21/32 primes=39175 prime_pairs=23978772 centres=863235792 values=27623545344 checksum=0 cand=0 deg=0 coll=0 case3=2
+SUMMARY twop Q=1000000 A=6 B=6 part=22/32 primes=39175 prime_pairs=23978772 centres=863235792 values=27623545344 checksum=0 cand=0 deg=0 coll=0 case3=1
+SUMMARY twop Q=1000000 A=6 B=6 part=23/32 primes=39175 prime_pairs=23978772 centres=863235792 values=27623545344 checksum=0 cand=0 deg=0 coll=0 case3=2
+SUMMARY twop Q=1000000 A=6 B=6 part=24/32 primes=39175 prime_pairs=23978772 centres=863235792 values=27623545344 checksum=0 cand=0 deg=0 coll=0 case3=4
+SUMMARY twop Q=1000000 A=6 B=6 part=25/32 primes=39175 prime_pairs=23978772 centres=863235792 values=27623545344 checksum=0 cand=0 deg=0 coll=0 case3=4
+SUMMARY twop Q=1000000 A=6 B=6 part=26/32 primes=39175 prime_pairs=23978772 centres=863235792 values=27623545344 checksum=0 cand=0 deg=0 coll=0 case3=0
+SUMMARY twop Q=1000000 A=6 B=6 part=27/32 primes=39175 prime_pairs=23978772 centres=863235792 values=27623545344 checksum=0 cand=0 deg=0 coll=0 case3=6
+SUMMARY twop Q=1000000 A=6 B=6 part=28/32 primes=39175 prime_pairs=23978772 centres=863235792 values=27623545344 checksum=0 cand=0 deg=0 coll=0 case3=12
+SUMMARY twop Q=1000000 A=6 B=6 part=29/32 primes=39175 prime_pairs=23978772 centres=863235792 values=27623545344 checksum=0 cand=0 deg=0 coll=0 case3=6
+SUMMARY twop Q=1000000 A=6 B=6 part=30/32 primes=39175 prime_pairs=23978772 centres=863235792 values=27623545344 checksum=0 cand=0 deg=0 coll=0 case3=13
+SUMMARY twop Q=1000000 A=6 B=6 part=31/32 primes=39175 prime_pairs=23978772 centres=863235792 values=27623545344 checksum=0 cand=0 deg=0 coll=0 case3=7
+  times: part 0: 1997 s;part 1: 1991 s;part 2: 2000 s;part 3: 1997 s;part 4: 1956 s;part 5: 1951 s;part 6: 1955 s;part 7: 1960 s;part 8: 1964 s;part 9: 1962 s;part 10: 1967 s;part 11: 1969 s;part 12: 2000 s;part 13: 1993 s;part 14: 1999 s;part 15: 1996 s;part 16: 2065 s;part 17: 2077 s;part 18: 2069 s;part 19: 2057 s;part 20: 2021 s;part 21: 2021 s;part 22: 2019 s;part 23: 2014 s;part 24: 2033 s;part 25: 2030 s;part 26: 2038 s;part 27: 2027 s;part 28: 2630 s;part 29: 2626 s;part 30: 2627 s;part 31: 2649 s;
+  summary lines added up: cand=0 case3=159 centres=27623546100 coll=0 deg=0 prime_pairs=767320725 values=883953475200
+  candidate lines: CASE3=159
+  distinct centres decided exactly: 159
+  exact relations u + v = w found at these centres: none (nondegenerate 0, degenerate 0)
+
+three100_30 (l4_three threep, parts on 2 cores, 432 core-seconds):
+SUMMARY threep R=100 A=30 B=30 C=30 part=0/8 primes=11 prime_triples=21 centres=567000 values=3705912000 checksum=0 cand=0 nine=0 coll=0 casea=9693 plantB=0,0,0 plantC=0
+SUMMARY threep R=100 A=30 B=30 C=30 part=1/8 primes=11 prime_triples=21 centres=567000 values=3705912000 checksum=0 cand=0 nine=0 coll=0 casea=6835 plantB=0,0,0 plantC=0
+SUMMARY threep R=100 A=30 B=30 C=30 part=2/8 primes=11 prime_triples=21 centres=567000 values=3705912000 checksum=0 cand=0 nine=0 coll=0 casea=7524 plantB=0,0,0 plantC=0
+SUMMARY threep R=100 A=30 B=30 C=30 part=3/8 primes=11 prime_triples=21 centres=567000 values=3705912000 checksum=0 cand=0 nine=0 coll=0 casea=4426 plantB=0,0,0 plantC=0
+SUMMARY threep R=100 A=30 B=30 C=30 part=4/8 primes=11 prime_triples=21 centres=567000 values=3705912000 checksum=0 cand=0 nine=0 coll=0 casea=9421 plantB=0,0,0 plantC=0
+SUMMARY threep R=100 A=30 B=30 C=30 part=5/8 primes=11 prime_triples=20 centres=540000 values=3529440000 checksum=0 cand=0 nine=0 coll=0 casea=5326 plantB=0,0,0 plantC=0
+SUMMARY threep R=100 A=30 B=30 C=30 part=6/8 primes=11 prime_triples=20 centres=540000 values=3529440000 checksum=0 cand=0 nine=0 coll=0 casea=8672 plantB=0,0,0 plantC=0
+SUMMARY threep R=100 A=30 B=30 C=30 part=7/8 primes=11 prime_triples=20 centres=540000 values=3529440000 checksum=0 cand=0 nine=0 coll=0 casea=4824 plantB=0,0,0 plantC=0
+  times: part 0: 54 s;part 1: 54 s;part 2: 54 s;part 3: 54 s;part 4: 55 s;part 5: 54 s;part 6: 53 s;part 7: 54 s;
+  summary lines added up: cand=0 casea=56721 centres=4455000 coll=0 nine=0 prime_triples=165 values=29117880000
+  candidate lines: CASEA=56721
+  distinct centres decided exactly: 56721
+  exact relations at these centres: none (seven squares: nondegenerate 0, degenerate 0; nine squares 0)
+
+three1e3_10 (l4_three threep, parts on 2 cores, 1509 core-seconds):
+SUMMARY threep R=1000 A=10 B=10 C=10 part=0/16 primes=80 prime_triples=5135 centres=5135000 values=5217160000 checksum=0 cand=0 nine=0 coll=0 casea=519 plantB=0,0,0 plantC=0
+SUMMARY threep R=1000 A=10 B=10 C=10 part=1/16 primes=80 prime_triples=5135 centres=5135000 values=5217160000 checksum=0 cand=0 nine=0 coll=0 casea=614 plantB=0,0,0 plantC=0
+SUMMARY threep R=1000 A=10 B=10 C=10 part=2/16 primes=80 prime_triples=5135 centres=5135000 values=5217160000 checksum=0 cand=0 nine=0 coll=0 casea=470 plantB=0,0,0 plantC=0
+SUMMARY threep R=1000 A=10 B=10 C=10 part=3/16 primes=80 prime_triples=5135 centres=5135000 values=5217160000 checksum=0 cand=0 nine=0 coll=0 casea=365 plantB=0,0,0 plantC=0
+SUMMARY threep R=1000 A=10 B=10 C=10 part=4/16 primes=80 prime_triples=5135 centres=5135000 values=5217160000 checksum=0 cand=0 nine=0 coll=0 casea=742 plantB=0,0,0 plantC=0
+SUMMARY threep R=1000 A=10 B=10 C=10 part=5/16 primes=80 prime_triples=5135 centres=5135000 values=5217160000 checksum=0 cand=0 nine=0 coll=0 casea=662 plantB=0,0,0 plantC=0
+SUMMARY threep R=1000 A=10 B=10 C=10 part=6/16 primes=80 prime_triples=5135 centres=5135000 values=5217160000 checksum=0 cand=0 nine=0 coll=0 casea=754 plantB=0,0,0 plantC=0
+SUMMARY threep R=1000 A=10 B=10 C=10 part=7/16 primes=80 prime_triples=5135 centres=5135000 values=5217160000 checksum=0 cand=0 nine=0 coll=0 casea=263 plantB=0,0,0 plantC=0
+SUMMARY threep R=1000 A=10 B=10 C=10 part=8/16 primes=80 prime_triples=5135 centres=5135000 values=5217160000 checksum=0 cand=0 nine=0 coll=0 casea=624 plantB=0,0,0 plantC=0
+SUMMARY threep R=1000 A=10 B=10 C=10 part=9/16 primes=80 prime_triples=5135 centres=5135000 values=5217160000 checksum=0 cand=0 nine=0 coll=0 casea=722 plantB=0,0,0 plantC=0
+SUMMARY threep R=1000 A=10 B=10 C=10 part=10/16 primes=80 prime_triples=5135 centres=5135000 values=5217160000 checksum=0 cand=0 nine=0 coll=0 casea=646 plantB=0,0,0 plantC=0
+SUMMARY threep R=1000 A=10 B=10 C=10 part=11/16 primes=80 prime_triples=5135 centres=5135000 values=5217160000 checksum=0 cand=0 nine=0 coll=0 casea=648 plantB=0,0,0 plantC=0
+SUMMARY threep R=1000 A=10 B=10 C=10 part=12/16 primes=80 prime_triples=5135 centres=5135000 values=5217160000 checksum=0 cand=0 nine=0 coll=0 casea=541 plantB=0,0,0 plantC=0
+SUMMARY threep R=1000 A=10 B=10 C=10 part=13/16 primes=80 prime_triples=5135 centres=5135000 values=5217160000 checksum=0 cand=0 nine=0 coll=0 casea=562 plantB=0,0,0 plantC=0
+SUMMARY threep R=1000 A=10 B=10 C=10 part=14/16 primes=80 prime_triples=5135 centres=5135000 values=5217160000 checksum=0 cand=0 nine=0 coll=0 casea=624 plantB=0,0,0 plantC=0
+SUMMARY threep R=1000 A=10 B=10 C=10 part=15/16 primes=80 prime_triples=5135 centres=5135000 values=5217160000 checksum=0 cand=0 nine=0 coll=0 casea=614 plantB=0,0,0 plantC=0
+  times: part 0: 96 s;part 1: 91 s;part 2: 94 s;part 3: 94 s;part 4: 93 s;part 5: 95 s;part 6: 94 s;part 7: 96 s;part 8: 100 s;part 9: 96 s;part 10: 94 s;part 11: 94 s;part 12: 93 s;part 13: 91 s;part 14: 94 s;part 15: 94 s;
+  summary lines added up: cand=0 casea=9370 centres=82160000 coll=0 nine=0 prime_triples=82160 values=83474560000
+  candidate lines: CASEA=9370
+  distinct centres decided exactly: 9370
+  exact relations at these centres: none (seven squares: nondegenerate 0, degenerate 0; nine squares 0)
+
+three1e4_3 (l4_three threep, parts on 2 cores, 6619 core-seconds):
+SUMMARY threep R=10000 A=3 B=3 C=3 part=0/32 primes=609 prime_triples=1170600 centres=31606200 values=6890151600 checksum=0 cand=0 nine=0 coll=0 casea=9 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=1/32 primes=609 prime_triples=1170600 centres=31606200 values=6890151600 checksum=0 cand=0 nine=0 coll=0 casea=11 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=2/32 primes=609 prime_triples=1170600 centres=31606200 values=6890151600 checksum=0 cand=0 nine=0 coll=0 casea=2 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=3/32 primes=609 prime_triples=1170600 centres=31606200 values=6890151600 checksum=0 cand=0 nine=0 coll=0 casea=7 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=4/32 primes=609 prime_triples=1170600 centres=31606200 values=6890151600 checksum=0 cand=0 nine=0 coll=0 casea=5 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=5/32 primes=609 prime_triples=1170600 centres=31606200 values=6890151600 checksum=0 cand=0 nine=0 coll=0 casea=9 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=6/32 primes=609 prime_triples=1170600 centres=31606200 values=6890151600 checksum=0 cand=0 nine=0 coll=0 casea=9 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=7/32 primes=609 prime_triples=1170600 centres=31606200 values=6890151600 checksum=0 cand=0 nine=0 coll=0 casea=1 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=8/32 primes=609 prime_triples=1170600 centres=31606200 values=6890151600 checksum=0 cand=0 nine=0 coll=0 casea=5 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=9/32 primes=609 prime_triples=1170600 centres=31606200 values=6890151600 checksum=0 cand=0 nine=0 coll=0 casea=6 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=10/32 primes=609 prime_triples=1170600 centres=31606200 values=6890151600 checksum=0 cand=0 nine=0 coll=0 casea=14 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=11/32 primes=609 prime_triples=1170600 centres=31606200 values=6890151600 checksum=0 cand=0 nine=0 coll=0 casea=8 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=12/32 primes=609 prime_triples=1170600 centres=31606200 values=6890151600 checksum=0 cand=0 nine=0 coll=0 casea=3 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=13/32 primes=609 prime_triples=1170600 centres=31606200 values=6890151600 checksum=0 cand=0 nine=0 coll=0 casea=5 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=14/32 primes=609 prime_triples=1170600 centres=31606200 values=6890151600 checksum=0 cand=0 nine=0 coll=0 casea=4 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=15/32 primes=609 prime_triples=1170600 centres=31606200 values=6890151600 checksum=0 cand=0 nine=0 coll=0 casea=7 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=16/32 primes=609 prime_triples=1170599 centres=31606173 values=6890145714 checksum=0 cand=0 nine=0 coll=0 casea=5 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=17/32 primes=609 prime_triples=1170599 centres=31606173 values=6890145714 checksum=0 cand=0 nine=0 coll=0 casea=2 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=18/32 primes=609 prime_triples=1170599 centres=31606173 values=6890145714 checksum=0 cand=0 nine=0 coll=0 casea=2 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=19/32 primes=609 prime_triples=1170599 centres=31606173 values=6890145714 checksum=0 cand=0 nine=0 coll=0 casea=5 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=20/32 primes=609 prime_triples=1170599 centres=31606173 values=6890145714 checksum=0 cand=0 nine=0 coll=0 casea=14 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=21/32 primes=609 prime_triples=1170599 centres=31606173 values=6890145714 checksum=0 cand=0 nine=0 coll=0 casea=6 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=22/32 primes=609 prime_triples=1170599 centres=31606173 values=6890145714 checksum=0 cand=0 nine=0 coll=0 casea=10 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=23/32 primes=609 prime_triples=1170599 centres=31606173 values=6890145714 checksum=0 cand=0 nine=0 coll=0 casea=3 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=24/32 primes=609 prime_triples=1170599 centres=31606173 values=6890145714 checksum=0 cand=0 nine=0 coll=0 casea=9 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=25/32 primes=609 prime_triples=1170599 centres=31606173 values=6890145714 checksum=0 cand=0 nine=0 coll=0 casea=11 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=26/32 primes=609 prime_triples=1170599 centres=31606173 values=6890145714 checksum=0 cand=0 nine=0 coll=0 casea=7 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=27/32 primes=609 prime_triples=1170599 centres=31606173 values=6890145714 checksum=0 cand=0 nine=0 coll=0 casea=5 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=28/32 primes=609 prime_triples=1170599 centres=31606173 values=6890145714 checksum=0 cand=0 nine=0 coll=0 casea=8 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=29/32 primes=609 prime_triples=1170599 centres=31606173 values=6890145714 checksum=0 cand=0 nine=0 coll=0 casea=14 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=30/32 primes=609 prime_triples=1170599 centres=31606173 values=6890145714 checksum=0 cand=0 nine=0 coll=0 casea=9 plantB=0,0,0 plantC=0
+SUMMARY threep R=10000 A=3 B=3 C=3 part=31/32 primes=609 prime_triples=1170599 centres=31606173 values=6890145714 checksum=0 cand=0 nine=0 coll=0 casea=6 plantB=0,0,0 plantC=0
+  times: part 0: 206 s;part 1: 203 s;part 2: 209 s;part 3: 206 s;part 4: 202 s;part 5: 203 s;part 6: 188 s;part 7: 192 s;part 8: 193 s;part 9: 190 s;part 10: 211 s;part 11: 210 s;part 12: 197 s;part 13: 196 s;part 14: 194 s;part 15: 192 s;part 16: 187 s;part 17: 188 s;part 18: 183 s;part 19: 186 s;part 20: 188 s;part 21: 189 s;part 22: 188 s;part 23: 190 s;part 24: 196 s;part 25: 195 s;part 26: 209 s;part 27: 206 s;part 28: 259 s;part 29: 261 s;part 30: 304 s;part 31: 298 s;
+  summary lines added up: cand=0 casea=221 centres=1011397968 coll=0 nine=0 prime_triples=37459184 values=220484757024
+  candidate lines: CASEA=221
+  distinct centres decided exactly: 221
+  exact relations at these centres: none (seven squares: nondegenerate 0, degenerate 0; nine squares 0)
+
+three5e4_1 (l4_three threep, parts on 2 cores, 15353 core-seconds):
+SUMMARY threep R=50000 A=1 B=1 C=1 part=0/32 primes=2549 prime_triples=86158272 centres=86158272 values=8443510656 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=1/32 primes=2549 prime_triples=86158272 centres=86158272 values=8443510656 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=2/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=3/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=4/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=5/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=6/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=7/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=8/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=9/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=10/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=11/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=12/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=13/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=14/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=15/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=16/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=17/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=18/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=19/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=20/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=1 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=21/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=22/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=23/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=24/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=25/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=26/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=27/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=28/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=29/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=30/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+SUMMARY threep R=50000 A=1 B=1 C=1 part=31/32 primes=2549 prime_triples=86158271 centres=86158271 values=8443510558 checksum=0 cand=0 nine=0 coll=0 casea=0 plantB=0,0,0 plantC=0
+  times: part 0: 459 s;part 1: 449 s;part 2: 481 s;part 3: 477 s;part 4: 470 s;part 5: 474 s;part 6: 463 s;part 7: 467 s;part 8: 635 s;part 9: 633 s;part 10: 464 s;part 11: 460 s;part 12: 461 s;part 13: 462 s;part 14: 470 s;part 15: 468 s;part 16: 471 s;part 17: 467 s;part 18: 458 s;part 19: 459 s;part 20: 461 s;part 21: 465 s;part 22: 477 s;part 23: 473 s;part 24: 460 s;part 25: 458 s;part 26: 462 s;part 27: 478 s;part 28: 506 s;part 29: 508 s;part 30: 482 s;part 31: 475 s;
+  summary lines added up: cand=0 casea=1 centres=2757064674 coll=0 nine=0 prime_triples=2757064674 values=270192338052
+  candidate lines: CASEA=1
+  distinct centres decided exactly: 1
+  exact relations at these centres: none (seven squares: nondegenerate 0, degenerate 0; nine squares 0)

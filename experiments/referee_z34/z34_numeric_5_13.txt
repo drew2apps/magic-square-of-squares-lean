@@ -1,0 +1,10 @@
+KID=5 KUNIV=13 SAMPLE=60 MUT=''
+  Lemma H (case, orientation) tests: 299953
+  Lemma H identity tests: 292804
+  Lemma X identity tests: 487680
+  configs (a): 240000
+  configs (universal): 10140
+  graded tests with need > 0: 2701
+  pi^{4k-2g} | M on these non-solutions: 64 of 288000 (not automatic)
+failures: none
+# z34 numeric: OK

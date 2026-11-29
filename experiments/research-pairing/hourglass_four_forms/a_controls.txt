@@ -1,0 +1,17 @@
+config e=425 a=97104 b=138600 s=-1 eps=+1 (Bremner)  P=(13, -1)  xi=3721/529  ok
+config e=25 a=336 b=600 s=-1 eps=+1 (search)  P=(11, -2)  xi=4  ok
+config e=25 a=600 b=336 s=-1 eps=-1 (search)  P=(11, 2)  xi=4  ok
+config e=85 a=5544 b=6000 s=+1 eps=+1 (search)  P=(2, 1)  xi=1444  ok
+config e=125 a=8400 b=15000 s=-1 eps=+1 (search)  P=(11, -2)  xi=4  ok
+config e=125 a=15000 b=8400 s=-1 eps=-1 (search)  P=(11, 2)  xi=4  ok
+config e=145 a=6864 b=21000 s=-1 eps=+1 (search)  P=(62, -19)  xi=4  ok
+config e=145 a=21000 b=6864 s=-1 eps=-1 (search)  P=(62, 19)  xi=4  ok
+config e=221 a=9240 b=47880 s=-1 eps=+1 (search)  P=(23, -7)  xi=289/49  ok
+config e=221 a=47880 b=9240 s=-1 eps=-1 (search)  P=(23, 7)  xi=289/49  ok
+config e=325 a=23256 b=92400 s=-1 eps=+1 (search)  P=(201, -43)  xi=9  ok
+config e=325 a=56784 b=101400 s=-1 eps=+1 (search)  P=(11, -2)  xi=4  ok
+...
+partial configurations (centre <= 12000, plus Bremner): 390 distinct (e, a, b, s, eps); on 70 distinct curves E1
+each gives a non-trivial rational point of the partial cover, in the prescribed class, class in Sel^2 and not killed: failures 0
+of these, configurations with BOTH e^2 + c and e^2 - c squares (a full hourglass): 0
+# matches

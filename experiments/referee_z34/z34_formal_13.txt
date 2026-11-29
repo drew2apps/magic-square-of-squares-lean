@@ -1,0 +1,14 @@
+k, l <= 13
+role assignments per pattern: [('AA', 4), ('BB', 4), ('mixed-pi', 8), ('mixed-sigma', 8)]  total 24
+  BB delta=+1: 492128
+  BB delta=-1: 492128
+  H at pi: 2952768
+  H at sigma: 2952768
+  configs: 5483712
+  max |k0|+|k1| = 2: 984256
+  max |k0|+|k1| = 3: 1968512
+  mixed at pi: binomial system consistent=False: 984256
+  mixed at pi: binomial system consistent=True: 984256
+  mixed-pi configs: 1827904
+failures: none
+# z34 formal: OK

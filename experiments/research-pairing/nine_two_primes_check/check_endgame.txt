@@ -1,0 +1,8 @@
+(1) primes p <= 8192 with p^2 | 2^n +- 1 for some n <= 26 (all residues mod 4): {3: [(3, '+'), (6, '-'), (9, '+'), (12, '-'), (15, '+'), (18, '-'), (21, '+'), (24, '-')], 5: [(10, '+'), (20, '-')], 7: [(21, '-')]}
+    primes p <= 8192 with ord of 2 mod p^2 at most 52: {3: 6, 5: 20, 7: 21}
+    among p = 1 (mod 4): {5: [(10, '+'), (20, '-')]};  ord of 2 mod 1093 = 364, mod 3511 = 1755, and these are the orders mod p^2: True
+(2) l with 5^l <= 21 (4^l + 1): 1..13;   k with 25^k < 7 (4^k + 1): [1]
+    (with the constant 5 that pattern BB really has: l <= 12)
+(3) BB, k, l <= 124: tuples (k, l, g, h, p, q) admitted by the first step: 366; surviving the four inequalities: 0
+(4) mixed-pi, k <= 124: tuples (k, g, j, h, q) admitted at sigma: 420; surviving p^{2g} < q^h and p^{2k-2g} <= 7 q^h: 0
+# matches

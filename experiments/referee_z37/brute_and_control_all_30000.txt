@@ -1,0 +1,70 @@
+lines: 42686 Euclid: 42686 equal
+reduction checked on 50744 pairs (e, r)
+weight 1: centres 20045 pairs 74348 relations 0
+weights (2, 2, 7): cases (e, q) 4612, brute-force relations 178, predicted 178, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'Bn0@1': 104, 'Bn0@1*': 20, 'C0': 54}; 0.9s
+weights (3, 3, 7): cases (e, q) 4612, brute-force relations 134, predicted 134, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'Bn0@1': 79, 'Bn0@1*': 15, 'C0': 40}; 0.9s
+weights (1, 1, 6): cases (e, q) 4612, brute-force relations 84, predicted 84, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'Bn0@1': 50, 'Bn0@1*': 10, 'C0': 24}; 0.8s
+weights (7, 7, 11): cases (e, q) 4612, brute-force relations 54, predicted 54, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'Bn0@1': 34, 'Bn0@1*': 4, 'C0': 16}; 0.8s
+weights (4, 4, 11): cases (e, q) 4612, brute-force relations 50, predicted 50, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'Bn0@1': 31, 'Bn0@1*': 5, 'C0': 14}; 0.9s
+weights (3, 3, 4): cases (e, q) 4612, brute-force relations 27, predicted 27, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'Bn0@1': 18, 'Bn0@1*': 2, 'C0': 7}; 0.7s
+weights (50654, 50654, 31801): cases (e, q) 4612, brute-force relations 15, predicted 15, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'A': 4, 'A*': 1, 'Bn0@1': 7, 'Bn0@1*': 3}; 1.1s
+weights (338338, 338338, 215641): cases (e, q) 4341, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 561; shapes {'A': 1, 'Bn0@1': 1}; 0.8s
+weights (6854, 6854, 3827): cases (e, q) 4537, brute-force relations 3, predicted 3, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'A': 2, 'Bn0@1': 1}; 0.9s
+weights (49298, 49298, 12257): cases (e, q) 4375, brute-force relations 1, predicted 1, missing 0, extra 0; identities A 0, B 0; cofactors solved 575; shapes {'A': 1}; 1.0s
+weights (2625, 2625, 433): cases (e, q) 3939, brute-force relations 10, predicted 10, missing 0, extra 0; identities A 0, B 0; cofactors solved 264; shapes {'A': 4, 'A*': 1, 'Bn0@1': 4, 'Bn0@1*': 1}; 0.5s
+weights (2934607, 2934607, 2527260): cases (e, q) 3579, brute-force relations 1, predicted 1, missing 0, extra 0; identities A 0, B 0; cofactors solved 203; shapes {'A': 1}; 0.4s
+weights (5023605, 5023605, 4024258): cases (e, q) 3827, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 264; shapes {'A': 2}; 0.5s
+weights (15529500, 15529500, 18341441): cases (e, q) 3611, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 256; shapes {'A': 2}; 0.5s
+weights (12302500, 12302500, 20188719): cases (e, q) 3831, brute-force relations 1, predicted 1, missing 0, extra 0; identities A 0, B 0; cofactors solved 264; shapes {'A': 1}; 0.5s
+weights (3666959, 3666959, 1093850): cases (e, q) 3848, brute-force relations 3, predicted 3, missing 0, extra 0; identities A 0, B 0; cofactors solved 264; shapes {'A': 2, 'Bn0@1': 1}; 0.6s
+weights (3948811, 3948811, 2781176): cases (e, q) 4393, brute-force relations 3, predicted 3, missing 0, extra 0; identities A 0, B 0; cofactors solved 575; shapes {'A': 1, 'Bn0@1': 2}; 1.1s
+weights (25, 25, 14): cases (e, q) 3950, brute-force relations 2296, predicted 2296, missing 0, extra 0; identities A 532, B 0; cofactors solved 264; shapes {'A0': 1877, 'A0*': 35, 'C0': 384}; 0.5s
+weights (28665421, 28665421, 1611863): cases (e, q) 4468, brute-force relations 3, predicted 3, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'A': 2, 'Bn0@1': 1}; 1.0s
+weights (1098500, 1098500, 391919): cases (e, q) 3587, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 203; shapes {'A': 2}; 0.4s
+weights (438712, 438712, 54165): cases (e, q) 3731, brute-force relations 4, predicted 4, missing 0, extra 0; identities A 0, B 0; cofactors solved 264; shapes {'A': 2, 'Bn0@1': 2}; 0.5s
+weights (2492431, 2492431, 1433271): cases (e, q) 4336, brute-force relations 3, predicted 3, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'A': 1, 'Bn0@1': 2}; 1.1s
+weights (434945, 434945, 374072): cases (e, q) 3740, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 258; shapes {'A': 1, 'Bn0@1': 1}; 0.5s
+weights (194996, 194996, 5587): cases (e, q) 4290, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'A': 1, 'Bn0@1': 1}; 0.9s
+weights (5239839, 5239839, 583184): cases (e, q) 4426, brute-force relations 3, predicted 3, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'A': 1, 'Bn0@1': 2}; 1.1s
+weights (119438, 119438, 121239): cases (e, q) 4494, brute-force relations 6, predicted 6, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'A': 3, 'A*': 1, 'Bn0@1': 2}; 0.9s
+weights (26993064, 26993064, 33920149): cases (e, q) 4556, brute-force relations 3, predicted 3, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'A': 2, 'Bn0@1': 1}; 1.1s
+weights (35581, 35581, 28982): cases (e, q) 4117, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 546; shapes {'A': 1, 'Bn0@1': 1}; 0.7s
+weights (5329, 5329, 1442): cases (e, q) 4557, brute-force relations 136, predicted 136, missing 0, extra 0; identities A 66, B 0; cofactors solved 576; shapes {'A0': 107, 'A0*': 8, 'C0': 21}; 0.8s
+weights (25118025, 25118025, 47869624): cases (e, q) 3819, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 264; shapes {'A': 1, 'Bn0@1': 1}; 0.5s
+weights (50869, 50869, 74437): cases (e, q) 4300, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 561; shapes {'A': 2}; 0.8s
+weights (4394, 4394, 1419): cases (e, q) 4341, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 561; shapes {'A': 1, 'B@2': 1}; 1.0s
+weights (674041, 674041, 1055054): cases (e, q) 4125, brute-force relations 1, predicted 1, missing 0, extra 0; identities A 0, B 0; cofactors solved 546; shapes {'B@2': 1}; 0.9s
+weights (208849, 208849, 250852): cases (e, q) 4391, brute-force relations 1, predicted 1, missing 0, extra 0; identities A 0, B 0; cofactors solved 575; shapes {'B@2': 1}; 0.9s
+weights (1116696, 1116696, 588883): cases (e, q) 4237, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 575; shapes {'B@2': 1, 'Bn0@1': 1}; 1.0s
+weights (339416, 339416, 126881): cases (e, q) 4453, brute-force relations 3, predicted 3, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'B@2': 1, 'Bn0@1': 2}; 1.2s
+weights (22919, 22919, 177072): cases (e, q) 4039, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 546; shapes {'A': 1, 'B@2': 1}; 0.7s
+weights (85731, 85731, 66677): cases (e, q) 4039, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 546; shapes {'A': 1, 'B@2': 1}; 0.7s
+weights (171626, 171626, 472967): cases (e, q) 4194, brute-force relations 3, predicted 3, missing 0, extra 0; identities A 0, B 0; cofactors solved 561; shapes {'B@2': 1, 'Bn0@1': 2}; 0.9s
+weights (96866, 96866, 248469): cases (e, q) 4013, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 546; shapes {'B@2': 1, 'Bn0@1': 1}; 0.9s
+weights (734449, 734449, 426074): cases (e, q) 4583, brute-force relations 1, predicted 1, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'B@2': 1}; 1.1s
+weights (648351, 648351, 901418): cases (e, q) 4510, brute-force relations 3, predicted 3, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'B@2': 1, 'Bn0@1': 2}; 1.0s
+weights (2303, 2303, 4257): cases (e, q) 4612, brute-force relations 3, predicted 3, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'A': 1, 'B@2': 1, 'Bn0@1': 1}; 1.1s
+weights (5474, 5474, 5679): cases (e, q) 4402, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 575; shapes {'B@2': 1, 'Bn0@1': 1}; 1.1s
+weights (1004721, 1004721, 2171078): cases (e, q) 4222, brute-force relations 3, predicted 3, missing 0, extra 0; identities A 0, B 0; cofactors solved 561; shapes {'B@2': 1, 'Bn0@1': 2}; 0.9s
+weights (39711, 39711, 103774): cases (e, q) 4429, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'B@2': 1, 'Bn0@1': 1}; 1.1s
+weights (82654, 82654, 142557): cases (e, q) 3975, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 546; shapes {'B@2': 1, 'Bn0@1': 1}; 0.7s
+weights (58989, 58989, 108758): cases (e, q) 4222, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 561; shapes {'B@2': 1, 'Bn0@1': 1}; 0.8s
+weights (62196, 62196, 1064237): cases (e, q) 4406, brute-force relations 3, predicted 3, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'A': 1, 'B@2': 1, 'Bn0@1': 1}; 1.0s
+weights (279818, 279818, 137547): cases (e, q) 4274, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 574; shapes {'A': 1, 'B@2': 1}; 1.1s
+weights (8496, 8496, 7): cases (e, q) 4612, brute-force relations 3, predicted 3, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'A': 1, 'B@2': 1, 'Bn0@1': 1}; 0.9s
+weights (687608, 687608, 1122581): cases (e, q) 4427, brute-force relations 3, predicted 3, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'A': 1, 'B@2': 1, 'Bn0@1': 1}; 0.9s
+weights (52546, 52546, 206437): cases (e, q) 4341, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 561; shapes {'B@2': 1, 'Bn0@1': 1}; 0.8s
+weights (1186339, 1186339, 1331569): cases (e, q) 4548, brute-force relations 3, predicted 3, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'A': 1, 'B@2': 1, 'Bn0@1': 1}; 1.2s
+weights (88021, 88021, 1165352): cases (e, q) 4464, brute-force relations 3, predicted 3, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'B@2': 1, 'Bn0@1': 2}; 1.0s
+weights (87556, 87556, 126881): cases (e, q) 4508, brute-force relations 3, predicted 3, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'B@2': 1, 'Bn0@1': 2}; 1.1s
+weights (12769, 12769, 12432): cases (e, q) 4474, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'A': 1, 'Bn0@2': 1}; 0.9s
+weights (17661, 17661, 37559): cases (e, q) 4484, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'A': 1, 'Bn0@2': 1}; 1.2s
+weights (1036, 1036, 55): cases (e, q) 3848, brute-force relations 3, predicted 3, missing 0, extra 0; identities A 0, B 0; cofactors solved 264; shapes {'A': 1, 'Bn0@1': 1, 'Bn0@2': 1}; 0.5s
+weights (96600, 96600, 149389): cases (e, q) 3886, brute-force relations 1, predicted 1, missing 0, extra 0; identities A 0, B 0; cofactors solved 264; shapes {'Bn0@2': 1}; 0.5s
+weights (52094, 52094, 68231): cases (e, q) 4548, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'B@1': 1, 'Bn0@2': 1}; 1.0s
+weights (182664, 182664, 257279): cases (e, q) 4612, brute-force relations 3, predicted 3, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'A': 1, 'Bn0@1': 1, 'Bn0@2': 1}; 1.2s
+weights (62, 62, 7): cases (e, q) 4612, brute-force relations 3, predicted 3, missing 0, extra 0; identities A 0, B 0; cofactors solved 576; shapes {'A': 1, 'Bn0@1': 1, 'Bn0@2': 1}; 0.9s
+weights (6175, 6175, 1518): cases (e, q) 3679, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 203; shapes {'A': 1, 'Bn0@2': 1}; 0.3s
+weights (875, 875, 1231): cases (e, q) 3950, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 264; shapes {'A': 1, 'Bn0@2': 1}; 0.5s
+weights (1001, 1001, 1502): cases (e, q) 4341, brute-force relations 2, predicted 2, missing 0, extra 0; identities A 0, B 0; cofactors solved 561; shapes {'A': 1, 'Bn0@2': 1}; 0.8s
+# matches

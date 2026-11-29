@@ -1,0 +1,9 @@
+(1) primes r with r^2 | 2^n +- 1 for some n <= 26 (from factorint): {3: [(3, '+', 2), (6, '-', 2), (9, '+', 3), (12, '-', 2), (15, '+', 2), (18, '-', 3), (21, '+', 2), (24, '-', 2)], 5: [(10, '+', 2), (20, '-', 2)], 7: [(21, '-', 2)]}
+    of these, r = 1 mod 4: {5: [(10, '+', 2), (20, '-', 2)]}
+    of these, r = 1 mod 8: []
+(2) BB: l_max with constant 7: 13 (n <= 26); with constant 5: 12
+    mixed: k with 25^k < 7(4^k + 1): [1]; sharper 25^k < 7(2^(2k-1) + 1): []
+(3) p = 5 mod 8 below 2000 (79 primes): 2 and -2 are non-residues: True
+(4) y^2 = x^3 - x^2 - 2x  (their (40)): ellrank -> [lower, upper] = [0, 0]; torsion 4; conductor 96
+(4) Y^2 = z(z-1)(z+7) = z^3 + 6z^2 - 7z  (their section 6): ellrank -> [lower, upper] = [0, 0]; torsion 4; conductor 56
+# z34 endgame: OK

@@ -1,0 +1,8 @@
+Step-B-shaped weighted relations found by brute force: 937 ; distinct (M, weight): 937 ; cofactors M involved: 22
+  calls of solve_M: 937 ; with a non-empty expected set: 937
+  expected weighted configurations (distinct (M, weight, q, l, lines)): 937 = sum type 414 + difference type 523
+     by shape: all three n = l (Step A): 0 ; third line n = 0 (Step B, l = h): 25 ; third line 0 < n < l (Step B): 912
+  returned by solve_M inside the window: 937 ; missing: 0 ; extra: 0
+  brute-force relations NOT expected from solve_M: unweighted lines not both prime to q: 514 ; q divides num*den: 3 ; identities of Gaussian squares: 0 (returned by solve_M: 0 ; calls with st['zero'] > 0: 0 )
+  solve_M solutions outside the window (other q, l > 3, or q | num*den): 0 ; failing the direct check: 0
+# matches

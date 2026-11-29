@@ -1,0 +1,10 @@
+L4-3 brute force. Written by an AI model; not read by a person. Experiment, not counted.
+part 1: centre roots e <= 40000 with exactly three primes = 1 (mod 4): 506 (231 distinct cores p^a q^b r^c)
+  enumerated deviation set != g^2 D(core): 0
+  seven-square relations in the enumerated sets: 0; nine-square: 0
+part 2: l4_three three 60 1 1 1 0 1: centres 35, checksum by enumeration 562986622915288909
+part 2: l4_three three 30 2 2 1 0 1: centres 16, checksum by enumeration 1080666645894576918
+part 2: l4_three three 20 2 2 2 0 1: centres 8, checksum by enumeration 1406224707877689673
+part 3: l4_three threep 300 3 3 3 0 1: CASEA flags 62, sha256 of the sorted list b0570feb0469d115685722e4ed8375facc5875572dcfa3c0cf996a6be93db796
+part 3: l4_three threep 2000 1 1 1 0 1: CASEA flags 1, sha256 of the sorted list 1abb6e3d69707e86d99e25c762110749b8c930b37506dd78b24fcf5e77d86512
+part 4: index triples with each prime dividing at most one deviation (a, b, c <= 2): 236928; not matched by a loop: 0

@@ -1,0 +1,5 @@
+Written by an AI model (z39), not read by a person.  Output of partner_check.py.
+(223,167) -> (195,28): partner form j at (t+1)/(t-1) = rational square * form i at t; i for j = 0..4: [3, 1, 4, 0, 2]; S = 77618 square: False (t = 1 is a solution iff S is a square)
+(719,161) -> (440,279): partner form j at (t+1)/(t-1) = rational square * form i at t; i for j = 0..4: [3, 1, 4, 0, 2]; S = 542882 square: False (t = 1 is a solution iff S is a square)
+(991,263) -> (627,364): partner form j at (t+1)/(t-1) = rational square * form i at t; i for j = 0..4: [3, 1, 4, 0, 2]; S = 1051250 square: False (t = 1 is a solution iff S is a square)
+(609,200) -> (809,409): partner form j at (t+1)/(t-1) = rational square * form i at t; i for j = 0..4: [3, 1, 4, 0, 2]; S = 410881 square: True (t = 1 is a solution iff S is a square)

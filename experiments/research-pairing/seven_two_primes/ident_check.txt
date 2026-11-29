@@ -1,0 +1,7 @@
+(1) factorisation of Re, Im of s^{2u}: 2648 cases (s, u), all hold: True
+(2) Lemma A: 36000 cases (support, signs, p, q, place); equivalence p^{a1} | relation <=> p^{a1} | Re/Im <=> p^{a1} | one factor holds in all; the divisibility itself holds in 160 cases
+    Lemma B: 24480 cases; congruence T = D*M (mod prime^{a2}), M != 0 and |M| <= 3e^2/|D| hold in all; prime^{a2} | relation in 2 cases (then prime^{a2} | M)
+(3) Lemma X as a formal identity, and identity (I): 384 side supports with signs (k, l <= 4), all hold: True
+(4) e = p^2 q: 64990 cases (pi, E): S primitive, content of T in {1, 3} (counts [(1, 32495), (3, 32495)]), sizes and identities hold: True
+    the relation of the support (2,1),(2,-1),(1,1) is sigma^4 conj(F) - sigmabar^4 F with F = S (eps_a = eps_b) resp. F = T (eps_a = -eps_b): True
+# matches

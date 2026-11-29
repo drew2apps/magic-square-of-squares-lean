@@ -1,0 +1,36 @@
+P: T^4-3T^2+1
+   minimal model a-invariants [0, 0, 0, -7, 6] conductor 80 torsion 4 [2, 2]
+   ellrank [r,R,s] 0 0 0  ellanalyticrank 0 L^(r)(E,1) = 1.00945290998921
+   ell2cover: number of basis covers 2  Cremona n/a (PariError)
+   squarefree quartic: True degree 4
+Q56: disc t1**4 + 30*t1**2 + 1
+   minimal model a-invariants [0, 0, 0, -19, 30] conductor 56 torsion 4 [2, 2]
+   ellrank [r,R,s] 0 0 0  ellanalyticrank 0 L^(r)(E,1) = 0.874548314188336
+   ell2cover: number of basis covers 2  Cremona n/a (PariError)
+   squarefree quartic: True degree 4
+Q80: disc 4*(t1**2 - t1 - 1)*(t1**2 + t1 - 1)
+   minimal model a-invariants [0, 0, 0, -7, 6] conductor 80 torsion 4 [2, 2]
+   ellrank [r,R,s] 0 0 0  ellanalyticrank 0 L^(r)(E,1) = 1.00945290998921
+   ell2cover: number of basis covers 2  Cremona n/a (PariError)
+   squarefree quartic: True degree 4
+Q32: disc (t1**2 - 2*t1 - 1)*(t1**2 + 2*t1 - 1)
+   minimal model a-invariants [0, 0, 0, -1, 0] conductor 32 torsion 4 [2, 2]
+   ellrank [r,R,s] 0 0 0  ellanalyticrank 0 L^(r)(E,1) = 0.655514388573030
+   ell2cover: number of basis covers 2  Cremona n/a (PariError)
+   squarefree quartic: True degree 4
+stage2: x**4 + 10*x**2 + 9
+   minimal model a-invariants [0, 1, 0, -4, -4] conductor 48 torsion 4 [2, 2]
+   ellrank [r,R,s] 0 0 0  ellanalyticrank 0 L^(r)(E,1) = 0.842875177406298
+   ell2cover: number of basis covers 2  Cremona n/a (PariError)
+   squarefree quartic: True degree 4
+stage2: 9*x**4 + 10*x**2 + 1
+   minimal model a-invariants [0, 1, 0, -4, -4] conductor 48 torsion 4 [2, 2]
+   ellrank [r,R,s] 0 0 0  ellanalyticrank 0 L^(r)(E,1) = 0.842875177406298
+   ell2cover: number of basis covers 2  Cremona n/a (PariError)
+   squarefree quartic: True degree 4
+stage2: 9*x**4 - 14*x**2 + 9
+   minimal model a-invariants [0, 1, 0, -24, 36] conductor 48 torsion 8 [4, 2]
+   ellrank [r,R,s] 0 0 0  ellanalyticrank 0 L^(r)(E,1) = 0.842875177406298
+   ell2cover: number of basis covers 2  Cremona n/a (PariError)
+   squarefree quartic: True degree 4
+# z36 curves: OK

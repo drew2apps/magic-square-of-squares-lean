@@ -1,0 +1,48 @@
+Written by an AI model, not read by a person.  Output of curves_pari.py
+1. |U|^2 = p^{4K} D(Re(X^4)/p^2): 844 cases, failures 0
+family (K, AL, e3) = (5, 4, +1): deg D = 10, squarefree True, irreducible over Q True, genus of y^2 = D: 4
+   3. rational points (c, |y|) of naive height <= 100000 (computed (PARI)): [('-1', '1'), ('0', '1'), ('1/2', '1'), ('1', '3')]
+      of these, with -1 < c < 1 and (1-c)/2, (1+c)/2, y/3 squares: 0
+   4. y^2 = 1 * D: genus 4; (prime, good reduction, degree of Frobenius polynomial, irreducible): [(7, True, 8, True), (13, True, 8, True)]
+      Jacobian simple over Q (computed (PARI)): True
+   4. y^2 = 2*(1-x) * D: genus 5; (prime, good reduction, degree of Frobenius polynomial, irreducible): [(7, True, 10, True), (13, True, 10, True)]
+      Jacobian simple over Q (computed (PARI)): True
+   4. y^2 = 2*(1+x) * D: genus 5; (prime, good reduction, degree of Frobenius polynomial, irreducible): [(7, True, 10, True), (13, True, 10, True)]
+      Jacobian simple over Q (computed (PARI)): True
+   4. y^2 = (1-x^2) * D: genus 5; (prime, good reduction, degree of Frobenius polynomial, irreducible): [(7, True, 10, True), (13, True, 10, True)]
+      Jacobian simple over Q (computed (PARI)): True
+family (K, AL, e3) = (5, 4, -1): deg D = 10, squarefree True, irreducible over Q True, genus of y^2 = D: 4
+   3. rational points (c, |y|) of naive height <= 100000 (computed (PARI)): [('-1', '3'), ('-1/2', '1'), ('0', '1'), ('1', '1')]
+      of these, with -1 < c < 1 and (1-c)/2, (1+c)/2, y/3 squares: 0
+   4. y^2 = 1 * D: genus 4; (prime, good reduction, degree of Frobenius polynomial, irreducible): [(7, True, 8, True), (13, True, 8, True)]
+      Jacobian simple over Q (computed (PARI)): True
+   4. y^2 = 2*(1-x) * D: genus 5; (prime, good reduction, degree of Frobenius polynomial, irreducible): [(7, True, 10, True), (13, True, 10, True)]
+      Jacobian simple over Q (computed (PARI)): True
+   4. y^2 = 2*(1+x) * D: genus 5; (prime, good reduction, degree of Frobenius polynomial, irreducible): [(7, True, 10, True), (13, True, 10, True)]
+      Jacobian simple over Q (computed (PARI)): True
+   4. y^2 = (1-x^2) * D: genus 5; (prime, good reduction, degree of Frobenius polynomial, irreducible): [(7, True, 10, True), (13, True, 10, True)]
+      Jacobian simple over Q (computed (PARI)): True
+family (K, AL, e3) = (6, 5, +1): deg D = 12, squarefree True, irreducible over Q True, genus of y^2 = D: 5
+   3. rational points (c, |y|) of naive height <= 100000 (computed (PARI)): [('-1', '1'), ('1', '3')]
+      of these, with -1 < c < 1 and (1-c)/2, (1+c)/2, y/3 squares: 0
+   4. y^2 = 1 * D: genus 5; (prime, good reduction, degree of Frobenius polynomial, irreducible): [(7, True, 10, True), (13, True, 10, True)]
+      Jacobian simple over Q (computed (PARI)): True
+   4. y^2 = 2*(1-x) * D: genus 6; (prime, good reduction, degree of Frobenius polynomial, irreducible): [(7, True, 12, True), (13, True, 12, True)]
+      Jacobian simple over Q (computed (PARI)): True
+   4. y^2 = 2*(1+x) * D: genus 6; (prime, good reduction, degree of Frobenius polynomial, irreducible): [(7, True, 12, True), (13, True, 12, True)]
+      Jacobian simple over Q (computed (PARI)): True
+   4. y^2 = (1-x^2) * D: genus 6; (prime, good reduction, degree of Frobenius polynomial, irreducible): [(7, True, 12, True), (13, True, 12, True)]
+      Jacobian simple over Q (computed (PARI)): True
+family (K, AL, e3) = (6, 5, -1): deg D = 12, squarefree True, irreducible over Q True, genus of y^2 = D: 5
+   3. rational points (c, |y|) of naive height <= 100000 (computed (PARI)): [('-1', '3'), ('1', '1')]
+      of these, with -1 < c < 1 and (1-c)/2, (1+c)/2, y/3 squares: 0
+   4. y^2 = 1 * D: genus 5; (prime, good reduction, degree of Frobenius polynomial, irreducible): [(7, True, 10, True), (13, True, 10, True)]
+      Jacobian simple over Q (computed (PARI)): True
+   4. y^2 = 2*(1-x) * D: genus 6; (prime, good reduction, degree of Frobenius polynomial, irreducible): [(7, True, 12, True), (13, True, 12, True)]
+      Jacobian simple over Q (computed (PARI)): True
+   4. y^2 = 2*(1+x) * D: genus 6; (prime, good reduction, degree of Frobenius polynomial, irreducible): [(7, True, 12, True), (13, True, 12, True)]
+      Jacobian simple over Q (computed (PARI)): True
+   4. y^2 = (1-x^2) * D: genus 6; (prime, good reduction, degree of Frobenius polynomial, irreducible): [(7, True, 12, True), (13, True, 12, True)]
+      Jacobian simple over Q (computed (PARI)): True
+5. families with K <= 16: 480; cofactor P/gcd(P, Pstar) reducible over Q or over Q(i): 0 (computed (PARI))
+# matches

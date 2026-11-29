@@ -1,0 +1,6 @@
+(1) identity (a) on 400 random cases: True
+(2) coefficient cases 60; cases where M could vanish: []
+(3) primes p = 1 (mod 4), p < 4000, with p^2 | 2^n +- 1 for some n <= 26: {5: [10, 20]}
+    BB: largest l with 5^l <= 21*(4^l + 1): 13 (so n <= 26)
+    mixed: k with 25^k < 7*(4^k + 1): [1]; for k = 1, 2^n +- 1 (n <= 2) is at most 5 < 25
+# matches

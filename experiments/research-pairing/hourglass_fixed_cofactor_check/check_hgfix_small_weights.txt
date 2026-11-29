@@ -1,0 +1,11 @@
+prime powers p^k <= 700: 64 ; weights: 138 ; solve_fixed solutions with weight 1: 0
+  calls of solve_fixed: 8832 ; with a non-empty expected set: 2
+  expected weighted configurations (brute force, window q in list, l <= 3): 2
+     shape 2a: third line |n| = l: 1 ; 0 < |n| < l: 0 ; n = 0: 0
+     shape 2b: second line 0 < |n2| < l: 0 ; n2 = 0: 1
+  returned by solve_fixed inside the window: 2 ; missing: 0 ; extra: 0 ; identities of Gaussian squares in the brute-force set: 15 (returned by solve_fixed: 0 )
+  brute-force relations not of shape 2a/2b: 1226 ; with q | num*den: 710
+  solve_fixed solutions outside the window: 61 ; solve_fixed solutions failing the direct check (all solutions): 0
+  solve_fixed against solve_M on shape 2a (all l): common 1 ; only solve_fixed: 0 ; only solve_M: 0 ; identities returned only by solve_fixed: 0
+     not comparable (other shape or outside the stated range): solve_fixed 123 ; solve_M 94
+# matches

@@ -1,0 +1,12 @@
+Part 0: cases 1525 eligible M 88 lines 15963 ; recomputed in pure Python: 705 cases
+Part 1 (weight 1): pairs of distinct deviations 128378 ; x1 + x2 = x3 holds for 0 ; cases with two lines of equal deviation: 0 ; solve_M solutions over the 88 cofactors: 0
+Part 2: weights collected: 138  (weight 1 among them: False )
+  calls of solve_M: 12144 ; with a non-empty expected set: 85
+  expected weighted configurations (distinct (M, weight, q, l, lines)): 89 = sum type 83 + difference type 6
+     by shape: all three n = l (Step A): 88 ; third line n = 0 (Step B, l = h): 0 ; third line 0 < n < l (Step B): 1
+  returned by solve_M inside the window: 89 ; missing: 0 ; extra: 0
+  brute-force relations NOT expected from solve_M: unweighted lines not both prime to q: 4017 ; q divides num*den: 1156 ; identities of Gaussian squares: 1041 (returned by solve_M: 0 ; calls with st['zero'] > 0: 20 )
+  solve_M solutions outside the window (other q, l > 3, or q | num*den): 29 ; failing the direct check: 0
+      ('q in list', 'l<=3') 24
+      ('q not in list', 'l<=3') 5
+# matches

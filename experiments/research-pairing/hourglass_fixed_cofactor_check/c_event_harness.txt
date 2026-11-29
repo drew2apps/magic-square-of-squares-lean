@@ -1,0 +1,17 @@
+weight 6/7: C event lines A4 12, B 0; confirmed by the verify copy 12 lines = 6 configurations; solve_M configurations 6; sets equal: True; 9 counters equal: True
+weight 5/8: C event lines A4 4, B 0; confirmed by the verify copy 4 lines = 2 configurations; solve_M configurations 2; sets equal: True; 9 counters equal: True
+weight 10/7: C event lines A4 14, B 0; confirmed by the verify copy 14 lines = 7 configurations; solve_M configurations 7; sets equal: True; 9 counters equal: True
+weight 46/75: C event lines A4 4, B 4; confirmed by the verify copy 8 lines = 3 configurations; solve_M configurations 3; sets equal: True; 9 counters equal: True
+weight 79/264: C event lines A4 4, B 4; confirmed by the verify copy 8 lines = 3 configurations; solve_M configurations 3; sets equal: True; 9 counters equal: True
+weight 61/289: C event lines A4 2, B 4; confirmed by the verify copy 6 lines = 2 configurations; solve_M configurations 2; sets equal: True; 9 counters equal: True
+weight 11/21: C event lines A4 12, B 2; confirmed by the verify copy 14 lines = 7 configurations; solve_M configurations 7; sets equal: True; 9 counters equal: True
+weight 183/196: C event lines A4 0, B 2; confirmed by the verify copy 2 lines = 1 configurations; solve_M configurations 1; sets equal: True; 9 counters equal: True
+weight 178/273: C event lines A4 0, B 2; confirmed by the verify copy 2 lines = 1 configurations; solve_M configurations 1; sets equal: True; 9 counters equal: True
+total over 9 weights, M <= 700 : A4 lines 52 , B lines 18 , confirmed configurations 32 , solve_M configurations 32
+weight 4/3 at l = 0: C0 lines 1; brute-force pairs 1; sets equal: True
+weight 6/1 at l = 0: C0 lines 1; brute-force pairs 1; sets equal: True
+weight 7/2 at l = 0: C0 lines 2; brute-force pairs 2; sets equal: True
+weight 7/3 at l = 0: C0 lines 2; brute-force pairs 2; sets equal: True
+weight 11/4 at l = 0: C0 lines 1; brute-force pairs 1; sets equal: True
+total C0 lines over 5 weights: 7
+# matches

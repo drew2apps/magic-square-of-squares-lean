@@ -1,0 +1,12 @@
+weights used: from shape 2a 1404 ; from shape 2b (every third) 5436 of 16306
+  calls of solve_fixed: 6840 ; with a non-empty expected set: 6776
+  expected weighted configurations (brute force, window q in list, l <= 3): 6778
+     shape 2a: third line |n| = l: 1260 ; 0 < |n| < l: 78 ; n = 0: 2
+     shape 2b: second line 0 < |n2| < l: 3645 ; n2 = 0: 1793
+  returned by solve_fixed inside the window: 6778 ; missing: 0 ; extra: 0 ; identities of Gaussian squares in the brute-force set: 1056 (returned by solve_fixed: 0 )
+  brute-force relations not of shape 2a/2b: 5414 ; with q | num*den: 126
+  solve_fixed solutions outside the window: 0 ; solve_fixed solutions failing the direct check (all solutions): 0
+  solve_fixed against solve_M on shape 2a (all l): common 1340 ; only solve_fixed: 0 ; only solve_M: 0 ; identities returned only by solve_fixed: 0
+     not comparable (other shape or outside the stated range): solve_fixed 5438 ; solve_M 0
+  default candidate list (qlist = None): calls 1340 ; expected shape-2a configurations 1340 (of which third line 0 < |n| < l: 78 , n = 0: 2 ); found 1340
+# matches

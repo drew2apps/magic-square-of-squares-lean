@@ -1,0 +1,7 @@
+(1) e3 = +1: gcd(P, P*) = z**2 + z + 1, cofactor P/G = z**6 - z**4 + z**3 - z + 1, Res(P/G, P*/G) = 1: True
+(1) e3 = -1: gcd(P, P*) = z**2 - z + 1, cofactor P/G = z**6 - z**4 - z**3 + z + 1, Res(P/G, P*/G) = 1: True
+(2) N_c is the stated product, U = N_c U', content of U' = 1: 662 cases (pi, e3), all hold: True
+(3) primitive (m, n), m > n > 0, with |N_c| <= 11 (3m^2 - n^2 <= 11 forces m <= 2; m^2 + 4mn + n^2 >= 13): [(2, 1, 1, 11)]
+(4) pi = 2 + i: 400 cases (q in [5^4/2, 5^4), orientation, third vector, signs) tested, solutions: 0
+    independent: e = 5^4 q, all 16531 primes q = 1 (mod 4) below 5^8, all x1 + x2 = x3 among the 13 values: 0
+# matches

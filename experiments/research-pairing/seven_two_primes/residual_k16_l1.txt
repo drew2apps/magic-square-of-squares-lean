@@ -1,0 +1,35 @@
+Written by an AI model, not read by a person.
+Residual supports after seven_rules.py, k <= 16, l <= 1, one representative per sigma <-> sigmabar class.
+Columns: k l | a b c | family | status of the sign patterns (eps_a, eps_b, eps_c)
+4 1 | (4, -1) (4, 1) (3, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(cyclotomic factor of degree 2); (1, -1, -1):OPEN-side(cyclotomic factor of degree 2)
+5 1 | (5, -1) (5, 1) (3, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):OPEN-side(cyclotomic factor of degree 4); (1, -1, 1):CLOSED; (1, -1, -1):CLOSED
+5 1 | (5, -1) (5, 1) (4, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(mu in +-[3]); (1, -1, -1):OPEN-side(mu in +-[3])
+6 1 | (6, -1) (6, 1) (5, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(mu in +-[3]); (1, -1, -1):OPEN-side(mu in +-[3])
+7 1 | (7, -1) (7, 1) (6, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(cyclotomic factor of degree 2); (1, -1, -1):OPEN-side(cyclotomic factor of degree 2)
+8 1 | (8, -1) (8, 1) (6, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(cyclotomic factor of degree 4); (1, -1, -1):OPEN-side(cyclotomic factor of degree 4)
+8 1 | (8, -1) (8, 1) (7, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(mu in +-[3]); (1, -1, -1):OPEN-side(mu in +-[3])
+9 1 | (9, -1) (9, 1) (7, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(mu in +-[3]); (1, -1, -1):CLOSED-M
+9 1 | (9, -1) (9, 1) (8, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(mu in +-[3]); (1, -1, -1):OPEN-side(mu in +-[3])
+10 1 | (10, -1) (10, 1) (6, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):OPEN-side(cyclotomic factor of degree 8); (1, -1, 1):CLOSED; (1, -1, -1):CLOSED
+10 1 | (10, -1) (10, 1) (8, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(mu in +-[3]); (1, -1, -1):CLOSED-M
+10 1 | (10, -1) (10, 1) (9, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(cyclotomic factor of degree 2); (1, -1, -1):OPEN-side(cyclotomic factor of degree 2)
+11 1 | (11, -1) (11, 1) (9, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):OPEN-side(cyclotomic factor of degree 4); (1, -1, 1):OPEN-side(cyclotomic factor of degree 4); (1, -1, -1):CLOSED-M
+11 1 | (11, -1) (11, 1) (10, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(mu in +-[3]); (1, -1, -1):OPEN-side(mu in +-[3])
+12 1 | (12, -1) (12, 1) (9, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(cyclotomic factor of degree 6); (1, -1, -1):OPEN-side(cyclotomic factor of degree 6)
+12 1 | (12, -1) (12, 1) (10, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(mu in +-[3]); (1, -1, -1):CLOSED-M
+12 1 | (12, -1) (12, 1) (11, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(mu in +-[3]); (1, -1, -1):OPEN-side(mu in +-[3])
+13 1 | (13, -1) (13, 1) (9, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):OPEN-side(cyclotomic factor of degree 4); (1, 1, -1):CLOSED-M; (1, -1, 1):CLOSED; (1, -1, -1):CLOSED
+13 1 | (13, -1) (13, 1) (10, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(mu in +-[3]); (1, -1, -1):OPEN-side(mu in +-[3])
+13 1 | (13, -1) (13, 1) (11, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(mu in +-[3]); (1, -1, -1):CLOSED-M
+13 1 | (13, -1) (13, 1) (12, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(cyclotomic factor of degree 2); (1, -1, -1):OPEN-side(cyclotomic factor of degree 2)
+14 1 | (14, -1) (14, 1) (11, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(mu in +-[3]); (1, -1, -1):OPEN-side(mu in +-[3])
+14 1 | (14, -1) (14, 1) (12, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(cyclotomic factor of degree 4); (1, -1, -1):OPEN-side(cyclotomic factor of degree 4)
+14 1 | (14, -1) (14, 1) (13, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(mu in +-[3]); (1, -1, -1):OPEN-side(mu in +-[3])
+15 1 | (15, -1) (15, 1) (9, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):OPEN-side(cyclotomic factor of degree 12); (1, -1, 1):CLOSED; (1, -1, -1):CLOSED
+15 1 | (15, -1) (15, 1) (12, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(mu in +-[3]); (1, -1, -1):OPEN-side(mu in +-[3])
+15 1 | (15, -1) (15, 1) (13, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(mu in +-[3]); (1, -1, -1):CLOSED-M
+15 1 | (15, -1) (15, 1) (14, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(mu in +-[3]); (1, -1, -1):OPEN-side(mu in +-[3])
+16 1 | (16, -1) (16, 1) (12, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(cyclotomic factor of degree 8); (1, -1, -1):OPEN-side(cyclotomic factor of degree 8)
+16 1 | (16, -1) (16, 1) (13, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(mu in +-[3]); (1, -1, -1):OPEN-side(mu in +-[3])
+16 1 | (16, -1) (16, 1) (14, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(mu in +-[3]); (1, -1, -1):CLOSED-M
+16 1 | (16, -1) (16, 1) (15, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):CLOSED-M; (1, 1, -1):CLOSED-M; (1, -1, 1):OPEN-side(cyclotomic factor of degree 2); (1, -1, -1):OPEN-side(cyclotomic factor of degree 2)

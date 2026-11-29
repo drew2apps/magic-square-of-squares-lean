@@ -1,0 +1,38 @@
+cases enumerated (k, l <= 6): 248832
+role assignments by pattern (24 in all): [('AA', 4), ('BB', 4), ('mixed-pi', 8), ('mixed-sigma', 8)]
+H cases (pi): 145152
+H cases (sigma): 145152
+H identity tests (pi): 30720
+H identity tests (sigma): 30720
+X identity tests: 49152
+mixed-pi: sigma-side value formally +-2 or +-1/2: 82944
+non-solutions (rT != 0 or rU != 0): 49152
+Lemma H at pi, pattern BB: 12 distinct (e1,e2,c1,c2,c3,k0,k1); k0 in [-2, 2]; (|c1|,|c2|) in [(1, 1)]; max |k0|+|k1| = 3
+Lemma H at pi, pattern mixed-pi: 32 distinct (e1,e2,c1,c2,c3,k0,k1); k0 in [-1, 1]; (|c1|,|c2|) in [(1, 2), (2, 1)]; max |k0|+|k1| = 3
+Lemma H at sigma, pattern BB: 16 distinct (e1,e2,c1,c2,c3,k0,k1); k0 in [-2, 2]; (|c1|,|c2|) in [(1, 1)]; max |k0|+|k1| = 3
+Lemma H at sigma, pattern mixed-sigma: 32 distinct (e1,e2,c1,c2,c3,k0,k1); k0 in [-1, 1]; (|c1|,|c2|) in [(1, 2), (2, 1)]; max |k0|+|k1| = 3
+distinct (pattern, k0, k1, e1*e2): 20
+   BB          k0=-2 k1=-1 e1e2= 1   M=0: no   M2=0: no
+   BB          k0=-2 k1= 1 e1e2=-1   M=0: no   M2=0: no
+   BB          k0= 2 k1=-1 e1e2=-1   M=0: no   M2=0: no
+   BB          k0= 2 k1= 1 e1e2= 1   M=0: no   M2=0: no
+   mixed-pi    k0=-1 k1=-2 e1e2= 1   M=0: no   M2=0: no
+   mixed-pi    k0=-1 k1=-1 e1e2=-1   M=0: no   M2=0: no
+   mixed-pi    k0=-1 k1= 1 e1e2= 1   M=0: no   M2=0: no
+   mixed-pi    k0=-1 k1= 2 e1e2=-1   M=0: no   M2=0: no
+   mixed-pi    k0= 1 k1=-2 e1e2=-1   M=0: no   M2=0: no
+   mixed-pi    k0= 1 k1=-1 e1e2= 1   M=0: no   M2=0: no
+   mixed-pi    k0= 1 k1= 1 e1e2=-1   M=0: no   M2=0: no
+   mixed-pi    k0= 1 k1= 2 e1e2= 1   M=0: no   M2=0: no
+   mixed-sigma k0=-1 k1=-2 e1e2= 1   M=0: no   M2=0: no
+   mixed-sigma k0=-1 k1=-1 e1e2=-1   M=0: no   M2=0: no
+   mixed-sigma k0=-1 k1= 1 e1e2= 1   M=0: no   M2=0: no
+   mixed-sigma k0=-1 k1= 2 e1e2=-1   M=0: no   M2=0: no
+   mixed-sigma k0= 1 k1=-2 e1e2=-1   M=0: no   M2=0: no
+   mixed-sigma k0= 1 k1=-1 e1e2= 1   M=0: no   M2=0: no
+   mixed-sigma k0= 1 k1= 1 e1e2=-1   M=0: no   M2=0: no
+   mixed-sigma k0= 1 k1= 2 e1e2= 1   M=0: no   M2=0: no
+identities (k, l <= 4): minimal [pi-valuation of (lhs - rhs)] - (4k - 2g), over non-zero differences: I1 0, I2 0
+on these non-solutions pi^{4k-2g} | M in 21 of 61440 tests (the divisibility is not automatic)
+control (kappa1 with the wrong sign, g < k): identity fails in 36864 of 36864
+# matches

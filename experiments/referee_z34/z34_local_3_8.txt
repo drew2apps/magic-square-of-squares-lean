@@ -1,0 +1,39 @@
+KMAX=3 LMAX=8 primes=[5, 13, 17] MUT=''
+  (A) mixed first-step instances: 472581
+  (G) tests at need=1: 464832
+  (G) tests at need=2: 444671
+  (G) tests at need=3: 238717
+  (G) tests at need=4: 223922
+  (G) tests at need=5: 83604
+  (G) tests at need=6: 75646
+  (H) full-precision instances (mixed-pi): 223695
+  (H) full-precision instances with g < k: 208
+  cases searched: 221184
+  instances: 1531392
+  max precision reached = 0 of 10: 25760
+  max precision reached = 0 of 2: 25760
+  max precision reached = 0 of 4: 25760
+  max precision reached = 0 of 6: 51520
+  max precision reached = 0 of 8: 25760
+  max precision reached = 1 of 10: 640
+  max precision reached = 1 of 2: 640
+  max precision reached = 1 of 4: 640
+  max precision reached = 1 of 6: 1280
+  max precision reached = 1 of 8: 640
+  max precision reached = 2 of 10: 9376
+  max precision reached = 2 of 2: 10464
+  max precision reached = 2 of 6: 9376
+  max precision reached = 3 of 10: 960
+  max precision reached = 3 of 6: 960
+  max precision reached = 4 of 10: 64
+  max precision reached = 4 of 4: 10464
+  max precision reached = 4 of 6: 64
+  max precision reached = 4 of 8: 9376
+  max precision reached = 5 of 10: 32
+  max precision reached = 5 of 6: 32
+  max precision reached = 5 of 8: 960
+  max precision reached = 6 of 10: 32
+  max precision reached = 6 of 6: 10496
+  max precision reached = 6 of 8: 128
+failures: none
+# z34 local: OK

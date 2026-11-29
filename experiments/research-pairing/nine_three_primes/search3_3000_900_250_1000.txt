@@ -1,0 +1,13 @@
+# search3.py B1=3000 B2=900 B3=250 NB=1000 LIMA=2000000
+A two primes: centre roots p^k q^l <= 2000000 tested: 15862; best number of squares: {5: 14403, 6: 1447, 7: 12}
+A roots with >= 7 squares: [(425, 7), (2125, 7), (7225, 7), (10625, 7), (36125, 7), (53125, 7), (122825, 7), (180625, 7), (265625, 7), (614125, 7), (903125, 7), (1328125, 7)]
+A multiples of 425 of the form 5^i 17^j in range: [425, 2125, 7225, 10625, 36125, 53125, 122825, 180625, 265625, 614125, 903125, 1328125]
+B primes <= 3000, exponents (1, 1, 1): triples tested 1543465 (of which centre root > 10^9: 843274), deviations per triple 13, three-full-line configurations (7 squares): 0
+C primes <= 900, exponents (2, 1, 1): triples tested 194472 (of which centre root > 10^9: 154204), deviations per triple 22, three-full-line configurations (7 squares): 0
+D (1,1,1), primes <= 250: 2024 triples, best number of squares: {5: 1039, 6: 985}; >= 7: []
+D (2,1,1), primes <= 110: 858 triples, best number of squares: {5: 173, 6: 674, 7: 11}
+D (2,1,1) roots with >= 7 squares: [(5525, 7), (12325, 7), (15725, 7), (17425, 7), (22525, 7), (25925, 7), (31025, 7), (37825, 7), (41225, 7), (42925, 7), (46325, 7)]
+D expected (multiples 425 r): [5525, 12325, 15725, 17425, 22525, 25925, 31025, 37825, 41225, 42925, 46325]
+E blocks: 158 primitive Gaussian integers of norm <= 1000 (up to units and conjugation); triples with pairwise coprime norms tested: 417008 (centre root > 10^9: 0); three-full-line configurations: 0
+nine-square solutions found: 0; eight-square configurations found: 0
+# matches
