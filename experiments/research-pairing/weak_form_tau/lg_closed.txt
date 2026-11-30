@@ -1,0 +1,26 @@
+A. bad primes of m n (m^2-n^2)(m^2+n^2): exact test against the rule, valuations 1, 2, 3
+  case p | m     :   753 distinct (prime, ratio) cases, 0 against the rule
+  case p | n     :   767 distinct (prime, ratio) cases, 0 against the rule
+  case p | m-n   :   766 distinct (prime, ratio) cases, 0 against the rule
+  case p | m+n   :   761 distinct (prime, ratio) cases, 0 against the rule
+  case p | m2+n2 :   356 distinct (prime, ratio) cases, 0 against the rule
+B. primes of the octic m^8 + 14 m^4 n^4 + n^8 = Q1 Q2 (p = 1 mod 12): exact test against the rule
+  case p | Q1, valuation 1:   141 distinct cases, 0 against the rule
+  case p | Q1, valuation >= 2:    63 distinct cases, 0 against the rule
+  case p | Q2, valuation 1:   127 distinct cases, 0 against the rule
+  case p | Q2, valuation >= 2:    78 distinct cases, 0 against the rule
+C. explicit witnesses of the proofs (classes computed directly, primes q = 1 mod 4, q < 400)
+  400 distinct (case, prime, residue) checks of the points t = 1, -1, infinity, iota: 0 failures
+  q = 17 | m - n: 16 unit witnesses (u, v) mod q for n = 1 (e.g. [(1, 5)])
+  q = 41 | m - n: 120 unit witnesses (u, v) mod q for n = 1 (e.g. [(1, 11)])
+  q = 73 | m - n: 288 unit witnesses (u, v) mod q for n = 1 (e.g. [(1, 9)])
+  q = 89 | m - n: 528 unit witnesses (u, v) mod q for n = 1 (e.g. [(1, 2)])
+  q = 97 | m - n: 672 unit witnesses (u, v) mod q for n = 1 (e.g. [(1, 13)])
+  q = 5 | m^2 + n^2: 0 unit witnesses (u, v) mod q for n = 1
+  q = 13 | m^2 + n^2: 0 unit witnesses (u, v) mod q for n = 1
+  q = 61 | m^2 + n^2: 240 unit witnesses (u, v) mod q for n = 1
+  q = 101 | m^2 + n^2: 600 unit witnesses (u, v) mod q for n = 1
+D. the Jacobi products forced by the rules agree with reciprocity (4 | m, 7 | m^2 - n^2, n odd)
+  804 ratios: (2/N) = (7/N) = 1 for N = m^2+n^2, Q1, Q2 and m^2-n^2 = 7 mod 8; 0 failures
+total distinct exact-test cases in A and B: 3812
+# matches

@@ -1,0 +1,15 @@
+nice -n 10 python3 descent.py                           rc=0    0.1s | 65 4
+nice -n 10 python3 test_B.py 600 20000 45 3             rc=0   27.2s | N 600 RMAX 20000 seed 45 {'curves': 1200, 'mismatch': 0, 'w2_bad': 0, 'composite_abk': 594, 'pari': 400, 'pari_mis': 0, 'maxM': 11, 'multsq': 125} tim
+nice -n 10 python3 test_B.py 1500 3000 47 2 sq          rc=0   17.0s | N 1500 RMAX 3000 seed 47 {'curves': 570, 'mismatch': 0, 'w2_bad': 0, 'composite_abk': 285, 'pari': 285, 'pari_mis': 0, 'maxM': 9, 'multsq': 285} time 
+nice -n 10 python3 test_P.py 420 3000 400               rc=0   47.1s | RMIN 420 RMAX 3000 last r 778 {'E': 400, 'E_agree': 400, 'T': 400, 'T_agree': 400, 'E_exc_pts2': 0, 'T_exc_pts2': 0, 'E_exc': 211, 'T_exc': 192} time 
+nice -n 10 python3 test_P_ct.py test_P_420_3000.jsonl 40 rc=0   61.0s | SUMMARY {'n': 80, 'law': 80, 'pari': 80, 'refused': 1} {'E': 40, 'T': 40}
+nice -n 10 python3 test_P_closed.py                     rc=0    0.0s | curves 800 closed formula agrees with PARI 800
+nice -n 10 python3 test_P_an.py 60 2e11                 rc=0   20.6s | 58 7 T skip N 1128188283296
+nice -n 10 python3 test_P_sha.py                        rc=0   16.9s | 46 21 E X16 3 pred 2 Sha_an 16.000000 2-part 2^4 consistent
+nice -n 10 python3 step_c_mine.py                       rc=0    0.7s | (6) PARI elltors on 300 random (r,s), both curves: orders != 4: 0
+nice -n 10 python3 symbol_check.py                      rc=0    7.2s | all identities hold on 32495 pairs (r <= 400)
+nice -n 10 python3 recount.py 30000 G                   rc=0    7.4s |   open-census ratio (861, 620) {'rs': (31, 10), 'abk': (1481, 241, 1061), 'Cand': [6510, 266910], 'A': False, 'BE': False, 'BT': False, 'Ap': False}
+nice -n 10 python3 hyp_h.py 20000000                    rc=0    2.1s |   w = 18905104: (r, s) = (9074450020, 6352115007), (m, n) = (115283900304626900280, 41996278103323390351); Cand = [60518684225361492784973635863069889
+nice -n 10 python3 member_check.py                      rc=0    0.4s | PARI ellrank: [0, 0, 0, []]
+nice -n 10 python3 wz_examples.py                       rc=0    0.1s | WZ (a,b) = (287, 359) k = 325 (r,s) = (18, 1) X8 summand: E dim ker M = 0 own dim Sel2 = 2
+nice -n 10 python3 tors_reduction.py                    rc=0    0.0s | p = 13 possible #E(F_p) over all (r, s) mod p with p not dividing abk: [8, 16]

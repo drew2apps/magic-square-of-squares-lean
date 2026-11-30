@@ -1,0 +1,4 @@
+beta: 124 of 20000 random ratios (10^8 <= m < 3*10^8) have every bad prime > 1153 passing: 0.00620
+   per class: mn 0.558, m2-n2 0.564, m2+n2 0.449, Q1 0.139, Q2 0.327
+gamma: 15 of 30 random ratios pass every good prime p = 1 mod 4 in (1153, 67583); first killing primes: [1217, 1237, 1237, 1237, 1301, 1613, 1613, 1637, 1669, 1913, 1913, 1913, 2017, 2297, 2753]
+# matches

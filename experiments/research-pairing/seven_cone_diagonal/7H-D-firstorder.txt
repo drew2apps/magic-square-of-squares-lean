@@ -1,0 +1,9 @@
+Written by an AI model, not read by a person.
+k = 4, p = 5: 5 classes, relations modulo p with |n_i| <= 2: 3 (3 used); first-order logarithm zero in 1, non-zero and equal to Sage's Coleman integrals in 2, different in 0; rank of the non-zero ones 2 (g - 1 = 2); annihilator from the first-order logarithms: X^2 + 3*X + 4, equal to omega-bar of 7H-D-chabauty.txt: True
+k = 4, p = 7: 6 classes, relations modulo p with |n_i| <= 5: 959 (31 used); first-order logarithm zero in 21, non-zero and equal to Sage's Coleman integrals in 10, different in 0; rank of the non-zero ones 2 (g - 1 = 2); annihilator from the first-order logarithms: X^2 + 6*X + 5, equal to omega-bar of 7H-D-chabauty.txt: True
+k = 5, p = 23: 5 classes, relations modulo p with |n_i| <= 14: 47 (47 used); first-order logarithm zero in 22, non-zero and equal to Sage's Coleman integrals in 25, different in 0; rank of the non-zero ones 1 (g - 1 = 3); not enough non-zero relations to recompute omega-bar
+k = 5, p = 19: 6 classes, relations modulo p with |n_i| <= 6: 39 (39 used); first-order logarithm zero in 39, non-zero and equal to Sage's Coleman integrals in 0, different in 0; rank of the non-zero ones 0 (g - 1 = 3); not enough non-zero relations to recompute omega-bar
+k = 6, p = 13: 6 classes, relations modulo p with |n_i| <= 9: 70 (70 used); first-order logarithm zero in 5, non-zero and equal to Sage's Coleman integrals in 65, different in 0; rank of the non-zero ones 3 (g - 1 = 4); not enough non-zero relations to recompute omega-bar
+k = 6, p = 11: 8 classes, relations modulo p with |n_i| <= 3: 24 (24 used); first-order logarithm zero in 23, non-zero and equal to Sage's Coleman integrals in 1, different in 0; rank of the non-zero ones 1 (g - 1 = 4); not enough non-zero relations to recompute omega-bar
+omega-bar recomputed from first-order logarithms in 2 of 6 cases
+# matches

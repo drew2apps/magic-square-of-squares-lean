@@ -1,0 +1,11 @@
+--- a/experiments/research-pairing/seven_cyclotomic/update_residual.py
++++ b/experiments/research-pairing/seven_cyclotomic/update_residual.py
+@@ -17,7 +17,7 @@
+     """-> (shape, data, eps) in the conventions of cyc7.constraints"""
+     a, b, c = vecs; ea, eb, ec = eps
+     if fam.startswith('2a'):
+-        return '2a', (c[0], abs(c[1])), (1, ea*eb, 1)          # only e1*e2, |m|, |n| matter for 2a
++        return '2a', (c[0], abs(c[1])), (1, ea*eb, ea*ec)      # true third sign (review z41, F1)
+     # 2b: a = corner, b = (k, n2), c = (m3, +-l)
+     if a[1] == -l: a, b, c = (a[0], -a[1]), (b[0], -b[1]), (c[0], -c[1])
+     assert a == (k, l) and b[0] == k and abs(c[1]) == l, (k, l, vecs)

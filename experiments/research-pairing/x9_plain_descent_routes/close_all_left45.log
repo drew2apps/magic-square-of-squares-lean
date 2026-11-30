@@ -1,0 +1,48 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+  ***   Warning: new maximum stack size = 4000002048 (3814.699 Mbytes).
+PARI stack size set to 1000000000 bytes, maximum size set to 4000002048
+(1015, 192) open   {'t=+-1': []}
+(1044, 517) open   {'t=+-1': []}
+(1100, 141) open   {'t=+-1': []}
+(1103, 529) closed   {'t=0': [('+45', 2, -1, 'closed', 3, False)], 't=inf': [('+15', 2, -1, 'closed', 3, False)]}
+(1107, 476) open   {'t=+-1': []}
+(1127, 697) closed   {'t=0': [('1345', 23, -1, 'closed', 2, False), ('+46', 1394, -1, 'closed', 2, False)], 't=inf': [('1236', 23, 1, 'closed', 2, False), ('+16', 1394, 1, 'closed', 2, False)]}
+(1161, 560) open   {'t=+-1': []}
+(1207, 823) closed   {'t=0': [('1235', 823, -1, 'closed', 2, False), ('+46', 1646, -1, 'closed', 2, False)], 't=inf': [('1346', 823, -1, 'closed', 2, False), ('+16', 1646, 1, 'closed', 2, False)]}
+(1219, 1140) open   {'t=+-1': []}
+(1241, 313) closed isog0 full2 {'t=0': [('1235', 313, -1, 'closed', 0, True)], 't=inf': [('1346', 313, -1, 'closed', 0, True)]}
+(1241, 959) closed   {'t=0': [('+26', 2482, -1, 'closed', 2, False)], 't=inf': [('+36', 2482, -1, 'closed', 2, False)]}
+(1305, 592) open   {'t=+-1': []}
+(1505, 312) open   {'t=+-1': []}
+(1561, 73) closed isog0 full2 {'t=0': [('1236', 73, -1, 'closed', 0, True), ('+46', 146, -1, 'closed', 3, False)], 't=inf': [('1345', 73, 1, 'closed', 0, True), ('+16', 146, 1, 'closed', 3, False)]}
+(1561, 527) closed isog0 full2 {'t=0': [('1236', 527, -1, 'closed', 0, True), ('1345', 1561, -1, 'closed', 0, True), ('+25', 3122, -1, 'closed', 4, False), ('+26', 3122, -1, 'closed', 0, False), ('+36', 1054, -1, 'closed', 2, False), ('+45', 1054, -1, 'closed', 2, False)], 't=inf': [('1236', 1561, 1, 'closed', 0, True), ('1345', 527, 1, 'closed', 0, True), ('+15', 1054, -1, 'closed', 2, False), ('+26', 1054, -1, 'closed', 2, False), ('+35', 3122, 1, 'closed', 4, False), ('+36', 3122, -1, 'closed', 0, False)]}
+(1583, 631) closed   {'t=0': [('+16', 3166, -1, 'closed', 1, False), ('+35', 1262, -1, 'closed', 2, False)], 't=inf': [('+25', 1262, 1, 'closed', 2, False), ('+46', 3166, 1, 'closed', 1, False)]}
+(1591, 240) open   {'t=+-1': []}
+(1672, 1575) open   {'t=+-1': []}
+(1687, 23) closed   {'t=0': [('+45', 46, -1, 'closed', 2, False)], 't=inf': [('+15', 46, -1, 'closed', 2, False)]}
+(1721, 601) open   {'t=0': [], 't=inf': []}
+(1817, 1193) closed  full2 {'t=0': [('1345', 1817, -1, 'closed', 2, True), ('+35', 2386, -1, 'closed', 2, False)], 't=inf': [('1236', 1817, 1, 'closed', 2, True), ('+25', 2386, 1, 'closed', 2, False)]}
+(1831, 1351) closed isog0  {'t=0': [('+16', 3662, -1, 'closed', 2, False), ('+35', 2702, -1, 'closed', 0, False), ('+36', 2702, -1, 'closed', 4, False)], 't=inf': [('+25', 2702, 1, 'closed', 0, False), ('+26', 2702, -1, 'closed', 4, False), ('+46', 3662, 1, 'closed', 2, False)]}
+(1833, 344) open   {'t=+-1': []}
+(1836, 427) open   {'t=+-1': []}
+(1871, 103) closed isog0  {'t=0': [('+16', 3742, -1, 'closed', 0, False)], 't=inf': [('+46', 3742, 1, 'closed', 0, False)]}
+(1897, 713) closed isog0  {'t=0': [('+15', 3794, -1, 'closed', 4, False), ('+35', 1426, -1, 'closed', 2, False), ('+45', 1426, -1, 'closed', 0, False)], 't=inf': [('+15', 1426, -1, 'closed', 0, False), ('+25', 1426, 1, 'closed', 2, False), ('+45', 3794, -1, 'closed', 4, False)]}
+(2067, 644) open   {'t=+-1': []}
+(2077, 1764) open   {'t=+-1': []}
+(2177, 1489) closed isog0 full2 {'t=0': [('1235', 1489, -1, 'closed', 0, True), ('+15', 4354, -1, 'closed', 4, False), ('+25', 4354, -1, 'closed', 2, False), ('+35', 2978, -1, 'closed', 0, False), ('+36', 2978, -1, 'closed', 4, False)], 't=inf': [('1346', 1489, -1, 'closed', 0, True), ('+25', 2978, 1, 'closed', 0, False), ('+26', 2978, -1, 'closed', 4, False), ('+35', 4354, 1, 'closed', 2, False), ('+45', 4354, -1, 'closed', 4, False)]}
+(2257, 1176) open   {'t=+-1': []}
+(2263, 1409) closed   {'t=0': [('+15', 4526, -1, 'closed', 2, False), ('+45', 2818, -1, 'closed', 2, False)], 't=inf': [('+15', 2818, -1, 'closed', 2, False), ('+45', 4526, -1, 'closed', 2, False)]}
+(2303, 96) open   {'t=+-1': []}
+(2337, 784) open   {'t=+-1': []}
+(2359, 79) closed isog0 full2 {'t=0': [('1235', 79, -1, 'closed', 0, True), ('1346', 2359, -1, 'closed', 0, True)], 't=inf': [('1235', 2359, -1, 'closed', 0, True), ('1346', 79, -1, 'closed', 0, True)]}
+(2399, 2207) open   {'t=0': [], 't=inf': []}
+(2400, 1679) open   {'t=+-1': []}
+(2583, 1144) open   {'t=+-1': []}
+(2624, 657) open   {'t=+-1': []}
+(2703, 104) open   {'t=+-1': []}
+(2711, 1423) closed   {'t=0': [('+35', 2846, -1, 'closed', 3, False), ('+45', 2846, -1, 'closed', 2, False)], 't=inf': [('+15', 2846, -1, 'closed', 2, False), ('+25', 2846, 1, 'closed', 3, False)]}
+(2775, 2128) open   {'t=+-1': []}
+(2793, 424) open   {'t=+-1': []}
+(2805, 212) open   {'t=+-1': []}
+(2807, 2599) closed isog0 full2 {'t=0': [('1236', 2599, -1, 'closed', 2, True), ('1345', 2807, -1, 'closed', 0, True), ('1346', 2807, -1, 'closed', 0, True), ('+45', 5198, -1, 'closed', 2, False)], 't=inf': [('1235', 2807, -1, 'closed', 0, True), ('1236', 2807, 1, 'closed', 0, True), ('1345', 2599, 1, 'closed', 2, True), ('+15', 5198, -1, 'closed', 2, False)]}
+(2993, 1824) open   {'t=+-1': []}

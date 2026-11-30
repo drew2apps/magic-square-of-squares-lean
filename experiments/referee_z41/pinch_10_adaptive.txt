@@ -1,0 +1,10 @@
+[10] 5 3 | ((5, 3), (5, -2), (3, -3)) | (1, 1, 1):r10; (1, 1, -1):closed:C2(exc)+ineq+pinch; (1, -1, 1):r10; (1, -1, -1):closed:C2(exc)+ineq+pinch
+  pinch k=5 l=3 [(5, 3), (5, -2), (3, -3)] (1, -1, -1) F1=a^8 + 8*b*a^7 - 28*b^2*a^6 - 56*b^3*a^5 + 70*b^4*a^4 + 56*b^5*a^3 - 28*b^6*a^2 - 8*b^7*a + b^8 F2=5*a^4 - 10*b^2*a^2 + b^4 deg 8,4: r1<=10 r2<=7, 24 systems: no admissible point
+  pinch k=5 l=3 [(5, 3), (5, -2), (3, -3)] (1, -1, -1) F1=a^8 + 8*b*a^7 - 28*b^2*a^6 - 56*b^3*a^5 + 70*b^4*a^4 + 56*b^5*a^3 - 28*b^6*a^2 - 8*b^7*a + b^8 F2=a^4 - 10*b^2*a^2 + 5*b^4 deg 8,4: r1<=10 r2<=7, 24 systems: no admissible point
+  pinch k=5 l=3 [(5, 3), (5, -2), (3, -3)] (1, -1, -1) F1=a^8 - 8*b*a^7 - 28*b^2*a^6 + 56*b^3*a^5 + 70*b^4*a^4 - 56*b^5*a^3 - 28*b^6*a^2 + 8*b^7*a + b^8 F2=5*a^4 - 10*b^2*a^2 + b^4 deg 8,4: r1<=10 r2<=7, 24 systems: no admissible point
+  pinch k=5 l=3 [(5, 3), (5, -2), (3, -3)] (1, -1, -1) F1=a^8 - 8*b*a^7 - 28*b^2*a^6 + 56*b^3*a^5 + 70*b^4*a^4 - 56*b^5*a^3 - 28*b^6*a^2 + 8*b^7*a + b^8 F2=a^4 - 10*b^2*a^2 + 5*b^4 deg 8,4: r1<=10 r2<=7, 24 systems: no admissible point
+  pinch k=5 l=3 [(5, 3), (5, -2), (3, -3)] (1, 1, -1) F1=a^8 + 8*b*a^7 - 28*b^2*a^6 - 56*b^3*a^5 + 70*b^4*a^4 + 56*b^5*a^3 - 28*b^6*a^2 - 8*b^7*a + b^8 F2=a^4 + 4*b*a^3 - 14*b^2*a^2 + 4*b^3*a + b^4 deg 8,4: r1<=10 r2<=7, 24 systems: no admissible point
+  pinch k=5 l=3 [(5, 3), (5, -2), (3, -3)] (1, 1, -1) F1=a^8 + 8*b*a^7 - 28*b^2*a^6 - 56*b^3*a^5 + 70*b^4*a^4 + 56*b^5*a^3 - 28*b^6*a^2 - 8*b^7*a + b^8 F2=a^4 - 4*b*a^3 - 14*b^2*a^2 - 4*b^3*a + b^4 deg 8,4: r1<=10 r2<=7, 24 systems: no admissible point
+  pinch k=5 l=3 [(5, 3), (5, -2), (3, -3)] (1, 1, -1) F1=a^8 - 8*b*a^7 - 28*b^2*a^6 + 56*b^3*a^5 + 70*b^4*a^4 - 56*b^5*a^3 - 28*b^6*a^2 + 8*b^7*a + b^8 F2=a^4 + 4*b*a^3 - 14*b^2*a^2 + 4*b^3*a + b^4 deg 8,4: r1<=10 r2<=7, 24 systems: no admissible point
+  pinch k=5 l=3 [(5, 3), (5, -2), (3, -3)] (1, 1, -1) F1=a^8 - 8*b*a^7 - 28*b^2*a^6 + 56*b^3*a^5 + 70*b^4*a^4 - 56*b^5*a^3 - 28*b^6*a^2 + 8*b^7*a + b^8 F2=a^4 - 4*b*a^3 - 14*b^2*a^2 - 4*b^3*a + b^4 deg 8,4: r1<=10 r2<=7, 24 systems: no admissible point
+near-ties: 0

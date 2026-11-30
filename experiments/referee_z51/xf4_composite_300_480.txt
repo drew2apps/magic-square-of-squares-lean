@@ -1,0 +1,7 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+Written by an AI model (z51), not read by a person.
+range 300 <= max(r, |s|) < 480; composite b, all primes 7 mod 8; |a|, k prime
+('a = 1 mod 16', 'product +1', 'ok') 274
+('a = 1 mod 16', 'product -1', 'ok') 253
+('a = 9 mod 16', 'ok') 517
+# matches

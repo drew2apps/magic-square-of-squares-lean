@@ -1,0 +1,31 @@
+# Written by an AI model (X7), not read by a person.
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+x^3-x : dim Sel2 = 2  dim E[2](Q) = 2  Sel rank bound = 0  | ellrank [r,R,s] = 0 0 0
+x^3+1 : dim Sel2 = 1  dim E[2](Q) = 1  Sel rank bound = 0  | ellrank [r,R,s] = 0 0 0
+x^3-2 : dim Sel2 = 1  dim E[2](Q) = 0  Sel rank bound = 1  | ellrank [r,R,s] = 1 1 0
+x^3+17 : dim Sel2 = 2  dim E[2](Q) = 0  Sel rank bound = 2  | ellrank [r,R,s] = 2 2 0
+x^3-x+1 : dim Sel2 = 1  dim E[2](Q) = 0  Sel rank bound = 1  | ellrank [r,R,s] = 1 1 0
+x^3+x^2-2*x-1+0 : dim Sel2 = 1  dim E[2](Q) = 0  Sel rank bound = 1  | ellrank [r,R,s] = 1 1 0
+x^3-43*x+166 : dim Sel2 = 0  dim E[2](Q) = 0  Sel rank bound = 0  | ellrank [r,R,s] = 0 0 0
+x^3-7*x+6 : dim Sel2 = 2  dim E[2](Q) = 2  Sel rank bound = 0  | ellrank [r,R,s] = 0 0 0
+x^3+5*x : dim Sel2 = 2  dim E[2](Q) = 1  Sel rank bound = 1  | ellrank [r,R,s] = 1 1 0
+x^3-5 : dim Sel2 = 0  dim E[2](Q) = 0  Sel rank bound = 0  | ellrank [r,R,s] = 0 0 0
+x^3-11*x+3 : dim Sel2 = 1  dim E[2](Q) = 0  Sel rank bound = 1  | ellrank [r,R,s] = 1 1 0
+x^3+3*x^2+3 : dim Sel2 = 0  dim E[2](Q) = 0  Sel rank bound = 0  | ellrank [r,R,s] = 0 0 0
+x^3-1001 : dim Sel2 = 1  dim E[2](Q) = 0  Sel rank bound = 1  | ellrank [r,R,s] = 1 1 0
+571a1 conductor 571 ellrank [0, 0, 2]
+  our dim Sel2 2 E[2] 0
+x^5-x+1 : Sel rank bound 2 ; rational points (height<=1000): 10
+x*(x-1)*(x-2)*(x-3)*(x-4) : Sel rank bound 0 ; rational points (height<=1000): 5
+x^5+x^3+1 : Sel rank bound 1 ; rational points (height<=1000): 4
+x^5-2*x^4+3*x^3-x+1 : Sel rank bound 1 ; rational points (height<=1000): 2
+x^5-1 : Sel rank bound 1 ; points (height<=3000): [['1', '0']]
+x^5+1 : Sel rank bound 0 ; points (height<=3000): [['-1', '0'], ['0', '1'], ['0', '-1']]
+x^5+x : Sel rank bound 1 ; points (height<=3000): [['0', '0']]
+x^5-2 : Sel rank bound 0 ; points (height<=3000): []
+x^5+5*x^3+3*x : Sel rank bound 2 ; points (height<=3000): [['0', '0'], ['1', '3'], ['1', '-3']]
+x^5-3*x^3+x^2+2 : Sel rank bound 1 ; points (height<=3000): [['1', '1'], ['1', '-1']]
+x^5 - 9*x^4 + 37*x^3 - 47*x^2 + 26*x + 1 : lower bound from known points 4 ; Sel rank bound 4
+x^5 + x^4 - 5*x^3 - 6*x^2 + 4*x + 9 : lower bound from known points 4 ; Sel rank bound 4
+x^7 - 6*x^6 + 68*x^4 - 81*x^3 - 62*x^2 + 80*x + 25 : lower bound from known points 6 ; Sel rank bound 7
+# end

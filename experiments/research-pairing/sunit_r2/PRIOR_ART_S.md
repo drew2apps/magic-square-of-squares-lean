@@ -102,7 +102,7 @@ of the centre, none on prime powers.
 
 2.7 **Not found in 2.1 to 2.6** (a bounded search, not a novelty claim): Theorem S2's shapes (2a), (2b) with their
 divisibilities, rules I, P, Q, E, the table of open supports, and the reduction of `e = p²q`, all for seven squares,
-where the two-prime case is open in every source read; the finiteness statement of Theorem S (2.2 has the S-unit
+where the two-prime case is open in every source read (apart from small exponents: github.com/Igkerdouki/magic-square-congrua (public 7 Sep 2026; computer-assisted, unaudited) claims no seven-square configuration with centre root `p²q` (all primes), and `p³q`, `p²q²` partially (12 and 78 relations open) (review z44)); the finiteness statement of Theorem S (2.2 has the S-unit
 equation, not a finiteness theorem). Round 8 also found no source for "three Pythagorean triangles with a common
 hypotenuse and areas `Δ_1 + Δ_2 = Δ_3`" (the seven-square configuration in other words: `x = 4·area`); it is the
 magic hourglass of 2.1, and 2.2 cites MathOverflow question 269278 (2017) for it (not opened). In this repository

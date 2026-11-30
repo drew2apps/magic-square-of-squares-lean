@@ -1,0 +1,10 @@
+1. Frey map identity: True
+2. g(x) = c^2/x: True
+3. O equation: -(-p**4 + 6*p**2*q**2 - q**4 + x)*(p**4 - 6*p**2*q**2 + q**4 + x) | roots x: [-p**4 + 6*p**2*q**2 - q**4, p**4 - 6*p**2*q**2 + q**4] | t = i s: [oo, 0]
+3. T1 equation: 2*(p**2 - 2*p*q - q**2)**2*(p**2 + 2*p*q - q**2)**2 | roots x: [] | t = i s: []
+3. T2 equation: (p**2 + 2*p*q - q**2)**2*(p**8 - 12*p**6*q**2 + 38*p**4*q**4 - 12*p**2*q**6 + q**8 + x**2) | roots x: [I*(-p**4 + 6*p**2*q**2 - q**4), I*(p**4 - 6*p**2*q**2 + q**4)] | t = i s: [1, -1]
+3. T3 equation: -(p**2 - 2*p*q - q**2)**2*(p**8 - 12*p**6*q**2 + 38*p**4*q**4 - 12*p**2*q**6 + q**8 + x**2) | roots x: [I*(-p**4 + 6*p**2*q**2 - q**4), I*(p**4 - 6*p**2*q**2 + q**4)] | t = i s: [1, -1]
+   special point x = 0 : t = -I
+   special point x = -(p**2 + 2*p*q - q**2)**2 : t = I*(p**2 - q**2)/(2*p*q)
+   special point x = (p**2 - 2*p*q - q**2)**2 : t = -2*I*p*q/(p**2 - q**2)
+   special point x = oo : s = 1, t = i

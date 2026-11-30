@@ -1,0 +1,3 @@
+start: config experiments/research-pairing/weak_form_tau/lg_sieve_cfg/ctlB_17.cfg X0 0 X1 20000 W 2011100 slots 5 tests 2 lattices from 0
+done: lattices in the configuration 48, processed 48, rows 328, points 2414, written 1233, non-coprime passing 1181
+stages: 3:2414 3:2414

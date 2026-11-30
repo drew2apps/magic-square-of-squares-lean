@@ -1,0 +1,59 @@
+Written by an AI model, not read by a person.
+Residual supports, k <= 6, l <= 6, one representative per sigma <-> sigmabar class, after round 13b (seven_goal_eliminations).
+Columns as in residual_k6_l6_round13.txt; new: 'r13b CLOSED 7G-E(methods)' with methods among C2 (the sweep), pinch
+  (statement 7C-P, strip type I), stripII, stripIII (statement 7G-S), enum (7G-E-4: bounded alternative enumerated);
+  OPEN[cone] = some pair of first-step factors gives a genuine cone (no other reason for OPEN occurs on non-side supports).
+1 5 | (1, -5) (1, 5) (1, -4) | 2a pi-side (k, beta) | (1, 1, 1):OPEN-side(mu = +3); (1, 1, -1):r13 CLOSED 7G-M-1a; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M
+1 6 | (1, -6) (1, 6) (1, -5) | 2a pi-side (k, beta) | (1, 1, 1):OPEN-side(mu = +3); (1, 1, -1):r13 CLOSED 7G-M-1a; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M
+2 5 | (2, -5) (2, 5) (2, -4) | 2a pi-side (k, beta) | (1, 1, 1):OPEN-side(mu = +3); (1, 1, -1):r13 CLOSED 7G-M-1a; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M
+2 6 | (2, -6) (2, 6) (2, -5) | 2a pi-side (k, beta) | (1, 1, 1):OPEN-side(mu = +3); (1, 1, -1):r13 CLOSED 7G-M-1a; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M
+3 4 | (3, 4) (3, -3) (2, -4) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+3 5 | (3, 5) (3, -4) (2, -5) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+3 6 | (3, 6) (3, -5) (2, -6) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+3 6 | (3, -6) (3, 6) (3, -5) | 2a pi-side (k, beta) | (1, 1, 1):OPEN-side(mu = +3); (1, 1, -1):r13 CLOSED 7G-M-1a; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M
+4 3 | (4, 3) (4, -2) (3, -3) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+4 4 | (4, 4) (4, -3) (3, -4) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+4 4 | (4, -4) (4, 4) (3, -3) | 2a interior | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+4 5 | (4, 5) (4, -4) (3, -5) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+4 5 | (4, 5) (4, -3) (3, -5) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+4 5 | (4, -5) (4, 5) (3, -4) | 2a interior | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):r13b CLOSED 7G-E(C2+stripIII); (1, -1, -1):r13b CLOSED 7G-E(C2+stripIII)
+4 5 | (4, -5) (4, 5) (4, -4) | 2a pi-side (k, beta) | (1, 1, 1):OPEN-side(mu = +3); (1, 1, -1):r13 CLOSED 7G-M-1a; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M
+4 6 | (4, 6) (4, -5) (3, -6) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+4 6 | (4, 6) (4, -4) (3, -6) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):7C-C2; (1, -1, -1):7C-C2
+4 6 | (4, -6) (4, 6) (3, -5) | 2a interior | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):7C-proof; (1, -1, -1):7C-proof
+4 6 | (4, -6) (4, 6) (4, -5) | 2a pi-side (k, beta) | (1, 1, 1):OPEN-side(mu = +3); (1, 1, -1):r13 CLOSED 7G-M-1a; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M
+5 1 | (5, -1) (5, 1) (4, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):OPEN-side(mu = +3); (1, -1, -1):r13 CLOSED 7G-M-1a
+5 2 | (5, -2) (5, 2) (4, -2) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):OPEN-side(mu = +3); (1, -1, -1):r13 CLOSED 7G-M-1a
+5 3 | (5, 3) (5, -2) (4, -3) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+5 4 | (5, 4) (5, -3) (3, -4) | 2b | (1, 1, 1):r10 CLOSED; (1, 1, -1):OPEN[cone]; (1, -1, 1):r10 CLOSED; (1, -1, -1):OPEN[cone]
+5 4 | (5, -4) (5, 4) (4, -4) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):OPEN-side(mu = +3); (1, -1, -1):r13 CLOSED 7G-M-1a
+5 4 | (5, 4) (5, -3) (4, -4) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+5 4 | (5, -4) (5, 4) (4, -3) | 2a interior | (1, 1, 1):r13b CLOSED 7G-E(C2+stripII); (1, 1, -1):r13b CLOSED 7G-E(C2+stripII); (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+5 5 | (5, -5) (5, 5) (4, -5) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):OPEN-side(mu = +3); (1, -1, -1):r13 CLOSED 7G-M-1a
+5 5 | (5, 5) (5, -4) (4, -5) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+5 5 | (5, -5) (5, 5) (4, -4) | 2a interior | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+5 5 | (5, -5) (5, 5) (5, -4) | 2a pi-side (k, beta) | (1, 1, 1):OPEN-side(mu = +3); (1, 1, -1):r13 CLOSED 7G-M-1a; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M
+5 6 | (5, 6) (5, -5) (3, -6) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+5 6 | (5, 6) (5, -5) (4, -6) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):r13b CLOSED 7G-E(C2+enum); (1, -1, -1):r13b CLOSED 7G-E(C2+enum)
+5 6 | (5, -6) (5, 6) (4, -5) | 2a interior | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):r13b CLOSED 7G-E(C2+stripIII); (1, -1, -1):r13b CLOSED 7G-E(C2+stripIII)
+5 6 | (5, -6) (5, 6) (5, -5) | 2a pi-side (k, beta) | (1, 1, 1):OPEN-side(mu = +3); (1, 1, -1):r13 CLOSED 7G-M-1a; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M
+6 1 | (6, -1) (6, 1) (5, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):OPEN-side(mu = +3); (1, -1, -1):r13 CLOSED 7G-M-1a
+6 2 | (6, -2) (6, 2) (5, -2) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):OPEN-side(mu = +3); (1, -1, -1):r13 CLOSED 7G-M-1a
+6 3 | (6, -3) (6, 3) (5, -3) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):OPEN-side(mu = +3); (1, -1, -1):r13 CLOSED 7G-M-1a
+6 3 | (6, 3) (6, -2) (5, -3) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+6 4 | (6, 4) (6, -3) (4, -4) | 2b | (1, 1, 1):7C-C2; (1, 1, -1):OPEN[cone]; (1, -1, 1):7C-C2; (1, -1, -1):OPEN[cone]
+6 4 | (6, -4) (6, 4) (5, -4) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):OPEN-side(mu = +3); (1, -1, -1):r13 CLOSED 7G-M-1a
+6 4 | (6, 4) (6, -3) (5, -4) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+6 4 | (6, -4) (6, 4) (5, -3) | 2a interior | (1, 1, 1):7C-proof; (1, 1, -1):7C-proof; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, 1, 1):r13b CLOSED 7G-E(C2+enum); (1, 1, -1):OPEN[cone]; (1, -1, 1):r13b CLOSED 7G-E(C2+enum); (1, -1, -1):OPEN[cone]
+6 5 | (6, -5) (6, 5) (5, -5) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):OPEN-side(mu = +3); (1, -1, -1):r13 CLOSED 7G-M-1a
+6 5 | (6, 5) (6, -4) (5, -5) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+6 5 | (6, 5) (6, -3) (5, -5) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+6 5 | (6, -5) (6, 5) (5, -4) | 2a interior | (1, 1, 1):r13b CLOSED 7G-E(C2+stripII); (1, 1, -1):r13b CLOSED 7G-E(C2+stripII); (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+6 6 | (6, 6) (6, -5) (4, -6) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+6 6 | (6, -6) (6, 6) (5, -6) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):OPEN-side(mu = +3); (1, -1, -1):r13 CLOSED 7G-M-1a
+6 6 | (6, 6) (6, -5) (5, -6) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+6 6 | (6, 6) (6, -4) (5, -6) | 2b | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+6 6 | (6, -6) (6, 6) (5, -5) | 2a interior | (1, 1, 1):OPEN[cone]; (1, 1, -1):OPEN[cone]; (1, -1, 1):OPEN[cone]; (1, -1, -1):OPEN[cone]
+6 6 | (6, -6) (6, 6) (6, -5) | 2a pi-side (k, beta) | (1, 1, 1):OPEN-side(mu = +3); (1, 1, -1):r13 CLOSED 7G-M-1a; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M

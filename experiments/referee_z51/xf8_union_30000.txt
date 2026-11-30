@@ -1,0 +1,30 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+Written by an AI model (z51), not read by a person.
+ratios                                                                 5356
+R1                                                                     2030
+R1 or P                                                                2078
+rank0 (R1, P, XF4 composite)                                           2153
+A                                                                      3051
+A'                                                                     4412
+S3                                                                     3436
+A implies S3 fails at                                                  0
+S3 and not A                                                           385
+S3 and not A'                                                          158
+A' and not S3                                                          1134
+U = A and R1                                                           1162
+U with P = A and (R1 or P)                                             1165
+U' = A' and R1                                                         1695
+XF8 = S3 and rank0                                                     1331
+XF8 with R1 only                                                       1306
+XF8 not in U'                                                          79
+U' not in XF8                                                          443
+union U' + XF8                                                         1774
+union with the pairing law on both class sides: (A' or S3) and rank0   1838
+rank0 but neither class law                                            315
+census ratio {"M": 195, "N": 28, "r": 14, "s": 1, "R1": true, "P": true, "XF4c": false, "A": false, "Ap": true, "S3": false}
+census ratio {"M": 440, "N": 279, "r": 20, "s": 11, "R1": false, "P": false, "XF4c": false, "A": false, "Ap": true, "S3": false}
+census ratio {"M": 609, "N": 200, "r": 25, "s": 4, "R1": false, "P": false, "XF4c": false, "A": true, "Ap": true, "S3": true}
+census ratio {"M": 627, "N": 364, "r": 26, "s": 7, "R1": false, "P": false, "XF4c": false, "A": true, "Ap": true, "S3": true}
+census ratio {"M": 861, "N": 620, "r": 31, "s": 10, "R1": false, "P": false, "XF4c": false, "A": false, "Ap": false, "S3": false}
+run time 46 s
+# matches

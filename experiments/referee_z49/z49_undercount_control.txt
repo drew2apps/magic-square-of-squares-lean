@@ -1,0 +1,10 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+# Written by an AI model (z49), not read by a person.
+g2: x^5 - 5x^3 + 4x + 1 : descent bound rank <= 3 (dim Sel 3); rank >= 2 from 5-adic logs of the points x in [-2, -1, 0, 1, 2]; consistent: True; 1.3s
+g3: x(x^2-1)(x^2-4)(x^2-9) + 1 : descent bound rank <= 7 (dim Sel 7); rank >= 3 from 5-adic logs of the points x in [-3, -2, -1, 0, 1, 2, 3]; consistent: True; 15.8s
+g2: x^5 - x + 1 : descent bound rank <= 2 (dim Sel 2); rank >= 2 from 5-adic logs of the points x in [-1, 0, 1]; consistent: True; 0.5s
+# end
+
+real	0m18.615s
+user	0m18.376s
+sys	0m0.100s

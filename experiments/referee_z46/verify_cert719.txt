@@ -1,0 +1,5 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+phi: curve x(x^2 + -179676 x + 408405464644): 32 classes, Selmer [1, 102101366161]; all 30 exclusions re-verified (enumeration mod M and disc method at p, or the real place); Selmer classes soluble at all of [2, 5, 11, 157, 241, 719, 2698453] and R
+phihat: curve x(x^2 + 359352 x + -1601338393600): 32 classes, Selmer [1, -1]; all 30 exclusions re-verified (enumeration mod M and disc method at p, or the real place); Selmer classes soluble at all of [2, 5, 11, 157, 241, 719, 2698453] and R
+images of (0,0): b = 408405464644 (class 102101366161), b' = -1601338393600 (class -1)
+verify_cert719 OK

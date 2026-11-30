@@ -1,0 +1,53 @@
+Written by an AI model, not read by a person.  Output of mod8.py
+part 1: classes of odd norm modulo 8: 32; with gamma^4 != 1 (mod 8): 0
+part 2: families (K <= 16): 480; (family, class) cases: 15360; U != 1 + e1 + e3 (mod 8): 0
+part 3: exact values of U on Gaussian primes above p < 2000 (147 primes, 4 orientations, 5 pairs (K, AL), 4 sign pairs): 11760 cases; failures: 0
+part 4: U = 3 Y^{4L} (mod 16), e1 = e3 = +1, AL = K - 1
+  K = 5: even coordinate of X = 0 (mod 4): solvable [True];  = 2 (mod 4): solvable [False];  (L mod 2, even coordinate of Y mod 4) that occur: [(0, 0), (0, 2), (1, 0)]
+  K = 6: even coordinate of X = 0 (mod 4): solvable [True];  = 2 (mod 4): solvable [False];  (L mod 2, even coordinate of Y mod 4) that occur: [(0, 0), (0, 2), (1, 0)]
+part 5: seven_cyclotomic/residual_k6_l6_round12.txt: supports with an open side pattern: 20; open side sign patterns: 40; removed by 7G-M-1a: 20; left with e3 = +1, gcd = 1: 20; supports with no open side pattern left: 0
+  1 5 | (1, -5) (1, 5) (1, -4) | signs (1, 1, 1) | pi-side (K, AL, e1, e3) = (5, 4, +1, +1) | open, now mu = +3^j (j odd)
+  1 5 | (1, -5) (1, 5) (1, -4) | signs (1, 1, -1) | pi-side (K, AL, e1, e3) = (5, 4, +1, -1) | CLOSED 7G-M-1a (mu = 1 mod 8)
+  1 6 | (1, -6) (1, 6) (1, -5) | signs (1, 1, 1) | pi-side (K, AL, e1, e3) = (6, 5, +1, +1) | open, now mu = +3^j (j odd)
+  1 6 | (1, -6) (1, 6) (1, -5) | signs (1, 1, -1) | pi-side (K, AL, e1, e3) = (6, 5, +1, -1) | CLOSED 7G-M-1a (mu = 1 mod 8)
+  2 5 | (2, -5) (2, 5) (2, -4) | signs (1, 1, 1) | pi-side (K, AL, e1, e3) = (5, 4, +1, +1) | open, now mu = +3^j (j odd)
+  2 5 | (2, -5) (2, 5) (2, -4) | signs (1, 1, -1) | pi-side (K, AL, e1, e3) = (5, 4, +1, -1) | CLOSED 7G-M-1a (mu = 1 mod 8)
+  2 6 | (2, -6) (2, 6) (2, -5) | signs (1, 1, 1) | pi-side (K, AL, e1, e3) = (6, 5, +1, +1) | open, now mu = +3^j (j odd)
+  2 6 | (2, -6) (2, 6) (2, -5) | signs (1, 1, -1) | pi-side (K, AL, e1, e3) = (6, 5, +1, -1) | CLOSED 7G-M-1a (mu = 1 mod 8)
+  3 6 | (3, -6) (3, 6) (3, -5) | signs (1, 1, 1) | pi-side (K, AL, e1, e3) = (6, 5, +1, +1) | open, now mu = +3^j (j odd)
+  3 6 | (3, -6) (3, 6) (3, -5) | signs (1, 1, -1) | pi-side (K, AL, e1, e3) = (6, 5, +1, -1) | CLOSED 7G-M-1a (mu = 1 mod 8)
+  4 5 | (4, -5) (4, 5) (4, -4) | signs (1, 1, 1) | pi-side (K, AL, e1, e3) = (5, 4, +1, +1) | open, now mu = +3^j (j odd)
+  4 5 | (4, -5) (4, 5) (4, -4) | signs (1, 1, -1) | pi-side (K, AL, e1, e3) = (5, 4, +1, -1) | CLOSED 7G-M-1a (mu = 1 mod 8)
+  4 6 | (4, -6) (4, 6) (4, -5) | signs (1, 1, 1) | pi-side (K, AL, e1, e3) = (6, 5, +1, +1) | open, now mu = +3^j (j odd)
+  4 6 | (4, -6) (4, 6) (4, -5) | signs (1, 1, -1) | pi-side (K, AL, e1, e3) = (6, 5, +1, -1) | CLOSED 7G-M-1a (mu = 1 mod 8)
+  5 1 | (5, -1) (5, 1) (4, -1) | signs (1, -1, 1) | sigma-side (K, AL, e1, e3) = (5, 4, +1, +1) | open, now mu = +3^j (j odd)
+  5 1 | (5, -1) (5, 1) (4, -1) | signs (1, -1, -1) | sigma-side (K, AL, e1, e3) = (5, 4, +1, -1) | CLOSED 7G-M-1a (mu = 1 mod 8)
+  5 2 | (5, -2) (5, 2) (4, -2) | signs (1, -1, 1) | sigma-side (K, AL, e1, e3) = (5, 4, +1, +1) | open, now mu = +3^j (j odd)
+  5 2 | (5, -2) (5, 2) (4, -2) | signs (1, -1, -1) | sigma-side (K, AL, e1, e3) = (5, 4, +1, -1) | CLOSED 7G-M-1a (mu = 1 mod 8)
+  5 4 | (5, -4) (5, 4) (4, -4) | signs (1, -1, 1) | sigma-side (K, AL, e1, e3) = (5, 4, +1, +1) | open, now mu = +3^j (j odd)
+  5 4 | (5, -4) (5, 4) (4, -4) | signs (1, -1, -1) | sigma-side (K, AL, e1, e3) = (5, 4, +1, -1) | CLOSED 7G-M-1a (mu = 1 mod 8)
+  5 5 | (5, -5) (5, 5) (4, -5) | signs (1, -1, 1) | sigma-side (K, AL, e1, e3) = (5, 4, +1, +1) | open, now mu = +3^j (j odd)
+  5 5 | (5, -5) (5, 5) (4, -5) | signs (1, -1, -1) | sigma-side (K, AL, e1, e3) = (5, 4, +1, -1) | CLOSED 7G-M-1a (mu = 1 mod 8)
+  5 5 | (5, -5) (5, 5) (5, -4) | signs (1, 1, 1) | pi-side (K, AL, e1, e3) = (5, 4, +1, +1) | open, now mu = +3^j (j odd)
+  5 5 | (5, -5) (5, 5) (5, -4) | signs (1, 1, -1) | pi-side (K, AL, e1, e3) = (5, 4, +1, -1) | CLOSED 7G-M-1a (mu = 1 mod 8)
+  5 6 | (5, -6) (5, 6) (5, -5) | signs (1, 1, 1) | pi-side (K, AL, e1, e3) = (6, 5, +1, +1) | open, now mu = +3^j (j odd)
+  5 6 | (5, -6) (5, 6) (5, -5) | signs (1, 1, -1) | pi-side (K, AL, e1, e3) = (6, 5, +1, -1) | CLOSED 7G-M-1a (mu = 1 mod 8)
+  6 1 | (6, -1) (6, 1) (5, -1) | signs (1, -1, 1) | sigma-side (K, AL, e1, e3) = (6, 5, +1, +1) | open, now mu = +3^j (j odd)
+  6 1 | (6, -1) (6, 1) (5, -1) | signs (1, -1, -1) | sigma-side (K, AL, e1, e3) = (6, 5, +1, -1) | CLOSED 7G-M-1a (mu = 1 mod 8)
+  6 2 | (6, -2) (6, 2) (5, -2) | signs (1, -1, 1) | sigma-side (K, AL, e1, e3) = (6, 5, +1, +1) | open, now mu = +3^j (j odd)
+  6 2 | (6, -2) (6, 2) (5, -2) | signs (1, -1, -1) | sigma-side (K, AL, e1, e3) = (6, 5, +1, -1) | CLOSED 7G-M-1a (mu = 1 mod 8)
+  6 3 | (6, -3) (6, 3) (5, -3) | signs (1, -1, 1) | sigma-side (K, AL, e1, e3) = (6, 5, +1, +1) | open, now mu = +3^j (j odd)
+  6 3 | (6, -3) (6, 3) (5, -3) | signs (1, -1, -1) | sigma-side (K, AL, e1, e3) = (6, 5, +1, -1) | CLOSED 7G-M-1a (mu = 1 mod 8)
+  6 4 | (6, -4) (6, 4) (5, -4) | signs (1, -1, 1) | sigma-side (K, AL, e1, e3) = (6, 5, +1, +1) | open, now mu = +3^j (j odd)
+  6 4 | (6, -4) (6, 4) (5, -4) | signs (1, -1, -1) | sigma-side (K, AL, e1, e3) = (6, 5, +1, -1) | CLOSED 7G-M-1a (mu = 1 mod 8)
+  6 5 | (6, -5) (6, 5) (5, -5) | signs (1, -1, 1) | sigma-side (K, AL, e1, e3) = (6, 5, +1, +1) | open, now mu = +3^j (j odd)
+  6 5 | (6, -5) (6, 5) (5, -5) | signs (1, -1, -1) | sigma-side (K, AL, e1, e3) = (6, 5, +1, -1) | CLOSED 7G-M-1a (mu = 1 mod 8)
+  6 6 | (6, -6) (6, 6) (5, -6) | signs (1, -1, 1) | sigma-side (K, AL, e1, e3) = (6, 5, +1, +1) | open, now mu = +3^j (j odd)
+  6 6 | (6, -6) (6, 6) (5, -6) | signs (1, -1, -1) | sigma-side (K, AL, e1, e3) = (6, 5, +1, -1) | CLOSED 7G-M-1a (mu = 1 mod 8)
+  6 6 | (6, -6) (6, 6) (6, -5) | signs (1, 1, 1) | pi-side (K, AL, e1, e3) = (6, 5, +1, +1) | open, now mu = +3^j (j odd)
+  6 6 | (6, -6) (6, 6) (6, -5) | signs (1, 1, -1) | pi-side (K, AL, e1, e3) = (6, 5, +1, -1) | CLOSED 7G-M-1a (mu = 1 mod 8)
+part 5: hourglass_long_shots/input_residual_k10_l2.txt: supports with an open side pattern: 24; open side sign patterns: 40; removed by 7G-M-1a: 8; left with e3 = +1, gcd = 1: 12; supports with no open side pattern left: 0
+part 5: hourglass_long_shots/input_residual_k16_l1.txt: supports with an open side pattern: 32; open side sign patterns: 54; removed by 7G-M-1a: 12; left with e3 = +1, gcd = 1: 18; supports with no open side pattern left: 0
+part 6: classes X modulo 27 with norm = 1 (mod 3): 324; K = 5, 6: 'Im U = 0 (mod 9)' differs from '9 | a0 or 9 | b0' in 0 cases; classes Y modulo 9 prime to 3 with Im(3 Y^(4L)) != 0 (mod 9): 0
+        primes p = 1 (mod 24), p < 200000: 2212; '3 is a 4th power mod p' differs from '3 | even coordinate', or even coordinate != 0 (mod 4): 0 cases; primes meeting all local conditions of 7G-M-2: 346 of the 8977 primes = 1 (mod 4) below 200000
+# matches

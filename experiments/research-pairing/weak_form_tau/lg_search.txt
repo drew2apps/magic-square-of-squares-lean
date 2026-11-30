@@ -1,0 +1,25 @@
+check: good residues at p = 3 mod 8, p < 200: 968 residues, 0 killed
+check: tables against ll_lib.exact_allowed, all residues 1..p-1, 11 <= p <= 61: 467 cases, 0 differ
+
+PART 1.  4 | m, 25 | m^2+n^2, 7 | m^2-n^2, coprime, non-degenerate, m <= 20000: 337125 ratios
+  pass each class separately: mn 137505 (0.4079), m2-n2 153170 (0.4543), m2+n2 156068 (0.4629), Q1 63367 (0.1880), Q2 143090 (0.4244)
+  pass all five bad-prime classes: observed 1419; product of the five frequencies times N: 2307.4
+  first failing class (order mn, m2-n2, m2+n2, Q1, Q2): mn 199620, m2-n2 76873, m2+n2 34940, Q1 22421, Q2 1852
+  cross-check: ll_lib.exact_allowed at every bad prime 7 < p < 1500 of these ratios: 7621 (ratio, prime) cases, 0 fail
+  good primes on these 1419 ratios: killed first at 17: 779, 23: 212, 29: 271, 31: 90, 37: 42, 41: 15, 47: 1, 53: 6, 61: 2, 97: 1
+  per prime (ratios reaching it with the prime good: passed / reached; exact density of passing good residues):
+    17: 408/1187 (0.333), 23: 313/525 (0.600), 29: 116/387 (0.333), 31: 50/140 (0.429), 37: 19/61 (0.333), 41: 9/24 (0.333), 47: 8/9 (0.818), 53: 3/9 (0.500), 61: 0/2 (0.250), 71: 1/1 (1.000), 73: 1/1 (0.333)
+  RATIOS PASSING EVERY PRIME (closed forms at bad primes, good primes in the window): 0 []
+
+PART 2.  exact local densities f_p = (passing residues)/(p + 1), bad residues by the closed forms (valuation 1)
+  cumulative product over 11 <= p <= P: 13: 2.86e-01, 17: 9.52e-02, 29: 2.12e-02, 37: 2.78e-03, 41: 9.28e-04, 53: 3.72e-04, 61: 1.08e-04, 73: 3.21e-05, 97: 4.46e-06, 101: 1.49e-06, 197: 1.69e-09, 397: 2.65e-12, 601: 2.27e-13, 797: 5.45e-14, 997: 2.59e-14, 1153: 1.55e-14
+  ratios of Part 1 passing every table prime 11..1153: observed 0, expected N * product = 5.23e-09
+    primes 11..17: observed 32779, expected 32107.1
+    primes 11..29: observed 7250, expected 7134.9
+    primes 11..41: observed 290, expected 312.9
+    primes 11..61: observed 40, expected 36.5
+
+PART 3.  every m <= 60000 (25 | m^2+n^2, 7 | m^2-n^2, coprime, non-degenerate): 18234762 ratios; 0 pass every table prime 11..1153
+  table survivors by 2-adic class: {} ; passing every odd prime: {}
+  expected number of table survivors from the densities: 2.83e-07
+# matches

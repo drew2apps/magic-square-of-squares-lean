@@ -1,0 +1,8 @@
+Written by an AI model (z43), not read by a person.
+(195,28) S = 38809; |D_j| = [32, 32, 2, 8, 8]; tuples = 131072
+  spec exponents: 2^6:2048 3^2:512 5^2:16 7^2:8 17^1:4 37^2:2  survivors: ['(1, i, -1+i, 223+223i, -167+167i)', '(1, i, 1+i, -167+167i, 223+223i)']
+  all N = 1 (2: N = 3): 2^3:2048 3^1:512 5^1:32 7^1:24 17^1:8 37^1:2  survivors: ['(1, i, -1+i, 223+223i, -167+167i)', '(1, i, 1+i, -167+167i, 223+223i)']
+  spec, but 37^1: 2^6:2048 3^2:512 5^2:16 7^2:8 17^1:4 37^1:2  survivors: ['(1, i, -1+i, 223+223i, -167+167i)', '(1, i, 1+i, -167+167i, 223+223i)']
+  example: tuple (1, 15i, 1+i, -1+i, 1+i) survives 2^6 and is excluded at 3^2: for none of the 72 primitive pairs (u, v) mod 9 is every l_j(u, v) in delta_j * (Z[i]/9)^2 (exhaustive; 1536 such tuples).
+    first failing form over the 72 pairs (index j: count): {0: 18, 1: 48, 2: 6}
+# time 1.7 s

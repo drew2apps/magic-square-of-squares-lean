@@ -1,0 +1,12 @@
+p = 61: class counts / expected: pass classes ['6:0.9971', '7:0.9966', '8:1.0019', '10:1.0010', '11:1.0045', '13:1.0016', '14:1.0025', '17:0.9960', '24:1.0036', '26:1.0012', '33:1.0023', '34:0.9960', '38:0.9902', '42:0.8417', '43:0.9973', '45:1.0067', '50:0.9949', '52:1.0008']; fail classes min 0.9788 max 1.0187; chi2 = 152.1 on 61 dof
+with the class of (4:3) mod p removed (expected from the other classes):
+  p = 13: pass  76164 of 313870, expected  76146.0 (z = +0.08); class of (4:3) holds 0.9657 of the expected share
+  p = 17: pass  93880 of 319292, expected  93909.4 (z = -0.11); class of (4:3) holds 0.9522 of the expected share
+  p = 23: pass 211161 of 323996, expected 211301.7 (z = -0.52); class of (4:3) holds 0.9347 of the expected share
+  p = 29: pass 101478 of 326985, expected 101478.1 (z = -0.00); class of (4:3) holds 0.9023 of the expected share
+  p = 31: pass 158357 of 327592, expected 158512.3 (z = -0.54); class of (4:3) holds 0.9049 of the expected share
+  p = 37: pass  80088 of 329225, expected  80081.8 (z = +0.03); class of (4:3) holds 0.8905 of the expected share
+  p = 41: pass 104653 of 330107, expected 104668.1 (z = -0.06); class of (4:3) holds 0.8743 of the expected share
+  p = 47: pass 274624 of 331045, expected 274696.9 (z = -0.34); class of (4:3) holds 0.8657 of the expected share
+  p = 53: pass 156505 of 331757, expected 156489.2 (z = +0.06); class of (4:3) holds 0.8598 of the expected share
+  p = 61: pass  92407 of 332548, expected  92677.3 (z = -1.05); class of (4:3) holds 0.8417 of the expected share

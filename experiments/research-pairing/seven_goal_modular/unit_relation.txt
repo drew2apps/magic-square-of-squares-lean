@@ -1,0 +1,22 @@
+Written by an AI model, not read by a person.  Output of unit_relation.py
+k = 5: candidate triples (after the degree rules): 77969; passing the modular test: 40; dependent triples: 8 (6 without T, T*; 2 with T or T*)
+  small letters only:   {(z+1)*(z-1),  1,  z^2}
+  small letters only:   {(z+1),  (z-1),  1}
+  small letters only:   {(z+1),  (z-1),  z}
+  small letters only:   {(z+1),  1,  z}
+  small letters only:   {(z+1)^2,  (z-1)^2,  z}
+  small letters only:   {(z-1),  1,  z}
+  with T or T*:         {(z+1)*(z-1)*z^18,  1,  T}
+  with T or T*:         {(z+1)*(z-1),  T*,  z^20}
+  relations not involving z - 1, z + 1 (units for S0 = {0, inf} + roots of T, T*): 0
+k = 6: candidate triples (after the degree rules): 113135; passing the modular test: 40; dependent triples: 8 (6 without T, T*; 2 with T or T*)
+  small letters only:   {(z+1)*(z-1),  1,  z^2}
+  small letters only:   {(z+1),  (z-1),  1}
+  small letters only:   {(z+1),  (z-1),  z}
+  small letters only:   {(z+1),  1,  z}
+  small letters only:   {(z+1)^2,  (z-1)^2,  z}
+  small letters only:   {(z-1),  1,  z}
+  with T or T*:         {(z+1)*(z-1)*z^22,  1,  T}
+  with T or T*:         {(z+1)*(z-1),  T*,  z^24}
+  relations not involving z - 1, z + 1 (units for S0 = {0, inf} + roots of T, T*): 0
+# matches

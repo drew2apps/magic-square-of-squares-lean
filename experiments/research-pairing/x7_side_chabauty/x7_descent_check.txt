@@ -1,0 +1,13 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+# Written by an AI model (X7), not read by a person.
+K=5 m=4  F(x+0), seed 2: dim Sel = 2, dim J(Q)[2] = 1, rank <= 1
+K=5 m=4  F(x+0), seed 3: dim Sel = 2, dim J(Q)[2] = 1, rank <= 1
+K=5 m=4  F(x+1), seed 1: dim Sel = 2, dim J(Q)[2] = 1, rank <= 1
+K=5 m=4  F(x+3), seed 1: dim Sel = 2, dim J(Q)[2] = 1, rank <= 1
+K=5 m=4  F(x-4), seed 5: dim Sel = 2, dim J(Q)[2] = 1, rank <= 1
+K=6 m=5  F(x+0), seed 2: dim Sel = 3, dim J(Q)[2] = 1, rank <= 2
+K=6 m=5  F(x+0), seed 3: dim Sel = 3, dim J(Q)[2] = 1, rank <= 2
+K=6 m=5  F(x+1), seed 1: dim Sel = 3, dim J(Q)[2] = 1, rank <= 2
+K=6 m=5  F(x+3), seed 1: dim Sel = 3, dim J(Q)[2] = 1, rank <= 2
+K=6 m=5  F(x-4), seed 5: dim Sel = 3, dim J(Q)[2] = 1, rank <= 2
+# end

@@ -1,0 +1,20 @@
+Written by an AI model, not read by a person.
+Part A: supports examined (k, l <= 8): 7136
+    ('2a', 'S_p', 'two-term e=0') 3040
+    ('2a', 'S_q', 'two-term e=0') 3040
+    ('2b', 'S_p', 'forced') 1008
+    ('2b', 'S_p', 'two-term e=0') 1792
+    ('2b', 'S_p', 'two-term e=2j') 1296
+    ('2b', 'S_q', 'forced') 1008
+    ('2b', 'S_q', 'two-term e=0') 1792
+    ('2b', 'S_q', 'two-term e=2j') 1296
+Part B: distinct weighted relations: 4000 (each: Im S = 0, divisibility and size, for S_q and S_p; unweighted half-sum non-zero)
+Part B: weighted half-sums equal to zero (weights other than +-1): 191
+Part C: weighted relations enumerated (primes [5, 13, 17, 29], k, l <= 3, all supports, signs, orientations): 16416
+Part C: relations with the weight a unit at p or at q: 11592 ; (relation, side) pairs tested: 11640
+    ('p', 'forced') 1728
+    ('p', 'two-term e=0') 4500
+    ('p', 'two-term e=2j') 3456
+    ('q', 'two-term e=0') 1956
+Part C: largest (4k - 2j) / (Yu's bound) over the q-side cases: 6.75e-19
+# matches

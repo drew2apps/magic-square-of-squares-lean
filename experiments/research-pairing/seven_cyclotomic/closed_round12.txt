@@ -1,0 +1,237 @@
+Written by an AI model, not read by a person.
+Supports of the round-11 residual list closed in round 12, with the method per sign pattern.
+2 4 | (2, 4) (2, -3) (1, -4) | 2b | (1, 1, 1):7C-C2; (1, 1, -1):7C-C2; (1, -1, 1):7C-C2; (1, -1, -1):7C-C2
+2 4 | (2, -4) (2, 4) (1, -3) | 2a interior | (1, 1, 1):7C-pinch; (1, 1, -1):7C-pinch; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+2 5 | (2, 5) (2, -4) (1, -5) | 2b | (1, 1, 1):7C-proof; (1, 1, -1):7C-proof; (1, -1, 1):7C-proof; (1, -1, -1):7C-proof
+2 5 | (2, -5) (2, 5) (1, -4) | 2a interior | (1, 1, 1):7C-C2+pinch; (1, 1, -1):7C-C2+pinch; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+2 6 | (2, -6) (2, 6) (1, -5) | 2a interior | (1, 1, 1):7C-proof; (1, 1, -1):7C-proof; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+3 3 | (3, 3) (3, -2) (2, -3) | 2b | (1, 1, 1):7C-C2+pinch; (1, 1, -1):7C-C2+pinch; (1, -1, 1):7C-C2+pinch; (1, -1, -1):7C-C2+pinch
+3 3 | (3, -3) (3, 3) (2, -2) | 2a interior | (1, 1, 1):7C-proof; (1, 1, -1):7C-proof; (1, -1, 1):7C-proof; (1, -1, -1):7C-proof
+3 4 | (3, -4) (3, 4) (2, -3) | 2a interior | (1, 1, 1):7C-pinch; (1, 1, -1):7C-pinch; (1, -1, 1):7C-pinch; (1, -1, -1):7C-pinch
+3 5 | (3, 5) (3, -3) (2, -5) | 2b | (1, 1, 1):7C-C2+pinch; (1, 1, -1):7C-C2+pinch; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+3 5 | (3, -5) (3, 5) (3, -4) | 2a pi-side (k, beta) | (1, 1, 1):7C-C2; (1, 1, -1):7C-C2; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M
+3 6 | (3, -6) (3, 6) (2, -4) | 2a interior | (1, 1, 1):7C-proof; (1, 1, -1):7C-proof; (1, -1, 1):7C-proof; (1, -1, -1):7C-proof
+4 2 | (4, 2) (4, -1) (3, -2) | 2b | (1, 1, 1):7C-C2; (1, 1, -1):7C-C2; (1, -1, 1):7C-C2; (1, -1, -1):7C-C2
+4 2 | (4, -2) (4, 2) (3, -1) | 2a interior | (1, 1, 1):r10 CLOSED; (1, 1, -1):r10 CLOSED; (1, -1, 1):7C-pinch; (1, -1, -1):7C-pinch
+4 3 | (4, -3) (4, 3) (3, -2) | 2a interior | (1, 1, 1):7C-pinch; (1, 1, -1):7C-pinch; (1, -1, 1):7C-pinch; (1, -1, -1):7C-pinch
+4 4 | (4, 4) (4, -3) (2, -4) | 2b | (1, 1, 1):r10 CLOSED; (1, 1, -1):7C-C2; (1, -1, 1):r10 CLOSED; (1, -1, -1):7C-C2
+4 4 | (4, -4) (4, 4) (2, -3) | 2a interior | (1, 1, 1):7C-pinch; (1, 1, -1):7C-pinch; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+4 4 | (4, 4) (4, -2) (3, -4) | 2b | (1, 1, 1):7C-C2; (1, 1, -1):7C-C2; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+4 4 | (4, -4) (4, 4) (3, -2) | 2a interior | (1, 1, 1):r10 CLOSED; (1, 1, -1):r10 CLOSED; (1, -1, 1):7C-pinch; (1, -1, -1):7C-pinch
+4 5 | (4, 5) (4, -4) (2, -5) | 2b | (1, 1, 1):r10 CLOSED; (1, 1, -1):7C-proof; (1, -1, 1):r10 CLOSED; (1, -1, -1):7C-proof
+4 6 | (4, -6) (4, 6) (2, -5) | 2a interior | (1, 1, 1):7C-proof; (1, 1, -1):7C-proof; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+4 6 | (4, 6) (4, -3) (3, -6) | 2b | (1, 1, 1):7C-C2; (1, 1, -1):7C-C2; (1, -1, 1):7C-C2; (1, -1, -1):7C-C2
+4 6 | (4, -6) (4, 6) (3, -3) | 2a interior | (1, 1, 1):r10 CLOSED; (1, 1, -1):r10 CLOSED; (1, -1, 1):7C-proof; (1, -1, -1):7C-proof
+5 2 | (5, 2) (5, -1) (4, -2) | 2b | (1, 1, 1):7C-proof; (1, 1, -1):7C-proof; (1, -1, 1):7C-proof; (1, -1, -1):7C-proof
+5 2 | (5, -2) (5, 2) (4, -1) | 2a interior | (1, 1, 1):r10 CLOSED; (1, 1, -1):r10 CLOSED; (1, -1, 1):7C-C2+pinch; (1, -1, -1):7C-C2+pinch
+5 3 | (5, 3) (5, -2) (3, -3) | 2b | (1, 1, 1):r10 CLOSED; (1, 1, -1):7C-C2+pinch; (1, -1, 1):r10 CLOSED; (1, -1, -1):7C-C2+pinch
+5 3 | (5, -3) (5, 3) (4, -3) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):7C-C2; (1, -1, -1):7C-C2
+5 4 | (5, 4) (5, -2) (4, -4) | 2b | (1, 1, 1):7C-proof; (1, 1, -1):7C-proof; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+5 5 | (5, -5) (5, 5) (2, -4) | 2a interior | (1, 1, 1):7C-C2; (1, 1, -1):7C-C2; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+5 5 | (5, -5) (5, 5) (4, -2) | 2a interior | (1, 1, 1):r10 CLOSED; (1, 1, -1):r10 CLOSED; (1, -1, 1):7C-C2; (1, -1, -1):7C-C2
+5 6 | (5, -6) (5, 6) (2, -5) | 2a interior | (1, 1, 1):7C-C2; (1, 1, -1):7C-C2; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+5 6 | (5, -6) (5, 6) (4, -6) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):7C-C2; (1, -1, -1):7C-C2
+5 6 | (5, 6) (5, -3) (4, -6) | 2b | (1, 1, 1):7C-proof; (1, 1, -1):7C-proof; (1, -1, 1):7C-proof; (1, -1, -1):7C-proof
+5 6 | (5, -6) (5, 6) (4, -3) | 2a interior | (1, 1, 1):r10 CLOSED; (1, 1, -1):r10 CLOSED; (1, -1, 1):7C-C2; (1, -1, -1):7C-C2
+6 2 | (6, -2) (6, 2) (5, -1) | 2a interior | (1, 1, 1):r10 CLOSED; (1, 1, -1):r10 CLOSED; (1, -1, 1):7C-proof; (1, -1, -1):7C-proof
+6 3 | (6, -3) (6, 3) (4, -2) | 2a interior | (1, 1, 1):7C-proof; (1, 1, -1):7C-proof; (1, -1, 1):7C-proof; (1, -1, -1):7C-proof
+6 4 | (6, 4) (6, -3) (3, -4) | 2b | (1, 1, 1):7C-C2; (1, 1, -1):7C-C2; (1, -1, 1):7C-C2; (1, -1, -1):7C-C2
+6 4 | (6, -4) (6, 4) (3, -3) | 2a interior | (1, 1, 1):7C-proof; (1, 1, -1):7C-proof; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+6 4 | (6, -4) (6, 4) (5, -2) | 2a interior | (1, 1, 1):r10 CLOSED; (1, 1, -1):r10 CLOSED; (1, -1, 1):7C-proof; (1, -1, -1):7C-proof
+6 5 | (6, 5) (6, -4) (3, -5) | 2b | (1, 1, 1):7C-proof; (1, 1, -1):7C-proof; (1, -1, 1):7C-proof; (1, -1, -1):7C-proof
+6 5 | (6, -5) (6, 5) (3, -4) | 2a interior | (1, 1, 1):7C-C2; (1, 1, -1):7C-C2; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+6 5 | (6, -5) (6, 5) (5, -2) | 2a interior | (1, 1, 1):r10 CLOSED; (1, 1, -1):r10 CLOSED; (1, -1, 1):7C-C2; (1, -1, -1):7C-C2
+6 5 | (6, -5) (6, 5) (6, -4) | 2a pi-side (k, beta) | (1, 1, 1):7C-C2; (1, 1, -1):7C-C2; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M
+6 6 | (6, -6) (6, 6) (3, -5) | 2a interior | (1, 1, 1):7C-proof; (1, 1, -1):7C-proof; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+6 6 | (6, -6) (6, 6) (4, -4) | 2a interior | (1, 1, 1):7C-proof; (1, 1, -1):7C-proof; (1, -1, 1):7C-proof; (1, -1, -1):7C-proof
+6 6 | (6, -6) (6, 6) (5, -3) | 2a interior | (1, 1, 1):r10 CLOSED; (1, 1, -1):r10 CLOSED; (1, -1, 1):7C-proof; (1, -1, -1):7C-proof
+
+Log of the pinched cases:
+    2a k=2 l=4 (1, 3) (1, 1, 1): pinched, deg F1 = 2, deg F2 = 8, 6 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=2 l=4 (1, 3) (1, 1, 1): pinched, deg F1 = 2, deg F2 = 8, 6 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=2 l=4 (1, 3) (1, 1, 1): pinched, deg F1 = 2, deg F2 = 8, 6 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=2 l=4 (1, 3) (1, 1, 1): pinched, deg F1 = 2, deg F2 = 8, 6 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=2 l=4 (1, 3) (1, 1, -1): pinched, deg F1 = 2, deg F2 = 8, 6 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=2 l=4 (1, 3) (1, 1, -1): pinched, deg F1 = 2, deg F2 = 8, 6 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=2 l=4 (1, 3) (1, 1, -1): pinched, deg F1 = 2, deg F2 = 8, 6 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=2 l=4 (1, 3) (1, 1, -1): pinched, deg F1 = 2, deg F2 = 8, 6 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=2 l=5 (1, 4) (1, 1, 1): pinched, deg F1 = 2, deg F2 = 8, 16 systems (r1 <= 4, r2 <= 8, joint bound): no admissible rational solution
+    2a k=2 l=5 (1, 4) (1, 1, 1): pinched, deg F1 = 2, deg F2 = 8, 16 systems (r1 <= 4, r2 <= 8, joint bound): no admissible rational solution
+    2a k=2 l=5 (1, 4) (1, 1, 1): pinched, deg F1 = 2, deg F2 = 8, 16 systems (r1 <= 4, r2 <= 8, joint bound): no admissible rational solution
+    2a k=2 l=5 (1, 4) (1, 1, 1): pinched, deg F1 = 2, deg F2 = 8, 16 systems (r1 <= 4, r2 <= 8, joint bound): no admissible rational solution
+    2a k=2 l=5 (1, 4) (1, 1, -1): pinched, deg F1 = 2, deg F2 = 8, 16 systems (r1 <= 4, r2 <= 8, joint bound): no admissible rational solution
+    2a k=2 l=5 (1, 4) (1, 1, -1): pinched, deg F1 = 2, deg F2 = 8, 16 systems (r1 <= 4, r2 <= 8, joint bound): no admissible rational solution
+    2a k=2 l=5 (1, 4) (1, 1, -1): pinched, deg F1 = 2, deg F2 = 8, 16 systems (r1 <= 4, r2 <= 8, joint bound): no admissible rational solution
+    2a k=2 l=5 (1, 4) (1, 1, -1): pinched, deg F1 = 2, deg F2 = 8, 16 systems (r1 <= 4, r2 <= 8, joint bound): no admissible rational solution
+    2b k=3 l=3 (-2, -2) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 4, 87 systems (r1 <= 25, r2 <= 25, joint bound): no admissible rational solution
+    2b k=3 l=3 (-2, -2) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 4, 87 systems (r1 <= 25, r2 <= 25, joint bound): no admissible rational solution
+    2b k=3 l=3 (-2, -2) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 4, 87 systems (r1 <= 25, r2 <= 25, joint bound): no admissible rational solution
+    2b k=3 l=3 (-2, -2) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 4, 87 systems (r1 <= 25, r2 <= 25, joint bound): no admissible rational solution
+    2b k=3 l=3 (-2, -2) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 4, 87 systems (r1 <= 25, r2 <= 25, joint bound): no admissible rational solution
+    2b k=3 l=3 (-2, -2) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 4, 87 systems (r1 <= 25, r2 <= 25, joint bound): no admissible rational solution
+    2b k=3 l=3 (-2, -2) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 4, 87 systems (r1 <= 25, r2 <= 25, joint bound): no admissible rational solution
+    2b k=3 l=3 (-2, -2) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 4, 87 systems (r1 <= 25, r2 <= 25, joint bound): no admissible rational solution
+    2b k=3 l=3 (-2, -2) (1, -1, -1): pinched, deg F1 = 4, deg F2 = 4, 87 systems (r1 <= 25, r2 <= 25, joint bound): no admissible rational solution
+    2b k=3 l=3 (-2, -2) (1, -1, -1): pinched, deg F1 = 4, deg F2 = 4, 87 systems (r1 <= 25, r2 <= 25, joint bound): no admissible rational solution
+    2b k=3 l=3 (-2, -2) (1, -1, -1): pinched, deg F1 = 4, deg F2 = 4, 87 systems (r1 <= 25, r2 <= 25, joint bound): no admissible rational solution
+    2b k=3 l=3 (-2, -2) (1, -1, -1): pinched, deg F1 = 4, deg F2 = 4, 87 systems (r1 <= 25, r2 <= 25, joint bound): no admissible rational solution
+    2b k=3 l=3 (-2, -2) (1, -1, 1): pinched, deg F1 = 4, deg F2 = 4, 87 systems (r1 <= 25, r2 <= 25, joint bound): no admissible rational solution
+    2b k=3 l=3 (-2, -2) (1, -1, 1): pinched, deg F1 = 4, deg F2 = 4, 87 systems (r1 <= 25, r2 <= 25, joint bound): no admissible rational solution
+    2b k=3 l=3 (-2, -2) (1, -1, 1): pinched, deg F1 = 4, deg F2 = 4, 87 systems (r1 <= 25, r2 <= 25, joint bound): no admissible rational solution
+    2b k=3 l=3 (-2, -2) (1, -1, 1): pinched, deg F1 = 4, deg F2 = 4, 87 systems (r1 <= 25, r2 <= 25, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, 1, 1): pinched, deg F1 = 2, deg F2 = 8, 24 systems (r1 <= 3, r2 <= 18, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, 1, 1): pinched, deg F1 = 2, deg F2 = 8, 24 systems (r1 <= 3, r2 <= 18, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, 1, 1): pinched, deg F1 = 2, deg F2 = 8, 24 systems (r1 <= 3, r2 <= 18, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, 1, 1): pinched, deg F1 = 2, deg F2 = 8, 24 systems (r1 <= 3, r2 <= 18, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, 1, 1): pinched, deg F1 = 2, deg F2 = 8, 24 systems (r1 <= 3, r2 <= 18, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, 1, 1): pinched, deg F1 = 2, deg F2 = 8, 24 systems (r1 <= 3, r2 <= 18, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, 1, 1): pinched, deg F1 = 2, deg F2 = 8, 24 systems (r1 <= 3, r2 <= 18, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, 1, 1): pinched, deg F1 = 2, deg F2 = 8, 24 systems (r1 <= 3, r2 <= 18, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, 1, -1): pinched, deg F1 = 2, deg F2 = 8, 24 systems (r1 <= 3, r2 <= 18, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, 1, -1): pinched, deg F1 = 2, deg F2 = 8, 24 systems (r1 <= 3, r2 <= 18, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, 1, -1): pinched, deg F1 = 2, deg F2 = 8, 24 systems (r1 <= 3, r2 <= 18, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, 1, -1): pinched, deg F1 = 2, deg F2 = 8, 24 systems (r1 <= 3, r2 <= 18, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, 1, -1): pinched, deg F1 = 2, deg F2 = 8, 24 systems (r1 <= 3, r2 <= 18, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, 1, -1): pinched, deg F1 = 2, deg F2 = 8, 24 systems (r1 <= 3, r2 <= 18, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, 1, -1): pinched, deg F1 = 2, deg F2 = 8, 24 systems (r1 <= 3, r2 <= 18, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, 1, -1): pinched, deg F1 = 2, deg F2 = 8, 24 systems (r1 <= 3, r2 <= 18, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, -1, 1): pinched, deg F1 = 4, deg F2 = 4, 7 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, -1, 1): pinched, deg F1 = 4, deg F2 = 4, 7 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, -1, 1): pinched, deg F1 = 4, deg F2 = 4, 7 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, -1, 1): pinched, deg F1 = 4, deg F2 = 4, 7 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, -1, -1): pinched, deg F1 = 4, deg F2 = 4, 7 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, -1, -1): pinched, deg F1 = 4, deg F2 = 4, 7 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, -1, -1): pinched, deg F1 = 4, deg F2 = 4, 7 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=3 l=4 (2, 3) (1, -1, -1): pinched, deg F1 = 4, deg F2 = 4, 7 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2b k=3 l=5 (-3, -2) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 8, 24 systems (r1 <= 7, r2 <= 10, joint bound): no admissible rational solution
+    2b k=3 l=5 (-3, -2) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 8, 24 systems (r1 <= 7, r2 <= 10, joint bound): no admissible rational solution
+    2b k=3 l=5 (-3, -2) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 8, 24 systems (r1 <= 7, r2 <= 10, joint bound): no admissible rational solution
+    2b k=3 l=5 (-3, -2) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 8, 24 systems (r1 <= 7, r2 <= 10, joint bound): no admissible rational solution
+    2b k=3 l=5 (-3, -2) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 8, 24 systems (r1 <= 7, r2 <= 10, joint bound): no admissible rational solution
+    2b k=3 l=5 (-3, -2) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 8, 24 systems (r1 <= 7, r2 <= 10, joint bound): no admissible rational solution
+    2b k=3 l=5 (-3, -2) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 8, 24 systems (r1 <= 7, r2 <= 10, joint bound): no admissible rational solution
+    2b k=3 l=5 (-3, -2) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 8, 24 systems (r1 <= 7, r2 <= 10, joint bound): no admissible rational solution
+    2a k=3 l=5 (2, 4) (1, 1, 1): pinched, deg F1 = 2, deg F2 = 8, 65 systems: NOT COMPUTED (cap)
+    2a k=3 l=5 (2, 4) (1, 1, -1): pinched, deg F1 = 2, deg F2 = 8, 65 systems: NOT COMPUTED (cap)
+    2b k=3 l=6 (-4, -2) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 8, 87 systems: NOT COMPUTED (cap)
+    2b k=3 l=6 (-4, -2) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 8, 87 systems: NOT COMPUTED (cap)
+    2a k=3 l=6 (2, 5) (1, 1, 1): pinched, deg F1 = 2, deg F2 = 8, 38 systems: NOT COMPUTED (cap)
+    2a k=3 l=6 (2, 5) (1, 1, -1): pinched, deg F1 = 2, deg F2 = 8, 38 systems: NOT COMPUTED (cap)
+    2a k=4 l=2 (3, 1) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 2, 6 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=4 l=2 (3, 1) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 2, 6 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=4 l=2 (3, 1) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 2, 6 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=4 l=2 (3, 1) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 2, 6 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=4 l=2 (3, 1) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 2, 6 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=4 l=2 (3, 1) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 2, 6 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=4 l=2 (3, 1) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 2, 6 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=4 l=2 (3, 1) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 2, 6 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 4, 7 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 4, 7 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 4, 7 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 4, 7 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 4, 7 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 4, 7 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 4, 7 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 4, 7 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 2, 24 systems (r1 <= 18, r2 <= 3, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 2, 24 systems (r1 <= 18, r2 <= 3, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 2, 24 systems (r1 <= 18, r2 <= 3, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 2, 24 systems (r1 <= 18, r2 <= 3, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 2, 24 systems (r1 <= 18, r2 <= 3, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 2, 24 systems (r1 <= 18, r2 <= 3, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 2, 24 systems (r1 <= 18, r2 <= 3, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 2, 24 systems (r1 <= 18, r2 <= 3, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 2, 24 systems (r1 <= 18, r2 <= 3, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 2, 24 systems (r1 <= 18, r2 <= 3, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 2, 24 systems (r1 <= 18, r2 <= 3, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 2, 24 systems (r1 <= 18, r2 <= 3, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 2, 24 systems (r1 <= 18, r2 <= 3, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 2, 24 systems (r1 <= 18, r2 <= 3, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 2, 24 systems (r1 <= 18, r2 <= 3, joint bound): no admissible rational solution
+    2a k=4 l=3 (3, 2) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 2, 24 systems (r1 <= 18, r2 <= 3, joint bound): no admissible rational solution
+    2a k=4 l=4 (2, 3) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 8, 6 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=4 l=4 (2, 3) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 8, 6 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=4 l=4 (2, 3) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 8, 6 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=4 l=4 (2, 3) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 8, 6 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=4 l=4 (2, 3) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 8, 6 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=4 l=4 (2, 3) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 8, 6 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=4 l=4 (2, 3) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 8, 6 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=4 l=4 (2, 3) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 8, 6 systems (r1 <= 2, r2 <= 4, joint bound): no admissible rational solution
+    2a k=4 l=4 (3, 2) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 4, 6 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=4 l=4 (3, 2) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 4, 6 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=4 l=4 (3, 2) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 4, 6 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=4 l=4 (3, 2) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 4, 6 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=4 l=4 (3, 2) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 4, 6 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=4 l=4 (3, 2) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 4, 6 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=4 l=4 (3, 2) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 4, 6 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=4 l=4 (3, 2) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 4, 6 systems (r1 <= 4, r2 <= 2, joint bound): no admissible rational solution
+    2a k=4 l=5 (2, 4) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 8, 16 systems: NOT COMPUTED (cap)
+    2a k=4 l=5 (2, 4) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 8, 16 systems: NOT COMPUTED (cap)
+    2a k=4 l=5 (3, 3) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 4, 72 systems: NOT COMPUTED (cap)
+    2a k=4 l=5 (3, 3) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 4, 72 systems: NOT COMPUTED (cap)
+    2a k=4 l=6 (3, 5) (1, 1, 1): pinched, deg F1 = 2, deg F2 = 8, 15 systems: NOT COMPUTED (cap)
+    2a k=4 l=6 (3, 5) (1, 1, -1): pinched, deg F1 = 2, deg F2 = 8, 15 systems: NOT COMPUTED (cap)
+    2a k=4 l=6 (3, 4) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 8, 7 systems: NOT COMPUTED (cap)
+    2a k=4 l=6 (3, 4) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 8, 7 systems: NOT COMPUTED (cap)
+    2a k=4 l=6 (3, 4) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 4, 24 systems: NOT COMPUTED (cap)
+    2a k=4 l=6 (3, 4) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 4, 24 systems: NOT COMPUTED (cap)
+    2a k=5 l=2 (4, 1) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 2, 16 systems (r1 <= 8, r2 <= 4, joint bound): no admissible rational solution
+    2a k=5 l=2 (4, 1) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 2, 16 systems (r1 <= 8, r2 <= 4, joint bound): no admissible rational solution
+    2a k=5 l=2 (4, 1) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 2, 16 systems (r1 <= 8, r2 <= 4, joint bound): no admissible rational solution
+    2a k=5 l=2 (4, 1) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 2, 16 systems (r1 <= 8, r2 <= 4, joint bound): no admissible rational solution
+    2a k=5 l=2 (4, 1) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 2, 16 systems (r1 <= 8, r2 <= 4, joint bound): no admissible rational solution
+    2a k=5 l=2 (4, 1) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 2, 16 systems (r1 <= 8, r2 <= 4, joint bound): no admissible rational solution
+    2a k=5 l=2 (4, 1) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 2, 16 systems (r1 <= 8, r2 <= 4, joint bound): no admissible rational solution
+    2a k=5 l=2 (4, 1) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 2, 16 systems (r1 <= 8, r2 <= 4, joint bound): no admissible rational solution
+    2b k=5 l=3 (-2, -3) (1, 1, 1): pinched, deg F1 = 8, deg F2 = 4, 24 systems (r1 <= 10, r2 <= 7, joint bound): no admissible rational solution
+    2b k=5 l=3 (-2, -3) (1, 1, 1): pinched, deg F1 = 8, deg F2 = 4, 24 systems (r1 <= 10, r2 <= 7, joint bound): no admissible rational solution
+    2b k=5 l=3 (-2, -3) (1, 1, 1): pinched, deg F1 = 8, deg F2 = 4, 24 systems (r1 <= 10, r2 <= 7, joint bound): no admissible rational solution
+    2b k=5 l=3 (-2, -3) (1, 1, 1): pinched, deg F1 = 8, deg F2 = 4, 24 systems (r1 <= 10, r2 <= 7, joint bound): no admissible rational solution
+    2b k=5 l=3 (-2, -3) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 4, 24 systems (r1 <= 10, r2 <= 7, joint bound): no admissible rational solution
+    2b k=5 l=3 (-2, -3) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 4, 24 systems (r1 <= 10, r2 <= 7, joint bound): no admissible rational solution
+    2b k=5 l=3 (-2, -3) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 4, 24 systems (r1 <= 10, r2 <= 7, joint bound): no admissible rational solution
+    2b k=5 l=3 (-2, -3) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 4, 24 systems (r1 <= 10, r2 <= 7, joint bound): no admissible rational solution
+    2a k=5 l=3 (4, 2) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 2, 65 systems: NOT COMPUTED (cap)
+    2a k=5 l=3 (4, 2) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 2, 65 systems: NOT COMPUTED (cap)
+    2a k=5 l=4 (3, 3) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 8, 72 systems: NOT COMPUTED (cap)
+    2a k=5 l=4 (3, 3) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 8, 72 systems: NOT COMPUTED (cap)
+    2a k=5 l=4 (4, 2) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 4, 16 systems: NOT COMPUTED (cap)
+    2a k=5 l=4 (4, 2) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 4, 16 systems: NOT COMPUTED (cap)
+    2b k=5 l=5 (-3, -3) (1, 1, 1): pinched, deg F1 = 8, deg F2 = 8, 4 systems: NOT COMPUTED (cap)
+    2a k=5 l=5 (3, 4) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 8: cofactor bound above the cap (r1 <= 11, r2 <= None): NOT COMPUTED (cap)
+    2a k=5 l=5 (3, 4) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 8: cofactor bound above the cap (r1 <= 11, r2 <= None): NOT COMPUTED (cap)
+    2a k=5 l=5 (4, 3) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 4: cofactor bound above the cap (r1 <= None, r2 <= 11): NOT COMPUTED (cap)
+    2a k=5 l=5 (4, 3) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 4: cofactor bound above the cap (r1 <= None, r2 <= 11): NOT COMPUTED (cap)
+    2b k=5 l=6 (-4, -3) (1, 1, 1): pinched, deg F1 = 8, deg F2 = 8, 24 systems: NOT COMPUTED (cap)
+    2a k=5 l=6 (3, 5) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 8, 23 systems: NOT COMPUTED (cap)
+    2a k=5 l=6 (3, 5) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 8, 23 systems: NOT COMPUTED (cap)
+    2a k=5 l=6 (4, 5) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 4, 15 systems: NOT COMPUTED (cap)
+    2a k=5 l=6 (4, 5) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 4, 15 systems: NOT COMPUTED (cap)
+    2a k=5 l=6 (4, 4) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 4, 65 systems: NOT COMPUTED (cap)
+    2a k=5 l=6 (4, 4) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 4, 65 systems: NOT COMPUTED (cap)
+    2b k=6 l=3 (-2, -4) (1, 1, 1): pinched, deg F1 = 8, deg F2 = 4, 87 systems: NOT COMPUTED (cap)
+    2b k=6 l=3 (-2, -4) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 4, 87 systems: NOT COMPUTED (cap)
+    2a k=6 l=3 (5, 2) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 2, 38 systems: NOT COMPUTED (cap)
+    2a k=6 l=3 (5, 2) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 2, 38 systems: NOT COMPUTED (cap)
+    2a k=6 l=4 (4, 3) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 8, 24 systems: NOT COMPUTED (cap)
+    2a k=6 l=4 (4, 3) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 8, 24 systems: NOT COMPUTED (cap)
+    2a k=6 l=4 (4, 3) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 4, 7 systems: NOT COMPUTED (cap)
+    2a k=6 l=4 (4, 3) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 4, 7 systems: NOT COMPUTED (cap)
+    2a k=6 l=4 (5, 3) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 2, 15 systems: NOT COMPUTED (cap)
+    2a k=6 l=4 (5, 3) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 2, 15 systems: NOT COMPUTED (cap)
+    2b k=6 l=5 (-3, -4) (1, 1, 1): pinched, deg F1 = 8, deg F2 = 8, 24 systems: NOT COMPUTED (cap)
+    2a k=6 l=5 (4, 4) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 8, 65 systems: NOT COMPUTED (cap)
+    2a k=6 l=5 (4, 4) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 8, 65 systems: NOT COMPUTED (cap)
+    2a k=6 l=5 (5, 4) (1, -1, 1): pinched, deg F1 = 4, deg F2 = 4, 15 systems: NOT COMPUTED (cap)
+    2a k=6 l=5 (5, 4) (1, -1, -1): pinched, deg F1 = 4, deg F2 = 4, 15 systems: NOT COMPUTED (cap)
+    2a k=6 l=5 (5, 3) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 4, 23 systems: NOT COMPUTED (cap)
+    2a k=6 l=5 (5, 3) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 4, 23 systems: NOT COMPUTED (cap)
+    2b k=6 l=6 (-4, -4) (1, 1, 1): pinched, deg F1 = 8, deg F2 = 8, 87 systems: NOT COMPUTED (cap)
+    2a k=6 l=6 (4, 5) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 8, 38 systems: NOT COMPUTED (cap)
+    2a k=6 l=6 (4, 5) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 8, 38 systems: NOT COMPUTED (cap)
+    2a k=6 l=6 (5, 5) (1, 1, 1): pinched, deg F1 = 4, deg F2 = 4, 14 systems: NOT COMPUTED (cap)
+    2a k=6 l=6 (5, 5) (1, 1, -1): pinched, deg F1 = 4, deg F2 = 4, 14 systems: NOT COMPUTED (cap)
+    2a k=6 l=6 (5, 5) (1, -1, 1): pinched, deg F1 = 4, deg F2 = 4, 14 systems: NOT COMPUTED (cap)
+    2a k=6 l=6 (5, 5) (1, -1, -1): pinched, deg F1 = 4, deg F2 = 4, 14 systems: NOT COMPUTED (cap)
+    2a k=6 l=6 (5, 4) (1, -1, 1): pinched, deg F1 = 8, deg F2 = 4, 38 systems: NOT COMPUTED (cap)
+    2a k=6 l=6 (5, 4) (1, -1, -1): pinched, deg F1 = 8, deg F2 = 4, 38 systems: NOT COMPUTED (cap)

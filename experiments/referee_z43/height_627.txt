@@ -1,0 +1,5 @@
+change to minimal model [1, 0, 0, 0] (u = 1 means already minimal)
+(627,364) Theorem A curve: 2:I8*,c=4,a=3 3:I2,c=2,a=1/2 5:I8,c=8,a=2 7:I2,c=2,a=1/2 11:I2,c=2,a=1/2 13:I2,c=2,a=1/2 19:I2,c=2,a=1/2 29:I4,c=4,a=1 37:I2,c=2,a=1/2 181:I2,c=2,a=1/2 263:I0*,c=2,a=1 991:I0*,c=2,a=1 23490241:I2,c=2,a=1/2 395249137273:I2,c=2,a=1/2
+  repo-form B = 57.298490 (exact_last_pair.txt S5: 57.298), U = 44.122812 (44.123)
+  CPS-only B' = arch 4.443959 + finite 52.854531 = 57.298490; B' <= B: True
+  PARI ellheight(G) = 20.006653; enclosure [20.002899, 20.009091]: inside True

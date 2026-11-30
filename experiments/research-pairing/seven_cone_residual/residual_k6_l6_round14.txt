@@ -1,0 +1,33 @@
+Written by an AI model, not read by a person.
+Residual supports, k <= 6, l <= 6, one representative per sigma <-> sigmabar class, after round 14.
+Columns: k l | a b c | family | m = minors/gcd, index | status of each sign pattern that was open after round 13b.
+  OPEN[cone; genus g] = open; g = genus of the lattice-reduced curve C_Lambda (seven_cone_curves, 7H-G-3).
+  Side supports: closed according to the conductor (agent X7, review z49); not checked by this session.
+3 4 | (3, 4) (3, -3) (2, -4) | 2b | m = (6, 20, 21), index 1 | (1, 1, 1):OPEN[cone; genus 35]; (1, 1, -1):OPEN[cone; genus 35]; (1, -1, 1):OPEN[cone; genus 35]; (1, -1, -1):OPEN[cone; genus 35]
+3 5 | (3, 5) (3, -4) (2, -5) | 2b | m = (7, 25, 27), index 1 | (1, 1, 1):OPEN[cone; genus 45]; (1, 1, -1):OPEN[cone; genus 45]; (1, -1, 1):OPEN[cone; genus 45]; (1, -1, -1):OPEN[cone; genus 45]
+3 6 | (3, 6) (3, -5) (2, -6) | 2b | m = (8, 30, 33), index 1 | (1, 1, 1):OPEN[cone; genus 55]; (1, 1, -1):OPEN[cone; genus 55]; (1, -1, 1):OPEN[cone; genus 55]; (1, -1, -1):OPEN[cone; genus 55]
+4 3 | (4, 3) (4, -2) (3, -3) | 2b | m = (6, 20, 21), index 1 | (1, 1, 1):OPEN[cone; genus 35]; (1, 1, -1):OPEN[cone; genus 35]; (1, -1, 1):OPEN[cone; genus 35]; (1, -1, -1):OPEN[cone; genus 35]
+4 5 | (4, 5) (4, -4) (3, -5) | 2b | m = (8, 35, 36), index 1 | (1, 1, 1):OPEN[cone; genus 63]; (1, 1, -1):OPEN[cone; genus 63]; (1, -1, 1):OPEN[cone; genus 63]; (1, -1, -1):OPEN[cone; genus 63]
+4 5 | (4, 5) (4, -3) (3, -5) | 2b | m = (11, 32, 35), index 1 | (1, 1, 1):OPEN[cone; genus 63]; (1, 1, -1):OPEN[cone; genus 63]; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+4 5 | (4, -5) (4, 5) (3, -4) | 2a interior | m = (1, 31, 40), index 1 | (1, 1, 1):OPEN[cone; genus 63]; (1, 1, -1):OPEN[cone; genus 63]; (1, -1, 1):r13b CLOSED 7G-E(C2+stripIII); (1, -1, -1):r13b CLOSED 7G-E(C2+stripIII)
+4 6 | (4, 6) (4, -5) (3, -6) | 2b | m = (9, 42, 44), index 1 | (1, 1, 1):OPEN[cone; genus 77]; (1, 1, -1):OPEN[cone; genus 77]; (1, -1, 1):OPEN[cone; genus 77]; (1, -1, -1):OPEN[cone; genus 77]
+4 6 | (4, 6) (4, -4) (3, -6) | 2b | m = (6, 20, 21), index 2 | (1, 1, 1):OPEN[cone; genus 35]; (1, 1, -1):OPEN[cone; genus 35]; (1, -1, 1):7C-C2; (1, -1, -1):7C-C2
+4 6 | (4, -6) (4, 6) (3, -5) | 2a interior | m = (1, 19, 24), index 2 | (1, 1, 1):OPEN[cone; genus 39]; (1, 1, -1):OPEN[cone; genus 39]; (1, -1, 1):7C-proof; (1, -1, -1):7C-proof
+5 3 | (5, 3) (5, -2) (4, -3) | 2b | m = (7, 25, 27), index 1 | (1, 1, 1):OPEN[cone; genus 45]; (1, 1, -1):OPEN[cone; genus 45]; (1, -1, 1):OPEN[cone; genus 45]; (1, -1, -1):OPEN[cone; genus 45]
+5 4 | (5, 4) (5, -3) (3, -4) | 2b | m = (11, 32, 35), index 1 | (1, 1, 1):r10 CLOSED; (1, 1, -1):OPEN[cone; genus 63]; (1, -1, 1):r10 CLOSED; (1, -1, -1):OPEN[cone; genus 63]
+5 4 | (5, 4) (5, -3) (4, -4) | 2b | m = (8, 35, 36), index 1 | (1, 1, 1):OPEN[cone; genus 63]; (1, 1, -1):OPEN[cone; genus 63]; (1, -1, 1):OPEN[cone; genus 63]; (1, -1, -1):OPEN[cone; genus 63]
+5 4 | (5, -4) (5, 4) (4, -3) | 2a interior | m = (1, 31, 40), index 1 | (1, 1, 1):r13b CLOSED 7G-E(C2+stripII); (1, 1, -1):r13b CLOSED 7G-E(C2+stripII); (1, -1, 1):OPEN[cone; genus 63]; (1, -1, -1):OPEN[cone; genus 63]
+5 6 | (5, 6) (5, -5) (3, -6) | 2b | m = (15, 48, 55), index 1 | (1, 1, 1):OPEN[cone; genus 99]; (1, 1, -1):OPEN[cone; genus 99]; (1, -1, 1):OPEN[cone; genus 99]; (1, -1, -1):OPEN[cone; genus 99]
+5 6 | (5, 6) (5, -5) (4, -6) | 2b | m = (10, 54, 55), index 1 | (1, 1, 1):OPEN[cone; genus 99]; (1, 1, -1):OPEN[cone; genus 99]; (1, -1, 1):OPEN[cone; genus 99]; (1, -1, -1):OPEN[cone; genus 99]
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | m = (7, 25, 27), index 2 | (1, 1, 1):OPEN[cone; genus 45]; (1, 1, -1):OPEN[cone; genus 45]; (1, -1, 1):r13b CLOSED 7G-E(C2+enum); (1, -1, -1):r13b CLOSED 7G-E(C2+enum)
+5 6 | (5, -6) (5, 6) (4, -5) | 2a interior | m = (1, 49, 60), index 1 | (1, 1, 1):OPEN[cone; genus 99]; (1, 1, -1):OPEN[cone; genus 99]; (1, -1, 1):r13b CLOSED 7G-E(C2+stripIII); (1, -1, -1):r13b CLOSED 7G-E(C2+stripIII)
+6 3 | (6, 3) (6, -2) (5, -3) | 2b | m = (8, 30, 33), index 1 | (1, 1, 1):OPEN[cone; genus 55]; (1, 1, -1):OPEN[cone; genus 55]; (1, -1, 1):OPEN[cone; genus 55]; (1, -1, -1):OPEN[cone; genus 55]
+6 4 | (6, 4) (6, -3) (4, -4) | 2b | m = (6, 20, 21), index 2 | (1, 1, 1):7C-C2; (1, 1, -1):OPEN[cone; genus 35]; (1, -1, 1):7C-C2; (1, -1, -1):OPEN[cone; genus 35]
+6 4 | (6, 4) (6, -3) (5, -4) | 2b | m = (9, 42, 44), index 1 | (1, 1, 1):OPEN[cone; genus 77]; (1, 1, -1):OPEN[cone; genus 77]; (1, -1, 1):OPEN[cone; genus 77]; (1, -1, -1):OPEN[cone; genus 77]
+6 4 | (6, -4) (6, 4) (5, -3) | 2a interior | m = (1, 19, 24), index 2 | (1, 1, 1):7C-proof; (1, 1, -1):7C-proof; (1, -1, 1):OPEN[cone; genus 39]; (1, -1, -1):OPEN[cone; genus 39]
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | m = (7, 25, 27), index 2 | (1, 1, 1):r13b CLOSED 7G-E(C2+enum); (1, 1, -1):OPEN[cone; genus 45]; (1, -1, 1):r13b CLOSED 7G-E(C2+enum); (1, -1, -1):OPEN[cone; genus 45]
+6 5 | (6, 5) (6, -4) (5, -5) | 2b | m = (10, 54, 55), index 1 | (1, 1, 1):OPEN[cone; genus 99]; (1, 1, -1):OPEN[cone; genus 99]; (1, -1, 1):OPEN[cone; genus 99]; (1, -1, -1):OPEN[cone; genus 99]
+6 5 | (6, 5) (6, -3) (5, -5) | 2b | m = (15, 48, 55), index 1 | (1, 1, 1):OPEN[cone; genus 99]; (1, 1, -1):OPEN[cone; genus 99]; (1, -1, 1):OPEN[cone; genus 99]; (1, -1, -1):OPEN[cone; genus 99]
+6 5 | (6, -5) (6, 5) (5, -4) | 2a interior | m = (1, 49, 60), index 1 | (1, 1, 1):r13b CLOSED 7G-E(C2+stripII); (1, 1, -1):r13b CLOSED 7G-E(C2+stripII); (1, -1, 1):OPEN[cone; genus 99]; (1, -1, -1):OPEN[cone; genus 99]
+6 6 | (6, 6) (6, -5) (4, -6) | 2b | m = (8, 30, 33), index 2 | (1, 1, 1):OPEN[cone; genus 55]; (1, 1, -1):OPEN[cone; genus 55]; (1, -1, 1):OPEN[cone; genus 55]; (1, -1, -1):OPEN[cone; genus 55]
+6 6 | (6, 6) (6, -4) (5, -6) | 2b | m = (8, 30, 33), index 2 | (1, 1, 1):OPEN[cone; genus 55]; (1, 1, -1):OPEN[cone; genus 55]; (1, -1, 1):OPEN[cone; genus 55]; (1, -1, -1):OPEN[cone; genus 55]

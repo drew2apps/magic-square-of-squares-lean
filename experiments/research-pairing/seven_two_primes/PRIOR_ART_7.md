@@ -73,6 +73,6 @@ at once (§10 "coupling the two edge relations", then a rank-zero curve). Ingred
 | Lemma HgA factorisation (`r ± s`, `r`, `s`) | uwe-schwarz §9 (as divisibility); as a size bound: not in the files read |
 | Theorem HgSide(b): quotient `≠ ±1`, not a square (second-step factorisation `X⁴ ∓ Y⁴` modulo `π^{2(k+α)}`) | not found |
 | seven squares, `e = p²q`, `p⁴q`, `k + l ≤ 5` | not found; `README.md` and `literature-audit.md` state the two-block result for nine squares only |
-| seven squares, `p^k q^l` in general | open in every source read |
+| seven squares, `p^k q^l` in general | open in every source read, apart from small exponents: github.com/Igkerdouki/magic-square-congrua (public 7 Sep 2026; computer-assisted, unaudited) claims no seven-square configuration with centre root `p²q` (all primes), and `p³q`, `p²q²` partially (12 and 78 relations open) (review z44) |
 
 "Not found" means: not in the files listed in §1 as read. It is a bounded negative search.

@@ -17,7 +17,13 @@
    Survivors: one line "S m n". Split: the class lattices are numbered in a fixed order and part PART of K does the
    lattices whose number = PART (mod K). SUMMARY at the end. Exact integers throughout (__int128 where needed).
    M0 (default 0): only pairs with m > M0 (a later range; the same lattices, the rows cut at m > M0).
-   usage: l6_sieve TABLE H PART K [NW [M0]]   (stdout) */
+   RULE (round 18, default 0): 1 adds the 2/5 law (LL-2: the exact local test passes at 2 iff 4 | m; LL-5: it passes at
+   5 iff 25 | m^2 + n^2; proofs by the research session, review z42) to the wheel, for tau+ = (2,1,1,7) and
+   tau- = (2,1,14,2) only: the class lattices start from m = 32 n or m = 68 n (mod 100), i.e. 4 | m and m = 7 n or 18 n
+   (mod 25), which for coprime pairs is exactly 4 | m and 25 | m^2 + n^2 (m the larger entry). The rule only prunes
+   the sieve; the exact stage (l6_exact.py) still tests 2 and 5. The lattices are numbered in the same fixed order,
+   rule class first, so the parts of a RULE = 1 run are not those of a RULE = 0 run.
+   usage: l6_sieve TABLE H PART K [NW [M0 [RULE]]]   (stdout) */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -31,7 +37,7 @@ static int nf; static int F[MAXP], Fi[MAXP]; /* filter primes */
 enum { NI = 4 };
 static unsigned char *T2[NI];              /* T2[j][a * p + b], a = m mod p, b = n mod p */
 static int *INV[MAXP];
-static ll H, M0; static int PART, KP;
+static ll H, M0; static int PART, KP, RULE;
 static ll ncls, mycls, npts, nskip, nsurv, nnc; static ll reach[MAXP], kept_[MAXP];
 
 static int kept_ab(int fi, int a, int b) {
@@ -142,9 +148,10 @@ static void rec(int w, ll Q1, ll Q2, ll R) {
 }
 
 int main(int argc, char **argv) {
-    if (argc < 5 || argc > 7) { fprintf(stderr, "usage: l6_sieve TABLE H PART K [NW [M0]]\n"); return 1; }
+    if (argc < 5 || argc > 8) { fprintf(stderr, "usage: l6_sieve TABLE H PART K [NW [M0 [RULE]]]\n"); return 1; }
     if (argc >= 6) NW = atoi(argv[5]);
-    if (argc == 7) M0 = atoll(argv[6]);
+    if (argc >= 7) M0 = atoll(argv[6]);
+    if (argc == 8) RULE = atoi(argv[7]);
     if (NW < 1 || NW > 8) { fprintf(stderr, "NW must be 1..8\n"); return 1; }
     FILE *f = fopen(argv[1], "r"); if (!f) { perror("table"); return 1; }
     H = atoll(argv[2]); PART = atoi(argv[3]); KP = atoi(argv[4]);
@@ -171,10 +178,10 @@ int main(int argc, char **argv) {
         int p = F[j]; T2[j] = malloc((size_t)p * p);
         for (int a = 0; a < p; a++) for (int b = 0; b < p; b++) T2[j][a * p + b] = kept_ab(j, a, b);
     }
-    printf("# l6_sieve %s %lld %d %d %d %lld. Written by an AI model; not read by a person.\n", argv[1], H, PART, KP, NW, M0);
-    rec(0, 1, 1, 0);
-    printf("SUMMARY H=%lld M0=%lld part=%d K=%d NW=%d lattices=%lld mine=%lld points=%lld skipped_both_even_or_3=%lld noncoprime=%lld survivors=%lld\n",
-           H, M0, PART, KP, NW, ncls, mycls, npts, nskip, nnc, nsurv);
+    printf("# l6_sieve %s %lld %d %d %d %lld %d. Written by an AI model; not read by a person.\n", argv[1], H, PART, KP, NW, M0, RULE);
+    if (RULE) { rec(0, 100, 1, 32); rec(0, 100, 1, 68); } else rec(0, 1, 1, 0);
+    printf("SUMMARY H=%lld M0=%lld part=%d K=%d NW=%d rule=%d lattices=%lld mine=%lld points=%lld skipped_both_even_or_3=%lld noncoprime=%lld survivors=%lld\n",
+           H, M0, PART, KP, NW, RULE, ncls, mycls, npts, nskip, nnc, nsurv);
     for (int j = 0; j < nf; j++) {
         int p = F[j]; double model = ((double)K[Fi[j]] * (p - 1) + 1) / ((double)p * p);
         printf("FILTER p=%d k=%d reached=%lld kept=%lld model=%.6f observed=%.6f\n", p, K[Fi[j]], reach[j], kept_[j],

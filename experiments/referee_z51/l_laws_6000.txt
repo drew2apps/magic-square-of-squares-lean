@@ -1,0 +1,18 @@
+Written by an AI model (z51), not read by a person.
+square-type ratios with m <= 6000 : 1043 ; samples per (ratio, prime): 300 ; precision p^10
+('L1', 'inert', 'nonvacuous') 156416
+('L1', 'inert', 'tested') 287050
+('L1', 'split', 'nonvacuous') 71875
+('L1', 'split', 'tested') 148487
+('L2a', 'control: chi(d0) = -1 occurs') 149179
+('L2a', 'tested') 296987
+('L2k', 'control: chi(d0 d8) = -1 occurs (p = 5 mod 8)') 19466
+('L2k', 'control: chi(d0) = -1 occurs') 75526
+('L2k', 'tested') 150203
+('L3', 'control: chi of the other class = -1 occurs') 35961
+('L3', 'control: chi(d8 d4) = -1 occurs (eps_p = -1)') 55422
+('L3', 'local class of gamma4 not a square (allowed: d4 in {1, 2} is a global fact)') 35871
+('L3', 'tested') 71875
+('both embeddings agree',) 595677
+run time 11 s
+# matches

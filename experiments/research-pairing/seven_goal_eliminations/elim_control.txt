@@ -1,0 +1,11 @@
+Written by an AI model, not read by a person.
+(A) type I: planted 20; not excluded by stage 1 (12 primes each): 20; planted point returned by stage 2: 20
+(A) type II: planted 15; not excluded by stage 1 (12 primes each): 15; planted point returned by stage 2: 15
+(A) type III: planted 15; not excluded by stage 1 (12 primes each): 15; planted point returned by stage 2: 15
+(B) type I: planted 48; not excluded by stage 1: 48
+(B) type II: planted 48; not excluded by stage 1: 48; divisibility of 7G-W (b) holds in 48
+(B) type III: planted 48; not excluded by stage 1: 48; divisibility of 7G-W (b) holds in 48
+(C) constants: 1320; excluded by stage 1: 1200, of which with a rational point in stage 2: 0; not excluded: 120, of which with a finite rational point (admissible or not; points with tau or rho infinite are not searched): 94
+(D) (1 - tau)^(4k) R_signs((1 + tau)/(1 - tau), rho) = (-4)^k R_signs'(tau, rho), signs'_a = signs_a (-1)^(k - |m_a|): 24 of 24 identities hold
+(E) binomials X^n - s Y^n used by the non-side supports of the residual list: 18; (unit multiplier, content) of their factors: [('1', 1), ('1', 2), ('1 + I', 2), ('1 - I', 2), ('I', -2), ('I', 1)]
+# matches

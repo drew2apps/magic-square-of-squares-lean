@@ -1,0 +1,25 @@
+=== (627,364): the five elliptic factors of Jac(X), each with multiplicity 1 in Jac(W)
+  Ea  y^2 = F0 F8    minimal model [1, 0, 0, -1295380826828119982390, -13556002802183443195867926849900]
+                     conductor about 10^12, torsion [4, 2], root number -1; 1 <= rank <= 1; rank 0 (= rank < multiplicity): excluded by a point of infinite order
+  Eb  y^2 = GL GU    minimal model [0, -1, 0, -20726093229249919718240, 867584179339740364535547318393600]
+                     conductor about 10^13, torsion [4, 2], root number -1; 0 <= rank <= 1; rank 0 (= rank < multiplicity): not excluded by a point (root number -1)
+  Ec  (T = t^2)      minimal model [0, -1, 0, 127949053412548965299516869715056370394470720, 48502107522355062355918216660599734516865293819149842946080982854400]
+                     conductor about 10^36, torsion [4], root number -1; 1 <= rank <= 3; rank 0 (= rank < multiplicity): excluded by a point of infinite order
+  Ed  (z = t + 1/t)  minimal model [1, 0, 0, 191027615867297997108127579616208400874654420, -853861225421058817962881515095712527758693839473412219818366817648]
+                     conductor about 10^35, torsion [4], root number -1; 1 <= rank <= 3; rank 0 (= rank < multiplicity): excluded by a point of infinite order
+  Ee  (z = t - 1/t)  minimal model [1, 0, 0, -440658085763584450364961398204320795800345580, -3215641732485531959070207869952103935919825163251502119500493380148]
+                     conductor about 10^35, torsion [2, 2], root number -1; 1 <= rank <= 1; rank 0 (= rank < multiplicity): excluded by a point of infinite order
+=== (991,263): the five elliptic factors of Jac(X), each with multiplicity 1 in Jac(W)
+  Ea  y^2 = F0 F8    minimal model [0, -1, 0, -20726093229249919718240, 867584179339740364535547318393600]
+                     conductor about 10^13, torsion [4, 2], root number -1; 0 <= rank <= 1; rank 0 (= rank < multiplicity): not excluded by a point (root number -1)
+  Eb  y^2 = GL GU    minimal model [1, 0, 0, -1295380826828119982390, -13556002802183443195867926849900]
+                     conductor about 10^12, torsion [4, 2], root number -1; 1 <= rank <= 1; rank 0 (= rank < multiplicity): excluded by a point of infinite order
+  Ec  (T = t^2)      minimal model [1, 0, 0, 191027615867297997108127579616208400874654420, -853861225421058817962881515095712527758693839473412219818366817648]
+                     conductor about 10^35, torsion [4], root number -1; 1 <= rank <= 3; rank 0 (= rank < multiplicity): excluded by a point of infinite order
+  Ed  (z = t + 1/t)  minimal model [0, -1, 0, 127949053412548965299516869715056370394470720, 48502107522355062355918216660599734516865293819149842946080982854400]
+                     conductor about 10^36, torsion [4], root number -1; 1 <= rank <= 3; rank 0 (= rank < multiplicity): excluded by a point of infinite order
+  Ee  (z = t - 1/t)  minimal model [1, 0, 0, -440658085763584450364961398204320795800345580, -3215641732485531959070207869952103935919825163251502119500493380148]
+                     conductor about 10^35, torsion [2, 2], root number -1; 1 <= rank <= 1; rank 0 (= rank < multiplicity): excluded by a point of infinite order
+=== the same five isogeny classes at both ratios (as sets of minimal models)?
+   True
+# matches

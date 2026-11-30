@@ -1,0 +1,23 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+Written by an AI model (z50), not read by a person.
+C2, k = 6: f1 = x^11 + 20*x^10 + 172*x^9 + 832*x^8 + 2486*x^7 + 4744*x^6 + 5776*x^5 + 4352*x^4 + 1897*x^3 + 420*x^2 + 36*x + 4
+   odd model: Y^2 = 4*x^11 - 36*x^10 + 420*x^9 - 1897*x^8 + 4352*x^7 - 5776*x^6 + 4744*x^5 - 2486*x^4 + 832*x^3 - 172*x^2 + 20*x - 1 (X = -1/x); monic X' = 4*X: f = x^11 - 36*x^10 + 1680*x^9 - 30352*x^8 + 278528*x^7 - 1478656*x^6 + 4857856*x^5 - 10182656*x^4 + 13631488*x^3 - 11272192*x^2 + 5242880*x - 1048576
+  field polredbest: x^11 - 10*x^9 + 36*x^7 - 56*x^5 + 35*x^3 - 6*x - 2; signature [3, 4]; class number 1; bnfcertify = 1  (0.1s)
+  auxiliary primes for the class group: []; S-class number of S u T: 1
+  S = [2, 3, 5, 7, 11, 1627, 13760431]; primes of K above S: 22; dim L(S,2) = 29
+   genus 5; disc f factored: [2, 200; 1627, 1; 13760431, 1]
+   class-map spot checks against nfislocalpower: mismatches 0
+   place 2: local image dim 6 (target 6) after 52 samples: complete
+   place 3: local image dim 2 (target 2) after 6 samples: complete
+   place 5: local image dim 1 (target 1) after 1 samples: complete
+   place 7: local image dim 2 (target 2) after 3 samples: complete
+   place 11: local image dim 1 (target 1) after 2 samples: complete
+   place 1627: local image dim 3 (target 3) after 2 samples: complete
+   place 13760431: local image dim 5 (target 5) after 2 samples: complete
+   place inf: local image dim 1 (target 1) after 0 samples: complete
+   dim Sel^2 = 1; dim J(Q)[2] = 0 (f irreducible); rank bound 1  [0.3s]
+   all local images complete: True
+   rational points (orig. x): ['x=-1']; F2-rank of classes in prod_v L_v*/L_v*2: 1
+   all known classes: ['x=-1']; F2-rank 1  => rank J(Q) >= 1 (J(Q)[2] = 0)
+   #J(F_p) for good odd p < 55: [(3, 144), (5, 3520), (7, 14856), (11, 103198), (13, 240064), (17, 1727220), (19, 2767958), (23, 10650704), (29, 21343784), (31, 24883436), (37, 69573460), (41, 117907152), (43, 114660711), (47, 243183808), (53, 379469860)]; gcd = 1
+   total time 0.8s

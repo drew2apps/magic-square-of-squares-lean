@@ -1,0 +1,14 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+# Written by an AI model (z49), not read by a person.
+same j-invariant: True ; conductor of the 571a1 model: 571
+S = [2, 3, 571]
+571a1 (Y^2 = X^3 - 4X^2 - 14864X - 678064): f = x^3 - 4*x^2 - 14864*x - 678064 , g = 1 , S = [2, 3, 571] , Q-factor degrees [3]
+  bnfcertify: [1]  class numbers: [2]  S-class numbers: [1]
+  dim A(S,2) = 7  per component: [7]
+  place R: #real roots 1 , image dim 0 (target 0 ), space dim 1
+  l = 2: #primes above l (all comps) 1, image dim 1 reached (target 1; 2-torsion images span 0), space dim 5; samples: 62 points, 0 divisors; 60 further samples, 60 inside
+  l = 3: #primes above l (all comps) 2, image dim 1 reached (target 1; 2-torsion images span 1), space dim 4; samples: 60 points, 0 divisors; 60 further samples, 60 inside
+  l = 571: #primes above l (all comps) 2, image dim 1 reached (target 1; 2-torsion images span 1), space dim 4; samples: 60 points, 0 divisors; 60 further samples, 60 inside
+  dim Sel^(2) = 2, dim J(Q)[2] = 0  =>  rank J(Q) <= 2
+PARI ellrank [r, R, s]: 0 0 2 ; z49 dim Sel - dim J[2] = 2
+# end

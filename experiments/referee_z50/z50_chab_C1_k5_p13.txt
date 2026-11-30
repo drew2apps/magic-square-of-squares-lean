@@ -1,0 +1,30 @@
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+Written by an AI model (z50), not read by a person.
+C1 k=5 p=13: monic model f = x^9 + 16*x^8 + 106*x^7 + 376*x^6 + 771*x^5 + 920*x^4 + 610*x^3 + 200*x^2 + 25*x + 4; genus 4
+  known classes: ['[P-oo], x=-3', '[P-oo], x=0']; rank (2-descent bound, z50_run_descent) = 2
+PARI stack size set to 2000000000 bytes, maximum size set to 3000000512
+  F2-independent known classes: 0 < rank; completing the base from the preferred list ['x=-3', 'x=0']
+  base classes: ['[P-oo], x=-3', '[P-oo], x=0']; extra classes (consistency checks): []
+  #J(F_p) = 21892
+  relations found in the box |c_i| <= 92: 6
+  relation lattice (sublattice found): index 5473; LLL basis [[61, 19], [-28, 81]]  [0.1s]
+  relation (-61, -19): E deg u = 4, size 8867 digits; points: 0 near oo, pairs of degrees [1, 'conj2']; v_p(log E) = [1, 1, 1, 1]  [0.3s]
+  relation (-28, 81): E deg u = 4, size 14444 digits; points: 0 near oo, pairs of degrees ['conj2', 'conj2']; v_p(log E) = [1, 1, 1, 1]  [1.2s]
+  chosen relations [(-61, -19), (-28, 81)]; det -5473
+  log matrix: pivot valuations [0, 0] (precision p^8); rank 2 -> annihilator of dimension 2, reductions of rank 2 mod p
+  rank of primitive log rows mod p: 2
+  omega-bar_0 = (x^2 + 11*x + 12) dX/2Y  over F_13; factorisation Mat([Mod(1, 13)*x^2 + Mod(11, 13)*x + Mod(12, 13), 1])
+  omega-bar_1 = (x^3 + 10*x + 5) dX/2Y  over F_13; factorisation [Mod(1, 13)*x + Mod(3, 13), 1; Mod(1, 13)*x^2 + Mod(10, 13)*x + Mod(6, 13), 1]
+  #C(F_p) = 10 (hyperellcharpoly: )
+    disk ('A', 0, 2): x-bar = 0; known [('0', 1)]; some omega-bar nonzero: True; -> K
+    disk ('A', 0, 11): x-bar = 0; known [('0', -1)]; some omega-bar nonzero: True; -> K
+    disk ('W', 1, 0): x-bar = 1; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 3, 1): x-bar = 3; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 3, 12): x-bar = 3; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 10, 1): x-bar = 10; known [('-3', 1)]; some omega-bar nonzero: True; -> K
+    disk ('A', 10, 12): x-bar = 10; known [('-3', -1)]; some omega-bar nonzero: True; -> K
+    disk ('A', 12, 4): x-bar = 12; known []; some omega-bar nonzero: True; -> OPEN
+    disk ('A', 12, 9): x-bar = 12; known []; some omega-bar nonzero: True; -> OPEN
+    disk ('inf', None, None): x-bar = inf; known [('oo (Weierstrass at infinity)', 0)]; some omega-bar nonzero: True; -> K
+  summary p = 13: {'K': 5, 'X(weak)': 3, 'OPEN': 2}
+  RESULT C1 k=5 p=13: NOT CLOSED  [1.7s]

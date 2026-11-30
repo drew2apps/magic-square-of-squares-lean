@@ -1,0 +1,82 @@
+=== ratio (627,364), S = 525625 (a square), d = 521266
+E(13,+d)[627,364]: minimal model [0, 1, 0, 15223208213202973031750280786182975, 372517508636065850025943055293341065999858640587423]
+    conductor 2236425406763923311375969306618331780530240 = 2^6 * 3 * 5 * 7 * 11 * 13 * 19 * 29 * 37 * 181 * 263^2 * 991^2 * 23490241 * 395249137273  (about 10^42)
+    torsion [2] (gcd of #E(F_p), good p in 5..59: 2); root number -1; isogeny class: 2 curves, torsion [[2], [2]]
+    PARI ellrank (effort 1), least upper bound over the class: 1
+    exact descent: shifted model y^2 = x(x^2 + a x + b), a = -70818740764224548, b = 16894972894346452937383014041451076
+      first descent |Sel(phi)| <= 2, |Sel(phi^)| <= 64; after the second descent: rank <= 1; rank of the Cassels-Tate matrix between the open cosets: 0; rank <= 1
+    the two upper bounds agree
+    natural points of infinite order (exact: on the curve, torsion Z/2, y != 0): 2, heights [20.0067, 20.0067]; independent (PARI height pairing, floating point): 1  => rank >= 1
+E(13,-d)[627,364]: minimal model [0, -1, 0, 15223208213202973031750280786182975, -372517508636065850025943055293341065999858640587423]
+    conductor 2236425406763923311375969306618331780530240 = 2^6 * 3 * 5 * 7 * 11 * 13 * 19 * 29 * 37 * 181 * 263^2 * 991^2 * 23490241 * 395249137273  (about 10^42)
+    torsion [2] (gcd of #E(F_p), good p in 5..59: 2); root number +1; isogeny class: 2 curves, torsion [[2], [2]]
+    PARI ellrank (effort 1), least upper bound over the class: 2
+    exact descent: shifted model y^2 = x(x^2 + a x + b), a = 70818740764224548, b = 16894972894346452937383014041451076
+      first descent |Sel(phi)| <= 4, |Sel(phi^)| <= 16; after the second descent: rank <= 2; rank of the Cassels-Tate matrix between the open cosets: 0; rank <= 2
+    the two upper bounds agree
+    natural points of infinite order (exact: on the curve, torsion Z/2, y != 0): 2, heights [19.828, 19.828]; independent (PARI height pairing, floating point): 1  => rank >= 1
+E(14,+d)[627,364]: minimal model [0, 1, 0, 2886129688298164378106722684590591, 148998179056972314020148649018293041677827927734271]
+    conductor 39022535510989507484926062144 = 2^6 * 3 * 7 * 11 * 13 * 19 * 37 * 181 * 263^2 * 991^2 * 23490241  (about 10^28)
+    torsion [2] (gcd of #E(F_p), good p in 5..59: 4); root number +1; isogeny class: 4 curves, torsion [[2], [2], [2], [2, 2]]
+    PARI ellrank (effort 1), least upper bound over the class: 2
+E(14,-d)[627,364]: minimal model [0, -1, 0, 2886129688298164378106722684590591, -148998179056972314020148649018293041677827927734271]
+    conductor 39022535510989507484926062144 = 2^6 * 3 * 7 * 11 * 13 * 19 * 37 * 181 * 263^2 * 991^2 * 23490241  (about 10^28)
+    torsion [2] (gcd of #E(F_p), good p in 5..59: 4); root number -1; isogeny class: 4 curves, torsion [[2], [2], [2], [2, 2]]
+    PARI ellrank (effort 1), least upper bound over the class: 1
+E(23,+d)[627,364]: minimal model [0, -1, 0, -9021844464060727080567249465409409, 1065536839977348440557569074642072134560212252985729]
+    conductor 98043463257687806500723937856 = 2^6 * 3 * 7 * 11 * 13 * 19 * 263^2 * 991^2 * 395249137273  (about 10^28)
+    torsion [2] (gcd of #E(F_p), good p in 5..59: 4); root number -1; isogeny class: 4 curves, torsion [[2], [2], [2], [2, 2]]
+    PARI ellrank (effort 1), least upper bound over the class: 1
+E(23,-d)[627,364]: minimal model [0, 1, 0, -9021844464060727080567249465409409, -1065536839977348440557569074642072134560212252985729]
+    conductor 98043463257687806500723937856 = 2^6 * 3 * 7 * 11 * 13 * 19 * 263^2 * 991^2 * 395249137273  (about 10^28)
+    torsion [2] (gcd of #E(F_p), good p in 5..59: 4); root number +1; isogeny class: 4 curves, torsion [[2], [2], [2], [2, 2]]
+    PARI ellrank (effort 1), least upper bound over the class: 2
+
+=== ratio (991,263), S = 1051250 (twice a square), d = 521266
+E(13,+d)[991,263]: minimal model [0, 0, 0, 1167707536829734848966544488266308, 464122658533893810276011324079654285082852997630976]
+    conductor 19598168557441885407364296288083248160 = 2^5 * 5 * 29 * 37 * 181 * 263^2 * 991^2 * 23490241 * 395249137273  (about 10^37)
+    torsion [2] (gcd of #E(F_p), good p in 5..59: 2); root number +1; isogeny class: 2 curves, torsion [[2], [2]]
+    PARI ellrank (effort 1), least upper bound over the class: 2
+    exact descent: shifted model y^2 = x(x^2 + a x + b), a = -217213710599837952, b = 16894972894346452937383014041451076
+      first descent |Sel(phi)| <= 8, |Sel(phi^)| <= 8; after the second descent: rank <= 2; rank of the Cassels-Tate matrix between the open cosets: 0; rank <= 2
+    the two upper bounds agree
+    natural points of infinite order (exact: on the curve, torsion Z/2, y != 0): 1, heights [13.1156]; independent (PARI height pairing, floating point): 1  => rank >= 1
+E(13,-d)[991,263]: minimal model [0, 0, 0, 1167707536829734848966544488266308, -464122658533893810276011324079654285082852997630976]
+    conductor 19598168557441885407364296288083248160 = 2^5 * 5 * 29 * 37 * 181 * 263^2 * 991^2 * 23490241 * 395249137273  (about 10^37)
+    torsion [2] (gcd of #E(F_p), good p in 5..59: 2); root number +1; isogeny class: 2 curves, torsion [[2], [2]]
+    PARI ellrank (effort 1), least upper bound over the class: 2
+    exact descent: shifted model y^2 = x(x^2 + a x + b), a = 217213710599837952, b = 16894972894346452937383014041451076
+      first descent |Sel(phi)| <= 8, |Sel(phi^)| <= 8; after the second descent: rank <= 2; rank of the Cassels-Tate matrix between the open cosets: 0; rank <= 2
+    the two upper bounds agree
+    natural points of infinite order (exact: on the curve, torsion Z/2, y != 0): 1, heights [13.0168]; independent (PARI height pairing, floating point): 1  => rank >= 1
+E(14,+d)[991,263]: minimal model [0, -1, 0, 2886129688298164378106722684590591, -148998179056972314020148649018293041677827927734271]
+    conductor 39022535510989507484926062144 = 2^6 * 3 * 7 * 11 * 13 * 19 * 37 * 181 * 263^2 * 991^2 * 23490241  (about 10^28)
+    torsion [2] (gcd of #E(F_p), good p in 5..59: 4); root number -1; isogeny class: 4 curves, torsion [[2], [2], [2], [2, 2]]
+    PARI ellrank (effort 1), least upper bound over the class: 1
+E(14,-d)[991,263]: minimal model [0, 1, 0, 2886129688298164378106722684590591, 148998179056972314020148649018293041677827927734271]
+    conductor 39022535510989507484926062144 = 2^6 * 3 * 7 * 11 * 13 * 19 * 37 * 181 * 263^2 * 991^2 * 23490241  (about 10^28)
+    torsion [2] (gcd of #E(F_p), good p in 5..59: 4); root number +1; isogeny class: 4 curves, torsion [[2], [2], [2], [2, 2]]
+    PARI ellrank (effort 1), least upper bound over the class: 2
+E(23,+d)[991,263]: minimal model [0, -1, 0, -9021844464060727080567249465409409, 1065536839977348440557569074642072134560212252985729]
+    conductor 98043463257687806500723937856 = 2^6 * 3 * 7 * 11 * 13 * 19 * 263^2 * 991^2 * 395249137273  (about 10^28)
+    torsion [2] (gcd of #E(F_p), good p in 5..59: 4); root number -1; isogeny class: 4 curves, torsion [[2], [2], [2], [2, 2]]
+    PARI ellrank (effort 1), least upper bound over the class: 1
+E(23,-d)[991,263]: minimal model [0, 1, 0, -9021844464060727080567249465409409, -1065536839977348440557569074642072134560212252985729]
+    conductor 98043463257687806500723937856 = 2^6 * 3 * 7 * 11 * 13 * 19 * 263^2 * 991^2 * 395249137273  (about 10^28)
+    torsion [2] (gcd of #E(F_p), good p in 5..59: 4); root number +1; isogeny class: 4 curves, torsion [[2], [2], [2], [2, 2]]
+    PARI ellrank (effort 1), least upper bound over the class: 2
+
+=== identifications (equality of minimal models)
+  E(13,+d)[991,263] = none of the six curves of (627,364)
+  E(13,-d)[991,263] = none of the six curves of (627,364)
+  E(14,+d)[991,263] = E(14,-d)[627,364]
+  E(14,-d)[991,263] = E(14,+d)[627,364]
+  E(23,+d)[991,263] = E(23,+d)[627,364]
+  E(23,-d)[991,263] = E(23,-d)[627,364]
+=== the four ranks (lower bound from points; upper bound by two methods)
+  E(13,+d)[627,364]: 1 <= rank <= 1 (PARI 1, exact descent 1); root number -1
+  E(13,-d)[627,364]: 1 <= rank <= 2 (PARI 2, exact descent 2); root number +1; rank = 2 unless Sha[2^infinity] is infinite (parity of the 2-Selmer corank)
+  E(13,+d)[991,263]: 1 <= rank <= 2 (PARI 2, exact descent 2); root number +1; rank = 2 unless Sha[2^infinity] is infinite (parity of the 2-Selmer corank)
+  E(13,-d)[991,263]: 1 <= rank <= 2 (PARI 2, exact descent 2); root number +1; rank = 2 unless Sha[2^infinity] is infinite (parity of the 2-Selmer corank)
+  rank E1(Q(i)) = rank E1(Q) + rank E2(Q) >= 2 at (627,364); rank E1'(Q(i)) >= 2 at (991,263)
+# matches

@@ -1,0 +1,8 @@
+# Written by an AI model (X7), not read by a person.
+K=5 m=4: h(w) = 3*w**10 - 16*I*w**9 - 468*w**8 + 384*I*w**7 + 7392*w**6 - 24192*w**4 - 6144*I*w**3 + 16128*w**2 + 4096*I*w - 1024
+   H_1: y^2 = h/3 (genus 4): 5: irreducible; 13: irreducible; 17: irreducible; 29: bad; 37: irreducible; 41: irreducible; 53: irreducible; 61: irreducible; 73: irreducible; 89: irreducible; 97: irreducible; 101: irreducible; 109: irreducible; 113: irreducible
+   H_2: y^2 = (w^2+4) h/3 (genus 5): 5: irreducible; 13: irreducible; 17: irreducible; 29: bad; 37: irreducible; 41: irreducible; 53: irreducible; 61: irreducible; 73: irreducible; 89: irreducible; 97: irreducible; 101: irreducible; 109: irreducible; 113: irreducible
+K=6 m=5: h(w) = 3*w**12 - 20*I*w**11 - 704*w**10 + 880*I*w**9 + 18480*w**8 - 4224*I*w**7 - 118272*w**6 - 16896*I*w**5 + 211200*w**4 + 56320*I*w**3 - 90112*w**2 - 20480*I*w + 4096
+   H_1: y^2 = h/3 (genus 5): 5: bad; 13: irreducible; 17: irreducible; 29: irreducible; 37: irreducible; 41: irreducible; 53: irreducible; 61: irreducible; 73: irreducible; 89: bad; 97: irreducible; 101: irreducible; 109: irreducible; 113: irreducible
+   H_2: y^2 = (w^2+4) h/3 (genus 6): 5: bad; 13: irreducible; 17: irreducible; 29: irreducible; 37: irreducible; 41: irreducible; 53: irreducible; 61: irreducible; 73: irreducible; 89: bad; 97: irreducible; 101: irreducible; 109: irreducible; 113: irreducible
+# end

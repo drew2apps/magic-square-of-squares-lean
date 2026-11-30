@@ -157,6 +157,10 @@ repository's local code allows both tuples at all 18 primes up to 61: 720 of 720
 The same proof works for any degenerate base ratio and for the five-form problem (`γ4(1, 1) = 2i(m + in)`, the
 quotient is `ρ_0`); the threshold in (c) is then that of `G = 769`. Not written out.
 
+*Prior art (run 16, review z44; NOVELTY.md C4):* the principle behind Proposition N (a) — near a rational point with all
+forms non-zero squares every finite set of local conditions leaves infinite progressions — is stated, with an argument, in the Kepler71
+notes (unrefereed; described as AI-written), `bridge/qc40/MIXED_GENUS2_BRIDGE_2026-09-12.md` §1 (public by 26 September 2026), for another system.
+
 ### 3.2 What it does and does not show
 
 - It shows: no finite set of local conditions, at good or bad primes, kills `τ^±` at every ratio of the family;

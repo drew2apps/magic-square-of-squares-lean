@@ -1,0 +1,13 @@
+Written by an AI model, not read by a person.
+primes 1 mod 4 below 200: 21
+ordered triples (p, q, orientation of sigma): 840
+cases (p, q, sigma, n, zeta) with the inequality v <= nu + v_p(n) tested: 809368
+cases with zeta = 1 (exact formula tested): 202342
+distribution of nu over the triples: {1: 828, 2: 12}
+triples with nu >= 2 (p, q, D, nu), each prime pair appears for both orientations: [(13, 73, 12, 2), (17, 113, 16, 2), (41, 37, 20, 2), (73, 13, 72, 2), (89, 101, 88, 2), (157, 53, 156, 2)]
+largest value of nu log p / ((D/2) log q) (must be <= 1): 0.923
+p = 5, q = 13, exponent 4l <= 40: Yu (n = 2) gives v < 1.36e+11 ; 7G-B2 gives v <= 5.48
+p = 13, q = 5, exponent 4l <= 40: Yu (n = 2) gives v < 8.76e+10 ; 7G-B2 gives v <= 5.2
+p = 5, q = 1000033, exponent 4l <= 4000000: Yu (n = 2) gives v < 3.03e+12 ; 7G-B2 gives v <= 26.6
+p = 97, q = 101, exponent 4l <= 4000000: Yu (n = 2) gives v < 2.43e+12 ; 7G-B2 gives v <= 51.7
+# matches

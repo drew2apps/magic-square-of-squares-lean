@@ -1,0 +1,101 @@
+Written by an AI model, not read by a person.
+Session logs of PARI searches (exploration; the points and timings depend on PARI's choices; kept as a record, not reproduced by a script).
+--- ellrank at efforts 0..6 on both curves of each isogeny class; all points mapped to the first curve; numerical rank of the height matrix
+E2 curve 0 effort 0 [0, 2, 2] 0 0.1s
+E2 curve 0 effort 1 [0, 2, 2] 0 0.2s
+E2 curve 0 effort 2 [2, 2, 2] 1 0.4s
+   points so far 1 height matrix rank (numerical) 1
+E2 curve 0 effort 3 [2, 2, 2] 1 1.2s
+   points so far 2 height matrix rank (numerical) 1
+E2 curve 0 effort 4 [2, 2, 2] 1 1.4s
+   points so far 3 height matrix rank (numerical) 1
+E2 curve 0 effort 5 [2, 2, 2] 1 2.8s
+   points so far 4 height matrix rank (numerical) 1
+E2 curve 0 effort 6 [2, 2, 2] 1 4.8s
+   points so far 5 height matrix rank (numerical) 1
+E2 curve 1 effort 0 [0, 2, 0] 0 0.1s
+   points so far 5 height matrix rank (numerical) 1
+E2 curve 1 effort 1 [2, 2, 0] 1 0.1s
+   points so far 6 height matrix rank (numerical) 1
+E2 curve 1 effort 2 [2, 2, 0] 1 0.2s
+   points so far 7 height matrix rank (numerical) 1
+E2 curve 1 effort 3 [2, 2, 0] 1 0.4s
+   points so far 8 height matrix rank (numerical) 1
+E2 curve 1 effort 4 [2, 2, 0] 1 2.1s
+   points so far 9 height matrix rank (numerical) 1
+E2 curve 1 effort 5 [2, 2, 0] 1 6.7s
+   points so far 10 height matrix rank (numerical) 1
+E2 curve 1 effort 6 [2, 2, 0] 1 5.1s
+   points so far 11 height matrix rank (numerical) 1
+E1p curve 0 effort 0 [2, 2, 2] 1 0.1s
+   points so far 1 height matrix rank (numerical) 1
+E1p curve 0 effort 1 [2, 2, 2] 1 0.2s
+   points so far 2 height matrix rank (numerical) 1
+E1p curve 0 effort 2 [2, 2, 2] 1 0.4s
+   points so far 3 height matrix rank (numerical) 1
+E1p curve 0 effort 3 [2, 2, 2] 1 1.0s
+   points so far 4 height matrix rank (numerical) 1
+E1p curve 0 effort 4 [2, 2, 2] 1 2.9s
+   points so far 5 height matrix rank (numerical) 1
+E1p curve 0 effort 5 [2, 2, 2] 1 4.8s
+   points so far 6 height matrix rank (numerical) 1
+E1p curve 0 effort 6 [2, 2, 2] 1 8.6s
+   points so far 7 height matrix rank (numerical) 1
+E1p curve 1 effort 0 [0, 2, 0] 0 0.0s
+   points so far 7 height matrix rank (numerical) 1
+E1p curve 1 effort 1 [0, 2, 0] 0 0.0s
+   points so far 7 height matrix rank (numerical) 1
+E1p curve 1 effort 2 [2, 2, 0] 1 0.1s
+   points so far 8 height matrix rank (numerical) 1
+E1p curve 1 effort 3 [2, 2, 0] 1 1.0s
+   points so far 9 height matrix rank (numerical) 1
+E1p curve 1 effort 4 [2, 2, 0] 1 2.9s
+   points so far 10 height matrix rank (numerical) 1
+E1p curve 1 effort 5 [2, 2, 0] 1 3.4s
+   points so far 11 height matrix rank (numerical) 1
+E1p curve 1 effort 6 [2, 2, 0] 1 6.3s
+   points so far 12 height matrix rank (numerical) 1
+E2p curve 0 effort 0 [0, 2, 2] 0 0.1s
+E2p curve 0 effort 1 [2, 2, 2] 1 0.2s
+   points so far 1 height matrix rank (numerical) 1
+E2p curve 0 effort 2 [2, 2, 2] 1 0.4s
+   points so far 2 height matrix rank (numerical) 1
+E2p curve 0 effort 3 [2, 2, 2] 1 1.1s
+   points so far 3 height matrix rank (numerical) 1
+E2p curve 0 effort 4 [2, 2, 2] 1 2.5s
+   points so far 4 height matrix rank (numerical) 1
+E2p curve 0 effort 5 [2, 2, 2] 1 3.5s
+   points so far 5 height matrix rank (numerical) 1
+E2p curve 0 effort 6 [2, 2, 2] 1 6.5s
+   points so far 6 height matrix rank (numerical) 1
+E2p curve 1 effort 0 [0, 2, 0] 0 0.0s
+   points so far 6 height matrix rank (numerical) 1
+E2p curve 1 effort 1 [0, 2, 0] 0 0.0s
+   points so far 6 height matrix rank (numerical) 1
+E2p curve 1 effort 2 [2, 2, 0] 1 0.2s
+   points so far 7 height matrix rank (numerical) 1
+E2p curve 1 effort 3 [2, 2, 0] 1 0.6s
+   points so far 8 height matrix rank (numerical) 1
+E2p curve 1 effort 4 [2, 2, 0] 1 1.9s
+   points so far 9 height matrix rank (numerical) 1
+E2p curve 1 effort 5 [2, 2, 0] 1 2.3s
+   points so far 10 height matrix rank (numerical) 1
+E2p curve 1 effort 6 [2, 2, 0] 1 5.0s
+   points so far 11 height matrix rank (numerical) 1
+--- ellrank at efforts 5 and 8 on the four curves of the classes of E(14,+d) and E(23,-d) of (627,364): [lower, upper, s], points found
+/tmp/w_lastp/explore4_F14.log:F14 curve 0 effort 5 [0, 2, 4] points 0 heights [] 6.6s
+/tmp/w_lastp/explore4_F14.log:F14 curve 1 effort 5 [0, 2, 2] points 0 heights [] 12.8s
+/tmp/w_lastp/explore4_F14.log:F14 curve 2 effort 5 [0, 2, 2] points 0 heights [] 8.1s
+/tmp/w_lastp/explore4_F14.log:F14 curve 3 effort 5 [0, 4, 2] points 0 heights [] 4.9s
+/tmp/w_lastp/explore4_F14.log:F14 curve 0 effort 8 [0, 2, 4] points 0 heights [] 22.7s
+/tmp/w_lastp/explore4_F14.log:F14 curve 1 effort 8 [0, 2, 2] points 0 heights [] 35.4s
+/tmp/w_lastp/explore4_F14.log:F14 curve 2 effort 8 [0, 2, 2] points 0 heights [] 56.8s
+/tmp/w_lastp/explore4_F14.log:F14 curve 3 effort 8 [0, 4, 2] points 0 heights [] 23.9s
+/tmp/w_lastp/explore4_F23m.log:F23m curve 0 effort 5 [0, 4, 2] points 0 heights [] 7.3s
+/tmp/w_lastp/explore4_F23m.log:F23m curve 1 effort 5 [0, 2, 2] points 0 heights [] 5.8s
+/tmp/w_lastp/explore4_F23m.log:F23m curve 2 effort 5 [0, 2, 0] points 0 heights [] 8.3s
+/tmp/w_lastp/explore4_F23m.log:F23m curve 3 effort 5 [0, 4, 0] points 0 heights [] 4.0s
+/tmp/w_lastp/explore4_F23m.log:F23m curve 0 effort 8 [0, 4, 2] points 0 heights [] 17.3s
+/tmp/w_lastp/explore4_F23m.log:F23m curve 1 effort 8 [0, 2, 2] points 0 heights [] 20.1s
+/tmp/w_lastp/explore4_F23m.log:F23m curve 2 effort 8 [0, 2, 0] points 0 heights [] 31.6s
+/tmp/w_lastp/explore4_F23m.log:F23m curve 3 effort 8 [0, 4, 0] points 0 heights [] 20.3s

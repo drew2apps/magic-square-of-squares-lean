@@ -1,0 +1,8 @@
+block 0 < m <= 300000000, config A: 2419200 lattices, 131234248882 points visited, 2 coprime survivors of all table primes [(224032728, 55281971), (4, 3)]
+   kept after each test prime (observed fraction / table density): 73: 39129906445 (0.2982 / 0.2973), 101: 13164123214 (0.3364 / 0.3333), 113: 4966935208 (0.3773 / 0.3684), 137: 2056256400 (0.4140 / 0.3913), 173: 937662766 (0.4560 / 0.4023), 89: 501125322 (0.5344 / 0.4222), 193: 323597865 (0.6457 / 0.4433), 97: 247230433 (0.7640 / 0.4694)
+block 0 < m <= 300000000, config B: 1209600 lattices, 5043516239 points visited, 0 coprime survivors of all table primes []
+   kept after each test prime (observed fraction / table density): 73: 1500243210 (0.2975 / 0.2973), 101: 501080343 (0.3340 / 0.3333), 113: 185637156 (0.3705 / 0.3684), 137: 73630794 (0.3966 / 0.3913), 173: 30637613 (0.4161 / 0.4023), 89: 13929991 (0.4547 / 0.4222), 193: 7133451 (0.5121 / 0.4433), 97: 4250631 (0.5959 / 0.4694)
+bound reached (both configurations complete): m <= 300000000
+coprime survivors of all table primes up to the bound (degenerate ones included): 2
+expected number of non-degenerate survivors: N(H) * product = 7.59e+13 * 1.552e-14 = 1.18
+# matches

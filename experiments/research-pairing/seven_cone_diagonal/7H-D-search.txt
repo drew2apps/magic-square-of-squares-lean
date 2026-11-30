@@ -1,0 +1,30 @@
+Written by an AI model, not read by a person.
+(a) k = 4: 48679 values s = a/b in [0, 1] with b <= 400; P(t), P(-t) both squares for (a, b, t) in [(0, 1, '0'), (1, 1, 'inf')]; only t in {0, inf}: True
+(a) k = 5: 48679 values s = a/b in [0, 1] with b <= 400; P(t), P(-t) both squares for (a, b, t) in [(0, 1, '0'), (1, 1, 'inf')]; only t in {0, inf}: True
+(a) k = 6: 48679 values s = a/b in [0, 1] with b <= 400; P(t), P(-t) both squares for (a, b, t) in [(0, 1, '0'), (1, 1, 'inf')]; only t in {0, inf}: True
+(b) k = 4: 5184 pairs (zeta, eta) of norm-one elements a/abar, |Re a|, |Im a| <= 7; relation (C) holds for some signs in 16 pairs, of which zeta/eta in {1,-1,i,-i}: 16
+(b) k = 5: 5184 pairs (zeta, eta) of norm-one elements a/abar, |Re a|, |Im a| <= 7; relation (C) holds for some signs in 16 pairs, of which zeta/eta in {1,-1,i,-i}: 16
+(b) k = 6: 5184 pairs (zeta, eta) of norm-one elements a/abar, |Re a|, |Im a| <= 7; relation (C) holds for some signs in 16 pairs, of which zeta/eta in {1,-1,i,-i}: 16
+(c) k = 4, p = 7: weak admissible abscissas 3; strong ones for the four sign patterns [2, 2, 2, 2]; strong inside weak
+(c) k = 4, p = 11: weak admissible abscissas 4; strong ones for the four sign patterns [4, 4, 4, 4]; strong inside weak
+(c) k = 4, p = 19: weak admissible abscissas 2; strong ones for the four sign patterns [2, 2, 2, 2]; strong inside weak
+(c) k = 4, p = 23: weak admissible abscissas 5; strong ones for the four sign patterns [4, 4, 4, 4]; strong inside weak
+(c) k = 4, p = 31: weak admissible abscissas 5; strong ones for the four sign patterns [2, 2, 2, 2]; strong inside weak
+(c) k = 4, p = 43: weak admissible abscissas 3; strong ones for the four sign patterns [3, 3, 3, 3]; strong inside weak
+(c) k = 4, p = 47: weak admissible abscissas 7; strong ones for the four sign patterns [4, 4, 4, 4]; strong inside weak
+(c) k = 5, p = 7: weak admissible abscissas 3; strong ones for the four sign patterns [3, 3, 3, 3]; strong inside weak
+(c) k = 5, p = 11: weak admissible abscissas 3; strong ones for the four sign patterns [3, 3, 3, 3]; strong inside weak
+(c) k = 5, p = 19: weak admissible abscissas 6; strong ones for the four sign patterns [2, 2, 2, 2]; strong inside weak
+(c) k = 5, p = 23: weak admissible abscissas 4; strong ones for the four sign patterns [4, 4, 4, 4]; strong inside weak
+(c) k = 5, p = 31: weak admissible abscissas 5; strong ones for the four sign patterns [5, 5, 5, 5]; strong inside weak
+(c) k = 5, p = 43: weak admissible abscissas 2; strong ones for the four sign patterns [2, 2, 2, 2]; strong inside weak
+(c) k = 5, p = 47: weak admissible abscissas 6; strong ones for the four sign patterns [6, 6, 6, 6]; strong inside weak
+(c) k = 6, p = 7: weak admissible abscissas 3; strong ones for the four sign patterns [2, 2, 2, 2]; strong inside weak
+(c) k = 6, p = 11: weak admissible abscissas 4; strong ones for the four sign patterns [2, 2, 2, 2]; strong inside weak
+(c) k = 6, p = 19: weak admissible abscissas 6; strong ones for the four sign patterns [6, 6, 6, 6]; strong inside weak
+(c) k = 6, p = 23: weak admissible abscissas 7; strong ones for the four sign patterns [2, 2, 2, 2]; strong inside weak
+(c) k = 6, p = 31: weak admissible abscissas 3; strong ones for the four sign patterns [3, 3, 3, 3]; strong inside weak
+(c) k = 6, p = 43: weak admissible abscissas 8; strong ones for the four sign patterns [8, 8, 8, 8]; strong inside weak
+(c) k = 6, p = 47: weak admissible abscissas 7; strong ones for the four sign patterns [2, 2, 2, 2]; strong inside weak
+(c) 84 cases (k, p, sign pattern) checked
+# matches

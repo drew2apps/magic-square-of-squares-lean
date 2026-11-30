@@ -1,0 +1,12 @@
+Written by an AI model, not read by a person.
+(A) pairs of lines checked (primes, conjugate, k, l in 2..4, s, pair): 3240
+    sign table: the relation x1 + e2 x2 + e3 x3 = 0 in its three product forms, third line (k-1, s(l-1)):
+    (12) P = pi^(2k), Q = sigma^(2l):  e2 = +1: 2 Im(P^2) Re(Q^2) = -e3 x3;   e2 = -1: 2 Re(P^2) Im(Q^2) = -e3 x3
+    (13) s = +1: P = pi^(2k-1) sigma^(2l-1), Q = pi sigma;  s = -1: P = pi^(2k-1) sigma, Q = pi sigma^(2l-1):
+         e3 = +1: 2 Im(P^2) Re(Q^2) = -e2 x2;   e3 = -1: 2 Re(P^2) Im(Q^2) = -e2 x2
+    (23) s = +1: P = pi^(2k-1) conj(sigma), Q = pi conj(sigma)^(2l-1);  s = -1: P = pi^(2k-1) conj(sigma)^(2l-1), Q = pi conj(sigma):
+         e2 e3 = +1: 2 Im(P^2) Re(Q^2) = -e2 x1;   e2 e3 = -1: 2 Re(P^2) Im(Q^2) = -e2 x1
+(B) (support, sign pattern, primes, conjugate) cases with all 7 identities: 11232
+(C) cases of the monomial form of S_p S_q: 1728
+all identities hold: True
+# matches

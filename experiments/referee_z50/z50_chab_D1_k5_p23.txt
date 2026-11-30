@@ -1,0 +1,51 @@
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+Written by an AI model (z50), not read by a person.
+D1 k=5 p=23: monic model f = x^9 - 16128*x^8 + 50331648*x^7 + 322122547200*x^6 - 1899956092796928*x^5 + 1324058290446925824*x^4 + 3541774862152233910272*x^3 + 2040062320599686732316672*x^2 - 309485009821345068724781056*x + 79228162514264337593543950336; genus 4
+  known classes: ['[P-oo], x=0', '[P-oo], x=-1', '[P-oo], x=3', '[P-oo], x=inf', '[pair x^2 - 6*x + 1]', '[pair x^2 - 10*x + 5]', '[pair 5*x^2 - 10*x + 1]']; rank (2-descent bound, z50_run_descent) = 3
+PARI stack size set to 2000000000 bytes, maximum size set to 3000000512
+  base classes: ['[P-oo], x=0', '[P-oo], x=-1', '[pair x^2 - 6*x + 1]']; extra classes (consistency checks): ['[P-oo], x=3', '[P-oo], x=inf', '[pair x^2 - 10*x + 5]', '[pair 5*x^2 - 10*x + 1]']
+  #J(F_p) = 300159
+  relations found in the box |c_i| <= 92: 22
+  relation lattice (sublattice found): index 300159; LLL basis [[27, -13, 17], [60, 62, -25], [-35, 52, 76]]  [2.8s]
+  relation (-27, 13, -17): skipped (unpaired finite factor (non-generic reduction))
+  relation (-54, 26, -34): skipped (unpaired finite factor (non-generic reduction))
+  relation (-8, 39, 93): E deg u = 4, size 3746 digits; points: 0 near oo, pairs of degrees [1, 'conj2']; v_p(log E) = [1, 1, 1, 1]  [0.2s]
+  relation (-87, -49, 8): E deg u = 4, size 15056 digits; points: 0 near oo, pairs of degrees [1, 'conj2']; v_p(log E) = [1, 1, 1, 1]  [1.6s]
+  relation (-60, -62, 25): E deg u = 4, size 6489 digits; points: 0 near oo, pairs of degrees [1, 'conj2']; v_p(log E) = [1, 1, 1, 1]  [0.5s]
+  chosen relations [(-8, 39, 93), (-87, -49, 8), (-60, -62, 25)]; det 300159
+  log matrix: pivot valuations [0, 0, 0] (precision p^8); rank 3 -> annihilator of dimension 1, reductions of rank 1 mod p
+  rank of primitive log rows mod p: 3
+  omega-bar_0 = (x^3 + 10*x^2 + 7*x + 15) dX/2Y  over F_23; factorisation [Mod(1, 23)*x + Mod(16, 23), 1; Mod(1, 23)*x^2 + Mod(17, 23)*x + Mod(11, 23), 1]
+  extra [P-oo], x=3: relation (-1, 0, -9, 0): E = 0 exactly in J(Q) (an exact relation among the known classes)
+  extra [P-oo], x=inf: relation (-1, -1, -12, 2): E = 0 exactly in J(Q) (an exact relation among the known classes)
+  extra [pair x^2 - 10*x + 5]: relation (-1, 0, -7, 2): E = 0 exactly in J(Q) (an exact relation among the known classes)
+  extra [pair 5*x^2 - 10*x + 1]: relation (1, -1, -17, 3): E = 0 exactly in J(Q) (an exact relation among the known classes)
+  #C(F_p) = 25 (hyperellcharpoly: )
+  strong conditions (p = 3 mod 4), admissible abscissas x-bar per sign pattern: {(1, 1, 1): [0, 1, 3, 'inf'], (1, 1, -1): [0, 1, 3, 'inf'], (1, -1, 1): [0, 1, 3, 'inf'], (1, -1, -1): [0, 1, 3, 'inf']}
+    disk ('A', 0, 7): x-bar = inf; known [('inf', -1)]; some omega-bar nonzero: True; -> K
+    disk ('A', 0, 16): x-bar = inf; known [('inf', 1)]; some omega-bar nonzero: True; -> K
+    disk ('A', 1, 3): x-bar = 22; known [('-1', 1)]; some omega-bar nonzero: True; -> K
+    disk ('A', 1, 20): x-bar = 22; known [('-1', -1)]; some omega-bar nonzero: True; -> K
+    disk ('A', 2, 7): x-bar = 0; known [('0', -1)]; some omega-bar nonzero: True; -> K
+    disk ('A', 2, 16): x-bar = 0; known [('0', 1)]; some omega-bar nonzero: True; -> K
+    disk ('A', 5, 10): x-bar = 19; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 5, 13): x-bar = 19; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 6, 5): x-bar = 16; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 6, 18): x-bar = 16; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 7, 3): x-bar = 4; known []; some omega-bar nonzero: False; -> X(weak)
+    disk ('A', 7, 20): x-bar = 4; known []; some omega-bar nonzero: False; -> X(weak)
+    disk ('A', 12, 10): x-bar = 20; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 12, 13): x-bar = 20; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 15, 9): x-bar = 7; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 15, 14): x-bar = 7; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 18, 2): x-bar = 6; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 18, 21): x-bar = 6; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 19, 5): x-bar = 13; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 19, 18): x-bar = 13; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 21, 10): x-bar = 2; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 21, 13): x-bar = 2; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 22, 6): x-bar = 3; known [('3', 1)]; some omega-bar nonzero: True; -> K
+    disk ('A', 22, 17): x-bar = 3; known [('3', -1)]; some omega-bar nonzero: True; -> K
+    disk ('inf', None, None): x-bar = 1; known [('oo (Weierstrass at infinity)', 0)]; some omega-bar nonzero: True; -> K
+  summary p = 23: {'K': 9, 'X(weak)': 16}
+  RESULT D1 k=5 p=23: ALL DISKS CLOSED  [6.1s]

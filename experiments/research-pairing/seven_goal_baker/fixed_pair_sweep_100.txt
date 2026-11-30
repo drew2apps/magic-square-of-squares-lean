@@ -1,0 +1,8 @@
+Written by an AI model, not read by a person.
+primes: [5, 13, 17, 29, 37, 41, 53, 61, 73, 89, 97]
+exponents k = 1 .. 100 ; calls of solve_fixed: 1100
+(p, k, q) with H(q) >= 1: 3046 ; largest H: 2
+Step A fourth-power norms: 0 ; exact relation evaluations: 5010984 ; zero combinations: 0
+configurations found: 0
+control: planted weighted solutions with k >= 20: 3 found: 3
+# matches

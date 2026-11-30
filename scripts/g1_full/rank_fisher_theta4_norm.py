@@ -36,6 +36,11 @@ certified), rnfisnorm (GRH), floating point (mpmath) for lattice weights and enu
      (v = x + y i + z j + w k after conjugation), small; done on the final conic, after the unwinding on the
      class-reduced conic, then mapped to the original conic and divided by a generator of the gcd ideal.
  Hints: U point 35-45 digits per coordinate (Z, g), V point 36-56; e, c about 90.
+ (6) known defect (review z48): the embeddings are taken to about 15 significant digits (emb_rows) and sigma(w)
+     to 50 digits (Fld.emb), too few when the lattice coordinates have more digits (fields with a large fundamental
+     unit); this can lose points, never produce a wrong one. (Run 16: z48's fix, rows and LLL at 50 + 2 * digits,
+     was tried; it finds valid but different points at (945,248), so the --find regression against the committed
+     hints fails, and the fix was not applied.)
 
 THE LEVEL-3 TWIST.  rank_fisher_curves.json's E'-side C3 of (945,248) has lam = -349, xi = 1271.  On this side
 S_1 (dim 4, rank_indep: <-1, 14, 17, 97826>) is larger than S_2 = <-1, -5820647> (dim 2), and a level-3 lift lifts

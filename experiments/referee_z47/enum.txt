@@ -1,0 +1,83 @@
+Written by an AI model (z47), not read by a person.
+3 4 | (3, 4) (3, -3) (2, -4) | 2b | index primes present; all covered by (HC2): True
+3 5 | (3, 5) (3, -4) (2, -5) | 2b | index primes present; all covered by (HC2): True
+3 5 | (3, -5) (3, 5) (2, -4) | 2a interior | index primes present; all covered by (HC2): True
+3 6 | (3, 6) (3, -5) (2, -6) | 2b | index primes present; all covered by (HC2): True
+3 6 | (3, 6) (3, -4) (2, -6) | 2b | index primes present; all covered by (HC2): True
+4 3 | (4, 3) (4, -2) (3, -3) | 2b | index primes present; all covered by (HC2): True
+4 5 | (4, -5) (4, 5) (2, -4) | 2a interior | index primes present; all covered by (HC2): True
+4 5 | (4, -5) (4, 5) (3, -4) | 2a interior | index primes present; all covered by (HC2): True
+4 5 | (4, -5) (4, 5) (3, -3) | 2a interior | index primes present; all covered by (HC2): True
+4 6 | (4, 6) (4, -4) (3, -6) | 2b | index primes present; all covered by (HC2): True
+5 3 | (5, 3) (5, -2) (4, -3) | 2b | index primes present; all covered by (HC2): True
+5 3 | (5, -3) (5, 3) (4, -2) | 2a interior | index primes present; all covered by (HC2): True
+5 4 | (5, -4) (5, 4) (3, -3) | 2a interior | index primes present; all covered by (HC2): True
+5 4 | (5, -4) (5, 4) (4, -3) | 2a interior | index primes present; all covered by (HC2): True
+5 4 | (5, -4) (5, 4) (4, -2) | 2a interior | index primes present; all covered by (HC2): True
+5 5 | (5, 5) (5, -4) (3, -5) | 2b | (1, 1, -1) deg (8,6) bounded theta in (0.800 > 0.750): box p <= 422, q <= 2189; prime pairs satisfying the inequalities 102 (of them with min(p^k, q^l) <= 10^9: 13); relation zeros 0
+5 5 | (5, 5) (5, -4) (3, -5) | 2b | (1, 1, -1) deg (8,6) bounded theta in (0.800 > 0.750): box p <= 422, q <= 2189; prime pairs satisfying the inequalities 102 (of them with min(p^k, q^l) <= 10^9: 13); relation zeros 0
+5 5 | (5, 5) (5, -4) (3, -5) | 2b | (1, 1, -1) deg (8,6) bounded theta in (0.800 > 0.750): box p <= 422, q <= 2189; prime pairs satisfying the inequalities 102 (of them with min(p^k, q^l) <= 10^9: 13); relation zeros 0
+5 5 | (5, 5) (5, -4) (3, -5) | 2b | (1, 1, -1) deg (8,6) bounded theta in (0.800 > 0.750): box p <= 422, q <= 2189; prime pairs satisfying the inequalities 102 (of them with min(p^k, q^l) <= 10^9: 13); relation zeros 0
+5 5 | (5, 5) (5, -4) (3, -5) | 2b | (1, -1, -1) deg (8,6) bounded theta in (0.800 > 0.750): box p <= 422, q <= 2189; prime pairs satisfying the inequalities 102 (of them with min(p^k, q^l) <= 10^9: 13); relation zeros 0
+5 5 | (5, 5) (5, -4) (3, -5) | 2b | (1, -1, -1) deg (8,6) bounded theta in (0.800 > 0.750): box p <= 422, q <= 2189; prime pairs satisfying the inequalities 102 (of them with min(p^k, q^l) <= 10^9: 13); relation zeros 0
+5 5 | (5, 5) (5, -4) (3, -5) | 2b | (1, -1, -1) deg (8,6) bounded theta in (0.800 > 0.750): box p <= 422, q <= 2189; prime pairs satisfying the inequalities 102 (of them with min(p^k, q^l) <= 10^9: 13); relation zeros 0
+5 5 | (5, 5) (5, -4) (3, -5) | 2b | (1, -1, -1) deg (8,6) bounded theta in (0.800 > 0.750): box p <= 422, q <= 2189; prime pairs satisfying the inequalities 102 (of them with min(p^k, q^l) <= 10^9: 13); relation zeros 0
+5 5 | (5, -5) (5, 5) (3, -4) | 2a interior | index primes present; all covered by (HC2): True
+5 5 | (5, 5) (5, -3) (4, -5) | 2b | (1, 1, 1) deg (6,8) bounded theta in (1.333 > 1.250): box p <= 2189, q <= 422; prime pairs satisfying the inequalities 102 (of them with min(p^k, q^l) <= 10^9: 13); relation zeros 0
+5 5 | (5, 5) (5, -3) (4, -5) | 2b | (1, 1, 1) deg (6,8) bounded theta in (1.333 > 1.250): box p <= 2189, q <= 422; prime pairs satisfying the inequalities 102 (of them with min(p^k, q^l) <= 10^9: 13); relation zeros 0
+5 5 | (5, 5) (5, -3) (4, -5) | 2b | (1, 1, 1) deg (6,8) bounded theta in (1.333 > 1.250): box p <= 2189, q <= 422; prime pairs satisfying the inequalities 102 (of them with min(p^k, q^l) <= 10^9: 13); relation zeros 0
+5 5 | (5, 5) (5, -3) (4, -5) | 2b | (1, 1, 1) deg (6,8) bounded theta in (1.333 > 1.250): box p <= 2189, q <= 422; prime pairs satisfying the inequalities 102 (of them with min(p^k, q^l) <= 10^9: 13); relation zeros 0
+5 5 | (5, 5) (5, -3) (4, -5) | 2b | (1, 1, -1) deg (6,8) bounded theta in (1.333 > 1.250): box p <= 2189, q <= 422; prime pairs satisfying the inequalities 102 (of them with min(p^k, q^l) <= 10^9: 13); relation zeros 0
+5 5 | (5, 5) (5, -3) (4, -5) | 2b | (1, 1, -1) deg (6,8) bounded theta in (1.333 > 1.250): box p <= 2189, q <= 422; prime pairs satisfying the inequalities 102 (of them with min(p^k, q^l) <= 10^9: 13); relation zeros 0
+5 5 | (5, 5) (5, -3) (4, -5) | 2b | (1, 1, -1) deg (6,8) bounded theta in (1.333 > 1.250): box p <= 2189, q <= 422; prime pairs satisfying the inequalities 102 (of them with min(p^k, q^l) <= 10^9: 13); relation zeros 0
+5 5 | (5, 5) (5, -3) (4, -5) | 2b | (1, 1, -1) deg (6,8) bounded theta in (1.333 > 1.250): box p <= 2189, q <= 422; prime pairs satisfying the inequalities 102 (of them with min(p^k, q^l) <= 10^9: 13); relation zeros 0
+5 5 | (5, -5) (5, 5) (4, -4) | 2a interior | index primes present; all covered by (HC2): True
+5 5 | (5, -5) (5, 5) (4, -3) | 2a interior | index primes present; all covered by (HC2): True
+5 6 | (5, 6) (5, -4) (3, -6) | 2b | index primes present; all covered by (HC2): True
+5 6 | (5, -6) (5, 6) (3, -5) | 2a interior | index primes present; all covered by (HC2): True
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, -1, 1) deg (6,4) bounded theta in (1.333 > 1.000): box p <= 77, q <= 35; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, -1, 1) deg (6,4) bounded theta in (1.333 > 1.000): box p <= 77, q <= 35; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, -1, 1) deg (6,4) bounded theta in (1.333 > 1.000): box p <= 77, q <= 35; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, -1, 1) deg (6,4) bounded theta in (1.333 > 1.000): box p <= 77, q <= 35; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, -1, 1) deg (6,4) bounded theta in (1.333 > 1.000): box p <= 77, q <= 35; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, -1, 1) deg (6,4) bounded theta in (1.333 > 1.000): box p <= 77, q <= 35; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, -1, 1) deg (6,4) bounded theta in (1.333 > 1.000): box p <= 77, q <= 35; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, -1, 1) deg (6,4) bounded theta in (1.333 > 1.000): box p <= 77, q <= 35; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, -1, -1) deg (6,4) bounded theta in (1.333 > 1.000): box p <= 77, q <= 35; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, -1, -1) deg (6,4) bounded theta in (1.333 > 1.000): box p <= 77, q <= 35; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, -1, -1) deg (6,4) bounded theta in (1.333 > 1.000): box p <= 77, q <= 35; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, -1, -1) deg (6,4) bounded theta in (1.333 > 1.000): box p <= 77, q <= 35; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, -1, -1) deg (6,4) bounded theta in (1.333 > 1.000): box p <= 77, q <= 35; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, -1, -1) deg (6,4) bounded theta in (1.333 > 1.000): box p <= 77, q <= 35; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, -1, -1) deg (6,4) bounded theta in (1.333 > 1.000): box p <= 77, q <= 35; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, -1, -1) deg (6,4) bounded theta in (1.333 > 1.000): box p <= 77, q <= 35; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | index primes present; all covered by (HC2): True
+5 6 | (5, -6) (5, 6) (4, -5) | 2a interior | index primes present; all covered by (HC2): True
+5 6 | (5, -6) (5, 6) (4, -4) | 2a interior | index primes present; all covered by (HC2): True
+6 3 | (6, 3) (6, -2) (4, -3) | 2b | index primes present; all covered by (HC2): True
+6 3 | (6, 3) (6, -2) (5, -3) | 2b | index primes present; all covered by (HC2): True
+6 4 | (6, 4) (6, -3) (4, -4) | 2b | index primes present; all covered by (HC2): True
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, 1, 1) deg (4,6) bounded theta in (1.000 > 0.750): box p <= 35, q <= 77; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, 1, 1) deg (4,6) bounded theta in (1.000 > 0.750): box p <= 35, q <= 77; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, 1, 1) deg (4,6) bounded theta in (1.000 > 0.750): box p <= 35, q <= 77; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, 1, 1) deg (4,6) bounded theta in (1.000 > 0.750): box p <= 35, q <= 77; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, 1, 1) deg (4,6) bounded theta in (1.000 > 0.750): box p <= 35, q <= 77; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, 1, 1) deg (4,6) bounded theta in (1.000 > 0.750): box p <= 35, q <= 77; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, 1, 1) deg (4,6) bounded theta in (1.000 > 0.750): box p <= 35, q <= 77; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, 1, 1) deg (4,6) bounded theta in (1.000 > 0.750): box p <= 35, q <= 77; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, -1, 1) deg (4,6) bounded theta in (1.000 > 0.750): box p <= 35, q <= 77; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, -1, 1) deg (4,6) bounded theta in (1.000 > 0.750): box p <= 35, q <= 77; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, -1, 1) deg (4,6) bounded theta in (1.000 > 0.750): box p <= 35, q <= 77; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, -1, 1) deg (4,6) bounded theta in (1.000 > 0.750): box p <= 35, q <= 77; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, -1, 1) deg (4,6) bounded theta in (1.000 > 0.750): box p <= 35, q <= 77; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, -1, 1) deg (4,6) bounded theta in (1.000 > 0.750): box p <= 35, q <= 77; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, -1, 1) deg (4,6) bounded theta in (1.000 > 0.750): box p <= 35, q <= 77; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, -1, 1) deg (4,6) bounded theta in (1.000 > 0.750): box p <= 35, q <= 77; prime pairs satisfying the inequalities 2 (of them with min(p^k, q^l) <= 10^9: 2); relation zeros 0
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | index primes present; all covered by (HC2): True
+6 5 | (6, 5) (6, -3) (4, -5) | 2b | index primes present; all covered by (HC2): True
+6 5 | (6, -5) (6, 5) (4, -4) | 2a interior | index primes present; all covered by (HC2): True
+6 5 | (6, -5) (6, 5) (5, -4) | 2a interior | index primes present; all covered by (HC2): True
+6 5 | (6, -5) (6, 5) (5, -3) | 2a interior | index primes present; all covered by (HC2): True
+6 6 | (6, 6) (6, -5) (4, -6) | 2b | index primes present; all covered by (HC2): True
+6 6 | (6, 6) (6, -4) (4, -6) | 2b | index primes present; all covered by (HC2): True
+6 6 | (6, 6) (6, -4) (5, -6) | 2b | index primes present; all covered by (HC2): True

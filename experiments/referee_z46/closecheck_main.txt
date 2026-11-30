@@ -1,0 +1,6 @@
+991,263 t=0 (991, 263) Q=1235 d=263 rank-0 summand E^(-1): allowed T: E^(-1)(Q)_tors [2, 2], mapped by (X,Y) -> (-X, iY) (4 points); equation degrees in w [18, 18, 18];
+991,263 t=inf (991, 263) Q=1346 d=263 rank-0 summand E^(-1): allowed T: E^(-1)(Q)_tors [2, 2], mapped by (X,Y) -> (-X, iY) (4 points); equation degrees in w [18, 18, 18];
+RESULT 991,263: {"t=0": {"key": "1235", "d": 263, "summand": "E^(-1)", "how": "full 0, isog [2, 4, 2]", "t": {"0": "degenerate (repeated cells)"}}, "t=inf": {"key": "1346", "d": 263, "summand": "E^(-1)", "how": "full 0, isog [2, 4, 2]", "t": {"0": "degenerate (repeated cells)"}}}   (17 s)
+719,161 t=0 (719, 161) Q=+35 d=322 rank-0 summand E^(-1): allowed T: E^(-1)(Q)_tors [2], mapped by (X,Y) -> (-X, iY) (2 points); equation degrees in w [18];
+719,161 t=inf (719, 161) Q=+25 d=-322 rank-0 summand E^(-1): allowed T: E^(-1)(Q)_tors [2], mapped by (X,Y) -> (-X, iY) (2 points); equation degrees in w [18];
+RESULT 719,161: {"t=0": {"key": "+35", "d": 322, "summand": "E^(-1)", "how": "isog 0", "t": {"0": "degenerate (repeated cells)"}}, "t=inf": {"key": "+25", "d": -322, "summand": "E^(-1)", "how": "isog 0", "t": {"0": "degenerate (repeated cells)"}}}   (43 s)

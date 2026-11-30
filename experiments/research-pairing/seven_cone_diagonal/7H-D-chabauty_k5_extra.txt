@@ -1,0 +1,57 @@
+Written by an AI model, not read by a person.
+k = 5: monic odd model of D1: Y^2 = x^9 - 63*x^8 + 768*x^7 + 19200*x^6 - 442368*x^5 + 1204224*x^4 + 12582912*x^3 + 28311552*x^2 - 16777216*x + 16777216 ;  X = -16/(x-1)
+  known rational points of D1: x in ['0', '-1', '3', 'inf'] (two points each) and the Weierstrass point x = 1
+  conjugate pairs of points over quadratic fields: x-polynomials ['x^2 - 6*x + 1', 'x^2 - 10*x + 5', '5*x^2 - 10*x + 1']
+  p = 11
+    characteristic polynomial of Sage's Frobenius matrix = PARI's hyperellcharpoly modulo p^12
+    classes integrated: x=0, x=-1, x=3, x=inf, {x^2 - 10*x + 5 = 0}, {5*x^2 - 10*x + 1 = 0}
+    p-adic rank of the matrix of integrals: 3 (need g - 1 = 3)
+    the kernel vector kills all 6 classes modulo p^8 (working precision p^8)
+    omega-bar = (X^3 + 9*X^2 + X + 8) dX/2Y  (scaled to be monic), factorisation (X + 6) * (X + 7)^2
+    #C(F_p) = 21 ; known rational points: 9 ; their residue disks are distinct: True
+    residue disks where omega-bar vanishes: 4
+    weak conditions: 3 admissible abscissas mod p; open disks over x-bar in ['0'] -> not closed
+    strong conditions, signs (1, -1, -1): 3 admissible abscissas; open disks over x-bar in ['0'] -> not closed
+    strong conditions, signs (1, -1, +1): 3 admissible abscissas; open disks over x-bar in ['0'] -> not closed
+    strong conditions, signs (1, +1, -1): 3 admissible abscissas; open disks over x-bar in ['0'] -> not closed
+    strong conditions, signs (1, +1, +1): 3 admissible abscissas; open disks over x-bar in ['0'] -> not closed
+    RESULT k = 5, p = 11: not closed at this prime
+  p = 17
+    characteristic polynomial of Sage's Frobenius matrix = PARI's hyperellcharpoly modulo p^12
+    classes integrated: x=0, x=-1, x=3, x=inf, {x^2 - 6*x + 1 = 0}
+    p-adic rank of the matrix of integrals: 3 (need g - 1 = 3)
+    the kernel vector kills all 5 classes modulo p^8 (working precision p^8)
+    omega-bar = (X^3 + 5*X^2 + 16*X + 16) dX/2Y  (scaled to be monic), factorisation (X + 14) * (X^2 + 8*X + 6)
+    #C(F_p) = 25 ; known rational points: 9 ; their residue disks are distinct: True
+    residue disks where omega-bar vanishes: 2
+    weak conditions: 6 admissible abscissas mod p; open disks over x-bar in ['15', '8'] -> not closed
+    RESULT k = 5, p = 17: not closed at this prime
+  p = 31
+    characteristic polynomial of Sage's Frobenius matrix = PARI's hyperellcharpoly modulo p^12
+    classes integrated: x=0, x=-1, x=3, x=inf, {x^2 - 6*x + 1 = 0}, {x^2 - 10*x + 5 = 0}, {5*x^2 - 10*x + 1 = 0}
+    p-adic rank of the matrix of integrals: 3 (need g - 1 = 3)
+    the kernel vector kills all 7 classes modulo p^8 (working precision p^8)
+    omega-bar = (X^3 + 6*X^2 + 18*X + 20) dX/2Y  (scaled to be monic), factorisation (X + 2) * (X + 7) * (X + 28)
+    #C(F_p) = 32 ; known rational points: 9 ; their residue disks are distinct: True
+    residue disks where omega-bar vanishes: 0
+    weak conditions: 5 admissible abscissas mod p; open disks over x-bar in ['18', '19'] -> not closed
+    strong conditions, signs (1, -1, -1): 5 admissible abscissas; open disks over x-bar in ['18', '19'] -> not closed
+    strong conditions, signs (1, -1, +1): 5 admissible abscissas; open disks over x-bar in ['18', '19'] -> not closed
+    strong conditions, signs (1, +1, -1): 5 admissible abscissas; open disks over x-bar in ['18', '19'] -> not closed
+    strong conditions, signs (1, +1, +1): 5 admissible abscissas; open disks over x-bar in ['18', '19'] -> not closed
+    RESULT k = 5, p = 31: not closed at this prime
+  p = 47
+    characteristic polynomial of Sage's Frobenius matrix = PARI's hyperellcharpoly modulo p^12
+    classes integrated: x=0, x=-1, x=3, x=inf, {x^2 - 6*x + 1 = 0}
+    p-adic rank of the matrix of integrals: 3 (need g - 1 = 3)
+    the kernel vector kills all 5 classes modulo p^8 (working precision p^8)
+    omega-bar = (X^3 + 30*X^2 + 42*X + 43) dX/2Y  (scaled to be monic), factorisation (X + 11) * (X + 24) * (X + 42)
+    #C(F_p) = 49 ; known rational points: 9 ; their residue disks are distinct: True
+    residue disks where omega-bar vanishes: 2
+    weak conditions: 6 admissible abscissas mod p; open disks over x-bar in ['17', '36'] -> not closed
+    strong conditions, signs (1, -1, -1): 6 admissible abscissas; open disks over x-bar in ['17', '36'] -> not closed
+    strong conditions, signs (1, -1, +1): 6 admissible abscissas; open disks over x-bar in ['17', '36'] -> not closed
+    strong conditions, signs (1, +1, -1): 6 admissible abscissas; open disks over x-bar in ['17', '36'] -> not closed
+    strong conditions, signs (1, +1, +1): 6 admissible abscissas; open disks over x-bar in ['17', '36'] -> not closed
+    RESULT k = 5, p = 47: not closed at this prime
+# matches

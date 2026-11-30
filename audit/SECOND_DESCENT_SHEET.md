@@ -3,7 +3,7 @@
 (Updated by the integrator I13 in run 13 after reviews z18, z21 and z25: the "under review" items are reviewed, and step 2's Lean status is current; and by the integrator I13b after the pre-publication review of run 13: W1's findings on references are applied, and `LEDGER.md` rows are named instead of line numbers. Written by AI models, not read by a person.)
 
 Written by an AI model (W1), not read by a person; 28 November 2026 (UTC). It changes nothing: the seven are open in
-the census (`LEDGER.md` tier B, row "9 open"); whether they are counted is the owner's decision.
+the census (`LEDGER.md` tier B, row "7 open" (row "9 open" until run 16)); whether they are counted is the owner's decision.
 
 **(195,28), (223,167), (440,279), (609,200), (719,161), (809,409), (861,620)**: `SECOND_DESCENT_CHAIN.md` steps 1–11,
 tier D in `LEDGER.md`. Tiers as there: **Lean** (A), **written proof** (C; "by hand": prose with no row of its own),

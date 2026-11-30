@@ -1,0 +1,11 @@
+('991 case 0: c1..c4 = own', True, 'Einv991 = own E^(-1)', True, 'isomorphic to X9 certified curve', True)
+('991 shift identity', True, 'scale: X(X^2 + aX + b) = X(X - 4 e2)(X - 4 e3)', True)
+('719 case 0: c1..c4 = own', True, 'Einv719 = own E^(-1)', True, 'isomorphic to W719', True)
+('719 case inf: d1..d4 = own', True, 'Einf719 = own E (untwisted)', True, 'isomorphic to W719', True)
+('719 shift identity x0 = -24004712312', True, 'a, b = 322^2*(-179676), 322^4*408405464644', True)
+('719 shift identity x0 = 5375185928', True, 'a, b = 322^2*(-179676), 322^4*408405464644', True)
+('719 cE good = own Sel^phi', True, 'cF good = own Sel^phihat', True)
+('223: c1..c4 = own', True, 'Einv = own E^(-1)', True, 'Einv = rank0_curve of second_123.jsonl', True, 'record d, curve', ('37241', '1356'))
+('223: C0 in the 2-isogeny class of Einv', True, 'isogeny degree from Einv', 2, 'own dim Sel^2(C0)', 2, 'K1 good = own Sel^2(C0)', True)
+('991: K1 good = own Sel^2', True)
+k1check OK

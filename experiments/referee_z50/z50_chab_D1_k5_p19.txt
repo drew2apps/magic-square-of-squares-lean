@@ -1,0 +1,61 @@
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+Written by an AI model (z50), not read by a person.
+D1 k=5 p=19: monic model f = x^9 - 16128*x^8 + 50331648*x^7 + 322122547200*x^6 - 1899956092796928*x^5 + 1324058290446925824*x^4 + 3541774862152233910272*x^3 + 2040062320599686732316672*x^2 - 309485009821345068724781056*x + 79228162514264337593543950336; genus 4
+  known classes: ['[P-oo], x=0', '[P-oo], x=-1', '[P-oo], x=3', '[P-oo], x=inf', '[pair x^2 - 6*x + 1]', '[pair x^2 - 10*x + 5]', '[pair 5*x^2 - 10*x + 1]']; rank (2-descent bound, z50_run_descent) = 3
+PARI stack size set to 2000000000 bytes, maximum size set to 3000000512
+  base classes: ['[P-oo], x=0', '[P-oo], x=-1', '[pair x^2 - 6*x + 1]']; extra classes (consistency checks): ['[P-oo], x=3', '[P-oo], x=inf', '[pair x^2 - 10*x + 5]', '[pair 5*x^2 - 10*x + 1]']
+  #J(F_p) = 266119
+  relations found in the box |c_i| <= 92: 32
+  relation lattice (sublattice found): index 266119; LLL basis [[15, 35, 1], [26, -18, -77], [80, -39, 5]]  [2.6s]
+  relation (-15, -35, -1): skipped (unpaired finite factor (non-generic reduction))
+  relation (-30, -70, -2): skipped (unpaired finite factor (non-generic reduction))
+  relation (-95, 4, -6): skipped (unpaired finite factor (non-generic reduction))
+  relation (-26, 18, 77): skipped (unpaired finite factor (non-generic reduction))
+  relation (-80, 39, -5): E deg u = 4, size 14271 digits; points: 0 near oo, pairs of degrees [2]; v_p(log E) = [1, 2, 1, 1]  [1.4s]
+  relation (-41, -17, 76): E deg u = 4, size 4221 digits; points: 0 near oo, pairs of degrees [2]; v_p(log E) = [1, 1, 1, 1]  [0.3s]
+  relation (-11, 53, 78): E deg u = 4, size 2828 digits; points: 0 near oo, pairs of degrees [1, 1]; v_p(log E) = [1, 1, 1, 1]  [0.2s]
+  chosen relations [(-80, 39, -5), (-41, -17, 76), (-11, 53, 78)]; det 532238
+  log matrix: pivot valuations [0, 0, 1] (precision p^8); rank 3 -> annihilator of dimension 1, reductions of rank 1 mod p
+  rank of primitive log rows mod p: 2
+  omega-bar_0 = (x^3 + 11*x^2 + 18*x + 14) dX/2Y  over F_19; factorisation Mat([Mod(1, 19)*x^3 + Mod(11, 19)*x^2 + Mod(18, 19)*x + Mod(14, 19), 1])
+  extra [P-oo], x=3: relation (-1, 0, -9, 0): E = 0 exactly in J(Q) (an exact relation among the known classes)
+  extra [P-oo], x=inf: relation (-1, -1, -12, 2): E = 0 exactly in J(Q) (an exact relation among the known classes)
+  extra [pair x^2 - 10*x + 5]: relation (-1, 0, -7, 2): E = 0 exactly in J(Q) (an exact relation among the known classes)
+  extra [pair 5*x^2 - 10*x + 1]: relation (1, -1, -17, 3): E = 0 exactly in J(Q) (an exact relation among the known classes)
+  #C(F_p) = 33 (hyperellcharpoly: )
+  strong conditions (p = 3 mod 4), admissible abscissas x-bar per sign pattern: {(1, 1, 1): [0, 'inf'], (1, 1, -1): [0, 'inf'], (1, -1, 1): [0, 'inf'], (1, -1, -1): [0, 'inf']}
+    disk ('A', 0, 8): x-bar = inf; known [('inf', -1)]; some omega-bar nonzero: True; -> K
+    disk ('A', 0, 11): x-bar = inf; known [('inf', 1)]; some omega-bar nonzero: True; -> K
+    disk ('A', 1, 4): x-bar = 9; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 1, 15): x-bar = 9; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 2, 7): x-bar = 5; known []; some omega-bar nonzero: True; -> X(strong)
+    disk ('A', 2, 12): x-bar = 5; known []; some omega-bar nonzero: True; -> X(strong)
+    disk ('A', 3, 6): x-bar = 10; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 3, 13): x-bar = 10; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 4, 9): x-bar = 3; known [('3', -1)]; some omega-bar nonzero: True; -> K
+    disk ('A', 4, 10): x-bar = 3; known [('3', 1)]; some omega-bar nonzero: True; -> K
+    disk ('A', 6, 7): x-bar = 15; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 6, 12): x-bar = 15; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 7, 3): x-bar = 13; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 7, 16): x-bar = 13; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 8, 8): x-bar = 2; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 8, 11): x-bar = 2; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 9, 7): x-bar = 4; known []; some omega-bar nonzero: True; -> X(strong)
+    disk ('A', 9, 12): x-bar = 4; known []; some omega-bar nonzero: True; -> X(strong)
+    disk ('A', 10, 8): x-bar = 17; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 10, 11): x-bar = 17; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 11, 8): x-bar = 0; known [('0', -1)]; some omega-bar nonzero: True; -> K
+    disk ('A', 11, 11): x-bar = 0; known [('0', 1)]; some omega-bar nonzero: True; -> K
+    disk ('A', 12, 3): x-bar = 8; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 12, 16): x-bar = 8; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 13, 9): x-bar = 6; known []; some omega-bar nonzero: True; -> X(strong)
+    disk ('A', 13, 10): x-bar = 6; known []; some omega-bar nonzero: True; -> X(strong)
+    disk ('A', 15, 5): x-bar = 18; known [('-1', 1)]; some omega-bar nonzero: True; -> K
+    disk ('A', 15, 14): x-bar = 18; known [('-1', -1)]; some omega-bar nonzero: True; -> K
+    disk ('A', 16, 9): x-bar = 11; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 16, 10): x-bar = 11; known []; some omega-bar nonzero: True; -> X(weak)
+    disk ('A', 17, 9): x-bar = 16; known []; some omega-bar nonzero: True; -> X(strong)
+    disk ('A', 17, 10): x-bar = 16; known []; some omega-bar nonzero: True; -> X(strong)
+    disk ('inf', None, None): x-bar = 1; known [('oo (Weierstrass at infinity)', 0)]; some omega-bar nonzero: True; -> K
+  summary p = 19: {'K': 9, 'X(weak)': 16, 'X(strong)': 8}
+  RESULT D1 k=5 p=19: ALL DISKS CLOSED  [7.2s]

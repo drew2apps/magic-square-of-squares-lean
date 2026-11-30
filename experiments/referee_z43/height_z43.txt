@@ -1,0 +1,40 @@
+PARI stack size set to 512000000 bytes, maximum size set to 512000000
+Written by an AI model (z43), not read by a person.
+
+(809,409): S = 821762, c = 179936682704271364; a2 = 929923215884974092
+  terms: log|D|/6 = 40.883626 (repo 40.883626), log+|j|/6 = 1.442214 (1.442214), log+|b2/12| = 40.275266 (40.275266), log 2* = 0.693147 (0.693147), h(j)/12 = 7.111955 (7.111955)
+  B = 92.352208 (repo 92.352208), U = 85.434254 (repo 85.434254);  |diff| <= 4.9e-07
+  ellglobalred: conductor 5034361742028864; change [u, r, s, t] = [25640, -309974405294991364, 0, 0]; minimal a-invariants [0, 0, 0, -279797842709231364, 47605639684442184571564800]; prod c_p = 16384
+    (repo: u^2 = 657409600, r = -309974405294991364: compare with height_readoff.txt / ea_dm_hints.json)
+    2: I2*, c_p = 4, v_p(D_min) = 12, v_p(c4) = 6, f = 6, v_p(D/D_min) = 36, alpha_CPS = 3/2; exponent divides m: True
+    3: I0*, c_p = 4, v_p(D_min) = 6, v_p(c4) = 3, f = 2, v_p(D/D_min) = 0, alpha_CPS = 1; exponent divides m: True
+    7: I0*, c_p = 4, v_p(D_min) = 6, v_p(c4) = 2, f = 2, v_p(D/D_min) = 0, alpha_CPS = 1; exponent divides m: True
+    29: I0*, c_p = 4, v_p(D_min) = 6, v_p(c4) = 2, f = 2, v_p(D/D_min) = 0, alpha_CPS = 1; exponent divides m: True
+    409: I4, c_p = 4, v_p(D_min) = 4, v_p(c4) = 0, f = 1, v_p(D/D_min) = 0, alpha_CPS = 1; exponent divides m: True
+    641: I4, c_p = 4, v_p(D_min) = 4, v_p(c4) = 0, f = 1, v_p(D/D_min) = 12, alpha_CPS = 1; exponent divides m: True
+    809: I4, c_p = 4, v_p(D_min) = 4, v_p(c4) = 0, f = 1, v_p(D/D_min) = 0, alpha_CPS = 1; exponent divides m: True
+    5: good on the minimal model; v_p(D/D_min) = 12
+  multiplicative (p, v_p(D_min)) = [(409, 4), (641, 4), (809, 4)] (repo [(409, 4), (641, 4), (809, 4)]); additive = [(2, 12), (3, 6), (7, 6), (29, 6)] (repo [(2, 12), (3, 6), (7, 6), (29, 6)]); m = lcm(12, n_p) = 12 (repo 12)
+  B_inf on the minimal model = 4.109321 (repo 4.109321); b2_min = 0
+  PARI ellheight(G) = 3.343185720; repo enclosure [3.341943, 3.344656]: inside = True; h(x(2^10 G))/4^10 = 3.343196338 (PARI normalisation = the limit: diff 1.1e-05)
+  CPS-only upper bound B' = arch 45.077734 + finite 46.927900 = 92.005635;  repo B = 92.352208;  B' <= B: True
+  sanity: over kG + T, k <= 12, T in E[2]: max(h - hhat) = 40.822 <= B, min = -13.373 >= -U: True
+
+(609,200): S = 410881, c = 12191036492880000; a2 = 126541450830775682
+  terms: log|D|/6 = 38.906262 (repo 38.906262), log+|j|/6 = 1.688823 (1.688823), log+|b2/12| = 38.280734 (38.280734), log 2* = 0.693147 (0.693147), h(j)/12 = 6.440035 (6.440035)
+  B = 87.955001 (repo 87.955001), U = 81.708966 (repo 81.708966);  |diff| <= 1.4e-07
+  ellglobalred: conductor 13676310735338690880; change [u, r, s, t] = [641, -42180483610395521, 0, 0]; minimal a-invariants [0, -1, 0, -22478594376491089250561, 1251843481687511393024292171925761]; prod c_p = 8192
+    (repo: u^2 = 410881, r = -42180483610395521: compare with height_readoff.txt / ea_dm_hints.json)
+    2: I12*, c_p = 4, v_p(D_min) = 22, v_p(c4) = 6, f = 6, v_p(D/D_min) = 0, alpha_CPS = 4; exponent divides m: True
+    3: I4, c_p = 2, v_p(D_min) = 4, v_p(c4) = 0, f = 1, v_p(D/D_min) = 0, alpha_CPS = 1; exponent divides m: True
+    5: I8, c_p = 2, v_p(D_min) = 8, v_p(c4) = 0, f = 1, v_p(D/D_min) = 0, alpha_CPS = 2; exponent divides m: True
+    7: I4, c_p = 4, v_p(D_min) = 4, v_p(c4) = 0, f = 1, v_p(D/D_min) = 0, alpha_CPS = 1; exponent divides m: True
+    29: I4, c_p = 2, v_p(D_min) = 4, v_p(c4) = 0, f = 1, v_p(D/D_min) = 0, alpha_CPS = 1; exponent divides m: True
+    409: I0*, c_p = 4, v_p(D_min) = 6, v_p(c4) = 2, f = 2, v_p(D/D_min) = 0, alpha_CPS = 1; exponent divides m: True
+    641: I4, c_p = 4, v_p(D_min) = 4, v_p(c4) = 0, f = 1, v_p(D/D_min) = 12, alpha_CPS = 1; exponent divides m: True
+    809: I0*, c_p = 4, v_p(D_min) = 6, v_p(c4) = 2, f = 2, v_p(D/D_min) = 0, alpha_CPS = 1; exponent divides m: True
+  multiplicative (p, v_p(D_min)) = [(3, 4), (5, 8), (7, 4), (29, 4), (641, 4)] (repo [(3, 4), (5, 8), (7, 4), (29, 4), (641, 4)]); additive = [(2, 22), (409, 6), (809, 6)] (repo [(2, 22), (409, 6), (809, 6)]); m = lcm(12, n_p) = 24 (repo 24)
+  B_inf on the minimal model = 5.172382 (repo 5.172382); b2_min = -4
+  PARI ellheight(G) = 6.691319627; repo enclosure [6.685869, 6.696225]: inside = True; h(x(2^10 G))/4^10 = 6.691316337 (PARI normalisation = the limit: diff 3.3e-06)
+  CPS-only upper bound B' = arch 43.453116 + finite 44.501885 = 87.955001;  repo B = 87.955001;  B' <= B: True
+  sanity: over kG + T, k <= 12, T in E[2]: max(h - hhat) = 39.194 <= B, min = -3.846 >= -U: True

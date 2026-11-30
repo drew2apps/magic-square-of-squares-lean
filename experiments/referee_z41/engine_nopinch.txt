@@ -1,0 +1,137 @@
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+OPEN 1 5 | [(1, -5), (1, 5), (1, -4)] | 2a pi-side (k, beta) | (1, 1, 1):open:; (1, 1, -1):open:; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 1 6 | [(1, -6), (1, 6), (1, -5)] | 2a pi-side (k, beta) | (1, 1, 1):open:; (1, 1, -1):open:; (1, -1, 1):r10:; (1, -1, -1):r10:
+CLOSED[C2] 2 4 | [(2, 4), (2, -3), (1, -4)] | 2b | (1, 1, 1):closed:C2+ineq; (1, 1, -1):closed:C2+ineq; (1, -1, 1):closed:C2+ineq; (1, -1, -1):closed:C2+ineq
+OPEN 2 4 | [(2, -4), (2, 4), (1, -3)] | 2a interior | (1, 1, 1):pinch-needed:ineq; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+CLOSED[ineq] 2 5 | [(2, 5), (2, -4), (1, -5)] | 2b | (1, 1, 1):closed:ineq+ineq+box; (1, 1, -1):closed:ineq+ineq+box; (1, -1, 1):closed:ineq+ineq+box; (1, -1, -1):closed:ineq+ineq+box
+OPEN 2 5 | [(2, -5), (2, 5), (1, -4)] | 2a interior | (1, 1, 1):pinch-needed:ineq; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 2 5 | [(2, -5), (2, 5), (2, -4)] | 2a pi-side (k, beta) | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 2 6 | [(2, 6), (2, -5), (1, -6)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+CLOSED[ineq] 2 6 | [(2, -6), (2, 6), (1, -5)] | 2a interior | (1, 1, 1):closed:ineq+ineq+box; (1, 1, -1):closed:ineq+ineq+box; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 2 6 | [(2, -6), (2, 6), (2, -5)] | 2a pi-side (k, beta) | (1, 1, 1):open:C2+ineq; (1, 1, -1):open:C2+ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 3 3 | [(3, 3), (3, -2), (2, -3)] | 2b | (1, 1, 1):pinch-needed:ineq; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):pinch-needed:ineq; (1, -1, -1):pinch-needed:ineq
+CLOSED[ineq] 3 3 | [(3, -3), (3, 3), (2, -2)] | 2a interior | (1, 1, 1):closed:ineq+ineq+box; (1, 1, -1):closed:ineq+ineq+box; (1, -1, 1):closed:ineq+ineq+box; (1, -1, -1):closed:ineq+ineq+box
+OPEN 3 4 | [(3, 4), (3, -3), (2, -4)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 3 4 | [(3, -4), (3, 4), (2, -3)] | 2a interior | (1, 1, 1):pinch-needed:ineq; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):pinch-needed:ineq; (1, -1, -1):pinch-needed:ineq
+OPEN 3 5 | [(3, 5), (3, -4), (2, -5)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 3 5 | [(3, 5), (3, -3), (2, -5)] | 2b | (1, 1, 1):pinch-needed:ineq; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 3 5 | [(3, -5), (3, 5), (2, -4)] | 2a interior | (1, 1, 1):pinch-needed:ineq; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+CLOSED[C2] 3 5 | [(3, -5), (3, 5), (3, -4)] | 2a pi-side (k, beta) | (1, 1, 1):closed:C2+ineq; (1, 1, -1):closed:C2+ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 3 6 | [(3, 6), (3, -5), (2, -6)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 3 6 | [(3, 6), (3, -4), (2, -6)] | 2b | (1, 1, 1):pinch-needed:ineq; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 3 6 | [(3, -6), (3, 6), (2, -5)] | 2a interior | (1, 1, 1):pinch-needed:ineq; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+CLOSED[ineq] 3 6 | [(3, -6), (3, 6), (2, -4)] | 2a interior | (1, 1, 1):closed:ineq; (1, 1, -1):closed:ineq; (1, -1, 1):closed:ineq; (1, -1, -1):closed:ineq
+OPEN 3 6 | [(3, -6), (3, 6), (3, -5)] | 2a pi-side (k, beta) | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+CLOSED[C2] 4 2 | [(4, 2), (4, -1), (3, -2)] | 2b | (1, 1, 1):closed:C2+ineq; (1, 1, -1):closed:C2+ineq; (1, -1, 1):closed:C2+ineq; (1, -1, -1):closed:C2+ineq
+OPEN 4 2 | [(4, -2), (4, 2), (3, -1)] | 2a interior | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):pinch-needed:ineq; (1, -1, -1):pinch-needed:ineq
+OPEN 4 3 | [(4, 3), (4, -2), (3, -3)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 4 3 | [(4, -3), (4, 3), (3, -2)] | 2a interior | (1, 1, 1):pinch-needed:ineq; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):pinch-needed:ineq; (1, -1, -1):pinch-needed:ineq
+CLOSED[C2] 4 4 | [(4, 4), (4, -3), (2, -4)] | 2b | (1, 1, 1):r10:; (1, 1, -1):closed:C2+ineq; (1, -1, 1):r10:; (1, -1, -1):closed:C2+ineq
+OPEN 4 4 | [(4, -4), (4, 4), (2, -3)] | 2a interior | (1, 1, 1):pinch-needed:ineq; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 4 4 | [(4, 4), (4, -3), (3, -4)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+CLOSED[C2] 4 4 | [(4, 4), (4, -2), (3, -4)] | 2b | (1, 1, 1):closed:C2+ineq; (1, 1, -1):closed:C2+ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 4 4 | [(4, -4), (4, 4), (3, -3)] | 2a interior | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 4 4 | [(4, -4), (4, 4), (3, -2)] | 2a interior | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):pinch-needed:ineq; (1, -1, -1):pinch-needed:ineq
+CLOSED[ineq] 4 5 | [(4, 5), (4, -4), (2, -5)] | 2b | (1, 1, 1):r10:; (1, 1, -1):closed:ineq; (1, -1, 1):r10:; (1, -1, -1):closed:ineq
+OPEN 4 5 | [(4, -5), (4, 5), (2, -4)] | 2a interior | (1, 1, 1):pinch-needed:ineq; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 4 5 | [(4, 5), (4, -4), (3, -5)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 4 5 | [(4, 5), (4, -3), (3, -5)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 4 5 | [(4, -5), (4, 5), (3, -4)] | 2a interior | (1, 1, 1):open:C2+ineq; (1, 1, -1):open:C2+ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 4 5 | [(4, -5), (4, 5), (3, -3)] | 2a interior | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):pinch-needed:ineq; (1, -1, -1):pinch-needed:ineq
+OPEN 4 5 | [(4, -5), (4, 5), (4, -4)] | 2a pi-side (k, beta) | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 4 6 | [(4, 6), (4, -5), (2, -6)] | 2b | (1, 1, 1):closed:ineq+ineq+box; (1, 1, -1):open:ineq; (1, -1, 1):closed:ineq+ineq+box; (1, -1, -1):open:ineq
+CLOSED[ineq] 4 6 | [(4, -6), (4, 6), (2, -5)] | 2a interior | (1, 1, 1):closed:ineq+ineq+box; (1, 1, -1):closed:ineq+ineq+box; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 4 6 | [(4, 6), (4, -5), (3, -6)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 4 6 | [(4, 6), (4, -4), (3, -6)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):closed:C2+C2(exc)+ineq; (1, -1, -1):closed:C2+C2(exc)+ineq
+CLOSED[C2] 4 6 | [(4, 6), (4, -3), (3, -6)] | 2b | (1, 1, 1):closed:C2+ineq; (1, 1, -1):closed:C2+ineq; (1, -1, 1):closed:C2+ineq; (1, -1, -1):closed:C2+ineq
+OPEN 4 6 | [(4, -6), (4, 6), (3, -5)] | 2a interior | (1, 1, 1):pinch-needed:ineq; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):closed:ineq+ineq+box; (1, -1, -1):closed:ineq+ineq+box
+OPEN 4 6 | [(4, -6), (4, 6), (3, -4)] | 2a interior | (1, 1, 1):pinch-needed:ineq; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):pinch-needed:ineq; (1, -1, -1):pinch-needed:ineq
+CLOSED[ineq] 4 6 | [(4, -6), (4, 6), (3, -3)] | 2a interior | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):closed:ineq; (1, -1, -1):closed:ineq
+OPEN 4 6 | [(4, -6), (4, 6), (4, -5)] | 2a pi-side (k, beta) | (1, 1, 1):open:ineq+ineq+box; (1, 1, -1):open:ineq+ineq+box; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 5 1 | [(5, -1), (5, 1), (4, -1)] | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):open:; (1, -1, -1):open:
+OPEN 5 2 | [(5, -2), (5, 2), (4, -2)] | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+CLOSED[ineq] 5 2 | [(5, 2), (5, -1), (4, -2)] | 2b | (1, 1, 1):closed:ineq+ineq+box; (1, 1, -1):closed:ineq+ineq+box; (1, -1, 1):closed:ineq+ineq+box; (1, -1, -1):closed:ineq+ineq+box
+OPEN 5 2 | [(5, -2), (5, 2), (4, -1)] | 2a interior | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):pinch-needed:ineq; (1, -1, -1):pinch-needed:ineq
+OPEN 5 3 | [(5, 3), (5, -2), (3, -3)] | 2b | (1, 1, 1):r10:; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):r10:; (1, -1, -1):pinch-needed:ineq
+CLOSED[C2] 5 3 | [(5, -3), (5, 3), (4, -3)] | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):closed:C2+ineq; (1, -1, -1):closed:C2+ineq
+OPEN 5 3 | [(5, 3), (5, -2), (4, -3)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 5 3 | [(5, -3), (5, 3), (4, -2)] | 2a interior | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):pinch-needed:ineq; (1, -1, -1):pinch-needed:ineq
+OPEN 5 4 | [(5, 4), (5, -3), (3, -4)] | 2b | (1, 1, 1):r10:; (1, 1, -1):open:ineq; (1, -1, 1):r10:; (1, -1, -1):open:ineq
+OPEN 5 4 | [(5, -4), (5, 4), (3, -3)] | 2a interior | (1, 1, 1):pinch-needed:ineq; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 5 4 | [(5, -4), (5, 4), (4, -4)] | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 5 4 | [(5, 4), (5, -3), (4, -4)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+CLOSED[ineq] 5 4 | [(5, 4), (5, -2), (4, -4)] | 2b | (1, 1, 1):closed:ineq; (1, 1, -1):closed:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 5 4 | [(5, -4), (5, 4), (4, -3)] | 2a interior | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:C2+ineq; (1, -1, -1):open:C2+ineq
+OPEN 5 4 | [(5, -4), (5, 4), (4, -2)] | 2a interior | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):pinch-needed:ineq; (1, -1, -1):pinch-needed:ineq
+CLOSED[C2] 5 5 | [(5, -5), (5, 5), (2, -4)] | 2a interior | (1, 1, 1):closed:C2(exc)+ineq+ineq+box; (1, 1, -1):closed:C2(exc)+ineq+ineq+box; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 5 5 | [(5, 5), (5, -4), (3, -5)] | 2b | (1, 1, 1):closed:ineq+ineq+box; (1, 1, -1):open:ineq; (1, -1, 1):closed:ineq+ineq+box; (1, -1, -1):open:ineq
+OPEN 5 5 | [(5, 5), (5, -3), (3, -5)] | 2b | (1, 1, 1):r10:; (1, 1, -1):pinch-needed:; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 5 5 | [(5, -5), (5, 5), (3, -4)] | 2a interior | (1, 1, 1):pinch-needed:ineq; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 5 5 | [(5, -5), (5, 5), (4, -5)] | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 5 5 | [(5, 5), (5, -4), (4, -5)] | 2b | (1, 1, 1):open:ineq+ineq+box; (1, 1, -1):open:ineq+ineq+box; (1, -1, 1):open:ineq+ineq+box; (1, -1, -1):open:ineq+ineq+box
+OPEN 5 5 | [(5, 5), (5, -3), (4, -5)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):closed:ineq+ineq+box; (1, -1, -1):closed:ineq+ineq+box
+OPEN 5 5 | [(5, -5), (5, 5), (4, -4)] | 2a interior | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 5 5 | [(5, -5), (5, 5), (4, -3)] | 2a interior | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):pinch-needed:ineq; (1, -1, -1):pinch-needed:ineq
+CLOSED[C2] 5 5 | [(5, -5), (5, 5), (4, -2)] | 2a interior | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):closed:C2(exc)+ineq+ineq+box; (1, -1, -1):closed:C2(exc)+ineq+ineq+box
+OPEN 5 5 | [(5, -5), (5, 5), (5, -4)] | 2a pi-side (k, beta) | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+CLOSED[C2] 5 6 | [(5, -6), (5, 6), (2, -5)] | 2a interior | (1, 1, 1):closed:C2(exc)+ineq; (1, 1, -1):closed:C2(exc)+ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 5 6 | [(5, 6), (5, -5), (3, -6)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 5 6 | [(5, 6), (5, -4), (3, -6)] | 2b | (1, 1, 1):r10:; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 5 6 | [(5, -6), (5, 6), (3, -5)] | 2a interior | (1, 1, 1):pinch-needed:ineq; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+CLOSED[C2] 5 6 | [(5, -6), (5, 6), (4, -6)] | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):closed:C2+ineq; (1, -1, -1):closed:C2+ineq
+OPEN 5 6 | [(5, 6), (5, -5), (4, -6)] | 2b | (1, 1, 1):open:ineq+ineq+box; (1, 1, -1):open:ineq+ineq+box; (1, -1, 1):open:ineq+ineq+box; (1, -1, -1):open:ineq+ineq+box
+OPEN 5 6 | [(5, 6), (5, -4), (4, -6)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+CLOSED[ineq] 5 6 | [(5, 6), (5, -3), (4, -6)] | 2b | (1, 1, 1):closed:ineq; (1, 1, -1):closed:ineq; (1, -1, 1):closed:ineq; (1, -1, -1):closed:ineq
+OPEN 5 6 | [(5, -6), (5, 6), (4, -5)] | 2a interior | (1, 1, 1):pinch-needed:ineq; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 5 6 | [(5, -6), (5, 6), (4, -4)] | 2a interior | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):pinch-needed:ineq; (1, -1, -1):pinch-needed:ineq
+CLOSED[C2] 5 6 | [(5, -6), (5, 6), (4, -3)] | 2a interior | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):closed:C2(exc)+ineq+ineq+box; (1, -1, -1):closed:C2(exc)+ineq+ineq+box
+OPEN 5 6 | [(5, -6), (5, 6), (5, -5)] | 2a pi-side (k, beta) | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 6 1 | [(6, -1), (6, 1), (5, -1)] | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):open:; (1, -1, -1):open:
+OPEN 6 2 | [(6, -2), (6, 2), (5, -2)] | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):open:C2+ineq; (1, -1, -1):open:C2+ineq
+OPEN 6 2 | [(6, 2), (6, -1), (5, -2)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+CLOSED[ineq] 6 2 | [(6, -2), (6, 2), (5, -1)] | 2a interior | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):closed:ineq+ineq+box; (1, -1, -1):closed:ineq+ineq+box
+OPEN 6 3 | [(6, 3), (6, -2), (4, -3)] | 2b | (1, 1, 1):r10:; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):r10:; (1, -1, -1):pinch-needed:ineq
+CLOSED[ineq] 6 3 | [(6, -3), (6, 3), (4, -2)] | 2a interior | (1, 1, 1):closed:ineq; (1, 1, -1):closed:ineq; (1, -1, 1):closed:ineq; (1, -1, -1):closed:ineq
+OPEN 6 3 | [(6, -3), (6, 3), (5, -3)] | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 6 3 | [(6, 3), (6, -2), (5, -3)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 6 3 | [(6, -3), (6, 3), (5, -2)] | 2a interior | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):pinch-needed:ineq; (1, -1, -1):pinch-needed:ineq
+CLOSED[C2] 6 4 | [(6, 4), (6, -3), (3, -4)] | 2b | (1, 1, 1):closed:C2+ineq; (1, 1, -1):closed:C2+ineq; (1, -1, 1):closed:C2+ineq; (1, -1, -1):closed:C2+ineq
+CLOSED[ineq] 6 4 | [(6, -4), (6, 4), (3, -3)] | 2a interior | (1, 1, 1):closed:ineq; (1, 1, -1):closed:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 6 4 | [(6, 4), (6, -3), (4, -4)] | 2b | (1, 1, 1):closed:C2+C2(exc)+ineq; (1, 1, -1):open:ineq; (1, -1, 1):closed:C2+C2(exc)+ineq; (1, -1, -1):open:ineq
+OPEN 6 4 | [(6, -4), (6, 4), (4, -3)] | 2a interior | (1, 1, 1):pinch-needed:ineq; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):pinch-needed:ineq; (1, -1, -1):pinch-needed:ineq
+OPEN 6 4 | [(6, -4), (6, 4), (5, -4)] | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):open:ineq+ineq+box; (1, -1, -1):open:ineq+ineq+box
+OPEN 6 4 | [(6, 4), (6, -3), (5, -4)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 6 4 | [(6, 4), (6, -2), (5, -4)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):closed:ineq+ineq+box; (1, -1, -1):closed:ineq+ineq+box
+OPEN 6 4 | [(6, -4), (6, 4), (5, -3)] | 2a interior | (1, 1, 1):closed:ineq+ineq+box; (1, 1, -1):closed:ineq+ineq+box; (1, -1, 1):pinch-needed:ineq+ineq+box; (1, -1, -1):pinch-needed:ineq+ineq+box
+CLOSED[ineq] 6 4 | [(6, -4), (6, 4), (5, -2)] | 2a interior | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):closed:ineq+ineq+box; (1, -1, -1):closed:ineq+ineq+box
+CLOSED[ineq] 6 5 | [(6, 5), (6, -4), (3, -5)] | 2b | (1, 1, 1):closed:ineq; (1, 1, -1):closed:ineq; (1, -1, 1):closed:ineq; (1, -1, -1):closed:ineq
+CLOSED[C2] 6 5 | [(6, -5), (6, 5), (3, -4)] | 2a interior | (1, 1, 1):closed:C2(exc)+ineq+ineq+box; (1, 1, -1):closed:C2(exc)+ineq+ineq+box; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 6 5 | [(6, 5), (6, -4), (4, -5)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 6 5 | [(6, 5), (6, -3), (4, -5)] | 2b | (1, 1, 1):r10:; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 6 5 | [(6, -5), (6, 5), (4, -4)] | 2a interior | (1, 1, 1):pinch-needed:ineq; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 6 5 | [(6, -5), (6, 5), (5, -5)] | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 6 5 | [(6, 5), (6, -4), (5, -5)] | 2b | (1, 1, 1):open:ineq+ineq+box; (1, 1, -1):open:ineq+ineq+box; (1, -1, 1):open:ineq+ineq+box; (1, -1, -1):open:ineq+ineq+box
+OPEN 6 5 | [(6, 5), (6, -3), (5, -5)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 6 5 | [(6, -5), (6, 5), (5, -4)] | 2a interior | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):pinch-needed:ineq; (1, -1, -1):pinch-needed:ineq
+OPEN 6 5 | [(6, -5), (6, 5), (5, -3)] | 2a interior | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):pinch-needed:ineq; (1, -1, -1):pinch-needed:ineq
+CLOSED[C2] 6 5 | [(6, -5), (6, 5), (5, -2)] | 2a interior | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):closed:C2(exc)+ineq; (1, -1, -1):closed:C2(exc)+ineq
+CLOSED[C2] 6 5 | [(6, -5), (6, 5), (6, -4)] | 2a pi-side (k, beta) | (1, 1, 1):closed:C2+ineq; (1, 1, -1):closed:C2+ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 6 6 | [(6, 6), (6, -5), (3, -6)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+CLOSED[ineq] 6 6 | [(6, -6), (6, 6), (3, -5)] | 2a interior | (1, 1, 1):closed:ineq; (1, 1, -1):closed:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 6 6 | [(6, 6), (6, -5), (4, -6)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 6 6 | [(6, 6), (6, -4), (4, -6)] | 2b | (1, 1, 1):r10:; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+OPEN 6 6 | [(6, -6), (6, 6), (4, -5)] | 2a interior | (1, 1, 1):pinch-needed:ineq; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+CLOSED[ineq] 6 6 | [(6, -6), (6, 6), (4, -4)] | 2a interior | (1, 1, 1):closed:ineq; (1, 1, -1):closed:ineq; (1, -1, 1):closed:ineq; (1, -1, -1):closed:ineq
+OPEN 6 6 | [(6, -6), (6, 6), (5, -6)] | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 6 6 | [(6, 6), (6, -5), (5, -6)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 6 6 | [(6, 6), (6, -4), (5, -6)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 6 6 | [(6, 6), (6, -3), (5, -6)] | 2b | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):open:ineq; (1, -1, -1):open:ineq
+OPEN 6 6 | [(6, -6), (6, 6), (5, -5)] | 2a interior | (1, 1, 1):pinch-needed:ineq; (1, 1, -1):pinch-needed:ineq; (1, -1, 1):pinch-needed:ineq; (1, -1, -1):pinch-needed:ineq
+OPEN 6 6 | [(6, -6), (6, 6), (5, -4)] | 2a interior | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):pinch-needed:ineq; (1, -1, -1):pinch-needed:ineq
+CLOSED[ineq] 6 6 | [(6, -6), (6, 6), (5, -3)] | 2a interior | (1, 1, 1):r10:; (1, 1, -1):r10:; (1, -1, 1):closed:ineq; (1, -1, -1):closed:ineq
+OPEN 6 6 | [(6, -6), (6, 6), (6, -5)] | 2a pi-side (k, beta) | (1, 1, 1):open:ineq; (1, 1, -1):open:ineq; (1, -1, 1):r10:; (1, -1, -1):r10:
+removed by round 11: {'r11': 22}
+pattern outcomes: {'closed:C2(exc)+ineq': 4, 'closed:C2(exc)+ineq+ineq+box': 8, 'closed:C2+C2(exc)+ineq': 4, 'closed:C2+ineq': 28, 'closed:ineq': 32, 'closed:ineq+ineq+box': 32, 'open:': 8, 'open:C2+ineq': 8, 'open:ineq': 144, 'open:ineq+ineq+box': 16, 'pinch-needed:': 1, 'pinch-needed:ineq': 85, 'pinch-needed:ineq+ineq+box': 2}
+closed supports: {'C2': 16, 'ineq': 18} total 34
+still open: {'2a pi-side (k, beta)': 10, '2a interior': 35, '2b': 42, '2a sigma-side (alpha, +-l)': 10} total 97
+near-ties: 0

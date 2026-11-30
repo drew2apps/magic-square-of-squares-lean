@@ -1,0 +1,12 @@
+Written by an AI model, not read by a person.
+square-type ratios with m <= 30000: 5356 (each from exactly two normalised (r, s))
+S1 (no prime = +-1 mod 8 divides mn): 465
+hypothesis H for at least one of the two curves: 563
+rank 0 by XF-4 for at least one of the two curves: 435  (Selmer group minimal: 289; only with the pairing: 146)
+rank 0 by XF-4 with |b| prime (prime triple) for at least one curve: 173
+rank 0 by XF-4 and S1 (closed by XF-6, given step (C)): 33
+  of these with a prime triple: 3
+Sel^2 = E[2] by XF-1 (kernel of M trivial, any number of primes) for at least one curve: 2030; with S1: 187
+rank 0 by XF-1 or XF-4 for at least one curve: 2153; with S1 (closed, given step (C)): 194
+largest such ratio: (29829, 3460)
+# matches

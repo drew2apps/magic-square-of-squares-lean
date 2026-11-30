@@ -1,0 +1,17 @@
+survivors_1e7.txt: 47 coprime pairs, 1 with 4 | m and 25 | m^2+n^2; 7 | m^2-n^2 on all: True
+  of these, passing every z48 table 11..1153: [(4, 3)]
+  first failing prime (class) by z48 tables: []
+  pairs with a failing good residue <= 1153 (should be 0: L6 tables already exclude them): 0
+survivors_3e7.txt: 365 coprime pairs, 3 with 4 | m and 25 | m^2+n^2; 7 | m^2-n^2 on all: True
+  of these, passing every z48 table 11..1153: []
+  first failing prime (class) by z48 tables: [((13, 'Q1'), 1), ((17, 'mn'), 1), ((29, 'm2-n2'), 1)]
+  pairs with a failing good residue <= 1153 (should be 0: L6 tables already exclude them): 0
+pass25_3e7.txt: 3 coprime pairs, 3 with 4 | m and 25 | m^2+n^2; 7 | m^2-n^2 on all: True
+  of these, passing every z48 table 11..1153: []
+  first failing prime (class) by z48 tables: [((13, 'Q1'), 1), ((17, 'mn'), 1), ((29, 'm2-n2'), 1)]
+  pairs with a failing good residue <= 1153 (should be 0: L6 tables already exclude them): 0
+survivors_1e8_rule.txt: 45 coprime pairs, 45 with 4 | m and 25 | m^2+n^2; 7 | m^2-n^2 on all: True
+  of these, passing every z48 table 11..1153: []
+  first failing prime (class) by z48 tables: [((13, 'Q1'), 13), ((13, 'm2+n2'), 4), ((13, 'm2-n2'), 5), ((13, 'mn'), 8), ((17, 'm2+n2'), 7), ((17, 'mn'), 5), ((37, 'Q1'), 1), ((37, 'Q2'), 1), ((37, 'm2-n2'), 1)]
+  pairs with a failing good residue <= 1153 (should be 0: L6 tables already exclude them): 0
+# matches

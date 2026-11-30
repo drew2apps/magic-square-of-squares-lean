@@ -1,0 +1,8 @@
+partner_forms (unhalved): forms of (m+n, m-n) at (t+1)/(t-1) = (2/(t-1))^2 * forms of (m,n) at t, permuted: {'F0': 'L', 'F8': 'U', 'F4': 'F4', 'L': 'F0', 'U': 'F8'}
+  (627,364) -> (991,263) = (m+n, m-n); coprime: True
+  (440,279) -> (719,161) = (m+n, m-n); coprime: True
+  t = -1 -> t' = 0
+  t = 0 -> t' = -1
+  t = 2 -> t' = 3
+  t = 1/3 -> t' = -2
+  so t' in {0} (the only rational t' left by the (991,263) / (719,161) closure) forces t = -1 (degenerate); t = 1 is degenerate itself and is outside the lemma's hypothesis t - 1 != 0.

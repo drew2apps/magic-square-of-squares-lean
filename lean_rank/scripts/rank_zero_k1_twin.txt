@@ -1,0 +1,33 @@
+c223: surviving classes [] cost 593034
+c223 without the good class (1, 37241): survivors [(1, 37241)]
+c223 without ('tab', 3, 3) : survivors 0
+c223 without ('tab', 5, 5) : survivors 4
+c223 without ('twE', 167) : survivors 8
+c223 without ('twE', 223) : survivors 26
+c223 without ('v1', 13) : survivors 8
+c223 without ('tab', 2, 8) : survivors 0
+c223 without ('tab', 7, 7) : survivors 0
+c223 without ('tab', 2, 16) : survivors 0
+c223 without ('tab', 13, 13) : survivors 4
+c223 without ('tab', 2, 32) : survivors 0
+c223 without ('tab', 2, 64) : survivors 0
+c223 without ('tab', 2, 128) : survivors 8
+c223 without ('tab', 7, 49) : survivors 8
+cE: surviving classes [] cost 2360
+cF: surviving classes [] cost 25628
+cF without ('tab', 5, 25) : survivors [10, -10]
+cF without ('eulD', 157) : survivors [2, -2]
+cF without ('eulD', 241) : survivors [11, -11]
+cF without ('eulV', 719) : survivors [1438, -1438]
+c991: surviving classes [] cost 578610
+c991 without ('twE', 3) : survivors 8
+c991 without ('twE', 11) : survivors 8
+c991 without ('twE', 19) : survivors 8
+c991 without ('m1E', 991) : survivors 8
+c991 without ('x2', 263) : survivors 8
+c991 without ('m0E', 7) : survivors 2
+c991 without ('m0E', 13) : survivors 4
+c991 without ('m2E', 29) : survivors 4
+c991 without ('tab', 2, 16) : survivors 0
+c991 without ('tab', 2, 32) : survivors 2
+# twins OK

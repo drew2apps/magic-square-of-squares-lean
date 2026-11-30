@@ -1,0 +1,28 @@
+Written by an AI model, not read by a person.
+(a) Singular genus of the reduced model R_{m,eta}(t, r), one eta in each of the 12 classes (the other eta of a class are translates: conegeo_classify.py Part D); expected = interior lattice points
+  m=(6, 20, 21) eta=(-1, -1, 1): bidegree (6, 8), genus 35, expected 35, irreducible factors over Q: 1
+  m=(7, 25, 27) eta=(-1, -1, 1): bidegree (6, 10), genus 45, expected 45, irreducible factors over Q: 1
+  m=(8, 30, 33) eta=(-1, -1, 1): bidegree (6, 12), genus 55, expected 55, irreducible factors over Q: 1
+  m=(1, 19, 24) eta=(-1, 1, 1): bidegree (8, 10), genus 39, expected 39, irreducible factors over Q: 1
+  m=(1, 31, 40) eta=(-1, 1, 1): bidegree (8, 10), genus 63, expected 63, irreducible factors over Q: 1
+  m=(8, 35, 36) eta=(-1, -1, 1): bidegree (8, 10), genus 63, expected 63, irreducible factors over Q: 1
+  m=(11, 32, 35) eta=(-1, -1, 1): bidegree (8, 10), genus 63, expected 63, irreducible factors over Q: 1
+  m=(9, 42, 44) eta=(-1, -1, 1): bidegree (8, 12): not finished in 100 s (expected 77)
+  m=(1, 49, 60) eta=(-1, 1, 1): bidegree (10, 12): not finished in 100 s (expected 99)
+  m=(10, 54, 55) eta=(-1, -1, 1): bidegree (10, 12): not finished in 100 s (expected 99)
+  m=(15, 48, 55) eta=(-1, -1, 1): bidegree (10, 12): not finished in 100 s (expected 99)
+  m=(15, 48, 55) eta=(1, -1, 1): bidegree (10, 12): not finished in 100 s (expected 99)
+  finished and equal to the expected genus: 7 of 12
+(b), (c) plane models of the quotients for the 7 classes with A*B <= 20 (the genera of all quotients are confirmed in another way by conegeo_canonical.py)
+  m=(6, 20, 21) eta=(-1, -1, 1): C/iota model of bidegree (6, 8): genus 17, expected 17, factors 1
+  m=(7, 25, 27) eta=(-1, -1, 1): C/iota model of bidegree (6, 10): genus 22, expected 22, factors 1
+  m=(8, 30, 33) eta=(-1, -1, 1): C/iota model of bidegree (6, 12): genus 27, expected 27, factors 1
+  m=(1, 19, 24) eta=(-1, 1, 1): C/iota model of bidegree (8, 10): genus 19, expected 19, factors 1
+      C/<iota,sigma0> (sigma0 = (1, -1)) model of bidegree (8, 5): genus 10, expected 10, factors 1
+  m=(1, 31, 40) eta=(-1, 1, 1): C/iota model of bidegree (8, 10): genus 31, expected 31, factors 1
+      C/<iota,sigma0> (sigma0 = (-1, -1)) model of bidegree (8, 7): genus 16, expected 16, factors 1
+  m=(8, 35, 36) eta=(-1, -1, 1): C/iota model of bidegree (8, 10): not finished in 100 s (expected 31)
+  m=(11, 32, 35) eta=(-1, -1, 1): C/iota model of bidegree (8, 10): genus 31, expected 31, factors 1
+      C/<iota,sigma0> (sigma0 = (1, -1)) model of bidegree (8, 5): genus 14, expected 14, factors 1
+  finished: 6 C/iota models, 3 C/<iota,sigma0> models
+# matches

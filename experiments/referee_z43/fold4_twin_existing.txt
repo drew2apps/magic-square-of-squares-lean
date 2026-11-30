@@ -1,0 +1,14 @@
+Written by an AI model (z43), not read by a person.
+(195,28) S=38809 candA=[1, 7, 2, 14] candB=[1, 223, 167, 37241, 2, 446, 334, 74482] tuples=1024
+  existing-mask lines (dedup boxes): 2^3:128 5^1:64 13^1:64 17^1:32 5^2:16 29^1:16 37^1:8 41^1:8 53^1:8 61^1:4 73^1:4 89^1:2 97^1:2 101^1:2 109^1:2 113^1:2 2^6:2
+  boxes left 2 tuples left 2  all (d0,d8) with 2S*d0*d8 square: True
+(440,279) S=271441 candA=[1, 31, 2, 62] candB=[1, 719, 23, 16537, 7, 5033, 161, 115759, 2, 1438, 46, 33074, 14, 10066, 322, 231518] tuples=4096
+  existing-mask lines (dedup boxes): 2^3:512 5^1:256 13^1:32 17^1:16 5^2:16 29^1:16 37^1:8 41^1:4 53^1:4 61^1:4 73^1:2 89^1:2 97^1:2 101^1:2 109^1:2 113^1:2 2^6:2
+  boxes left 2 tuples left 2  all (d0,d8) with 2S*d0*d8 square: True
+(223,167) S=77618 candA=[1, 223, 167, 37241, 2, 446, 334, 74482] candB=[1, 7, 2, 14] tuples=1024
+  existing-mask lines (dedup boxes): 2^3:128 5^1:64 13^1:64 17^1:32 5^2:16 29^1:16 37^1:8 41^1:8 53^1:8 61^1:4 73^1:4 89^1:2 97^1:2 101^1:2 109^1:2 113^1:2 2^6:2
+  boxes left 2 tuples left 2  all (d0,d8) with 2S*d0*d8 square: False
+(719,161) S=542882 candA=[1, 719, 23, 16537, 7, 5033, 161, 115759, 2, 1438, 46, 33074, 14, 10066, 322, 231518] candB=[1, 31, 2, 62] tuples=4096
+  existing-mask lines (dedup boxes): 2^3:512 5^1:256 13^1:32 17^1:16 5^2:16 29^1:16 37^1:8 41^1:4 53^1:4 61^1:4 73^1:2 89^1:2 97^1:2 101^1:2 109^1:2 113^1:2 2^6:2
+  boxes left 2 tuples left 2  all (d0,d8) with 2S*d0*d8 square: False
+# time 0.4 s

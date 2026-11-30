@@ -1,0 +1,49 @@
+Written by an AI model (z50), not read by a person.
+k=4: (E) = 2i e^2 (C) on 12 random cases per family: diagonal True, symmetric True
+k=5: (E) = 2i e^2 (C) on 12 random cases per family: diagonal True, symmetric True
+k=6: (E) = 2i e^2 (C) on 12 random cases per family: diagonal True, symmetric True
+
+== diagonal family ==
+k=4 (e1,e3)=(1,1): N odd True, deg N 7; P(t) = (tr - 1)*(tr**7 - tr**6 + 3*tr**5 + 45*tr**4 + 51*tr**3 - 19*tr**2 - 15*tr - 1)
+     H(x) = (x - 1)*(x**7 + 5*x**6 + 201*x**5 - 1787*x**4 + 4219*x**3 - 1801*x**2 + 187*x - 1); squarefree True; deg 8 -> genus 3
+k=4 (e1,e3)=(1,-1): N odd True, deg N 7; P(t) = (tr + 1)*(tr**7 - 15*tr**6 + 19*tr**5 + 51*tr**4 - 45*tr**3 + 3*tr**2 + tr + 1)
+     H(x) = (x - 1)*(x**7 - 187*x**6 + 1801*x**5 - 4219*x**4 + 1787*x**3 - 201*x**2 - 5*x - 1); squarefree True; deg 8 -> genus 3
+     H_-(x) == x^(2k) H_+(1/x): True
+k=4: identity (ReV1 +- ImV1)^2 = 1 +- Im V for V = V1^2 (30 random norm-one cases): True
+k=5 (e1,e3)=(1,1): N odd True, deg N 9; P(t) = (tr + 1)*(tr**9 + tr**8 + 4*tr**7 - 76*tr**6 + 86*tr**5 + 166*tr**4 - 156*tr**3 - 12*tr**2 + 17*tr + 1)
+     H(x) = (x - 1)*(x**9 + 7*x**8 + 340*x**7 - 5732*x**6 + 31438*x**5 - 56078*x**4 + 31396*x**3 - 5780*x**2 + 313*x - 1); squarefree True; deg 10 -> genus 4
+k=5 (e1,e3)=(1,-1): N odd True, deg N 9; P(t) = (tr + 1)*(tr**9 + 17*tr**8 - 12*tr**7 - 156*tr**6 + 166*tr**5 + 86*tr**4 - 76*tr**3 + 4*tr**2 + tr + 1)
+     H(x) = (x - 1)*(x**9 - 313*x**8 + 5780*x**7 - 31396*x**6 + 56078*x**5 - 31438*x**4 + 5732*x**3 - 340*x**2 - 7*x - 1); squarefree True; deg 10 -> genus 4
+     H_-(x) == x^(2k) H_+(1/x): True
+k=5: identity (ReV1 +- ImV1)^2 = 1 +- Im V for V = V1^2 (30 random norm-one cases): True
+k=6 (e1,e3)=(1,1): N odd True, deg N 11; P(t) = (tr + 1)*(tr**11 - 3*tr**10 + 9*tr**9 + 101*tr**8 - 86*tr**7 - 574*tr**6 + 594*tr**5 + 330*tr**4 - 315*tr**3 - 15*tr**2 + 21*tr + 1)
+     H(x) = (x - 1)*(x**11 + 9*x**10 + 515*x**9 - 14005*x**8 + 135386*x**7 - 504022*x**6 + 789270*x**5 - 504154*x**4 + 135221*x**3 - 14115*x**2 + 471*x - 1); squarefree True; deg 12 -> genus 5
+k=6 (e1,e3)=(1,-1): N odd True, deg N 11; P(t) = (tr - 1)*(tr**11 - 21*tr**10 - 15*tr**9 + 315*tr**8 + 330*tr**7 - 594*tr**6 - 574*tr**5 + 86*tr**4 + 101*tr**3 - 9*tr**2 - 3*tr - 1)
+     H(x) = (x - 1)*(x**11 - 471*x**10 + 14115*x**9 - 135221*x**8 + 504154*x**7 - 789270*x**6 + 504022*x**5 - 135386*x**4 + 14005*x**3 - 515*x**2 - 9*x - 1); squarefree True; deg 12 -> genus 5
+     H_-(x) == x^(2k) H_+(1/x): True
+k=6: identity (ReV1 +- ImV1)^2 = 1 +- Im V for V = V1^2 (30 random norm-one cases): True
+
+U = u^2: t = -2*sr/(sr**2 - 1) ; 1+t^2 = (sr**2 + 1)**2/((sr - 1)**2*(sr + 1)**2)
+
+== symmetric family ==
+k=4: f1 = x**7 + 12*x**6 + 56*x**5 + 128*x**4 + 148*x**3 + 80*x**2 + 16*x + 4
+     irreducible True; f1(-4c^2) = 4-(Im A^2k/s)^2: True; f1(-4s^2) = 4-(Im A^2k/c)^2: True
+     (C) in (A,B) form, equal and opposite signs, 12 exact cases: True
+     C1: deg 7 squarefree True genus 3
+     C2: deg 8 squarefree True genus 3
+     C3: deg 8 squarefree True genus 3
+     C4: deg 9 squarefree True genus 4
+k=5: f1 = x**9 + 16*x**8 + 106*x**7 + 376*x**6 + 771*x**5 + 920*x**4 + 610*x**3 + 200*x**2 + 25*x + 4
+     irreducible True; f1(-4c^2) = 4-(Im A^2k/s)^2: True; f1(-4s^2) = 4-(Im A^2k/c)^2: True
+     (C) in (A,B) form, equal and opposite signs, 12 exact cases: True
+     C1: deg 9 squarefree True genus 4
+     C2: deg 10 squarefree True genus 4
+     C3: deg 10 squarefree True genus 4
+     C4: deg 11 squarefree True genus 5
+k=6: f1 = x**11 + 20*x**10 + 172*x**9 + 832*x**8 + 2486*x**7 + 4744*x**6 + 5776*x**5 + 4352*x**4 + 1897*x**3 + 420*x**2 + 36*x + 4
+     irreducible True; f1(-4c^2) = 4-(Im A^2k/s)^2: True; f1(-4s^2) = 4-(Im A^2k/c)^2: True
+     (C) in (A,B) form, equal and opposite signs, 12 exact cases: True
+     C1: deg 11 squarefree True genus 5
+     C2: deg 12 squarefree True genus 5
+     C3: deg 12 squarefree True genus 5
+     C4: deg 13 squarefree True genus 6

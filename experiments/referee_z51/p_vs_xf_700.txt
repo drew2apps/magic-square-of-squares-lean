@@ -1,0 +1,18 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+Written by an AI model (z51), not read by a person.
+('exact_refused', 1, 'T') 1
+('exact_refused', 5, 'T') 2
+('exact_run', 1, 'E', 'agree') 50
+('exact_run', 1, 'T', 'agree') 49
+('exact_run', 5, 'E', 'agree') 200
+('exact_run', 5, 'T', 'agree') 198
+('minimal', 1, 'E', 'pari_ok') 280
+('minimal', 1, 'T', 'pari_ok') 281
+('minimal', 5, 'E', 'pari_ok') 279
+('minimal', 5, 'T', 'pari_ok') 336
+('pairing', 1, 'E', 'all_agree') 295
+('pairing', 1, 'T', 'all_agree') 289
+('pairing', 5, 'E', 'all_agree') 306
+('pairing', 5, 'T', 'all_agree') 299
+run time 623 s
+# matches

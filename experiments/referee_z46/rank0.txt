@@ -1,0 +1,30 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+(991,263) curve y^2 = x(x - 42978642333)(x - (-43697445792))
+   factor 42978642333 [3, 1; 11, 1; 19, 1; 263, 2; 991, 1]
+   factor -43697445792 [-1, 1; 2, 5; 3, 1; 7, 2; 11, 1; 13, 2; 19, 1; 263, 1]
+   factor 86676088125 [3, 1; 5, 4; 11, 1; 19, 1; 29, 2; 263, 1]
+   own full 2-descent: S = [2, 3, 5, 7, 11, 13, 19, 29, 263, 991]  dim Sel^2 = 2  Sel = [(-521266, -621357), (-329802, -164901), (1, 1), (621357, 260633)]
+   images of E(Q)[2]: [(-521266, -621357), (-329802, -164901), (1, 1), (621357, 260633)]  equal to Sel: True
+   2-isogeny with kernel at x = 0: |Sel^phi| = 64, |Sel^phihat| = 1, bound 4
+   2-isogeny with kernel at x = 42978642333: |Sel^phi| = 16, |Sel^phihat| = 1, bound 2
+   2-isogeny with kernel at x = -43697445792: |Sel^phi| = 16, |Sel^phihat| = 1, bound 2
+   PARI ellrank [r, R, s] = (0, 0, 0)  torsion [2, 2]
+   (2 s)
+
+(719,161) curve y^2 = x(x^2 + (-179676) x + 408405464644)
+   factor b [2, 2; 157, 1; 241, 1; 2698453, 1]  a^2 - 4b [-1, 1; 2, 10; 5, 2; 11, 2; 719, 2]
+   own Sel^phi(E)  = [1, 102101366161]
+   own Sel^phi(E') = [1, -1]
+   bound = log2(2*2) - 2 = 0
+   excluded by place (E): {2: 28, 11: 2}  (E'): {157: 8, 5: 16, 241: 4, 719: 2}
+   PARI ellrank E (0, 0, 0)  E' (0, 0, 0)  torsion [2]
+
+(809,409) full-2-torsion member y^2 = x(x - 2141461832)(x - (-2659221832))
+   own full 2-descent: dim Sel^2 = 4
+   2-isogeny kernel x = 0: bound 2
+   2-isogeny kernel x = 2141461832: bound 2
+   2-isogeny kernel x = -2659221832: bound 2
+   PARI ellrank (0, 0, 2)
+
+rank0 done (3 s)

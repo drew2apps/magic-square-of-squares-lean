@@ -1,0 +1,5 @@
+atlas rows: 6646, ratios: 3323; tau- rows equal to tau+ rows: True
+ratios where the atlas (primes <= 1153 and bad primes) differs from z48/LG-C: 0 of 3323
+listed good failures above 1153: 1474 in the atlas; 150 sampled, z48 finds 0 that pass (should be 0)
+random unlisted good (ratio, p) in the window: 150 tested, 0 fail (should be 0)
+# matches

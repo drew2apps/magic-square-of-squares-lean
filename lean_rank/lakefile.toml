@@ -25,7 +25,15 @@ name = "MagicSquareOfSquares"
 srcDir = ".."
 roots = ["MagicSquareOfSquares.G1Sigma", "MagicSquareOfSquares.G1SigmaGeneric",
   "MagicSquareOfSquares.TwoDescentMap", "MagicSquareOfSquares.TwoDescentCertificates",
-  "MagicSquareOfSquares.Defs"]
+  "MagicSquareOfSquares.Defs",
+  "MagicSquareOfSquares.G1", "MagicSquareOfSquares.G1Full", "MagicSquareOfSquares.G1Classes",
+  "MagicSquareOfSquares.G1Primes", "MagicSquareOfSquares.G1FullCertificates", "MagicSquareOfSquares.G1Bridge",
+  "MagicSquareOfSquares.G1Relations", "MagicSquareOfSquares.CensusPartners",
+  "MagicSquareOfSquares.GaussDescent", "MagicSquareOfSquares.SecondDescentIdentities",
+  "MagicSquareOfSquares.CoverDescent", "MagicSquareOfSquares.G1Census1000",
+  "MagicSquareOfSquares.CoverDescentTable", "MagicSquareOfSquares.ClassLocal",
+  "MagicSquareOfSquares.CensusCertificates", "MagicSquareOfSquares.CensusLocalStep",
+  "MagicSquareOfSquares.CensusLink"]
 
 [[lean_lib]]
 name = "LeanRank"

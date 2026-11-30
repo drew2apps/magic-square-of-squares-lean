@@ -1,0 +1,89 @@
+Written by an AI model, not read by a person.
+Residual supports, k <= 6, l <= 6, one representative per sigma <-> sigmabar class, after round 13.
+Columns as in residual_k6_l6_round12.txt; new: 'r13 CLOSED 7G-M-1a' (mod 8), and 'mu = +3' on the side patterns left.
+1 5 | (1, -5) (1, 5) (1, -4) | 2a pi-side (k, beta) | (1, 1, 1):OPEN-side(mu = +3); (1, 1, -1):r13 CLOSED 7G-M-1a; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M
+1 6 | (1, -6) (1, 6) (1, -5) | 2a pi-side (k, beta) | (1, 1, 1):OPEN-side(mu = +3); (1, 1, -1):r13 CLOSED 7G-M-1a; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M
+2 5 | (2, -5) (2, 5) (2, -4) | 2a pi-side (k, beta) | (1, 1, 1):OPEN-side(mu = +3); (1, 1, -1):r13 CLOSED 7G-M-1a; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M
+2 6 | (2, 6) (2, -5) (1, -6) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+2 6 | (2, -6) (2, 6) (2, -5) | 2a pi-side (k, beta) | (1, 1, 1):OPEN-side(mu = +3); (1, 1, -1):r13 CLOSED 7G-M-1a; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M
+3 4 | (3, 4) (3, -3) (2, -4) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+3 5 | (3, 5) (3, -4) (2, -5) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+3 5 | (3, -5) (3, 5) (2, -4) | 2a interior | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):r10 CLOSED-finite; (1, -1, -1):r10 CLOSED-finite
+3 6 | (3, 6) (3, -5) (2, -6) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+3 6 | (3, 6) (3, -4) (2, -6) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+3 6 | (3, -6) (3, 6) (2, -5) | 2a interior | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):r10 CLOSED-finite; (1, -1, -1):r10 CLOSED-finite
+3 6 | (3, -6) (3, 6) (3, -5) | 2a pi-side (k, beta) | (1, 1, 1):OPEN-side(mu = +3); (1, 1, -1):r13 CLOSED 7G-M-1a; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M
+4 3 | (4, 3) (4, -2) (3, -3) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+4 4 | (4, 4) (4, -3) (3, -4) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+4 4 | (4, -4) (4, 4) (3, -3) | 2a interior | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+4 5 | (4, -5) (4, 5) (2, -4) | 2a interior | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+4 5 | (4, 5) (4, -4) (3, -5) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+4 5 | (4, 5) (4, -3) (3, -5) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+4 5 | (4, -5) (4, 5) (3, -4) | 2a interior | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+4 5 | (4, -5) (4, 5) (3, -3) | 2a interior | (1, 1, 1):r10 CLOSED; (1, 1, -1):r10 CLOSED; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+4 5 | (4, -5) (4, 5) (4, -4) | 2a pi-side (k, beta) | (1, 1, 1):OPEN-side(mu = +3); (1, 1, -1):r13 CLOSED 7G-M-1a; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M
+4 6 | (4, 6) (4, -5) (2, -6) | 2b | (1, 1, 1):7C-proof; (1, 1, -1):OPEN; (1, -1, 1):7C-proof; (1, -1, -1):OPEN
+4 6 | (4, 6) (4, -5) (3, -6) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+4 6 | (4, 6) (4, -4) (3, -6) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):7C-C2; (1, -1, -1):7C-C2
+4 6 | (4, -6) (4, 6) (3, -5) | 2a interior | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):7C-proof; (1, -1, -1):7C-proof
+4 6 | (4, -6) (4, 6) (3, -4) | 2a interior | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+4 6 | (4, -6) (4, 6) (4, -5) | 2a pi-side (k, beta) | (1, 1, 1):OPEN-side(mu = +3); (1, 1, -1):r13 CLOSED 7G-M-1a; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M
+5 1 | (5, -1) (5, 1) (4, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):OPEN-side(mu = +3); (1, -1, -1):r13 CLOSED 7G-M-1a
+5 2 | (5, -2) (5, 2) (4, -2) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):OPEN-side(mu = +3); (1, -1, -1):r13 CLOSED 7G-M-1a
+5 3 | (5, 3) (5, -2) (4, -3) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+5 3 | (5, -3) (5, 3) (4, -2) | 2a interior | (1, 1, 1):r10 CLOSED-finite; (1, 1, -1):r10 CLOSED-finite; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+5 4 | (5, 4) (5, -3) (3, -4) | 2b | (1, 1, 1):r10 CLOSED; (1, 1, -1):OPEN; (1, -1, 1):r10 CLOSED; (1, -1, -1):OPEN
+5 4 | (5, -4) (5, 4) (3, -3) | 2a interior | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+5 4 | (5, -4) (5, 4) (4, -4) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):OPEN-side(mu = +3); (1, -1, -1):r13 CLOSED 7G-M-1a
+5 4 | (5, 4) (5, -3) (4, -4) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+5 4 | (5, -4) (5, 4) (4, -3) | 2a interior | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+5 4 | (5, -4) (5, 4) (4, -2) | 2a interior | (1, 1, 1):r10 CLOSED; (1, 1, -1):r10 CLOSED; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+5 5 | (5, 5) (5, -4) (3, -5) | 2b | (1, 1, 1):7C-proof; (1, 1, -1):OPEN; (1, -1, 1):7C-proof; (1, -1, -1):OPEN
+5 5 | (5, 5) (5, -3) (3, -5) | 2b | (1, 1, 1):r10 CLOSED; (1, 1, -1):OPEN; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+5 5 | (5, -5) (5, 5) (3, -4) | 2a interior | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+5 5 | (5, -5) (5, 5) (4, -5) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):OPEN-side(mu = +3); (1, -1, -1):r13 CLOSED 7G-M-1a
+5 5 | (5, 5) (5, -4) (4, -5) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+5 5 | (5, 5) (5, -3) (4, -5) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):7C-proof; (1, -1, -1):7C-proof
+5 5 | (5, -5) (5, 5) (4, -4) | 2a interior | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+5 5 | (5, -5) (5, 5) (4, -3) | 2a interior | (1, 1, 1):r10 CLOSED; (1, 1, -1):r10 CLOSED; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+5 5 | (5, -5) (5, 5) (5, -4) | 2a pi-side (k, beta) | (1, 1, 1):OPEN-side(mu = +3); (1, 1, -1):r13 CLOSED 7G-M-1a; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M
+5 6 | (5, 6) (5, -5) (3, -6) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+5 6 | (5, 6) (5, -4) (3, -6) | 2b | (1, 1, 1):r10 CLOSED; (1, 1, -1):OPEN; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+5 6 | (5, -6) (5, 6) (3, -5) | 2a interior | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+5 6 | (5, 6) (5, -5) (4, -6) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+5 6 | (5, -6) (5, 6) (4, -5) | 2a interior | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+5 6 | (5, -6) (5, 6) (4, -4) | 2a interior | (1, 1, 1):r10 CLOSED-finite; (1, 1, -1):r10 CLOSED-finite; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+5 6 | (5, -6) (5, 6) (5, -5) | 2a pi-side (k, beta) | (1, 1, 1):OPEN-side(mu = +3); (1, 1, -1):r13 CLOSED 7G-M-1a; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M
+6 1 | (6, -1) (6, 1) (5, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):OPEN-side(mu = +3); (1, -1, -1):r13 CLOSED 7G-M-1a
+6 2 | (6, -2) (6, 2) (5, -2) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):OPEN-side(mu = +3); (1, -1, -1):r13 CLOSED 7G-M-1a
+6 2 | (6, 2) (6, -1) (5, -2) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+6 3 | (6, 3) (6, -2) (4, -3) | 2b | (1, 1, 1):r10 CLOSED; (1, 1, -1):OPEN; (1, -1, 1):r10 CLOSED; (1, -1, -1):OPEN
+6 3 | (6, -3) (6, 3) (5, -3) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):OPEN-side(mu = +3); (1, -1, -1):r13 CLOSED 7G-M-1a
+6 3 | (6, 3) (6, -2) (5, -3) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+6 3 | (6, -3) (6, 3) (5, -2) | 2a interior | (1, 1, 1):r10 CLOSED-finite; (1, 1, -1):r10 CLOSED-finite; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+6 4 | (6, 4) (6, -3) (4, -4) | 2b | (1, 1, 1):7C-C2; (1, 1, -1):OPEN; (1, -1, 1):7C-C2; (1, -1, -1):OPEN
+6 4 | (6, -4) (6, 4) (4, -3) | 2a interior | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+6 4 | (6, -4) (6, 4) (5, -4) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):OPEN-side(mu = +3); (1, -1, -1):r13 CLOSED 7G-M-1a
+6 4 | (6, 4) (6, -3) (5, -4) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+6 4 | (6, 4) (6, -2) (5, -4) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):7C-proof; (1, -1, -1):7C-proof
+6 4 | (6, -4) (6, 4) (5, -3) | 2a interior | (1, 1, 1):7C-proof; (1, 1, -1):7C-proof; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+6 5 | (6, 5) (6, -3) (4, -5) | 2b | (1, 1, 1):r10 CLOSED; (1, 1, -1):OPEN; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+6 5 | (6, -5) (6, 5) (4, -4) | 2a interior | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):r10 CLOSED-finite; (1, -1, -1):r10 CLOSED-finite
+6 5 | (6, -5) (6, 5) (5, -5) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):OPEN-side(mu = +3); (1, -1, -1):r13 CLOSED 7G-M-1a
+6 5 | (6, 5) (6, -4) (5, -5) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+6 5 | (6, 5) (6, -3) (5, -5) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+6 5 | (6, -5) (6, 5) (5, -4) | 2a interior | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+6 5 | (6, -5) (6, 5) (5, -3) | 2a interior | (1, 1, 1):r10 CLOSED; (1, 1, -1):r10 CLOSED; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+6 6 | (6, 6) (6, -5) (3, -6) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+6 6 | (6, 6) (6, -5) (4, -6) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+6 6 | (6, 6) (6, -4) (4, -6) | 2b | (1, 1, 1):r10 CLOSED; (1, 1, -1):OPEN; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+6 6 | (6, -6) (6, 6) (4, -5) | 2a interior | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+6 6 | (6, -6) (6, 6) (5, -6) | 2a sigma-side (alpha, +-l) | (1, 1, 1):r10 CLOSED-M; (1, 1, -1):r10 CLOSED-M; (1, -1, 1):OPEN-side(mu = +3); (1, -1, -1):r13 CLOSED 7G-M-1a
+6 6 | (6, 6) (6, -5) (5, -6) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+6 6 | (6, 6) (6, -4) (5, -6) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+6 6 | (6, 6) (6, -3) (5, -6) | 2b | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+6 6 | (6, -6) (6, 6) (5, -5) | 2a interior | (1, 1, 1):OPEN; (1, 1, -1):OPEN; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+6 6 | (6, -6) (6, 6) (5, -4) | 2a interior | (1, 1, 1):r10 CLOSED; (1, 1, -1):r10 CLOSED; (1, -1, 1):OPEN; (1, -1, -1):OPEN
+6 6 | (6, -6) (6, 6) (6, -5) | 2a pi-side (k, beta) | (1, 1, 1):OPEN-side(mu = +3); (1, 1, -1):r13 CLOSED 7G-M-1a; (1, -1, 1):r10 CLOSED-M; (1, -1, -1):r10 CLOSED-M

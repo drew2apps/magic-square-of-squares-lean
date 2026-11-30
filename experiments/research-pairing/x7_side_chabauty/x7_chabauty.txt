@@ -1,0 +1,15 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+# Written by an AI model (X7), not read by a person.
+affine points of C mod 3: [(1, 0), (2, 0)] (plus oo)
+rho = 58115 (mod 3^12)
+min valuation of the differential coefficients in disk rho: 0
+min valuation of the differential coefficients in disk W: 0
+min valuation of the differential coefficients in disk oo: 0
+v = int_oo^{(2,6)} w_i  (valuations): [1, 1, 1, 1, 1] (absolute precisions: [118, 121, 121, 121, 121] )
+Ann: 4 integral basis vectors, all with sum c_i v_i = 0 (to precision)
+   disk of oo (parameter t = x^5/y, t^2 = 9 sigma): valuations of the sigma-coefficients (k = 0..8): [0, 2, 4, 7, 6, 10, 12, 13, 19] (absolute precisions [1000000, 1000000, 1000000, 1000000, 123, 128, 130, 130, 133]); min 0, Strassmann N = 0 ; tail bound ok: True
+   disk of W = (-2,0) (parameter y): valuations of the sigma-coefficients (k = 0..8): [0, 1, 6, 11, 8, 11, 14, 16, 18] (absolute precisions [117, 120, 123, 124, 124, 128, 129, 130, 135]); min 0, Strassmann N = 0 ; tail bound ok: True
+   disk of (rho,0) (parameter y): valuations of the sigma-coefficients (k = 0..8): [1, 1, 5, 6, 6, 11, 12, 14, 18] (absolute precisions [117, 118, 122, 123, 123, 128, 130, 130, 135]); min 1, Strassmann N = 1 ; tail bound ok: True
+   check: lambda_c(6) has valuation 118 (should be ~ precision)
+RESULT: C(Q) = {oo, (-2,0), (2,6), (2,-6)}
+# end

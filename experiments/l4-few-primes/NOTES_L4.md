@@ -149,7 +149,10 @@ are applied below.
   - an exhaustive centre-root scan for all three-offset 111 and 211 relations up to e = 5·10⁸, and a scan of every
     centre root up to 10¹¹ whose split primes are ≤ about 316,228 (no 111 or 211 relation, no full configuration);
   - squarefree centre roots pqr impossible for the full configuration, and two-prime centre roots impossible, both
-    claimed as proofs (unreviewed here; it flags "general intermediate-index configurations" as open).
+    claimed as proofs (unreviewed here; it flags "general intermediate-index configurations" as open). Review z35 read the
+    two-prime proof: it is for nine squares, all exponents; for seven squares the general two-prime case is open in
+    every source that review read (review z44, run 16: except for `e = p²q`, claimed impossible for all primes, and `p³q`,
+    `p²q²` in part, by github.com/Igkerdouki/magic-square-congrua, 7 September 2026, computer-assisted, unaudited).
   **Relation to the ranges here.** For nine squares, its p²qr scan reaches far larger primes (1.4·10⁵ against 10⁴
   here for exponents ≤ 3), and its pqr claim, if correct, contains the R = 5·10⁴, a = b = c = 1 range. What these
   runs add is: seven squares (three complete lines) rather than nine, which its READMEs do not treat under that name;

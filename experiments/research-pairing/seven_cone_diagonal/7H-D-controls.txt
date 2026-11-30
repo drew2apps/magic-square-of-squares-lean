@@ -1,0 +1,28 @@
+Written by an AI model, not read by a person.
+(a) LMFDB genus 2 controls: label, rank (LMFDB), 2-Selmer rank (LMFDB, if read), computed dim Sel^2, dim J(Q)[2], computed bound
+  277.a.277.2        rank 0  LMFDB Sel None  computed dim Sel 0  dim J[2] 0  bound 0  S=[2] certified=True   (bound = rank)
+  461.a.461.2        rank 0  LMFDB Sel None  computed dim Sel 0  dim J[2] 0  bound 0  S=[2] certified=True   (bound = rank)
+  971.a.971.1        rank 1  LMFDB Sel 1  computed dim Sel 1  dim J[2] 0  bound 1  S=[2] certified=True
+  997.b.997.1        rank 1  LMFDB Sel None  computed dim Sel 1  dim J[2] 0  bound 1  S=[2] certified=True   (bound = rank)
+  1051.a.1051.1      rank 1  LMFDB Sel None  computed dim Sel 1  dim J[2] 0  bound 1  S=[2] certified=True   (bound = rank)
+  1205.a.1205.1      rank 1  LMFDB Sel None  computed dim Sel 1  dim J[2] 0  bound 1  S=[2] certified=True   (bound = rank)
+  6443.a.6443.1      rank 2  LMFDB Sel 2  computed dim Sel 2  dim J[2] 0  bound 2  S=[2] certified=True
+  7403.a.7403.1      rank 2  LMFDB Sel None  computed dim Sel 2  dim J[2] 0  bound 2  S=[2] certified=True   (bound = rank)
+  7445.a.7445.1      rank 2  LMFDB Sel None  computed dim Sel 2  dim J[2] 0  bound 2  S=[2] certified=True   (bound = rank)
+  7877.d.7877.1      rank 2  LMFDB Sel None  computed dim Sel 2  dim J[2] 0  bound 2  S=[2] certified=True   (bound = rank)
+  26362.a.26362.1    rank 0  LMFDB Sel 2  computed dim Sel 2  dim J[2] 0  bound 2  S=[2, 7] certified=True
+  57986.a.57986.1    rank 0  LMFDB Sel 2  computed dim Sel 2  dim J[2] 0  bound 2  S=[2] certified=True
+  86986.a.86986.1    rank 0  LMFDB Sel 2  computed dim Sel 2  dim J[2] 0  bound 2  S=[2] certified=True
+  93749.a.93749.1    rank 0  LMFDB Sel 2  computed dim Sel 2  dim J[2] 0  bound 2  S=[2] certified=True
+  114517.a.114517.1  rank 0  LMFDB Sel 2  computed dim Sel 2  dim J[2] 0  bound 2  S=[2] certified=True
+  7 curves compared exactly with the LMFDB 2-Selmer rank, 8 curves tested for rank <= bound
+(b) genus 3 split controls: C: y^2 = (x^2-1) g(x^2)
+  g = X^3 + X + 1        bound(C, genus 3) 1 ; ellrank(E) [1, 1] ; bound(C2, genus 2) 0  (equal to the sum)
+  g = X^3 - 2            bound(C, genus 3) 1 ; ellrank(E) [1, 1] ; bound(C2, genus 2) 0  (equal to the sum)
+  g = X^3 + 3*X - 1      bound(C, genus 3) 2 ; ellrank(E) [1, 1] ; bound(C2, genus 2) 1  (equal to the sum)
+  g = X^3 - X^2 + 2      bound(C, genus 3) 0 ; ellrank(E) [0, 0] ; bound(C2, genus 2) 0  (equal to the sum)
+  g = X^3 - 4*X + 1      bound(C, genus 3) 2 ; ellrank(E) [2, 2] ; bound(C2, genus 2) 0  (equal to the sum)
+  g = X^3 + X^2 + 5      bound(C, genus 3) 2 ; ellrank(E) [2, 2] ; bound(C2, genus 2) 0  (equal to the sum)
+  g = X^3 - 7            bound(C, genus 3) 3 ; ellrank(E) [2, 2] ; bound(C2, genus 2) 1  (equal to the sum)
+  7 genus-3 curves
+# matches

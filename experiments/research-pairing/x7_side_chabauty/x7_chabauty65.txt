@@ -1,0 +1,19 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+# Written by an AI model (X7), not read by a person.
+min valuation of the differential coefficients in disk rho: 0
+min valuation of the differential coefficients in disk W: 0
+min valuation of the differential coefficients in disk oo: 0
+min valuation of the differential coefficients in disk (0,1): 0
+log P valuations [1, 1, 1, 1, 1, 1]; log D2 valuations [3, 1, 2, 1, 1, 2]; min 2x2 minor valuation 2
+I0 = int_oo^{(0, sqrt 10)}: valuations [1, 1, 1, 1, 1, 2] (precisions [116, 115, 115, 115, 115, 115])
+check: integral(512[Q0 - oo] + T) - integral(512[Q0 - oo]) has valuations [38, 37, 38, 38, 38, 37]
+check: I0(Q0') - I0(Q0) - tiny(Q0 -> Q0') has valuations [91, 91, 93, 91, 92, 91]
+Ann: 4 integral vectors (primitive), all killing log P and log D2 to precision
+   disk oo: valuations (k = 0..8) [0, 2, 4, 7, 6, 11, 12, 13, 18], min 0, N = 0
+   disk W = (-2,0): valuations (k = 0..8) [0, 2, 4, 6, 6, 12, 13, 13, 17], min 0, N = 0
+   disk (rho,0): valuations (k = 0..8) [1, 1, 4, 6, 6, 10, 12, 13, 17], min 1, N = 1
+   check: lambda_c(6) in the disk (rho,0) has valuation 233
+   disk (0,1): best c = (0, 0, 1, 0): valuations (constant, then sigma^1..sigma^8) [1, 2, 2, 3, 4, 7, 5, 7, 9], min 1, N = 0
+   disk (0,2): image of the disk (0,1) under the involution (no rational point either)
+RESULT: C(Q) = {oo, (-2,0), (2,6), (2,-6)}
+# end

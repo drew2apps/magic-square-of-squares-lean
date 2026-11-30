@@ -1,0 +1,838 @@
+Written by an AI model, not read by a person.
+Written by an AI model, not read by a person.  Output of lp_theta4.py.
+  (1) first descent (every local image certified): |S_1| = 4, |S'_1| = 4; 2-isogeny bound 2
+      lam = 1: orthogonal to S'_1; level-3 Selmer set non-empty, C3 certified
+  (2) level 2, class 521: 4 lifts D_lam survive the local tests; 1 examined; lifts on which Theta_2(521, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 521), Q(sqrt 521)
+C4: Xi W^2 = f0 with Xi = 2; k_1 = 39/10 + -1/10 sqrt(521) (N = 10 mod squares: xi4), k_3 = 85161115/2 + -5209573/2 sqrt(521) (N = c xi4 mod squares); sigma_1, tau_3 rational (1/3, 30/25 digits)
+  (I1) N1 N1' = (521) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (521) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (71, 135, 584 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 139 digits)
+  R3 = t3 (W T3 + r Q0) with r = 18 digits / 10 digits: primes of den(r): [11, 108387161]; Q0 mod p in span(QA, QB) for: [11, 108387161]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 7, 23, 719] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 521, 719, 108387161]
+  R: a point of C4(R) (interval enclosure), g0^0 there < 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 5), (1, 1), (1, 5)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), 719)_v: the term is -1 exactly at [7, 719, 108387161]; product = -1
+  sum_v (g0(P_v), -1)_v: the term is -1 exactly at [7, 11, 23, 'R']; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 5), (1, 1), (1, 5)]; terms 719:+1 -1:+1
+    p = 3: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms 719:-1 -1:-1
+    p = 11: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms 719:+1 -1:-1
+    p = 13: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 17: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 19: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 23: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms 719:+1 -1:-1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 521: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1), (1, 0), (1, 1)]; terms 719:+1 -1:+1
+    p = 719: classes of g0^0 on C4(Q_p) [(0, 1)]; terms 719:-1 -1:+1
+    p = 108387161: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms 719:-1 -1:+1
+(K3) C4: Xi W^2 = f0 with Xi = 1438; k_1 = 233/2 + -7/2 sqrt(521) (N = 7190 mod squares: xi4), k_3 = 8867724107/10 + -623340813/10 sqrt(521) (N = c xi4 mod squares); sigma_1, tau_3 rational (4/3, 27/25 digits)
+  (I1) N1 N1' = (521) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (521) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (71, 135, 578 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 139 digits)
+  R3 = t3 (W T3 + r Q0) with r = 19 digits / 10 digits: primes of den(r): [11, 108387161]; Q0 mod p in span(QA, QB) for: [11, 108387161]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 7, 23, 719] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 521, 719, 108387161]
+  R: a point of C4(R) (interval enclosure), g0^0 there < 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 7), (1, 3), (1, 7)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), 719)_v: the term is -1 exactly at [2, 7, 108387161]; product = -1
+  sum_v (g0(P_v), -1)_v: the term is -1 exactly at [2, 7, 11, 23, 719, 'R']; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 7), (1, 3), (1, 7)]; terms 719:-1 -1:-1
+    p = 3: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms 719:-1 -1:-1
+    p = 11: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms 719:+1 -1:-1
+    p = 13: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 17: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 19: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 23: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms 719:+1 -1:-1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 521: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1), (1, 0), (1, 1)]; terms 719:+1 -1:+1
+    p = 719: classes of g0^0 on C4(Q_p) [(1, 1)]; terms 719:+1 -1:-1
+    p = 108387161: classes of g0^0 on C4(Q_p) [(1, 0)]; terms 719:-1 -1:+1
+(K5) C4: Xi W^2 = f0 with Xi = 2; k_1 = 9658/5 + -222/5 sqrt(521) (N = 10 mod squares: xi4), k_3 = 19512863482 + -1274537438 sqrt(521) (N = c xi4 mod squares); sigma_1, tau_3 rational (4/3, 28/26 digits)
+  (I1) N1 N1' = (521) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (521) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (71, 135, 608 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 139 digits)
+  R3 = t3 (W T3 + r Q0) with r = 19 digits / 10 digits: primes of den(r): [2, 11, 108387161]; Q0 mod p in span(QA, QB) for: [2, 11, 108387161]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 7, 23, 719] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 521, 719, 108387161]
+  R: a point of C4(R) (interval enclosure), g0^0 there < 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 5), (1, 1), (1, 5)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), 719)_v: the term is -1 exactly at [7, 719, 108387161]; product = -1
+  sum_v (g0(P_v), -1)_v: the term is -1 exactly at [7, 11, 23, 'R']; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 5), (1, 1), (1, 5)]; terms 719:+1 -1:+1
+    p = 3: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms 719:-1 -1:-1
+    p = 11: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms 719:+1 -1:-1
+    p = 13: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 17: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 19: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 23: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms 719:+1 -1:-1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms 719:+1 -1:+1
+    p = 521: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1), (1, 0), (1, 1)]; terms 719:+1 -1:+1
+    p = 719: classes of g0^0 on C4(Q_p) [(0, 1)]; terms 719:-1 -1:+1
+    p = 108387161: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms 719:-1 -1:+1
+  (4) C4 with a point found at R and at every prime of S; exact checks (I1)-(I4) pass; K2 (the 1 classes of rational points pair to 0), K3 (1 further level-4 twists, same value), K5 (other k_1, k_3, same value)
+RESULT control 440,279 E1 (isogeny A): Theta_4(521, 719) = 1/2 (non-zero) (product of the local symbols -1)
+  control (440,279) isogeny A: Theta_4 non-zero (expected: non-zero)
+  (1) first descent (every local image certified): |S_1| = 4, |S'_1| = 4; 2-isogeny bound 2
+      lam = 2: orthogonal to S'_1; level-3 Selmer set non-empty, C3 certified
+  (2) level 2, class 2: 4 lifts D_lam survive the local tests; 1 examined; lifts on which Theta_2(2, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 2), Q(sqrt 2)
+C4: Xi W^2 = f0 with Xi = -1; k_1 = 1 + -1 sqrt(2) (N = -1 mod squares: xi4), k_3 = 5 + 9 sqrt(2) (N = c xi4 mod squares); sigma_1, tau_3 rational (1/2, 7/5 digits)
+  (I1) N1 N1' = (2) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (2) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  choice (lift 0, seed 1) refused by an exact check (l_1 and conj(l_1) have a common zero on C3')
+  (1) first descent (every local image certified): |S_1| = 4, |S'_1| = 4; 2-isogeny bound 2
+      lam = 2: orthogonal to S'_1; level-3 Selmer set non-empty, C3 certified
+      lam = -2: orthogonal to S'_1; level-3 Selmer set non-empty, C3 certified
+  (2) level 2, class 2: 4 lifts D_lam survive the local tests; 2 examined; lifts on which Theta_2(2, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 2), Q(sqrt 2)
+  choice (lift 1, seed 1) refused by an exact check (('the 8 points do not impose 7 conditions', 4))
+  (1) first descent (every local image certified): |S_1| = 4, |S'_1| = 4; 2-isogeny bound 2
+      lam = 2: orthogonal to S'_1; level-3 Selmer set non-empty, C3 certified
+      lam = -2: orthogonal to S'_1; level-3 Selmer set non-empty, C3 certified
+      lam = 34: orthogonal to S'_1; level-3 Selmer set non-empty, C3 certified
+  (2) level 2, class 2: 4 lifts D_lam survive the local tests; 3 examined; lifts on which Theta_2(2, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 2), Q(sqrt 2)
+  choice (lift 2, seed 1) refused by an exact check (('the 8 points do not impose 7 conditions', 4))
+  (1) first descent (every local image certified): |S_1| = 4, |S'_1| = 4; 2-isogeny bound 2
+      lam = 2: orthogonal to S'_1; level-3 Selmer set non-empty, C3 certified
+      lam = -2: orthogonal to S'_1; level-3 Selmer set non-empty, C3 certified
+      lam = 34: orthogonal to S'_1; level-3 Selmer set non-empty, C3 certified
+      lam = -34: orthogonal to S'_1; level-3 Selmer set non-empty, C3 certified
+  (2) level 2, class 2: 4 lifts D_lam survive the local tests; 4 examined; lifts on which Theta_2(2, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 2), Q(sqrt 2)
+C4: Xi W^2 = f0 with Xi = -2; k_1 = -2 + -7 sqrt(2) (N = -94 mod squares: xi4), k_3 = -1 + 0 sqrt(2) (N = c xi4 mod squares); sigma_1, tau_3 rational (1/1, 9/3 digits)
+  (I1) N1 N1' = (2) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (2) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (42, 38, 100 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 48 digits)
+  R3 = t3 (W T3 + r Q0) with r = 2 digits / 4 digits: primes of den(r): [17, 113]; Q0 mod p in span(QA, QB) for: [17, 113]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 13, 17] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 113]
+  R: a point of C4(R) (interval enclosure), g0^0 there < 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 3), (0, 7), (1, 3), (1, 7)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), -1)_v: the term is -1 exactly at [2, 'R']; product = +1
+  sum_v (g0(P_v), -1)_v: the term is -1 exactly at [2, 'R']; product = +1
+  sum_v (g0(P_v), 17)_v: the term is -1 exactly at [17, 113]; product = +1
+  sum_v (g0(P_v), -17)_v: the term is -1 exactly at [2, 17, 113, 'R']; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 3), (0, 7), (1, 3), (1, 7)]; terms -1:-1 -1:-1 17:+1 -17:-1
+    p = 3: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 11: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 13: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1), (1, 0), (1, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 17: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -1:+1 -1:+1 17:-1 -17:-1
+    p = 19: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 23: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 113: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -1:+1 -1:+1 17:-1 -17:-1
+(K3) C4: Xi W^2 = f0 with Xi = 2; k_1 = -16 + 9 sqrt(2) (N = 94 mod squares: xi4), k_3 = 1 + -1 sqrt(2) (N = c xi4 mod squares); sigma_1, tau_3 rational (1/1, 9/3 digits)
+  (I1) N1 N1' = (2) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (2) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (42, 38, 102 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 48 digits)
+  R3 = t3 (W T3 + r Q0) with r = 2 digits / 4 digits: primes of den(r): [17, 113]; Q0 mod p in span(QA, QB) for: [17, 113]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 13, 17] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 113]
+  R: a point of C4(R) (interval enclosure), g0^0 there < 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 3), (0, 7), (1, 3), (1, 7)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), -1)_v: the term is -1 exactly at [2, 'R']; product = +1
+  sum_v (g0(P_v), -1)_v: the term is -1 exactly at [2, 'R']; product = +1
+  sum_v (g0(P_v), 17)_v: the term is -1 exactly at [17, 113]; product = +1
+  sum_v (g0(P_v), -17)_v: the term is -1 exactly at [2, 17, 113, 'R']; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 3), (0, 7), (1, 3), (1, 7)]; terms -1:-1 -1:-1 17:+1 -17:-1
+    p = 3: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 11: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 13: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1), (1, 0), (1, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 17: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -1:+1 -1:+1 17:-1 -17:-1
+    p = 19: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 23: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 113: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -1:+1 -1:+1 17:-1 -17:-1
+(K3) C4: Xi W^2 = f0 with Xi = -34; k_1 = -18 + 31 sqrt(2) (N = -1598 mod squares: xi4), k_3 = 5 + -2 sqrt(2) (N = c xi4 mod squares); sigma_1, tau_3 rational (2/1, 8/3 digits)
+  (I1) N1 N1' = (2) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (2) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (42, 38, 97 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 48 digits)
+  R3 = t3 (W T3 + r Q0) with r = 2 digits / 4 digits: primes of den(r): [17, 113]; Q0 mod p in span(QA, QB) for: [17, 113]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 13, 17] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 113]
+  R: a point of C4(R) (interval enclosure), g0^0 there < 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 3), (0, 7), (1, 3), (1, 7)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), -1)_v: the term is -1 exactly at [2, 'R']; product = +1
+  sum_v (g0(P_v), -1)_v: the term is -1 exactly at [2, 'R']; product = +1
+  sum_v (g0(P_v), 17)_v: the term is -1 exactly at [17, 113]; product = +1
+  sum_v (g0(P_v), -17)_v: the term is -1 exactly at [2, 17, 113, 'R']; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 3), (0, 7), (1, 3), (1, 7)]; terms -1:-1 -1:-1 17:+1 -17:-1
+    p = 3: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 11: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 13: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1), (1, 0), (1, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 17: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -1:+1 -1:+1 17:-1 -17:-1
+    p = 19: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 23: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 113: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -1:+1 -1:+1 17:-1 -17:-1
+(K5) C4: Xi W^2 = f0 with Xi = -2; k_1 = -34 + -25 sqrt(2) (N = -94 mod squares: xi4), k_3 = -3 + -2 sqrt(2) (N = c xi4 mod squares); sigma_1, tau_3 rational (1/1, 9/3 digits)
+  (I1) N1 N1' = (2) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (2) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (42, 38, 101 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 48 digits)
+  R3 = t3 (W T3 + r Q0) with r = 2 digits / 4 digits: primes of den(r): [17, 113]; Q0 mod p in span(QA, QB) for: [17, 113]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 13, 17] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 113]
+  R: a point of C4(R) (interval enclosure), g0^0 there < 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 3), (0, 7), (1, 3), (1, 7)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), -1)_v: the term is -1 exactly at [2, 'R']; product = +1
+  sum_v (g0(P_v), -1)_v: the term is -1 exactly at [2, 'R']; product = +1
+  sum_v (g0(P_v), 17)_v: the term is -1 exactly at [17, 113]; product = +1
+  sum_v (g0(P_v), -17)_v: the term is -1 exactly at [2, 17, 113, 'R']; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 3), (0, 7), (1, 3), (1, 7)]; terms -1:-1 -1:-1 17:+1 -17:-1
+    p = 3: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 11: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 13: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1), (1, 0), (1, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 17: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -1:+1 -1:+1 17:-1 -17:-1
+    p = 19: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 23: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -1:+1 -1:+1 17:+1 -17:+1
+    p = 113: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -1:+1 -1:+1 17:-1 -17:-1
+  (4) C4 with a point found at R and at every prime of S; exact checks (I1)-(I4) pass; K2 (the 3 classes of rational points pair to 0), K3 (2 further level-4 twists, same value), K5 (other k_1, k_3, same value)
+RESULT control (-17,9), rank 2: Theta_4(2, -1) = 0 (product of the local symbols +1)
+  control y^2 = x(x+17)(x-9), rank 2: Theta_4 zero (expected: zero)
+E(14,+d)[627,364]: full 2-torsion curve of its class: y^2 = (x - r1)(x - r2)(x - r3), (r1, r2, r3) = (-199774115933228932, 71538173569198332, 128235942364030596)
+  (A) complete 2-descent: bad primes [2, 3, 7, 11, 13, 19, 37, 181, 263, 991, 23490241]; dim Sel^2 = 6; Cassels-Tate pairing symmetric, alternating, of rank 2; rank <= 6 - 2 - 2 = 2
+      kernel of the pairing: order 16, containing the 2-torsion (order 4)
+  (B) isogeny with kernel (r3, 0): S_1 = {1, 521266}; from (A), 521266 lies in S_3 = S_4, and S'_4 has order 8: the 4 torsion classes and the coset of y = -114
+  (1) first descent (every local image certified): |S_1| = 2, |S'_1| = 128; 2-isogeny bound 6
+      lam = 37: orthogonal to S'_1; level-3 Selmer set non-empty, C3 certified
+  (2) level 2, class 521266: 128 lifts D_lam survive the local tests; 4 examined; lifts on which Theta_2(521266, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 521266), Q(sqrt 521266)
+C4: Xi W^2 = f0 with Xi = -37; k_1 = 8037366817955585/123 + -17208000257447/123 sqrt(521266) (N = -5932682824801479174739915961 mod squares: xi4), k_3 = -1042532/189 + 347/189 sqrt(521266) (N = c xi4 mod squares); sigma_1, tau_3 rational (46/1, 155/23 digits)
+  (I1) N1 N1' = (521266) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (521266) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (286, 689, 2370 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 1316 digits)
+  R3 = t3 (W T3 + r Q0) with r = 3 digits / 25 digits: primes of den(r): [2, 37, 97, 172210766293319820637]; Q0 mod p in span(QA, QB) for: [2, 37, 97, 172210766293319820637]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 19, 37, 41, 71, 263, 991] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 71, 97, 181, 263, 991, 23490241, 172210766293319820637]
+  R: a point of C4(R) (interval enclosure), g0^0 there < 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 1), (0, 3), (1, 1), (1, 3)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), -114)_v: the term is -1 exactly at [7, 97, 172210766293319820637, 'R']; product = +1
+  sum_v (g0(P_v), -521266)_v: the term is -1 exactly at [7, 19, 991, 'R']; product = +1
+  sum_v (g0(P_v), 157314143977)_v: the term is -1 exactly at [37, 97, 23490241, 172210766293319820637]; product = +1
+  sum_v (g0(P_v), -82002514574314882)_v: the term is -1 exactly at [7, 19, 37, 97, 991, 23490241, 172210766293319820637, 'R']; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 1), (0, 3), (1, 1), (1, 3)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 3: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:-1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 11: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 13: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 17: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 19: classes of g0^0 on C4(Q_p) [(1, 0)]; terms -114:+1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 23: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(1, 0)]; terms -114:+1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 71: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 97: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:-1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 181: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 263: classes of g0^0 on C4(Q_p) [(0, 0), (1, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 991: classes of g0^0 on C4(Q_p) [(0, 1), (1, 1)]; terms -114:+1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 23490241: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:+1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 172210766293319820637: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:-1 -521266:+1 157314143977:-1 -82002514574314882:-1
+(K3) C4: Xi W^2 = f0 with Xi = -789; k_1 = 126401887313941/231 + -466779344987/231 sqrt(521266) (N = -1829005084205573684535993 mod squares: xi4), k_3 = 269552/55 + 263/55 sqrt(521266) (N = c xi4 mod squares); sigma_1, tau_3 rational (44/1, 155/23 digits)
+  (I1) N1 N1' = (521266) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (521266) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (286, 689, 2387 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 1316 digits)
+  R3 = t3 (W T3 + r Q0) with r = 3 digits / 26 digits: primes of den(r): [2, 3, 97, 263, 172210766293319820637]; Q0 mod p in span(QA, QB) for: [2, 3, 97, 263, 172210766293319820637]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 19, 37, 41, 71, 263, 991] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 71, 97, 181, 263, 991, 23490241, 172210766293319820637]
+  R: a point of C4(R) (interval enclosure), g0^0 there > 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 5), (0, 7), (1, 5), (1, 7)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), -114)_v: the term is -1 exactly at [2, 7, 97, 172210766293319820637]; product = +1
+  sum_v (g0(P_v), -521266)_v: the term is -1 exactly at [2, 3, 7, 19]; product = +1
+  sum_v (g0(P_v), 157314143977)_v: the term is -1 exactly at [97, 181, 23490241, 172210766293319820637]; product = +1
+  sum_v (g0(P_v), -82002514574314882)_v: the term is -1 exactly at [2, 3, 7, 19, 97, 181, 23490241, 172210766293319820637]; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 5), (0, 7), (1, 5), (1, 7)]; terms -114:-1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 3: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -114:+1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:-1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 11: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 13: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 17: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 19: classes of g0^0 on C4(Q_p) [(1, 0)]; terms -114:+1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 23: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 71: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 97: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:-1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 181: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:+1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 263: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 991: classes of g0^0 on C4(Q_p) [(0, 0), (1, 0)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 23490241: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:+1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 172210766293319820637: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:-1 -521266:+1 157314143977:-1 -82002514574314882:-1
+(K3) C4: Xi W^2 = f0 with Xi = -1221; k_1 = -2011531435249361/5 + -4141489812791/5 sqrt(521266) (N = -195778533218448812766417226713 mod squares: xi4), k_3 = 1042532/57 + 1427/57 sqrt(521266) (N = c xi4 mod squares); sigma_1, tau_3 rational (47/1, 155/23 digits)
+  (I1) N1 N1' = (521266) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (521266) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (286, 689, 2372 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 1316 digits)
+  R3 = t3 (W T3 + r Q0) with r = 3 digits / 26 digits: primes of den(r): [2, 3, 11, 37, 97, 172210766293319820637]; Q0 mod p in span(QA, QB) for: [2, 3, 11, 37, 97, 172210766293319820637]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 19, 37, 41, 71, 263, 991] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 71, 97, 181, 263, 991, 23490241, 172210766293319820637]
+  R: a point of C4(R) (interval enclosure), g0^0 there > 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 1), (0, 3), (1, 1), (1, 3)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), -114)_v: the term is -1 exactly at [7, 19, 97, 172210766293319820637]; product = +1
+  sum_v (g0(P_v), -521266)_v: the term is -1 exactly at [7, 19, 263, 991]; product = +1
+  sum_v (g0(P_v), 157314143977)_v: the term is -1 exactly at [37, 97, 181, 172210766293319820637]; product = +1
+  sum_v (g0(P_v), -82002514574314882)_v: the term is -1 exactly at [7, 19, 37, 97, 181, 263, 991, 172210766293319820637]; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 1), (0, 3), (1, 1), (1, 3)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 3: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:-1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 11: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 13: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 17: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 19: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -114:-1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 23: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:+1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 71: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 97: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:-1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 181: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:+1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 263: classes of g0^0 on C4(Q_p) [(0, 1), (1, 0)]; terms -114:+1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 991: classes of g0^0 on C4(Q_p) [(0, 1), (1, 1)]; terms -114:+1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 23490241: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 172210766293319820637: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:-1 -521266:+1 157314143977:-1 -82002514574314882:-1
+(K5) C4: Xi W^2 = f0 with Xi = -37; k_1 = 1390558066056952396797/41 + -2984629312187571393/41 sqrt(521266) (N = -5932682824801479174739915961 mod squares: xi4), k_3 = -60341752160/21 + 19866065/21 sqrt(521266) (N = c xi4 mod squares); sigma_1, tau_3 rational (51/1, 153/27 digits)
+  (I1) N1 N1' = (521266) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (521266) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (286, 689, 2424 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 1316 digits)
+  R3 = t3 (W T3 + r Q0) with r = 7 digits / 25 digits: primes of den(r): [2, 3, 37, 97, 172210766293319820637]; Q0 mod p in span(QA, QB) for: [2, 3, 37, 97, 172210766293319820637]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 19, 37, 41, 71, 263, 991] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 71, 97, 181, 263, 991, 23490241, 172210766293319820637]
+  R: a point of C4(R) (interval enclosure), g0^0 there < 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 1), (0, 3), (1, 1), (1, 3)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), -114)_v: the term is -1 exactly at [3, 7, 19, 97, 172210766293319820637, 'R']; product = +1
+  sum_v (g0(P_v), -521266)_v: the term is -1 exactly at [3, 7, 19, 'R']; product = +1
+  sum_v (g0(P_v), 157314143977)_v: the term is -1 exactly at [37, 97, 23490241, 172210766293319820637]; product = +1
+  sum_v (g0(P_v), -82002514574314882)_v: the term is -1 exactly at [3, 7, 19, 37, 97, 23490241, 172210766293319820637, 'R']; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 1), (0, 3), (1, 1), (1, 3)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 3: classes of g0^0 on C4(Q_p) [(1, 0)]; terms -114:-1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:-1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 11: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 13: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 17: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 19: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -114:-1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 23: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(1, 0)]; terms -114:+1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 71: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 97: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:-1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 181: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 263: classes of g0^0 on C4(Q_p) [(0, 0), (1, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 991: classes of g0^0 on C4(Q_p) [(0, 0), (1, 0)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 23490241: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:+1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 172210766293319820637: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:-1 -521266:+1 157314143977:-1 -82002514574314882:-1
+  (4) C4 with a point found at R and at every prime of S; exact checks (I1)-(I4) pass; K2 (the 3 classes of rational points pair to 0), K3 (2 further level-4 twists, same value), K5 (other k_1, k_3, same value)
+RESULT E(14,+d)[627,364]: Theta_4(521266, -114) = 0 (product of the local symbols +1)
+  (1) first descent (every local image certified): |S_1| = 2, |S'_1| = 128; 2-isogeny bound 6
+      lam = 37: orthogonal to S'_1; level-3 Selmer set non-empty, C3 certified
+      lam = 181: orthogonal to S'_1; level-3 Selmer set non-empty, C3 certified
+  (2) level 2, class 521266: 128 lifts D_lam survive the local tests; 5 examined; lifts on which Theta_2(521266, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 521266), Q(sqrt 521266)
+C4: Xi W^2 = f0 with Xi = -42; k_1 = -105160024/29 + 384073/29 sqrt(521266) (N = -78281088802818 mod squares: xi4), k_3 = -580830503/411 + -1233308/411 sqrt(521266) (N = c xi4 mod squares); sigma_1, tau_3 rational (48/1, 142/30 digits)
+  (I1) N1 N1' = (521266) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (521266) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (277, 577, 2263 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 1221 digits)
+  R3 = t3 (W T3 + r Q0) with r = 9 digits / 25 digits: primes of den(r): [2, 7, 97, 172210766293319820637]; Q0 mod p in span(QA, QB) for: [2, 7, 97, 172210766293319820637]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 19, 41, 71, 181, 263, 991] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 71, 97, 107, 181, 263, 991, 23490241, 172210766293319820637]
+  R: a point of C4(R) (interval enclosure), g0^0 there < 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 5), (0, 7)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), -114)_v: the term is -1 exactly at [2, 3, 19, 97, 172210766293319820637, 'R']; product = +1
+  sum_v (g0(P_v), -521266)_v: the term is -1 exactly at [2, 13, 263, 'R']; product = +1
+  sum_v (g0(P_v), 157314143977)_v: the term is -1 exactly at [97, 181, 23490241, 172210766293319820637]; product = +1
+  sum_v (g0(P_v), -82002514574314882)_v: the term is -1 exactly at [2, 13, 97, 181, 263, 23490241, 172210766293319820637, 'R']; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 5), (0, 7)]; terms -114:-1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 3: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:-1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 11: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 13: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:+1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 17: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 19: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:-1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 23: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 71: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 97: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:-1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 107: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 181: classes of g0^0 on C4(Q_p) [(1, 0)]; terms -114:+1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 263: classes of g0^0 on C4(Q_p) [(0, 1), (1, 0)]; terms -114:+1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 991: classes of g0^0 on C4(Q_p) [(1, 0)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 23490241: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:+1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 172210766293319820637: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:-1 -521266:+1 157314143977:-1 -82002514574314882:-1
+(K3) C4: Xi W^2 = f0 with Xi = 133; k_1 = 6393997351/405 + 654106/405 sqrt(521266) (N = 247890114542257 mod squares: xi4), k_3 = -1365076252/111 + -1663573/111 sqrt(521266) (N = c xi4 mod squares); sigma_1, tau_3 rational (48/1, 141/30 digits)
+  (I1) N1 N1' = (521266) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (521266) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (277, 577, 2282 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 1221 digits)
+  R3 = t3 (W T3 + r Q0) with r = 11 digits / 24 digits: primes of den(r): [7, 97, 172210766293319820637]; Q0 mod p in span(QA, QB) for: [7, 97, 172210766293319820637]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 19, 41, 71, 181, 263, 991] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 71, 97, 107, 181, 263, 991, 23490241, 172210766293319820637]
+  R: a point of C4(R) (interval enclosure), g0^0 there < 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 1), (0, 3), (1, 1), (1, 3)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), -114)_v: the term is -1 exactly at [19, 97, 172210766293319820637, 'R']; product = +1
+  sum_v (g0(P_v), -521266)_v: the term is -1 exactly at [3, 13, 991, 'R']; product = +1
+  sum_v (g0(P_v), 157314143977)_v: the term is -1 exactly at [37, 97, 23490241, 172210766293319820637]; product = +1
+  sum_v (g0(P_v), -82002514574314882)_v: the term is -1 exactly at [3, 13, 37, 97, 991, 23490241, 172210766293319820637, 'R']; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 1), (0, 3), (1, 1), (1, 3)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 3: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -114:+1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 11: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 13: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:+1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 17: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 19: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:-1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 23: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:+1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 71: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 97: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:-1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 107: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 181: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 263: classes of g0^0 on C4(Q_p) [(0, 0), (1, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 991: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -114:+1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 23490241: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:+1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 172210766293319820637: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:-1 -521266:+1 157314143977:-1 -82002514574314882:-1
+(K3) C4: Xi W^2 = f0 with Xi = -154; k_1 = 123153432/191 + -441715/191 sqrt(521266) (N = -2372154206146 mod squares: xi4), k_3 = 363997523/105 + -680662/105 sqrt(521266) (N = c xi4 mod squares); sigma_1, tau_3 rational (47/1, 141/30 digits)
+  (I1) N1 N1' = (521266) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (521266) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (277, 577, 2162 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 1221 digits)
+  R3 = t3 (W T3 + r Q0) with r = 2 digits / 24 digits: primes of den(r): [2, 7, 97, 172210766293319820637]; Q0 mod p in span(QA, QB) for: [2, 7, 97, 172210766293319820637]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 19, 41, 71, 181, 263, 991] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 71, 97, 107, 181, 263, 991, 23490241, 172210766293319820637]
+  R: a point of C4(R) (interval enclosure), g0^0 there > 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 1), (0, 3)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), -114)_v: the term is -1 exactly at [3, 7, 97, 172210766293319820637]; product = +1
+  sum_v (g0(P_v), -521266)_v: the term is -1 exactly at [3, 7, 13, 263]; product = +1
+  sum_v (g0(P_v), 157314143977)_v: the term is -1 exactly at [97, 181, 23490241, 172210766293319820637]; product = +1
+  sum_v (g0(P_v), -82002514574314882)_v: the term is -1 exactly at [3, 7, 13, 97, 181, 263, 23490241, 172210766293319820637]; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 1), (0, 3)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 3: classes of g0^0 on C4(Q_p) [(1, 0)]; terms -114:-1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:-1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 11: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 13: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:+1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 17: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 19: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 23: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 71: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 97: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:-1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 107: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 181: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:+1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 263: classes of g0^0 on C4(Q_p) [(0, 1), (1, 0)]; terms -114:+1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 991: classes of g0^0 on C4(Q_p) [(1, 0)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 23490241: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:+1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 172210766293319820637: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:-1 -521266:+1 157314143977:-1 -82002514574314882:-1
+(K5) C4: Xi W^2 = f0 with Xi = -42; k_1 = -54416041837572/29 + 199994260443/29 sqrt(521266) (N = -78281088802818 mod squares: xi4), k_3 = -304053536863157/411 + -644044422242/411 sqrt(521266) (N = c xi4 mod squares); sigma_1, tau_3 rational (54/1, 140/34 digits)
+  (I1) N1 N1' = (521266) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (521266) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (277, 577, 2322 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 1221 digits)
+  R3 = t3 (W T3 + r Q0) with r = 12 digits / 25 digits: primes of den(r): [2, 7, 97, 172210766293319820637]; Q0 mod p in span(QA, QB) for: [2, 7, 97, 172210766293319820637]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 19, 41, 71, 181, 263, 991] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 71, 97, 107, 181, 263, 991, 23490241, 172210766293319820637]
+  R: a point of C4(R) (interval enclosure), g0^0 there < 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 5), (0, 7)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), -114)_v: the term is -1 exactly at [2, 3, 19, 97, 172210766293319820637, 'R']; product = +1
+  sum_v (g0(P_v), -521266)_v: the term is -1 exactly at [2, 13, 19, 'R']; product = +1
+  sum_v (g0(P_v), 157314143977)_v: the term is -1 exactly at [37, 97, 23490241, 172210766293319820637]; product = +1
+  sum_v (g0(P_v), -82002514574314882)_v: the term is -1 exactly at [2, 13, 19, 37, 97, 23490241, 172210766293319820637, 'R']; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 5), (0, 7)]; terms -114:-1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 3: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:-1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 11: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 13: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:+1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 17: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 19: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -114:-1 -521266:-1 157314143977:+1 -82002514574314882:-1
+    p = 23: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:+1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 71: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 97: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:-1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 107: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 181: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 263: classes of g0^0 on C4(Q_p) [(0, 0), (1, 1)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 991: classes of g0^0 on C4(Q_p) [(1, 0)]; terms -114:+1 -521266:+1 157314143977:+1 -82002514574314882:+1
+    p = 23490241: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -114:+1 -521266:+1 157314143977:-1 -82002514574314882:-1
+    p = 172210766293319820637: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -114:-1 -521266:+1 157314143977:-1 -82002514574314882:-1
+  (4) C4 with a point found at R and at every prime of S; exact checks (I1)-(I4) pass; K2 (the 3 classes of rational points pair to 0), K3 (2 further level-4 twists, same value), K5 (other k_1, k_3, same value)
+RESULT E(14,+d)[627,364]: Theta_4(521266, -114) = 0 (product of the local symbols +1)
+  Theta_4(521266, -114) computed on 2 level-2 lifts: the same value
+  => Theta_4(d, y) = 0: the bound stays 2; not decided
+E(23,-d)[627,364]: full 2-torsion curve of its class: y^2 = (x - r1)(x - r2)(x - r3), (r1, r2, r3) = (-281076185895814404, -261967375367361668, 543043561263176068)
+  (A) complete 2-descent: bad primes [2, 3, 7, 11, 13, 19, 263, 991, 395249137273]; dim Sel^2 = 6; Cassels-Tate pairing symmetric, alternating, of rank 2; rank <= 6 - 2 - 2 = 2
+      kernel of the pairing: order 16, containing the 2-torsion (order 4)
+  (B) isogeny with kernel (r3, 0): S_1 = {1, 521266}; from (A), 521266 lies in S_3 = S_4, and S'_4 has order 8: the 4 torsion classes and the coset of y = -14991
+  (1) first descent (every local image certified): |S_1| = 2, |S'_1| = 32; 2-isogeny bound 4
+      lam = -3: orthogonal to S'_1; level-3 Selmer set non-empty, C3 certified
+  (2) level 2, class 521266: 32 lifts D_lam survive the local tests; 1 examined; lifts on which Theta_2(521266, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 521266), Q(sqrt 521266)
+C4: Xi W^2 = f0 with Xi = -2; k_1 = -7490299445572296/35 + 15975458382949/35 sqrt(521266) (N = -62800373413668733382067292690 mod squares: xi4), k_3 = 5994559/15 + -10796/15 sqrt(521266) (N = c xi4 mod squares); sigma_1, tau_3 rational (54/1, 93/20 digits)
+  (I1) N1 N1' = (521266) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (521266) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (225, 231, 1502 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 1013 digits)
+  R3 = t3 (W T3 + r Q0) with r = 4 digits / 23 digits: primes of den(r): [2, 47, 263, 1327475797721207357]; Q0 mod p in span(QA, QB) for: [2, 47, 263, 1327475797721207357]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 11, 13, 19, 263, 991] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 139, 263, 991, 395249137273, 1327475797721207357]
+  R: a point of C4(R) (interval enclosure), g0^0 there > 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 1), (0, 3), (1, 1)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), -14991)_v: the term is -1 exactly at [11, 19, 263, 1327475797721207357]; product = +1
+  sum_v (g0(P_v), -521266)_v: the term is -1 exactly at [11, 47, 263, 991]; product = +1
+  sum_v (g0(P_v), 395249137273)_v: the term is -1 exactly at no place; product = +1
+  sum_v (g0(P_v), -206029936789747618)_v: the term is -1 exactly at [11, 47, 263, 991]; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 1), (0, 3), (1, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 3: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 11: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -14991:-1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 13: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 17: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 19: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -14991:-1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 23: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 47: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:+1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 139: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 263: classes of g0^0 on C4(Q_p) [(0, 1), (1, 0)]; terms -14991:-1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 991: classes of g0^0 on C4(Q_p) [(0, 1), (1, 1)]; terms -14991:+1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 395249137273: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 1327475797721207357: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:-1 -521266:+1 395249137273:+1 -206029936789747618:+1
+(K3) C4: Xi W^2 = f0 with Xi = -66; k_1 = 323115093699334012/451 + -1004467678753777/451 sqrt(521266) (N = -2072412322651068201608220658770 mod squares: xi4), k_3 = 781899 + -1396 sqrt(521266) (N = c xi4 mod squares); sigma_1, tau_3 rational (56/1, 92/20 digits)
+  (I1) N1 N1' = (521266) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (521266) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (225, 231, 1523 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 1013 digits)
+  R3 = t3 (W T3 + r Q0) with r = 4 digits / 26 digits: primes of den(r): [2, 3, 47, 139, 263, 1327475797721207357]; Q0 mod p in span(QA, QB) for: [2, 3, 47, 139, 263, 1327475797721207357]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 11, 13, 19, 263, 991] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 139, 263, 991, 395249137273, 1327475797721207357]
+  R: a point of C4(R) (interval enclosure), g0^0 there < 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 3), (1, 1), (1, 3)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), -14991)_v: the term is -1 exactly at [11, 139, 1327475797721207357, 'R']; product = +1
+  sum_v (g0(P_v), -521266)_v: the term is -1 exactly at [11, 47, 139, 'R']; product = +1
+  sum_v (g0(P_v), 395249137273)_v: the term is -1 exactly at [139, 395249137273]; product = +1
+  sum_v (g0(P_v), -206029936789747618)_v: the term is -1 exactly at [11, 47, 395249137273, 'R']; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 3), (1, 1), (1, 3)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 3: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 11: classes of g0^0 on C4(Q_p) [(1, 0)]; terms -14991:-1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 13: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 17: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 19: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 23: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 47: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:+1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 139: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:-1 -521266:-1 395249137273:-1 -206029936789747618:+1
+    p = 263: classes of g0^0 on C4(Q_p) [(0, 0), (1, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 991: classes of g0^0 on C4(Q_p) [(0, 0), (1, 0)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 395249137273: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -14991:+1 -521266:+1 395249137273:-1 -206029936789747618:-1
+    p = 1327475797721207357: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:-1 -521266:+1 395249137273:+1 -206029936789747618:+1
+(K3) C4: Xi W^2 = f0 with Xi = -263; k_1 = 3266609219521539/181 + -5289091223536/181 sqrt(521266) (N = -119392344892906337228264815 mod squares: xi4), k_3 = -9604772/931 + 39647/931 sqrt(521266) (N = c xi4 mod squares); sigma_1, tau_3 rational (54/1, 93/20 digits)
+  (I1) N1 N1' = (521266) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (521266) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (225, 231, 1536 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 1013 digits)
+  R3 = t3 (W T3 + r Q0) with r = 7 digits / 26 digits: primes of den(r): [3, 47, 263, 1327475797721207357]; Q0 mod p in span(QA, QB) for: [3, 47, 263, 1327475797721207357]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 11, 13, 19, 263, 991] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 139, 263, 991, 395249137273, 1327475797721207357]
+  R: a point of C4(R) (interval enclosure), g0^0 there > 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 5), (0, 7), (1, 5), (1, 7)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), -14991)_v: the term is -1 exactly at [3, 11, 19, 1327475797721207357]; product = +1
+  sum_v (g0(P_v), -521266)_v: the term is -1 exactly at [2, 3, 11, 47]; product = +1
+  sum_v (g0(P_v), 395249137273)_v: the term is -1 exactly at no place; product = +1
+  sum_v (g0(P_v), -206029936789747618)_v: the term is -1 exactly at [2, 3, 11, 47]; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 5), (0, 7), (1, 5), (1, 7)]; terms -14991:+1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 3: classes of g0^0 on C4(Q_p) [(1, 0)]; terms -14991:-1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 11: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -14991:-1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 13: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 17: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 19: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -14991:-1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 23: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 47: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:+1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 139: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 263: classes of g0^0 on C4(Q_p) [(0, 0), (1, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 991: classes of g0^0 on C4(Q_p) [(0, 0), (1, 0)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 395249137273: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 1327475797721207357: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:-1 -521266:+1 395249137273:+1 -206029936789747618:+1
+(K5) C4: Xi W^2 = f0 with Xi = -2; k_1 = -3887790994516241432164/35 + 8312498666013531791/35 sqrt(521266) (N = -62800373413668733382067292690 mod squares: xi4), k_3 = 3113510610781/15 + -5615609414/15 sqrt(521266) (N = c xi4 mod squares); sigma_1, tau_3 rational (60/1, 91/24 digits)
+  (I1) N1 N1' = (521266) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (521266) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (225, 231, 1560 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 1013 digits)
+  R3 = t3 (W T3 + r Q0) with r = 9 digits / 23 digits: primes of den(r): [2, 47, 263, 1327475797721207357]; Q0 mod p in span(QA, QB) for: [2, 47, 263, 1327475797721207357]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 11, 13, 19, 263, 991] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 139, 263, 991, 395249137273, 1327475797721207357]
+  R: a point of C4(R) (interval enclosure), g0^0 there > 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 1), (0, 3), (1, 1)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), -14991)_v: the term is -1 exactly at [11, 19, 263, 1327475797721207357]; product = +1
+  sum_v (g0(P_v), -521266)_v: the term is -1 exactly at [11, 47, 263, 991]; product = +1
+  sum_v (g0(P_v), 395249137273)_v: the term is -1 exactly at no place; product = +1
+  sum_v (g0(P_v), -206029936789747618)_v: the term is -1 exactly at [11, 47, 263, 991]; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 1), (0, 3), (1, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 3: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 11: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -14991:-1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 13: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 17: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 19: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -14991:-1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 23: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 47: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:+1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 139: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 263: classes of g0^0 on C4(Q_p) [(0, 1), (1, 0)]; terms -14991:-1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 991: classes of g0^0 on C4(Q_p) [(0, 1), (1, 1)]; terms -14991:+1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 395249137273: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 1327475797721207357: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:-1 -521266:+1 395249137273:+1 -206029936789747618:+1
+  (4) C4 with a point found at R and at every prime of S; exact checks (I1)-(I4) pass; K2 (the 3 classes of rational points pair to 0), K3 (2 further level-4 twists, same value), K5 (other k_1, k_3, same value)
+RESULT E(23,-d)[627,364]: Theta_4(521266, -14991) = 0 (product of the local symbols +1)
+  (1) first descent (every local image certified): |S_1| = 2, |S'_1| = 32; 2-isogeny bound 4
+      lam = -3: orthogonal to S'_1; level-3 Selmer set non-empty, C3 certified
+      lam = -11: orthogonal to S'_1; level-3 Selmer set non-empty, C3 certified
+  (2) level 2, class 521266: 32 lifts D_lam survive the local tests; 2 examined; lifts on which Theta_2(521266, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 521266), Q(sqrt 521266)
+C4: Xi W^2 = f0 with Xi = 3; k_1 = 675012886778846414542/111 + -913339301595362471/111 sqrt(521266) (N = 1688840267243697366574161196676035698 mod squares: xi4), k_3 = 37199989510063062 + 51535099492763 sqrt(521266) (N = c xi4 mod squares); sigma_1, tau_3 rational (52/1, 106/39 digits)
+  (I1) N1 N1' = (521266) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (521266) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (264, 272, 2566 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 1774 digits)
+  R3 = t3 (W T3 + r Q0) with r = 24 digits / 23 digits: primes of den(r): [3, 47, 263, 1327475797721207357]; Q0 mod p in span(QA, QB) for: [3, 47, 263, 1327475797721207357]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 11, 13, 19, 263, 991] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 263, 283, 991, 395249137273, 1327475797721207357]
+  R: a point of C4(R) (interval enclosure), g0^0 there > 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 1), (0, 3), (1, 1), (1, 3)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), -14991)_v: the term is -1 exactly at [3, 7, 11, 13, 263, 1327475797721207357]; product = +1
+  sum_v (g0(P_v), -521266)_v: the term is -1 exactly at [7, 11, 13, 47, 263, 991]; product = +1
+  sum_v (g0(P_v), 395249137273)_v: the term is -1 exactly at no place; product = +1
+  sum_v (g0(P_v), -206029936789747618)_v: the term is -1 exactly at [7, 11, 13, 47, 263, 991]; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 1), (0, 3), (1, 1), (1, 3)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 3: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -14991:-1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:-1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 11: classes of g0^0 on C4(Q_p) [(1, 0)]; terms -14991:-1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 13: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:-1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 17: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 19: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 23: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 47: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:+1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 263: classes of g0^0 on C4(Q_p) [(0, 1), (1, 0)]; terms -14991:-1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 283: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 991: classes of g0^0 on C4(Q_p) [(0, 1), (1, 1)]; terms -14991:+1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 395249137273: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 1327475797721207357: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:-1 -521266:+1 395249137273:+1 -206029936789747618:+1
+(K3) C4: Xi W^2 = f0 with Xi = -38; k_1 = 208734756964618873577/21 + 296833018132885489/21 sqrt(521266) (N = -5347994179605041660818177122807446377 mod squares: xi4), k_3 = 1259564931952051/5 + 933504151081/5 sqrt(521266) (N = c xi4 mod squares); sigma_1, tau_3 rational (53/1, 106/39 digits)
+  (I1) N1 N1' = (521266) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (521266) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (264, 272, 2313 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 1774 digits)
+  R3 = t3 (W T3 + r Q0) with r = 6 digits / 24 digits: primes of den(r): [2, 5, 47, 263, 1327475797721207357]; Q0 mod p in span(QA, QB) for: [2, 5, 47, 263, 1327475797721207357]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 11, 13, 19, 263, 991] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 263, 283, 991, 395249137273, 1327475797721207357]
+  R: a point of C4(R) (interval enclosure), g0^0 there > 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 7), (1, 5), (1, 7)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), -14991)_v: the term is -1 exactly at [3, 7, 13, 1327475797721207357]; product = +1
+  sum_v (g0(P_v), -521266)_v: the term is -1 exactly at [2, 3, 7, 13, 47, 991]; product = +1
+  sum_v (g0(P_v), 395249137273)_v: the term is -1 exactly at [5, 395249137273]; product = +1
+  sum_v (g0(P_v), -206029936789747618)_v: the term is -1 exactly at [2, 3, 5, 7, 13, 47, 991, 395249137273]; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 7), (1, 5), (1, 7)]; terms -14991:+1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 3: classes of g0^0 on C4(Q_p) [(1, 0)]; terms -14991:-1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 5: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:+1 -521266:+1 395249137273:-1 -206029936789747618:-1
+    p = 7: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:-1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 11: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 13: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:-1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 17: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 19: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 23: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 47: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:+1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 263: classes of g0^0 on C4(Q_p) [(0, 0), (1, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 283: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 991: classes of g0^0 on C4(Q_p) [(0, 1), (1, 1)]; terms -14991:+1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 395249137273: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -14991:+1 -521266:+1 395249137273:-1 -206029936789747618:-1
+    p = 1327475797721207357: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:-1 -521266:+1 395249137273:+1 -206029936789747618:+1
+(K3) C4: Xi W^2 = f0 with Xi = 1578; k_1 = -7630475358371758641581/285 + 8780212115972728661/285 sqrt(521266) (N = 222082495142546203704502197362898694287 mod squares: xi4), k_3 = 215720232064271981/9 + -317798548037231/9 sqrt(521266) (N = c xi4 mod squares); sigma_1, tau_3 rational (55/1, 104/39 digits)
+  (I1) N1 N1' = (521266) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (521266) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (264, 272, 2558 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 1774 digits)
+  R3 = t3 (W T3 + r Q0) with r = 26 digits / 24 digits: primes of den(r): [2, 47, 263, 1327475797721207357]; Q0 mod p in span(QA, QB) for: [2, 47, 263, 1327475797721207357]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 11, 13, 19, 263, 991] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 263, 283, 991, 395249137273, 1327475797721207357]
+  R: a point of C4(R) (interval enclosure), g0^0 there > 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 7), (1, 5), (1, 7)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), -14991)_v: the term is -1 exactly at [3, 7, 11, 13, 263, 1327475797721207357]; product = +1
+  sum_v (g0(P_v), -521266)_v: the term is -1 exactly at [2, 7, 11, 13, 19, 47, 263, 991]; product = +1
+  sum_v (g0(P_v), 395249137273)_v: the term is -1 exactly at no place; product = +1
+  sum_v (g0(P_v), -206029936789747618)_v: the term is -1 exactly at [2, 7, 11, 13, 19, 47, 263, 991]; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 7), (1, 5), (1, 7)]; terms -14991:+1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 3: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -14991:-1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:-1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 11: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -14991:-1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 13: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:-1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 17: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 19: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -14991:+1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 23: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 47: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:+1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 263: classes of g0^0 on C4(Q_p) [(0, 1), (1, 0)]; terms -14991:-1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 283: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 991: classes of g0^0 on C4(Q_p) [(0, 1), (1, 1)]; terms -14991:+1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 395249137273: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 1327475797721207357: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:-1 -521266:+1 395249137273:+1 -206029936789747618:+1
+(K5) C4: Xi W^2 = f0 with Xi = 3; k_1 = 350909757003778117541448142/111 + -474743611951152116341673/111 sqrt(521266) (N = 1688840267243697366574161196676035698 mod squares: xi4), k_3 = 19444853922286431335470 + 26937946686314216845 sqrt(521266) (N = c xi4 mod squares); sigma_1, tau_3 rational (58/1, 104/42 digits)
+  (I1) N1 N1' = (521266) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (521266) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (264, 272, 2625 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 1774 digits)
+  R3 = t3 (W T3 + r Q0) with r = 26 digits / 23 digits: primes of den(r): [47, 263, 1327475797721207357]; Q0 mod p in span(QA, QB) for: [47, 263, 1327475797721207357]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 11, 13, 19, 263, 991] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 263, 283, 991, 395249137273, 1327475797721207357]
+  R: a point of C4(R) (interval enclosure), g0^0 there > 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 1), (0, 3), (1, 1), (1, 3)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), -14991)_v: the term is -1 exactly at [7, 11, 13, 1327475797721207357]; product = +1
+  sum_v (g0(P_v), -521266)_v: the term is -1 exactly at [3, 7, 11, 13, 19, 47]; product = +1
+  sum_v (g0(P_v), 395249137273)_v: the term is -1 exactly at no place; product = +1
+  sum_v (g0(P_v), -206029936789747618)_v: the term is -1 exactly at [3, 7, 11, 13, 19, 47]; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 1), (0, 3), (1, 1), (1, 3)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 3: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -14991:+1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 5: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:-1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 11: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -14991:-1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 13: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:-1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 17: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 19: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -14991:+1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 23: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 47: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:+1 -521266:-1 395249137273:+1 -206029936789747618:-1
+    p = 263: classes of g0^0 on C4(Q_p) [(0, 0), (1, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 283: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 991: classes of g0^0 on C4(Q_p) [(0, 0), (1, 0)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 395249137273: classes of g0^0 on C4(Q_p) [(0, 0)]; terms -14991:+1 -521266:+1 395249137273:+1 -206029936789747618:+1
+    p = 1327475797721207357: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -14991:-1 -521266:+1 395249137273:+1 -206029936789747618:+1
+  (4) C4 with a point found at R and at every prime of S; exact checks (I1)-(I4) pass; K2 (the 3 classes of rational points pair to 0), K3 (2 further level-4 twists, same value), K5 (other k_1, k_3, same value)
+RESULT E(23,-d)[627,364]: Theta_4(521266, -14991) = 0 (product of the local symbols +1)
+  Theta_4(521266, -14991) computed on 2 level-2 lifts: the same value
+  => Theta_4(d, y) = 0: the bound stays 2; not decided
+summary: controls: as expected; E(14,+d)[627,364]: Theta_4 = 0: no information, rank 0 or 2; E(23,-d)[627,364]: Theta_4 = 0: no information, rank 0 or 2

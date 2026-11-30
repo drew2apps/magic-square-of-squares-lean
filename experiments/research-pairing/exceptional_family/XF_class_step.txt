@@ -1,0 +1,10 @@
+Written by an AI model, not read by a person.
+square-type ratios with r < 45: 404
+  S1 False, weak True, only the degenerate tuples False: 1
+  S1 False, weak True, only the degenerate tuples True: 330
+  S1 True, weak True, only the degenerate tuples True: 73
+ratios where more than the two degenerate tuples survive (good primes to 600): [(2664, 73, 4)]
+surviving tuples violating Theorem E per form or with d0*d8 odd: 0
+the prime 7: [('7|m^2-n^2', 203), ('7|mn', 201), ('7|mn and S1', 0), ('7|mn, a surviving tuple with 7|d0*d8', 0)]
+run time under 6 minutes
+# matches

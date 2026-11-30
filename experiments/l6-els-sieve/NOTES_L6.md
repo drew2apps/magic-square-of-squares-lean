@@ -2,7 +2,9 @@
 
 Written by an AI model; not read by a person. Experiment (tier D), not counted. Nothing here changes the census.
 Reviewed in run 15 by a separate AI agent (z36, part B, `reviews/review_z36.md`): the tables, the sieve and the
-m ≤ 10⁷ result hold as computations (tier D); the 2/5 class rule is sampled, not proved; text and CI fixes applied. The design is GOOD_PRIME.md section 3.3.
+m ≤ 10⁷ result hold as computations (tier D); the 2/5 class rule was then sampled, not proved; text and CI fixes applied. Run 16: the rule is LL-2/LL-5 of
+`research-pairing/local_law_2_5/LOCAL_LAW.md` (written proofs and exact enumerations; review z42: hold); rounds 17–18
+reviewed by z42 (part B) and z48 (round 18 checkpoint 1): hold. The design is GOOD_PRIME.md section 3.3.
 
 ## What it does
 
@@ -72,7 +74,8 @@ m ≤ 10⁷ result hold as computations (tier D); the 2/5 class rule is sampled,
   by construction (a bad class), while at the other primes it has the class of (m′, n′), a small survivor such as
   (4, 3); such pairs are not uniform mod the late primes, and they are dropped at the end (gcd > 1).
   The full FILTER lines are in `runs/l6/sieve_part_{0,1}.txt`.
-- **The primes 2 and 5 appear to act as congruence conditions on this family (sampled, not proved)** (`l6_classes.py`;
+- **The primes 2 and 5 act as congruence conditions on this family: LL-2 and LL-5 of
+  `research-pairing/local_law_2_5/LOCAL_LAW.md` (written proofs and exact enumerations; review z42)** (`l6_classes.py`;
   asked for in round 16).
   The exact stage tests the bad primes in order and stops at the first that excludes, so the 30 excluded at 2 were
   never tested at 5.
@@ -93,12 +96,89 @@ m ≤ 10⁷ result hold as computations (tier D); the 2/5 class rule is sampled,
     wheel as 4 | m and m ≡ 7n or 18n (mod 25) would cut the enumerated points about a hundredfold. Not done: the
     running extension is unchanged.
 
-## Extension to m ≤ 3·10⁷ (round 16; running)
+## Extension to m ≤ 3·10⁷ (rounds 16 and 17): no survivor
 
 - `l6_sieve.c` now takes a lower bound M0 (only m > M0; sha256 0de5842d…7f46; with M0 = 0 it is the program
   above). Checked: on the 113 table at H = 2500, the survivors with m > 1200 equal those of the full run with m > 1200
   (15 of 22) for wheels of 1, 3 and 5 primes. *(computed, exact)*
-- The range 10⁷ < m ≤ 3·10⁷ is running in 8 parts (about 52,000 core-seconds expected); the exact stage follows.
+- **No tuple τ⁺ or τ⁻ is everywhere locally soluble at a non-degenerate ratio m/n with 10⁷ < m ≤ 3·10⁷,
+  1 ≤ n < m, gcd(m, n) = 1**, as far as these tests decide (the same quoted Hasse–Weil window as above).
+  *(computed, exact, apart from that quoted window)* So, with the run above, none for every m ≤ 3·10⁷.
+- Sieve (8 parts, H = 3·10⁷, M0 = 10⁷, the 1153 table; 51,505 s summed over the 8 parts (wall time), 5,683 to 7,792 s a part):
+  2,043,847,965,563 lattice points, 681,252,370,366 skipped (both even or both divisible by 3), 20,005,150
+  non-coprime pairs passing every table prime, **365 coprime survivors** (44, 35, 48, 43, 47, 51, 49, 48 by part).
+  At the rate of m ≤ 10⁷ (47 in an area 8 times smaller) about 376 were to be expected.
+- Exact stage (`l6_exact.py`, one run on parts 0–2 and one per part 3–7; the same counts for both tuples):
+
+  | step | non-degenerate | degenerate |
+  |---|---|---|
+  | survivors (coprime) | 365 | 0 |
+  | support | 365 | 0 |
+  | good primes 1153 < p < 67,583 | 242 | 0 |
+  | bad primes | 0 | 0 |
+
+  The 123 excluded at good primes: first at 1181 (18), 1237 (15), 1289 (16), 1301 (9), 1613 (7) and 23 other primes
+  up to 3089 (the per-run lists are in `runs/l6/ext3e7/exact_*.txt`). The 242 left: excluded at 2 (196),
+  at 5 (44), at 13 (1) and at 17 (1). The ranges above found exclusions only at 2 and 5.
+- **The 2/5 rule tested directly** (`l6_law_check.py`, round 17): on all 365 survivors, for both tuples, the exact
+  local test at 2 and at 5 (no support or good-prime step) against the rule (passes at 2 iff 4 | m, at 5 iff
+  25 | m² + n²): 0 of 730 (pair, tuple) cases differ at 2 and 0 of 730 at 5 (70 pairs pass at 2, 16 at 5). The same
+  on the 47 survivors of m ≤ 10⁷ (0 of 94 at each prime) and on the 910 coprime survivors of the 113 table at
+  H = 20,000 (0 of 1,820 at each prime).
+  *(computed, exact, on these pairs; the rule itself is LL-2/LL-5, proved in tier C/D)* Consistent with this, the 196 excluded at
+  2 have 4 ∤ m and the 44 excluded at 5 have 4 | m. The two exclusions at 13 and 17 are of pairs that pass at both 2
+  and 5.
+- **Extension to m ≤ 10⁸ (round 17; running).** Without the 2/5 rule, as asked: H = 10⁸, M0 = 3·10⁷, 64 parts, the same
+  program and table; about 590,000 s (91 times the m ≤ 10⁷ run, by area). With the rule in the wheel it would be
+  about one hundredth of that, the rule is LL-2/LL-5 (review z42); a run
+  with it is sound under review z42's conditions (Part B).
+
+## Extension to m ≤ 10⁸ with the 2/5 rule in the wheel (round 18): no survivor
+
+- **Dependencies.** This range uses the 2/5 law in the wheel, so the result depends on **LL-2** (the exact local test
+  at 2 passes for τ± exactly when 4 | m) and **LL-5** (at 5 exactly when 25 | m² + n²), as named in review z42. If
+  either fails, survivors with m in this range may have been dropped. The rule is applied to τ⁺ = (2,1,1,7) and
+  τ⁻ = (2,1,14,2) only. The round-17 run without the rule (64 parts, H = 10⁸) was stopped before any part finished
+  and is not used.
+- `l6_sieve.c` has a seventh argument RULE (sha256 232bcf7f…9683; with RULE = 0 it is the program above). RULE = 1
+  keeps exactly the pairs with 4 | m and 25 | m² + n², where m is the larger entry, by two more wheel residues
+  (m ≡ 7n or 18n mod 25, 4 | m). It only prunes the sieve: the exact stage still tests every bad prime, 2 and 5
+  included.
+- **Controls before the full run** (no rule vs rule, the same part, range and table):
+  - part 1 of 640 at H = 10⁸, M0 = 3·10⁷ on the 1153 table: 0 survivors either way (612 s and 31 s). This one
+    tests nothing, since no pair survives (review z48);
+  - the same part on the 113 table: 356,601 survivors of the no-rule run satisfy the rule, and the rule run has the
+    same 356,601 and no others (593 s without the rule);
+  - the 113 table at H = 10⁵: 251 and the same 251;
+  - review z42's control, the 113 table at H = 20,000: 13 of the 910 coprime no-rule survivors satisfy the rule,
+    the rule run has the same 13, and the exact stage leaves only (4, 3), which is degenerate (rerun round 18).
+  *(computed, exact)* `l6_rule_control.py` does the comparison.
+- **No tuple τ⁺ or τ⁻ is everywhere locally soluble at a non-degenerate ratio m/n with 3·10⁷ < m ≤ 10⁸,
+  1 ≤ n < m, gcd(m, n) = 1**, as far as these tests decide (the same quoted Hasse–Weil window as above).
+  *(conditional on LL-2 and LL-5; otherwise computed, exact, apart from that quoted window)* With the runs above,
+  none for every m ≤ 10⁸ under the same condition (for m ≤ 3·10⁷ the condition is not needed).
+- Sieve (64 parts, H = 10⁸, M0 = 3·10⁷, the 1153 table, wheel of 7 primes plus the rule; 7,693 core-seconds,
+  100 to 130 s a part): 465,092,887,812 lattice points, 258,390,925,874 skipped (both even or both divisible by 3),
+  73,276,837 non-coprime pairs passing every table prime, **45 coprime survivors** (all with 4 | m and
+  25 | m² + n²; `data/survivors_1e8_rule.txt`). At the rate of 10⁷ < m ≤ 3·10⁷ (3 of 365 pass the rule, in an area
+  about 11 times smaller) about 34 were to be expected.
+- Exact stage (`l6_exact.py`, the same counts for both tuples; 398 s):
+
+  | step | non-degenerate | degenerate |
+  |---|---|---|
+  | survivors (coprime) | 45 | 0 |
+  | support | 45 | 0 |
+  | good primes 1153 < p < 67,583 | 23 | 0 |
+  | bad primes | 0 | 0 |
+
+  The 22 excluded at good primes: first at 1181 (4), 1237 (3), 1289 (3), 1913 (3) and 9 other primes up to 2297.
+  The 23 left: excluded at 13 (16), 17 (5) and 37 (2); every one passes at 2 and 5, as LL-2 and LL-5 say.
+  Review z48: all 45 survivors also fail at a bad prime ≤ 37 by LG-C (13: 30, 17: 12, 37: 3; `z48_l6x.py`), so the
+  conclusion does not need the good-prime window.
+- **Wording fix (review z42).** The test at 2 used throughout is the repository's depth-12 test. Its exactness is not
+  claimed here: review z42 tested it (840 + 412 + 1,322 ratios), and that is a test, not a proof.
+- **Next:** 10⁸ < m ≤ 3·10⁸ with the rule, about 19 core-hours at the same rate (area about 8.8 times larger, about
+  1,060 s a part over 64 parts).
 
 ## Status
 
@@ -111,8 +191,20 @@ m ≤ 10⁷ result hold as computations (tier D); the 2/5 class rule is sampled,
 T=$(mktemp -d)    # every output and binary goes here, never into the tree (review z36)
 python3 -I -B experiments/l6-els-sieve/l6_tables.py 2,1,1,7 1153 "$T/tab1153" --check 300 | grep -q '300 of 300'   # about 9 s
 python3 -I -B experiments/l6-els-sieve/l6_tables.py 2,1,1,7 113 "$T/t113" && python3 -I -B experiments/l6-els-sieve/l6_brute.py "$T/t113" 2500
-# then: gcc -O2 -Wall -o "$T/l6_sieve" experiments/l6-els-sieve/l6_sieve.c; "$T/l6_sieve" "$T/t113" 2500 0 1 3   (survivor hash equal; about 2 s)
-python3 -I experiments/l6-els-sieve/l6_exact.py '2,1,1,7;2,1,14,2' runs/l6/sieve_part_0.txt runs/l6/sieve_part_1.txt   # about 14 min
-python3 -I -B experiments/l6-els-sieve/l6_classes.py 2,1,1,7 --local 20                                      # about 4 s; exits 1 on a mismatch
+gcc -O2 -Wall -o "$T/l6_sieve" experiments/l6-els-sieve/l6_sieve.c                                                # about 1 s
+"$T/l6_sieve" "$T/t113" 2500 0 1 3                                                                                 # survivor hash equal to l6_brute's; about 2 s
+python3 -I -B experiments/l6-els-sieve/l6_classes.py 2,1,1,7 --local 20                                           # about 4 s; exits 1 on a mismatch
+"$T/l6_sieve" "$T/t113" 20000 0 1 3 > "$T/s20k" && python3 -I -B experiments/l6-els-sieve/l6_law_check.py "$T/s20k"   # about 1 s; exits 1 if the rule fails on a pair
+python3 -I -B experiments/l6-els-sieve/l6_law_check.py experiments/l6-els-sieve/data/survivors_3e7.txt           # about 1 s; exits 1 if the rule fails on a pair
+"$T/l6_sieve" "$T/t113" 100000 0 1 3 0 0 > "$T/r0" && "$T/l6_sieve" "$T/t113" 100000 0 1 3 0 1 > "$T/r1" && python3 -I -B experiments/l6-els-sieve/l6_rule_control.py "$T/r0" "$T/r1"   # about 6 s; exits 1 on a difference
+"$T/l6_sieve" "$T/t113" 20000 0 1 3 0 0 > "$T/z0" && "$T/l6_sieve" "$T/t113" 20000 0 1 3 0 1 > "$T/z1" && python3 -I -B experiments/l6-els-sieve/l6_rule_control.py "$T/z0" "$T/z1" && test "$(grep -c '^S ' "$T/z0")" = 910 && test "$(grep -c '^S ' "$T/z1")" = 13   # about 2 s; review z42's control
+python3 -I -B experiments/l6-els-sieve/l6_exact.py '2,1,1,7;2,1,14,2' "$T/z1" > "$T/ez" && test "$(grep -c 'EVERYWHERE LOCALLY SOLUBLE: m=4 n=3 degenerate' "$T/ez")" = 2 && test "$(grep -c 'EVERYWHERE LOCALLY SOLUBLE' "$T/ez")" = 2   # about 4 min; only (4, 3) is left
+python3 -I -B experiments/l6-els-sieve/l6_exact.py '2,1,1,7;2,1,14,2' experiments/l6-els-sieve/data/pass25_3e7.txt > "$T/e_pass25_3e7" && test "$(grep -cF '  pairs    [3, 0]' "$T/e_pass25_3e7")" = 2 && test "$(grep -c '^  bad      \[0, ' "$T/e_pass25_3e7")" = 2   # about 34 s; exits 1 unless all 3+0 pairs are read and no non-degenerate pair is left
+python3 -I -B experiments/l6-els-sieve/l6_exact.py '2,1,1,7;2,1,14,2' experiments/l6-els-sieve/data/survivors_1e8_rule.txt > "$T/e_survivors_1e8_rule" && test "$(grep -cF '  pairs    [45, 0]' "$T/e_survivors_1e8_rule")" = 2 && test "$(grep -c '^  bad      \[0, ' "$T/e_survivors_1e8_rule")" = 2   # 6.5 to 9 min (539 s in review z48); exits 1 unless all 45+0 pairs are read and no non-degenerate pair is left
+python3 -I -B experiments/l6-els-sieve/l6_exact.py '2,1,1,7;2,1,14,2' experiments/l6-els-sieve/data/survivors_1e7.txt > "$T/e_survivors_1e7" && test "$(grep -cF '  pairs    [46, 1]' "$T/e_survivors_1e7")" = 2 && test "$(grep -c '^  bad      \[0, ' "$T/e_survivors_1e7")" = 2   # about 9 min; exits 1 unless all 46+1 pairs are read and no non-degenerate pair is left
 ```
-(`$T` is a temporary directory, as in `.github/workflows/ci.yml`; `l6_sieve.c` sha256 in `runs/l6/source.sha256` and `runs/l6/ext3e7/source.sha256`.)
+(`$T` is a temporary directory, as in `.github/workflows/ci.yml`. Each `l6_exact.py` line on a `data/` file checks the
+pair count of both tables and that the "bad" row starts with 0, i.e. no non-degenerate pair is left; for `survivors_1e7.txt` the row reads [0, 1], the
+one left being the degenerate ratio 4/3. Times are from one run on this machine. The survivor files in `data/` are the
+"S m n" lines of the runs, a few KB each, so these lines need no `runs/` directory. `l6_sieve.c` sha256 in the runs'
+`source.sha256` files.)

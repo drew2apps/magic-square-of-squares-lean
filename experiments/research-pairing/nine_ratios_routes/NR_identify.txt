@@ -1,0 +1,29 @@
+Written by an AI model, not read by a person.
+roots of the model of Jac(Y^2 = -263 Q_1235) minus the middle one, divided by 2^2: ['-43697445792', '0', '42978642333']
+equal to the roots of y^2 = x(x - 42978642333)(x + 43697445792): True
+equal to the twist by M(M - N) = 164901 of y^2 = x(x - (M^2 - N^2))(x + 2 N^2), M = 627, N = 364: True
+minimal model [1, -1, 0, -117389319981098793810, -7031439150090225727234067200] conductor [2, 1; 3, 2; 5, 1; 7, 1; 11, 2; 13, 1; 19, 2; 29, 1; 263, 2; 991, 1]
+E(13, +d) at (627,364)           not isogenous to the route curve: a_p differs at p = 23
+E(13, -d) at (627,364)           not isogenous to the route curve: a_p differs at p = 23
+E(14, +d) at (627,364)           not isogenous to the route curve: a_p differs at p = 17
+E(14, -d) at (627,364)           not isogenous to the route curve: a_p differs at p = 17
+E(23, +d) at (627,364)           not isogenous to the route curve: a_p differs at p = 17
+E(23, -d) at (627,364)           not isogenous to the route curve: a_p differs at p = 17
+Ea (y^2 = F0 F8) at (627,364)    not isogenous to the route curve: a_p differs at p = 17
+Eb (y^2 = GL GU) at (627,364)    not isogenous to the route curve: a_p differs at p = 17
+Ec (T = t^2) at (627,364)        not isogenous to the route curve: a_p differs at p = 23
+Ed (z = t + 1/t) at (627,364)    not isogenous to the route curve: a_p differs at p = 23
+Ee (z = t - 1/t) at (627,364)    not isogenous to the route curve: a_p differs at p = 17
+E(13, +d) at (991,263)           not isogenous to the route curve: a_p differs at p = 23
+E(13, -d) at (991,263)           not isogenous to the route curve: a_p differs at p = 23
+E(14, +d) at (991,263)           not isogenous to the route curve: a_p differs at p = 17
+E(14, -d) at (991,263)           not isogenous to the route curve: a_p differs at p = 17
+E(23, +d) at (991,263)           not isogenous to the route curve: a_p differs at p = 17
+E(23, -d) at (991,263)           not isogenous to the route curve: a_p differs at p = 17
+Ea (y^2 = F0 F8) at (991,263)    not isogenous to the route curve: a_p differs at p = 17
+Eb (y^2 = GL GU) at (991,263)    not isogenous to the route curve: a_p differs at p = 17
+Ec (T = t^2) at (991,263)        not isogenous to the route curve: a_p differs at p = 23
+Ed (z = t + 1/t) at (991,263)    not isogenous to the route curve: a_p differs at p = 23
+Ee (z = t - 1/t) at (991,263)    not isogenous to the route curve: a_p differs at p = 17
+curves compared: 22
+# matches

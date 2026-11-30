@@ -11,6 +11,8 @@ The file has two parts that should be judged separately.
 
 ## 1. Statement
 
+Theorem A is not the only route any more; see §19 (run 16, a route without heights through the second descent with a case split).
+
 Let `m = 627`, `n = 364`, so `m² + n² = 725²`, and `d = 521266`. With `s` a variable,
 
     q₊ = (m² + n²)s² − 2(m² − n²)s + (m² + n²),
@@ -182,6 +184,8 @@ which is not zero for integers `m > n > 0`. So for every ratio and every `d`:
 Six of them have their partner in the list of 67: (1487,641), (2377,287), (1927,863), (2473,1097), (2383,1831), (2303,1913).
 
 *The twist.* The two conditions do not change when `d` is replaced by `−d`, because `−1` is a square in `ℚ(i)`; but the curves over `ℚ` do: `Y² = −d·Q₁` has Jacobian `E₂`, and the two curves of section 2 change places. So the whole argument, and every program, can be run with `−d`, and it then needs `E₂` of rank 1 instead of `E₁`; the point of the degenerate solution is again a point of infinite order, now on `E₂`. For three of the 40 ratios `E₂` has rank exactly 1 while `E₁` does not (`rank_pairs_wide.txt`): (2365,588) and (2405,1428), where `E₁` has rank 2, and (2640,511). On each the route with `−d` leaves only `(1, 1)` and `t = ±1` (`route_twist.txt`). The partner of (2365,588), (2953,1777), is in the list.
+
+Run 16: step 4′ of the chain closes both cases of the twice-square partners (1487,641), (1927,863), (2303,1913), (2383,1831) by 2-isogeny or full 2-descents written here (z46), and the sextic quotient of `LEANABLE_ROUTES.md` §2 closes (2331,1300); (2752,825) is closed that way only with PARI's descent on a ℤ/2 curve.
 
 So, if the two descents and this route are right, 22 of the 67 are closed and 45 are left with `1000 < m ≤ 3000` (`route_wide_summary.txt`); with (627,364) and (991,263), none is left with `m ≤ 1000`. Where `E₁` and `E₂` both have rank 2 or more (10 of the 40 for certain) nothing here applies. For 15 other ratios of square type PARI's first bounds for the rank of `E₁` are 1 and 3; with more effort one of them, (2257,1176), is found to have rank 3, and 14 stay undecided (`rank_effort.py`, `rank_effort_wide.txt`; not rerun in CI). These are results of the experiment, not of the census.
 
@@ -443,9 +447,13 @@ checked before use; every prime factor is proved prime; with the import of PARI 
   stops at 3 (PARI: 1). The exact rank bound is a property of the curve of (627,364), not of the method.
 
 So Theorem A no longer uses any output of Sage, PARI or Magma, nor any floating-point number. It rests on: the
-statements of CVV (section 5), of Silverman (1990, Theorem 1) and of Cremona–Prickett–Siksek (the archimedean bound,
+statements of CVV (section 5), of Silverman (1990, Theorem 1.1) and of Cremona–Prickett–Siksek (the archimedean bound,
 and the vanishing of the local terms on E⁰), the bounds of Kodaira and Néron for component groups, the formula of
 Silverman–Tate for the rank, all read by an AI model; and the prose of Lemmas 2(3), 3 and 6 and of the second
 descent, read by nobody. It is still a proposed proof, and the census is not changed.
 
 A hostile review by a separate AI agent (25 November 2026) reran every script from a clean copy with PARI blocked (identical outputs), stress-tested the descent on 300 curves (100 with PARI rank at least 2, 200 of any rank; the bound never fell below PARI's lower bound, and none of 868 classes of rational points was excluded), checked the constant 4.444 against Cremona–Prickett–Siksek and recomputed the four sieve sets; it found no error in this section. It noted that `genus(C) ≥ 2` for the image curve and `deg C ≤ 96` rest on the prose of section 4, which the script does not check (they are argued in section 3, Lemma 2 and the paragraph after it, and Lemma 3, by hand; section 4 is the table of numbers: W1, run 13).
+
+## 19. A second route, without heights (run 16)
+
+Written by an AI model (X9; reviewed by z46), not read by a person. With step 4′ of `SECOND_DESCENT_CHAIN.md`, (991,263) is closed by the chain itself: case `t = 0` by `Y² = 263·L1L2L3L5(s)`, case `t = ∞` by `Y² = 263·L1L3L4L6(s)` (isomorphic by `s ↦ −1/s`); the summand `E⁽⁻¹⁾` is `y² = x(x − 42978642333)(x + 43697445792)`, of rank 0 by a full 2-descent (`dim Sel² = 2`, three implementations); `E(ℚ(i))_tors` has 4 points and step 8 returns only `t = 0`. (627,364) follows by `partner_forms` at (627,364). This uses neither Theorem A, nor CVV, nor the height constants, nor the sieve; it uses step 3 (five implementations of one specification, all by AI models), which Theorem A does not use. In Lean the 2¹⁷ classes do not pass `RankZeroGen.Cert.check` as written: with every prime power ≤ 10⁴, 109 classes are left (4 of them the Selmer group), excluded exactly only at 5, 11, 19, 29, 263, 991. (Data and scripts: `experiments/research-pairing/x9_plain_descent_routes/`, `experiments/referee_z46/`. A candidate route, tier C/D; the census is not changed.)

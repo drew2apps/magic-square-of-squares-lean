@@ -1,0 +1,19 @@
+Written by an AI model (z50), not read by a person.
+k=4: Im A^2k - 2 s c U_(k-1)(c^2-s^2) is divisible by c^2 + s^2 - 1 (remainder 0), so the identity holds on the circle
+k=5: Im A^2k - 2 s c U_(k-1)(c^2-s^2) is divisible by c^2 + s^2 - 1 (remainder 0), so the identity holds on the circle
+k=6: Im A^2k - 2 s c U_(k-1)(c^2-s^2) is divisible by c^2 + s^2 - 1 (remainder 0), so the identity holds on the circle
+p=3 k=4: |T(F_p)| = 4; mismatches of relation vs 2c/2s * reduced over all 4 x 4^2 cases: 0
+p=3 k=5: |T(F_p)| = 4; mismatches of relation vs 2c/2s * reduced over all 4 x 4^2 cases: 0
+p=3 k=6: |T(F_p)| = 4; mismatches of relation vs 2c/2s * reduced over all 4 x 4^2 cases: 0
+p=7 k=4: |T(F_p)| = 8; mismatches of relation vs 2c/2s * reduced over all 4 x 8^2 cases: 0
+p=7 k=5: |T(F_p)| = 8; mismatches of relation vs 2c/2s * reduced over all 4 x 8^2 cases: 0
+p=7 k=6: |T(F_p)| = 8; mismatches of relation vs 2c/2s * reduced over all 4 x 8^2 cases: 0
+p=11 k=4: |T(F_p)| = 12; mismatches of relation vs 2c/2s * reduced over all 4 x 12^2 cases: 0
+p=11 k=5: |T(F_p)| = 12; mismatches of relation vs 2c/2s * reduced over all 4 x 12^2 cases: 0
+p=11 k=6: |T(F_p)| = 12; mismatches of relation vs 2c/2s * reduced over all 4 x 12^2 cases: 0
+p=19 k=4: |T(F_p)| = 20; mismatches of relation vs 2c/2s * reduced over all 4 x 20^2 cases: 0
+p=19 k=5: |T(F_p)| = 20; mismatches of relation vs 2c/2s * reduced over all 4 x 20^2 cases: 0
+p=19 k=6: |T(F_p)| = 20; mismatches of relation vs 2c/2s * reduced over all 4 x 20^2 cases: 0
+p=23 k=4: |T(F_p)| = 24; mismatches of relation vs 2c/2s * reduced over all 4 x 24^2 cases: 0
+p=23 k=5: |T(F_p)| = 24; mismatches of relation vs 2c/2s * reduced over all 4 x 24^2 cases: 0
+p=23 k=6: |T(F_p)| = 24; mismatches of relation vs 2c/2s * reduced over all 4 x 24^2 cases: 0

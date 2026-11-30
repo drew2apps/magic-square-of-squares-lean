@@ -1,0 +1,22 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+Written by an AI model (z50), not read by a person.
+C1, k = 5: f1 = x^9 + 16*x^8 + 106*x^7 + 376*x^6 + 771*x^5 + 920*x^4 + 610*x^3 + 200*x^2 + 25*x + 4
+  field polredbest: x^9 - 8*x^7 + 21*x^5 - 20*x^3 + 5*x - 2; signature [3, 3]; class number 1; bnfcertify = 1  (0.1s)
+  auxiliary primes for the class group: []; S-class number of S u T: 1
+  S = [2, 3, 5, 7, 11, 431, 2203]; primes of K above S: 17; dim L(S,2) = 23
+   genus 4; disc f factored: [2, 16; 3, 3; 431, 1; 2203, 1]
+   class-map spot checks against nfislocalpower: mismatches 0
+   place 2: local image dim 5 (target 5) after 54 samples: complete
+   place 3: local image dim 1 (target 1) after 1 samples: complete
+   place 5: local image dim 0 (target 0) after 0 samples: complete
+   place 7: local image dim 1 (target 1) after 3 samples: complete
+   place 11: local image dim 0 (target 0) after 0 samples: complete
+   place 431: local image dim 3 (target 3) after 3 samples: complete
+   place 2203: local image dim 4 (target 4) after 2 samples: complete
+   place inf: local image dim 1 (target 1) after 0 samples: complete
+   dim Sel^2 = 2; dim J(Q)[2] = 0 (f irreducible); rank bound 2  [0.2s]
+   all local images complete: True
+   rational points (orig. x): ['x=-3', 'x=0']; F2-rank of classes in prod_v L_v*/L_v*2: 0
+   all known classes: ['x=-3', 'x=0']; F2-rank 0  => rank J(Q) >= 0 (J(Q)[2] = 0)
+   #J(F_p) for good odd p < 55: [(5, 795), (7, 3342), (11, 21627), (13, 21892), (17, 96460), (19, 111056), (23, 411052), (29, 767628), (31, 1335596), (37, 2073148), (41, 3395280), (43, 2817040), (47, 5073080), (53, 7914632)]; gcd = 1
+   total time 0.4s

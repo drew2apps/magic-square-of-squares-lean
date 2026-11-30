@@ -1,0 +1,17 @@
+E(14,+d)[627,364]: conductor about 10^28, log N = 65.8
+  [0, 1, 0, -29731358236032879025298478281477249, 1973162339220168650140613137092321881536002647575935] torsion [2]: Omega = 3.246e-08, Tamagawa product 262144, T = 2: Omega c / T^2 = 2.127e-03
+  [0, 1, 0, -1920995768390966174200917234298689, 28635637705633723057981987341954464220874278584511] torsion [2, 2]: Omega = 3.246e-08, Tamagawa product 262144, T = 4: Omega c / T^2 = 5.318e-04   <- F (full 2-torsion)
+  [0, 1, 0, -483293455206417280526547163780609, -3628256714145550302042400165450593528846985319425] torsion [2]: Omega = 3.246e-08, Tamagawa product 4096, T = 2: Omega c / T^2 = 3.324e-05
+  [0, 1, 0, 2886129688298164378106722684590591, 148998179056972314020148649018293041677827927734271] torsion [2]: Omega = 1.623e-08, Tamagawa product 16384, T = 2: Omega c / T^2 = 6.648e-05
+  rank 0 would need L(E,1) = Omega c |Sha(F)| / T^2 >= 5.318e-04 x 64 = 3.404e-02   (|Sha(F)| >= 64, see the docstring)
+  rank 2 with L''(E,1)/2 = 1: Reg(F) |Sha(F)| = 1.880e+03; two generators of equal height at right angles, |Sha| = 1: height about 43 (PARI normalisation)
+  rank 2 with L''(E,1)/2 = 100: Reg(F) |Sha(F)| = 1.880e+05; two generators of equal height at right angles, |Sha| = 1: height about 434 (PARI normalisation)
+E(23,-d)[627,364]: conductor about 10^28, log N = 66.8
+  [0, 1, 0, -18750203702380333851329596236277249, -140643758909864671795680402899476216557075475325953] torsion [2]: Omega = 1.392e-08, Tamagawa product 262144, T = 2: Omega c / T^2 = 9.125e-04
+  [0, 1, 0, -13828969920749857632874889384298689, -624778326344679972647049757286629869961031475255489] torsion [2, 2]: Omega = 1.392e-08, Tamagawa product 65536, T = 4: Omega c / T^2 = 5.703e-05   <- F (full 2-torsion)
+  [0, 1, 0, -13821838150441023528740697700980609, -625456077185338516909967596538041834377558167272833] torsion [2]: Omega = 1.392e-08, Tamagawa product 4096, T = 2: Omega c / T^2 = 1.426e-05
+  [0, 1, 0, -9021844464060727080567249465409409, -1065536839977348440557569074642072134560212252985729] torsion [2]: Omega = 6.962e-09, Tamagawa product 1024, T = 2: Omega c / T^2 = 1.782e-06
+  rank 0 would need L(E,1) = Omega c |Sha(F)| / T^2 >= 5.703e-05 x 256 = 1.460e-02   (|Sha(F)| >= 256, see the docstring)
+  rank 2 with L''(E,1)/2 = 1: Reg(F) |Sha(F)| = 1.753e+04; two generators of equal height at right angles, |Sha| = 1: height about 132 (PARI normalisation)
+  rank 2 with L''(E,1)/2 = 100: Reg(F) |Sha(F)| = 1.753e+06; two generators of equal height at right angles, |Sha| = 1: height about 1324 (PARI normalisation)
+# matches

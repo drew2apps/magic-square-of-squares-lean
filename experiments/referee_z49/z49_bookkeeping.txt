@@ -1,0 +1,15 @@
+# Written by an AI model (z49), not read by a person.
+r12 : supports listed 86 ; with an OPEN pattern: 86
+x7 : supports listed 86 ; with an OPEN pattern: 66
+r13b : supports listed 54 ; with an OPEN pattern: 54
+round-12 open side supports: 20
+X7 changed patterns on 20 supports, all side: True ; equals the set of open side supports: True
+X7 residual: open supports 66 ; of which side: 0 ; interior: 27 ; 2b: 39
+side patterns: X7-M8 closures == 7G-M-1a closures, and 13b's OPEN-side(mu=+3) == X7-C54/C65 closures: True
+13b residual: supports listed 54 ; open 54 ; side: 20
+round-12 open supports absent from 13b's list (closed by 13b): 32 ; any side: False
+COMBINED (X7 and 13b both hold): open supports 34 ; side 0 ; interior 9 ; 2b 25
+  every combined-open support is open in X7's list: True
+  by k + l: [7, 8, 9, 10, 11, 12] ; with k + l <= 7: [(3, 4, '(3, 4) (3, -3) (2, -4)'), (4, 3, '(4, 3) (4, -2) (3, -3)')]
+  open sign patterns in the combined list: 112
+# end

@@ -1,0 +1,103 @@
+Written by an AI model, not read by a person.
+local_step_sizes.py: sizes of the finite check of the local step, read off existing files. No descent is run here.
+
+=== system "five" (5 forms) ===
+(195,28) five: |D_j| = [32, 32, 2, 8, 8], 131072 tuples; primes used by local_bf.py: 47 (all p <= 200 and the bad primes [223])
+  primes where the count changes (count after): 2:2048 3:512 5:16 7:8 17:4 37:2; last change at 37
+    p = 2   ramified N = 6  p^N = 64     points of P^1(Z/p^N) = 96     unit classes = 4  evaluations = 384     primitive pairs mod p^N = 3072       local class tuples = 16^5  |W_p| = 56
+    p = 3   inert    N = 2  p^N = 9      points of P^1(Z/p^N) = 12     unit classes = 2  evaluations = 24      primitive pairs mod p^N = 72         local class tuples = 4^5  |W_p| = 5
+    p = 5   split    N = 2  p^N = 25     points of P^1(Z/p^N) = 30     unit classes = 2  evaluations = 60      primitive pairs mod p^N = 600        local class tuples = 16^5  |W_p| = 88
+    p = 7   inert    N = 2  p^N = 49     points of P^1(Z/p^N) = 56     unit classes = 2  evaluations = 112     primitive pairs mod p^N = 2352       local class tuples = 4^5  |W_p| = 6
+    p = 17  split    N = 1  p^N = 17     points of P^1(Z/p^N) = 18     unit classes = 2  evaluations = 36      primitive pairs mod p^N = 288        local class tuples = 16^5  |W_p| = 94
+    p = 37  split    N = 2  p^N = 1369   points of P^1(Z/p^N) = 1406   unit classes = 2  evaluations = 2812    primitive pairs mod p^N = 1872792    local class tuples = 16^5  |W_p| = not available
+  total over the primes where the count changes: 3428 evaluations (1879176 primitive pairs if no normal form is used)
+  total over all 47 primes of the committed run: 15585100 evaluations (largest modulus 197^3, at a prime beyond the last change; local_bf.py uses a disc partition above 5*10^7)
+(223,167) five: |D_j| = [8, 8, 2, 32, 32], 131072 tuples; primes used by local_bf.py: 47 (all p <= 200 and the bad primes [223])
+  primes where the count changes (count after): 2:2048 3:512 5:16 7:8 17:4 37:2; last change at 37
+    p = 2   ramified N = 7  p^N = 128    points of P^1(Z/p^N) = 192    unit classes = 4  evaluations = 768     primitive pairs mod p^N = 12288      local class tuples = 16^5  |W_p| = 56
+    p = 3   inert    N = 2  p^N = 9      points of P^1(Z/p^N) = 12     unit classes = 2  evaluations = 24      primitive pairs mod p^N = 72         local class tuples = 4^5  |W_p| = 5
+    p = 5   split    N = 2  p^N = 25     points of P^1(Z/p^N) = 30     unit classes = 2  evaluations = 60      primitive pairs mod p^N = 600        local class tuples = 16^5  |W_p| = 88
+    p = 7   inert    N = 2  p^N = 49     points of P^1(Z/p^N) = 56     unit classes = 2  evaluations = 112     primitive pairs mod p^N = 2352       local class tuples = 4^5  |W_p| = 6
+    p = 17  split    N = 1  p^N = 17     points of P^1(Z/p^N) = 18     unit classes = 2  evaluations = 36      primitive pairs mod p^N = 288        local class tuples = 16^5  |W_p| = 94
+    p = 37  split    N = 2  p^N = 1369   points of P^1(Z/p^N) = 1406   unit classes = 2  evaluations = 2812    primitive pairs mod p^N = 1872792    local class tuples = 16^5  |W_p| = not available
+  total over the primes where the count changes: 3812 evaluations (1888392 primitive pairs if no normal form is used)
+  total over all 47 primes of the committed run: 15585484 evaluations (largest modulus 197^3, at a prime beyond the last change; local_bf.py uses a disc partition above 5*10^7)
+(440,279) five: |D_j| = [32, 32, 2, 16, 16], 524288 tuples; primes used by local_bf.py: 48 (all p <= 200 and the bad primes [521, 719])
+  primes where the count changes (count after): 2:8192 3:2048 5:128 7:96 13:16 17:4 41:2; last change at 41
+    p = 2   ramified N = 7  p^N = 128    points of P^1(Z/p^N) = 192    unit classes = 4  evaluations = 768     primitive pairs mod p^N = 12288      local class tuples = 16^5  |W_p| = 64
+    p = 3   inert    N = 3  p^N = 27     points of P^1(Z/p^N) = 36     unit classes = 2  evaluations = 72      primitive pairs mod p^N = 648        local class tuples = 4^5  |W_p| = 6
+    p = 5   split    N = 2  p^N = 25     points of P^1(Z/p^N) = 30     unit classes = 2  evaluations = 60      primitive pairs mod p^N = 600        local class tuples = 16^5  |W_p| = 88
+    p = 7   inert    N = 2  p^N = 49     points of P^1(Z/p^N) = 56     unit classes = 2  evaluations = 112     primitive pairs mod p^N = 2352       local class tuples = 4^5  |W_p| = 6
+    p = 13  split    N = 3  p^N = 2197   points of P^1(Z/p^N) = 2366   unit classes = 2  evaluations = 4732    primitive pairs mod p^N = 4798248    local class tuples = 16^5  |W_p| = 104
+    p = 17  split    N = 1  p^N = 17     points of P^1(Z/p^N) = 18     unit classes = 2  evaluations = 36      primitive pairs mod p^N = 288        local class tuples = 16^5  |W_p| = 94
+    p = 41  split    N = 1  p^N = 41     points of P^1(Z/p^N) = 42     unit classes = 2  evaluations = 84      primitive pairs mod p^N = 1680       local class tuples = 16^5  |W_p| = not available
+  total over the primes where the count changes: 5864 evaluations (4816104 primitive pairs if no normal form is used)
+  total over all 48 primes of the committed run: 284486496 evaluations (largest modulus 521^3, at a prime beyond the last change; local_bf.py uses a disc partition above 5*10^7)
+(719,161) five: |D_j| = [16, 16, 2, 32, 32], 524288 tuples; primes used by local_bf.py: 48 (all p <= 200 and the bad primes [521, 719])
+  primes where the count changes (count after): 2:8192 3:2048 5:128 7:96 13:16 17:4 41:2; last change at 41
+    p = 2   ramified N = 8  p^N = 256    points of P^1(Z/p^N) = 384    unit classes = 4  evaluations = 1536    primitive pairs mod p^N = 49152      local class tuples = 16^5  |W_p| = 64
+    p = 3   inert    N = 3  p^N = 27     points of P^1(Z/p^N) = 36     unit classes = 2  evaluations = 72      primitive pairs mod p^N = 648        local class tuples = 4^5  |W_p| = 6
+    p = 5   split    N = 2  p^N = 25     points of P^1(Z/p^N) = 30     unit classes = 2  evaluations = 60      primitive pairs mod p^N = 600        local class tuples = 16^5  |W_p| = 88
+    p = 7   inert    N = 2  p^N = 49     points of P^1(Z/p^N) = 56     unit classes = 2  evaluations = 112     primitive pairs mod p^N = 2352       local class tuples = 4^5  |W_p| = 6
+    p = 13  split    N = 3  p^N = 2197   points of P^1(Z/p^N) = 2366   unit classes = 2  evaluations = 4732    primitive pairs mod p^N = 4798248    local class tuples = 16^5  |W_p| = 104
+    p = 17  split    N = 1  p^N = 17     points of P^1(Z/p^N) = 18     unit classes = 2  evaluations = 36      primitive pairs mod p^N = 288        local class tuples = 16^5  |W_p| = 94
+    p = 41  split    N = 1  p^N = 41     points of P^1(Z/p^N) = 42     unit classes = 2  evaluations = 84      primitive pairs mod p^N = 1680       local class tuples = 16^5  |W_p| = not available
+  total over the primes where the count changes: 6632 evaluations (4852968 primitive pairs if no normal form is used)
+  total over all 48 primes of the committed run: 284487264 evaluations (largest modulus 521^3, at a prime beyond the last change; local_bf.py uses a disc partition above 5*10^7)
+
+=== system "four" (4 forms) ===
+(195,28) four: |D_j| = [32, 32, 8, 8], 65536 tuples; primes used by local_bf.py: 47 (all p <= 200 and the bad primes [223])
+  primes where the count changes (count after): 2:2048 3:512 5:32 7:16 17:8 37:4 61:2; last change at 61
+    p = 2   ramified N = 6  p^N = 64     points of P^1(Z/p^N) = 96     unit classes = 4  evaluations = 384     primitive pairs mod p^N = 3072       local class tuples = 16^4  |W_p| = 56
+    p = 3   inert    N = 2  p^N = 9      points of P^1(Z/p^N) = 12     unit classes = 2  evaluations = 24      primitive pairs mod p^N = 72         local class tuples = 4^4  |W_p| = 5
+    p = 5   split    N = 2  p^N = 25     points of P^1(Z/p^N) = 30     unit classes = 2  evaluations = 60      primitive pairs mod p^N = 600        local class tuples = 16^4  |W_p| = 68
+    p = 7   inert    N = 2  p^N = 49     points of P^1(Z/p^N) = 56     unit classes = 2  evaluations = 112     primitive pairs mod p^N = 2352       local class tuples = 4^4  |W_p| = 6
+    p = 17  split    N = 1  p^N = 17     points of P^1(Z/p^N) = 18     unit classes = 2  evaluations = 36      primitive pairs mod p^N = 288        local class tuples = 16^4  |W_p| = 82
+    p = 37  split    N = 2  p^N = 1369   points of P^1(Z/p^N) = 1406   unit classes = 2  evaluations = 2812    primitive pairs mod p^N = 1872792    local class tuples = 16^4  |W_p| = not available
+    p = 61  split    N = 1  p^N = 61     points of P^1(Z/p^N) = 62     unit classes = 2  evaluations = 124     primitive pairs mod p^N = 3720       local class tuples = 16^4  |W_p| = not available
+  total over the primes where the count changes: 3552 evaluations (1882896 primitive pairs if no normal form is used)
+  total over all 47 primes of the committed run: 15585100 evaluations (largest modulus 197^3, at a prime beyond the last change; local_bf.py uses a disc partition above 5*10^7)
+(223,167) four: |D_j| = [8, 8, 32, 32], 65536 tuples; primes used by local_bf.py: 47 (all p <= 200 and the bad primes [223])
+  primes where the count changes (count after): 2:2048 3:512 5:32 7:16 17:8 37:4 61:2; last change at 61
+    p = 2   ramified N = 8  p^N = 256    points of P^1(Z/p^N) = 384    unit classes = 4  evaluations = 1536    primitive pairs mod p^N = 49152      local class tuples = 16^4  |W_p| = 56
+    p = 3   inert    N = 2  p^N = 9      points of P^1(Z/p^N) = 12     unit classes = 2  evaluations = 24      primitive pairs mod p^N = 72         local class tuples = 4^4  |W_p| = 5
+    p = 5   split    N = 2  p^N = 25     points of P^1(Z/p^N) = 30     unit classes = 2  evaluations = 60      primitive pairs mod p^N = 600        local class tuples = 16^4  |W_p| = 68
+    p = 7   inert    N = 2  p^N = 49     points of P^1(Z/p^N) = 56     unit classes = 2  evaluations = 112     primitive pairs mod p^N = 2352       local class tuples = 4^4  |W_p| = 6
+    p = 17  split    N = 1  p^N = 17     points of P^1(Z/p^N) = 18     unit classes = 2  evaluations = 36      primitive pairs mod p^N = 288        local class tuples = 16^4  |W_p| = 82
+    p = 37  split    N = 2  p^N = 1369   points of P^1(Z/p^N) = 1406   unit classes = 2  evaluations = 2812    primitive pairs mod p^N = 1872792    local class tuples = 16^4  |W_p| = not available
+    p = 61  split    N = 1  p^N = 61     points of P^1(Z/p^N) = 62     unit classes = 2  evaluations = 124     primitive pairs mod p^N = 3720       local class tuples = 16^4  |W_p| = not available
+  total over the primes where the count changes: 4704 evaluations (1928976 primitive pairs if no normal form is used)
+  total over all 47 primes of the committed run: 15586252 evaluations (largest modulus 197^3, at a prime beyond the last change; local_bf.py uses a disc partition above 5*10^7)
+(440,279) four: |D_j| = [32, 32, 16, 16], 262144 tuples; primes used by local_bf.py: 48 (all p <= 200 and the bad primes [521, 719])
+  primes where the count changes (count after): 2:8192 3:2048 5:256 7:192 13:32 17:16 31:8 37:4 41:2; last change at 41
+    p = 2   ramified N = 7  p^N = 128    points of P^1(Z/p^N) = 192    unit classes = 4  evaluations = 768     primitive pairs mod p^N = 12288      local class tuples = 16^4  |W_p| = 64
+    p = 3   inert    N = 3  p^N = 27     points of P^1(Z/p^N) = 36     unit classes = 2  evaluations = 72      primitive pairs mod p^N = 648        local class tuples = 4^4  |W_p| = 6
+    p = 5   split    N = 2  p^N = 25     points of P^1(Z/p^N) = 30     unit classes = 2  evaluations = 60      primitive pairs mod p^N = 600        local class tuples = 16^4  |W_p| = 68
+    p = 7   inert    N = 2  p^N = 49     points of P^1(Z/p^N) = 56     unit classes = 2  evaluations = 112     primitive pairs mod p^N = 2352       local class tuples = 4^4  |W_p| = 6
+    p = 13  split    N = 3  p^N = 2197   points of P^1(Z/p^N) = 2366   unit classes = 2  evaluations = 4732    primitive pairs mod p^N = 4798248    local class tuples = 16^4  |W_p| = 80
+    p = 17  split    N = 1  p^N = 17     points of P^1(Z/p^N) = 18     unit classes = 2  evaluations = 36      primitive pairs mod p^N = 288        local class tuples = 16^4  |W_p| = 82
+    p = 31  inert    N = 2  p^N = 961    points of P^1(Z/p^N) = 992    unit classes = 2  evaluations = 1984    primitive pairs mod p^N = 922560     local class tuples = 4^4  |W_p| = not available
+    p = 37  split    N = 1  p^N = 37     points of P^1(Z/p^N) = 38     unit classes = 2  evaluations = 76      primitive pairs mod p^N = 1368       local class tuples = 16^4  |W_p| = not available
+    p = 41  split    N = 1  p^N = 41     points of P^1(Z/p^N) = 42     unit classes = 2  evaluations = 84      primitive pairs mod p^N = 1680       local class tuples = 16^4  |W_p| = not available
+  total over the primes where the count changes: 7924 evaluations (5740032 primitive pairs if no normal form is used)
+  total over all 48 primes of the committed run: 284486496 evaluations (largest modulus 521^3, at a prime beyond the last change; local_bf.py uses a disc partition above 5*10^7)
+(719,161) four: |D_j| = [16, 16, 32, 32], 262144 tuples; primes used by local_bf.py: 48 (all p <= 200 and the bad primes [521, 719])
+  primes where the count changes (count after): 2:8192 3:2048 5:256 7:192 13:32 17:16 31:8 37:4 41:2; last change at 41
+    p = 2   ramified N = 9  p^N = 512    points of P^1(Z/p^N) = 768    unit classes = 4  evaluations = 3072    primitive pairs mod p^N = 196608     local class tuples = 16^4  |W_p| = 64
+    p = 3   inert    N = 3  p^N = 27     points of P^1(Z/p^N) = 36     unit classes = 2  evaluations = 72      primitive pairs mod p^N = 648        local class tuples = 4^4  |W_p| = 6
+    p = 5   split    N = 2  p^N = 25     points of P^1(Z/p^N) = 30     unit classes = 2  evaluations = 60      primitive pairs mod p^N = 600        local class tuples = 16^4  |W_p| = 68
+    p = 7   inert    N = 2  p^N = 49     points of P^1(Z/p^N) = 56     unit classes = 2  evaluations = 112     primitive pairs mod p^N = 2352       local class tuples = 4^4  |W_p| = 6
+    p = 13  split    N = 3  p^N = 2197   points of P^1(Z/p^N) = 2366   unit classes = 2  evaluations = 4732    primitive pairs mod p^N = 4798248    local class tuples = 16^4  |W_p| = 80
+    p = 17  split    N = 1  p^N = 17     points of P^1(Z/p^N) = 18     unit classes = 2  evaluations = 36      primitive pairs mod p^N = 288        local class tuples = 16^4  |W_p| = 82
+    p = 31  inert    N = 2  p^N = 961    points of P^1(Z/p^N) = 992    unit classes = 2  evaluations = 1984    primitive pairs mod p^N = 922560     local class tuples = 4^4  |W_p| = not available
+    p = 37  split    N = 1  p^N = 37     points of P^1(Z/p^N) = 38     unit classes = 2  evaluations = 76      primitive pairs mod p^N = 1368       local class tuples = 16^4  |W_p| = not available
+    p = 41  split    N = 1  p^N = 41     points of P^1(Z/p^N) = 42     unit classes = 2  evaluations = 84      primitive pairs mod p^N = 1680       local class tuples = 16^4  |W_p| = not available
+  total over the primes where the count changes: 10228 evaluations (5924352 primitive pairs if no normal form is used)
+  total over all 48 primes of the committed run: 284488800 evaluations (largest modulus 521^3, at a prime beyond the last change; local_bf.py uses a disc partition above 5*10^7)
+
+=== candidate lists of the Lean checker (CoverDescent.lean: candA, candB; primes 2 or = +-1 mod 8) ===
+(195,28): candA = [1, 2, 7, 14] (4), candB = [1, 2, 167, 223, 334, 446, 37241, 74482] (8); boxes start with 1024 tuples (d0, d8, dL, dU)
+(223,167): candA = [1, 2, 167, 223, 334, 446, 37241, 74482] (8), candB = [1, 2, 7, 14] (4); boxes start with 1024 tuples (d0, d8, dL, dU)
+(440,279): candA = [1, 2, 31, 62] (4), candB = [1, 2, 7, 14, 23, 46, 161, 322, 719, 1438, 5033, 10066, 16537, 33074, 115759, 231518] (16); boxes start with 4096 tuples (d0, d8, dL, dU)
+(719,161): candA = [1, 2, 7, 14, 23, 46, 161, 322, 719, 1438, 5033, 10066, 16537, 33074, 115759, 231518] (16), candB = [1, 2, 31, 62] (4); boxes start with 4096 tuples (d0, d8, dL, dU)
+  moduli with masks in CoverDescentTable.lean (copied from its `masks`): 5 8 13 17 25 29 37 41 53 61 73 89 97 101 109 113

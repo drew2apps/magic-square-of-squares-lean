@@ -1,0 +1,17 @@
+table primes 11..1153: 187; product of the densities: 1.552e-14 (lg_search.txt: 1.55e-14)
+planted ratio: (1000028, 300021)
+wheel slots: 4, 25, 7, 13 or 169, [17, 29, 37, 41, 61]; lattices: 2419200 (A), 1209600 (B)
+test primes (91), in order: [73, 101, 113, 137, 173, 89, 193, 97, 181, 53, 31, 157, 293, 109] ...
+densities of the first test primes: 73: 0.297, 101: 0.333, 113: 0.368, 137: 0.391, 173: 0.402, 89: 0.422, 193: 0.443, 97: 0.469
+  ctlA_17.cfg sha256 fb53b4c10a9db251
+  ctlA_29.cfg sha256 bcdc8d8f8cb25cf5
+  ctlA_41.cfg sha256 566429f09a12b918
+  ctlA_61.cfg sha256 02c982881bb77826
+  ctlB_17.cfg sha256 6b99d4d549decb30
+  ctlB_29.cfg sha256 1deeef7c3a4a3523
+  ctlB_41.cfg sha256 3a0fbc1f3e7af953
+  ctlB_61.cfg sha256 2e89e1e4111925ce
+  plantA.cfg sha256 13c0921f72bdb239
+  prodA.cfg sha256 7cf54d872b8c8fce
+  prodB.cfg sha256 8fe238adf7597d6b
+# matches

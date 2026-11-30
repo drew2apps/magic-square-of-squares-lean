@@ -1,0 +1,36 @@
+unit squares mod pi^5: [(1, 0), (7, 0)]
+rational classes 1,2,3,6: {1: (0, (1, 0)), 2: (0, (0, 1)), 3: (0, (3, 0)), 6: (0, (0, 3))} distinct: True
+5~3, 7~1, 14~2, -1~1, -3~3, 10~6, -2~2: ok
+mod 2^3: 32 units, square mod 2^3 <=> residue mod pi^5 in SQ5: 0 disagreements
+mod 2^4: 128 units, square mod 2^4 <=> residue mod pi^5 in SQ5: 0 disagreements
+mod 2^5: 512 units, square mod 2^5 <=> residue mod pi^5 in SQ5: 0 disagreements
+mod 2^6: 2048 units, square mod 2^6 <=> residue mod pi^5 in SQ5: 0 disagreements
+mod 2^7: 8192 units, square mod 2^7 <=> residue mod pi^5 in SQ5: 0 disagreements
+cls2 against all squares mod 2^7: 79600 (z, d) tested, 0 disagreements
+N = 4: 192 ratio classes; tau+/tau- against "4 | m": 0 mismatches; classes with an undecided tuple: 0
+  table equal to LOCAL_LAW section 6 at 2 (with the orbit of the unit 3): True
+  allowed set depends only on (m:n) mod 8: True (12 classes mod 8; non-uniform: [])
+    ('r', 0) [(2, 1, 1, 1), (2, 1, 2, 2), (6, 3, 3, 3), (6, 3, 6, 6)]
+    ('r', 1) [(1, 1, 2, 1), (2, 2, 2, 1), (3, 3, 6, 3), (6, 6, 6, 3)]
+    ('r', 2) []
+    ('r', 3) []
+    ('r', 4) [(2, 1, 1, 1), (2, 1, 2, 2), (6, 3, 3, 3), (6, 3, 6, 6)]
+    ('r', 5) []
+    ('r', 6) []
+    ('r', 7) [(1, 1, 1, 2), (2, 2, 1, 2), (3, 3, 3, 6), (6, 6, 3, 6)]
+    ('s', 0) [(1, 2, 1, 1), (1, 2, 2, 2), (3, 6, 3, 3), (3, 6, 6, 6)]
+    ('s', 2) []
+    ('s', 4) [(1, 2, 1, 1), (1, 2, 2, 2), (3, 6, 3, 3), (3, 6, 6, 6)]
+    ('s', 6) []
+N = 5: 48 ratio classes; tau+/tau- against "4 | m": 0 mismatches; classes with an undecided tuple: 0
+  table equal to LOCAL_LAW section 6 at 2 (with the orbit of the unit 3): True
+  allowed set depends only on (m:n) mod 8: True (12 classes mod 8; non-uniform: [])
+  tables at N = 5 equal to those at N = 4: True
+N = 6: 96 ratio classes; tau+/tau- against "4 | m": 0 mismatches; classes with an undecided tuple: 0
+  table equal to LOCAL_LAW section 6 at 2 (with the orbit of the unit 3): True
+  allowed set depends only on (m:n) mod 8: True (12 classes mod 8; non-uniform: [])
+  tables at N = 6 equal to those at N = 4: True
+N = 1: classes with tau+ undecided: 3 of 3
+N = 2: classes with tau+ undecided: 6 of 6
+N = 3: classes with tau+ undecided: 2 of 12
+# matches

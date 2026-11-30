@@ -1,0 +1,15 @@
+start: config experiments/research-pairing/weak_form_tau/lg_sieve_cfg/prodB.cfg X0 0 X1 300000000 W 5396933660300 slots 9 tests 91 lattices from 0
+checkpoint: lattices 0..99999 done, points 416916942, written 0
+checkpoint: lattices 0..199999 done, points 833798782, written 0
+checkpoint: lattices 0..299999 done, points 1250679865, written 0
+checkpoint: lattices 0..399999 done, points 1667572990, written 0
+checkpoint: lattices 0..499999 done, points 2084402390, written 0
+checkpoint: lattices 0..599999 done, points 2501311652, written 0
+checkpoint: lattices 0..699999 done, points 2918266760, written 0
+checkpoint: lattices 0..799999 done, points 3335171401, written 0
+checkpoint: lattices 0..899999 done, points 3752093388, written 0
+checkpoint: lattices 0..999999 done, points 4169333461, written 0
+checkpoint: lattices 0..1099999 done, points 4586262422, written 0
+checkpoint: lattices 0..1199999 done, points 5003486846, written 0
+done: lattices in the configuration 1209600, processed 1209600, rows 95955449, points 5043516239, written 0, non-coprime passing 1274686
+stages: 73:1500243210 101:501080343 113:185637156 137:73630794 173:30637613 89:13929991 193:7133451 97:4250631 181:2909787 53:2260013 31:1923149 157:1773307 293:1696657 109:1645809 281:1620934 233:1603824 229:1592206 337:1585123 269:1578139 149:1567063 349:1562502 23:1495859 241:1489580 397:1485977 197:1478696 79:1460343 569:1457991 373:1454106 277:1448901 401:1445469 461:1442743 509:1440207 313:1435868 257:1430452 449:1427710 677:1425876 433:1423044 409:1419672 47:1389682 797:1388172

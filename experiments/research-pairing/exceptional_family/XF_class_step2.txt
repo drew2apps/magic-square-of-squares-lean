@@ -1,0 +1,11 @@
+Written by an AI model, not read by a person.
+(2664,73): r, s = 37, 36; a = 2591 (prime), b = 2737 = 7*17*23, k = 2665 = 5*13*41
+(2664,73): degenerate tuples [(2, 1, 2591, 2737), (2, 1, 5474, 5182)]
+(2664,73): tuples left after the bad primes and the good primes to 600: [(2, 1, 17, 417151), (2, 1, 2591, 2737), (2, 1, 5474, 5182), (2, 1, 834302, 34)]
+(2664,73): the extra tuples have (d0, d8) = [(2, 1)]; quotient by a degenerate tuple: [(1, 1, 322, 322), (1, 1, 44047, 44047)]
+square-type ratios with 45 <= r < 58: 260 (m from 1755 to 6384)
+  S1 False, weak True, only the degenerate tuples False: 1
+  S1 False, weak True, only the degenerate tuples True: 234
+  S1 True, weak True, only the degenerate tuples True: 25
+ratios where more than the two degenerate tuples survive: [(5936, 327, 4)]
+# matches

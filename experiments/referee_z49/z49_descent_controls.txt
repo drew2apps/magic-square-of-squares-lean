@@ -1,0 +1,65 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+# Written by an AI model (z49), not read by a person.
+37a (y^2 = x^3-16x+16): f = x^3 - 16*x + 16 , g = 1 , S = [2, 37] , Q-factor degrees [3]
+  bnfcertify: [1]  class numbers: [1]  S-class numbers: [1]
+  dim A(S,2) = 6  per component: [6]
+  place R: #real roots 3 , image dim 1 (target 1 ), space dim 3
+  l = 2: #primes above l (all comps) 1, image dim 1 reached (target 1; 2-torsion images span 0), space dim 5; samples: 61 points, 0 divisors; 60 further samples, 60 inside
+  l = 37: #primes above l (all comps) 2, image dim 1 reached (target 1; 2-torsion images span 1), space dim 4; samples: 60 points, 0 divisors; 60 further samples, 60 inside
+  dim Sel^(2) = 1, dim J(Q)[2] = 0  =>  rank J(Q) <= 1
+    PARI ellrank [r, R, s, pts]: r = 1 R = 1 s = 0 ; dim Sel - dim J[2] = 1
+11a3 scaled? y^2=x^3-432x+8208: f = x^3 - 432*x + 8208 , g = 1 , S = [2, 3, 11] , Q-factor degrees [3]
+  bnfcertify: [1]  class numbers: [1]  S-class numbers: [1]
+  dim A(S,2) = 6  per component: [6]
+  place R: #real roots 1 , image dim 0 (target 0 ), space dim 1
+  l = 2: #primes above l (all comps) 1, image dim 1 reached (target 1; 2-torsion images span 0), space dim 5; samples: 61 points, 0 divisors; 60 further samples, 60 inside
+  l = 3: #primes above l (all comps) 1, image dim 0 reached (target 0; 2-torsion images span 0), space dim 2; samples: 60 points, 0 divisors; 60 further samples, 60 inside
+  l = 11: #primes above l (all comps) 2, image dim 1 reached (target 1; 2-torsion images span 1), space dim 4; samples: 60 points, 0 divisors; 60 further samples, 60 inside
+  dim Sel^(2) = 0, dim J(Q)[2] = 0  =>  rank J(Q) <= 0
+    PARI ellrank [r, R, s, pts]: r = 0 R = 0 s = 0 ; dim Sel - dim J[2] = 0
+389a-type y^2=x^3-7x+10: f = x^3 - 7*x + 10 , g = 1 , S = [2, 83] , Q-factor degrees [3]
+  bnfcertify: [1]  class numbers: [1]  S-class numbers: [1]
+  dim A(S,2) = 6  per component: [6]
+  place R: #real roots 1 , image dim 0 (target 0 ), space dim 1
+  l = 2: #primes above l (all comps) 2, image dim 2 reached (target 2; 2-torsion images span 1), space dim 7; samples: 61 points, 0 divisors; 60 further samples, 60 inside
+  l = 83: #primes above l (all comps) 2, image dim 1 reached (target 1; 2-torsion images span 0), space dim 4; samples: 62 points, 0 divisors; 60 further samples, 60 inside
+  dim Sel^(2) = 2, dim J(Q)[2] = 0  =>  rank J(Q) <= 2
+    PARI ellrank [r, R, s, pts]: r = 2 R = 2 s = 0 ; dim Sel - dim J[2] = 2
+y^2=x^3+17 (rank 2): f = x^3 + 17 , g = 1 , S = [2, 3, 17] , Q-factor degrees [3]
+  bnfcertify: [1]  class numbers: [1]  S-class numbers: [1]
+  dim A(S,2) = 7  per component: [7]
+  place R: #real roots 1 , image dim 0 (target 0 ), space dim 1
+  l = 2: #primes above l (all comps) 2, image dim 2 reached (target 2; 2-torsion images span 1), space dim 7; samples: 62 points, 0 divisors; 60 further samples, 60 inside
+  l = 3: #primes above l (all comps) 2, image dim 1 reached (target 1; 2-torsion images span 1), space dim 4; samples: 60 points, 0 divisors; 60 further samples, 60 inside
+  l = 17: #primes above l (all comps) 1, image dim 0 reached (target 0; 2-torsion images span 0), space dim 2; samples: 60 points, 0 divisors; 60 further samples, 60 inside
+  dim Sel^(2) = 2, dim J(Q)[2] = 0  =>  rank J(Q) <= 2
+    PARI ellrank [r, R, s, pts]: r = 2 R = 2 s = 0 ; dim Sel - dim J[2] = 2
+y^2 = x^3 - 2 (rank 1): f = x^3 - 2 , g = 1 , S = [2, 3] , Q-factor degrees [3]
+  bnfcertify: [1]  class numbers: [1]  S-class numbers: [1]
+  dim A(S,2) = 4  per component: [4]
+  place R: #real roots 1 , image dim 0 (target 0 ), space dim 1
+  l = 2: #primes above l (all comps) 1, image dim 1 reached (target 1; 2-torsion images span 0), space dim 5; samples: 61 points, 0 divisors; 60 further samples, 60 inside
+  l = 3: #primes above l (all comps) 1, image dim 0 reached (target 0; 2-torsion images span 0), space dim 2; samples: 60 points, 0 divisors; 60 further samples, 60 inside
+  dim Sel^(2) = 1, dim J(Q)[2] = 0  =>  rank J(Q) <= 1
+    PARI ellrank [r, R, s, pts]: r = 1 R = 1 s = 0 ; dim Sel - dim J[2] = 1
+y^2=x^3+1 (rank 0): f = x^3 + 1 , g = 1 , S = [2, 3] , Q-factor degrees [1, 2]
+  bnfcertify: [None, 1]  class numbers: [1, 1]  S-class numbers: [1, 1]
+  dim A(S,2) = 6  per component: [3, 3]
+  place R: #real roots 1 , image dim 0 (target 0 ), space dim 1
+  l = 2: #primes above l (all comps) 2, image dim 2 reached (target 2; 2-torsion images span 1), space dim 7; samples: 62 points, 0 divisors; 60 further samples, 60 inside
+  l = 3: #primes above l (all comps) 2, image dim 1 reached (target 1; 2-torsion images span 1), space dim 4; samples: 60 points, 0 divisors; 60 further samples, 60 inside
+  dim Sel^(2) = 1, dim J(Q)[2] = 1  =>  rank J(Q) <= 0
+    PARI ellrank [r, R, s, pts]: r = 0 R = 0 s = 0 ; dim Sel - dim J[2] = 0
+571a: y^2 = x^3 - 929*x - 10647 ?: f = x^3 - 929*x - 10647 , g = 1 , S = [2, 11, 41, 463, 701] , Q-factor degrees [3]
+  bnfcertify: [1]  class numbers: [1]  S-class numbers: [1]
+  dim A(S,2) = 12  per component: [12]
+  place R: #real roots 3 , image dim 1 (target 1 ), space dim 3
+  l = 2: #primes above l (all comps) 1, image dim 1 reached (target 1; 2-torsion images span 0), space dim 5; samples: 63 points, 0 divisors; 60 further samples, 60 inside
+  l = 11: #primes above l (all comps) 2, image dim 1 reached (target 1; 2-torsion images span 0), space dim 4; samples: 62 points, 0 divisors; 60 further samples, 60 inside
+  l = 41: #primes above l (all comps) 2, image dim 1 reached (target 1; 2-torsion images span 0), space dim 4; samples: 64 points, 0 divisors; 60 further samples, 60 inside
+  l = 463: #primes above l (all comps) 2, image dim 1 reached (target 1; 2-torsion images span 0), space dim 4; samples: 63 points, 0 divisors; 60 further samples, 60 inside
+  l = 701: #primes above l (all comps) 2, image dim 1 reached (target 1; 2-torsion images span 0), space dim 4; samples: 63 points, 0 divisors; 60 further samples, 60 inside
+  dim Sel^(2) = 2, dim J(Q)[2] = 0  =>  rank J(Q) <= 2
+    PARI ellrank [r, R, s, pts]: r = 2 R = 2 s = 0 ; dim Sel - dim J[2] = 2
+time 0.5 s
+# end

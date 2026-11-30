@@ -1,0 +1,123 @@
+  ***   Warning: new maximum stack size = 6000001024 (5722.047 Mbytes).
+Written by an AI model, not read by a person.  Output of lp_theta4_control.py.
+  (1) first descent (every local image certified): |S_1| = 4, |S'_1| = 4; 2-isogeny bound 2
+  (2) level 2, class 521: 4 lifts D_lam survive the local tests; 1 examined; lifts on which Theta_2(521, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 521), Q(sqrt 521)
+PARI stack size set to 2000000000 bytes, maximum size set to 6000001024
+  control (440,279) isogeny A through the norm-equation finder: Theta_4 not computed (expected: non-zero)
+control rank 2 by points (-2633, 329): full 2-torsion curve of its class: y^2 = (x - r1)(x - r2)(x - r3), (r1, r2, r3) = (0, -2633, 329)
+  (A) complete 2-descent: bad primes [2, 7, 47, 1481, 2633]; dim Sel^2 = 6; Cassels-Tate pairing symmetric, alternating, of rank 2; rank <= 6 - 2 - 2 = 2
+      kernel of the pairing: order 16, containing the 2-torsion (order 4)
+  usable (kernel root, lifted class c, y): [(0, 2, -7), (-2633, -47, 2)]
+  (1) first descent (every local image certified): |S_1| = 4, |S'_1| = 16; 2-isogeny bound 4
+  (2) level 2, class 2: 16 lifts D_lam survive the local tests; 1 examined; lifts on which Theta_2(2, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 2), Q(sqrt 2)
+  choice (lift 0, seed 1) refused by an exact check (no level-4 twist found)
+  (1) first descent (every local image certified): |S_1| = 4, |S'_1| = 16; 2-isogeny bound 4
+  (2) level 2, class 2: 16 lifts D_lam survive the local tests; 2 examined; lifts on which Theta_2(2, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 2), Q(sqrt 2)
+  (4) C4 with a point found at R and at every prime of S; exact checks (I1)-(I4) pass; K2 (the 3 classes of rational points pair to 0), K3 (2 further level-4 twists, same value), K5 (other k_1, k_3, same value)
+RESULT control rank 2 by points (-2633, 329) kernel 0: Theta_4(2, -7) = 0 (product of the local symbols +1)
+  kernel root 0: Theta_4(2, -7) zero; expected zero: as expected
+  (1) first descent (every local image certified): |S_1| = 8, |S'_1| = 8; 2-isogeny bound 4
+  (2) level 2, class -47: 8 lifts D_lam survive the local tests; 1 examined; lifts on which Theta_2(-47, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt -47), Q(sqrt -47)
+  choice (lift 0, seed 1) refused by an exact check (no level-4 twist found)
+  (1) first descent (every local image certified): |S_1| = 8, |S'_1| = 8; 2-isogeny bound 4
+  (2) level 2, class -47: 8 lifts D_lam survive the local tests; 2 examined; lifts on which Theta_2(-47, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt -47), Q(sqrt -47)
+  choice (lift 1, seed 1) refused by an exact check (no level-4 twist found)
+  (1) first descent (every local image certified): |S_1| = 8, |S'_1| = 8; 2-isogeny bound 4
+  (2) level 2, class -47: 8 lifts D_lam survive the local tests; 3 examined; lifts on which Theta_2(-47, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt -47), Q(sqrt -47)
+  choice (lift 2, seed 1) refused by an exact check (no level-4 twist found)
+  (1) first descent (every local image certified): |S_1| = 8, |S'_1| = 8; 2-isogeny bound 4
+  (2) level 2, class -47: 8 lifts D_lam survive the local tests; 1 examined; lifts on which Theta_2(-47, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt -47), Q(sqrt -47)
+  choice (lift 0, seed 5) refused by an exact check (no level-4 twist found)
+  kernel root -2633: not computed
+  control rank 2 by points (-2633, 329): values computed 1
+control analytic rank 2 (8362, 5409): full 2-torsion curve of its class: y^2 = (x - r1)(x - r2)(x - r3), (r1, r2, r3) = (0, 8362, 5409)
+  (A) complete 2-descent: bad primes [2, 3, 37, 113, 601, 2953]; dim Sel^2 = 6; Cassels-Tate pairing symmetric, alternating, of rank 2; rank <= 6 - 2 - 2 = 2
+      kernel of the pairing: order 16, containing the 2-torsion (order 4)
+  usable (kernel root, lifted class c, y): [(5409, 226, -1)]
+  (1) first descent (every local image certified): |S_1| = 8, |S'_1| = 8; 2-isogeny bound 4
+  (2) level 2, class 226: 8 lifts D_lam survive the local tests; 1 examined; lifts on which Theta_2(226, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 226), Q(sqrt 226)
+  (4) C4 with a point found at R and at every prime of S; exact checks (I1)-(I4) pass; K2 (the 3 classes of rational points pair to 0), K3 (2 further level-4 twists, same value), K5 (other k_1, k_3, same value)
+RESULT control analytic rank 2 (8362, 5409) kernel 5409: Theta_4(226, -1) = 0 (product of the local symbols +1)
+  kernel root 5409: Theta_4(226, -1) zero; expected zero: as expected
+  control analytic rank 2 (8362, 5409): values computed 1
+control analytic rank 2 (-3534, 4817): full 2-torsion curve of its class: y^2 = (x - r1)(x - r2)(x - r3), (r1, r2, r3) = (0, -3534, 4817)
+  (A) complete 2-descent: bad primes [2, 3, 7, 19, 31, 1193, 4817]; dim Sel^2 = 6; Cassels-Tate pairing symmetric, alternating, of rank 2; rank <= 6 - 2 - 2 = 2
+      kernel of the pairing: order 16, containing the 2-torsion (order 4)
+  usable (kernel root, lifted class c, y): [(4817, 589, 7)]
+  (1) first descent (every local image certified): |S_1| = 8, |S'_1| = 8; 2-isogeny bound 4
+  (2) level 2, class 589: 8 lifts D_lam survive the local tests; 1 examined; lifts on which Theta_2(589, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 589), Q(sqrt 589)
+  choice (lift 0, seed 1) refused by an exact check (no level-4 twist found)
+  (1) first descent (every local image certified): |S_1| = 8, |S'_1| = 8; 2-isogeny bound 4
+  (2) level 2, class 589: 8 lifts D_lam survive the local tests; 2 examined; lifts on which Theta_2(589, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 589), Q(sqrt 589)
+  choice (lift 1, seed 1) refused by an exact check (no level-4 twist found)
+  (1) first descent (every local image certified): |S_1| = 8, |S'_1| = 8; 2-isogeny bound 4
+  (2) level 2, class 589: 8 lifts D_lam survive the local tests; 3 examined; lifts on which Theta_2(589, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 589), Q(sqrt 589)
+  (4) C4 with a point found at R and at every prime of S; exact checks (I1)-(I4) pass; K2 (the 3 classes of rational points pair to 0), K3 (2 further level-4 twists, same value), K5 (other k_1, k_3, same value)
+RESULT control analytic rank 2 (-3534, 4817) kernel 4817: Theta_4(589, 7) = 0 (product of the local symbols +1)
+  kernel root 4817: Theta_4(589, 7) zero; expected zero: as expected
+  control analytic rank 2 (-3534, 4817): values computed 1
+control analytic rank 2 (-7601, 8682): full 2-torsion curve of its class: y^2 = (x - r1)(x - r2)(x - r3), (r1, r2, r3) = (0, -7601, 8682)
+  (A) complete 2-descent: bad primes [2, 3, 11, 19, 691, 857, 1447]; dim Sel^2 = 6; Cassels-Tate pairing symmetric, alternating, of rank 2; rank <= 6 - 2 - 2 = 2
+      kernel of the pairing: order 16, containing the 2-torsion (order 4)
+  usable (kernel root, lifted class c, y): [(-7601, -1447, 19)]
+  (1) first descent (every local image certified): |S_1| = 4, |S'_1| = 16; 2-isogeny bound 4
+  (2) level 2, class -1447: 16 lifts D_lam survive the local tests; 1 examined; lifts on which Theta_2(-1447, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt -1447), Q(sqrt -1447)
+  (4) C4 with a point found at R and at every prime of S; exact checks (I1)-(I4) pass; K2 (the 3 classes of rational points pair to 0), K3 (2 further level-4 twists, same value), K5 (other k_1, k_3, same value)
+RESULT control analytic rank 2 (-7601, 8682) kernel -7601: Theta_4(-1447, 19) = 0 (product of the local symbols +1)
+  kernel root -7601: Theta_4(-1447, 19) zero; expected zero: as expected
+  control analytic rank 2 (-7601, 8682): values computed 1
+control analytic rank 2 (-8371, 2190): full 2-torsion curve of its class: y^2 = (x - r1)(x - r2)(x - r3), (r1, r2, r3) = (0, -8371, 2190)
+  (A) complete 2-descent: bad primes [2, 3, 5, 11, 59, 73, 179, 761]; dim Sel^2 = 6; Cassels-Tate pairing symmetric, alternating, of rank 2; rank <= 6 - 2 - 2 = 2
+      kernel of the pairing: order 16, containing the 2-torsion (order 4)
+  usable (kernel root, lifted class c, y): [(-8371, 438, 649)]
+  (1) first descent (every local image certified): |S_1| = 8, |S'_1| = 8; 2-isogeny bound 4
+  (2) level 2, class 438: 8 lifts D_lam survive the local tests; 1 examined; lifts on which Theta_2(438, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 438), Q(sqrt 438)
+  (4) C4 with a point found at R and at every prime of S; exact checks (I1)-(I4) pass; K2 (the 3 classes of rational points pair to 0), K3 (2 further level-4 twists, same value), K5 (other k_1, k_3, same value)
+RESULT control analytic rank 2 (-8371, 2190) kernel -8371: Theta_4(438, 649) = 0 (product of the local symbols +1)
+  kernel root -8371: Theta_4(438, 649) zero; expected zero: as expected
+  control analytic rank 2 (-8371, 2190): values computed 1
+control analytic rank 2 (-8633, 9257): full 2-torsion curve of its class: y^2 = (x - r1)(x - r2)(x - r3), (r1, r2, r3) = (0, -8633, 9257)
+  (A) complete 2-descent: bad primes [2, 5, 89, 97, 1789, 9257]; dim Sel^2 = 6; Cassels-Tate pairing symmetric, alternating, of rank 2; rank <= 6 - 2 - 2 = 2
+      kernel of the pairing: order 16, containing the 2-torsion (order 4)
+  usable (kernel root, lifted class c, y): [(0, 3578, -1)]
+  (1) first descent (every local image certified): |S_1| = 4, |S'_1| = 16; 2-isogeny bound 4
+  (2) level 2, class 3578: 16 lifts D_lam survive the local tests; 1 examined; lifts on which Theta_2(3578, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 3578), Q(sqrt 3578)
+  choice (lift 0, seed 1) refused by an exact check (no level-4 twist found)
+  (1) first descent (every local image certified): |S_1| = 4, |S'_1| = 16; 2-isogeny bound 4
+  (2) level 2, class 3578: 16 lifts D_lam survive the local tests; 2 examined; lifts on which Theta_2(3578, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 3578), Q(sqrt 3578)
+  choice (lift 1, seed 1) refused by an exact check (no level-4 twist found)
+  (1) first descent (every local image certified): |S_1| = 4, |S'_1| = 16; 2-isogeny bound 4
+  (2) level 2, class 3578: 16 lifts D_lam survive the local tests; 3 examined; lifts on which Theta_2(3578, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 3578), Q(sqrt 3578)
+  (4) C4 with a point found at R and at every prime of S; exact checks (I1)-(I4) pass; K2 (the 3 classes of rational points pair to 0), K3 (2 further level-4 twists, same value), K5 (other k_1, k_3, same value)
+RESULT control analytic rank 2 (-8633, 9257) kernel 0: Theta_4(3578, -1) = 0 (product of the local symbols +1)
+  kernel root 0: Theta_4(3578, -1) zero; expected zero: as expected
+  control analytic rank 2 (-8633, 9257): values computed 1
+control analytic rank 2 (-2989, 10021): full 2-torsion curve of its class: y^2 = (x - r1)(x - r2)(x - r3), (r1, r2, r3) = (0, -2989, 10021)
+  (A) complete 2-descent: bad primes [2, 5, 7, 11, 61, 911, 1301]; dim Sel^2 = 6; Cassels-Tate pairing symmetric, alternating, of rank 2; rank <= 6 - 2 - 2 = 2
+      kernel of the pairing: order 16, containing the 2-torsion (order 4)
+  usable (kernel root, lifted class c, y): [(0, 6505, -11)]
+  (1) first descent (every local image certified): |S_1| = 4, |S'_1| = 16; 2-isogeny bound 4
+  (2) level 2, class 6505: 16 lifts D_lam survive the local tests; 1 examined; lifts on which Theta_2(6505, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 6505), Q(sqrt 6505)
+  (4) C4 with a point found at R and at every prime of S; exact checks (I1)-(I4) pass; K2 (the 3 classes of rational points pair to 0), K3 (2 further level-4 twists, same value), K5 (other k_1, k_3, same value)
+RESULT control analytic rank 2 (-2989, 10021) kernel 0: Theta_4(6505, -11) = 0 (product of the local symbols +1)
+  kernel root 0: Theta_4(6505, -11) zero; expected zero: as expected
+  control analytic rank 2 (-2989, 10021): values computed 1
+zero-controls: 7 curves, 7 values computed, all zero: True
+# matches

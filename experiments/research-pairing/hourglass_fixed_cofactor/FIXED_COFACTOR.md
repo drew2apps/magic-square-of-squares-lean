@@ -221,10 +221,10 @@ Voronsbekher's PDF (Zenodo 10.5281/zenodo.21910218) was not opened.
   offset", eqs. (14)–(19)), for the nine-square problem: for the offset that is not a unit at `p`, with local index
   `j` and `h = k − |j|`, `π̄^{2h}` divides the signed sum `U` of two unit residual squares; `U = x² + y² =
   (x + iy)(x − iy)` with factors coprime at `π`; `p^{2h}` divides one factor, so `p^{2h} < √2·M`. (Revision 2 read only
-  the statement and §§5–7 of that file; found by review z37.) Not found in the files read by z37 (block-balance
-  §§5–9, dominant-identity-scan, center-relation-scan status, hourglass-sunit §§2, 5, two-block-exponent-one and
-  two-block-factor-scan status): Step B (iii) (`H′`, and `l` read off `N(prim H′)`), the use of Steps A and B as a
-  finite procedure for a fixed cofactor, and (HC1), (HC2). That is a bounded negative search, not a claim that they
+  the statement and §§5–7 of that file; found by review z37.) Step B (iii)'s identity is eq. (23) of `block-balance.md` §9
+  (`G₀ − π^{4h}U₀ = n₀π̄^{4|j|}`, `n₀ ∈ ℤ`), there for a given exponent; reading `l` off `N(prim H′)`, the use of Steps
+  A and B as a finite procedure for a fixed cofactor, and (HC1), (HC2) were not found (review z44; review z37 had
+  reported Step B (iii) as not found in the files it read). That is a bounded negative search, not a claim that they
   are new. The two-prime theorem of that repository (`two-block-exponent-one.md`) is for 3×3 squares only; for
   seven squares `hourglass-sunit.md` §5, (24), shows only that an intermediate local index is needed.
 

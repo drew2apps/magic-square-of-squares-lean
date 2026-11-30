@@ -1,0 +1,13 @@
+# Written by an AI model (X7), not read by a person.
+K=5 m=4: Dt = X**10 + X**9 - 10*X**8 - 9*X**7 + 35*X**6 + 27*X**5 - 50*X**4 - 30*X**3 + 25*X**2 + 10*X + 1
+(I1) p^22 (xC + 2) Dt(xC) = 4 A^2 U Ubar: verified (sympy, exact)
+K=6 m=5: Dt = X**12 + X**11 - 12*X**10 - 11*X**9 + 54*X**8 + 44*X**7 - 112*X**6 - 77*X**5 + 105*X**4 + 55*X**3 - 36*X**2 - 10*X + 5
+(I1) p^26 (xC + 2) Dt(xC) = 4 A^2 U Ubar: verified (sympy, exact)
+     U Ubar real and >= 0; U = mu Y^{4L} gives U Ubar = mu^2 q^{4L}, a rational square, so (xC, 2 A |mu| q^{2L}/p^(2K+1)) is in C+(Q).
+(I2) xC - 2 = -16*x**2*y**2/(x**2 + y**2)**2 ;  xC + 2 = 4*(x - y)**2*(x + y)**2/(x**2 + y**2)**2
+     so xC = 2 iff xy = 0 and xC = -2 iff x^2 = y^2; in both cases x^2 + y^2 is not an odd prime
+     (xy = 0: p = x^2 or y^2; x = +-y: p = 2x^2).  The point at infinity has no xC.
+Hence, given C+(Q) = {oo, (-2,0), (2,+-6)} ((5,4): x7_descent_run.txt rank <= 1, x7_torsion.txt rank >= 1,
+x7_chabauty.txt; (6,5): x7_descent_run.txt rank <= 2, x7_rank65.txt rank >= 2, x7_chabauty65.txt), the families
+(5,4) and (6,5) with e1 = e3 = +1 have no configuration, for all primes, all L, all mu.
+# end

@@ -1,0 +1,10 @@
+Written by an AI model, not read by a person.
+primes p = 1 mod 4 below 20000000 : 635170
+pairs (p, q) with q^2 | Re pi^4 +- Im pi^4: 20192  of which q^4 | : 66
+pairs inside the cone (p^6 <= 3 q^8): 1
+the five pairs with the largest log q / log p (the cone needs >= 3/4 - o(1)): [(13732153, 466897, 0.794), (2261309, 28961, 0.702), (82141, 2081, 0.675), (3492893, 24001, 0.669), (6222053, 20593, 0.635)]
+pairs with p | F2(sigma) (some sign): 0   with p^2 | F2(sigma): 0
+tests (p, q, sigma, e3): 80768   relation holds: 0
+distribution of v_q(S_q) (a configuration needs exactly 14): {2: 76307, 3: 4194, 4: 250, 5: 16, 6: 1}
+distribution of v_p(S_p) (a configuration needs exactly 14): {0: 80768}
+# matches

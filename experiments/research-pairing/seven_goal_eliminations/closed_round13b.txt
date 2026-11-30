@@ -1,0 +1,34 @@
+Written by an AI model, not read by a person.
+Supports of the round-13 residual list closed in round 13b, with the method per sign pattern.
+2 6 | (2, 6) (2, -5) (1, -6) | 2b | (1, 1, 1):r13b CLOSED 7G-E(stripIII); (1, 1, -1):r13b CLOSED 7G-E(stripIII); (1, -1, 1):r13b CLOSED 7G-E(stripIII); (1, -1, -1):r13b CLOSED 7G-E(stripIII)
+3 5 | (3, -5) (3, 5) (2, -4) | 2a interior | (1, 1, 1):r13b CLOSED 7G-E(C2+pinch); (1, 1, -1):r13b CLOSED 7G-E(C2+pinch); (1, -1, 1):r10 CLOSED-finite; (1, -1, -1):r10 CLOSED-finite
+3 6 | (3, 6) (3, -4) (2, -6) | 2b | (1, 1, 1):r13b CLOSED 7G-E(C2+pinch); (1, 1, -1):r13b CLOSED 7G-E(C2+pinch); (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+3 6 | (3, -6) (3, 6) (2, -5) | 2a interior | (1, 1, 1):r13b CLOSED 7G-E(pinch); (1, 1, -1):r13b CLOSED 7G-E(pinch); (1, -1, 1):r10 CLOSED-finite; (1, -1, -1):r10 CLOSED-finite
+4 5 | (4, -5) (4, 5) (2, -4) | 2a interior | (1, 1, 1):r13b CLOSED 7G-E(C2+pinch); (1, 1, -1):r13b CLOSED 7G-E(C2+pinch); (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+4 5 | (4, -5) (4, 5) (3, -3) | 2a interior | (1, 1, 1):r10 CLOSED; (1, 1, -1):r10 CLOSED; (1, -1, 1):r13b CLOSED 7G-E(C2+pinch); (1, -1, -1):r13b CLOSED 7G-E(C2+pinch)
+4 6 | (4, 6) (4, -5) (2, -6) | 2b | (1, 1, 1):7C-proof; (1, 1, -1):r13b CLOSED 7G-E(stripIII); (1, -1, 1):7C-proof; (1, -1, -1):r13b CLOSED 7G-E(stripIII)
+4 6 | (4, -6) (4, 6) (3, -4) | 2a interior | (1, 1, 1):r13b CLOSED 7G-E(pinch); (1, 1, -1):r13b CLOSED 7G-E(pinch); (1, -1, 1):r13b CLOSED 7G-E(pinch); (1, -1, -1):r13b CLOSED 7G-E(pinch)
+5 3 | (5, -3) (5, 3) (4, -2) | 2a interior | (1, 1, 1):r10 CLOSED-finite; (1, 1, -1):r10 CLOSED-finite; (1, -1, 1):r13b CLOSED 7G-E(C2+pinch); (1, -1, -1):r13b CLOSED 7G-E(C2+pinch)
+5 4 | (5, -4) (5, 4) (3, -3) | 2a interior | (1, 1, 1):r13b CLOSED 7G-E(C2+pinch); (1, 1, -1):r13b CLOSED 7G-E(C2+pinch); (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+5 4 | (5, -4) (5, 4) (4, -2) | 2a interior | (1, 1, 1):r10 CLOSED; (1, 1, -1):r10 CLOSED; (1, -1, 1):r13b CLOSED 7G-E(C2+pinch); (1, -1, -1):r13b CLOSED 7G-E(C2+pinch)
+5 5 | (5, 5) (5, -4) (3, -5) | 2b | (1, 1, 1):7C-proof; (1, 1, -1):r13b CLOSED 7G-E(enum); (1, -1, 1):7C-proof; (1, -1, -1):r13b CLOSED 7G-E(enum)
+5 5 | (5, 5) (5, -3) (3, -5) | 2b | (1, 1, 1):r10 CLOSED; (1, 1, -1):r13b CLOSED 7G-E(pinch); (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+5 5 | (5, -5) (5, 5) (3, -4) | 2a interior | (1, 1, 1):r13b CLOSED 7G-E(C2+pinch); (1, 1, -1):r13b CLOSED 7G-E(C2+pinch); (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+5 5 | (5, 5) (5, -3) (4, -5) | 2b | (1, 1, 1):r13b CLOSED 7G-E(enum); (1, 1, -1):r13b CLOSED 7G-E(enum); (1, -1, 1):7C-proof; (1, -1, -1):7C-proof
+5 5 | (5, -5) (5, 5) (4, -3) | 2a interior | (1, 1, 1):r10 CLOSED; (1, 1, -1):r10 CLOSED; (1, -1, 1):r13b CLOSED 7G-E(C2+pinch); (1, -1, -1):r13b CLOSED 7G-E(C2+pinch)
+5 6 | (5, 6) (5, -4) (3, -6) | 2b | (1, 1, 1):r10 CLOSED; (1, 1, -1):r13b CLOSED 7G-E(C2+pinch); (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+5 6 | (5, -6) (5, 6) (3, -5) | 2a interior | (1, 1, 1):r13b CLOSED 7G-E(C2+pinch); (1, 1, -1):r13b CLOSED 7G-E(C2+pinch); (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+5 6 | (5, -6) (5, 6) (4, -4) | 2a interior | (1, 1, 1):r10 CLOSED-finite; (1, 1, -1):r10 CLOSED-finite; (1, -1, 1):r13b CLOSED 7G-E(C2+pinch); (1, -1, -1):r13b CLOSED 7G-E(C2+pinch)
+6 2 | (6, 2) (6, -1) (5, -2) | 2b | (1, 1, 1):r13b CLOSED 7G-E(stripII); (1, 1, -1):r13b CLOSED 7G-E(stripII); (1, -1, 1):r13b CLOSED 7G-E(stripII); (1, -1, -1):r13b CLOSED 7G-E(stripII)
+6 3 | (6, 3) (6, -2) (4, -3) | 2b | (1, 1, 1):r10 CLOSED; (1, 1, -1):r13b CLOSED 7G-E(C2+pinch); (1, -1, 1):r10 CLOSED; (1, -1, -1):r13b CLOSED 7G-E(C2+pinch)
+6 3 | (6, -3) (6, 3) (5, -2) | 2a interior | (1, 1, 1):r10 CLOSED-finite; (1, 1, -1):r10 CLOSED-finite; (1, -1, 1):r13b CLOSED 7G-E(pinch); (1, -1, -1):r13b CLOSED 7G-E(pinch)
+6 4 | (6, -4) (6, 4) (4, -3) | 2a interior | (1, 1, 1):r13b CLOSED 7G-E(pinch); (1, 1, -1):r13b CLOSED 7G-E(pinch); (1, -1, 1):r13b CLOSED 7G-E(pinch); (1, -1, -1):r13b CLOSED 7G-E(pinch)
+6 4 | (6, 4) (6, -2) (5, -4) | 2b | (1, 1, 1):r13b CLOSED 7G-E(stripII); (1, 1, -1):r13b CLOSED 7G-E(stripII); (1, -1, 1):7C-proof; (1, -1, -1):7C-proof
+6 5 | (6, 5) (6, -3) (4, -5) | 2b | (1, 1, 1):r10 CLOSED; (1, 1, -1):r13b CLOSED 7G-E(C2+pinch); (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+6 5 | (6, -5) (6, 5) (4, -4) | 2a interior | (1, 1, 1):r13b CLOSED 7G-E(C2+pinch); (1, 1, -1):r13b CLOSED 7G-E(C2+pinch); (1, -1, 1):r10 CLOSED-finite; (1, -1, -1):r10 CLOSED-finite
+6 5 | (6, -5) (6, 5) (5, -3) | 2a interior | (1, 1, 1):r10 CLOSED; (1, 1, -1):r10 CLOSED; (1, -1, 1):r13b CLOSED 7G-E(C2+pinch); (1, -1, -1):r13b CLOSED 7G-E(C2+pinch)
+6 6 | (6, 6) (6, -5) (3, -6) | 2b | (1, 1, 1):r13b CLOSED 7G-E(stripIII); (1, 1, -1):r13b CLOSED 7G-E(stripIII); (1, -1, 1):r13b CLOSED 7G-E(stripIII); (1, -1, -1):r13b CLOSED 7G-E(stripIII)
+6 6 | (6, 6) (6, -4) (4, -6) | 2b | (1, 1, 1):r10 CLOSED; (1, 1, -1):r13b CLOSED 7G-E(C2+pinch); (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+6 6 | (6, -6) (6, 6) (4, -5) | 2a interior | (1, 1, 1):r13b CLOSED 7G-E(pinch); (1, 1, -1):r13b CLOSED 7G-E(pinch); (1, -1, 1):r10 CLOSED; (1, -1, -1):r10 CLOSED
+6 6 | (6, 6) (6, -3) (5, -6) | 2b | (1, 1, 1):r13b CLOSED 7G-E(stripII); (1, 1, -1):r13b CLOSED 7G-E(stripII); (1, -1, 1):r13b CLOSED 7G-E(stripII); (1, -1, -1):r13b CLOSED 7G-E(stripII)
+6 6 | (6, -6) (6, 6) (5, -4) | 2a interior | (1, 1, 1):r10 CLOSED; (1, 1, -1):r10 CLOSED; (1, -1, 1):r13b CLOSED 7G-E(pinch); (1, -1, -1):r13b CLOSED 7G-E(pinch)

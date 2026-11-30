@@ -1,0 +1,16 @@
+(1) the eight products against Q14 and Q23 (12 integer points (u, v) each)
+  Q14: P0 P8 conj(PL) conj(PU) = ((0) + (2) i) v^4 Q14(-iu/v); the constant is a square in K: True
+  Q23: conj(P0 P8 PL PU) = ((0) + (2) i) v^4 Q23(-iu/v); the constant is a square in K: True
+E(14,+d): Y^2 = d Q14(s), base point s = r = 627/364; model y^2 = x^3 + (57593443572752001521/182) x^2 + (1201268407317778008032443366308240829723/33124) x + (9809031104321870152498848728779639023061765341442945861875/6028568), x = A/(s - r), A = 10686280690523705320153/66248
+  (2) degenerate point: order of the trace P + conj(P) in E(14,+d)(Q): 2; order of the anti-trace (a point of E(14,-d)(Q)): infinite (not <= 12)
+      the point that must be torsion if rank E(14,+d)(Q) = 0 is torsion: True
+  (3) T = O: not an identity (degree 2 in x); roots in K: 2; t = i s for them: ['0', 'infinity']
+  (3) T = T2: not an identity (degree 3 in x); roots in K: 3; t = i s for them: ['not rational', '-1', '1']
+      rational t (or infinity) allowed if the rank is 0: ['-1', '0', '1', 'infinity']
+E(23,-d): Y^2 = d Q23(s), base point s = r = -627/364; model y^2 = x^3 + (122254062075467899729/182) x^2 + (4683178988623238673067724523876578149723/33124) x + (61920211366210317961879095203435488676153986579028883361875/6028568), x = A/(s - r), A = -26849100257661145461097/66248
+  (2) degenerate point: order of the trace P + conj(P) in E(23,+d)(Q): infinite (not <= 12); order of the anti-trace (a point of E(23,-d)(Q)): 2
+      the point that must be torsion if rank E(23,-d)(Q) = 0 is torsion: True
+  (3) T = O: not an identity (degree 2 in x); roots in K: 2; t = i s for them: ['0', 'infinity']
+  (3) T = T2: not an identity (degree 3 in x); roots in K: 3; t = i s for them: ['not rational', '1', '-1']
+      rational t (or infinity) allowed if the rank is 0: ['-1', '0', '1', 'infinity']
+# matches

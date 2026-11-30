@@ -1,0 +1,85 @@
+Written by an AI model, not read by a person.
+Part 0. control: 20 planted points on weighted curves (one coordinate of height <= 400, the other up to 10^4), returned by the search: 20
+Part 1. torsion points on C_Lambda for the 36 non-separable invariants (X, Y in {1, -1, i, -i}; listed: X, Y and the three x_j)
+  m=(1, 19, 24) eta=(-1, 1, 1): 8 torsion points = 4 of order <= 2 + 4 of order 4: (X,Y)=(i,i): x=(i,i,-1); (X,Y)=(i,-i): x=(-i,-i,1); (X,Y)=(-i,i): x=(i,i,1); (X,Y)=(-i,-i): x=(-i,-i,-1)
+  m=(1, 19, 24) eta=(1, -1, 1): 8 torsion points = 4 of order <= 2 + 4 of order 4: (X,Y)=(i,i): x=(i,i,-1); (X,Y)=(i,-i): x=(-i,-i,1); (X,Y)=(-i,i): x=(i,i,1); (X,Y)=(-i,-i): x=(-i,-i,-1)
+  m=(1, 31, 40) eta=(-1, 1, 1): 8 torsion points = 4 of order <= 2 + 4 of order 4: (X,Y)=(1,i): x=(i,i,1); (X,Y)=(1,-i): x=(-i,-i,1); (X,Y)=(-1,i): x=(i,i,-1); (X,Y)=(-1,-i): x=(-i,-i,-1)
+  m=(1, 31, 40) eta=(1, -1, 1): 8 torsion points = 4 of order <= 2 + 4 of order 4: (X,Y)=(1,i): x=(i,i,1); (X,Y)=(1,-i): x=(-i,-i,1); (X,Y)=(-1,i): x=(i,i,-1); (X,Y)=(-1,-i): x=(-i,-i,-1)
+  m=(1, 49, 60) eta=(-1, 1, 1): 4 torsion points = 4 of order <= 2 + 0 of order 4
+  m=(1, 49, 60) eta=(1, -1, 1): 4 torsion points = 4 of order <= 2 + 0 of order 4
+  m=(6, 20, 21) eta=(-1, -1, 1): 6 torsion points = 4 of order <= 2 + 2 of order 4: (X,Y)=(i,1): x=(-i,i,-1); (X,Y)=(-i,1): x=(i,-i,-1)
+  m=(6, 20, 21) eta=(-1, 1, 1): 6 torsion points = 4 of order <= 2 + 2 of order 4: (X,Y)=(i,-1): x=(-i,-i,-1); (X,Y)=(-i,-1): x=(i,i,-1)
+  m=(6, 20, 21) eta=(1, -1, 1): 6 torsion points = 4 of order <= 2 + 2 of order 4: (X,Y)=(i,-1): x=(-i,-i,-1); (X,Y)=(-i,-1): x=(i,i,-1)
+  m=(6, 20, 21) eta=(1, 1, 1): 6 torsion points = 4 of order <= 2 + 2 of order 4: (X,Y)=(i,1): x=(-i,i,-1); (X,Y)=(-i,1): x=(i,-i,-1)
+  m=(7, 25, 27) eta=(-1, -1, 1): 10 torsion points = 4 of order <= 2 + 6 of order 4: (X,Y)=(-1,i): x=(-i,-1,-i); (X,Y)=(-1,-i): x=(i,-1,i); (X,Y)=(i,1): x=(-i,i,-1); (X,Y)=(i,i): x=(1,i,i); (X,Y)=(-i,1): x=(i,-i,-1); (X,Y)=(-i,-i): x=(1,-i,-i)
+  m=(7, 25, 27) eta=(-1, 1, 1): 10 torsion points = 4 of order <= 2 + 6 of order 4: (X,Y)=(-1,i): x=(-i,-1,-i); (X,Y)=(-1,-i): x=(i,-1,i); (X,Y)=(i,-1): x=(i,i,1); (X,Y)=(i,-i): x=(-1,i,-i); (X,Y)=(-i,-1): x=(-i,-i,1); (X,Y)=(-i,i): x=(-1,-i,i)
+  m=(7, 25, 27) eta=(1, -1, 1): 10 torsion points = 4 of order <= 2 + 6 of order 4: (X,Y)=(1,i): x=(i,1,-i); (X,Y)=(1,-i): x=(-i,1,i); (X,Y)=(i,-1): x=(i,i,1); (X,Y)=(i,i): x=(1,i,i); (X,Y)=(-i,-1): x=(-i,-i,1); (X,Y)=(-i,-i): x=(1,-i,-i)
+  m=(7, 25, 27) eta=(1, 1, 1): 10 torsion points = 4 of order <= 2 + 6 of order 4: (X,Y)=(1,i): x=(i,1,-i); (X,Y)=(1,-i): x=(-i,1,i); (X,Y)=(i,1): x=(-i,i,-1); (X,Y)=(i,-i): x=(-1,i,-i); (X,Y)=(-i,1): x=(i,-i,-1); (X,Y)=(-i,i): x=(-1,-i,i)
+  m=(8, 30, 33) eta=(-1, -1, 1): 6 torsion points = 4 of order <= 2 + 2 of order 4: (X,Y)=(i,1): x=(-i,i,-1); (X,Y)=(-i,1): x=(i,-i,-1)
+  m=(8, 30, 33) eta=(-1, 1, 1): 6 torsion points = 4 of order <= 2 + 2 of order 4: (X,Y)=(i,-1): x=(-i,-i,-1); (X,Y)=(-i,-1): x=(i,i,-1)
+  m=(8, 30, 33) eta=(1, -1, 1): 6 torsion points = 4 of order <= 2 + 2 of order 4: (X,Y)=(i,-1): x=(-i,-i,-1); (X,Y)=(-i,-1): x=(i,i,-1)
+  m=(8, 30, 33) eta=(1, 1, 1): 6 torsion points = 4 of order <= 2 + 2 of order 4: (X,Y)=(i,1): x=(-i,i,-1); (X,Y)=(-i,1): x=(i,-i,-1)
+  m=(8, 35, 36) eta=(-1, -1, 1): 6 torsion points = 4 of order <= 2 + 2 of order 4: (X,Y)=(-1,i): x=(i,1,i); (X,Y)=(-1,-i): x=(-i,1,-i)
+  m=(8, 35, 36) eta=(-1, 1, 1): 6 torsion points = 4 of order <= 2 + 2 of order 4: (X,Y)=(-1,i): x=(i,1,i); (X,Y)=(-1,-i): x=(-i,1,-i)
+  m=(8, 35, 36) eta=(1, -1, 1): 6 torsion points = 4 of order <= 2 + 2 of order 4: (X,Y)=(1,i): x=(i,1,-i); (X,Y)=(1,-i): x=(-i,1,i)
+  m=(8, 35, 36) eta=(1, 1, 1): 6 torsion points = 4 of order <= 2 + 2 of order 4: (X,Y)=(1,i): x=(i,1,-i); (X,Y)=(1,-i): x=(-i,1,i)
+  m=(9, 42, 44) eta=(-1, -1, 1): 6 torsion points = 4 of order <= 2 + 2 of order 4: (X,Y)=(i,i): x=(-1,i,i); (X,Y)=(-i,-i): x=(-1,-i,-i)
+  m=(9, 42, 44) eta=(-1, 1, 1): 6 torsion points = 4 of order <= 2 + 2 of order 4: (X,Y)=(i,-i): x=(-1,-i,i); (X,Y)=(-i,i): x=(-1,i,-i)
+  m=(9, 42, 44) eta=(1, -1, 1): 6 torsion points = 4 of order <= 2 + 2 of order 4: (X,Y)=(i,i): x=(-1,i,i); (X,Y)=(-i,-i): x=(-1,-i,-i)
+  m=(9, 42, 44) eta=(1, 1, 1): 6 torsion points = 4 of order <= 2 + 2 of order 4: (X,Y)=(i,-i): x=(-1,-i,i); (X,Y)=(-i,i): x=(-1,i,-i)
+  m=(10, 54, 55) eta=(-1, -1, 1): 6 torsion points = 4 of order <= 2 + 2 of order 4: (X,Y)=(i,1): x=(i,-i,1); (X,Y)=(-i,1): x=(-i,i,1)
+  m=(10, 54, 55) eta=(-1, 1, 1): 6 torsion points = 4 of order <= 2 + 2 of order 4: (X,Y)=(i,-1): x=(i,i,1); (X,Y)=(-i,-1): x=(-i,-i,1)
+  m=(10, 54, 55) eta=(1, -1, 1): 6 torsion points = 4 of order <= 2 + 2 of order 4: (X,Y)=(i,-1): x=(i,i,1); (X,Y)=(-i,-1): x=(-i,-i,1)
+  m=(10, 54, 55) eta=(1, 1, 1): 6 torsion points = 4 of order <= 2 + 2 of order 4: (X,Y)=(i,1): x=(i,-i,1); (X,Y)=(-i,1): x=(-i,i,1)
+  m=(11, 32, 35) eta=(-1, -1, 1): 4 torsion points = 4 of order <= 2 + 0 of order 4
+  m=(11, 32, 35) eta=(-1, 1, 1): 4 torsion points = 4 of order <= 2 + 0 of order 4
+  m=(15, 48, 55) eta=(-1, -1, 1): 4 torsion points = 4 of order <= 2 + 0 of order 4
+  m=(15, 48, 55) eta=(-1, 1, 1): 4 torsion points = 4 of order <= 2 + 0 of order 4
+  m=(15, 48, 55) eta=(1, -1, 1): 8 torsion points = 4 of order <= 2 + 4 of order 4: (X,Y)=(i,i): x=(-i,1,i); (X,Y)=(i,-i): x=(-i,-1,i); (X,Y)=(-i,i): x=(i,-1,-i); (X,Y)=(-i,-i): x=(i,1,-i)
+  m=(15, 48, 55) eta=(1, 1, 1): 8 torsion points = 4 of order <= 2 + 4 of order 4: (X,Y)=(i,i): x=(-i,1,i); (X,Y)=(i,-i): x=(-i,-1,i); (X,Y)=(-i,i): x=(i,-1,-i); (X,Y)=(-i,-i): x=(i,1,-i)
+  (every torsion point on a curve has at least one x_j = +-1; the 4 points of order <= 2 are on every curve)
+Part 2. all rational points of C_Lambda with one circle parameter of height <= 10000 (one representative (m; eta) per class)
+  m=(1, 19, 24) eta=(-1, 1, 1): values surviving the sieve 498; rational points found 8; torsion 8; non-torsion 0
+  m=(1, 31, 40) eta=(-1, 1, 1): values surviving the sieve 10819; rational points found 8; torsion 8; non-torsion 0
+  m=(1, 49, 60) eta=(-1, 1, 1): values surviving the sieve 1360; rational points found 4; torsion 4; non-torsion 0
+  m=(6, 20, 21) eta=(-1, -1, 1): values surviving the sieve 5930; rational points found 6; torsion 6; non-torsion 0
+  m=(7, 25, 27) eta=(-1, -1, 1): values surviving the sieve 62955; rational points found 10; torsion 10; non-torsion 0
+  m=(8, 30, 33) eta=(-1, -1, 1): values surviving the sieve 6566; rational points found 6; torsion 6; non-torsion 0
+  m=(8, 35, 36) eta=(-1, -1, 1): values surviving the sieve 11887; rational points found 6; torsion 6; non-torsion 0
+  m=(9, 42, 44) eta=(-1, -1, 1): values surviving the sieve 7953; rational points found 6; torsion 6; non-torsion 0
+  m=(10, 54, 55) eta=(-1, -1, 1): values surviving the sieve 25627; rational points found 6; torsion 6; non-torsion 0
+  m=(11, 32, 35) eta=(-1, -1, 1): values surviving the sieve 1102; rational points found 4; torsion 4; non-torsion 0
+  m=(15, 48, 55) eta=(-1, -1, 1): values surviving the sieve 1183; rational points found 4; torsion 4; non-torsion 0
+  m=(15, 48, 55) eta=(1, -1, 1): values surviving the sieve 6231; rational points found 8; torsion 8; non-torsion 0
+  classes searched: 12
+Part 3. all rational points (tau, rho) of the block-level curve with tau or rho of height <= 3000, per support and open sign pattern
+  3 4 (3, 4) (3, -3) (2, -4) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, -1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 6)
+  3 5 (3, 5) (3, -4) (2, -5) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 10); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 10); (1, -1, 1): 16 points (16 trivial, 0 other; sieve survivors 10); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 10)
+  3 6 (3, 6) (3, -5) (2, -6) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 14); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 14); (1, -1, 1): 16 points (16 trivial, 0 other; sieve survivors 12); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 12)
+  4 3 (4, 3) (4, -2) (3, -3) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, -1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 6)
+  4 5 (4, 5) (4, -4) (3, -5) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, -1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 6)
+  4 5 (4, 5) (4, -3) (3, -5) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 6)
+  4 5 (4, -5) (4, 5) (3, -4) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 6)
+  4 6 (4, 6) (4, -5) (3, -6) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, -1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 6)
+  4 6 (4, 6) (4, -4) (3, -6) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 10); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 10)
+  4 6 (4, -6) (4, 6) (3, -5) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 6)
+  5 3 (5, 3) (5, -2) (4, -3) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 10); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 10); (1, -1, 1): 16 points (16 trivial, 0 other; sieve survivors 10); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 10)
+  5 4 (5, 4) (5, -3) (3, -4) | (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 6)
+  5 4 (5, 4) (5, -3) (4, -4) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, -1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 6)
+  5 4 (5, -4) (5, 4) (4, -3) | (1, -1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 6)
+  5 6 (5, 6) (5, -5) (3, -6) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, -1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 6)
+  5 6 (5, 6) (5, -5) (4, -6) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 26); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 26); (1, -1, 1): 16 points (16 trivial, 0 other; sieve survivors 24); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 24)
+  5 6 (5, 6) (5, -4) (4, -6) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 8); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 8)
+  5 6 (5, -6) (5, 6) (4, -5) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 6)
+  6 3 (6, 3) (6, -2) (5, -3) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 12); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 14); (1, -1, 1): 16 points (16 trivial, 0 other; sieve survivors 12); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 14)
+  6 4 (6, 4) (6, -3) (4, -4) | (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 10); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 10)
+  6 4 (6, 4) (6, -3) (5, -4) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, -1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 6)
+  6 4 (6, -4) (6, 4) (5, -3) | (1, -1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 6)
+  6 5 (6, 5) (6, -4) (4, -5) | (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 8); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 8)
+  6 5 (6, 5) (6, -4) (5, -5) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 24); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 26); (1, -1, 1): 16 points (16 trivial, 0 other; sieve survivors 24); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 26)
+  6 5 (6, 5) (6, -3) (5, -5) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, -1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 6)
+  6 5 (6, -5) (6, 5) (5, -4) | (1, -1, 1): 16 points (16 trivial, 0 other; sieve survivors 6); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 6)
+  6 6 (6, 6) (6, -5) (4, -6) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 36); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 92); (1, -1, 1): 16 points (16 trivial, 0 other; sieve survivors 36); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 92)
+  6 6 (6, 6) (6, -4) (5, -6) | (1, 1, 1): 16 points (16 trivial, 0 other; sieve survivors 92); (1, 1, -1): 16 points (16 trivial, 0 other; sieve survivors 92); (1, -1, 1): 16 points (16 trivial, 0 other; sieve survivors 36); (1, -1, -1): 16 points (16 trivial, 0 other; sieve survivors 36)
+  sign patterns searched: 88; non-trivial points: 0
+# matches

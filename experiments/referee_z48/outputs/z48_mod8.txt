@@ -1,0 +1,4 @@
+(a) norm identities at (1:0), (1:1): True
+(b) p = 3 mod 8: 120 random cases; good p = 7 mod 8 with ((m^2+n^2)/p) = 1: 199 cases; failures: 0
+(c) atlas m <= 1000: good failures at q = 3 mod 4: 5027, with ((m^2+n^2)/q) != -1: 0; at q = 3 mod 8: 0
+# matches

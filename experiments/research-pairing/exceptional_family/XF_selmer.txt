@@ -1,0 +1,9 @@
+Written by an AI model, not read by a person.
+A: odd residues (al, be) mod 64 with 1+4be^2 = 5 and 1-4al^2 = 5 mod 8: 1024 of 1024; failures 0
+B: square-type ratios with r < 53: 558; curves (E_b and its twist): 1116
+B: corank(M) differs from PARI R + s on 0 curves
+B: corank(M) = |A|+|B1|+|K| mod 2 fails on 0 curves; lower bound max(|A|-|B1|-|K|, ...) fails on 0
+B: distribution of dim Sel^2 - 2: [(0, 288), (1, 499), (2, 262), (3, 64), (4, 3)]
+C: Jacobi (k/|al|) = +1 iff |al| = +-1 mod 16: 1112 curves with |al| > 1, failures 0
+run time under 2 minutes
+# matches

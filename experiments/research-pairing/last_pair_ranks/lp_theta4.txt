@@ -1,0 +1,60 @@
+  ***   Warning: new maximum stack size = 6000001024 (5722.047 Mbytes).
+Written by an AI model, not read by a person.  Output of lp_theta4.py.
+  (1) first descent (every local image certified): |S_1| = 4, |S'_1| = 4; 2-isogeny bound 2
+  (2) level 2, class 521: 4 lifts D_lam survive the local tests; 1 examined; lifts on which Theta_2(521, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 521), Q(sqrt 521)
+  (4) C4 with a point found at R and at every prime of S; exact checks (I1)-(I4) pass; K2 (the 1 classes of rational points pair to 0), K3 (1 further level-4 twists, same value), K5 (other k_1, k_3, same value)
+RESULT control 440,279 E1 (isogeny A): Theta_4(521, 719) = 1/2 (non-zero) (product of the local symbols -1)
+  control (440,279) isogeny A: Theta_4 non-zero (expected: non-zero)
+  (1) first descent (every local image certified): |S_1| = 4, |S'_1| = 4; 2-isogeny bound 2
+  (2) level 2, class 2: 4 lifts D_lam survive the local tests; 1 examined; lifts on which Theta_2(2, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 2), Q(sqrt 2)
+  choice (lift 0, seed 1) refused by an exact check (l_1 and conj(l_1) have a common zero on C3')
+  (1) first descent (every local image certified): |S_1| = 4, |S'_1| = 4; 2-isogeny bound 2
+  (2) level 2, class 2: 4 lifts D_lam survive the local tests; 2 examined; lifts on which Theta_2(2, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 2), Q(sqrt 2)
+  choice (lift 1, seed 1) refused by an exact check (('the 8 points do not impose 7 conditions', 4))
+  (1) first descent (every local image certified): |S_1| = 4, |S'_1| = 4; 2-isogeny bound 2
+  (2) level 2, class 2: 4 lifts D_lam survive the local tests; 3 examined; lifts on which Theta_2(2, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 2), Q(sqrt 2)
+  choice (lift 2, seed 1) refused by an exact check (('the 8 points do not impose 7 conditions', 4))
+  (1) first descent (every local image certified): |S_1| = 4, |S'_1| = 4; 2-isogeny bound 2
+  (2) level 2, class 2: 4 lifts D_lam survive the local tests; 4 examined; lifts on which Theta_2(2, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 2), Q(sqrt 2)
+  (4) C4 with a point found at R and at every prime of S; exact checks (I1)-(I4) pass; K2 (the 3 classes of rational points pair to 0), K3 (2 further level-4 twists, same value), K5 (other k_1, k_3, same value)
+RESULT control (-17,9), rank 2: Theta_4(2, -1) = 0 (product of the local symbols +1)
+  control y^2 = x(x+17)(x-9), rank 2: Theta_4 zero (expected: zero)
+E(14,+d)[627,364]: full 2-torsion curve of its class: y^2 = (x - r1)(x - r2)(x - r3), (r1, r2, r3) = (-199774115933228932, 71538173569198332, 128235942364030596)
+  (A) complete 2-descent: bad primes [2, 3, 7, 11, 13, 19, 37, 181, 263, 991, 23490241]; dim Sel^2 = 6; Cassels-Tate pairing symmetric, alternating, of rank 2; rank <= 6 - 2 - 2 = 2
+      kernel of the pairing: order 16, containing the 2-torsion (order 4)
+  (B) isogeny with kernel (r3, 0): S_1 = {1, 521266}; from (A), 521266 lies in S_3 = S_4, and S'_4 has order 8: the 4 torsion classes and the coset of y = -114
+  (1) first descent (every local image certified): |S_1| = 2, |S'_1| = 128; 2-isogeny bound 6
+  (2) level 2, class 521266: 128 lifts D_lam survive the local tests; 4 examined; lifts on which Theta_2(521266, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 521266), Q(sqrt 521266)
+  (4) C4 with a point found at R and at every prime of S; exact checks (I1)-(I4) pass; K2 (the 3 classes of rational points pair to 0), K3 (2 further level-4 twists, same value), K5 (other k_1, k_3, same value)
+RESULT E(14,+d)[627,364]: Theta_4(521266, -114) = 0 (product of the local symbols +1)
+  (1) first descent (every local image certified): |S_1| = 2, |S'_1| = 128; 2-isogeny bound 6
+  (2) level 2, class 521266: 128 lifts D_lam survive the local tests; 5 examined; lifts on which Theta_2(521266, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 521266), Q(sqrt 521266)
+  (4) C4 with a point found at R and at every prime of S; exact checks (I1)-(I4) pass; K2 (the 3 classes of rational points pair to 0), K3 (2 further level-4 twists, same value), K5 (other k_1, k_3, same value)
+RESULT E(14,+d)[627,364]: Theta_4(521266, -114) = 0 (product of the local symbols +1)
+  Theta_4(521266, -114) computed on 2 level-2 lifts: the same value
+  => Theta_4(d, y) = 0: the bound stays 2; not decided
+E(23,-d)[627,364]: full 2-torsion curve of its class: y^2 = (x - r1)(x - r2)(x - r3), (r1, r2, r3) = (-281076185895814404, -261967375367361668, 543043561263176068)
+  (A) complete 2-descent: bad primes [2, 3, 7, 11, 13, 19, 263, 991, 395249137273]; dim Sel^2 = 6; Cassels-Tate pairing symmetric, alternating, of rank 2; rank <= 6 - 2 - 2 = 2
+      kernel of the pairing: order 16, containing the 2-torsion (order 4)
+  (B) isogeny with kernel (r3, 0): S_1 = {1, 521266}; from (A), 521266 lies in S_3 = S_4, and S'_4 has order 8: the 4 torsion classes and the coset of y = -14991
+  (1) first descent (every local image certified): |S_1| = 2, |S'_1| = 32; 2-isogeny bound 4
+  (2) level 2, class 521266: 32 lifts D_lam survive the local tests; 1 examined; lifts on which Theta_2(521266, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 521266), Q(sqrt 521266)
+  (4) C4 with a point found at R and at every prime of S; exact checks (I1)-(I4) pass; K2 (the 3 classes of rational points pair to 0), K3 (2 further level-4 twists, same value), K5 (other k_1, k_3, same value)
+RESULT E(23,-d)[627,364]: Theta_4(521266, -14991) = 0 (product of the local symbols +1)
+  (1) first descent (every local image certified): |S_1| = 2, |S'_1| = 32; 2-isogeny bound 4
+  (2) level 2, class 521266: 32 lifts D_lam survive the local tests; 2 examined; lifts on which Theta_2(521266, z) != +1 for a class z among y and the torsion classes: 0 (must be 0)
+  (3) a lift orthogonal to a basis of S'_1 with a level-3 curve C3 checked locally soluble; cone fields of C3': Q(sqrt 521266), Q(sqrt 521266)
+  (4) C4 with a point found at R and at every prime of S; exact checks (I1)-(I4) pass; K2 (the 3 classes of rational points pair to 0), K3 (2 further level-4 twists, same value), K5 (other k_1, k_3, same value)
+RESULT E(23,-d)[627,364]: Theta_4(521266, -14991) = 0 (product of the local symbols +1)
+  Theta_4(521266, -14991) computed on 2 level-2 lifts: the same value
+  => Theta_4(d, y) = 0: the bound stays 2; not decided
+summary: controls: as expected; E(14,+d)[627,364]: Theta_4 = 0: no information, rank 0 or 2; E(23,-d)[627,364]: Theta_4 = 0: no information, rank 0 or 2
+# matches

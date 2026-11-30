@@ -1,0 +1,18 @@
+# Written by an AI model (X7), not read by a person.
+K=5 m=4  y^2 = D: genus 4; rational x of points (height <= 1e4): ['-1', '0', '1', '1/2']; rational point at infinity: yes
+    F_2-rank of 1062 characters on the 4 generators: 3; dim J(Q)[2] <= 0 (F irreducible mod 73)  =>  rank J(Q) >= 3
+K=5 m=4  y^2 = 2(1-c)D: genus 5; rational x of points (height <= 1e4): ['-1', '1', '-1/2', '1/2']; rational point at infinity: yes
+    F_2-rank of 1062 characters on the 4 generators: 3; dim J(Q)[2] <= 1 (#Q-factors - 1)  =>  rank J(Q) >= 2
+K=5 m=4  y^2 = 2(1+c)D: genus 5; rational x of points (height <= 1e4): ['-1', '1']; rational point at infinity: yes
+    F_2-rank of 1062 characters on the 2 generators: 1; dim J(Q)[2] <= 1 (#Q-factors - 1)  =>  rank J(Q) >= 0
+K=5 m=4  y^2 = (1-c^2)D: genus 5; rational x of points (height <= 1e4): ['-1', '0', '1', '-1/2']; rational point at infinity: no
+    F_2-rank of 1062 characters on the 3 generators: 2; dim J(Q)[2] <= 2 (crude bound #Q-factors - 1)  =>  rank J(Q) >= 0
+K=6 m=5  y^2 = D: genus 5; rational x of points (height <= 1e4): ['-1', '1']; rational point at infinity: yes
+    F_2-rank of 1048 characters on the 2 generators: 1; dim J(Q)[2] <= 0 (F irreducible mod 19)  =>  rank J(Q) >= 1
+K=6 m=5  y^2 = 2(1-c)D: genus 6; rational x of points (height <= 1e4): ['-1', '1', '-1/2']; rational point at infinity: yes
+    F_2-rank of 1048 characters on the 3 generators: 2; dim J(Q)[2] <= 1 (#Q-factors - 1)  =>  rank J(Q) >= 1
+K=6 m=5  y^2 = 2(1+c)D: genus 6; rational x of points (height <= 1e4): ['-1', '1']; rational point at infinity: yes
+    F_2-rank of 1048 characters on the 2 generators: 1; dim J(Q)[2] <= 1 (#Q-factors - 1)  =>  rank J(Q) >= 0
+K=6 m=5  y^2 = (1-c^2)D: genus 6; rational x of points (height <= 1e4): ['-1', '1', '-1/2']; rational point at infinity: no
+    F_2-rank of 1048 characters on the 2 generators: 1; dim J(Q)[2] <= 2 (crude bound #Q-factors - 1)  =>  rank J(Q) >= 0
+# end

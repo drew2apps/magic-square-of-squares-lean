@@ -1,0 +1,4 @@
+[6] 4 3 | ((4, -3), (4, 3), (3, -2)) | (1, 1, 1):closed:ineq+pinch; (1, 1, -1):closed:ineq+pinch; (1, -1, 1):closed:ineq+pinch; (1, -1, -1):closed:ineq+pinch
+[7] 4 4 | ((4, -4), (4, 4), (2, -3)) | (1, 1, 1):closed:ineq+pinch; (1, 1, -1):closed:ineq+pinch; (1, -1, 1):r10; (1, -1, -1):r10
+[8] 4 4 | ((4, -4), (4, 4), (3, -2)) | (1, 1, 1):r10; (1, 1, -1):r10; (1, -1, 1):closed:ineq+pinch; (1, -1, -1):closed:ineq+pinch
+[9] 5 2 | ((5, -2), (5, 2), (4, -1)) | (1, 1, 1):r10; (1, 1, -1):r10; (1, -1, 1):closed:C2(exc)+ineq+pinch; (1, -1, -1):closed:C2(exc)+ineq+pinch

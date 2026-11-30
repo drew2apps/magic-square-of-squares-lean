@@ -1,0 +1,18 @@
+Written by an AI model, not read by a person.
+A: square-type ratios with r < 36: 255 (m <= 2380); five forms; laws on every label tuple of the allowed sets at the bad primes
+A:   L1: 4079 label tuples tested, 0 violations
+A:   L2k: 2366 label tuples tested, 0 violations
+A:   L2a: 4076 label tuples tested, 0 violations
+A:   L3: 632 label tuples tested, 0 violations
+B: ratios without S1: 207; first stage after which no tuple with d0*d8 != 2 is left:
+B:   mn, +-3 mod 8                    67
+B:   mn, +-1 mod 8                    11
+B:   m^2-n^2                          70
+B:   k                                31
+B:   good <= 150                      28
+B: ratios (without S1) where the wrong tuples die only at good primes or later: [(224, 207), (288, 175), (308, 75), (340, 189), (440, 279), (476, 93), (483, 44), (527, 336), (552, 385), (595, 468), (663, 616), (697, 696), (756, 533), (759, 280), (800, 369), (816, 287), (861, 620), (924, 893), (987, 884), (1025, 528), (1092, 235), (1107, 476), (1147, 204), (1196, 147), (1276, 357), (1428, 715), (1612, 285), (2380, 69)]
+B: S3 holds at 201 of the 255 ratios; of these, a wrong tuple left after the primes of k: 0
+C: square-type ratios with m <= 30000: 5356; S1: 465; S3: 3436 (S1 implies S3)
+C: rank 0 by XF-1 or XF-4: 2153; with S1: 194; with S3 (closed by XF-8, given step (C)): 1331
+run time under 8 minutes
+# matches

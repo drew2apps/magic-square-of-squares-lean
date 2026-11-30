@@ -79,9 +79,13 @@ compile line in `runs/l7/compile.txt` (`gcc -O2 -Wall -o l7_find l7_find.c -lm`,
 
 - L4's two-prime ranges (q < 10⁶ with k, l ≤ 6, and more) need no theorem. L7's are larger for k + l ≤ 4 but rest on
   S2(b). In the overlap (both primes < 10⁶) both find nothing.
-- github.com/uwe-schwarz/magic-squares-of-squares (its README only, as relayed in NOTES_L4) states that two-prime
-  centre roots are impossible for its configuration. That claim was not read in detail or checked; L7 does not use
-  it, and its configuration may not be the seven-square one searched here.
+- Prior art (review z35, `REFERENCES.md`): e = p^k and e = pq for seven squares (Lemma R1, Theorem S2) are in
+  Voronsbekher's preprint (Zenodo, 13 August 2026, unrefereed); github.com/uwe-schwarz/magic-squares-of-squares
+  (AI-generated, unrefereed) claims no two-prime centre root for **nine** squares, all exponents. The seven-square
+  two-prime case searched here is open in every source review z35 read, except for `e = p²q`, claimed impossible for all
+  primes, and `p³q`, `p²q²` in part, by github.com/Igkerdouki/magic-square-congrua (7 September 2026; computer-assisted,
+  unaudited; review z44). L7 uses none of these claims beyond
+  Theorem S2 as stated in this repository.
 
 ## Proposed CI lines
 

@@ -1,0 +1,26 @@
+m % 4 = 0, (m^2+n^2) % 25 = 0, (m^2-n^2) % 7 = 0
+  m = {2: 3, 3: 1, 9334697: 1}
+  n = {55281971: 1}
+  m-n = {7: 2, 3443893: 1}
+  m+n = {337: 1, 643: 1, 1289: 1}
+  m2+n2 = {5: 2, 829: 1, 2569204320037: 1}
+  Q1 = {128221: 1, 1208019733: 1, 2277870457: 1, 4726666057: 1}
+  Q2 = {13: 1, 1597570333: 1, 192731992154838421331017: 1}
+  bad prime 9334697 (m, exponent 1, q mod 8 = 1): closed form pass; exact test -
+  bad prime 55281971 (n, exponent 1, q mod 8 = 3): closed form pass; exact test -
+  bad prime 3443893 (m-n, exponent 1, q mod 8 = 5): closed form FAIL; exact test FAIL
+  bad prime 337 (m+n, exponent 1, q mod 8 = 1): closed form pass; exact test pass
+  bad prime 643 (m+n, exponent 1, q mod 8 = 3): closed form pass; exact test pass
+  bad prime 1289 (m+n, exponent 1, q mod 8 = 1): closed form pass; exact test pass
+  bad prime 829 (m2+n2, exponent 1, q mod 8 = 5): closed form pass; exact test pass
+  bad prime 2569204320037 (m2+n2, exponent 1, q mod 8 = 5): closed form pass; exact test -
+  bad prime 128221 (Q1, exponent 1, q mod 8 = 5): closed form FAIL; exact test FAIL
+  bad prime 1208019733 (Q1, exponent 1, q mod 8 = 5): closed form FAIL; exact test -
+  bad prime 2277870457 (Q1, exponent 1, q mod 8 = 1): closed form pass; exact test -
+  bad prime 4726666057 (Q1, exponent 1, q mod 8 = 1): closed form pass; exact test -
+  bad prime 13 (Q2, exponent 1, q mod 8 = 5): closed form pass; exact test pass
+  bad prime 1597570333 (Q2, exponent 1, q mod 8 = 5): closed form FAIL; exact test -
+  bad prime 192731992154838421331017 (Q2, exponent 1, q mod 8 = 1): closed form FAIL; exact test -
+good primes 11..5000 at which tau+ fails (exact test): [1277]
+time 124.6 s
+# matches

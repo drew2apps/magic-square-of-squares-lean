@@ -5,7 +5,7 @@
 person.)
 
 Written by an AI model (W1), not read by a person; 28 November 2026 (UTC). It changes nothing: both ratios are open
-(`LEDGER.md` tier B, row "9 open"); whether they are counted is the owner's decision. Conventions, tiers and timing
+(`LEDGER.md` tier B, row "7 open" (row "9 open" until run 16)); whether they are counted is the owner's decision. Conventions, tiers and timing
 as in `SECOND_DESCENT_SHEET.md`; commands run in `scripts/second_descent/`.
 
 **Theorem A** (`LAST_PAIR.md` §1; tier C): for `m = 627`, `n = 364`, `d = 521266`, the rational `t` with `d·Q₁(−it)`

@@ -1,0 +1,12 @@
+Written by an AI model, not read by a person.
+A: classes (r, s) mod 2^8 with r odd, s = 2 mod 4, a = 1 mod 16: 4096; symbol decided by the class: 4096; equal to -1: 0
+B: cases with |a| prime, k prime, all primes of b = 7 mod 8, r and |s| < 300: 1630 (number of primes of b: [(0, 2), (1, 715), (2, 780), (3, 133)])
+B: a = 9 mod 16: 793 cases; PARI (R, s) different from (0, 0): 0
+B: a = 1 mod 16: 837 cases; PARI R + s != 2 or (s = 2) != (closed form = -1): 0
+B: closed form -1 (rank 0): 427; closed form +1 (no conclusion): 410, of which PARI found two independent points: 9
+B: prime triples (|b| prime) among the cases: 699; disagreements with PARI: 0
+C: engine explore3/cassels.py on the first 250 cases with a = 1 mod 16: disagreements with the closed form: 0
+D: prime triples, the form of the law in p, q, k: failures 0
+D: Jacobi (|a|/|b|) = (-1/r) * sgn(a)^[s<0] (XF-2): 1628 cases, failures 0
+run time under 5 minutes
+# matches

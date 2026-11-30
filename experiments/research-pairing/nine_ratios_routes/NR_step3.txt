@@ -1,0 +1,54 @@
+Written by an AI model, not read by a person.
+ratio (719,161): |D_j| = [16, 16, 2, 32, 32], 524288 tuples
+  own test, primes [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 521, 719]
+  tuples left after each prime: 2:8192 3:2048 5:128 7:96 11:96 13:16 17:4 19:4 23:4 29:4 31:4 37:4 41:2 43:2 47:2 53:2 59:2 61:2 521:2 719:2
+  last prime that removes a tuple: 41
+  control (all primitive pairs modulo p^k, no scaling rule): p = 2: 24 decided patterns, 0 not matched, p = 3: 6 decided patterns, 0 not matched, p = 5: 24 decided patterns, 0 not matched, p = 7: 6 decided patterns, 0 not matched
+  tuples left: 2
+    (161i, 719i, 1, -1+1i, -1+1i)
+    (719, 161, 1i, -1+1i, -1+1i)
+  tau_0 (u, v) = (0, 1): (719, 161, 1i, -1+1i, -1+1i);  tau_infinity (1, 0): (161i, 719i, 1, -1+1i, -1+1i)
+  left == {tau_0, tau_infinity}, distinct: True;  delta_4 = i at tau_0 and 1 at tau_infinity (as NR-1 uses): True
+  repository, indep_class.py: tuples left 2; equal to the degenerate tuples: True; tuples: 719, 161, 1i, -1+1i, -1+1i | 161i, 719i, 1, -1+1i, -1+1i
+  repository, gauss_descent.py: tuples left 2 after primes up to 18397 (last change at p = 41); degenerate solutions present: kept
+  the two tuples of the own test and of indep_class.py are the same classes (products of entries are squares in Z[i]): True
+ratio (809,409): |D_j| = [8, 8, 2, 32, 32], 131072 tuples
+  own test, primes [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 409, 641, 809]
+  tuples left after each prime: 2:2048 3:512 5:64 7:32 11:32 13:8 17:4 19:4 23:4 29:2 31:2 37:2 41:2 43:2 47:2 53:2 59:2 61:2 409:2 641:2 809:2
+  last prime that removes a tuple: 29
+  control (all primitive pairs modulo p^k, no scaling rule): p = 2: 24 decided patterns, 0 not matched, p = 3: 5 decided patterns, 0 not matched, p = 5: 20 decided patterns, 0 not matched, p = 7: 6 decided patterns, 0 not matched
+  tuples left: 2
+    (409i, 809i, 1, 1+1i, 1+1i)
+    (809, 409, 1i, 1+1i, 1+1i)
+  tau_0 (u, v) = (0, 1): (809, 409, 1i, 1+1i, 1+1i);  tau_infinity (1, 0): (409i, 809i, 1, 1+1i, 1+1i)
+  left == {tau_0, tau_infinity}, distinct: True;  delta_4 = i at tau_0 and 1 at tau_infinity (as NR-1 uses): True
+  repository, indep_class.py: tuples left 2; equal to the degenerate tuples: True; tuples: 809, 409, 1i, 1+1i, 1+1i | 409i, 809i, 1, 1+1i, 1+1i
+  repository, gauss_descent.py: tuples left 2 after primes up to 809 (last change at p = 29); degenerate solutions present: kept
+  the two tuples of the own test and of indep_class.py are the same classes (products of entries are squares in Z[i]): True
+ratio (991,263): |D_j| = [8, 8, 2, 64, 64], 524288 tuples
+  own test, primes [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 263, 991]
+  tuples left after each prime: 2:8192 3:2048 5:256 7:192 11:48 13:8 17:4 19:4 23:4 29:4 31:4 37:2 41:2 43:2 47:2 53:2 59:2 61:2 263:2 991:2
+  last prime that removes a tuple: 37
+  control (all primitive pairs modulo p^k, no scaling rule): p = 2: 24 decided patterns, 0 not matched, p = 3: 5 decided patterns, 0 not matched, p = 5: 24 decided patterns, 0 not matched, p = 7: 6 decided patterns, 0 not matched
+  tuples left: 2
+    (263i, 991i, 1, 1+1i, 1+1i)
+    (991, 263, 1i, 1+1i, 1+1i)
+  tau_0 (u, v) = (0, 1): (991, 263, 1i, 1+1i, 1+1i);  tau_infinity (1, 0): (263i, 991i, 1, 1+1i, 1+1i)
+  left == {tau_0, tau_infinity}, distinct: True;  delta_4 = i at tau_0 and 1 at tau_infinity (as NR-1 uses): True
+  repository, indep_class.py: tuples left 2; equal to the degenerate tuples: True; tuples: 991, 263, 1i, 1+1i, 1+1i | 263i, 991i, 1, 1+1i, 1+1i
+  repository, gauss_descent.py: tuples left 2 after primes up to 991 (last change at p = 37); degenerate solutions present: kept
+  the two tuples of the own test and of indep_class.py are the same classes (products of entries are squares in Z[i]): True
+ratio (223,167): |D_j| = [8, 8, 2, 32, 32], 131072 tuples
+  own test, primes [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 167, 197, 223]
+  tuples left after each prime: 2:2048 3:512 5:16 7:8 11:8 13:8 17:4 19:4 23:4 29:4 31:4 37:2 41:2 43:2 47:2 53:2 59:2 61:2 167:2 197:2 223:2
+  last prime that removes a tuple: 37
+  control (all primitive pairs modulo p^k, no scaling rule): p = 2: 24 decided patterns, 0 not matched, p = 3: 5 decided patterns, 0 not matched, p = 5: 24 decided patterns, 0 not matched, p = 7: 6 decided patterns, 0 not matched
+  tuples left: 2
+    (167i, 223i, 1, 1+1i, 1+1i)
+    (223, 167, 1i, 1+1i, 1+1i)
+  tau_0 (u, v) = (0, 1): (223, 167, 1i, 1+1i, 1+1i);  tau_infinity (1, 0): (167i, 223i, 1, 1+1i, 1+1i)
+  left == {tau_0, tau_infinity}, distinct: True;  delta_4 = i at tau_0 and 1 at tau_infinity (as NR-1 uses): True
+  repository, indep_class.py: tuples left 2; equal to the degenerate tuples: True; tuples: 223, 167, 1i, 1+1i, 1+1i | 167i, 223i, 1, 1+1i, 1+1i
+  repository, gauss_descent.py: tuples left 2 after primes up to 397 (last change at p = 37); degenerate solutions present: kept
+  the two tuples of the own test and of indep_class.py are the same classes (products of entries are squares in Z[i]): True
+# matches

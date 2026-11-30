@@ -1,0 +1,7 @@
+v_13(m^2+n^2) = 1: 24 classes mod 13^2; verdicts (after refinement): {'pass': 0, 'fail': 24}; deepest precision used 13^2
+v_13(m^2+n^2) = 2: 24 classes mod 13^3; verdicts (after refinement): {'pass': 72, 'fail': 0}; deepest precision used 13^4
+v_13(m^2+n^2) = 3: 24 classes mod 13^4; verdicts (after refinement): {'pass': 24, 'fail': 0}; deepest precision used 13^4
+v_13(m^2+n^2) = 4: 24 classes mod 13^5; verdicts (after refinement): {'pass': 72, 'fail': 0}; deepest precision used 13^6
+v_13(m^2+n^2) = 5: 24 classes mod 13^6; verdicts (after refinement): {'pass': 24, 'fail': 0}; deepest precision used 13^6
+time 1.2 s
+# matches

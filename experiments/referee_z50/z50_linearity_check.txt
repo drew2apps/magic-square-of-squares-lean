@@ -1,0 +1,14 @@
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+Written by an AI model (z50), not read by a person.
+C2 k=6 p=3: E types ['conj2']/3 oo; 2E types ['conj2']/3 oo; v_p(log E) = [1, 1, 1, 4, 3]; v_p(log(2E) - 2 log E) = [16, 16, 16, 17, 16]
+C2 k=6 p=3: E types ['conj2']/3 oo; 3E types ['conj2']/3 oo; v_p(log E) = [1, 1, 1, 4, 3]; v_p(log(3E) - 3 log E) = [16, 16, 16, 17, 16]
+C2 k=6 p=3: E types ['conj2']/3 oo; 5E types ['conj2']/3 oo; v_p(log E) = [1, 1, 1, 4, 3]; v_p(log(5E) - 5 log E) = [15, 15, 15, 16, 15]
+D1 k=4 p=5: E types [1]/1 oo; 2E types [1]/1 oo; v_p(log E) = [1, 2, 1]; v_p(log(2E) - 2 log E) = [17, 17, 17]
+D1 k=4 p=5: E types [1]/1 oo; 3E types [1]/1 oo; v_p(log E) = [1, 2, 1]; v_p(log(3E) - 3 log E) = [19, 18, 17]
+D1 k=4 p=5: E types [1]/1 oo; 5E types [1]/1 oo; v_p(log E) = [1, 2, 1]; v_p(log(5E) - 5 log E) = [17, 17, 17]
+D1 k=6 p=13: E types [2]/1 oo; 2E types [2]/1 oo; v_p(log E) = [1, 1, 1, 1, 1]; v_p(log(2E) - 2 log E) = [17, 17, 17, 17, 17]
+D1 k=6 p=13: E types [2]/1 oo; 3E types [2]/1 oo; v_p(log E) = [1, 1, 1, 1, 1]; v_p(log(3E) - 3 log E) = [17, 17, 17, 17, 17]
+D1 k=6 p=13: E types [2]/1 oo; 5E types [2]/1 oo; v_p(log E) = [1, 1, 1, 1, 1]; v_p(log(5E) - 5 log E) = [17, 17, 17, 17, 17]
+C1 k=5 p=11: E types [2]/0 oo; 2E types [2]/0 oo; v_p(log E) = [1, 1, 1, 1]; v_p(log(2E) - 2 log E) = [50, 50, 50, 50]
+C1 k=5 p=11: E types [2]/0 oo; 3E types [2]/0 oo; v_p(log E) = [1, 1, 1, 1]; v_p(log(3E) - 3 log E) = [50, 50, 50, 50]
+C1 k=5 p=11: E types [2]/0 oo; 5E types [2]/0 oo; v_p(log E) = [1, 1, 1, 1]; v_p(log(5E) - 5 log E) = [50, 50, 50, 50]

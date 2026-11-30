@@ -1,0 +1,511 @@
+Written by an AI model, not read by a person.
+2 6 | (2, 6) (2, -5) (1, -6) | 2b
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (2, 10): strip III  III: r2 <= 19, |c_q| <= 363, values of |kappa| = r2^2 |c_q|^1 <= 363: 102
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (2, 10): strip III  III: r2 <= 19, |c_q| <= 363, values of |kappa| = r2^2 |c_q|^1 <= 363: 102
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (2, 10): strip III  III: r2 <= 19, |c_q| <= 363, values of |kappa| = r2^2 |c_q|^1 <= 363: 102
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (2, 10): strip III  III: r2 <= 19, |c_q| <= 363, values of |kappa| = r2^2 |c_q|^1 <= 363: 102
+3 4 | (3, 4) (3, -3) (2, -4) | 2b
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 6): cone  1 <= theta <= 3/2
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 6): cone  1 <= theta <= 3/2
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 6): cone  1 <= theta <= 3/2
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 6): cone  1 <= theta <= 3/2
+3 5 | (3, 5) (3, -4) (2, -5) | 2b
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 6): cone  4/3 <= theta <= 3/2
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 6): cone  4/3 <= theta <= 3/2
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 6): cone  4/3 <= theta <= 3/2
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 6): cone  4/3 <= theta <= 3/2
+3 5 | (3, -5) (3, 5) (2, -4) | 2a interior
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (2, 8): strip I  I: r1 <= 6, r2 <= 45, values of |kappa|: 45
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (2, 8): strip I  I: r1 <= 6, r2 <= 45, values of |kappa|: 45
+3 6 | (3, 6) (3, -5) (2, -6) | 2b
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 10): cone  5/3 <= theta <= 5/2
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 10): cone  5/3 <= theta <= 5/2
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 10): cone  5/3 <= theta <= 5/2
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 10): cone  5/3 <= theta <= 5/2
+3 6 | (3, 6) (3, -4) (2, -6) | 2b
+   (1, 1, 1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (4, 8): strip I  I: r1 <= 25, r2 <= 25, values of |kappa|: 25
+   (1, 1, -1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (4, 8): strip I  I: r1 <= 25, r2 <= 25, values of |kappa|: 25
+3 6 | (3, -6) (3, 6) (2, -5) | 2a interior
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (2, 8): strip I  I: r1 <= 5, r2 <= 27, values of |kappa|: 27
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (2, 8): strip I  I: r1 <= 5, r2 <= 27, values of |kappa|: 27
+4 3 | (4, 3) (4, -2) (3, -3) | 2b
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 4): cone  2/3 <= theta <= 1
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 4): cone  2/3 <= theta <= 1
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 4): cone  2/3 <= theta <= 1
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 4): cone  2/3 <= theta <= 1
+4 4 | (4, 4) (4, -3) (3, -4) | 2b
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 6): cone  3/4 <= theta <= 4/3
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 6): cone  3/4 <= theta <= 4/3
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 6): cone  3/4 <= theta <= 4/3
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 6): cone  3/4 <= theta <= 4/3
+4 4 | (4, -4) (4, 4) (3, -3) | 2a interior
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 8): cone  1 <= theta <= 4/3
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 8): cone  1 <= theta <= 4/3
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (8, 4): cone  3/4 <= theta <= 1
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (8, 4): cone  3/4 <= theta <= 1
+4 5 | (4, -5) (4, 5) (2, -4) | 2a interior
+   (1, 1, 1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 8): strip I/III  I: r1 <= 4, r2 <= 8, values of |kappa|: 13; III: r2 <= 8, |c_q| <= 75, values of |kappa| = r2^4 |c_q|^2 <= 5625: 27
+   (1, 1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 8): strip I/III  I: r1 <= 4, r2 <= 8, values of |kappa|: 13; III: r2 <= 8, |c_q| <= 75, values of |kappa| = r2^4 |c_q|^2 <= 5625: 27
+4 5 | (4, 5) (4, -4) (3, -5) | 2b
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 6): cone  1 <= theta <= 3/2
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 6): cone  1 <= theta <= 3/2
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 6): cone  1 <= theta <= 3/2
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 6): cone  1 <= theta <= 3/2
+4 5 | (4, 5) (4, -3) (3, -5) | 2b
+   (1, 1, 1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (6, 8): cone  4/3 <= theta <= 5/3
+   (1, 1, -1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (6, 8): cone  4/3 <= theta <= 5/3
+4 5 | (4, -5) (4, 5) (3, -4) | 2a interior
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 8): cone  1 <= theta <= 5/3
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 8): cone  1 <= theta <= 5/3
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (8, 4): strip III  III: r2 <= 6, |c_q| <= 1875, values of |kappa| = r2^4 |c_q|^1 <= 1875: 277
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (8, 4): strip III  III: r2 <= 6, |c_q| <= 1875, values of |kappa| = r2^4 |c_q|^1 <= 1875: 277
+4 5 | (4, -5) (4, 5) (3, -3) | 2a interior
+   (1, -1, 1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (8, 4): strip I  I: r1 <= 50, r2 <= 5, values of |kappa|: 50
+   (1, -1, -1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (8, 4): strip I  I: r1 <= 50, r2 <= 5, values of |kappa|: 50
+4 6 | (4, 6) (4, -5) (2, -6) | 2b
+   (1, 1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 10): strip III  III: r2 <= 19, |c_q| <= 363, values of |kappa| = r2^4 |c_q|^2 <= 131769: 102
+   (1, -1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 10): strip III  III: r2 <= 19, |c_q| <= 363, values of |kappa| = r2^4 |c_q|^2 <= 131769: 102
+4 6 | (4, 6) (4, -5) (3, -6) | 2b
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 10): cone  5/4 <= theta <= 2
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 10): cone  5/4 <= theta <= 2
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 10): cone  5/4 <= theta <= 2
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 10): cone  5/4 <= theta <= 2
+4 6 | (4, 6) (4, -4) (3, -6) | 2b
+   (1, 1, 1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (6, 8): cone  4/3 <= theta <= 2
+   (1, 1, -1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (6, 8): cone  4/3 <= theta <= 2
+4 6 | (4, -6) (4, 6) (3, -5) | 2a interior
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (2, 8): strip I/II  I: r1 <= 2, r2 <= 12, values of |kappa|: 12; II: r1 <= 2, |c_p| <= 192, values of |kappa| = r1^6 |c_p|^1 <= 192: 33
+      degrees (4, 8): cone  5/4 <= theta <= 2
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (2, 8): strip I/II  I: r1 <= 2, r2 <= 12, values of |kappa|: 12; II: r1 <= 2, |c_p| <= 192, values of |kappa| = r1^6 |c_p|^1 <= 192: 33
+      degrees (4, 8): cone  5/4 <= theta <= 2
+4 6 | (4, -6) (4, 6) (3, -4) | 2a interior
+   (1, 1, 1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (4, 8): strip I/II  I: r1 <= 2, r2 <= 4, values of |kappa|: 5; II: r1 <= 2, |c_p| <= 8, values of |kappa| = r1^6 |c_p|^2 <= 576: 4
+   (1, 1, -1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (4, 8): strip I/II  I: r1 <= 2, r2 <= 4, values of |kappa|: 5; II: r1 <= 2, |c_p| <= 8, values of |kappa| = r1^6 |c_p|^2 <= 576: 4
+   (1, -1, 1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (8, 4): strip I/III  I: r1 <= 18, r2 <= 3, values of |kappa|: 18; III: r2 <= 3, |c_q| <= 243, values of |kappa| = r2^4 |c_q|^1 <= 243: 44
+   (1, -1, -1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (8, 4): strip I/III  I: r1 <= 18, r2 <= 3, values of |kappa|: 18; III: r2 <= 3, |c_q| <= 243, values of |kappa| = r2^4 |c_q|^1 <= 243: 44
+5 3 | (5, 3) (5, -2) (4, -3) | 2b
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 4): cone  2/3 <= theta <= 3/4
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 4): cone  2/3 <= theta <= 3/4
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 4): cone  2/3 <= theta <= 3/4
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 4): cone  2/3 <= theta <= 3/4
+5 3 | (5, -3) (5, 3) (4, -2) | 2a interior
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (8, 2): strip I  I: r1 <= 45, r2 <= 6, values of |kappa|: 45
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (8, 2): strip I  I: r1 <= 45, r2 <= 6, values of |kappa|: 45
+5 4 | (5, 4) (5, -3) (3, -4) | 2b
+   (1, 1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (8, 6): cone  3/5 <= theta <= 3/4
+   (1, -1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (8, 6): cone  3/5 <= theta <= 3/4
+5 4 | (5, -4) (5, 4) (3, -3) | 2a interior
+   (1, 1, 1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 8): strip I  I: r1 <= 5, r2 <= 50, values of |kappa|: 50
+   (1, 1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 8): strip I  I: r1 <= 5, r2 <= 50, values of |kappa|: 50
+5 4 | (5, 4) (5, -3) (4, -4) | 2b
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 6): cone  2/3 <= theta <= 1
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 6): cone  2/3 <= theta <= 1
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 6): cone  2/3 <= theta <= 1
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 6): cone  2/3 <= theta <= 1
+5 4 | (5, -4) (5, 4) (4, -3) | 2a interior
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 8): strip II  II: r1 <= 6, |c_p| <= 1875, values of |kappa| = r1^4 |c_p|^1 <= 1875: 277
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 8): strip II  II: r1 <= 6, |c_p| <= 1875, values of |kappa| = r1^4 |c_p|^1 <= 1875: 277
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (8, 4): cone  3/5 <= theta <= 1
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (8, 4): cone  3/5 <= theta <= 1
+5 4 | (5, -4) (5, 4) (4, -2) | 2a interior
+   (1, -1, 1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (8, 4): strip I/II  I: r1 <= 8, r2 <= 4, values of |kappa|: 13; II: r1 <= 8, |c_p| <= 75, values of |kappa| = r1^4 |c_p|^2 <= 5625: 27
+   (1, -1, -1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (8, 4): strip I/II  I: r1 <= 8, r2 <= 4, values of |kappa|: 13; II: r1 <= 8, |c_p| <= 75, values of |kappa| = r1^4 |c_p|^2 <= 5625: 27
+5 5 | (5, 5) (5, -4) (3, -5) | 2b
+   (1, 1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (8, 6): bounded  theta >= 4/5 and <= 3/4
+   (1, -1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (8, 6): bounded  theta >= 4/5 and <= 3/4
+5 5 | (5, 5) (5, -3) (3, -5) | 2b
+   (1, 1, -1) (j, h) = (2, 2); alternatives not closed by inequalities:
+      degrees (8, 8): strip I  I: r1 <= 2, r2 <= 2, values of |kappa|: 3
+5 5 | (5, -5) (5, 5) (3, -4) | 2a interior
+   (1, 1, 1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 8): strip I  I: r1 <= 11, r2 <= 125, values of |kappa|: 125
+   (1, 1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 8): strip I  I: r1 <= 11, r2 <= 125, values of |kappa|: 125
+5 5 | (5, 5) (5, -4) (4, -5) | 2b
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 6): cone  4/5 <= theta <= 5/4
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 6): cone  4/5 <= theta <= 5/4
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 6): cone  4/5 <= theta <= 5/4
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 6): cone  4/5 <= theta <= 5/4
+5 5 | (5, 5) (5, -3) (4, -5) | 2b
+   (1, 1, 1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (6, 8): bounded  theta >= 4/3 and <= 5/4
+   (1, 1, -1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (6, 8): bounded  theta >= 4/3 and <= 5/4
+5 5 | (5, -5) (5, 5) (4, -4) | 2a interior
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 8): cone  1 <= theta <= 5/4
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 8): cone  1 <= theta <= 5/4
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (8, 4): cone  4/5 <= theta <= 1
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (8, 4): cone  4/5 <= theta <= 1
+5 5 | (5, -5) (5, 5) (4, -3) | 2a interior
+   (1, -1, 1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (8, 4): strip I  I: r1 <= 125, r2 <= 11, values of |kappa|: 125
+   (1, -1, -1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (8, 4): strip I  I: r1 <= 125, r2 <= 11, values of |kappa|: 125
+5 6 | (5, 6) (5, -5) (3, -6) | 2b
+   (1, 1, 1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 10): cone  1 <= theta <= 5/4
+   (1, 1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (8, 10): cone  1 <= theta <= 5/4
+   (1, -1, 1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 10): cone  1 <= theta <= 5/4
+   (1, -1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (8, 10): cone  1 <= theta <= 5/4
+5 6 | (5, 6) (5, -4) (3, -6) | 2b
+   (1, 1, -1) (j, h) = (2, 2); alternatives not closed by inequalities:
+      degrees (8, 8): strip I  I: r1 <= 10, r2 <= 7, values of |kappa|: 10
+5 6 | (5, -6) (5, 6) (3, -5) | 2a interior
+   (1, 1, 1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 8): strip I/III  I: r1 <= 8, r2 <= 4, values of |kappa|: 19; III: r2 <= 4, |c_q| <= 46, values of |kappa| = r2^5 |c_q|^2 <= 2187: 13
+   (1, 1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 8): strip I/III  I: r1 <= 8, r2 <= 4, values of |kappa|: 19; III: r2 <= 4, |c_q| <= 46, values of |kappa| = r2^5 |c_q|^2 <= 2187: 13
+5 6 | (5, 6) (5, -5) (4, -6) | 2b
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 10): cone  1 <= theta <= 3/2
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 10): cone  1 <= theta <= 3/2
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 10): cone  1 <= theta <= 3/2
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (6, 10): cone  1 <= theta <= 3/2
+5 6 | (5, 6) (5, -4) (4, -6) | 2b
+   (1, 1, 1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (6, 8): cone  4/3 <= theta <= 3/2
+   (1, 1, -1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (6, 8): cone  4/3 <= theta <= 3/2
+   (1, -1, 1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (6, 4): bounded  theta >= 4/3 and <= 1
+   (1, -1, -1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (6, 4): bounded  theta >= 4/3 and <= 1
+5 6 | (5, -6) (5, 6) (4, -5) | 2a interior
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 4): strip I/III  I: r1 <= 10, r2 <= 2, values of |kappa|: 10; III: r2 <= 2, |c_q| <= 96, values of |kappa| = r2^5 |c_q|^1 <= 96: 17
+      degrees (4, 8): cone  1 <= theta <= 3/2
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 4): strip I/III  I: r1 <= 10, r2 <= 2, values of |kappa|: 10; III: r2 <= 2, |c_q| <= 96, values of |kappa| = r2^5 |c_q|^1 <= 96: 17
+      degrees (4, 8): cone  1 <= theta <= 3/2
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (8, 4): strip III  III: r2 <= 3, |c_q| <= 729, values of |kappa| = r2^5 |c_q|^1 <= 729: 108
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (8, 4): strip III  III: r2 <= 3, |c_q| <= 729, values of |kappa| = r2^5 |c_q|^1 <= 729: 108
+5 6 | (5, -6) (5, 6) (4, -4) | 2a interior
+   (1, -1, 1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (8, 4): strip I  I: r1 <= 45, r2 <= 6, values of |kappa|: 45
+   (1, -1, -1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (8, 4): strip I  I: r1 <= 45, r2 <= 6, values of |kappa|: 45
+6 2 | (6, 2) (6, -1) (5, -2) | 2b
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (10, 2): strip II  II: r1 <= 19, |c_p| <= 363, values of |kappa| = r1^2 |c_p|^1 <= 363: 102
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (10, 2): strip II  II: r1 <= 19, |c_p| <= 363, values of |kappa| = r1^2 |c_p|^1 <= 363: 102
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (10, 2): strip II  II: r1 <= 19, |c_p| <= 363, values of |kappa| = r1^2 |c_p|^1 <= 363: 102
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (10, 2): strip II  II: r1 <= 19, |c_p| <= 363, values of |kappa| = r1^2 |c_p|^1 <= 363: 102
+6 3 | (6, 3) (6, -2) (4, -3) | 2b
+   (1, 1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (8, 4): strip I  I: r1 <= 25, r2 <= 25, values of |kappa|: 25
+   (1, -1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (8, 4): strip I  I: r1 <= 25, r2 <= 25, values of |kappa|: 25
+6 3 | (6, 3) (6, -2) (5, -3) | 2b
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (10, 4): cone  2/5 <= theta <= 3/5
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (10, 4): cone  2/5 <= theta <= 3/5
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (10, 4): cone  2/5 <= theta <= 3/5
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (10, 4): cone  2/5 <= theta <= 3/5
+6 3 | (6, -3) (6, 3) (5, -2) | 2a interior
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (8, 2): strip I  I: r1 <= 27, r2 <= 5, values of |kappa|: 27
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (8, 2): strip I  I: r1 <= 27, r2 <= 5, values of |kappa|: 27
+6 4 | (6, 4) (6, -3) (4, -4) | 2b
+   (1, 1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (8, 6): cone  1/2 <= theta <= 3/4
+   (1, -1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (8, 6): cone  1/2 <= theta <= 3/4
+6 4 | (6, -4) (6, 4) (4, -3) | 2a interior
+   (1, 1, 1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 8): strip I/II  I: r1 <= 3, r2 <= 18, values of |kappa|: 18; II: r1 <= 3, |c_p| <= 243, values of |kappa| = r1^4 |c_p|^1 <= 243: 44
+   (1, 1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 8): strip I/II  I: r1 <= 3, r2 <= 18, values of |kappa|: 18; II: r1 <= 3, |c_p| <= 243, values of |kappa| = r1^4 |c_p|^1 <= 243: 44
+   (1, -1, 1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (8, 4): strip I/III  I: r1 <= 4, r2 <= 2, values of |kappa|: 5; III: r2 <= 2, |c_q| <= 8, values of |kappa| = r2^6 |c_q|^2 <= 576: 4
+   (1, -1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (8, 4): strip I/III  I: r1 <= 4, r2 <= 2, values of |kappa|: 5; III: r2 <= 2, |c_q| <= 8, values of |kappa| = r2^6 |c_q|^2 <= 576: 4
+6 4 | (6, 4) (6, -3) (5, -4) | 2b
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (10, 6): cone  1/2 <= theta <= 4/5
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (10, 6): cone  1/2 <= theta <= 4/5
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (10, 6): cone  1/2 <= theta <= 4/5
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (10, 6): cone  1/2 <= theta <= 4/5
+6 4 | (6, 4) (6, -2) (5, -4) | 2b
+   (1, 1, 1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (10, 4): strip II  II: r1 <= 19, |c_p| <= 363, values of |kappa| = r1^4 |c_p|^2 <= 131769: 102
+   (1, 1, -1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (10, 4): strip II  II: r1 <= 19, |c_p| <= 363, values of |kappa| = r1^4 |c_p|^2 <= 131769: 102
+6 4 | (6, -4) (6, 4) (5, -3) | 2a interior
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (8, 2): strip I/III  I: r1 <= 12, r2 <= 2, values of |kappa|: 12; III: r2 <= 2, |c_q| <= 192, values of |kappa| = r2^6 |c_q|^1 <= 192: 33
+      degrees (8, 4): cone  1/2 <= theta <= 4/5
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (8, 2): strip I/III  I: r1 <= 12, r2 <= 2, values of |kappa|: 12; III: r2 <= 2, |c_q| <= 192, values of |kappa| = r2^6 |c_q|^1 <= 192: 33
+      degrees (8, 4): cone  1/2 <= theta <= 4/5
+6 5 | (6, 5) (6, -4) (4, -5) | 2b
+   (1, 1, 1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 6): bounded  theta >= 1 and <= 3/4
+   (1, 1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (8, 6): cone  2/3 <= theta <= 3/4
+   (1, -1, 1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 6): bounded  theta >= 1 and <= 3/4
+   (1, -1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (8, 6): cone  2/3 <= theta <= 3/4
+6 5 | (6, 5) (6, -3) (4, -5) | 2b
+   (1, 1, -1) (j, h) = (2, 2); alternatives not closed by inequalities:
+      degrees (8, 8): strip I  I: r1 <= 7, r2 <= 10, values of |kappa|: 10
+6 5 | (6, -5) (6, 5) (4, -4) | 2a interior
+   (1, 1, 1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 8): strip I  I: r1 <= 6, r2 <= 45, values of |kappa|: 45
+   (1, 1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 8): strip I  I: r1 <= 6, r2 <= 45, values of |kappa|: 45
+6 5 | (6, 5) (6, -4) (5, -5) | 2b
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (10, 6): cone  2/3 <= theta <= 1
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (10, 6): cone  2/3 <= theta <= 1
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (10, 6): cone  2/3 <= theta <= 1
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (10, 6): cone  2/3 <= theta <= 1
+6 5 | (6, 5) (6, -3) (5, -5) | 2b
+   (1, 1, 1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (10, 8): cone  4/5 <= theta <= 1
+   (1, 1, -1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (10, 8): cone  4/5 <= theta <= 1
+   (1, -1, 1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (10, 4): cone  4/5 <= theta <= 1
+   (1, -1, -1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (10, 4): cone  4/5 <= theta <= 1
+6 5 | (6, -5) (6, 5) (5, -4) | 2a interior
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 8): strip II  II: r1 <= 3, |c_p| <= 729, values of |kappa| = r1^5 |c_p|^1 <= 729: 108
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 8): strip II  II: r1 <= 3, |c_p| <= 729, values of |kappa| = r1^5 |c_p|^1 <= 729: 108
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 4): strip I/II  I: r1 <= 2, r2 <= 10, values of |kappa|: 10; II: r1 <= 2, |c_p| <= 96, values of |kappa| = r1^5 |c_p|^1 <= 96: 17
+      degrees (8, 4): cone  2/3 <= theta <= 1
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 4): strip I/II  I: r1 <= 2, r2 <= 10, values of |kappa|: 10; II: r1 <= 2, |c_p| <= 96, values of |kappa| = r1^5 |c_p|^1 <= 96: 17
+      degrees (8, 4): cone  2/3 <= theta <= 1
+6 5 | (6, -5) (6, 5) (5, -3) | 2a interior
+   (1, -1, 1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (8, 4): strip I/II  I: r1 <= 4, r2 <= 8, values of |kappa|: 19; II: r1 <= 4, |c_p| <= 46, values of |kappa| = r1^5 |c_p|^2 <= 2187: 13
+   (1, -1, -1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (8, 4): strip I/II  I: r1 <= 4, r2 <= 8, values of |kappa|: 19; II: r1 <= 4, |c_p| <= 46, values of |kappa| = r1^5 |c_p|^2 <= 2187: 13
+6 6 | (6, 6) (6, -5) (3, -6) | 2b
+   (1, 1, 1) (j, h) = (3, 1); alternatives not closed by inequalities:
+      degrees (6, 10): strip III  III: r2 <= 19, |c_q| <= 363, values of |kappa| = r2^6 |c_q|^3 <= 47832147: 102
+   (1, 1, -1) (j, h) = (3, 1); alternatives not closed by inequalities:
+      degrees (6, 10): strip III  III: r2 <= 19, |c_q| <= 363, values of |kappa| = r2^6 |c_q|^3 <= 47832147: 102
+   (1, -1, 1) (j, h) = (3, 1); alternatives not closed by inequalities:
+      degrees (6, 10): strip III  III: r2 <= 19, |c_q| <= 363, values of |kappa| = r2^6 |c_q|^3 <= 47832147: 102
+   (1, -1, -1) (j, h) = (3, 1); alternatives not closed by inequalities:
+      degrees (6, 10): strip III  III: r2 <= 19, |c_q| <= 363, values of |kappa| = r2^6 |c_q|^3 <= 47832147: 102
+6 6 | (6, 6) (6, -5) (4, -6) | 2b
+   (1, 1, 1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 10): cone  1 <= theta <= 5/4
+   (1, 1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (8, 10): cone  5/6 <= theta <= 5/4
+   (1, -1, 1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 10): cone  1 <= theta <= 5/4
+   (1, -1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (8, 10): cone  5/6 <= theta <= 5/4
+6 6 | (6, 6) (6, -4) (4, -6) | 2b
+   (1, 1, -1) (j, h) = (2, 2); alternatives not closed by inequalities:
+      degrees (8, 8): strip I  I: r1 <= 25, r2 <= 25, values of |kappa|: 25
+6 6 | (6, -6) (6, 6) (4, -5) | 2a interior
+   (1, 1, 1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 8): strip I  I: r1 <= 5, r2 <= 27, values of |kappa|: 27
+   (1, 1, -1) (j, h) = (2, 1); alternatives not closed by inequalities:
+      degrees (4, 8): strip I  I: r1 <= 5, r2 <= 27, values of |kappa|: 27
+6 6 | (6, 6) (6, -5) (5, -6) | 2b
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (10, 10): cone  5/6 <= theta <= 6/5
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (10, 10): cone  5/6 <= theta <= 6/5
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (10, 10): cone  5/6 <= theta <= 6/5
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (10, 10): cone  5/6 <= theta <= 6/5
+6 6 | (6, 6) (6, -4) (5, -6) | 2b
+   (1, 1, 1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (10, 8): cone  4/5 <= theta <= 6/5
+   (1, 1, -1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (10, 8): cone  4/5 <= theta <= 6/5
+   (1, -1, 1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (10, 4): cone  4/5 <= theta <= 1
+   (1, -1, -1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (10, 4): cone  4/5 <= theta <= 1
+6 6 | (6, 6) (6, -3) (5, -6) | 2b
+   (1, 1, 1) (j, h) = (1, 3); alternatives not closed by inequalities:
+      degrees (10, 6): strip II  II: r1 <= 19, |c_p| <= 363, values of |kappa| = r1^6 |c_p|^3 <= 47832147: 102
+   (1, 1, -1) (j, h) = (1, 3); alternatives not closed by inequalities:
+      degrees (10, 6): strip II  II: r1 <= 19, |c_p| <= 363, values of |kappa| = r1^6 |c_p|^3 <= 47832147: 102
+   (1, -1, 1) (j, h) = (1, 3); alternatives not closed by inequalities:
+      degrees (10, 6): strip II  II: r1 <= 19, |c_p| <= 363, values of |kappa| = r1^6 |c_p|^3 <= 47832147: 102
+   (1, -1, -1) (j, h) = (1, 3); alternatives not closed by inequalities:
+      degrees (10, 6): strip II  II: r1 <= 19, |c_p| <= 363, values of |kappa| = r1^6 |c_p|^3 <= 47832147: 102
+6 6 | (6, -6) (6, 6) (5, -5) | 2a interior
+   (1, 1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 4): strip I  I: r1 <= 6, r2 <= 6, values of |kappa|: 6
+      degrees (4, 8): cone  1 <= theta <= 6/5
+   (1, 1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 4): strip I  I: r1 <= 6, r2 <= 6, values of |kappa|: 6
+      degrees (4, 8): cone  1 <= theta <= 6/5
+   (1, -1, 1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 4): strip I  I: r1 <= 6, r2 <= 6, values of |kappa|: 6
+      degrees (8, 4): cone  5/6 <= theta <= 1
+   (1, -1, -1) (j, h) = (1, 1); alternatives not closed by inequalities:
+      degrees (4, 4): strip I  I: r1 <= 6, r2 <= 6, values of |kappa|: 6
+      degrees (8, 4): cone  5/6 <= theta <= 1
+6 6 | (6, -6) (6, 6) (5, -4) | 2a interior
+   (1, -1, 1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (8, 4): strip I  I: r1 <= 27, r2 <= 5, values of |kappa|: 27
+   (1, -1, -1) (j, h) = (1, 2); alternatives not closed by inequalities:
+      degrees (8, 4): strip I  I: r1 <= 27, r2 <= 5, values of |kappa|: 27
+
+supports (interior, 2b) in the list: 66  open sign patterns: 196
+alternatives by status: {'C2': 4, 'bounded': 8, 'cone': 112, 'proof': 693, 'strip I': 36, 'strip I/II': 12, 'strip I/III': 12, 'strip II': 14, 'strip III': 14}
+open patterns by worst alternative: {'cone': 112, 'strip only': 76, 'bounded only': 8}
+open patterns by (shape, j, h): {('2a', 1, 1): 40, ('2a', 1, 2): 16, ('2a', 2, 1): 16, ('2b', 1, 1): 68, ('2b', 1, 2): 22, ('2b', 1, 3): 4, ('2b', 2, 1): 22, ('2b', 2, 2): 4, ('2b', 3, 1): 4}
+supports with a genuine cone in some open pattern: 34
+supports with no genuine cone (strips or bounded alternatives only): 32
+    2 6 | (2, 6) (2, -5) (1, -6) | 2b
+    3 5 | (3, -5) (3, 5) (2, -4) | 2a interior
+    3 6 | (3, 6) (3, -4) (2, -6) | 2b
+    3 6 | (3, -6) (3, 6) (2, -5) | 2a interior
+    4 5 | (4, -5) (4, 5) (2, -4) | 2a interior
+    4 5 | (4, -5) (4, 5) (3, -3) | 2a interior
+    4 6 | (4, 6) (4, -5) (2, -6) | 2b
+    4 6 | (4, -6) (4, 6) (3, -4) | 2a interior
+    5 3 | (5, -3) (5, 3) (4, -2) | 2a interior
+    5 4 | (5, -4) (5, 4) (3, -3) | 2a interior
+    5 4 | (5, -4) (5, 4) (4, -2) | 2a interior
+    5 5 | (5, 5) (5, -4) (3, -5) | 2b
+    5 5 | (5, 5) (5, -3) (3, -5) | 2b
+    5 5 | (5, -5) (5, 5) (3, -4) | 2a interior
+    5 5 | (5, 5) (5, -3) (4, -5) | 2b
+    5 5 | (5, -5) (5, 5) (4, -3) | 2a interior
+    5 6 | (5, 6) (5, -4) (3, -6) | 2b
+    5 6 | (5, -6) (5, 6) (3, -5) | 2a interior
+    5 6 | (5, -6) (5, 6) (4, -4) | 2a interior
+    6 2 | (6, 2) (6, -1) (5, -2) | 2b
+    6 3 | (6, 3) (6, -2) (4, -3) | 2b
+    6 3 | (6, -3) (6, 3) (5, -2) | 2a interior
+    6 4 | (6, -4) (6, 4) (4, -3) | 2a interior
+    6 4 | (6, 4) (6, -2) (5, -4) | 2b
+    6 5 | (6, 5) (6, -3) (4, -5) | 2b
+    6 5 | (6, -5) (6, 5) (4, -4) | 2a interior
+    6 5 | (6, -5) (6, 5) (5, -3) | 2a interior
+    6 6 | (6, 6) (6, -5) (3, -6) | 2b
+    6 6 | (6, 6) (6, -4) (4, -6) | 2b
+    6 6 | (6, -6) (6, 6) (4, -5) | 2a interior
+    6 6 | (6, 6) (6, -3) (5, -6) | 2b
+    6 6 | (6, -6) (6, 6) (5, -4) | 2a interior
+# matches

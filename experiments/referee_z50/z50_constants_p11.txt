@@ -1,0 +1,23 @@
+Written by an AI model (z50), not read by a person.
+C1 k=5, p = 11: base D1 = [(-3,1) - oo], D2 = [(0, .) - oo]
+  relation lattice index 21627, LLL basis [[-31, 72], [-250, -117]]
+  relations used [(31, -72), (-281, -45)]
+  minor valuation 2; annihilator basis mod p: [[7, 5, 1, 0], [6, 0, 0, 1]]  [28.3s]
+    disk ('A', 0, 2): known rational point; omega-bar nonzero: True -> K
+    disk ('A', 0, 9): known rational point; omega-bar nonzero: True -> K
+    disk ('A', 1, 2): x0 = 1, f(x0) = 3029 = 1^2*3029; m, c1, c2 = 1, -7, -4; E: 0 near oo, pairs [2]; v_p(int_oo^Q omega) = [1, 2]; -> EMPTY (first-order system inconsistent)  [0.1s]
+    disk ('A', 1, 9): x0 = 1, f(x0) = 3029 = 1^2*3029; m, c1, c2 = 1, 7, 4; E: 0 near oo, pairs [2]; v_p(int_oo^Q omega) = [1, 2]; -> EMPTY (first-order system inconsistent)  [0.1s]
+    disk ('A', 2, 2): x0 = 2, f(x0) = 87366 = 1^2*87366; m, c1, c2 = 1, -289, 4; E: 0 near oo, pairs [2]; v_p(int_oo^Q omega) = [1, 1]; -> EMPTY (first-order system inconsistent)  [32.5s]
+    disk ('A', 2, 9): x0 = 2, f(x0) = 87366 = 1^2*87366; m, c1, c2 = 1, 289, -4; E: 0 near oo, pairs [2]; v_p(int_oo^Q omega) = [1, 1]; -> EMPTY (first-order system inconsistent)  [30.2s]
+    disk ('A', 5, 2): x0 = 5, f(x0) = 25425129 = 1^2*25425129; m, c1, c2 = 1, -438, -9; E: 0 near oo, pairs [1, 1]; v_p(int_oo^Q omega) = [1, 1]; -> EMPTY (first-order system inconsistent)  [81.3s]
+    disk ('A', 5, 9): x0 = 5, f(x0) = 25425129 = 1^2*25425129; m, c1, c2 = 1, -155, -9; E: 2 near oo, pairs [1]; v_p(int_oo^Q omega) = [1, 1]; -> EMPTY (first-order system inconsistent)  [5.8s]
+    disk ('A', 6, 2): x0 = -5, f(x0) = -15121 = 1^2*-15121; m, c1, c2 = 1, -15, 5; E: 0 near oo, pairs [1, 1]; v_p(int_oo^Q omega) = [1, 1]; -> EMPTY (first-order system inconsistent)  [0.1s]
+    disk ('A', 6, 9): x0 = -5, f(x0) = -15121 = 1^2*-15121; m, c1, c2 = 1, 15, -5; E: 0 near oo, pairs [1, 1]; v_p(int_oo^Q omega) = [1, 1]; -> EMPTY (first-order system inconsistent)  [0.1s]
+    disk ('A', 7, 5): x0 = -4, f(x0) = -96 = 4^2*-6; m, c1, c2 = 1, 33, 5; E: 0 near oo, pairs [1, 'conj2']; v_p(int_oo^Q omega) = [1, 1]; -> EMPTY (first-order system inconsistent)  [0.2s]
+    disk ('A', 7, 6): x0 = -4, f(x0) = -96 = 4^2*-6; m, c1, c2 = 1, -33, -5; E: 0 near oo, pairs [1, 'conj2']; v_p(int_oo^Q omega) = [1, 1]; -> EMPTY (first-order system inconsistent)  [0.2s]
+    disk ('A', 8, 1): known rational point; omega-bar nonzero: True -> K
+    disk ('A', 8, 10): known rational point; omega-bar nonzero: True -> K
+    disk ('A', 10, 5): x0 = -1, f(x0) = 3 = 1^2*3; m, c1, c2 = 1, -114, -4; E: 0 near oo, pairs [2]; v_p(int_oo^Q omega) = [1, 1]; -> EMPTY (first-order system inconsistent)  [2.0s]
+    disk ('A', 10, 6): x0 = -1, f(x0) = 3 = 1^2*3; m, c1, c2 = 1, 114, 4; E: 0 near oo, pairs [2]; v_p(int_oo^Q omega) = [1, 1]; -> EMPTY (first-order system inconsistent)  [1.9s]
+    disk ('inf', None, None): known point oo; omega-bar nonzero: True -> K
+  RESULT p = 11: C1(Q) = {oo, (-3,+-1), (0,+-2)} (every disk decided)  [182.8s]

@@ -1,0 +1,9 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+# Written by an AI model (X7), not read by a person.
+K=5 m=4: y^2 = (x+2) Dt(x), genus 5; gcd #J(F_l) over 58 odd good primes among the first 60 primes = 4
+   first values #J(F_l): [(3, 128), (5, 1892), (7, 12812), (11, 216832), (13, 487808), (17, 1366000)]
+   N*P != 0: P has infinite order, rank J(Q) >= 1
+K=6 m=5: y^2 = (x+2) Dt(x), genus 6; gcd #J(F_l) over 57 odd good primes among the first 60 primes = 4
+   first values #J(F_l): [(3, 1024), (7, 77544), (11, 1837440), (13, 4865640), (17, 20535852), (19, 31880016)]
+   N*P != 0: P has infinite order, rank J(Q) >= 1
+# end

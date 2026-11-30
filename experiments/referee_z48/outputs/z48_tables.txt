@@ -1,0 +1,20 @@
+prodA.cfg: wheel moduli [4, 25, 7, 13, 17, 29, 37, 41, 61]; 91 test primes
+  TEST tables: 5724 zero entries, all FAIL by z48: True; entries 1 that z48 finds FAIL: 0
+  wheel 13: 4 classes kept, 10 left out; left out and not FAIL (13: m^2+n^2 residues excepted): []; kept and not PASS: []
+  wheel 17: 6 classes kept, 12 left out; left out and not FAIL (13: m^2+n^2 residues excepted): []; kept and not PASS: []
+  wheel 29: 10 classes kept, 20 left out; left out and not FAIL (13: m^2+n^2 residues excepted): []; kept and not PASS: []
+  wheel 37: 10 classes kept, 28 left out; left out and not FAIL (13: m^2+n^2 residues excepted): []; kept and not PASS: []
+  wheel 41: 14 classes kept, 28 left out; left out and not FAIL (13: m^2+n^2 residues excepted): []; kept and not PASS: []
+  wheel 61: 18 classes kept, 44 left out; left out and not FAIL (13: m^2+n^2 residues excepted): []; kept and not PASS: []
+prodB.cfg: wheel moduli [4, 25, 7, 169, 17, 29, 37, 41, 61]; 91 test primes
+  TEST tables: 5724 zero entries, all FAIL by z48: True; entries 1 that z48 finds FAIL: 0
+  wheel 17: 6 classes kept, 12 left out; left out and not FAIL (13: m^2+n^2 residues excepted): []; kept and not PASS: []
+  wheel 29: 10 classes kept, 20 left out; left out and not FAIL (13: m^2+n^2 residues excepted): []; kept and not PASS: []
+  wheel 37: 10 classes kept, 28 left out; left out and not FAIL (13: m^2+n^2 residues excepted): []; kept and not PASS: []
+  wheel 41: 14 classes kept, 28 left out; left out and not FAIL (13: m^2+n^2 residues excepted): []; kept and not PASS: []
+  wheel 61: 18 classes kept, 44 left out; left out and not FAIL (13: m^2+n^2 residues excepted): []; kept and not PASS: []
+untested table primes: 90 (all-ones tables); FAIL residues there by z48: 0
+residues UNDEC at depth 1 (prime: count): {13: 2}
+depth-1 verdicts vs z48_local.passes on random lifts: 182 checks, 0 differ
+time 29.6 s
+# matches

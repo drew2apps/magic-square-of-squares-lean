@@ -1,0 +1,6 @@
+2 distinct coprime survivors of the table primes in lg_sieve_out/surv_*.txt
+  (4, 3) DEGENERATE: passes the closed forms at all 3 bad primes > 7 and every good prime in the window; ll_lib and exact_local at 239 primes: all pass
+  (224032728, 55281971): fails at bad prime 3443893 of m2-n2
+ratios passing everything: [(4, 3, True)]
+non-degenerate ratios passing everything: 0
+# matches

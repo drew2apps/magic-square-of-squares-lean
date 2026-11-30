@@ -1,0 +1,39 @@
+(a) identities v^k * factor(s0) = const * form: all 8 hold (sympy, symbolic in m, n, u, v)
+
+(991,263) S = 2*725^2; indep_class.txt block found: True
+   indep_class.txt tuples left: ['(991, 263, 1i, 1+1i, 1+1i)', '(263i, 991i, 1, 1+1i, 1+1i)']
+   degenerate tuples computed here = the two tuples of indep_class.txt (classes in K*/K*^2)
+   Q=1235  case t=0  : class = 263 (Q(0) = {263: 1, 991: 2}, lc = {263: 2, 991: 1}); X9 d = 263: agrees;  class in the other case: 991
+   Q=1346  case t=inf: class = 263 (Q(0) = {263: 2, 991: 1}, lc = {263: 1, 991: 2}); X9 d = 263: agrees;  class in the other case: 991
+   Q=1236  case t=0  : class = 263 (Q(0) = {263: 1, 991: 2}, lc = {263: 2, 991: 1}); X9 d = 263: agrees;  class in the other case: 991
+   Q=1345  case t=inf: class = 263 (Q(0) = {263: 2, 991: 1}, lc = {263: 1, 991: 2}); X9 d = 263: agrees;  class in the other case: 991
+   Q=+35   case t=0  : class = 526 (Q(0) = {2: 1, 5: 4, 29: 2, 263: 1}, lc = {2: 1, 5: 4, 29: 2, 991: 1}); X9 d = 526: agrees;  class in the other case: 1982
+   Q=+25   case t=inf: class = 526 (Q(0) = {2: 1, 5: 4, 29: 2, 991: 1}, lc = {2: 1, 5: 4, 29: 2, 263: 1}); X9 d = 526: agrees;  class in the other case: 1982
+
+(719,161) S = 2*521^2; indep_class.txt block found: True
+   indep_class.txt tuples left: ['(719, 161, 1i, -1+1i, -1+1i)', '(161i, 719i, 1, -1+1i, -1+1i)']
+   degenerate tuples computed here = the two tuples of indep_class.txt (classes in K*/K*^2)
+   Q=+35   case t=0  : class = 322 (Q(0) = {2: 1, 7: 1, 23: 1, 521: 2}, lc = {2: 1, 521: 2, 719: 1}); X9 d = 322: agrees;  class in the other case: 1438
+   Q=+25   case t=inf: class = 322 (Q(0) = {2: 1, 521: 2, 719: 1}, lc = {2: 1, 7: 1, 23: 1, 521: 2}); X9 d = 322: agrees;  class in the other case: 1438
+   Q=+45   case t=0  : class = 322 (Q(0) = {2: 1, 7: 1, 23: 1, 521: 2}, lc = {2: 1, 521: 2, 719: 1}); X9 d = 322: agrees;  class in the other case: 1438
+   Q=+15   case t=inf: class = 322 (Q(0) = {2: 1, 521: 2, 719: 1}, lc = {2: 1, 7: 1, 23: 1, 521: 2}); X9 d = 322: agrees;  class in the other case: 1438
+
+(809,409) S = 2*641^2; indep_class.txt block found: True
+   indep_class.txt tuples left: ['(809, 409, 1i, 1+1i, 1+1i)', '(409i, 809i, 1, 1+1i, 1+1i)']
+   Q=1345  case t=0  : class = 809 (Q(0) = {409: 2, 809: 1}, lc = {409: 1, 809: 2}); X9 d = 809: agrees;  class in the other case: 409
+   Q=1236  case t=inf: class = 809 (Q(0) = {409: 1, 809: 2}, lc = {409: 2, 809: 1}); X9 d = 809: agrees;  class in the other case: 409
+
+(d) maps between the two cases:
+   1235(s->-1/s) * s^4 = +1*1346
+   1235(s->1/s) * s^4 = +1*2345
+   1236(s->-1/s) * s^4 = -1*1345
+   1236(s->1/s) * s^4 = -1*2346
+   +35(s->-1/s) * s^4 = -1*-16
+   +35(s->1/s) * s^4 = -1*+25
+   +45(s->-1/s) * s^4 = +1*-26
+   +45(s->1/s) * s^4 = +1*+15
+
+(e) forms at (v,u) = unit * form at (u,v) (conj if True): {'a0': (I, 'a8', True), 'a8': (I, 'a0', True), 'g4': (I, 'g4', True), 'gL': (-I, 'gL', True), 'gU': (I, 'gU', True)}
+    the tuple map sends the tuple of t = inf to that of t = 0 and back, at (991,263), (719,161), (809,409)
+
+classes OK

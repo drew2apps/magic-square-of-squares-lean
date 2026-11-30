@@ -1,0 +1,5 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+member [0, -1, 0, -4350899660484700737, 3487581724270396365227526273] torsion [2]: e1 = 1243317583, g = x^2 + 1243317582 x + -2805061049531056431; own dim Sel^2 = 1, bound 0; S = [2, 3, 7, 29, 409, 641, 809]; PARI ellrank (r,R,s) = (0, 0, 0)
+member [0, -1, 0, -361498783036403097, 15517144274488637022113625] torsion [2, 2]: full 2-torsion, skipped here (dim Sel^2 by descent.full_selmer elsewhere)
+member [0, -1, 0, 88629413092434108, 1922072259498677822287890]: quadratic field disc {2: 2, 409: 1, 641: 2, 809: 3, -1: 1}, not Q(sqrt 2): skipped
+member [0, -1, 0, -3574149043649500737, -2586462833964112840455847263]: quadratic field disc {2: 7, 3: 2, 7: 2, 29: 2, 409: 1, 809: 3}, not Q(sqrt 2): skipped

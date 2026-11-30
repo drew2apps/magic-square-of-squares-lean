@@ -1,0 +1,186 @@
+Written by an AI model, not read by a person.
+k = 4, C1: y^2 = f1; odd model:
+f = x^7 + 12*x^6 + 56*x^5 + 128*x^4 + 148*x^3 + 80*x^2 + 16*x + 4
+genus 3; disc f = [-1,1;2,12;3,3;2293,1]; S = [2, 3, 2293]
+  field Q[x]/(x^7 + 12*x^6 + 56*x^5 + 128*x^4 + 148*x^3 + 80*x^2 + 16*x + 4): signature (1,3), disc [-1,1;2,6;3,3;2293,1], class number 1 [], primes above S: 6, extra primes: 0
+  units/class groups: certified (bnfcertify = 1)
+  dim L(S,2) = 10
+  place inf: dim H_v = 1, dim local image = 0 of expected 0
+  place 2: dim H_v = 9, dim local image = 3 of expected 3
+  place 3: dim H_v = 4, dim local image = 1 of expected 1
+  place 2293: dim H_v = 6, dim local image = 2 of expected 2
+  dim Sel^2 = 2, dim J(Q)[2] = 0, rank bound = 2
+  gcd of #J(F_p), p in [5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43]: 1
+  known affine non-Weierstrass rational points (original model, height <= 1000): x in {-3, -2, 0}; classes x - T span dimension 1 in L^*/L^*2
+  all local images complete: True;  1 <= rank J(Q) <= 2
+k = 4, C2: y^2 = -x f1; odd model:
+f = x^7 - 16*x^6 + 320*x^5 - 2368*x^4 + 8192*x^3 - 14336*x^2 + 12288*x - 4096
+genus 3; disc f = [-1,1;2,72;3,3;2293,1]; S = [2, 3, 2293]
+  field Q[x]/(x^7 - 16*x^6 + 320*x^5 - 2368*x^4 + 8192*x^3 - 14336*x^2 + 12288*x - 4096): signature (1,3), disc [-1,1;2,6;3,3;2293,1], class number 1 [], primes above S: 6, extra primes: 0
+  units/class groups: certified (bnfcertify = 1)
+  dim L(S,2) = 10
+  place inf: dim H_v = 1, dim local image = 0 of expected 0
+  place 2: dim H_v = 9, dim local image = 3 of expected 3
+  place 3: dim H_v = 4, dim local image = 1 of expected 1
+  place 2293: dim H_v = 6, dim local image = 2 of expected 2
+  dim Sel^2 = 0, dim J(Q)[2] = 0, rank bound = 0
+  gcd of #J(F_p), p in [5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43]: 1
+  known affine non-Weierstrass rational points (original model, height <= 1000): x in {}; classes x - T span dimension 0 in L^*/L^*2
+  all local images complete: True;  0 <= rank J(Q) <= 0
+k = 4, C3: y^2 = (x+4) f1; odd model:
+f = x^7 + 336*x^6 + 40320*x^5 + 2376000*x^4 + 76032000*x^3 + 1347840000*x^2 + 12441600000*x + 46656000000
+genus 3; disc f = [-1,1;2,72;3,33;5,30;2293,1]; S = [2, 3, 5, 2293]
+  field Q[x]/(x^7 + 336*x^6 + 40320*x^5 + 2376000*x^4 + 76032000*x^3 + 1347840000*x^2 + 12441600000*x + 46656000000): signature (1,3), disc [-1,1;2,6;3,3;2293,1], class number 1 [], primes above S: 9, extra primes: 0
+  units/class groups: certified (bnfcertify = 1)
+  dim L(S,2) = 13
+  place inf: dim H_v = 1, dim local image = 0 of expected 0
+  place 2: dim H_v = 9, dim local image = 3 of expected 3
+  place 3: dim H_v = 4, dim local image = 1 of expected 1
+  place 5: dim H_v = 6, dim local image = 2 of expected 2
+  place 2293: dim H_v = 6, dim local image = 2 of expected 2
+  dim Sel^2 = 2, dim J(Q)[2] = 0, rank bound = 2
+  gcd of #J(F_p), p in [7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43]: 1
+  known affine non-Weierstrass rational points (original model, height <= 1000): x in {-3, -1, 0}; classes x - T span dimension 2 in L^*/L^*2
+  all local images complete: True;  2 <= rank J(Q) <= 2
+k = 4, C4: y^2 = -x(x+4) f1; odd model:
+f = x^9 - 16*x^8 + 104*x^7 - 352*x^6 + 660*x^5 - 672*x^4 + 336*x^3 - 68*x^2 + 16*x
+genus 4; disc f = [-1,1;2,24;3,5;5,2;2293,1]; S = [2, 3, 5, 2293]
+  field Q[x]/(x - 4): signature (1,0), disc matrix(0,2), class number 1 [], primes above S: 4, extra primes: 0
+  field Q[x]/(x): signature (1,0), disc matrix(0,2), class number 1 [], primes above S: 4, extra primes: 0
+  field Q[x]/(x^7 - 12*x^6 + 56*x^5 - 128*x^4 + 148*x^3 - 80*x^2 + 16*x - 4): signature (1,3), disc [-1,1;2,6;3,3;2293,1], class number 1 [], primes above S: 9, extra primes: 0
+  units/class groups: certified (bnfcertify = 1)
+  dim L(S,2) = 23
+  place inf: dim H_v = 3, dim local image = 1 of expected 1
+  place 2: dim H_v = 15, dim local image = 6 of expected 6
+  place 3: dim H_v = 8, dim local image = 3 of expected 3
+  place 5: dim H_v = 10, dim local image = 4 of expected 4
+  place 2293: dim H_v = 10, dim local image = 4 of expected 4
+  dim Sel^2 = 5, dim J(Q)[2] = 2, rank bound = 3
+  gcd of #J(F_p), p in [7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43]: 8
+  known affine non-Weierstrass rational points (original model, height <= 1000): x in {-2, -1}; classes x - T span dimension 0 in L^*/L^*2
+  all local images complete: True;  0 <= rank J(Q) <= 3
+k = 5, C1: y^2 = f1; odd model:
+f = x^9 + 16*x^8 + 106*x^7 + 376*x^6 + 771*x^5 + 920*x^4 + 610*x^3 + 200*x^2 + 25*x + 4
+genus 4; disc f = [-1,1;2,16;3,3;431,1;2203,1]; S = [2, 3, 431, 2203]
+  field Q[x]/(x^9 + 16*x^8 + 106*x^7 + 376*x^6 + 771*x^5 + 920*x^4 + 610*x^3 + 200*x^2 + 25*x + 4): signature (3,3), disc [-1,1;2,8;3,3;431,1;2203,1], class number 1 [], primes above S: 13, extra primes: 0
+  units/class groups: certified (bnfcertify = 1)
+  dim L(S,2) = 19
+  place inf: dim H_v = 3, dim local image = 1 of expected 1
+  place 2: dim H_v = 13, dim local image = 5 of expected 5
+  place 3: dim H_v = 4, dim local image = 1 of expected 1
+  place 431: dim H_v = 8, dim local image = 3 of expected 3
+  place 2203: dim H_v = 10, dim local image = 4 of expected 4
+  dim Sel^2 = 2, dim J(Q)[2] = 0, rank bound = 2
+  gcd of #J(F_p), p in [5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43]: 1
+  known affine non-Weierstrass rational points (original model, height <= 1000): x in {-3, 0}; classes x - T span dimension 0 in L^*/L^*2
+  all local images complete: True;  0 <= rank J(Q) <= 2
+k = 5, C2: y^2 = -x f1; odd model:
+f = x^9 - 25*x^8 + 800*x^7 - 9760*x^6 + 58880*x^5 - 197376*x^4 + 385024*x^3 - 434176*x^2 + 262144*x - 65536
+genus 4; disc f = [-1,1;2,128;3,3;431,1;2203,1]; S = [2, 3, 431, 2203]
+  field Q[x]/(x^9 - 25*x^8 + 800*x^7 - 9760*x^6 + 58880*x^5 - 197376*x^4 + 385024*x^3 - 434176*x^2 + 262144*x - 65536): signature (3,3), disc [-1,1;2,8;3,3;431,1;2203,1], class number 1 [], primes above S: 13, extra primes: 0
+  units/class groups: certified (bnfcertify = 1)
+  dim L(S,2) = 19
+  place inf: dim H_v = 3, dim local image = 1 of expected 1
+  place 2: dim H_v = 13, dim local image = 5 of expected 5
+  place 3: dim H_v = 4, dim local image = 1 of expected 1
+  place 431: dim H_v = 8, dim local image = 3 of expected 3
+  place 2203: dim H_v = 10, dim local image = 4 of expected 4
+  dim Sel^2 = 3, dim J(Q)[2] = 0, rank bound = 3
+  gcd of #J(F_p), p in [5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43]: 1
+  known affine non-Weierstrass rational points (original model, height <= 1000): x in {-2}; classes x - T span dimension 1 in L^*/L^*2
+  all local images complete: True;  1 <= rank J(Q) <= 3
+k = 5, C3: y^2 = (x+4) f1; odd model:
+f = x^9 + 825*x^8 + 253440*x^7 + 39536640*x^6 + 3542482944*x^5 + 193226342400*x^4 + 6522981580800*x^3 + 133068824248320*x^2 + 1502894956216320*x + 7213895789838336
+genus 4; disc f = [-1,1;2,296;3,59;431,1;2203,1]; S = [2, 3, 431, 2203]
+  field Q[x]/(x^9 + 825*x^8 + 253440*x^7 + 39536640*x^6 + 3542482944*x^5 + 193226342400*x^4 + 6522981580800*x^3 + 133068824248320*x^2 + 1502894956216320*x + 7213895789838336): signature (3,3), disc [-1,1;2,8;3,3;431,1;2203,1], class number 1 [], primes above S: 13, extra primes: 0
+  units/class groups: certified (bnfcertify = 1)
+  dim L(S,2) = 19
+  place inf: dim H_v = 3, dim local image = 1 of expected 1
+  place 2: dim H_v = 13, dim local image = 5 of expected 5
+  place 3: dim H_v = 4, dim local image = 1 of expected 1
+  place 431: dim H_v = 8, dim local image = 3 of expected 3
+  place 2203: dim H_v = 10, dim local image = 4 of expected 4
+  dim Sel^2 = 3, dim J(Q)[2] = 0, rank bound = 3
+  gcd of #J(F_p), p in [5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43]: 1
+  known affine non-Weierstrass rational points (original model, height <= 1000): x in {-3, -2, -1, 0}; classes x - T span dimension 2 in L^*/L^*2
+  all local images complete: True;  2 <= rank J(Q) <= 3
+k = 5, C4: y^2 = -x(x+4) f1; odd model:
+f = x^11 - 20*x^10 + 170*x^9 - 800*x^8 + 2275*x^7 - 4004*x^6 + 4290*x^5 - 2640*x^4 + 825*x^3 - 104*x^2 + 16*x
+genus 5; disc f = [-1,1;2,34;3,5;431,1;2203,1]; S = [2, 3, 431, 2203]
+  field Q[x]/(x - 4): signature (1,0), disc matrix(0,2), class number 1 [], primes above S: 4, extra primes: 0
+  field Q[x]/(x): signature (1,0), disc matrix(0,2), class number 1 [], primes above S: 4, extra primes: 0
+  field Q[x]/(x^9 - 16*x^8 + 106*x^7 - 376*x^6 + 771*x^5 - 920*x^4 + 610*x^3 - 200*x^2 + 25*x - 4): signature (3,3), disc [-1,1;2,8;3,3;431,1;2203,1], class number 1 [], primes above S: 13, extra primes: 0
+  units/class groups: certified (bnfcertify = 1)
+  dim L(S,2) = 29
+  place inf: dim H_v = 5, dim local image = 2 of expected 2
+  place 2: dim H_v = 19, dim local image = 8 of expected 8
+  place 3: dim H_v = 8, dim local image = 3 of expected 3
+  place 431: dim H_v = 12, dim local image = 5 of expected 5
+  place 2203: dim H_v = 14, dim local image = 6 of expected 6
+  dim Sel^2 = 4, dim J(Q)[2] = 2, rank bound = 2
+  gcd of #J(F_p), p in [5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43]: 16
+  known affine non-Weierstrass rational points (original model, height <= 1000): x in {-1}; classes x - T span dimension 0 in L^*/L^*2
+  all local images complete: True;  0 <= rank J(Q) <= 2
+k = 6, C1: y^2 = f1; odd model:
+f = x^11 + 20*x^10 + 172*x^9 + 832*x^8 + 2486*x^7 + 4744*x^6 + 5776*x^5 + 4352*x^4 + 1897*x^3 + 420*x^2 + 36*x + 4
+genus 5; disc f = [2,20;1627,1;13760431,1]; S = [2, 1627, 13760431]
+  field Q[x]/(x^11 + 20*x^10 + 172*x^9 + 832*x^8 + 2486*x^7 + 4744*x^6 + 5776*x^5 + 4352*x^4 + 1897*x^3 + 420*x^2 + 36*x + 4): signature (3,4), disc [2,10;1627,1;13760431,1], class number 1 [], primes above S: 12, extra primes: 0
+  units/class groups: certified (bnfcertify = 1)
+  dim L(S,2) = 19
+  place inf: dim H_v = 3, dim local image = 1 of expected 1
+  place 2: dim H_v = 15, dim local image = 6 of expected 6
+  place 1627: dim H_v = 8, dim local image = 3 of expected 3
+  place 13760431: dim H_v = 12, dim local image = 5 of expected 5
+  dim Sel^2 = 4, dim J(Q)[2] = 0, rank bound = 4
+  gcd of #J(F_p), p in [3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43]: 1
+  known affine non-Weierstrass rational points (original model, height <= 1000): x in {-3, -2, -1, 0}; classes x - T span dimension 2 in L^*/L^*2
+  all local images complete: True;  2 <= rank J(Q) <= 4
+k = 6, C2: y^2 = -x f1; odd model:
+f = x^11 - 36*x^10 + 1680*x^9 - 30352*x^8 + 278528*x^7 - 1478656*x^6 + 4857856*x^5 - 10182656*x^4 + 13631488*x^3 - 11272192*x^2 + 5242880*x - 1048576
+genus 5; disc f = [2,200;1627,1;13760431,1]; S = [2, 1627, 13760431]
+  field Q[x]/(x^11 - 36*x^10 + 1680*x^9 - 30352*x^8 + 278528*x^7 - 1478656*x^6 + 4857856*x^5 - 10182656*x^4 + 13631488*x^3 - 11272192*x^2 + 5242880*x - 1048576): signature (3,4), disc [2,10;1627,1;13760431,1], class number 1 [], primes above S: 12, extra primes: 0
+  units/class groups: certified (bnfcertify = 1)
+  dim L(S,2) = 19
+  place inf: dim H_v = 3, dim local image = 1 of expected 1
+  place 2: dim H_v = 15, dim local image = 6 of expected 6
+  place 1627: dim H_v = 8, dim local image = 3 of expected 3
+  place 13760431: dim H_v = 12, dim local image = 5 of expected 5
+  dim Sel^2 = 1, dim J(Q)[2] = 0, rank bound = 1
+  gcd of #J(F_p), p in [3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43]: 1
+  known affine non-Weierstrass rational points (original model, height <= 1000): x in {-1}; classes x - T span dimension 1 in L^*/L^*2
+  all local images complete: True;  1 <= rank J(Q) <= 1
+k = 6, C3: y^2 = (x+4) f1; odd model:
+f = x^11 + 1716*x^10 + 1121120*x^9 + 378378000*x^8 + 75339264000*x^7 + 9508728320000*x^6 + 789955891200000*x^5 + 43776722304000000*x^4 + 1602285260800000000*x^3 + 37189884211200000000*x^2 + 495865122816000000000*x + 2892546549760000000000
+genus 5; disc f = [2,200;5,90;7,90;1627,1;13760431,1]; S = [2, 5, 7, 1627, 13760431]
+  field Q[x]/(x^11 + 1716*x^10 + 1121120*x^9 + 378378000*x^8 + 75339264000*x^7 + 9508728320000*x^6 + 789955891200000*x^5 + 43776722304000000*x^4 + 1602285260800000000*x^3 + 37189884211200000000*x^2 + 495865122816000000000*x + 2892546549760000000000): signature (3,4), disc [2,10;1627,1;13760431,1], class number 1 [], primes above S: 17, extra primes: 0
+  units/class groups: certified (bnfcertify = 1)
+  dim L(S,2) = 24
+  place inf: dim H_v = 3, dim local image = 1 of expected 1
+  place 2: dim H_v = 15, dim local image = 6 of expected 6
+  place 5: dim H_v = 4, dim local image = 1 of expected 1
+  place 7: dim H_v = 6, dim local image = 2 of expected 2
+  place 1627: dim H_v = 8, dim local image = 3 of expected 3
+  place 13760431: dim H_v = 12, dim local image = 5 of expected 5
+  dim Sel^2 = 3, dim J(Q)[2] = 0, rank bound = 3
+  gcd of #J(F_p), p in [3, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43]: 1
+  known affine non-Weierstrass rational points (original model, height <= 1000): x in {-3, 0}; classes x - T span dimension 1 in L^*/L^*2
+  all local images complete: True;  1 <= rank J(Q) <= 3
+k = 6, C4: y^2 = -x(x+4) f1; odd model:
+f = x^13 - 24*x^12 + 252*x^11 - 1520*x^10 + 5814*x^9 - 14688*x^8 + 24752*x^7 - 27456*x^6 + 19305*x^5 - 8008*x^4 + 1716*x^3 - 148*x^2 + 16*x
+genus 6; disc f = [2,32;5,2;7,2;1627,1;13760431,1]; S = [2, 5, 7, 1627, 13760431]
+  field Q[x]/(x - 4): signature (1,0), disc matrix(0,2), class number 1 [], primes above S: 5, extra primes: 0
+  field Q[x]/(x): signature (1,0), disc matrix(0,2), class number 1 [], primes above S: 5, extra primes: 0
+  field Q[x]/(x^11 - 20*x^10 + 172*x^9 - 832*x^8 + 2486*x^7 - 4744*x^6 + 5776*x^5 - 4352*x^4 + 1897*x^3 - 420*x^2 + 36*x - 4): signature (3,4), disc [2,10;1627,1;13760431,1], class number 1 [], primes above S: 17, extra primes: 0
+  units/class groups: certified (bnfcertify = 1)
+  dim L(S,2) = 36
+  place inf: dim H_v = 5, dim local image = 2 of expected 2
+  place 2: dim H_v = 21, dim local image = 9 of expected 9
+  place 5: dim H_v = 8, dim local image = 3 of expected 3
+  place 7: dim H_v = 10, dim local image = 4 of expected 4
+  place 1627: dim H_v = 12, dim local image = 5 of expected 5
+  place 13760431: dim H_v = 16, dim local image = 7 of expected 7
+  dim Sel^2 = 5, dim J(Q)[2] = 2, rank bound = 3
+  gcd of #J(F_p), p in [3, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43]: 16
+  known affine non-Weierstrass rational points (original model, height <= 1000): x in {-2}; classes x - T span dimension 0 in L^*/L^*2
+  all local images complete: True;  0 <= rank J(Q) <= 3
+# matches

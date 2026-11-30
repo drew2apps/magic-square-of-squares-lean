@@ -1,0 +1,12 @@
+Q1 root: proportional pairs (form, form, lambda square in L, 2*lambda square in L): [('0+', 'L-', True, False), ('0-', 'U+', False, True), ('8+', 'L+', False, True), ('8-', 'U-', True, False)]
+Q1 root: proportional pairs (form, form, lambda square in L, 2*lambda square in L): [('0+', 'U-', False, True), ('0-', 'L+', True, False), ('8+', 'U+', True, False), ('8-', 'L-', False, True)]
+Q1 root: proportional pairs (form, form, lambda square in L, 2*lambda square in L): [('0+', 'L-', True, False), ('0-', 'U+', False, True), ('8+', 'L+', False, True), ('8-', 'U-', True, False)]
+Q1 root: proportional pairs (form, form, lambda square in L, 2*lambda square in L): [('0+', 'U-', False, True), ('0-', 'L+', True, False), ('8+', 'U+', True, False), ('8-', 'L-', False, True)]
+Q2 root: proportional pairs (form, form, lambda square in L, 2*lambda square in L): [('0+', 'U+', True, False), ('0-', 'L-', False, True), ('8+', 'U-', False, True), ('8-', 'L+', True, False)]
+Q2 root: proportional pairs (form, form, lambda square in L, 2*lambda square in L): [('0+', 'L+', False, True), ('0-', 'U-', True, False), ('8+', 'L-', True, False), ('8-', 'U+', False, True)]
+Q2 root: proportional pairs (form, form, lambda square in L, 2*lambda square in L): [('0+', 'U+', True, False), ('0-', 'L-', False, True), ('8+', 'U-', False, True), ('8-', 'L+', True, False)]
+Q2 root: proportional pairs (form, form, lambda square in L, 2*lambda square in L): [('0+', 'L+', False, True), ('0-', 'U-', True, False), ('8+', 'L-', True, False), ('8-', 'U+', False, True)]
+patterns: {'Q1': [(('0L', True, False), ('0U', False, True), ('8L', False, True), ('8U', True, False))], 'Q2': [(('0L', False, True), ('0U', True, False), ('8L', True, False), ('8U', False, True))]}
+number of irreducible factors of the octic over Q(i): 4 degrees [2, 2, 2, 2]
+discriminant of the octic: [2, 40; 3, 4]  resultant(Q1, Q2): Mat([2, 12])
+# matches

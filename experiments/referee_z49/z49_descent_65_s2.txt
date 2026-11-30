@@ -1,0 +1,19 @@
+/home/claude/conductor/z49/z49_descent_run.py:58: DeprecationWarning: the PARI/GP function bnfissunit is obsolete (2020-01-15)
+  ex = pari.bnfissunit(c.bnf, su, e)
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+# Written by an AI model (z49), not read by a person.
+K,m = 65: y^2 = (x+2) Dt(x): f = x^13 + 3*x^12 - 10*x^11 - 35*x^10 + 32*x^9 + 152*x^8 - 24*x^7 - 301*x^6 - 49*x^5 + 265*x^4 + 74*x^3 - 82*x^2 - 15*x + 10 , g = 6 , S = [2, 5, 89, 19395030961] , Q-factor degrees [1, 12]
+  bnfcertify: [None, 1]  class numbers: [1, 1]  S-class numbers: [1, 1]
+  dim A(S,2) = 24  per component: [5, 19]
+  place R: #real roots 1 , image dim 0 (target 0 ), space dim 1
+  l = 2: #primes above l (all comps) 4, image dim 9 reached (target 9; 2-torsion images span 3), space dim 21; samples: 376 points, 181 divisors; 60 further samples, 60 inside
+  l = 5: #primes above l (all comps) 4, image dim 3 reached (target 3; 2-torsion images span 3), space dim 8; samples: 44 points, 16 divisors; 60 further samples, 60 inside
+  l = 89: #primes above l (all comps) 5, image dim 4 reached (target 4; 2-torsion images span 3), space dim 10; samples: 14 points, 48 divisors; 60 further samples, 60 inside
+  l = 19395030961: #primes above l (all comps) 4, image dim 3 reached (target 3; 2-torsion images span 2), space dim 8; samples: 35 points, 109 divisors; 60 further samples, 60 inside
+  dim Sel^(2) = 3, dim J(Q)[2] = 1  =>  rank J(Q) <= 2
+   global class T = (-2,0) - oo : delta in computed Sel: True
+   global class P = (2,6) - oo : delta in computed Sel: True
+   global class D2 = (x^2+x-1, x+2) - 2oo : delta in computed Sel: True
+   F2-rank of delta(known classes): 2  (dim Sel = 3 )
+time 45.8 s
+# end

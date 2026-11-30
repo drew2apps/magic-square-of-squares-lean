@@ -1,0 +1,41 @@
+Written by an AI model, not read by a person.
+Yu's constant C_Y(p) = (32e)^8 3^(5/2) log 12 log 4 p/(log p)^2:
+   p = 5        C_Y = 3.4e+17
+   p = 13       C_Y = 3.48e+17
+   p = 17       C_Y = 3.73e+17
+   p = 97       C_Y = 8.16e+17
+   p = 1000033  C_Y = 9.22e+20
+
+7G-B5: bound K0(p, q) for max(k, l), and what the sweeps leave (HC2: min(p^k, q^l) > 10^9):
+   p    q   nu_p(q) nu_q(p)   K0(p,q)    least k with p^k > 10^9   least l with q^l > 10^9
+   5        13       1 1   1.43e+21   13   9
+   5        17       1 1   1.71e+21   13   8
+   13       17       1 1   2.8e+21   9   8
+   5        29       1 1   2.5e+21   13   7
+   13       73       2 2   8.9e+21   9   5
+   41       37       2 1   7.92e+21   6   6
+   89       97       1 1   1.92e+22   5   5
+   5        1000033  1 1   3.17e+25   13   2
+   1000033  1000037  1 1   3.17e+26   2   2
+
+Only p fixed, side support (h = 0), cos-sin type (j <= k/4): 7G-B6 gives
+   l < C_Y(p) (log 9 + 2 j log p) (log p) (k log p + 0.55) log(4 K) / (4 (4k - 2j)),  K = max(k, l);
+   compare with the trivial l < k log p / log 5 (from q^l < p^k, q >= 5):
+   p = 73, k = 5, j = 1:  Yu-bound for l: 3.92e+19 ;  trivial bound: 13.3
+   p = 5, k = 13, j = 1:  Yu-bound for l: 1.26e+18 ;  trivial bound: 13
+   p = 5, k = 100, j = 1:  Yu-bound for l: 1.8e+18 ;  trivial bound: 100
+   p = 5, k = 1e+06, j = 1:  Yu-bound for l: 4.53e+18 ;  trivial bound: 1e+06
+   p = 5, k = 1e+18, j = 1:  Yu-bound for l: 1.28e+19 ;  trivial bound: 1e+18
+   p = 5, k = 1e+21, j = 1:  Yu-bound for l: 1.48e+19 ;  trivial bound: 1e+21
+   p = 5, k = 1e+24, j = 1:  Yu-bound for l: 1.69e+19 ;  trivial bound: 1e+24
+
+Section 4 (archimedean).  Yamada's bound for Lambda_1 = 12k log z - b1 pi i/2, z = pi/conj(pi), |b1| <= 24k + 2:
+   |T(z)| >= |z^(12k) - b|/(2 pi) >= |Lambda_1|/pi^2 > exp(-(2.76701 a + 0.12945) h^2)/pi^2
+   p = 5, k = 5: h = 17, log(1/|T(z)|) < 2.394e+04 = 1.487e+04 log p ; weaker than the known |T(z)| >= p^(-2j)/3 (7C-B) unless j > 7436 : weaker for every j <= k/4
+   p = 73, k = 5: h = 17, log(1/|T(z)|) < 2.608e+04 = 6079 log p ; weaker than the known |T(z)| >= p^(-2j)/3 (7C-B) unless j > 3039 : weaker for every j <= k/4
+   p = 5, k = 100: h = 17, log(1/|T(z)|) < 2.394e+04 = 1.487e+04 log p ; weaker than the known |T(z)| >= p^(-2j)/3 (7C-B) unless j > 7436 : weaker for every j <= k/4
+   p = 5, k = 1e+05: h = 17, log(1/|T(z)|) < 2.394e+04 = 1.487e+04 log p ; weaker than the known |T(z)| >= p^(-2j)/3 (7C-B) unless j > 7436 : stronger for the j above that
+   p = 5, k = 1e+07: h = 19.3, log(1/|T(z)|) < 3.083e+04 = 1.916e+04 log p ; weaker than the known |T(z)| >= p^(-2j)/3 (7C-B) unless j > 9578 : stronger for the j above that
+   p = 5, k = 1e+12: h = 30.8, log(1/|T(z)|) < 7.86e+04 = 4.884e+04 log p ; weaker than the known |T(z)| >= p^(-2j)/3 (7C-B) unless j > 2.442e+04 : stronger for the j above that
+   elementary bound when T has no root on the circle (7G-B4): |T(z)| >= 1/(8k - 2j); e.g. (k, j) = (5, 1): 1/38
+# matches

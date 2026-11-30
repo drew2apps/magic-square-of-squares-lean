@@ -1,0 +1,27 @@
+start: config experiments/research-pairing/weak_form_tau/lg_sieve_cfg/prodA.cfg X0 0 X1 300000000 W 415148743100 slots 9 tests 91 lattices from 0
+checkpoint: lattices 0..99999 done, points 5419730556, written 0
+checkpoint: lattices 0..199999 done, points 10839519467, written 0
+checkpoint: lattices 0..299999 done, points 16259258516, written 0
+checkpoint: lattices 0..399999 done, points 21679087662, written 0
+checkpoint: lattices 0..499999 done, points 27098755624, written 0
+checkpoint: lattices 0..599999 done, points 32518365575, written 0
+checkpoint: lattices 0..699999 done, points 37938182711, written 0
+checkpoint: lattices 0..799999 done, points 43357838977, written 0
+checkpoint: lattices 0..899999 done, points 48777631633, written 0
+checkpoint: lattices 0..999999 done, points 54199218054, written 0
+checkpoint: lattices 0..1099999 done, points 59618997736, written 0
+checkpoint: lattices 0..1199999 done, points 65038790240, written 0
+checkpoint: lattices 0..1299999 done, points 70458907008, written 0
+checkpoint: lattices 0..1399999 done, points 75878585898, written 0
+checkpoint: lattices 0..1499999 done, points 81297214391, written 1
+checkpoint: lattices 0..1599999 done, points 86726604625, written 1
+checkpoint: lattices 0..1699999 done, points 92146777926, written 1
+checkpoint: lattices 0..1799999 done, points 97566789990, written 1
+checkpoint: lattices 0..1899999 done, points 102990934597, written 1
+checkpoint: lattices 0..1999999 done, points 108411184828, written 1
+checkpoint: lattices 0..2099999 done, points 113835300504, written 1
+checkpoint: lattices 0..2199999 done, points 119340859151, written 2
+checkpoint: lattices 0..2299999 done, points 124769392629, written 2
+checkpoint: lattices 0..2399999 done, points 130193543064, written 2
+done: lattices in the configuration 2419200, processed 2419200, rows 690946449, points 131234248882, written 2, non-coprime passing 131579864
+stages: 73:39129906445 101:13164123214 113:4966935208 137:2056256400 173:937662766 89:501125322 193:323597865 97:247230433 181:211461206 53:191822135 31:178602917 157:173906373 293:171483247 109:168977637 281:167886217 233:166915835 229:166058530 337:165495214 269:164843562 149:163717039 349:163239452 23:156127895 241:155474459 397:155083928 197:154297840 79:152332076 569:152063092 373:151657670 277:151108537 401:150733893 461:150404777 509:150107074 313:149624405 257:149042954 449:148710082 677:148487303 433:148144149 409:147781495 47:144603688 797:144417907

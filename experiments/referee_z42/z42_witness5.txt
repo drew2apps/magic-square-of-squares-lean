@@ -1,0 +1,9 @@
+D1 c=2 chi(w)=-chi(n)                ratios  7932   witness holds  7932
+D1 c=2 chi(w)=chi(n)                 ratios  7942   witness holds  7942
+D1 c>=3                              ratios  3968   witness holds  3968
+D2 c=2 chi(w)=-chi(n)                ratios  7932   witness holds  7932
+D2 c=2 chi(w)=chi(n) [completed]     ratios  7942   witness holds  7942
+D2 c>=3                              ratios  3968   witness holds  3968
+failures: [] 0
+alternative completion (t = -iota w^2/(4n^2)): 3971 of 3971
+# matches

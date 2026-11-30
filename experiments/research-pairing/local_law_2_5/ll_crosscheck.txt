@@ -1,0 +1,9 @@
+# Written by an AI model, not read by a person. Output of ll_crosscheck.py.
+sample A (all m <= 40): 489 ratios; equal allowed sets (own code = repository): p=2: 489 p=3: 489 p=5: 489 p=7: 489 p=13: 489
+   tau+, tau- at 2 against "4 | m": 978 of 978;  at 5 against "25 | m^2+n^2": 978 of 978
+sample B (300 random, m < 10^6): 300 ratios; equal allowed sets (own code = repository): p=2: 300 p=3: 300 p=5: 300 p=7: 300 p=13: 300
+   tau+, tau- at 2 against "4 | m": 600 of 600;  at 5 against "25 | m^2+n^2": 600 of 600
+sample C (near 4:3): 51 ratios; equal allowed sets (own code = repository): p=2: 51 p=3: 51 p=5: 51 p=7: 51 p=13: 51
+   tau+, tau- at 2 against "4 | m": 102 of 102;  at 5 against "25 | m^2+n^2": 102 of 102
+labels at 2: 6120 Gaussian integers x + iy, |x|, |y| <= 40, content at most 2: disagreements with the list of squares modulo 2^7: 0
+# matches

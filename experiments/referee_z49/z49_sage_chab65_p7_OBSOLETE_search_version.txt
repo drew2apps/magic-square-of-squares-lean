@@ -1,0 +1,9 @@
+# Written by an AI model (z49), not read by a person.
+p = 7 ; p | disc f: False
+search time 1.4s
+log P valuations [1, 2, 1, 1, 1, 1] ; checks int_oo^P, int_W^P - logP: [38, 38, 38, 38, 38, 38] [38, 38, 38, 38, 38, 38]
+Traceback (most recent call last):
+  File "/home/claude/conductor/z49/z49_sage_chab65.py", line 77, in <module>
+    logD2 = logs[0][1]
+            ~~~~^^^
+IndexError: list index out of range

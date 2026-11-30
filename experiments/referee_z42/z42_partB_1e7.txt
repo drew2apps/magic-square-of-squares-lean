@@ -1,0 +1,7 @@
+files: 2; S lines: 47; distinct: 47; coprime: 47
+SUMMARY totals: {'points': 255451758346, 'skipped_both_even_or_3': 85139429616, 'noncoprime': 10178295, 'survivors': 47} ; H, M0: [('10000000', '0')]
+m range: 4..9653262; all 1 <= n < m: True
+own test, 47 coprime pairs: pass at 2: 6 pairs; pass at 5: 3 pairs; both: 1; pairs where own test != rule: 0
+rule counts: 4|m: 6; 25|m^2+n^2: 3
+  pass 2 and 5: (4, 3) bad primes [2, 3, 5, 7, 13, 61, 457]; own verdicts ['3:pass/pass(N=2)', '7:pass/pass(N=2)', '13:pass/pass(N=2)', '61:pass/pass(N=2)', '457:not tested']; first own failure: None
+# matches

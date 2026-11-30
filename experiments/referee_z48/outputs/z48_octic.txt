@@ -1,0 +1,8 @@
+Q1: pairs at its 4 roots (form letters, class of lambda): [(('0L', 'square'), ('8L', '2*square'), ('8U', 'square'), ('U0', '2*square')), (('0U', '2*square'), ('8L', '2*square'), ('8U', 'square'), ('L0', 'square'))]
+Q2: pairs at its 4 roots (form letters, class of lambda): [(('0L', '2*square'), ('0U', 'square'), ('8L', 'square'), ('U8', '2*square')), (('0L', '2*square'), ('0U', 'square'), ('8U', '2*square'), ('L8', 'square'))]
+  Q1, tau+: the four pair conditions (each must be +1): [('chi(2)', 'chi(2)', 'chi(7)', 'chi(7)')]
+  Q1, tau-: the four pair conditions (each must be +1): [('chi(2)', 'chi(2)', 'chi(7)', 'chi(7)')]
+  Q2, tau+: the four pair conditions (each must be +1): [('1', '1', 'chi(2)chi(7)', 'chi(2)chi(7)')]
+  Q2, tau-: the four pair conditions (each must be +1): [('1', '1', 'chi(2)chi(7)', 'chi(2)chi(7)')]
+primes dividing the norm of some coefficient A, B at a root of the octic: [2] (LG-6 needs them to divide 6)
+# matches

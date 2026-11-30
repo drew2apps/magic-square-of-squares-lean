@@ -1,0 +1,9 @@
+# Written by an AI model, not read by a person. Output of ll_witness.py.
+p = 2: ratios with 4 | m, m <= 400: the points (1,1) and (-1,1) have the classes of tau+ and tau-: 16324 of 16324 (ratio, tuple) cases
+p = 5: eta=+1 c=2,chi(w)=-chi(n): explicit point has the common label of tau+ and tau-: 0 of 0 ratios; ratios in a case without a fixed point: 655
+p = 5: eta=+1 c=2,chi(w)=chi(n): explicit point has the common label of tau+ and tau-: 640 of 640 ratios; ratios in a case without a fixed point: 0
+p = 5: eta=+1 c>=3: explicit point has the common label of tau+ and tau-: 324 of 324 ratios; ratios in a case without a fixed point: 0
+p = 5: eta=-1 c=2,chi(w)=-chi(n): explicit point has the common label of tau+ and tau-: 640 of 640 ratios; ratios in a case without a fixed point: 0
+p = 5: eta=-1 c=2,chi(w)=chi(n): explicit point has the common label of tau+ and tau-: 0 of 0 ratios; ratios in a case without a fixed point: 655
+p = 5: eta=-1 c>=3: explicit point has the common label of tau+ and tau-: 326 of 326 ratios; ratios in a case without a fixed point: 0
+# matches

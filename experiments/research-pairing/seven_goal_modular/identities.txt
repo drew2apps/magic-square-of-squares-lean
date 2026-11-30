@@ -1,0 +1,7 @@
+Written by an AI model, not read by a person.  Output of identities.py
+identities (T1), (T1*), (N1), (I) and the coprimality facts: 3376 cases (K = 5, 6; a = +-1; Gaussian primes above p < 3000, 4 orientations); failures: 0
+K = 5, a = +1: T irreducible over Q and the 4 fields: True;  P irreducible over Q: True; degrees of P modulo 13: [1, 2, 7]; disc(P) a square: False
+K = 5, a = -1: T irreducible over Q and the 4 fields: True;  P irreducible over Q: True; degrees of P modulo 13: [1, 2, 7]; disc(P) a square: False
+K = 6, a = +1: T irreducible over Q and the 4 fields: True;  P irreducible over Q: True; degrees of P modulo 61: [2, 3, 7]; disc(P) a square: False
+K = 6, a = -1: T irreducible over Q and the 4 fields: True;  P irreducible over Q: True; degrees of P modulo 61: [2, 3, 7]; disc(P) a square: False
+# matches

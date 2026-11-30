@@ -1,0 +1,38 @@
+S1, S2 formulas: verified symbolically (sympy)
+991_A (991, 263) Q=1235 d=263 rank-0 summand E^(-1): allowed T: E^(-1)(Q)_tors [2, 2], mapped by (X,Y) -> (-X, iY) (4 points); equation degrees in w [18, 18, 18];
+     rational t: {'0': 'degenerate (repeated cells)'}
+     superset with all of E(Q(i))_tors [2, 2] (4 points): rational t: {'0': 'degenerate (repeated cells)'}
+991_B (991, 263) Q=1346 d=263 rank-0 summand E^(-1): allowed T: E^(-1)(Q)_tors [2, 2], mapped by (X,Y) -> (-X, iY) (4 points); equation degrees in w [18, 18, 18];
+     rational t: {'0': 'degenerate (repeated cells)'}
+     superset with all of E(Q(i))_tors [2, 2] (4 points): rational t: {'0': 'degenerate (repeated cells)'}
+719_A (719, 161) Q=+35 d=322 rank-0 summand E^(-1): allowed T: E^(-1)(Q)_tors [2], mapped by (X,Y) -> (-X, iY) (2 points); equation degrees in w [18];
+     rational t: {'0': 'degenerate (repeated cells)'}
+     superset with all of E(Q(i))_tors [2, 2] (4 points): rational t: {'0': 'degenerate (repeated cells)'}
+719_B (719, 161) Q=+25 d=322 rank-0 summand E: allowed T: E(Q)_tors [2] (2 points); equation degrees in w [18];
+     rational t: {'0': 'degenerate (repeated cells)'}
+     superset with all of E(Q(i))_tors [2, 2] (4 points): rational t: {'0': 'degenerate (repeated cells)'}
+809_A (809, 409) Q=1345 d=809 rank-0 summand E^(-1): allowed T: E^(-1)(Q)_tors [2, 2], mapped by (X,Y) -> (-X, iY) (4 points); equation degrees in w [18, 18, 18];
+     rational t: {'0': 'degenerate (repeated cells)'}
+     superset with all of E(Q(i))_tors [2, 2] (4 points): rational t: {'0': 'degenerate (repeated cells)'}
+809_B (809, 409) Q=1236 d=809 rank-0 summand E: allowed T: E(Q)_tors [2, 2] (4 points); equation degrees in w [18, 18, 18];
+     rational t: {'0': 'degenerate (repeated cells)'}
+     superset with all of E(Q(i))_tors [2, 2] (4 points): rational t: {'0': 'degenerate (repeated cells)'}
+991_A2 (991, 263) Q=1236 d=263 rank-0 summand E^(-1): allowed T: E^(-1)(Q)_tors [2, 2], mapped by (X,Y) -> (-X, iY) (4 points); equation degrees in w [18, 18, 18];
+     rational t: {'0': 'degenerate (repeated cells)'}
+     superset with all of E(Q(i))_tors [2, 2] (4 points): rational t: {'0': 'degenerate (repeated cells)'}
+991_B2 (991, 263) Q=1345 d=263 rank-0 summand E: allowed T: E(Q)_tors [2, 2] (4 points); equation degrees in w [18, 18, 18];
+     rational t: {'0': 'degenerate (repeated cells)'}
+     superset with all of E(Q(i))_tors [2, 2] (4 points): rational t: {'0': 'degenerate (repeated cells)'}
+991_A3 (991, 263) Q=+35 d=526 rank-0 summand E^(-1): allowed T: E^(-1)(Q)_tors [2], mapped by (X,Y) -> (-X, iY) (2 points); equation degrees in w [18];
+     rational t: {'0': 'degenerate (repeated cells)'}
+     superset with all of E(Q(i))_tors [2, 2] (4 points): rational t: {'0': 'degenerate (repeated cells)'}
+991_B3 (991, 263) Q=+25 d=526 rank-0 summand E: allowed T: E(Q)_tors [2] (2 points); equation degrees in w [18];
+     rational t: {'0': 'degenerate (repeated cells)'}
+     superset with all of E(Q(i))_tors [2, 2] (4 points): rational t: {'0': 'degenerate (repeated cells)'}
+719_A2 (719, 161) Q=+45 d=322 rank-0 summand E^(-1): allowed T: E^(-1)(Q)_tors [2], mapped by (X,Y) -> (-X, iY) (2 points); equation degrees in w [18];
+     rational t: {'0': 'degenerate (repeated cells)'}
+     superset with all of E(Q(i))_tors [2, 2] (4 points): rational t: {'0': 'degenerate (repeated cells)'}
+719_B2 (719, 161) Q=+15 d=322 rank-0 summand E^(-1): allowed T: E^(-1)(Q)_tors [2], mapped by (X,Y) -> (-X, iY) (2 points); equation degrees in w [18];
+     rational t: {'0': 'degenerate (repeated cells)'}
+     superset with all of E(Q(i))_tors [2, 2] (4 points): rational t: {'0': 'degenerate (repeated cells)'}
+step8 OK

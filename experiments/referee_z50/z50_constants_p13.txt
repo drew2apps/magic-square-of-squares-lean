@@ -1,0 +1,16 @@
+Written by an AI model (z50), not read by a person.
+C1 k=5, p = 13: base D1 = [(-3,1) - oo], D2 = [(0, .) - oo]
+  relation lattice index 5473, LLL basis [[61, 19], [-28, 81]]
+  relations used [(-61, -19), (28, -81)]
+  minor valuation 2; annihilator basis mod p: [[12, 11, 1, 0], [5, 10, 0, 1]]  [1.6s]
+    disk ('A', 0, 2): known rational point; omega-bar nonzero: True -> K
+    disk ('A', 0, 11): known rational point; omega-bar nonzero: True -> K
+    disk ('W', 1, 0): Weierstrass, no known point; omega-bar nonzero: True -> W
+    disk ('A', 3, 1): x0 = 3, f(x0) = 910807 = 1^2*910807; m, c1, c2 = 2, 229, 2; E: 0 near oo, pairs [1, 'conj2']; v_p(int_oo^Q omega) = [1, 1]; -> EMPTY (first-order system inconsistent)  [13.4s]
+    disk ('A', 3, 12): x0 = 3, f(x0) = 910807 = 1^2*910807; m, c1, c2 = 2, -229, -2; E: 0 near oo, pairs [1, 'conj2']; v_p(int_oo^Q omega) = [1, 1]; -> EMPTY (first-order system inconsistent)  [13.8s]
+    disk ('A', 10, 1): known rational point; omega-bar nonzero: True -> K
+    disk ('A', 10, 12): known rational point; omega-bar nonzero: True -> K
+    disk ('A', 12, 4): x0 = -1, f(x0) = 3 = 1^2*3; m, c1, c2 = 2, 483, 0; E: 0 near oo, pairs ['conj2', 'conj2']; v_p(int_oo^Q omega) = [1, 1]; -> EMPTY (first-order system inconsistent)  [79.1s]
+    disk ('A', 12, 9): x0 = -1, f(x0) = 3 = 1^2*3; m, c1, c2 = 2, -483, 0; E: 0 near oo, pairs ['conj2', 'conj2']; v_p(int_oo^Q omega) = [1, 1]; -> EMPTY (first-order system inconsistent)  [81.4s]
+    disk ('inf', None, None): known point oo; omega-bar nonzero: True -> K
+  RESULT p = 13: C1(Q) = {oo, (-3,+-1), (0,+-2)} (every disk decided)  [189.2s]

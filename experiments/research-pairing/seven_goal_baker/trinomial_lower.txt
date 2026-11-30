@@ -1,0 +1,9 @@
+Written by an AI model, not read by a person.
+families (k, j, a, b), 1 <= j < k <= 12: 264
+families with a root on the unit circle (criterion = exact gcd in all families): 26
+families without such a root, lower bound 1/(8k-2j) tested on the grid: 238
+smallest (grid lower estimate)/(1/(8k-2j)) and its family (k, j, a, b): 3.16 (12, 11, -1, -1)
+families with that quotient below 3: []
+exact cases (family, prime p < 3000) with N(T(pi, conj pi)) (8k-2j)^2 >= p^(4k): 50218 ; primes: 211
+(iii) smallest value of |T| - |z^(12k) - b|/(2 pi) on the grids: 1.05e-04
+# matches

@@ -1,0 +1,9 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+Written by an AI model (z51), not read by a person.
+case_0 : Q(root) = 0 ; d*Q(c) = -1386892081 (|.| square: True) ; j equal to the stated curve: True
+   minimal model of Jac(Y^2 = dQ) equal to that of the stated curve: True ; else equal after the twist by: None
+case_infinity : Q(root) = 0 ; d*Q(c) = -1386892081 (|.| square: True) ; j equal to the stated curve: True
+   minimal model of Jac(Y^2 = dQ) equal to that of the stated curve: True ; else equal after the twist by: None
+stated curve: ellrank [lo, hi, s] = [0, 0, 0] ; torsion [2, 2] ; conductor primes [2, 3, 5, 7, 13, 167, 197, 223]~
+same a_p as the chain curve class (2-isogenous to RankZero223.Einv) at the good primes up to 97 : False ; conductors equal: False
+# matches

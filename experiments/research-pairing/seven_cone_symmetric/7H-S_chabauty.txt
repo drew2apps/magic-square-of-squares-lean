@@ -1,0 +1,12 @@
+Written by an AI model, not read by a person.
+control x^5+256, p = 7: integrals to the 5-torsion point (0,16) vanish: True
+control x^5+256, p = 11: integrals to the 5-torsion point (0,16) vanish: True
+k=5 C1: y^2 = f1(x); F = x^9 + 16*x^8 + 106*x^7 + 376*x^6 + 771*x^5 + 920*x^4 + 610*x^3 + 200*x^2 + 25*x + 4; genus 4, rank (2-descent bound, attained) 2; known affine points [(-3, 1), (-3, -1), (0, 2), (0, -2)]
+   p = 11: #C(F_p) = 17 disks; 5 with exactly one rational point (a known one), 0 Weierstrass disks without rational point, 12 disks excluded by the congruences (b), 0 disks whose only zero is a non-rational torsion point (c), 0 undecided 
+   p = 13: #C(F_p) = 10 disks; 5 with exactly one rational point (a known one), 1 Weierstrass disks without rational point, 4 disks excluded by the congruences (b), 0 disks whose only zero is a non-rational torsion point (c), 0 undecided 
+   => C(Q) = known points (decided at 2 prime(s))
+k=6 C2: y^2 = -x f1(x), odd model (x = 0 at infinity); F = x^11 - 36*x^10 + 1680*x^9 - 30352*x^8 + 278528*x^7 - 1478656*x^6 + 4857856*x^5 - 10182656*x^4 + 13631488*x^3 - 11272192*x^2 + 5242880*x - 1048576; genus 5, rank (2-descent bound, attained) 1; known affine points [(4, -2048), (4, 2048)]
+   p = 11: #C(F_p) = 7 disks; 3 with exactly one rational point (a known one), 0 Weierstrass disks without rational point, 4 disks excluded by the congruences (b), 0 disks whose only zero is a non-rational torsion point (c), 0 undecided 
+   p = 13: #C(F_p) = 9 disks; 3 with exactly one rational point (a known one), 0 Weierstrass disks without rational point, 4 disks excluded by the congruences (b), 2 disks whose only zero is a non-rational torsion point (c), 0 undecided 
+   => C(Q) = known points (decided at 2 prime(s))
+# matches

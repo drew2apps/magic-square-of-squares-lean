@@ -84,7 +84,7 @@ the method does not apply there.
 - **Quoted theorems:** Mazur's bound on torsion; injectivity of reduction on prime-to-q torsion; injectivity of the
   Kummer map on `E(Q)/2E(Q)`; the complete 2-descent and the Cassels–Tate pairing on Sel² as computed by
   `rank_second.full_selmer2`, `rank_second.DFull.pairing` (Cassels 1998; Skorobogatov §6.2; reviewed in
-  `reviews/review_t2.md`, and through `rank0_ct.py` by z7); Silverman 1990 Theorem 1 and Cremona–Prickett–Siksek 2006
+  `reviews/review_t2.md`, and through `rank0_ct.py` by z7); Silverman 1990 Theorem 1.1 and Cremona–Prickett–Siksek 2006
   (Theorems 2, 15, Proposition 8) as quoted in `sigma_exact.py`, `height_sides.py`, `exact_last_pair.lam_exact`
   (component groups: `I_n` cyclic of order n or ≤ 2, additive of order ≤ 4); the partner map (Lean, tier A (z26)).
 - **PARI (cypari2) as a finder only:** the point `G` (ellrank, ellsaturation), the change of coordinates to a minimal

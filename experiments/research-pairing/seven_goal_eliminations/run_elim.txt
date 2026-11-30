@@ -1,0 +1,1281 @@
+Written by an AI model, not read by a person.
+2 6 | (2, 6) (2, -5) (1, -6) | 2b
+   (1, 1, 1) [normal form 2b (-5, -1) signs (1, 1, -1)]: CLOSED by stripIII
+      factors #2 (deg 2), #2 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #2 (deg 2), #3 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 2), #2 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 2), #3 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+   (1, 1, -1) [normal form 2b (-5, -1) signs (1, 1, 1)]: CLOSED by stripIII
+      factors #2 (deg 2), #2 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #2 (deg 2), #3 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 2), #2 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 2), #3 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+   (1, -1, 1) [normal form 2b (-5, -1) signs (1, -1, -1)]: CLOSED by stripIII
+      factors #2 (deg 2), #2 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #2 (deg 2), #3 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 2), #2 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 2), #3 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+   (1, -1, -1) [normal form 2b (-5, -1) signs (1, -1, 1)]: CLOSED by stripIII
+      factors #2 (deg 2), #2 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #2 (deg 2), #3 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 2), #2 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 2), #3 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+3 4 | (3, 4) (3, -3) (2, -4) | 2b
+   (1, 1, 1) [normal form 2b (-3, -2) signs (1, 1, -1)]: OPEN (cone)
+      factors #2 (deg 4), #2 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #2 (deg 4), #3 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #3 (deg 4), #2 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #3 (deg 4), #3 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+   (1, 1, -1) [normal form 2b (-3, -2) signs (1, 1, 1)]: OPEN (cone)
+      factors #2 (deg 4), #2 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #2 (deg 4), #3 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #3 (deg 4), #2 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #3 (deg 4), #3 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+   (1, -1, 1) [normal form 2b (-3, -2) signs (1, -1, -1)]: OPEN (cone)
+      factors #2 (deg 4), #2 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #2 (deg 4), #3 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #3 (deg 4), #2 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #3 (deg 4), #3 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+   (1, -1, -1) [normal form 2b (-3, -2) signs (1, -1, 1)]: OPEN (cone)
+      factors #2 (deg 4), #2 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #2 (deg 4), #3 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #3 (deg 4), #2 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #3 (deg 4), #3 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+3 5 | (3, 5) (3, -4) (2, -5) | 2b
+   (1, 1, 1) [normal form 2b (-4, -2) signs (1, 1, -1)]: OPEN (cone)
+      factors #2 (deg 4), #4 (deg 6): genuine cone 4/3 <= theta <= 3/2: OPEN
+      factors #2 (deg 4), #5 (deg 6): genuine cone 4/3 <= theta <= 3/2: OPEN
+      factors #3 (deg 4), #4 (deg 6): genuine cone 4/3 <= theta <= 3/2: OPEN
+      factors #3 (deg 4), #5 (deg 6): genuine cone 4/3 <= theta <= 3/2: OPEN
+   (1, 1, -1) [normal form 2b (-4, -2) signs (1, 1, 1)]: OPEN (cone)
+      factors #2 (deg 4), #4 (deg 6): genuine cone 4/3 <= theta <= 3/2: OPEN
+      factors #2 (deg 4), #5 (deg 6): genuine cone 4/3 <= theta <= 3/2: OPEN
+      factors #3 (deg 4), #4 (deg 6): genuine cone 4/3 <= theta <= 3/2: OPEN
+      factors #3 (deg 4), #5 (deg 6): genuine cone 4/3 <= theta <= 3/2: OPEN
+   (1, -1, 1) [normal form 2b (-4, -2) signs (1, -1, -1)]: OPEN (cone)
+      factors #2 (deg 4), #4 (deg 6): genuine cone 4/3 <= theta <= 3/2: OPEN
+      factors #2 (deg 4), #5 (deg 6): genuine cone 4/3 <= theta <= 3/2: OPEN
+      factors #3 (deg 4), #4 (deg 6): genuine cone 4/3 <= theta <= 3/2: OPEN
+      factors #3 (deg 4), #5 (deg 6): genuine cone 4/3 <= theta <= 3/2: OPEN
+   (1, -1, -1) [normal form 2b (-4, -2) signs (1, -1, 1)]: OPEN (cone)
+      factors #2 (deg 4), #4 (deg 6): genuine cone 4/3 <= theta <= 3/2: OPEN
+      factors #2 (deg 4), #5 (deg 6): genuine cone 4/3 <= theta <= 3/2: OPEN
+      factors #3 (deg 4), #4 (deg 6): genuine cone 4/3 <= theta <= 3/2: OPEN
+      factors #3 (deg 4), #5 (deg 6): genuine cone 4/3 <= theta <= 3/2: OPEN
+3 5 | (3, -5) (3, 5) (2, -4) | 2a interior
+   (1, 1, 1) [normal form 2a (2, 4) signs (1, 1, 1)]: CLOSED by C2+pinch
+      factors #4 (deg 2), #2 (deg 8): type I exponents (2, 1): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #4 (deg 2), #3 (deg 8): type I exponents (2, 1): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #5 (deg 2), #2 (deg 8): type I exponents (2, 1): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #5 (deg 2), #3 (deg 8): type I exponents (2, 1): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #6 (deg 2), #2 (deg 8): type I exponents (2, 1): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #6 (deg 2), #3 (deg 8): type I exponents (2, 1): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #7 (deg 2), #2 (deg 8): type I exponents (2, 1): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #7 (deg 2), #3 (deg 8): type I exponents (2, 1): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+   (1, 1, -1) [normal form 2a (2, 4) signs (1, 1, -1)]: CLOSED by C2+pinch
+      factors #4 (deg 2), #2 (deg 8): type I exponents (2, 1): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #4 (deg 2), #3 (deg 8): type I exponents (2, 1): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #5 (deg 2), #2 (deg 8): type I exponents (2, 1): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #5 (deg 2), #3 (deg 8): type I exponents (2, 1): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #6 (deg 2), #2 (deg 8): type I exponents (2, 1): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #6 (deg 2), #3 (deg 8): type I exponents (2, 1): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #7 (deg 2), #2 (deg 8): type I exponents (2, 1): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #7 (deg 2), #3 (deg 8): type I exponents (2, 1): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+3 6 | (3, 6) (3, -5) (2, -6) | 2b
+   (1, 1, 1) [normal form 2b (-5, -2) signs (1, 1, -1)]: OPEN (cone)
+      factors #2 (deg 4), #2 (deg 10): genuine cone 5/3 <= theta <= 5/2: OPEN
+      factors #2 (deg 4), #3 (deg 10): genuine cone 5/3 <= theta <= 5/2: OPEN
+      factors #3 (deg 4), #2 (deg 10): genuine cone 5/3 <= theta <= 5/2: OPEN
+      factors #3 (deg 4), #3 (deg 10): genuine cone 5/3 <= theta <= 5/2: OPEN
+   (1, 1, -1) [normal form 2b (-5, -2) signs (1, 1, 1)]: OPEN (cone)
+      factors #2 (deg 4), #2 (deg 10): genuine cone 5/3 <= theta <= 5/2: OPEN
+      factors #2 (deg 4), #3 (deg 10): genuine cone 5/3 <= theta <= 5/2: OPEN
+      factors #3 (deg 4), #2 (deg 10): genuine cone 5/3 <= theta <= 5/2: OPEN
+      factors #3 (deg 4), #3 (deg 10): genuine cone 5/3 <= theta <= 5/2: OPEN
+   (1, -1, 1) [normal form 2b (-5, -2) signs (1, -1, -1)]: OPEN (cone)
+      factors #2 (deg 4), #2 (deg 10): genuine cone 5/3 <= theta <= 5/2: OPEN
+      factors #2 (deg 4), #3 (deg 10): genuine cone 5/3 <= theta <= 5/2: OPEN
+      factors #3 (deg 4), #2 (deg 10): genuine cone 5/3 <= theta <= 5/2: OPEN
+      factors #3 (deg 4), #3 (deg 10): genuine cone 5/3 <= theta <= 5/2: OPEN
+   (1, -1, -1) [normal form 2b (-5, -2) signs (1, -1, 1)]: OPEN (cone)
+      factors #2 (deg 4), #2 (deg 10): genuine cone 5/3 <= theta <= 5/2: OPEN
+      factors #2 (deg 4), #3 (deg 10): genuine cone 5/3 <= theta <= 5/2: OPEN
+      factors #3 (deg 4), #2 (deg 10): genuine cone 5/3 <= theta <= 5/2: OPEN
+      factors #3 (deg 4), #3 (deg 10): genuine cone 5/3 <= theta <= 5/2: OPEN
+3 6 | (3, 6) (3, -4) (2, -6) | 2b
+   (1, 1, 1) [normal form 2b (-4, -2) signs (1, 1, -1)]: CLOSED by C2+pinch
+      factors #2 (deg 4), #2 (deg 8): type I exponents (1, 1): 50 constants, 47 excluded by 7G-E-1 (largest prime used 131), 3 by resultant: closed
+      factors #2 (deg 4), #3 (deg 8): type I exponents (1, 1): 50 constants, 47 excluded by 7G-E-1 (largest prime used 131), 3 by resultant: closed
+      factors #3 (deg 4), #2 (deg 8): type I exponents (1, 1): 50 constants, 47 excluded by 7G-E-1 (largest prime used 131), 3 by resultant: closed
+      factors #3 (deg 4), #3 (deg 8): type I exponents (1, 1): 50 constants, 47 excluded by 7G-E-1 (largest prime used 131), 3 by resultant: closed
+   (1, 1, -1) [normal form 2b (-4, -2) signs (1, 1, 1)]: CLOSED by C2+pinch
+      factors #2 (deg 4), #2 (deg 8): type I exponents (1, 1): 50 constants, 47 excluded by 7G-E-1 (largest prime used 131), 3 by resultant: closed
+      factors #2 (deg 4), #3 (deg 8): type I exponents (1, 1): 50 constants, 47 excluded by 7G-E-1 (largest prime used 131), 3 by resultant: closed
+      factors #3 (deg 4), #2 (deg 8): type I exponents (1, 1): 50 constants, 47 excluded by 7G-E-1 (largest prime used 131), 3 by resultant: closed
+      factors #3 (deg 4), #3 (deg 8): type I exponents (1, 1): 50 constants, 47 excluded by 7G-E-1 (largest prime used 131), 3 by resultant: closed
+3 6 | (3, -6) (3, 6) (2, -5) | 2a interior
+   (1, 1, 1) [normal form 2a (2, 5) signs (1, 1, 1)]: CLOSED by pinch
+      factors #4 (deg 2), #2 (deg 8): type I exponents (2, 1): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #4 (deg 2), #3 (deg 8): type I exponents (2, 1): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #5 (deg 2), #2 (deg 8): type I exponents (2, 1): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #5 (deg 2), #3 (deg 8): type I exponents (2, 1): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #6 (deg 2), #2 (deg 8): type I exponents (2, 1): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #6 (deg 2), #3 (deg 8): type I exponents (2, 1): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #7 (deg 2), #2 (deg 8): type I exponents (2, 1): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #7 (deg 2), #3 (deg 8): type I exponents (2, 1): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+   (1, 1, -1) [normal form 2a (2, 5) signs (1, 1, -1)]: CLOSED by pinch
+      factors #4 (deg 2), #2 (deg 8): type I exponents (2, 1): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #4 (deg 2), #3 (deg 8): type I exponents (2, 1): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #5 (deg 2), #2 (deg 8): type I exponents (2, 1): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #5 (deg 2), #3 (deg 8): type I exponents (2, 1): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #6 (deg 2), #2 (deg 8): type I exponents (2, 1): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #6 (deg 2), #3 (deg 8): type I exponents (2, 1): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #7 (deg 2), #2 (deg 8): type I exponents (2, 1): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #7 (deg 2), #3 (deg 8): type I exponents (2, 1): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+4 3 | (4, 3) (4, -2) (3, -3) | 2b
+   (1, 1, 1) [normal form 2b (-2, -3) signs (1, 1, -1)]: OPEN (cone)
+      factors #2 (deg 6), #2 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #2 (deg 6), #3 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 6), #2 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 6), #3 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+   (1, 1, -1) [normal form 2b (-2, -3) signs (1, 1, 1)]: OPEN (cone)
+      factors #2 (deg 6), #2 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #2 (deg 6), #3 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 6), #2 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 6), #3 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+   (1, -1, 1) [normal form 2b (-2, -3) signs (1, -1, -1)]: OPEN (cone)
+      factors #2 (deg 6), #2 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #2 (deg 6), #3 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 6), #2 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 6), #3 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+   (1, -1, -1) [normal form 2b (-2, -3) signs (1, -1, 1)]: OPEN (cone)
+      factors #2 (deg 6), #2 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #2 (deg 6), #3 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 6), #2 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 6), #3 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+4 4 | (4, 4) (4, -3) (3, -4) | 2b
+   (1, 1, 1) [normal form 2b (-3, -3) signs (1, 1, -1)]: OPEN (cone)
+      factors #2 (deg 6), #2 (deg 6): genuine cone 3/4 <= theta <= 4/3: OPEN
+      factors #2 (deg 6), #3 (deg 6): genuine cone 3/4 <= theta <= 4/3: OPEN
+      factors #3 (deg 6), #2 (deg 6): genuine cone 3/4 <= theta <= 4/3: OPEN
+      factors #3 (deg 6), #3 (deg 6): genuine cone 3/4 <= theta <= 4/3: OPEN
+   (1, 1, -1) [normal form 2b (-3, -3) signs (1, 1, 1)]: OPEN (cone)
+      factors #2 (deg 6), #2 (deg 6): genuine cone 3/4 <= theta <= 4/3: OPEN
+      factors #2 (deg 6), #3 (deg 6): genuine cone 3/4 <= theta <= 4/3: OPEN
+      factors #3 (deg 6), #2 (deg 6): genuine cone 3/4 <= theta <= 4/3: OPEN
+      factors #3 (deg 6), #3 (deg 6): genuine cone 3/4 <= theta <= 4/3: OPEN
+   (1, -1, 1) [normal form 2b (-3, -3) signs (1, -1, -1)]: OPEN (cone)
+      factors #2 (deg 6), #2 (deg 6): genuine cone 3/4 <= theta <= 4/3: OPEN
+      factors #2 (deg 6), #3 (deg 6): genuine cone 3/4 <= theta <= 4/3: OPEN
+      factors #3 (deg 6), #2 (deg 6): genuine cone 3/4 <= theta <= 4/3: OPEN
+      factors #3 (deg 6), #3 (deg 6): genuine cone 3/4 <= theta <= 4/3: OPEN
+   (1, -1, -1) [normal form 2b (-3, -3) signs (1, -1, 1)]: OPEN (cone)
+      factors #2 (deg 6), #2 (deg 6): genuine cone 3/4 <= theta <= 4/3: OPEN
+      factors #2 (deg 6), #3 (deg 6): genuine cone 3/4 <= theta <= 4/3: OPEN
+      factors #3 (deg 6), #2 (deg 6): genuine cone 3/4 <= theta <= 4/3: OPEN
+      factors #3 (deg 6), #3 (deg 6): genuine cone 3/4 <= theta <= 4/3: OPEN
+4 4 | (4, -4) (4, 4) (3, -3) | 2a interior
+   (1, 1, 1) [normal form 2a (3, 3) signs (1, 1, 1)]: OPEN (cone)
+      factors #6 (deg 4), #0 (deg 8): genuine cone 1 <= theta <= 4/3: OPEN
+      factors #6 (deg 4), #1 (deg 8): genuine cone 1 <= theta <= 4/3: OPEN
+      factors #7 (deg 4), #0 (deg 8): genuine cone 1 <= theta <= 4/3: OPEN
+      factors #7 (deg 4), #1 (deg 8): genuine cone 1 <= theta <= 4/3: OPEN
+   (1, 1, -1) [normal form 2a (3, 3) signs (1, 1, -1)]: OPEN (cone)
+      factors #6 (deg 4), #0 (deg 8): genuine cone 1 <= theta <= 4/3: OPEN
+      factors #6 (deg 4), #1 (deg 8): genuine cone 1 <= theta <= 4/3: OPEN
+      factors #7 (deg 4), #0 (deg 8): genuine cone 1 <= theta <= 4/3: OPEN
+      factors #7 (deg 4), #1 (deg 8): genuine cone 1 <= theta <= 4/3: OPEN
+   (1, -1, 1) [normal form 2a (3, 3) signs (1, -1, 1)]: OPEN (cone)
+      factors #0 (deg 8), #6 (deg 4): genuine cone 3/4 <= theta <= 1: OPEN
+      factors #0 (deg 8), #7 (deg 4): genuine cone 3/4 <= theta <= 1: OPEN
+      factors #1 (deg 8), #6 (deg 4): genuine cone 3/4 <= theta <= 1: OPEN
+      factors #1 (deg 8), #7 (deg 4): genuine cone 3/4 <= theta <= 1: OPEN
+   (1, -1, -1) [normal form 2a (3, 3) signs (1, -1, -1)]: OPEN (cone)
+      factors #0 (deg 8), #6 (deg 4): genuine cone 3/4 <= theta <= 1: OPEN
+      factors #0 (deg 8), #7 (deg 4): genuine cone 3/4 <= theta <= 1: OPEN
+      factors #1 (deg 8), #6 (deg 4): genuine cone 3/4 <= theta <= 1: OPEN
+      factors #1 (deg 8), #7 (deg 4): genuine cone 3/4 <= theta <= 1: OPEN
+4 5 | (4, -5) (4, 5) (2, -4) | 2a interior
+   (1, 1, 1) [normal form 2a (2, 4) signs (1, 1, 1)]: CLOSED by C2+pinch
+      factors #6 (deg 4), #2 (deg 8): type I exponents (2, 1): 40 constants, 39 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #6 (deg 4), #3 (deg 8): type I exponents (2, 1): 40 constants, 39 excluded by 7G-E-1 (largest prime used 47), 1 by resultant: closed
+      factors #7 (deg 4), #2 (deg 8): type I exponents (2, 1): 40 constants, 39 excluded by 7G-E-1 (largest prime used 47), 1 by resultant: closed
+      factors #7 (deg 4), #3 (deg 8): type I exponents (2, 1): 40 constants, 39 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+   (1, 1, -1) [normal form 2a (2, 4) signs (1, 1, -1)]: CLOSED by C2+pinch
+      factors #6 (deg 4), #2 (deg 8): type I exponents (2, 1): 40 constants, 39 excluded by 7G-E-1 (largest prime used 47), 1 by resultant: closed
+      factors #6 (deg 4), #3 (deg 8): type I exponents (2, 1): 40 constants, 39 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #7 (deg 4), #2 (deg 8): type I exponents (2, 1): 40 constants, 39 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #7 (deg 4), #3 (deg 8): type I exponents (2, 1): 40 constants, 39 excluded by 7G-E-1 (largest prime used 47), 1 by resultant: closed
+4 5 | (4, 5) (4, -4) (3, -5) | 2b
+   (1, 1, 1) [normal form 2b (-4, -3) signs (1, 1, -1)]: OPEN (cone)
+      factors #2 (deg 6), #4 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #2 (deg 6), #5 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #3 (deg 6), #4 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #3 (deg 6), #5 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+   (1, 1, -1) [normal form 2b (-4, -3) signs (1, 1, 1)]: OPEN (cone)
+      factors #2 (deg 6), #4 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #2 (deg 6), #5 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #3 (deg 6), #4 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #3 (deg 6), #5 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+   (1, -1, 1) [normal form 2b (-4, -3) signs (1, -1, -1)]: OPEN (cone)
+      factors #2 (deg 6), #4 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #2 (deg 6), #5 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #3 (deg 6), #4 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #3 (deg 6), #5 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+   (1, -1, -1) [normal form 2b (-4, -3) signs (1, -1, 1)]: OPEN (cone)
+      factors #2 (deg 6), #4 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #2 (deg 6), #5 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #3 (deg 6), #4 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #3 (deg 6), #5 (deg 6): genuine cone 1 <= theta <= 3/2: OPEN
+4 5 | (4, 5) (4, -3) (3, -5) | 2b
+   (1, 1, 1) [normal form 2b (-3, -3) signs (1, 1, -1)]: OPEN (cone)
+      factors #2 (deg 6), #0 (deg 8): genuine cone 4/3 <= theta <= 5/3: OPEN
+      factors #2 (deg 6), #1 (deg 8): genuine cone 4/3 <= theta <= 5/3: OPEN
+      factors #3 (deg 6), #0 (deg 8): genuine cone 4/3 <= theta <= 5/3: OPEN
+      factors #3 (deg 6), #1 (deg 8): genuine cone 4/3 <= theta <= 5/3: OPEN
+   (1, 1, -1) [normal form 2b (-3, -3) signs (1, 1, 1)]: OPEN (cone)
+      factors #2 (deg 6), #0 (deg 8): genuine cone 4/3 <= theta <= 5/3: OPEN
+      factors #2 (deg 6), #1 (deg 8): genuine cone 4/3 <= theta <= 5/3: OPEN
+      factors #3 (deg 6), #0 (deg 8): genuine cone 4/3 <= theta <= 5/3: OPEN
+      factors #3 (deg 6), #1 (deg 8): genuine cone 4/3 <= theta <= 5/3: OPEN
+4 5 | (4, -5) (4, 5) (3, -4) | 2a interior
+   (1, 1, 1) [normal form 2a (3, 4) signs (1, 1, 1)]: OPEN (cone)
+      factors #6 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 5/3: OPEN
+      factors #6 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 5/3: OPEN
+      factors #7 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 5/3: OPEN
+      factors #7 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 5/3: OPEN
+   (1, 1, -1) [normal form 2a (3, 4) signs (1, 1, -1)]: OPEN (cone)
+      factors #6 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 5/3: OPEN
+      factors #6 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 5/3: OPEN
+      factors #7 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 5/3: OPEN
+      factors #7 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 5/3: OPEN
+   (1, -1, 1) [normal form 2a (3, 4) signs (1, -1, 1)]: CLOSED by C2+stripIII
+      factors #0 (deg 8), #4 (deg 4): type III exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #0 (deg 8), #5 (deg 4): type III exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #0 (deg 8), #6 (deg 4): type III exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #0 (deg 8), #7 (deg 4): type III exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #1 (deg 8), #4 (deg 4): type III exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #1 (deg 8), #5 (deg 4): type III exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #1 (deg 8), #6 (deg 4): type III exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #1 (deg 8), #7 (deg 4): type III exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+   (1, -1, -1) [normal form 2a (3, 4) signs (1, -1, -1)]: CLOSED by C2+stripIII
+      factors #0 (deg 8), #4 (deg 4): type III exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #0 (deg 8), #5 (deg 4): type III exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #0 (deg 8), #6 (deg 4): type III exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #0 (deg 8), #7 (deg 4): type III exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #1 (deg 8), #4 (deg 4): type III exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #1 (deg 8), #5 (deg 4): type III exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #1 (deg 8), #6 (deg 4): type III exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #1 (deg 8), #7 (deg 4): type III exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+4 5 | (4, -5) (4, 5) (3, -3) | 2a interior
+   (1, -1, 1) [normal form 2a (3, 3) signs (1, -1, 1)]: CLOSED by C2+pinch
+      factors #0 (deg 8), #4 (deg 4): type I exponents (1, 2): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #0 (deg 8), #5 (deg 4): type I exponents (1, 2): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #0 (deg 8), #6 (deg 4): type I exponents (1, 2): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #0 (deg 8), #7 (deg 4): type I exponents (1, 2): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #1 (deg 8), #4 (deg 4): type I exponents (1, 2): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #1 (deg 8), #5 (deg 4): type I exponents (1, 2): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #1 (deg 8), #6 (deg 4): type I exponents (1, 2): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #1 (deg 8), #7 (deg 4): type I exponents (1, 2): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+   (1, -1, -1) [normal form 2a (3, 3) signs (1, -1, -1)]: CLOSED by C2+pinch
+      factors #0 (deg 8), #4 (deg 4): type I exponents (1, 2): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #0 (deg 8), #5 (deg 4): type I exponents (1, 2): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #0 (deg 8), #6 (deg 4): type I exponents (1, 2): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #0 (deg 8), #7 (deg 4): type I exponents (1, 2): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #1 (deg 8), #4 (deg 4): type I exponents (1, 2): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #1 (deg 8), #5 (deg 4): type I exponents (1, 2): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #1 (deg 8), #6 (deg 4): type I exponents (1, 2): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #1 (deg 8), #7 (deg 4): type I exponents (1, 2): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+4 6 | (4, 6) (4, -5) (2, -6) | 2b
+   (1, 1, -1) [normal form 2b (-5, -2) signs (1, 1, 1)]: CLOSED by stripIII
+      factors #2 (deg 4), #2 (deg 10): type III exponents (2, 1): 726 constants, 723 excluded by 7G-E-1 (largest prime used 67), 3 by resultant: closed
+      factors #2 (deg 4), #3 (deg 10): type III exponents (2, 1): 726 constants, 723 excluded by 7G-E-1 (largest prime used 67), 3 by resultant: closed
+      factors #3 (deg 4), #2 (deg 10): type III exponents (2, 1): 726 constants, 723 excluded by 7G-E-1 (largest prime used 67), 3 by resultant: closed
+      factors #3 (deg 4), #3 (deg 10): type III exponents (2, 1): 726 constants, 723 excluded by 7G-E-1 (largest prime used 67), 3 by resultant: closed
+   (1, -1, -1) [normal form 2b (-5, -2) signs (1, -1, 1)]: CLOSED by stripIII
+      factors #2 (deg 4), #2 (deg 10): type III exponents (2, 1): 726 constants, 723 excluded by 7G-E-1 (largest prime used 67), 3 by resultant: closed
+      factors #2 (deg 4), #3 (deg 10): type III exponents (2, 1): 726 constants, 723 excluded by 7G-E-1 (largest prime used 67), 3 by resultant: closed
+      factors #3 (deg 4), #2 (deg 10): type III exponents (2, 1): 726 constants, 723 excluded by 7G-E-1 (largest prime used 67), 3 by resultant: closed
+      factors #3 (deg 4), #3 (deg 10): type III exponents (2, 1): 726 constants, 723 excluded by 7G-E-1 (largest prime used 67), 3 by resultant: closed
+4 6 | (4, 6) (4, -5) (3, -6) | 2b
+   (1, 1, 1) [normal form 2b (-5, -3) signs (1, 1, -1)]: OPEN (cone)
+      factors #2 (deg 6), #2 (deg 10): genuine cone 5/4 <= theta <= 2: OPEN
+      factors #2 (deg 6), #3 (deg 10): genuine cone 5/4 <= theta <= 2: OPEN
+      factors #3 (deg 6), #2 (deg 10): genuine cone 5/4 <= theta <= 2: OPEN
+      factors #3 (deg 6), #3 (deg 10): genuine cone 5/4 <= theta <= 2: OPEN
+   (1, 1, -1) [normal form 2b (-5, -3) signs (1, 1, 1)]: OPEN (cone)
+      factors #2 (deg 6), #2 (deg 10): genuine cone 5/4 <= theta <= 2: OPEN
+      factors #2 (deg 6), #3 (deg 10): genuine cone 5/4 <= theta <= 2: OPEN
+      factors #3 (deg 6), #2 (deg 10): genuine cone 5/4 <= theta <= 2: OPEN
+      factors #3 (deg 6), #3 (deg 10): genuine cone 5/4 <= theta <= 2: OPEN
+   (1, -1, 1) [normal form 2b (-5, -3) signs (1, -1, -1)]: OPEN (cone)
+      factors #2 (deg 6), #2 (deg 10): genuine cone 5/4 <= theta <= 2: OPEN
+      factors #2 (deg 6), #3 (deg 10): genuine cone 5/4 <= theta <= 2: OPEN
+      factors #3 (deg 6), #2 (deg 10): genuine cone 5/4 <= theta <= 2: OPEN
+      factors #3 (deg 6), #3 (deg 10): genuine cone 5/4 <= theta <= 2: OPEN
+   (1, -1, -1) [normal form 2b (-5, -3) signs (1, -1, 1)]: OPEN (cone)
+      factors #2 (deg 6), #2 (deg 10): genuine cone 5/4 <= theta <= 2: OPEN
+      factors #2 (deg 6), #3 (deg 10): genuine cone 5/4 <= theta <= 2: OPEN
+      factors #3 (deg 6), #2 (deg 10): genuine cone 5/4 <= theta <= 2: OPEN
+      factors #3 (deg 6), #3 (deg 10): genuine cone 5/4 <= theta <= 2: OPEN
+4 6 | (4, 6) (4, -4) (3, -6) | 2b
+   (1, 1, 1) [normal form 2b (-4, -3) signs (1, 1, -1)]: OPEN (cone)
+      factors #2 (deg 6), #2 (deg 8): genuine cone 4/3 <= theta <= 2: OPEN
+      factors #2 (deg 6), #3 (deg 8): genuine cone 4/3 <= theta <= 2: OPEN
+      factors #3 (deg 6), #2 (deg 8): genuine cone 4/3 <= theta <= 2: OPEN
+      factors #3 (deg 6), #3 (deg 8): genuine cone 4/3 <= theta <= 2: OPEN
+   (1, 1, -1) [normal form 2b (-4, -3) signs (1, 1, 1)]: OPEN (cone)
+      factors #2 (deg 6), #2 (deg 8): genuine cone 4/3 <= theta <= 2: OPEN
+      factors #2 (deg 6), #3 (deg 8): genuine cone 4/3 <= theta <= 2: OPEN
+      factors #3 (deg 6), #2 (deg 8): genuine cone 4/3 <= theta <= 2: OPEN
+      factors #3 (deg 6), #3 (deg 8): genuine cone 4/3 <= theta <= 2: OPEN
+4 6 | (4, -6) (4, 6) (3, -5) | 2a interior
+   (1, 1, 1) [normal form 2a (3, 5) signs (1, 1, 1)]: OPEN (cone)
+      factors #4 (deg 2), #2 (deg 8): type I exponents (2, 1): 24 constants, 23 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #4 (deg 2), #3 (deg 8): type I exponents (2, 1): 24 constants, 23 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #5 (deg 2), #2 (deg 8): type I exponents (2, 1): 24 constants, 23 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #5 (deg 2), #3 (deg 8): type I exponents (2, 1): 24 constants, 23 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #6 (deg 4), #2 (deg 8): genuine cone 5/4 <= theta <= 2: OPEN
+      factors #6 (deg 4), #3 (deg 8): genuine cone 5/4 <= theta <= 2: OPEN
+      factors #7 (deg 4), #2 (deg 8): genuine cone 5/4 <= theta <= 2: OPEN
+      factors #7 (deg 4), #3 (deg 8): genuine cone 5/4 <= theta <= 2: OPEN
+   (1, 1, -1) [normal form 2a (3, 5) signs (1, 1, -1)]: OPEN (cone)
+      factors #4 (deg 2), #2 (deg 8): type I exponents (2, 1): 24 constants, 23 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #4 (deg 2), #3 (deg 8): type I exponents (2, 1): 24 constants, 23 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #5 (deg 2), #2 (deg 8): type I exponents (2, 1): 24 constants, 23 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #5 (deg 2), #3 (deg 8): type I exponents (2, 1): 24 constants, 23 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #6 (deg 4), #2 (deg 8): genuine cone 5/4 <= theta <= 2: OPEN
+      factors #6 (deg 4), #3 (deg 8): genuine cone 5/4 <= theta <= 2: OPEN
+      factors #7 (deg 4), #2 (deg 8): genuine cone 5/4 <= theta <= 2: OPEN
+      factors #7 (deg 4), #3 (deg 8): genuine cone 5/4 <= theta <= 2: OPEN
+4 6 | (4, -6) (4, 6) (3, -4) | 2a interior
+   (1, 1, 1) [normal form 2a (3, 4) signs (1, 1, 1)]: CLOSED by pinch
+      factors #6 (deg 4), #2 (deg 8): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 47), 2 by resultant: closed
+      factors #6 (deg 4), #3 (deg 8): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 43), 2 by resultant: closed
+      factors #7 (deg 4), #2 (deg 8): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 43), 2 by resultant: closed
+      factors #7 (deg 4), #3 (deg 8): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 47), 2 by resultant: closed
+   (1, 1, -1) [normal form 2a (3, 4) signs (1, 1, -1)]: CLOSED by pinch
+      factors #6 (deg 4), #2 (deg 8): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 47), 2 by resultant: closed
+      factors #6 (deg 4), #3 (deg 8): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 43), 2 by resultant: closed
+      factors #7 (deg 4), #2 (deg 8): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 43), 2 by resultant: closed
+      factors #7 (deg 4), #3 (deg 8): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 47), 2 by resultant: closed
+   (1, -1, 1) [normal form 2a (3, 4) signs (1, -1, 1)]: CLOSED by pinch
+      factors #0 (deg 8), #10 (deg 4): type I exponents (1, 2): 36 constants, 35 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #0 (deg 8), #11 (deg 4): type I exponents (1, 2): 36 constants, 35 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #1 (deg 8), #10 (deg 4): type I exponents (1, 2): 36 constants, 35 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #1 (deg 8), #11 (deg 4): type I exponents (1, 2): 36 constants, 35 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+   (1, -1, -1) [normal form 2a (3, 4) signs (1, -1, -1)]: CLOSED by pinch
+      factors #0 (deg 8), #10 (deg 4): type I exponents (1, 2): 36 constants, 35 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #0 (deg 8), #11 (deg 4): type I exponents (1, 2): 36 constants, 35 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #1 (deg 8), #10 (deg 4): type I exponents (1, 2): 36 constants, 35 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #1 (deg 8), #11 (deg 4): type I exponents (1, 2): 36 constants, 35 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+5 3 | (5, 3) (5, -2) (4, -3) | 2b
+   (1, 1, 1) [normal form 2b (-2, -4) signs (1, 1, -1)]: OPEN (cone)
+      factors #4 (deg 6), #2 (deg 4): genuine cone 2/3 <= theta <= 3/4: OPEN
+      factors #4 (deg 6), #3 (deg 4): genuine cone 2/3 <= theta <= 3/4: OPEN
+      factors #5 (deg 6), #2 (deg 4): genuine cone 2/3 <= theta <= 3/4: OPEN
+      factors #5 (deg 6), #3 (deg 4): genuine cone 2/3 <= theta <= 3/4: OPEN
+   (1, 1, -1) [normal form 2b (-2, -4) signs (1, 1, 1)]: OPEN (cone)
+      factors #4 (deg 6), #2 (deg 4): genuine cone 2/3 <= theta <= 3/4: OPEN
+      factors #4 (deg 6), #3 (deg 4): genuine cone 2/3 <= theta <= 3/4: OPEN
+      factors #5 (deg 6), #2 (deg 4): genuine cone 2/3 <= theta <= 3/4: OPEN
+      factors #5 (deg 6), #3 (deg 4): genuine cone 2/3 <= theta <= 3/4: OPEN
+   (1, -1, 1) [normal form 2b (-2, -4) signs (1, -1, -1)]: OPEN (cone)
+      factors #4 (deg 6), #2 (deg 4): genuine cone 2/3 <= theta <= 3/4: OPEN
+      factors #4 (deg 6), #3 (deg 4): genuine cone 2/3 <= theta <= 3/4: OPEN
+      factors #5 (deg 6), #2 (deg 4): genuine cone 2/3 <= theta <= 3/4: OPEN
+      factors #5 (deg 6), #3 (deg 4): genuine cone 2/3 <= theta <= 3/4: OPEN
+   (1, -1, -1) [normal form 2b (-2, -4) signs (1, -1, 1)]: OPEN (cone)
+      factors #4 (deg 6), #2 (deg 4): genuine cone 2/3 <= theta <= 3/4: OPEN
+      factors #4 (deg 6), #3 (deg 4): genuine cone 2/3 <= theta <= 3/4: OPEN
+      factors #5 (deg 6), #2 (deg 4): genuine cone 2/3 <= theta <= 3/4: OPEN
+      factors #5 (deg 6), #3 (deg 4): genuine cone 2/3 <= theta <= 3/4: OPEN
+5 3 | (5, -3) (5, 3) (4, -2) | 2a interior
+   (1, -1, 1) [normal form 2a (4, 2) signs (1, -1, 1)]: CLOSED by C2+pinch
+      factors #2 (deg 8), #4 (deg 2): type I exponents (1, 2): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #2 (deg 8), #5 (deg 2): type I exponents (1, 2): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #2 (deg 8), #6 (deg 2): type I exponents (1, 2): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #2 (deg 8), #7 (deg 2): type I exponents (1, 2): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #3 (deg 8), #4 (deg 2): type I exponents (1, 2): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #3 (deg 8), #5 (deg 2): type I exponents (1, 2): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #3 (deg 8), #6 (deg 2): type I exponents (1, 2): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #3 (deg 8), #7 (deg 2): type I exponents (1, 2): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+   (1, -1, -1) [normal form 2a (4, 2) signs (1, -1, -1)]: CLOSED by C2+pinch
+      factors #2 (deg 8), #4 (deg 2): type I exponents (1, 2): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #2 (deg 8), #5 (deg 2): type I exponents (1, 2): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #2 (deg 8), #6 (deg 2): type I exponents (1, 2): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #2 (deg 8), #7 (deg 2): type I exponents (1, 2): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #3 (deg 8), #4 (deg 2): type I exponents (1, 2): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #3 (deg 8), #5 (deg 2): type I exponents (1, 2): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #3 (deg 8), #6 (deg 2): type I exponents (1, 2): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+      factors #3 (deg 8), #7 (deg 2): type I exponents (1, 2): 90 constants, 88 excluded by 7G-E-1 (largest prime used 59), 2 by resultant: closed
+5 4 | (5, 4) (5, -3) (3, -4) | 2b
+   (1, 1, -1) [normal form 2b (-3, -3) signs (1, 1, 1)]: OPEN (cone)
+      factors #0 (deg 8), #2 (deg 6): genuine cone 3/5 <= theta <= 3/4: OPEN
+      factors #0 (deg 8), #3 (deg 6): genuine cone 3/5 <= theta <= 3/4: OPEN
+      factors #1 (deg 8), #2 (deg 6): genuine cone 3/5 <= theta <= 3/4: OPEN
+      factors #1 (deg 8), #3 (deg 6): genuine cone 3/5 <= theta <= 3/4: OPEN
+   (1, -1, -1) [normal form 2b (-3, -3) signs (1, -1, 1)]: OPEN (cone)
+      factors #0 (deg 8), #2 (deg 6): genuine cone 3/5 <= theta <= 3/4: OPEN
+      factors #0 (deg 8), #3 (deg 6): genuine cone 3/5 <= theta <= 3/4: OPEN
+      factors #1 (deg 8), #2 (deg 6): genuine cone 3/5 <= theta <= 3/4: OPEN
+      factors #1 (deg 8), #3 (deg 6): genuine cone 3/5 <= theta <= 3/4: OPEN
+5 4 | (5, -4) (5, 4) (3, -3) | 2a interior
+   (1, 1, 1) [normal form 2a (3, 3) signs (1, 1, 1)]: CLOSED by C2+pinch
+      factors #4 (deg 4), #0 (deg 8): type I exponents (2, 1): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #4 (deg 4), #1 (deg 8): type I exponents (2, 1): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #5 (deg 4), #0 (deg 8): type I exponents (2, 1): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #5 (deg 4), #1 (deg 8): type I exponents (2, 1): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #6 (deg 4), #0 (deg 8): type I exponents (2, 1): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #6 (deg 4), #1 (deg 8): type I exponents (2, 1): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #7 (deg 4), #0 (deg 8): type I exponents (2, 1): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #7 (deg 4), #1 (deg 8): type I exponents (2, 1): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+   (1, 1, -1) [normal form 2a (3, 3) signs (1, 1, -1)]: CLOSED by C2+pinch
+      factors #4 (deg 4), #0 (deg 8): type I exponents (2, 1): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #4 (deg 4), #1 (deg 8): type I exponents (2, 1): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #5 (deg 4), #0 (deg 8): type I exponents (2, 1): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #5 (deg 4), #1 (deg 8): type I exponents (2, 1): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #6 (deg 4), #0 (deg 8): type I exponents (2, 1): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #6 (deg 4), #1 (deg 8): type I exponents (2, 1): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #7 (deg 4), #0 (deg 8): type I exponents (2, 1): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+      factors #7 (deg 4), #1 (deg 8): type I exponents (2, 1): 100 constants, 98 excluded by 7G-E-1 (largest prime used 71), 2 by resultant: closed
+5 4 | (5, 4) (5, -3) (4, -4) | 2b
+   (1, 1, 1) [normal form 2b (-3, -4) signs (1, 1, -1)]: OPEN (cone)
+      factors #4 (deg 6), #2 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #4 (deg 6), #3 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #5 (deg 6), #2 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #5 (deg 6), #3 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+   (1, 1, -1) [normal form 2b (-3, -4) signs (1, 1, 1)]: OPEN (cone)
+      factors #4 (deg 6), #2 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #4 (deg 6), #3 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #5 (deg 6), #2 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #5 (deg 6), #3 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+   (1, -1, 1) [normal form 2b (-3, -4) signs (1, -1, -1)]: OPEN (cone)
+      factors #4 (deg 6), #2 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #4 (deg 6), #3 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #5 (deg 6), #2 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #5 (deg 6), #3 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+   (1, -1, -1) [normal form 2b (-3, -4) signs (1, -1, 1)]: OPEN (cone)
+      factors #4 (deg 6), #2 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #4 (deg 6), #3 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #5 (deg 6), #2 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #5 (deg 6), #3 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+5 4 | (5, -4) (5, 4) (4, -3) | 2a interior
+   (1, 1, 1) [normal form 2a (4, 3) signs (1, 1, 1)]: CLOSED by C2+stripII
+      factors #4 (deg 4), #0 (deg 8): type II exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #4 (deg 4), #1 (deg 8): type II exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #5 (deg 4), #0 (deg 8): type II exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #5 (deg 4), #1 (deg 8): type II exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #6 (deg 4), #0 (deg 8): type II exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #6 (deg 4), #1 (deg 8): type II exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #7 (deg 4), #0 (deg 8): type II exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #7 (deg 4), #1 (deg 8): type II exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+   (1, 1, -1) [normal form 2a (4, 3) signs (1, 1, -1)]: CLOSED by C2+stripII
+      factors #4 (deg 4), #0 (deg 8): type II exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #4 (deg 4), #1 (deg 8): type II exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #5 (deg 4), #0 (deg 8): type II exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #5 (deg 4), #1 (deg 8): type II exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #6 (deg 4), #0 (deg 8): type II exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #6 (deg 4), #1 (deg 8): type II exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #7 (deg 4), #0 (deg 8): type II exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+      factors #7 (deg 4), #1 (deg 8): type II exponents (4, 1): 3752 constants, 3746 excluded by 7G-E-1 (largest prime used 127), 6 by resultant: closed
+   (1, -1, 1) [normal form 2a (4, 3) signs (1, -1, 1)]: OPEN (cone)
+      factors #2 (deg 8), #6 (deg 4): genuine cone 3/5 <= theta <= 1: OPEN
+      factors #2 (deg 8), #7 (deg 4): genuine cone 3/5 <= theta <= 1: OPEN
+      factors #3 (deg 8), #6 (deg 4): genuine cone 3/5 <= theta <= 1: OPEN
+      factors #3 (deg 8), #7 (deg 4): genuine cone 3/5 <= theta <= 1: OPEN
+   (1, -1, -1) [normal form 2a (4, 3) signs (1, -1, -1)]: OPEN (cone)
+      factors #2 (deg 8), #6 (deg 4): genuine cone 3/5 <= theta <= 1: OPEN
+      factors #2 (deg 8), #7 (deg 4): genuine cone 3/5 <= theta <= 1: OPEN
+      factors #3 (deg 8), #6 (deg 4): genuine cone 3/5 <= theta <= 1: OPEN
+      factors #3 (deg 8), #7 (deg 4): genuine cone 3/5 <= theta <= 1: OPEN
+5 4 | (5, -4) (5, 4) (4, -2) | 2a interior
+   (1, -1, 1) [normal form 2a (4, 2) signs (1, -1, 1)]: CLOSED by C2+pinch
+      factors #2 (deg 8), #6 (deg 4): type I exponents (1, 2): 40 constants, 39 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #2 (deg 8), #7 (deg 4): type I exponents (1, 2): 40 constants, 39 excluded by 7G-E-1 (largest prime used 47), 1 by resultant: closed
+      factors #3 (deg 8), #6 (deg 4): type I exponents (1, 2): 40 constants, 39 excluded by 7G-E-1 (largest prime used 47), 1 by resultant: closed
+      factors #3 (deg 8), #7 (deg 4): type I exponents (1, 2): 40 constants, 39 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+   (1, -1, -1) [normal form 2a (4, 2) signs (1, -1, -1)]: CLOSED by C2+pinch
+      factors #2 (deg 8), #6 (deg 4): type I exponents (1, 2): 40 constants, 39 excluded by 7G-E-1 (largest prime used 47), 1 by resultant: closed
+      factors #2 (deg 8), #7 (deg 4): type I exponents (1, 2): 40 constants, 39 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #3 (deg 8), #6 (deg 4): type I exponents (1, 2): 40 constants, 39 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #3 (deg 8), #7 (deg 4): type I exponents (1, 2): 40 constants, 39 excluded by 7G-E-1 (largest prime used 47), 1 by resultant: closed
+5 5 | (5, 5) (5, -4) (3, -5) | 2b
+   (1, 1, -1) [normal form 2b (-4, -3) signs (1, 1, 1)]: CLOSED by enum
+      factors #0 (deg 8), #4 (deg 6): bounded (theta >= 4/5 and <= 3/4): p < 512, q < 4096, 102 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #0 (deg 8), #5 (deg 6): bounded (theta >= 4/5 and <= 3/4): p < 512, q < 4096, 102 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #1 (deg 8), #4 (deg 6): bounded (theta >= 4/5 and <= 3/4): p < 512, q < 4096, 102 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #1 (deg 8), #5 (deg 6): bounded (theta >= 4/5 and <= 3/4): p < 512, q < 4096, 102 pairs of primes satisfy the inequalities, relation zero 0 times
+   (1, -1, -1) [normal form 2b (-4, -3) signs (1, -1, 1)]: CLOSED by enum
+      factors #0 (deg 8), #4 (deg 6): bounded (theta >= 4/5 and <= 3/4): p < 512, q < 4096, 102 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #0 (deg 8), #5 (deg 6): bounded (theta >= 4/5 and <= 3/4): p < 512, q < 4096, 102 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #1 (deg 8), #4 (deg 6): bounded (theta >= 4/5 and <= 3/4): p < 512, q < 4096, 102 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #1 (deg 8), #5 (deg 6): bounded (theta >= 4/5 and <= 3/4): p < 512, q < 4096, 102 pairs of primes satisfy the inequalities, relation zero 0 times
+5 5 | (5, 5) (5, -3) (3, -5) | 2b
+   (1, 1, -1) [normal form 2b (-3, -3) signs (1, 1, 1)]: CLOSED by pinch
+      factors #0 (deg 8), #0 (deg 8): type I exponents (1, 1): 8 constants, 7 excluded by 7G-E-1 (largest prime used 47), 1 by resultant: closed
+      factors #0 (deg 8), #1 (deg 8): type I exponents (1, 1): 8 constants, 7 excluded by 7G-E-1 (largest prime used 47), 1 by resultant: closed
+      factors #1 (deg 8), #0 (deg 8): type I exponents (1, 1): 8 constants, 7 excluded by 7G-E-1 (largest prime used 47), 1 by resultant: closed
+      factors #1 (deg 8), #1 (deg 8): type I exponents (1, 1): 8 constants, 7 excluded by 7G-E-1 (largest prime used 47), 1 by resultant: closed
+5 5 | (5, -5) (5, 5) (3, -4) | 2a interior
+   (1, 1, 1) [normal form 2a (3, 4) signs (1, 1, 1)]: CLOSED by C2+pinch
+      factors #4 (deg 4), #2 (deg 8): type I exponents (2, 1): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #4 (deg 4), #3 (deg 8): type I exponents (2, 1): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #5 (deg 4), #2 (deg 8): type I exponents (2, 1): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #5 (deg 4), #3 (deg 8): type I exponents (2, 1): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #6 (deg 4), #2 (deg 8): type I exponents (2, 1): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #6 (deg 4), #3 (deg 8): type I exponents (2, 1): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #7 (deg 4), #2 (deg 8): type I exponents (2, 1): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #7 (deg 4), #3 (deg 8): type I exponents (2, 1): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+   (1, 1, -1) [normal form 2a (3, 4) signs (1, 1, -1)]: CLOSED by C2+pinch
+      factors #4 (deg 4), #2 (deg 8): type I exponents (2, 1): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #4 (deg 4), #3 (deg 8): type I exponents (2, 1): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #5 (deg 4), #2 (deg 8): type I exponents (2, 1): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #5 (deg 4), #3 (deg 8): type I exponents (2, 1): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #6 (deg 4), #2 (deg 8): type I exponents (2, 1): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #6 (deg 4), #3 (deg 8): type I exponents (2, 1): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #7 (deg 4), #2 (deg 8): type I exponents (2, 1): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #7 (deg 4), #3 (deg 8): type I exponents (2, 1): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+5 5 | (5, 5) (5, -4) (4, -5) | 2b
+   (1, 1, 1) [normal form 2b (-4, -4) signs (1, 1, -1)]: OPEN (cone)
+      factors #4 (deg 6), #4 (deg 6): genuine cone 4/5 <= theta <= 5/4: OPEN
+      factors #4 (deg 6), #5 (deg 6): genuine cone 4/5 <= theta <= 5/4: OPEN
+      factors #5 (deg 6), #4 (deg 6): genuine cone 4/5 <= theta <= 5/4: OPEN
+      factors #5 (deg 6), #5 (deg 6): genuine cone 4/5 <= theta <= 5/4: OPEN
+   (1, 1, -1) [normal form 2b (-4, -4) signs (1, 1, 1)]: OPEN (cone)
+      factors #4 (deg 6), #4 (deg 6): genuine cone 4/5 <= theta <= 5/4: OPEN
+      factors #4 (deg 6), #5 (deg 6): genuine cone 4/5 <= theta <= 5/4: OPEN
+      factors #5 (deg 6), #4 (deg 6): genuine cone 4/5 <= theta <= 5/4: OPEN
+      factors #5 (deg 6), #5 (deg 6): genuine cone 4/5 <= theta <= 5/4: OPEN
+   (1, -1, 1) [normal form 2b (-4, -4) signs (1, -1, -1)]: OPEN (cone)
+      factors #4 (deg 6), #4 (deg 6): genuine cone 4/5 <= theta <= 5/4: OPEN
+      factors #4 (deg 6), #5 (deg 6): genuine cone 4/5 <= theta <= 5/4: OPEN
+      factors #5 (deg 6), #4 (deg 6): genuine cone 4/5 <= theta <= 5/4: OPEN
+      factors #5 (deg 6), #5 (deg 6): genuine cone 4/5 <= theta <= 5/4: OPEN
+   (1, -1, -1) [normal form 2b (-4, -4) signs (1, -1, 1)]: OPEN (cone)
+      factors #4 (deg 6), #4 (deg 6): genuine cone 4/5 <= theta <= 5/4: OPEN
+      factors #4 (deg 6), #5 (deg 6): genuine cone 4/5 <= theta <= 5/4: OPEN
+      factors #5 (deg 6), #4 (deg 6): genuine cone 4/5 <= theta <= 5/4: OPEN
+      factors #5 (deg 6), #5 (deg 6): genuine cone 4/5 <= theta <= 5/4: OPEN
+5 5 | (5, 5) (5, -3) (4, -5) | 2b
+   (1, 1, 1) [normal form 2b (-3, -4) signs (1, 1, -1)]: CLOSED by enum
+      factors #4 (deg 6), #0 (deg 8): bounded (theta >= 4/3 and <= 5/4): p < 4096, q < 512, 102 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #4 (deg 6), #1 (deg 8): bounded (theta >= 4/3 and <= 5/4): p < 4096, q < 512, 102 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #5 (deg 6), #0 (deg 8): bounded (theta >= 4/3 and <= 5/4): p < 4096, q < 512, 102 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #5 (deg 6), #1 (deg 8): bounded (theta >= 4/3 and <= 5/4): p < 4096, q < 512, 102 pairs of primes satisfy the inequalities, relation zero 0 times
+   (1, 1, -1) [normal form 2b (-3, -4) signs (1, 1, 1)]: CLOSED by enum
+      factors #4 (deg 6), #0 (deg 8): bounded (theta >= 4/3 and <= 5/4): p < 4096, q < 512, 102 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #4 (deg 6), #1 (deg 8): bounded (theta >= 4/3 and <= 5/4): p < 4096, q < 512, 102 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #5 (deg 6), #0 (deg 8): bounded (theta >= 4/3 and <= 5/4): p < 4096, q < 512, 102 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #5 (deg 6), #1 (deg 8): bounded (theta >= 4/3 and <= 5/4): p < 4096, q < 512, 102 pairs of primes satisfy the inequalities, relation zero 0 times
+5 5 | (5, -5) (5, 5) (4, -4) | 2a interior
+   (1, 1, 1) [normal form 2a (4, 4) signs (1, 1, 1)]: OPEN (cone)
+      factors #4 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #4 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #5 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #5 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #6 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #6 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #7 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #7 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 5/4: OPEN
+   (1, 1, -1) [normal form 2a (4, 4) signs (1, 1, -1)]: OPEN (cone)
+      factors #4 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #4 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #5 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #5 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #6 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #6 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #7 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #7 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 5/4: OPEN
+   (1, -1, 1) [normal form 2a (4, 4) signs (1, -1, 1)]: OPEN (cone)
+      factors #2 (deg 8), #4 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #2 (deg 8), #5 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #2 (deg 8), #6 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #2 (deg 8), #7 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 8), #4 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 8), #5 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 8), #6 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 8), #7 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+   (1, -1, -1) [normal form 2a (4, 4) signs (1, -1, -1)]: OPEN (cone)
+      factors #2 (deg 8), #4 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #2 (deg 8), #5 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #2 (deg 8), #6 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #2 (deg 8), #7 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 8), #4 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 8), #5 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 8), #6 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 8), #7 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+5 5 | (5, -5) (5, 5) (4, -3) | 2a interior
+   (1, -1, 1) [normal form 2a (4, 3) signs (1, -1, 1)]: CLOSED by C2+pinch
+      factors #2 (deg 8), #4 (deg 4): type I exponents (1, 2): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #2 (deg 8), #5 (deg 4): type I exponents (1, 2): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #2 (deg 8), #6 (deg 4): type I exponents (1, 2): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #2 (deg 8), #7 (deg 4): type I exponents (1, 2): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #3 (deg 8), #4 (deg 4): type I exponents (1, 2): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #3 (deg 8), #5 (deg 4): type I exponents (1, 2): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #3 (deg 8), #6 (deg 4): type I exponents (1, 2): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #3 (deg 8), #7 (deg 4): type I exponents (1, 2): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+   (1, -1, -1) [normal form 2a (4, 3) signs (1, -1, -1)]: CLOSED by C2+pinch
+      factors #2 (deg 8), #4 (deg 4): type I exponents (1, 2): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #2 (deg 8), #5 (deg 4): type I exponents (1, 2): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #2 (deg 8), #6 (deg 4): type I exponents (1, 2): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #2 (deg 8), #7 (deg 4): type I exponents (1, 2): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #3 (deg 8), #4 (deg 4): type I exponents (1, 2): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #3 (deg 8), #5 (deg 4): type I exponents (1, 2): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #3 (deg 8), #6 (deg 4): type I exponents (1, 2): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+      factors #3 (deg 8), #7 (deg 4): type I exponents (1, 2): 250 constants, 248 excluded by 7G-E-1 (largest prime used 127), 2 by resultant: closed
+5 6 | (5, 6) (5, -5) (3, -6) | 2b
+   (1, 1, 1) [normal form 2b (-5, -3) signs (1, 1, -1)]: OPEN (cone)
+      factors #6 (deg 4), #2 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #6 (deg 4), #3 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #7 (deg 4), #2 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #7 (deg 4), #3 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+   (1, 1, -1) [normal form 2b (-5, -3) signs (1, 1, 1)]: OPEN (cone)
+      factors #0 (deg 8), #2 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #0 (deg 8), #3 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #1 (deg 8), #2 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #1 (deg 8), #3 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+   (1, -1, 1) [normal form 2b (-5, -3) signs (1, -1, -1)]: OPEN (cone)
+      factors #6 (deg 4), #2 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #6 (deg 4), #3 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #7 (deg 4), #2 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #7 (deg 4), #3 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+   (1, -1, -1) [normal form 2b (-5, -3) signs (1, -1, 1)]: OPEN (cone)
+      factors #0 (deg 8), #2 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #0 (deg 8), #3 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #1 (deg 8), #2 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #1 (deg 8), #3 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+5 6 | (5, 6) (5, -4) (3, -6) | 2b
+   (1, 1, -1) [normal form 2b (-4, -3) signs (1, 1, 1)]: CLOSED by C2+pinch
+      factors #0 (deg 8), #2 (deg 8): type I exponents (1, 1): 20 constants, 19 excluded by 7G-E-1 (largest prime used 71), 1 by resultant: closed
+      factors #0 (deg 8), #3 (deg 8): type I exponents (1, 1): 20 constants, 19 excluded by 7G-E-1 (largest prime used 71), 1 by resultant: closed
+      factors #1 (deg 8), #2 (deg 8): type I exponents (1, 1): 20 constants, 19 excluded by 7G-E-1 (largest prime used 71), 1 by resultant: closed
+      factors #1 (deg 8), #3 (deg 8): type I exponents (1, 1): 20 constants, 19 excluded by 7G-E-1 (largest prime used 71), 1 by resultant: closed
+5 6 | (5, -6) (5, 6) (3, -5) | 2a interior
+   (1, 1, 1) [normal form 2a (3, 5) signs (1, 1, 1)]: CLOSED by C2+pinch
+      factors #4 (deg 4), #2 (deg 8): type I exponents (2, 1): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #4 (deg 4), #3 (deg 8): type I exponents (2, 1): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #5 (deg 4), #2 (deg 8): type I exponents (2, 1): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #5 (deg 4), #3 (deg 8): type I exponents (2, 1): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #6 (deg 4), #2 (deg 8): type I exponents (2, 1): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #6 (deg 4), #3 (deg 8): type I exponents (2, 1): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #7 (deg 4), #2 (deg 8): type I exponents (2, 1): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #7 (deg 4), #3 (deg 8): type I exponents (2, 1): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+   (1, 1, -1) [normal form 2a (3, 5) signs (1, 1, -1)]: CLOSED by C2+pinch
+      factors #4 (deg 4), #2 (deg 8): type I exponents (2, 1): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #4 (deg 4), #3 (deg 8): type I exponents (2, 1): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #5 (deg 4), #2 (deg 8): type I exponents (2, 1): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #5 (deg 4), #3 (deg 8): type I exponents (2, 1): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #6 (deg 4), #2 (deg 8): type I exponents (2, 1): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #6 (deg 4), #3 (deg 8): type I exponents (2, 1): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #7 (deg 4), #2 (deg 8): type I exponents (2, 1): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #7 (deg 4), #3 (deg 8): type I exponents (2, 1): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+5 6 | (5, 6) (5, -5) (4, -6) | 2b
+   (1, 1, 1) [normal form 2b (-5, -4) signs (1, 1, -1)]: OPEN (cone)
+      factors #4 (deg 6), #2 (deg 10): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #4 (deg 6), #3 (deg 10): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #5 (deg 6), #2 (deg 10): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #5 (deg 6), #3 (deg 10): genuine cone 1 <= theta <= 3/2: OPEN
+   (1, 1, -1) [normal form 2b (-5, -4) signs (1, 1, 1)]: OPEN (cone)
+      factors #4 (deg 6), #2 (deg 10): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #4 (deg 6), #3 (deg 10): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #5 (deg 6), #2 (deg 10): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #5 (deg 6), #3 (deg 10): genuine cone 1 <= theta <= 3/2: OPEN
+   (1, -1, 1) [normal form 2b (-5, -4) signs (1, -1, -1)]: OPEN (cone)
+      factors #4 (deg 6), #2 (deg 10): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #4 (deg 6), #3 (deg 10): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #5 (deg 6), #2 (deg 10): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #5 (deg 6), #3 (deg 10): genuine cone 1 <= theta <= 3/2: OPEN
+   (1, -1, -1) [normal form 2b (-5, -4) signs (1, -1, 1)]: OPEN (cone)
+      factors #4 (deg 6), #2 (deg 10): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #4 (deg 6), #3 (deg 10): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #5 (deg 6), #2 (deg 10): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #5 (deg 6), #3 (deg 10): genuine cone 1 <= theta <= 3/2: OPEN
+5 6 | (5, 6) (5, -4) (4, -6) | 2b
+   (1, 1, 1) [normal form 2b (-4, -4) signs (1, 1, -1)]: OPEN (cone)
+      factors #4 (deg 6), #2 (deg 8): genuine cone 4/3 <= theta <= 3/2: OPEN
+      factors #4 (deg 6), #3 (deg 8): genuine cone 4/3 <= theta <= 3/2: OPEN
+      factors #5 (deg 6), #2 (deg 8): genuine cone 4/3 <= theta <= 3/2: OPEN
+      factors #5 (deg 6), #3 (deg 8): genuine cone 4/3 <= theta <= 3/2: OPEN
+   (1, 1, -1) [normal form 2b (-4, -4) signs (1, 1, 1)]: OPEN (cone)
+      factors #4 (deg 6), #2 (deg 8): genuine cone 4/3 <= theta <= 3/2: OPEN
+      factors #4 (deg 6), #3 (deg 8): genuine cone 4/3 <= theta <= 3/2: OPEN
+      factors #5 (deg 6), #2 (deg 8): genuine cone 4/3 <= theta <= 3/2: OPEN
+      factors #5 (deg 6), #3 (deg 8): genuine cone 4/3 <= theta <= 3/2: OPEN
+   (1, -1, 1) [normal form 2b (-4, -4) signs (1, -1, -1)]: CLOSED by C2+enum
+      factors #4 (deg 6), #4 (deg 4): bounded (theta >= 4/3 and <= 1): p < 128, q < 64, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #4 (deg 6), #5 (deg 4): bounded (theta >= 4/3 and <= 1): p < 128, q < 64, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #4 (deg 6), #6 (deg 4): bounded (theta >= 4/3 and <= 1): p < 128, q < 64, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #4 (deg 6), #7 (deg 4): bounded (theta >= 4/3 and <= 1): p < 128, q < 64, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #5 (deg 6), #4 (deg 4): bounded (theta >= 4/3 and <= 1): p < 128, q < 64, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #5 (deg 6), #5 (deg 4): bounded (theta >= 4/3 and <= 1): p < 128, q < 64, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #5 (deg 6), #6 (deg 4): bounded (theta >= 4/3 and <= 1): p < 128, q < 64, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #5 (deg 6), #7 (deg 4): bounded (theta >= 4/3 and <= 1): p < 128, q < 64, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+   (1, -1, -1) [normal form 2b (-4, -4) signs (1, -1, 1)]: CLOSED by C2+enum
+      factors #4 (deg 6), #4 (deg 4): bounded (theta >= 4/3 and <= 1): p < 128, q < 64, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #4 (deg 6), #5 (deg 4): bounded (theta >= 4/3 and <= 1): p < 128, q < 64, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #4 (deg 6), #6 (deg 4): bounded (theta >= 4/3 and <= 1): p < 128, q < 64, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #4 (deg 6), #7 (deg 4): bounded (theta >= 4/3 and <= 1): p < 128, q < 64, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #5 (deg 6), #4 (deg 4): bounded (theta >= 4/3 and <= 1): p < 128, q < 64, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #5 (deg 6), #5 (deg 4): bounded (theta >= 4/3 and <= 1): p < 128, q < 64, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #5 (deg 6), #6 (deg 4): bounded (theta >= 4/3 and <= 1): p < 128, q < 64, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #5 (deg 6), #7 (deg 4): bounded (theta >= 4/3 and <= 1): p < 128, q < 64, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+5 6 | (5, -6) (5, 6) (4, -5) | 2a interior
+   (1, 1, 1) [normal form 2a (4, 5) signs (1, 1, 1)]: OPEN (cone)
+      factors #4 (deg 4), #0 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #4 (deg 4), #1 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #4 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #4 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #5 (deg 4), #0 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #5 (deg 4), #1 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #5 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #5 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #6 (deg 4), #0 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #6 (deg 4), #1 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #6 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #6 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #7 (deg 4), #0 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #7 (deg 4), #1 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #7 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #7 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 3/2: OPEN
+   (1, 1, -1) [normal form 2a (4, 5) signs (1, 1, -1)]: OPEN (cone)
+      factors #4 (deg 4), #0 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #4 (deg 4), #1 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #4 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #4 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #5 (deg 4), #0 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #5 (deg 4), #1 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #5 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #5 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #6 (deg 4), #0 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #6 (deg 4), #1 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #6 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #6 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #7 (deg 4), #0 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #7 (deg 4), #1 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #7 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 3/2: OPEN
+      factors #7 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 3/2: OPEN
+   (1, -1, 1) [normal form 2a (4, 5) signs (1, -1, 1)]: CLOSED by C2+stripIII
+      factors #2 (deg 8), #10 (deg 4): type III exponents (5, 1): 1460 constants, 1456 excluded by 7G-E-1 (largest prime used 83), 4 by resultant: closed
+      factors #2 (deg 8), #11 (deg 4): type III exponents (5, 1): 1460 constants, 1456 excluded by 7G-E-1 (largest prime used 83), 4 by resultant: closed
+      factors #3 (deg 8), #10 (deg 4): type III exponents (5, 1): 1460 constants, 1456 excluded by 7G-E-1 (largest prime used 83), 4 by resultant: closed
+      factors #3 (deg 8), #11 (deg 4): type III exponents (5, 1): 1460 constants, 1456 excluded by 7G-E-1 (largest prime used 83), 4 by resultant: closed
+   (1, -1, -1) [normal form 2a (4, 5) signs (1, -1, -1)]: CLOSED by C2+stripIII
+      factors #2 (deg 8), #10 (deg 4): type III exponents (5, 1): 1460 constants, 1456 excluded by 7G-E-1 (largest prime used 83), 4 by resultant: closed
+      factors #2 (deg 8), #11 (deg 4): type III exponents (5, 1): 1460 constants, 1456 excluded by 7G-E-1 (largest prime used 83), 4 by resultant: closed
+      factors #3 (deg 8), #10 (deg 4): type III exponents (5, 1): 1460 constants, 1456 excluded by 7G-E-1 (largest prime used 83), 4 by resultant: closed
+      factors #3 (deg 8), #11 (deg 4): type III exponents (5, 1): 1460 constants, 1456 excluded by 7G-E-1 (largest prime used 83), 4 by resultant: closed
+5 6 | (5, -6) (5, 6) (4, -4) | 2a interior
+   (1, -1, 1) [normal form 2a (4, 4) signs (1, -1, 1)]: CLOSED by C2+pinch
+      factors #2 (deg 8), #10 (deg 4): type I exponents (1, 2): 90 constants, 89 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #2 (deg 8), #11 (deg 4): type I exponents (1, 2): 90 constants, 89 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #3 (deg 8), #10 (deg 4): type I exponents (1, 2): 90 constants, 89 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #3 (deg 8), #11 (deg 4): type I exponents (1, 2): 90 constants, 89 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+   (1, -1, -1) [normal form 2a (4, 4) signs (1, -1, -1)]: CLOSED by C2+pinch
+      factors #2 (deg 8), #10 (deg 4): type I exponents (1, 2): 90 constants, 89 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #2 (deg 8), #11 (deg 4): type I exponents (1, 2): 90 constants, 89 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #3 (deg 8), #10 (deg 4): type I exponents (1, 2): 90 constants, 89 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #3 (deg 8), #11 (deg 4): type I exponents (1, 2): 90 constants, 89 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+6 2 | (6, 2) (6, -1) (5, -2) | 2b
+   (1, 1, 1) [normal form 2b (-1, -5) signs (1, 1, -1)]: CLOSED by stripII
+      factors #2 (deg 10), #2 (deg 2): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #2 (deg 10), #3 (deg 2): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 10), #2 (deg 2): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 10), #3 (deg 2): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+   (1, 1, -1) [normal form 2b (-1, -5) signs (1, 1, 1)]: CLOSED by stripII
+      factors #2 (deg 10), #2 (deg 2): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #2 (deg 10), #3 (deg 2): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 10), #2 (deg 2): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 10), #3 (deg 2): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+   (1, -1, 1) [normal form 2b (-1, -5) signs (1, -1, -1)]: CLOSED by stripII
+      factors #2 (deg 10), #2 (deg 2): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #2 (deg 10), #3 (deg 2): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 10), #2 (deg 2): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 10), #3 (deg 2): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+   (1, -1, -1) [normal form 2b (-1, -5) signs (1, -1, 1)]: CLOSED by stripII
+      factors #2 (deg 10), #2 (deg 2): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #2 (deg 10), #3 (deg 2): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 10), #2 (deg 2): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 10), #3 (deg 2): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+6 3 | (6, 3) (6, -2) (4, -3) | 2b
+   (1, 1, -1) [normal form 2b (-2, -4) signs (1, 1, 1)]: CLOSED by C2+pinch
+      factors #2 (deg 8), #2 (deg 4): type I exponents (1, 1): 50 constants, 47 excluded by 7G-E-1 (largest prime used 131), 3 by resultant: closed
+      factors #2 (deg 8), #3 (deg 4): type I exponents (1, 1): 50 constants, 47 excluded by 7G-E-1 (largest prime used 131), 3 by resultant: closed
+      factors #3 (deg 8), #2 (deg 4): type I exponents (1, 1): 50 constants, 47 excluded by 7G-E-1 (largest prime used 131), 3 by resultant: closed
+      factors #3 (deg 8), #3 (deg 4): type I exponents (1, 1): 50 constants, 47 excluded by 7G-E-1 (largest prime used 131), 3 by resultant: closed
+   (1, -1, -1) [normal form 2b (-2, -4) signs (1, -1, 1)]: CLOSED by C2+pinch
+      factors #2 (deg 8), #2 (deg 4): type I exponents (1, 1): 50 constants, 47 excluded by 7G-E-1 (largest prime used 131), 3 by resultant: closed
+      factors #2 (deg 8), #3 (deg 4): type I exponents (1, 1): 50 constants, 47 excluded by 7G-E-1 (largest prime used 131), 3 by resultant: closed
+      factors #3 (deg 8), #2 (deg 4): type I exponents (1, 1): 50 constants, 47 excluded by 7G-E-1 (largest prime used 131), 3 by resultant: closed
+      factors #3 (deg 8), #3 (deg 4): type I exponents (1, 1): 50 constants, 47 excluded by 7G-E-1 (largest prime used 131), 3 by resultant: closed
+6 3 | (6, 3) (6, -2) (5, -3) | 2b
+   (1, 1, 1) [normal form 2b (-2, -5) signs (1, 1, -1)]: OPEN (cone)
+      factors #2 (deg 10), #2 (deg 4): genuine cone 2/5 <= theta <= 3/5: OPEN
+      factors #2 (deg 10), #3 (deg 4): genuine cone 2/5 <= theta <= 3/5: OPEN
+      factors #3 (deg 10), #2 (deg 4): genuine cone 2/5 <= theta <= 3/5: OPEN
+      factors #3 (deg 10), #3 (deg 4): genuine cone 2/5 <= theta <= 3/5: OPEN
+   (1, 1, -1) [normal form 2b (-2, -5) signs (1, 1, 1)]: OPEN (cone)
+      factors #2 (deg 10), #2 (deg 4): genuine cone 2/5 <= theta <= 3/5: OPEN
+      factors #2 (deg 10), #3 (deg 4): genuine cone 2/5 <= theta <= 3/5: OPEN
+      factors #3 (deg 10), #2 (deg 4): genuine cone 2/5 <= theta <= 3/5: OPEN
+      factors #3 (deg 10), #3 (deg 4): genuine cone 2/5 <= theta <= 3/5: OPEN
+   (1, -1, 1) [normal form 2b (-2, -5) signs (1, -1, -1)]: OPEN (cone)
+      factors #2 (deg 10), #2 (deg 4): genuine cone 2/5 <= theta <= 3/5: OPEN
+      factors #2 (deg 10), #3 (deg 4): genuine cone 2/5 <= theta <= 3/5: OPEN
+      factors #3 (deg 10), #2 (deg 4): genuine cone 2/5 <= theta <= 3/5: OPEN
+      factors #3 (deg 10), #3 (deg 4): genuine cone 2/5 <= theta <= 3/5: OPEN
+   (1, -1, -1) [normal form 2b (-2, -5) signs (1, -1, 1)]: OPEN (cone)
+      factors #2 (deg 10), #2 (deg 4): genuine cone 2/5 <= theta <= 3/5: OPEN
+      factors #2 (deg 10), #3 (deg 4): genuine cone 2/5 <= theta <= 3/5: OPEN
+      factors #3 (deg 10), #2 (deg 4): genuine cone 2/5 <= theta <= 3/5: OPEN
+      factors #3 (deg 10), #3 (deg 4): genuine cone 2/5 <= theta <= 3/5: OPEN
+6 3 | (6, -3) (6, 3) (5, -2) | 2a interior
+   (1, -1, 1) [normal form 2a (5, 2) signs (1, -1, 1)]: CLOSED by pinch
+      factors #2 (deg 8), #4 (deg 2): type I exponents (1, 2): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #2 (deg 8), #5 (deg 2): type I exponents (1, 2): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #2 (deg 8), #6 (deg 2): type I exponents (1, 2): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #2 (deg 8), #7 (deg 2): type I exponents (1, 2): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #3 (deg 8), #4 (deg 2): type I exponents (1, 2): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #3 (deg 8), #5 (deg 2): type I exponents (1, 2): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #3 (deg 8), #6 (deg 2): type I exponents (1, 2): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #3 (deg 8), #7 (deg 2): type I exponents (1, 2): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+   (1, -1, -1) [normal form 2a (5, 2) signs (1, -1, -1)]: CLOSED by pinch
+      factors #2 (deg 8), #4 (deg 2): type I exponents (1, 2): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #2 (deg 8), #5 (deg 2): type I exponents (1, 2): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #2 (deg 8), #6 (deg 2): type I exponents (1, 2): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #2 (deg 8), #7 (deg 2): type I exponents (1, 2): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #3 (deg 8), #4 (deg 2): type I exponents (1, 2): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #3 (deg 8), #5 (deg 2): type I exponents (1, 2): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #3 (deg 8), #6 (deg 2): type I exponents (1, 2): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #3 (deg 8), #7 (deg 2): type I exponents (1, 2): 54 constants, 52 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+6 4 | (6, 4) (6, -3) (4, -4) | 2b
+   (1, 1, -1) [normal form 2b (-3, -4) signs (1, 1, 1)]: OPEN (cone)
+      factors #2 (deg 8), #2 (deg 6): genuine cone 1/2 <= theta <= 3/4: OPEN
+      factors #2 (deg 8), #3 (deg 6): genuine cone 1/2 <= theta <= 3/4: OPEN
+      factors #3 (deg 8), #2 (deg 6): genuine cone 1/2 <= theta <= 3/4: OPEN
+      factors #3 (deg 8), #3 (deg 6): genuine cone 1/2 <= theta <= 3/4: OPEN
+   (1, -1, -1) [normal form 2b (-3, -4) signs (1, -1, 1)]: OPEN (cone)
+      factors #2 (deg 8), #2 (deg 6): genuine cone 1/2 <= theta <= 3/4: OPEN
+      factors #2 (deg 8), #3 (deg 6): genuine cone 1/2 <= theta <= 3/4: OPEN
+      factors #3 (deg 8), #2 (deg 6): genuine cone 1/2 <= theta <= 3/4: OPEN
+      factors #3 (deg 8), #3 (deg 6): genuine cone 1/2 <= theta <= 3/4: OPEN
+6 4 | (6, -4) (6, 4) (4, -3) | 2a interior
+   (1, 1, 1) [normal form 2a (4, 3) signs (1, 1, 1)]: CLOSED by pinch
+      factors #10 (deg 4), #0 (deg 8): type I exponents (2, 1): 36 constants, 35 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #10 (deg 4), #1 (deg 8): type I exponents (2, 1): 36 constants, 35 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #11 (deg 4), #0 (deg 8): type I exponents (2, 1): 36 constants, 35 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #11 (deg 4), #1 (deg 8): type I exponents (2, 1): 36 constants, 35 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+   (1, 1, -1) [normal form 2a (4, 3) signs (1, 1, -1)]: CLOSED by pinch
+      factors #10 (deg 4), #0 (deg 8): type I exponents (2, 1): 36 constants, 35 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #10 (deg 4), #1 (deg 8): type I exponents (2, 1): 36 constants, 35 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #11 (deg 4), #0 (deg 8): type I exponents (2, 1): 36 constants, 35 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #11 (deg 4), #1 (deg 8): type I exponents (2, 1): 36 constants, 35 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+   (1, -1, 1) [normal form 2a (4, 3) signs (1, -1, 1)]: CLOSED by pinch
+      factors #2 (deg 8), #6 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 47), 2 by resultant: closed
+      factors #2 (deg 8), #7 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 43), 2 by resultant: closed
+      factors #3 (deg 8), #6 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 43), 2 by resultant: closed
+      factors #3 (deg 8), #7 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 47), 2 by resultant: closed
+   (1, -1, -1) [normal form 2a (4, 3) signs (1, -1, -1)]: CLOSED by pinch
+      factors #2 (deg 8), #6 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 47), 2 by resultant: closed
+      factors #2 (deg 8), #7 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 43), 2 by resultant: closed
+      factors #3 (deg 8), #6 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 43), 2 by resultant: closed
+      factors #3 (deg 8), #7 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 47), 2 by resultant: closed
+6 4 | (6, 4) (6, -3) (5, -4) | 2b
+   (1, 1, 1) [normal form 2b (-3, -5) signs (1, 1, -1)]: OPEN (cone)
+      factors #2 (deg 10), #2 (deg 6): genuine cone 1/2 <= theta <= 4/5: OPEN
+      factors #2 (deg 10), #3 (deg 6): genuine cone 1/2 <= theta <= 4/5: OPEN
+      factors #3 (deg 10), #2 (deg 6): genuine cone 1/2 <= theta <= 4/5: OPEN
+      factors #3 (deg 10), #3 (deg 6): genuine cone 1/2 <= theta <= 4/5: OPEN
+   (1, 1, -1) [normal form 2b (-3, -5) signs (1, 1, 1)]: OPEN (cone)
+      factors #2 (deg 10), #2 (deg 6): genuine cone 1/2 <= theta <= 4/5: OPEN
+      factors #2 (deg 10), #3 (deg 6): genuine cone 1/2 <= theta <= 4/5: OPEN
+      factors #3 (deg 10), #2 (deg 6): genuine cone 1/2 <= theta <= 4/5: OPEN
+      factors #3 (deg 10), #3 (deg 6): genuine cone 1/2 <= theta <= 4/5: OPEN
+   (1, -1, 1) [normal form 2b (-3, -5) signs (1, -1, -1)]: OPEN (cone)
+      factors #2 (deg 10), #2 (deg 6): genuine cone 1/2 <= theta <= 4/5: OPEN
+      factors #2 (deg 10), #3 (deg 6): genuine cone 1/2 <= theta <= 4/5: OPEN
+      factors #3 (deg 10), #2 (deg 6): genuine cone 1/2 <= theta <= 4/5: OPEN
+      factors #3 (deg 10), #3 (deg 6): genuine cone 1/2 <= theta <= 4/5: OPEN
+   (1, -1, -1) [normal form 2b (-3, -5) signs (1, -1, 1)]: OPEN (cone)
+      factors #2 (deg 10), #2 (deg 6): genuine cone 1/2 <= theta <= 4/5: OPEN
+      factors #2 (deg 10), #3 (deg 6): genuine cone 1/2 <= theta <= 4/5: OPEN
+      factors #3 (deg 10), #2 (deg 6): genuine cone 1/2 <= theta <= 4/5: OPEN
+      factors #3 (deg 10), #3 (deg 6): genuine cone 1/2 <= theta <= 4/5: OPEN
+6 4 | (6, 4) (6, -2) (5, -4) | 2b
+   (1, 1, 1) [normal form 2b (-2, -5) signs (1, 1, -1)]: CLOSED by stripII
+      factors #2 (deg 10), #2 (deg 4): type II exponents (2, 1): 726 constants, 723 excluded by 7G-E-1 (largest prime used 67), 3 by resultant: closed
+      factors #2 (deg 10), #3 (deg 4): type II exponents (2, 1): 726 constants, 723 excluded by 7G-E-1 (largest prime used 67), 3 by resultant: closed
+      factors #3 (deg 10), #2 (deg 4): type II exponents (2, 1): 726 constants, 723 excluded by 7G-E-1 (largest prime used 67), 3 by resultant: closed
+      factors #3 (deg 10), #3 (deg 4): type II exponents (2, 1): 726 constants, 723 excluded by 7G-E-1 (largest prime used 67), 3 by resultant: closed
+   (1, 1, -1) [normal form 2b (-2, -5) signs (1, 1, 1)]: CLOSED by stripII
+      factors #2 (deg 10), #2 (deg 4): type II exponents (2, 1): 726 constants, 723 excluded by 7G-E-1 (largest prime used 67), 3 by resultant: closed
+      factors #2 (deg 10), #3 (deg 4): type II exponents (2, 1): 726 constants, 723 excluded by 7G-E-1 (largest prime used 67), 3 by resultant: closed
+      factors #3 (deg 10), #2 (deg 4): type II exponents (2, 1): 726 constants, 723 excluded by 7G-E-1 (largest prime used 67), 3 by resultant: closed
+      factors #3 (deg 10), #3 (deg 4): type II exponents (2, 1): 726 constants, 723 excluded by 7G-E-1 (largest prime used 67), 3 by resultant: closed
+6 4 | (6, -4) (6, 4) (5, -3) | 2a interior
+   (1, -1, 1) [normal form 2a (5, 3) signs (1, -1, 1)]: OPEN (cone)
+      factors #2 (deg 8), #4 (deg 2): type I exponents (1, 2): 24 constants, 23 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #2 (deg 8), #5 (deg 2): type I exponents (1, 2): 24 constants, 23 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #2 (deg 8), #6 (deg 4): genuine cone 1/2 <= theta <= 4/5: OPEN
+      factors #2 (deg 8), #7 (deg 4): genuine cone 1/2 <= theta <= 4/5: OPEN
+      factors #3 (deg 8), #4 (deg 2): type I exponents (1, 2): 24 constants, 23 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #3 (deg 8), #5 (deg 2): type I exponents (1, 2): 24 constants, 23 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #3 (deg 8), #6 (deg 4): genuine cone 1/2 <= theta <= 4/5: OPEN
+      factors #3 (deg 8), #7 (deg 4): genuine cone 1/2 <= theta <= 4/5: OPEN
+   (1, -1, -1) [normal form 2a (5, 3) signs (1, -1, -1)]: OPEN (cone)
+      factors #2 (deg 8), #4 (deg 2): type I exponents (1, 2): 24 constants, 23 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #2 (deg 8), #5 (deg 2): type I exponents (1, 2): 24 constants, 23 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #2 (deg 8), #6 (deg 4): genuine cone 1/2 <= theta <= 4/5: OPEN
+      factors #2 (deg 8), #7 (deg 4): genuine cone 1/2 <= theta <= 4/5: OPEN
+      factors #3 (deg 8), #4 (deg 2): type I exponents (1, 2): 24 constants, 23 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #3 (deg 8), #5 (deg 2): type I exponents (1, 2): 24 constants, 23 excluded by 7G-E-1 (largest prime used 43), 1 by resultant: closed
+      factors #3 (deg 8), #6 (deg 4): genuine cone 1/2 <= theta <= 4/5: OPEN
+      factors #3 (deg 8), #7 (deg 4): genuine cone 1/2 <= theta <= 4/5: OPEN
+6 5 | (6, 5) (6, -4) (4, -5) | 2b
+   (1, 1, 1) [normal form 2b (-4, -4) signs (1, 1, -1)]: CLOSED by C2+enum
+      factors #4 (deg 4), #4 (deg 6): bounded (theta >= 1 and <= 3/4): p < 64, q < 128, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #4 (deg 4), #5 (deg 6): bounded (theta >= 1 and <= 3/4): p < 64, q < 128, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #5 (deg 4), #4 (deg 6): bounded (theta >= 1 and <= 3/4): p < 64, q < 128, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #5 (deg 4), #5 (deg 6): bounded (theta >= 1 and <= 3/4): p < 64, q < 128, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #6 (deg 4), #4 (deg 6): bounded (theta >= 1 and <= 3/4): p < 64, q < 128, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #6 (deg 4), #5 (deg 6): bounded (theta >= 1 and <= 3/4): p < 64, q < 128, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #7 (deg 4), #4 (deg 6): bounded (theta >= 1 and <= 3/4): p < 64, q < 128, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #7 (deg 4), #5 (deg 6): bounded (theta >= 1 and <= 3/4): p < 64, q < 128, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+   (1, 1, -1) [normal form 2b (-4, -4) signs (1, 1, 1)]: OPEN (cone)
+      factors #2 (deg 8), #4 (deg 6): genuine cone 2/3 <= theta <= 3/4: OPEN
+      factors #2 (deg 8), #5 (deg 6): genuine cone 2/3 <= theta <= 3/4: OPEN
+      factors #3 (deg 8), #4 (deg 6): genuine cone 2/3 <= theta <= 3/4: OPEN
+      factors #3 (deg 8), #5 (deg 6): genuine cone 2/3 <= theta <= 3/4: OPEN
+   (1, -1, 1) [normal form 2b (-4, -4) signs (1, -1, -1)]: CLOSED by C2+enum
+      factors #4 (deg 4), #4 (deg 6): bounded (theta >= 1 and <= 3/4): p < 64, q < 128, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #4 (deg 4), #5 (deg 6): bounded (theta >= 1 and <= 3/4): p < 64, q < 128, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #5 (deg 4), #4 (deg 6): bounded (theta >= 1 and <= 3/4): p < 64, q < 128, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #5 (deg 4), #5 (deg 6): bounded (theta >= 1 and <= 3/4): p < 64, q < 128, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #6 (deg 4), #4 (deg 6): bounded (theta >= 1 and <= 3/4): p < 64, q < 128, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #6 (deg 4), #5 (deg 6): bounded (theta >= 1 and <= 3/4): p < 64, q < 128, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #7 (deg 4), #4 (deg 6): bounded (theta >= 1 and <= 3/4): p < 64, q < 128, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+      factors #7 (deg 4), #5 (deg 6): bounded (theta >= 1 and <= 3/4): p < 64, q < 128, 2 pairs of primes satisfy the inequalities, relation zero 0 times
+   (1, -1, -1) [normal form 2b (-4, -4) signs (1, -1, 1)]: OPEN (cone)
+      factors #2 (deg 8), #4 (deg 6): genuine cone 2/3 <= theta <= 3/4: OPEN
+      factors #2 (deg 8), #5 (deg 6): genuine cone 2/3 <= theta <= 3/4: OPEN
+      factors #3 (deg 8), #4 (deg 6): genuine cone 2/3 <= theta <= 3/4: OPEN
+      factors #3 (deg 8), #5 (deg 6): genuine cone 2/3 <= theta <= 3/4: OPEN
+6 5 | (6, 5) (6, -3) (4, -5) | 2b
+   (1, 1, -1) [normal form 2b (-3, -4) signs (1, 1, 1)]: CLOSED by C2+pinch
+      factors #2 (deg 8), #0 (deg 8): type I exponents (1, 1): 20 constants, 19 excluded by 7G-E-1 (largest prime used 71), 1 by resultant: closed
+      factors #2 (deg 8), #1 (deg 8): type I exponents (1, 1): 20 constants, 19 excluded by 7G-E-1 (largest prime used 71), 1 by resultant: closed
+      factors #3 (deg 8), #0 (deg 8): type I exponents (1, 1): 20 constants, 19 excluded by 7G-E-1 (largest prime used 71), 1 by resultant: closed
+      factors #3 (deg 8), #1 (deg 8): type I exponents (1, 1): 20 constants, 19 excluded by 7G-E-1 (largest prime used 71), 1 by resultant: closed
+6 5 | (6, -5) (6, 5) (4, -4) | 2a interior
+   (1, 1, 1) [normal form 2a (4, 4) signs (1, 1, 1)]: CLOSED by C2+pinch
+      factors #10 (deg 4), #2 (deg 8): type I exponents (2, 1): 90 constants, 89 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #10 (deg 4), #3 (deg 8): type I exponents (2, 1): 90 constants, 89 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #11 (deg 4), #2 (deg 8): type I exponents (2, 1): 90 constants, 89 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #11 (deg 4), #3 (deg 8): type I exponents (2, 1): 90 constants, 89 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+   (1, 1, -1) [normal form 2a (4, 4) signs (1, 1, -1)]: CLOSED by C2+pinch
+      factors #10 (deg 4), #2 (deg 8): type I exponents (2, 1): 90 constants, 89 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #10 (deg 4), #3 (deg 8): type I exponents (2, 1): 90 constants, 89 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #11 (deg 4), #2 (deg 8): type I exponents (2, 1): 90 constants, 89 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #11 (deg 4), #3 (deg 8): type I exponents (2, 1): 90 constants, 89 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+6 5 | (6, 5) (6, -4) (5, -5) | 2b
+   (1, 1, 1) [normal form 2b (-4, -5) signs (1, 1, -1)]: OPEN (cone)
+      factors #2 (deg 10), #4 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #2 (deg 10), #5 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 10), #4 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 10), #5 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+   (1, 1, -1) [normal form 2b (-4, -5) signs (1, 1, 1)]: OPEN (cone)
+      factors #2 (deg 10), #4 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #2 (deg 10), #5 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 10), #4 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 10), #5 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+   (1, -1, 1) [normal form 2b (-4, -5) signs (1, -1, -1)]: OPEN (cone)
+      factors #2 (deg 10), #4 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #2 (deg 10), #5 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 10), #4 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 10), #5 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+   (1, -1, -1) [normal form 2b (-4, -5) signs (1, -1, 1)]: OPEN (cone)
+      factors #2 (deg 10), #4 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #2 (deg 10), #5 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 10), #4 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 10), #5 (deg 6): genuine cone 2/3 <= theta <= 1: OPEN
+6 5 | (6, 5) (6, -3) (5, -5) | 2b
+   (1, 1, 1) [normal form 2b (-3, -5) signs (1, 1, -1)]: OPEN (cone)
+      factors #2 (deg 10), #0 (deg 8): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #2 (deg 10), #1 (deg 8): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 10), #0 (deg 8): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 10), #1 (deg 8): genuine cone 4/5 <= theta <= 1: OPEN
+   (1, 1, -1) [normal form 2b (-3, -5) signs (1, 1, 1)]: OPEN (cone)
+      factors #2 (deg 10), #0 (deg 8): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #2 (deg 10), #1 (deg 8): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 10), #0 (deg 8): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 10), #1 (deg 8): genuine cone 4/5 <= theta <= 1: OPEN
+   (1, -1, 1) [normal form 2b (-3, -5) signs (1, -1, -1)]: OPEN (cone)
+      factors #2 (deg 10), #6 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #2 (deg 10), #7 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 10), #6 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 10), #7 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+   (1, -1, -1) [normal form 2b (-3, -5) signs (1, -1, 1)]: OPEN (cone)
+      factors #2 (deg 10), #6 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #2 (deg 10), #7 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 10), #6 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 10), #7 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+6 5 | (6, -5) (6, 5) (5, -4) | 2a interior
+   (1, 1, 1) [normal form 2a (5, 4) signs (1, 1, 1)]: CLOSED by C2+stripII
+      factors #10 (deg 4), #2 (deg 8): type II exponents (5, 1): 1460 constants, 1456 excluded by 7G-E-1 (largest prime used 83), 4 by resultant: closed
+      factors #10 (deg 4), #3 (deg 8): type II exponents (5, 1): 1460 constants, 1456 excluded by 7G-E-1 (largest prime used 83), 4 by resultant: closed
+      factors #11 (deg 4), #2 (deg 8): type II exponents (5, 1): 1460 constants, 1456 excluded by 7G-E-1 (largest prime used 83), 4 by resultant: closed
+      factors #11 (deg 4), #3 (deg 8): type II exponents (5, 1): 1460 constants, 1456 excluded by 7G-E-1 (largest prime used 83), 4 by resultant: closed
+   (1, 1, -1) [normal form 2a (5, 4) signs (1, 1, -1)]: CLOSED by C2+stripII
+      factors #10 (deg 4), #2 (deg 8): type II exponents (5, 1): 1460 constants, 1456 excluded by 7G-E-1 (largest prime used 83), 4 by resultant: closed
+      factors #10 (deg 4), #3 (deg 8): type II exponents (5, 1): 1460 constants, 1456 excluded by 7G-E-1 (largest prime used 83), 4 by resultant: closed
+      factors #11 (deg 4), #2 (deg 8): type II exponents (5, 1): 1460 constants, 1456 excluded by 7G-E-1 (largest prime used 83), 4 by resultant: closed
+      factors #11 (deg 4), #3 (deg 8): type II exponents (5, 1): 1460 constants, 1456 excluded by 7G-E-1 (largest prime used 83), 4 by resultant: closed
+   (1, -1, 1) [normal form 2a (5, 4) signs (1, -1, 1)]: OPEN (cone)
+      factors #0 (deg 4), #4 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #0 (deg 4), #5 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #0 (deg 4), #6 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #0 (deg 4), #7 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #1 (deg 4), #4 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #1 (deg 4), #5 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #1 (deg 4), #6 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #1 (deg 4), #7 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #2 (deg 8), #4 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #2 (deg 8), #5 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #2 (deg 8), #6 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #2 (deg 8), #7 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 8), #4 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 8), #5 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 8), #6 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 8), #7 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+   (1, -1, -1) [normal form 2a (5, 4) signs (1, -1, -1)]: OPEN (cone)
+      factors #0 (deg 4), #4 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #0 (deg 4), #5 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #0 (deg 4), #6 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #0 (deg 4), #7 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #1 (deg 4), #4 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #1 (deg 4), #5 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #1 (deg 4), #6 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #1 (deg 4), #7 (deg 4): type I exponents (1, 1): 20 constants, 16 excluded by 7G-E-1 (largest prime used 67), 4 by resultant: closed
+      factors #2 (deg 8), #4 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #2 (deg 8), #5 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #2 (deg 8), #6 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #2 (deg 8), #7 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 8), #4 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 8), #5 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 8), #6 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+      factors #3 (deg 8), #7 (deg 4): genuine cone 2/3 <= theta <= 1: OPEN
+6 5 | (6, -5) (6, 5) (5, -3) | 2a interior
+   (1, -1, 1) [normal form 2a (5, 3) signs (1, -1, 1)]: CLOSED by C2+pinch
+      factors #2 (deg 8), #4 (deg 4): type I exponents (1, 2): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #2 (deg 8), #5 (deg 4): type I exponents (1, 2): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #2 (deg 8), #6 (deg 4): type I exponents (1, 2): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #2 (deg 8), #7 (deg 4): type I exponents (1, 2): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #3 (deg 8), #4 (deg 4): type I exponents (1, 2): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #3 (deg 8), #5 (deg 4): type I exponents (1, 2): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #3 (deg 8), #6 (deg 4): type I exponents (1, 2): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #3 (deg 8), #7 (deg 4): type I exponents (1, 2): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+   (1, -1, -1) [normal form 2a (5, 3) signs (1, -1, -1)]: CLOSED by C2+pinch
+      factors #2 (deg 8), #4 (deg 4): type I exponents (1, 2): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #2 (deg 8), #5 (deg 4): type I exponents (1, 2): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #2 (deg 8), #6 (deg 4): type I exponents (1, 2): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #2 (deg 8), #7 (deg 4): type I exponents (1, 2): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #3 (deg 8), #4 (deg 4): type I exponents (1, 2): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #3 (deg 8), #5 (deg 4): type I exponents (1, 2): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #3 (deg 8), #6 (deg 4): type I exponents (1, 2): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+      factors #3 (deg 8), #7 (deg 4): type I exponents (1, 2): 150 constants, 148 excluded by 7G-E-1 (largest prime used 79), 2 by resultant: closed
+6 6 | (6, 6) (6, -5) (3, -6) | 2b
+   (1, 1, 1) [normal form 2b (-5, -3) signs (1, 1, -1)]: CLOSED by stripIII
+      factors #4 (deg 6), #2 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #4 (deg 6), #3 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #5 (deg 6), #2 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #5 (deg 6), #3 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+   (1, 1, -1) [normal form 2b (-5, -3) signs (1, 1, 1)]: CLOSED by stripIII
+      factors #4 (deg 6), #2 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #4 (deg 6), #3 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #5 (deg 6), #2 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #5 (deg 6), #3 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+   (1, -1, 1) [normal form 2b (-5, -3) signs (1, -1, -1)]: CLOSED by stripIII
+      factors #4 (deg 6), #2 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #4 (deg 6), #3 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #5 (deg 6), #2 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #5 (deg 6), #3 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+   (1, -1, -1) [normal form 2b (-5, -3) signs (1, -1, 1)]: CLOSED by stripIII
+      factors #4 (deg 6), #2 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #4 (deg 6), #3 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #5 (deg 6), #2 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #5 (deg 6), #3 (deg 10): type III exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+6 6 | (6, 6) (6, -5) (4, -6) | 2b
+   (1, 1, 1) [normal form 2b (-5, -4) signs (1, 1, -1)]: OPEN (cone)
+      factors #4 (deg 4), #2 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #4 (deg 4), #3 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #5 (deg 4), #2 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #5 (deg 4), #3 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #6 (deg 4), #2 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #6 (deg 4), #3 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #7 (deg 4), #2 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #7 (deg 4), #3 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+   (1, 1, -1) [normal form 2b (-5, -4) signs (1, 1, 1)]: OPEN (cone)
+      factors #2 (deg 8), #2 (deg 10): genuine cone 5/6 <= theta <= 5/4: OPEN
+      factors #2 (deg 8), #3 (deg 10): genuine cone 5/6 <= theta <= 5/4: OPEN
+      factors #3 (deg 8), #2 (deg 10): genuine cone 5/6 <= theta <= 5/4: OPEN
+      factors #3 (deg 8), #3 (deg 10): genuine cone 5/6 <= theta <= 5/4: OPEN
+   (1, -1, 1) [normal form 2b (-5, -4) signs (1, -1, -1)]: OPEN (cone)
+      factors #4 (deg 4), #2 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #4 (deg 4), #3 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #5 (deg 4), #2 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #5 (deg 4), #3 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #6 (deg 4), #2 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #6 (deg 4), #3 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #7 (deg 4), #2 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+      factors #7 (deg 4), #3 (deg 10): genuine cone 1 <= theta <= 5/4: OPEN
+   (1, -1, -1) [normal form 2b (-5, -4) signs (1, -1, 1)]: OPEN (cone)
+      factors #2 (deg 8), #2 (deg 10): genuine cone 5/6 <= theta <= 5/4: OPEN
+      factors #2 (deg 8), #3 (deg 10): genuine cone 5/6 <= theta <= 5/4: OPEN
+      factors #3 (deg 8), #2 (deg 10): genuine cone 5/6 <= theta <= 5/4: OPEN
+      factors #3 (deg 8), #3 (deg 10): genuine cone 5/6 <= theta <= 5/4: OPEN
+6 6 | (6, 6) (6, -4) (4, -6) | 2b
+   (1, 1, -1) [normal form 2b (-4, -4) signs (1, 1, 1)]: CLOSED by C2+pinch
+      factors #2 (deg 8), #2 (deg 8): type I exponents (1, 1): 50 constants, 49 excluded by 7G-E-1 (largest prime used 131), 1 by resultant: closed
+      factors #2 (deg 8), #3 (deg 8): type I exponents (1, 1): 50 constants, 49 excluded by 7G-E-1 (largest prime used 131), 1 by resultant: closed
+      factors #3 (deg 8), #2 (deg 8): type I exponents (1, 1): 50 constants, 49 excluded by 7G-E-1 (largest prime used 131), 1 by resultant: closed
+      factors #3 (deg 8), #3 (deg 8): type I exponents (1, 1): 50 constants, 49 excluded by 7G-E-1 (largest prime used 131), 1 by resultant: closed
+6 6 | (6, -6) (6, 6) (4, -5) | 2a interior
+   (1, 1, 1) [normal form 2a (4, 5) signs (1, 1, 1)]: CLOSED by pinch
+      factors #10 (deg 4), #2 (deg 8): type I exponents (2, 1): 54 constants, 53 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #10 (deg 4), #3 (deg 8): type I exponents (2, 1): 54 constants, 53 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #11 (deg 4), #2 (deg 8): type I exponents (2, 1): 54 constants, 53 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #11 (deg 4), #3 (deg 8): type I exponents (2, 1): 54 constants, 53 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+   (1, 1, -1) [normal form 2a (4, 5) signs (1, 1, -1)]: CLOSED by pinch
+      factors #10 (deg 4), #2 (deg 8): type I exponents (2, 1): 54 constants, 53 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #10 (deg 4), #3 (deg 8): type I exponents (2, 1): 54 constants, 53 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #11 (deg 4), #2 (deg 8): type I exponents (2, 1): 54 constants, 53 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #11 (deg 4), #3 (deg 8): type I exponents (2, 1): 54 constants, 53 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+6 6 | (6, 6) (6, -5) (5, -6) | 2b
+   (1, 1, 1) [normal form 2b (-5, -5) signs (1, 1, -1)]: OPEN (cone)
+      factors #2 (deg 10), #2 (deg 10): genuine cone 5/6 <= theta <= 6/5: OPEN
+      factors #2 (deg 10), #3 (deg 10): genuine cone 5/6 <= theta <= 6/5: OPEN
+      factors #3 (deg 10), #2 (deg 10): genuine cone 5/6 <= theta <= 6/5: OPEN
+      factors #3 (deg 10), #3 (deg 10): genuine cone 5/6 <= theta <= 6/5: OPEN
+   (1, 1, -1) [normal form 2b (-5, -5) signs (1, 1, 1)]: OPEN (cone)
+      factors #2 (deg 10), #2 (deg 10): genuine cone 5/6 <= theta <= 6/5: OPEN
+      factors #2 (deg 10), #3 (deg 10): genuine cone 5/6 <= theta <= 6/5: OPEN
+      factors #3 (deg 10), #2 (deg 10): genuine cone 5/6 <= theta <= 6/5: OPEN
+      factors #3 (deg 10), #3 (deg 10): genuine cone 5/6 <= theta <= 6/5: OPEN
+   (1, -1, 1) [normal form 2b (-5, -5) signs (1, -1, -1)]: OPEN (cone)
+      factors #2 (deg 10), #2 (deg 10): genuine cone 5/6 <= theta <= 6/5: OPEN
+      factors #2 (deg 10), #3 (deg 10): genuine cone 5/6 <= theta <= 6/5: OPEN
+      factors #3 (deg 10), #2 (deg 10): genuine cone 5/6 <= theta <= 6/5: OPEN
+      factors #3 (deg 10), #3 (deg 10): genuine cone 5/6 <= theta <= 6/5: OPEN
+   (1, -1, -1) [normal form 2b (-5, -5) signs (1, -1, 1)]: OPEN (cone)
+      factors #2 (deg 10), #2 (deg 10): genuine cone 5/6 <= theta <= 6/5: OPEN
+      factors #2 (deg 10), #3 (deg 10): genuine cone 5/6 <= theta <= 6/5: OPEN
+      factors #3 (deg 10), #2 (deg 10): genuine cone 5/6 <= theta <= 6/5: OPEN
+      factors #3 (deg 10), #3 (deg 10): genuine cone 5/6 <= theta <= 6/5: OPEN
+6 6 | (6, 6) (6, -4) (5, -6) | 2b
+   (1, 1, 1) [normal form 2b (-4, -5) signs (1, 1, -1)]: OPEN (cone)
+      factors #2 (deg 10), #2 (deg 8): genuine cone 4/5 <= theta <= 6/5: OPEN
+      factors #2 (deg 10), #3 (deg 8): genuine cone 4/5 <= theta <= 6/5: OPEN
+      factors #3 (deg 10), #2 (deg 8): genuine cone 4/5 <= theta <= 6/5: OPEN
+      factors #3 (deg 10), #3 (deg 8): genuine cone 4/5 <= theta <= 6/5: OPEN
+   (1, 1, -1) [normal form 2b (-4, -5) signs (1, 1, 1)]: OPEN (cone)
+      factors #2 (deg 10), #2 (deg 8): genuine cone 4/5 <= theta <= 6/5: OPEN
+      factors #2 (deg 10), #3 (deg 8): genuine cone 4/5 <= theta <= 6/5: OPEN
+      factors #3 (deg 10), #2 (deg 8): genuine cone 4/5 <= theta <= 6/5: OPEN
+      factors #3 (deg 10), #3 (deg 8): genuine cone 4/5 <= theta <= 6/5: OPEN
+   (1, -1, 1) [normal form 2b (-4, -5) signs (1, -1, -1)]: OPEN (cone)
+      factors #2 (deg 10), #4 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #2 (deg 10), #5 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #2 (deg 10), #6 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #2 (deg 10), #7 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 10), #4 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 10), #5 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 10), #6 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 10), #7 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+   (1, -1, -1) [normal form 2b (-4, -5) signs (1, -1, 1)]: OPEN (cone)
+      factors #2 (deg 10), #4 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #2 (deg 10), #5 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #2 (deg 10), #6 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #2 (deg 10), #7 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 10), #4 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 10), #5 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 10), #6 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+      factors #3 (deg 10), #7 (deg 4): genuine cone 4/5 <= theta <= 1: OPEN
+6 6 | (6, 6) (6, -3) (5, -6) | 2b
+   (1, 1, 1) [normal form 2b (-3, -5) signs (1, 1, -1)]: CLOSED by stripII
+      factors #2 (deg 10), #4 (deg 6): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #2 (deg 10), #5 (deg 6): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 10), #4 (deg 6): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 10), #5 (deg 6): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+   (1, 1, -1) [normal form 2b (-3, -5) signs (1, 1, 1)]: CLOSED by stripII
+      factors #2 (deg 10), #4 (deg 6): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #2 (deg 10), #5 (deg 6): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 10), #4 (deg 6): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 10), #5 (deg 6): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+   (1, -1, 1) [normal form 2b (-3, -5) signs (1, -1, -1)]: CLOSED by stripII
+      factors #2 (deg 10), #4 (deg 6): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #2 (deg 10), #5 (deg 6): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 10), #4 (deg 6): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 10), #5 (deg 6): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+   (1, -1, -1) [normal form 2b (-3, -5) signs (1, -1, 1)]: CLOSED by stripII
+      factors #2 (deg 10), #4 (deg 6): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #2 (deg 10), #5 (deg 6): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 10), #4 (deg 6): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+      factors #3 (deg 10), #5 (deg 6): type II exponents (2, 1): 726 constants, 721 excluded by 7G-E-1 (largest prime used 83), 5 by resultant: closed
+6 6 | (6, -6) (6, 6) (5, -5) | 2a interior
+   (1, 1, 1) [normal form 2a (5, 5) signs (1, 1, 1)]: OPEN (cone)
+      factors #10 (deg 4), #0 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #10 (deg 4), #1 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #10 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 6/5: OPEN
+      factors #10 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 6/5: OPEN
+      factors #11 (deg 4), #0 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #11 (deg 4), #1 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #11 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 6/5: OPEN
+      factors #11 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 6/5: OPEN
+   (1, 1, -1) [normal form 2a (5, 5) signs (1, 1, -1)]: OPEN (cone)
+      factors #10 (deg 4), #0 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #10 (deg 4), #1 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #10 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 6/5: OPEN
+      factors #10 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 6/5: OPEN
+      factors #11 (deg 4), #0 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #11 (deg 4), #1 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #11 (deg 4), #2 (deg 8): genuine cone 1 <= theta <= 6/5: OPEN
+      factors #11 (deg 4), #3 (deg 8): genuine cone 1 <= theta <= 6/5: OPEN
+   (1, -1, 1) [normal form 2a (5, 5) signs (1, -1, 1)]: OPEN (cone)
+      factors #0 (deg 4), #10 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #0 (deg 4), #11 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #1 (deg 4), #10 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #1 (deg 4), #11 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #2 (deg 8), #10 (deg 4): genuine cone 5/6 <= theta <= 1: OPEN
+      factors #2 (deg 8), #11 (deg 4): genuine cone 5/6 <= theta <= 1: OPEN
+      factors #3 (deg 8), #10 (deg 4): genuine cone 5/6 <= theta <= 1: OPEN
+      factors #3 (deg 8), #11 (deg 4): genuine cone 5/6 <= theta <= 1: OPEN
+   (1, -1, -1) [normal form 2a (5, 5) signs (1, -1, -1)]: OPEN (cone)
+      factors #0 (deg 4), #10 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #0 (deg 4), #11 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #1 (deg 4), #10 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #1 (deg 4), #11 (deg 4): type I exponents (1, 1): 12 constants, 10 excluded by 7G-E-1 (largest prime used 67), 2 by resultant: closed
+      factors #2 (deg 8), #10 (deg 4): genuine cone 5/6 <= theta <= 1: OPEN
+      factors #2 (deg 8), #11 (deg 4): genuine cone 5/6 <= theta <= 1: OPEN
+      factors #3 (deg 8), #10 (deg 4): genuine cone 5/6 <= theta <= 1: OPEN
+      factors #3 (deg 8), #11 (deg 4): genuine cone 5/6 <= theta <= 1: OPEN
+6 6 | (6, -6) (6, 6) (5, -4) | 2a interior
+   (1, -1, 1) [normal form 2a (5, 4) signs (1, -1, 1)]: CLOSED by pinch
+      factors #2 (deg 8), #10 (deg 4): type I exponents (1, 2): 54 constants, 53 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #2 (deg 8), #11 (deg 4): type I exponents (1, 2): 54 constants, 53 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #3 (deg 8), #10 (deg 4): type I exponents (1, 2): 54 constants, 53 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #3 (deg 8), #11 (deg 4): type I exponents (1, 2): 54 constants, 53 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+   (1, -1, -1) [normal form 2a (5, 4) signs (1, -1, -1)]: CLOSED by pinch
+      factors #2 (deg 8), #10 (deg 4): type I exponents (1, 2): 54 constants, 53 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #2 (deg 8), #11 (deg 4): type I exponents (1, 2): 54 constants, 53 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #3 (deg 8), #10 (deg 4): type I exponents (1, 2): 54 constants, 53 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+      factors #3 (deg 8), #11 (deg 4): type I exponents (1, 2): 54 constants, 53 excluded by 7G-E-1 (largest prime used 59), 1 by resultant: closed
+
+supports in the round-13 list: 86 {'2a interior': 27, '2b': 39, 'side': 20}
+supports closed here: 32 {'2a interior': 18, '2b': 14}  by strongest method used: {'enum': 2, 'pinch': 24, 'stripII/III': 6}
+supports closed here by set of methods: {'C2+pinch': 17, 'enum': 2, 'pinch': 7, 'stripII': 3, 'stripIII': 3}
+supports closed here by k + l: {8: 4, 9: 8, 10: 9, 11: 6, 12: 5}
+supports still open: 54 {'2a interior': 9, '2b': 25, 'side': 20}
+supports still open by k + l: {6: 2, 7: 6, 8: 6, 9: 12, 10: 12, 11: 10, 12: 6}
+sign patterns: {'OPEN-side(mu = +3)': 20, 'OPEN[cone]': 112, 'closed before': 128, 'closed here': 84}
+systems: 400  constants: 127480  excluded by the modular certificate: 126512  sent to resultants: 968  systems with an admissible rational point or undecided: 0
+# matches

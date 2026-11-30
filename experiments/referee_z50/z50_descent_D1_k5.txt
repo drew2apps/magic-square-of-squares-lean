@@ -1,0 +1,27 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+Written by an AI model (z50), not read by a person.
+D1, k = 5: H(x) = x^10 + 6*x^9 + 333*x^8 - 6072*x^7 + 37170*x^6 - 87516*x^5 + 87474*x^4 - 37176*x^3 + 6093*x^2 - 314*x + 1
+   factors: [x - 1, 1; x^9 + 7*x^8 + 340*x^7 - 5732*x^6 + 31438*x^5 - 56078*x^4 + 31396*x^3 - 5780*x^2 + 313*x - 1, 1]
+   odd model: Y^2 = -4096*x^9 - 16128*x^8 - 12288*x^7 + 19200*x^6 + 27648*x^5 + 4704*x^4 - 3072*x^3 + 432*x^2 + 16*x + 1 (X = 1/(x-1)); monic: X' = -4096*X: f = x^9 - 16128*x^8 + 50331648*x^7 + 322122547200*x^6 - 1899956092796928*x^5 + 1324058290446925824*x^4 + 3541774862152233910272*x^3 + 2040062320599686732316672*x^2 - 309485009821345068724781056*x + 79228162514264337593543950336
+  field polredbest: x^9 - x^8 - 3*x^7 + 3*x^6 - 2*x^5 + 2*x^4 + 5*x^3 - 5*x^2 + 4*x - 2; signature [5, 2]; class number 1; bnfcertify = 1  (0.1s)
+  auxiliary primes for the class group: []; S-class number of S u T: 1
+  S = [2, 3, 5, 7, 11, 14593, 20441]; primes of K above S: 18; dim L(S,2) = 25
+   genus 4; disc f factored: [2, 816; 14593, 1; 20441, 1]
+   class-map spot checks against nfislocalpower: mismatches 0
+   place 2: local image dim 6 (target 6) after 56 samples: complete
+   place 3: local image dim 1 (target 1) after 6 samples: complete
+   place 5: local image dim 1 (target 1) after 1 samples: complete
+   place 7: local image dim 1 (target 1) after 1 samples: complete
+   place 11: local image dim 1 (target 1) after 1 samples: complete
+   place 14593: local image dim 3 (target 3) after 1 samples: complete
+   place 20441: local image dim 2 (target 2) after 1 samples: complete
+   place inf: local image dim 2 (target 2) after 0 samples: complete
+   dim Sel^2 = 3; dim J(Q)[2] = 0 (f irreducible); rank bound 3  [0.3s]
+   all local images complete: True
+   rational points (orig. x): ['x=0', 'x=-1', 'x=3', 'x=inf']; F2-rank of classes in prod_v L_v*/L_v*2: 2
+   quadratic pair {x^2 - 6*x + 1 = 0}: H(x) square in Q(x): True; X' minimal polynomial x^2 - 4096*x - 4194304; class in local images: True
+   quadratic pair {x^2 - 10*x + 5 = 0}: H(x) square in Q(x): True; X' minimal polynomial x^2 - 8192*x - 4194304; class in local images: True
+   quadratic pair {5*x^2 - 10*x + 1 = 0}: H(x) square in Q(x): True; X' minimal polynomial x^2 - 20971520; class in local images: True
+   all known classes: ['x=0', 'x=-1', 'x=3', 'x=inf', '{x^2 - 6*x + 1}', '{x^2 - 10*x + 5}', '{5*x^2 - 10*x + 1}']; F2-rank 3  => rank J(Q) >= 3 (J(Q)[2] = 0)
+   #J(F_p) for good odd p < 55: [(3, 364), (5, 1238), (7, 5418), (11, 36016), (13, 22869), (17, 123996), (19, 266119), (23, 300159), (29, 803416), (31, 947196), (37, 2321753), (41, 2779902), (43, 3040208), (47, 5070244), (53, 9132276)]; gcd = 1
+   total time 0.6s

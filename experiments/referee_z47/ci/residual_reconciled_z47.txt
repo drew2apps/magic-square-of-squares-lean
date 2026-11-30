@@ -1,0 +1,358 @@
+Written by an AI model (z47), not read by a person.
+Reconciled residual list, seven squares, centre root p^k q^l, k, l <= 6, after rounds 12, 13, 13b and reviews z41, z47.
+One line per (support, sign pattern) of the 86 supports of seven_goal_residual/residual_k6_l6_round13.txt.
+Support counts: 86 (round 12's run; 84 after review z41's F2) -> 54 open after round 13b: 20 side, 9 interior, 25 shape 2b.
+Reconciliation: the 32 supports closed in 13b contain z41's two F2 supports ((3,-5),(3,5),(2,-4) and (5,-3),(5,3),(4,-2), both
+  'C2+pinch'; z41 closed them with its own elimination); 84 - 30 = 54. Round 12's 11 pinch supports (F1) are not among the 86
+  (closed in round 12; redone with the true signs by z41's independent elimination and by repro_round12.py part (b)).
+Columns: k l | lines | family | pattern | status | method | checked by
+Status OPEN-side: twist mu = +3 exactly (7G-M-1a with Lemma HgT); X7 claims (unreviewed, tier D) a Chabauty closure of the
+  (K, AL) = (5, 4) family, marked 'X7 claim'.  OPEN-cone: some pair of first-step factors gives a genuine cone.
+Checks by z47 for 'round 13b': z47_classify.py (196/196 open patterns, same alternatives), z47_stage1_check.py (400/400
+  systems, same survivors), z47_stage2_check.py (own resultants; see review for how many of the 968), z47_enum.py (bounded).
+1 5 | (1, -5) (1, 5) (1, -4) | 2a pi-side (k, beta) | (1, 1, 1) | OPEN-side mu=+3 | - | X7 claim (Chabauty, X7-C54)
+1 5 | (1, -5) (1, 5) (1, -4) | 2a pi-side (k, beta) | (1, 1, -1) | CLOSED | round 13: 7G-M-1a (mod 8; HgSide (b), (d)) | z47 by hand; X7 same 20 patterns
+1 5 | (1, -5) (1, 5) (1, -4) | 2a pi-side (k, beta) | (1, -1, 1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+1 5 | (1, -5) (1, 5) (1, -4) | 2a pi-side (k, beta) | (1, -1, -1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+5 1 | (5, -1) (5, 1) (4, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+5 1 | (5, -1) (5, 1) (4, -1) | 2a sigma-side (alpha, +-l) | (1, 1, -1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+5 1 | (5, -1) (5, 1) (4, -1) | 2a sigma-side (alpha, +-l) | (1, -1, 1) | OPEN-side mu=+3 | - | X7 claim (Chabauty, X7-C54)
+5 1 | (5, -1) (5, 1) (4, -1) | 2a sigma-side (alpha, +-l) | (1, -1, -1) | CLOSED | round 13: 7G-M-1a (mod 8; HgSide (b), (d)) | z47 by hand; X7 same 20 patterns
+1 6 | (1, -6) (1, 6) (1, -5) | 2a pi-side (k, beta) | (1, 1, 1) | OPEN-side mu=+3 | - | -
+1 6 | (1, -6) (1, 6) (1, -5) | 2a pi-side (k, beta) | (1, 1, -1) | CLOSED | round 13: 7G-M-1a (mod 8; HgSide (b), (d)) | z47 by hand; X7 same 20 patterns
+1 6 | (1, -6) (1, 6) (1, -5) | 2a pi-side (k, beta) | (1, -1, 1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+1 6 | (1, -6) (1, 6) (1, -5) | 2a pi-side (k, beta) | (1, -1, -1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+2 5 | (2, -5) (2, 5) (2, -4) | 2a pi-side (k, beta) | (1, 1, 1) | OPEN-side mu=+3 | - | X7 claim (Chabauty, X7-C54)
+2 5 | (2, -5) (2, 5) (2, -4) | 2a pi-side (k, beta) | (1, 1, -1) | CLOSED | round 13: 7G-M-1a (mod 8; HgSide (b), (d)) | z47 by hand; X7 same 20 patterns
+2 5 | (2, -5) (2, 5) (2, -4) | 2a pi-side (k, beta) | (1, -1, 1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+2 5 | (2, -5) (2, 5) (2, -4) | 2a pi-side (k, beta) | (1, -1, -1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+3 4 | (3, 4) (3, -3) (2, -4) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+3 4 | (3, 4) (3, -3) (2, -4) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+3 4 | (3, 4) (3, -3) (2, -4) | 2b | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+3 4 | (3, 4) (3, -3) (2, -4) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+4 3 | (4, 3) (4, -2) (3, -3) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+4 3 | (4, 3) (4, -2) (3, -3) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+4 3 | (4, 3) (4, -2) (3, -3) | 2b | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+4 3 | (4, 3) (4, -2) (3, -3) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+5 2 | (5, -2) (5, 2) (4, -2) | 2a sigma-side (alpha, +-l) | (1, 1, 1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+5 2 | (5, -2) (5, 2) (4, -2) | 2a sigma-side (alpha, +-l) | (1, 1, -1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+5 2 | (5, -2) (5, 2) (4, -2) | 2a sigma-side (alpha, +-l) | (1, -1, 1) | OPEN-side mu=+3 | - | X7 claim (Chabauty, X7-C54)
+5 2 | (5, -2) (5, 2) (4, -2) | 2a sigma-side (alpha, +-l) | (1, -1, -1) | CLOSED | round 13: 7G-M-1a (mod 8; HgSide (b), (d)) | z47 by hand; X7 same 20 patterns
+6 1 | (6, -1) (6, 1) (5, -1) | 2a sigma-side (alpha, +-l) | (1, 1, 1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+6 1 | (6, -1) (6, 1) (5, -1) | 2a sigma-side (alpha, +-l) | (1, 1, -1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+6 1 | (6, -1) (6, 1) (5, -1) | 2a sigma-side (alpha, +-l) | (1, -1, 1) | OPEN-side mu=+3 | - | -
+6 1 | (6, -1) (6, 1) (5, -1) | 2a sigma-side (alpha, +-l) | (1, -1, -1) | CLOSED | round 13: 7G-M-1a (mod 8; HgSide (b), (d)) | z47 by hand; X7 same 20 patterns
+2 6 | (2, -6) (2, 6) (2, -5) | 2a pi-side (k, beta) | (1, 1, 1) | OPEN-side mu=+3 | - | -
+2 6 | (2, -6) (2, 6) (2, -5) | 2a pi-side (k, beta) | (1, 1, -1) | CLOSED | round 13: 7G-M-1a (mod 8; HgSide (b), (d)) | z47 by hand; X7 same 20 patterns
+2 6 | (2, -6) (2, 6) (2, -5) | 2a pi-side (k, beta) | (1, -1, 1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+2 6 | (2, -6) (2, 6) (2, -5) | 2a pi-side (k, beta) | (1, -1, -1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+2 6 | (2, 6) (2, -5) (1, -6) | 2b | (1, 1, 1) | CLOSED | round 13b: type III (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+2 6 | (2, 6) (2, -5) (1, -6) | 2b | (1, 1, -1) | CLOSED | round 13b: type III (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+2 6 | (2, 6) (2, -5) (1, -6) | 2b | (1, -1, 1) | CLOSED | round 13b: type III (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+2 6 | (2, 6) (2, -5) (1, -6) | 2b | (1, -1, -1) | CLOSED | round 13b: type III (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+3 5 | (3, -5) (3, 5) (2, -4) | 2a interior | (1, 1, 1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+3 5 | (3, -5) (3, 5) (2, -4) | 2a interior | (1, 1, -1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+3 5 | (3, -5) (3, 5) (2, -4) | 2a interior | (1, -1, 1) | CLOSED | round 10: r10 CLOSED-finite | z41 (round 12 review) / z38
+3 5 | (3, -5) (3, 5) (2, -4) | 2a interior | (1, -1, -1) | CLOSED | round 10: r10 CLOSED-finite | z41 (round 12 review) / z38
+3 5 | (3, 5) (3, -4) (2, -5) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+3 5 | (3, 5) (3, -4) (2, -5) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+3 5 | (3, 5) (3, -4) (2, -5) | 2b | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+3 5 | (3, 5) (3, -4) (2, -5) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+4 4 | (4, -4) (4, 4) (3, -3) | 2a interior | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+4 4 | (4, -4) (4, 4) (3, -3) | 2a interior | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+4 4 | (4, -4) (4, 4) (3, -3) | 2a interior | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+4 4 | (4, -4) (4, 4) (3, -3) | 2a interior | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+4 4 | (4, 4) (4, -3) (3, -4) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+4 4 | (4, 4) (4, -3) (3, -4) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+4 4 | (4, 4) (4, -3) (3, -4) | 2b | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+4 4 | (4, 4) (4, -3) (3, -4) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+5 3 | (5, -3) (5, 3) (4, -2) | 2a interior | (1, 1, 1) | CLOSED | round 10: r10 CLOSED-finite | z41 (round 12 review) / z38
+5 3 | (5, -3) (5, 3) (4, -2) | 2a interior | (1, 1, -1) | CLOSED | round 10: r10 CLOSED-finite | z41 (round 12 review) / z38
+5 3 | (5, -3) (5, 3) (4, -2) | 2a interior | (1, -1, 1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 3 | (5, -3) (5, 3) (4, -2) | 2a interior | (1, -1, -1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 3 | (5, 3) (5, -2) (4, -3) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+5 3 | (5, 3) (5, -2) (4, -3) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+5 3 | (5, 3) (5, -2) (4, -3) | 2b | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+5 3 | (5, 3) (5, -2) (4, -3) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+6 2 | (6, -2) (6, 2) (5, -2) | 2a sigma-side (alpha, +-l) | (1, 1, 1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+6 2 | (6, -2) (6, 2) (5, -2) | 2a sigma-side (alpha, +-l) | (1, 1, -1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+6 2 | (6, -2) (6, 2) (5, -2) | 2a sigma-side (alpha, +-l) | (1, -1, 1) | OPEN-side mu=+3 | - | -
+6 2 | (6, -2) (6, 2) (5, -2) | 2a sigma-side (alpha, +-l) | (1, -1, -1) | CLOSED | round 13: 7G-M-1a (mod 8; HgSide (b), (d)) | z47 by hand; X7 same 20 patterns
+6 2 | (6, 2) (6, -1) (5, -2) | 2b | (1, 1, 1) | CLOSED | round 13b: type II (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 2 | (6, 2) (6, -1) (5, -2) | 2b | (1, 1, -1) | CLOSED | round 13b: type II (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 2 | (6, 2) (6, -1) (5, -2) | 2b | (1, -1, 1) | CLOSED | round 13b: type II (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 2 | (6, 2) (6, -1) (5, -2) | 2b | (1, -1, -1) | CLOSED | round 13b: type II (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+3 6 | (3, -6) (3, 6) (2, -5) | 2a interior | (1, 1, 1) | CLOSED | round 13b: type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+3 6 | (3, -6) (3, 6) (2, -5) | 2a interior | (1, 1, -1) | CLOSED | round 13b: type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+3 6 | (3, -6) (3, 6) (2, -5) | 2a interior | (1, -1, 1) | CLOSED | round 10: r10 CLOSED-finite | z41 (round 12 review) / z38
+3 6 | (3, -6) (3, 6) (2, -5) | 2a interior | (1, -1, -1) | CLOSED | round 10: r10 CLOSED-finite | z41 (round 12 review) / z38
+3 6 | (3, -6) (3, 6) (3, -5) | 2a pi-side (k, beta) | (1, 1, 1) | OPEN-side mu=+3 | - | -
+3 6 | (3, -6) (3, 6) (3, -5) | 2a pi-side (k, beta) | (1, 1, -1) | CLOSED | round 13: 7G-M-1a (mod 8; HgSide (b), (d)) | z47 by hand; X7 same 20 patterns
+3 6 | (3, -6) (3, 6) (3, -5) | 2a pi-side (k, beta) | (1, -1, 1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+3 6 | (3, -6) (3, 6) (3, -5) | 2a pi-side (k, beta) | (1, -1, -1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+3 6 | (3, 6) (3, -4) (2, -6) | 2b | (1, 1, 1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+3 6 | (3, 6) (3, -4) (2, -6) | 2b | (1, 1, -1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+3 6 | (3, 6) (3, -4) (2, -6) | 2b | (1, -1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+3 6 | (3, 6) (3, -4) (2, -6) | 2b | (1, -1, -1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+3 6 | (3, 6) (3, -5) (2, -6) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+3 6 | (3, 6) (3, -5) (2, -6) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+3 6 | (3, 6) (3, -5) (2, -6) | 2b | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+3 6 | (3, 6) (3, -5) (2, -6) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+4 5 | (4, -5) (4, 5) (2, -4) | 2a interior | (1, 1, 1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+4 5 | (4, -5) (4, 5) (2, -4) | 2a interior | (1, 1, -1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+4 5 | (4, -5) (4, 5) (2, -4) | 2a interior | (1, -1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+4 5 | (4, -5) (4, 5) (2, -4) | 2a interior | (1, -1, -1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+4 5 | (4, -5) (4, 5) (3, -3) | 2a interior | (1, 1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+4 5 | (4, -5) (4, 5) (3, -3) | 2a interior | (1, 1, -1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+4 5 | (4, -5) (4, 5) (3, -3) | 2a interior | (1, -1, 1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+4 5 | (4, -5) (4, 5) (3, -3) | 2a interior | (1, -1, -1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+4 5 | (4, -5) (4, 5) (3, -4) | 2a interior | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+4 5 | (4, -5) (4, 5) (3, -4) | 2a interior | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+4 5 | (4, -5) (4, 5) (3, -4) | 2a interior | (1, -1, 1) | CLOSED | round 13b: sweep (HC2); type III (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+4 5 | (4, -5) (4, 5) (3, -4) | 2a interior | (1, -1, -1) | CLOSED | round 13b: sweep (HC2); type III (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+4 5 | (4, -5) (4, 5) (4, -4) | 2a pi-side (k, beta) | (1, 1, 1) | OPEN-side mu=+3 | - | X7 claim (Chabauty, X7-C54)
+4 5 | (4, -5) (4, 5) (4, -4) | 2a pi-side (k, beta) | (1, 1, -1) | CLOSED | round 13: 7G-M-1a (mod 8; HgSide (b), (d)) | z47 by hand; X7 same 20 patterns
+4 5 | (4, -5) (4, 5) (4, -4) | 2a pi-side (k, beta) | (1, -1, 1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+4 5 | (4, -5) (4, 5) (4, -4) | 2a pi-side (k, beta) | (1, -1, -1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+4 5 | (4, 5) (4, -3) (3, -5) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+4 5 | (4, 5) (4, -3) (3, -5) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+4 5 | (4, 5) (4, -3) (3, -5) | 2b | (1, -1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+4 5 | (4, 5) (4, -3) (3, -5) | 2b | (1, -1, -1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+4 5 | (4, 5) (4, -4) (3, -5) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+4 5 | (4, 5) (4, -4) (3, -5) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+4 5 | (4, 5) (4, -4) (3, -5) | 2b | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+4 5 | (4, 5) (4, -4) (3, -5) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+5 4 | (5, -4) (5, 4) (3, -3) | 2a interior | (1, 1, 1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 4 | (5, -4) (5, 4) (3, -3) | 2a interior | (1, 1, -1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 4 | (5, -4) (5, 4) (3, -3) | 2a interior | (1, -1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+5 4 | (5, -4) (5, 4) (3, -3) | 2a interior | (1, -1, -1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+5 4 | (5, -4) (5, 4) (4, -2) | 2a interior | (1, 1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+5 4 | (5, -4) (5, 4) (4, -2) | 2a interior | (1, 1, -1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+5 4 | (5, -4) (5, 4) (4, -2) | 2a interior | (1, -1, 1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 4 | (5, -4) (5, 4) (4, -2) | 2a interior | (1, -1, -1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 4 | (5, -4) (5, 4) (4, -3) | 2a interior | (1, 1, 1) | CLOSED | round 13b: sweep (HC2); type II (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 4 | (5, -4) (5, 4) (4, -3) | 2a interior | (1, 1, -1) | CLOSED | round 13b: sweep (HC2); type II (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 4 | (5, -4) (5, 4) (4, -3) | 2a interior | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+5 4 | (5, -4) (5, 4) (4, -3) | 2a interior | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+5 4 | (5, -4) (5, 4) (4, -4) | 2a sigma-side (alpha, +-l) | (1, 1, 1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+5 4 | (5, -4) (5, 4) (4, -4) | 2a sigma-side (alpha, +-l) | (1, 1, -1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+5 4 | (5, -4) (5, 4) (4, -4) | 2a sigma-side (alpha, +-l) | (1, -1, 1) | OPEN-side mu=+3 | - | X7 claim (Chabauty, X7-C54)
+5 4 | (5, -4) (5, 4) (4, -4) | 2a sigma-side (alpha, +-l) | (1, -1, -1) | CLOSED | round 13: 7G-M-1a (mod 8; HgSide (b), (d)) | z47 by hand; X7 same 20 patterns
+5 4 | (5, 4) (5, -3) (3, -4) | 2b | (1, 1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+5 4 | (5, 4) (5, -3) (3, -4) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+5 4 | (5, 4) (5, -3) (3, -4) | 2b | (1, -1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+5 4 | (5, 4) (5, -3) (3, -4) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+5 4 | (5, 4) (5, -3) (4, -4) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+5 4 | (5, 4) (5, -3) (4, -4) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+5 4 | (5, 4) (5, -3) (4, -4) | 2b | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+5 4 | (5, 4) (5, -3) (4, -4) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+6 3 | (6, -3) (6, 3) (5, -2) | 2a interior | (1, 1, 1) | CLOSED | round 10: r10 CLOSED-finite | z41 (round 12 review) / z38
+6 3 | (6, -3) (6, 3) (5, -2) | 2a interior | (1, 1, -1) | CLOSED | round 10: r10 CLOSED-finite | z41 (round 12 review) / z38
+6 3 | (6, -3) (6, 3) (5, -2) | 2a interior | (1, -1, 1) | CLOSED | round 13b: type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 3 | (6, -3) (6, 3) (5, -2) | 2a interior | (1, -1, -1) | CLOSED | round 13b: type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 3 | (6, -3) (6, 3) (5, -3) | 2a sigma-side (alpha, +-l) | (1, 1, 1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+6 3 | (6, -3) (6, 3) (5, -3) | 2a sigma-side (alpha, +-l) | (1, 1, -1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+6 3 | (6, -3) (6, 3) (5, -3) | 2a sigma-side (alpha, +-l) | (1, -1, 1) | OPEN-side mu=+3 | - | -
+6 3 | (6, -3) (6, 3) (5, -3) | 2a sigma-side (alpha, +-l) | (1, -1, -1) | CLOSED | round 13: 7G-M-1a (mod 8; HgSide (b), (d)) | z47 by hand; X7 same 20 patterns
+6 3 | (6, 3) (6, -2) (4, -3) | 2b | (1, 1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+6 3 | (6, 3) (6, -2) (4, -3) | 2b | (1, 1, -1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 3 | (6, 3) (6, -2) (4, -3) | 2b | (1, -1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+6 3 | (6, 3) (6, -2) (4, -3) | 2b | (1, -1, -1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 3 | (6, 3) (6, -2) (5, -3) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+6 3 | (6, 3) (6, -2) (5, -3) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+6 3 | (6, 3) (6, -2) (5, -3) | 2b | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+6 3 | (6, 3) (6, -2) (5, -3) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+4 6 | (4, -6) (4, 6) (3, -4) | 2a interior | (1, 1, 1) | CLOSED | round 13b: type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+4 6 | (4, -6) (4, 6) (3, -4) | 2a interior | (1, 1, -1) | CLOSED | round 13b: type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+4 6 | (4, -6) (4, 6) (3, -4) | 2a interior | (1, -1, 1) | CLOSED | round 13b: type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+4 6 | (4, -6) (4, 6) (3, -4) | 2a interior | (1, -1, -1) | CLOSED | round 13b: type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+4 6 | (4, -6) (4, 6) (3, -5) | 2a interior | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+4 6 | (4, -6) (4, 6) (3, -5) | 2a interior | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+4 6 | (4, -6) (4, 6) (3, -5) | 2a interior | (1, -1, 1) | CLOSED | round 12: 7C-proof (inequalities) | z41 (round 12 review) / z38
+4 6 | (4, -6) (4, 6) (3, -5) | 2a interior | (1, -1, -1) | CLOSED | round 12: 7C-proof (inequalities) | z41 (round 12 review) / z38
+4 6 | (4, -6) (4, 6) (4, -5) | 2a pi-side (k, beta) | (1, 1, 1) | OPEN-side mu=+3 | - | -
+4 6 | (4, -6) (4, 6) (4, -5) | 2a pi-side (k, beta) | (1, 1, -1) | CLOSED | round 13: 7G-M-1a (mod 8; HgSide (b), (d)) | z47 by hand; X7 same 20 patterns
+4 6 | (4, -6) (4, 6) (4, -5) | 2a pi-side (k, beta) | (1, -1, 1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+4 6 | (4, -6) (4, 6) (4, -5) | 2a pi-side (k, beta) | (1, -1, -1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+4 6 | (4, 6) (4, -4) (3, -6) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+4 6 | (4, 6) (4, -4) (3, -6) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+4 6 | (4, 6) (4, -4) (3, -6) | 2b | (1, -1, 1) | CLOSED | round 12: 7C-C2 (inequalities + (HC2)) | z41 (round 12 review) / z38
+4 6 | (4, 6) (4, -4) (3, -6) | 2b | (1, -1, -1) | CLOSED | round 12: 7C-C2 (inequalities + (HC2)) | z41 (round 12 review) / z38
+4 6 | (4, 6) (4, -5) (2, -6) | 2b | (1, 1, 1) | CLOSED | round 12: 7C-proof (inequalities) | z41 (round 12 review) / z38
+4 6 | (4, 6) (4, -5) (2, -6) | 2b | (1, 1, -1) | CLOSED | round 13b: type III (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+4 6 | (4, 6) (4, -5) (2, -6) | 2b | (1, -1, 1) | CLOSED | round 12: 7C-proof (inequalities) | z41 (round 12 review) / z38
+4 6 | (4, 6) (4, -5) (2, -6) | 2b | (1, -1, -1) | CLOSED | round 13b: type III (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+4 6 | (4, 6) (4, -5) (3, -6) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+4 6 | (4, 6) (4, -5) (3, -6) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+4 6 | (4, 6) (4, -5) (3, -6) | 2b | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+4 6 | (4, 6) (4, -5) (3, -6) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+5 5 | (5, -5) (5, 5) (3, -4) | 2a interior | (1, 1, 1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 5 | (5, -5) (5, 5) (3, -4) | 2a interior | (1, 1, -1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 5 | (5, -5) (5, 5) (3, -4) | 2a interior | (1, -1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+5 5 | (5, -5) (5, 5) (3, -4) | 2a interior | (1, -1, -1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+5 5 | (5, -5) (5, 5) (4, -3) | 2a interior | (1, 1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+5 5 | (5, -5) (5, 5) (4, -3) | 2a interior | (1, 1, -1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+5 5 | (5, -5) (5, 5) (4, -3) | 2a interior | (1, -1, 1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 5 | (5, -5) (5, 5) (4, -3) | 2a interior | (1, -1, -1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 5 | (5, -5) (5, 5) (4, -4) | 2a interior | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+5 5 | (5, -5) (5, 5) (4, -4) | 2a interior | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+5 5 | (5, -5) (5, 5) (4, -4) | 2a interior | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+5 5 | (5, -5) (5, 5) (4, -4) | 2a interior | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+5 5 | (5, -5) (5, 5) (4, -5) | 2a sigma-side (alpha, +-l) | (1, 1, 1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+5 5 | (5, -5) (5, 5) (4, -5) | 2a sigma-side (alpha, +-l) | (1, 1, -1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+5 5 | (5, -5) (5, 5) (4, -5) | 2a sigma-side (alpha, +-l) | (1, -1, 1) | OPEN-side mu=+3 | - | X7 claim (Chabauty, X7-C54)
+5 5 | (5, -5) (5, 5) (4, -5) | 2a sigma-side (alpha, +-l) | (1, -1, -1) | CLOSED | round 13: 7G-M-1a (mod 8; HgSide (b), (d)) | z47 by hand; X7 same 20 patterns
+5 5 | (5, -5) (5, 5) (5, -4) | 2a pi-side (k, beta) | (1, 1, 1) | OPEN-side mu=+3 | - | X7 claim (Chabauty, X7-C54)
+5 5 | (5, -5) (5, 5) (5, -4) | 2a pi-side (k, beta) | (1, 1, -1) | CLOSED | round 13: 7G-M-1a (mod 8; HgSide (b), (d)) | z47 by hand; X7 same 20 patterns
+5 5 | (5, -5) (5, 5) (5, -4) | 2a pi-side (k, beta) | (1, -1, 1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+5 5 | (5, -5) (5, 5) (5, -4) | 2a pi-side (k, beta) | (1, -1, -1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+5 5 | (5, 5) (5, -3) (3, -5) | 2b | (1, 1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+5 5 | (5, 5) (5, -3) (3, -5) | 2b | (1, 1, -1) | CLOSED | round 13b: type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 5 | (5, 5) (5, -3) (3, -5) | 2b | (1, -1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+5 5 | (5, 5) (5, -3) (3, -5) | 2b | (1, -1, -1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+5 5 | (5, 5) (5, -3) (4, -5) | 2b | (1, 1, 1) | CLOSED | round 13b: bounded alternative enumerated (7G-E-4) | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 5 | (5, 5) (5, -3) (4, -5) | 2b | (1, 1, -1) | CLOSED | round 13b: bounded alternative enumerated (7G-E-4) | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 5 | (5, 5) (5, -3) (4, -5) | 2b | (1, -1, 1) | CLOSED | round 12: 7C-proof (inequalities) | z41 (round 12 review) / z38
+5 5 | (5, 5) (5, -3) (4, -5) | 2b | (1, -1, -1) | CLOSED | round 12: 7C-proof (inequalities) | z41 (round 12 review) / z38
+5 5 | (5, 5) (5, -4) (3, -5) | 2b | (1, 1, 1) | CLOSED | round 12: 7C-proof (inequalities) | z41 (round 12 review) / z38
+5 5 | (5, 5) (5, -4) (3, -5) | 2b | (1, 1, -1) | CLOSED | round 13b: bounded alternative enumerated (7G-E-4) | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 5 | (5, 5) (5, -4) (3, -5) | 2b | (1, -1, 1) | CLOSED | round 12: 7C-proof (inequalities) | z41 (round 12 review) / z38
+5 5 | (5, 5) (5, -4) (3, -5) | 2b | (1, -1, -1) | CLOSED | round 13b: bounded alternative enumerated (7G-E-4) | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 5 | (5, 5) (5, -4) (4, -5) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+5 5 | (5, 5) (5, -4) (4, -5) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+5 5 | (5, 5) (5, -4) (4, -5) | 2b | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+5 5 | (5, 5) (5, -4) (4, -5) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+6 4 | (6, -4) (6, 4) (4, -3) | 2a interior | (1, 1, 1) | CLOSED | round 13b: type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 4 | (6, -4) (6, 4) (4, -3) | 2a interior | (1, 1, -1) | CLOSED | round 13b: type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 4 | (6, -4) (6, 4) (4, -3) | 2a interior | (1, -1, 1) | CLOSED | round 13b: type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 4 | (6, -4) (6, 4) (4, -3) | 2a interior | (1, -1, -1) | CLOSED | round 13b: type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 4 | (6, -4) (6, 4) (5, -3) | 2a interior | (1, 1, 1) | CLOSED | round 12: 7C-proof (inequalities) | z41 (round 12 review) / z38
+6 4 | (6, -4) (6, 4) (5, -3) | 2a interior | (1, 1, -1) | CLOSED | round 12: 7C-proof (inequalities) | z41 (round 12 review) / z38
+6 4 | (6, -4) (6, 4) (5, -3) | 2a interior | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+6 4 | (6, -4) (6, 4) (5, -3) | 2a interior | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+6 4 | (6, -4) (6, 4) (5, -4) | 2a sigma-side (alpha, +-l) | (1, 1, 1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+6 4 | (6, -4) (6, 4) (5, -4) | 2a sigma-side (alpha, +-l) | (1, 1, -1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+6 4 | (6, -4) (6, 4) (5, -4) | 2a sigma-side (alpha, +-l) | (1, -1, 1) | OPEN-side mu=+3 | - | -
+6 4 | (6, -4) (6, 4) (5, -4) | 2a sigma-side (alpha, +-l) | (1, -1, -1) | CLOSED | round 13: 7G-M-1a (mod 8; HgSide (b), (d)) | z47 by hand; X7 same 20 patterns
+6 4 | (6, 4) (6, -2) (5, -4) | 2b | (1, 1, 1) | CLOSED | round 13b: type II (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 4 | (6, 4) (6, -2) (5, -4) | 2b | (1, 1, -1) | CLOSED | round 13b: type II (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 4 | (6, 4) (6, -2) (5, -4) | 2b | (1, -1, 1) | CLOSED | round 12: 7C-proof (inequalities) | z41 (round 12 review) / z38
+6 4 | (6, 4) (6, -2) (5, -4) | 2b | (1, -1, -1) | CLOSED | round 12: 7C-proof (inequalities) | z41 (round 12 review) / z38
+6 4 | (6, 4) (6, -3) (4, -4) | 2b | (1, 1, 1) | CLOSED | round 12: 7C-C2 (inequalities + (HC2)) | z41 (round 12 review) / z38
+6 4 | (6, 4) (6, -3) (4, -4) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+6 4 | (6, 4) (6, -3) (4, -4) | 2b | (1, -1, 1) | CLOSED | round 12: 7C-C2 (inequalities + (HC2)) | z41 (round 12 review) / z38
+6 4 | (6, 4) (6, -3) (4, -4) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+6 4 | (6, 4) (6, -3) (5, -4) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+6 4 | (6, 4) (6, -3) (5, -4) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+6 4 | (6, 4) (6, -3) (5, -4) | 2b | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+6 4 | (6, 4) (6, -3) (5, -4) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+5 6 | (5, -6) (5, 6) (3, -5) | 2a interior | (1, 1, 1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 6 | (5, -6) (5, 6) (3, -5) | 2a interior | (1, 1, -1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 6 | (5, -6) (5, 6) (3, -5) | 2a interior | (1, -1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+5 6 | (5, -6) (5, 6) (3, -5) | 2a interior | (1, -1, -1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+5 6 | (5, -6) (5, 6) (4, -4) | 2a interior | (1, 1, 1) | CLOSED | round 10: r10 CLOSED-finite | z41 (round 12 review) / z38
+5 6 | (5, -6) (5, 6) (4, -4) | 2a interior | (1, 1, -1) | CLOSED | round 10: r10 CLOSED-finite | z41 (round 12 review) / z38
+5 6 | (5, -6) (5, 6) (4, -4) | 2a interior | (1, -1, 1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 6 | (5, -6) (5, 6) (4, -4) | 2a interior | (1, -1, -1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 6 | (5, -6) (5, 6) (4, -5) | 2a interior | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+5 6 | (5, -6) (5, 6) (4, -5) | 2a interior | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+5 6 | (5, -6) (5, 6) (4, -5) | 2a interior | (1, -1, 1) | CLOSED | round 13b: sweep (HC2); type III (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 6 | (5, -6) (5, 6) (4, -5) | 2a interior | (1, -1, -1) | CLOSED | round 13b: sweep (HC2); type III (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 6 | (5, -6) (5, 6) (5, -5) | 2a pi-side (k, beta) | (1, 1, 1) | OPEN-side mu=+3 | - | -
+5 6 | (5, -6) (5, 6) (5, -5) | 2a pi-side (k, beta) | (1, 1, -1) | CLOSED | round 13: 7G-M-1a (mod 8; HgSide (b), (d)) | z47 by hand; X7 same 20 patterns
+5 6 | (5, -6) (5, 6) (5, -5) | 2a pi-side (k, beta) | (1, -1, 1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+5 6 | (5, -6) (5, 6) (5, -5) | 2a pi-side (k, beta) | (1, -1, -1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+5 6 | (5, 6) (5, -4) (3, -6) | 2b | (1, 1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+5 6 | (5, 6) (5, -4) (3, -6) | 2b | (1, 1, -1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 6 | (5, 6) (5, -4) (3, -6) | 2b | (1, -1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+5 6 | (5, 6) (5, -4) (3, -6) | 2b | (1, -1, -1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, -1, 1) | CLOSED | round 13b: sweep (HC2); bounded alternative enumerated (7G-E-4) | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 6 | (5, 6) (5, -4) (4, -6) | 2b | (1, -1, -1) | CLOSED | round 13b: sweep (HC2); bounded alternative enumerated (7G-E-4) | z47 classify+stage1+stage2(sample)+enum; z41 LP
+5 6 | (5, 6) (5, -5) (3, -6) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+5 6 | (5, 6) (5, -5) (3, -6) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+5 6 | (5, 6) (5, -5) (3, -6) | 2b | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+5 6 | (5, 6) (5, -5) (3, -6) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+5 6 | (5, 6) (5, -5) (4, -6) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+5 6 | (5, 6) (5, -5) (4, -6) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+5 6 | (5, 6) (5, -5) (4, -6) | 2b | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+5 6 | (5, 6) (5, -5) (4, -6) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+6 5 | (6, -5) (6, 5) (4, -4) | 2a interior | (1, 1, 1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 5 | (6, -5) (6, 5) (4, -4) | 2a interior | (1, 1, -1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 5 | (6, -5) (6, 5) (4, -4) | 2a interior | (1, -1, 1) | CLOSED | round 10: r10 CLOSED-finite | z41 (round 12 review) / z38
+6 5 | (6, -5) (6, 5) (4, -4) | 2a interior | (1, -1, -1) | CLOSED | round 10: r10 CLOSED-finite | z41 (round 12 review) / z38
+6 5 | (6, -5) (6, 5) (5, -3) | 2a interior | (1, 1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+6 5 | (6, -5) (6, 5) (5, -3) | 2a interior | (1, 1, -1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+6 5 | (6, -5) (6, 5) (5, -3) | 2a interior | (1, -1, 1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 5 | (6, -5) (6, 5) (5, -3) | 2a interior | (1, -1, -1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 5 | (6, -5) (6, 5) (5, -4) | 2a interior | (1, 1, 1) | CLOSED | round 13b: sweep (HC2); type II (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 5 | (6, -5) (6, 5) (5, -4) | 2a interior | (1, 1, -1) | CLOSED | round 13b: sweep (HC2); type II (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 5 | (6, -5) (6, 5) (5, -4) | 2a interior | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+6 5 | (6, -5) (6, 5) (5, -4) | 2a interior | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+6 5 | (6, -5) (6, 5) (5, -5) | 2a sigma-side (alpha, +-l) | (1, 1, 1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+6 5 | (6, -5) (6, 5) (5, -5) | 2a sigma-side (alpha, +-l) | (1, 1, -1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+6 5 | (6, -5) (6, 5) (5, -5) | 2a sigma-side (alpha, +-l) | (1, -1, 1) | OPEN-side mu=+3 | - | -
+6 5 | (6, -5) (6, 5) (5, -5) | 2a sigma-side (alpha, +-l) | (1, -1, -1) | CLOSED | round 13: 7G-M-1a (mod 8; HgSide (b), (d)) | z47 by hand; X7 same 20 patterns
+6 5 | (6, 5) (6, -3) (4, -5) | 2b | (1, 1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+6 5 | (6, 5) (6, -3) (4, -5) | 2b | (1, 1, -1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 5 | (6, 5) (6, -3) (4, -5) | 2b | (1, -1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+6 5 | (6, 5) (6, -3) (4, -5) | 2b | (1, -1, -1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+6 5 | (6, 5) (6, -3) (5, -5) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+6 5 | (6, 5) (6, -3) (5, -5) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+6 5 | (6, 5) (6, -3) (5, -5) | 2b | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+6 5 | (6, 5) (6, -3) (5, -5) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, 1, 1) | CLOSED | round 13b: sweep (HC2); bounded alternative enumerated (7G-E-4) | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, -1, 1) | CLOSED | round 13b: sweep (HC2); bounded alternative enumerated (7G-E-4) | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 5 | (6, 5) (6, -4) (4, -5) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+6 5 | (6, 5) (6, -4) (5, -5) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+6 5 | (6, 5) (6, -4) (5, -5) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+6 5 | (6, 5) (6, -4) (5, -5) | 2b | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+6 5 | (6, 5) (6, -4) (5, -5) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+6 6 | (6, -6) (6, 6) (4, -5) | 2a interior | (1, 1, 1) | CLOSED | round 13b: type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 6 | (6, -6) (6, 6) (4, -5) | 2a interior | (1, 1, -1) | CLOSED | round 13b: type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 6 | (6, -6) (6, 6) (4, -5) | 2a interior | (1, -1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+6 6 | (6, -6) (6, 6) (4, -5) | 2a interior | (1, -1, -1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+6 6 | (6, -6) (6, 6) (5, -4) | 2a interior | (1, 1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+6 6 | (6, -6) (6, 6) (5, -4) | 2a interior | (1, 1, -1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+6 6 | (6, -6) (6, 6) (5, -4) | 2a interior | (1, -1, 1) | CLOSED | round 13b: type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 6 | (6, -6) (6, 6) (5, -4) | 2a interior | (1, -1, -1) | CLOSED | round 13b: type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 6 | (6, -6) (6, 6) (5, -5) | 2a interior | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+6 6 | (6, -6) (6, 6) (5, -5) | 2a interior | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+6 6 | (6, -6) (6, 6) (5, -5) | 2a interior | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+6 6 | (6, -6) (6, 6) (5, -5) | 2a interior | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+6 6 | (6, -6) (6, 6) (5, -6) | 2a sigma-side (alpha, +-l) | (1, 1, 1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+6 6 | (6, -6) (6, 6) (5, -6) | 2a sigma-side (alpha, +-l) | (1, 1, -1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+6 6 | (6, -6) (6, 6) (5, -6) | 2a sigma-side (alpha, +-l) | (1, -1, 1) | OPEN-side mu=+3 | - | -
+6 6 | (6, -6) (6, 6) (5, -6) | 2a sigma-side (alpha, +-l) | (1, -1, -1) | CLOSED | round 13: 7G-M-1a (mod 8; HgSide (b), (d)) | z47 by hand; X7 same 20 patterns
+6 6 | (6, -6) (6, 6) (6, -5) | 2a pi-side (k, beta) | (1, 1, 1) | OPEN-side mu=+3 | - | -
+6 6 | (6, -6) (6, 6) (6, -5) | 2a pi-side (k, beta) | (1, 1, -1) | CLOSED | round 13: 7G-M-1a (mod 8; HgSide (b), (d)) | z47 by hand; X7 same 20 patterns
+6 6 | (6, -6) (6, 6) (6, -5) | 2a pi-side (k, beta) | (1, -1, 1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+6 6 | (6, -6) (6, 6) (6, -5) | 2a pi-side (k, beta) | (1, -1, -1) | CLOSED | round 10: r10 CLOSED-M | z41 (round 12 review) / z38
+6 6 | (6, 6) (6, -3) (5, -6) | 2b | (1, 1, 1) | CLOSED | round 13b: type II (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 6 | (6, 6) (6, -3) (5, -6) | 2b | (1, 1, -1) | CLOSED | round 13b: type II (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 6 | (6, 6) (6, -3) (5, -6) | 2b | (1, -1, 1) | CLOSED | round 13b: type II (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 6 | (6, 6) (6, -3) (5, -6) | 2b | (1, -1, -1) | CLOSED | round 13b: type II (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 6 | (6, 6) (6, -4) (4, -6) | 2b | (1, 1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+6 6 | (6, 6) (6, -4) (4, -6) | 2b | (1, 1, -1) | CLOSED | round 13b: sweep (HC2); type I (7C-P, 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 6 | (6, 6) (6, -4) (4, -6) | 2b | (1, -1, 1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+6 6 | (6, 6) (6, -4) (4, -6) | 2b | (1, -1, -1) | CLOSED | round 10: r10 CLOSED | z41 (round 12 review) / z38
+6 6 | (6, 6) (6, -4) (5, -6) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+6 6 | (6, 6) (6, -4) (5, -6) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+6 6 | (6, 6) (6, -4) (5, -6) | 2b | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+6 6 | (6, 6) (6, -4) (5, -6) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+6 6 | (6, 6) (6, -5) (3, -6) | 2b | (1, 1, 1) | CLOSED | round 13b: type III (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 6 | (6, 6) (6, -5) (3, -6) | 2b | (1, 1, -1) | CLOSED | round 13b: type III (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 6 | (6, 6) (6, -5) (3, -6) | 2b | (1, -1, 1) | CLOSED | round 13b: type III (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 6 | (6, 6) (6, -5) (3, -6) | 2b | (1, -1, -1) | CLOSED | round 13b: type III (7G-S, 7G-W(b), 7G-E-2) + 7G-E-1 + resultants | z47 classify+stage1+stage2(sample)+enum; z41 LP
+6 6 | (6, 6) (6, -5) (4, -6) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+6 6 | (6, 6) (6, -5) (4, -6) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+6 6 | (6, 6) (6, -5) (4, -6) | 2b | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+6 6 | (6, 6) (6, -5) (4, -6) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+6 6 | (6, 6) (6, -5) (5, -6) | 2b | (1, 1, 1) | OPEN-cone | - | z47 classify: cone
+6 6 | (6, 6) (6, -5) (5, -6) | 2b | (1, 1, -1) | OPEN-cone | - | z47 classify: cone
+6 6 | (6, 6) (6, -5) (5, -6) | 2b | (1, -1, 1) | OPEN-cone | - | z47 classify: cone
+6 6 | (6, 6) (6, -5) (5, -6) | 2b | (1, -1, -1) | OPEN-cone | - | z47 classify: cone
+# patterns: {'CLOSED': 212, 'OPEN-cone': 112, 'OPEN-side mu=+3': 20}; supports: {'closed 2a interior': 18, 'closed 2b': 14, 'open 2a interior': 9, 'open 2b': 25, 'open side': 20}
+# consistency checks (1)-(3): all hold

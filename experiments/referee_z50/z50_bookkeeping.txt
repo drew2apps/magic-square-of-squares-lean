@@ -1,0 +1,17 @@
+Written by an AI model (z50), not read by a person.
+z49 combined: 34 supports, 112 sign patterns
+round 14 residual: 28 supports with an OPEN pattern, 88 OPEN patterns
+round 14 closed by 7H-D / 7H-S: 6 supports, 24 patterns: 4 4 ((4, -4), (4, 4), (3, -3)) ['7H-D-2']; 4 4 ((4, 4), (4, -3), (3, -4)) ['7H-S-7']; 5 5 ((5, -5), (5, 5), (4, -4)) ['7H-D-3']; 5 5 ((5, 5), (5, -4), (4, -5)) ['7H-S-8']; 6 6 ((6, -6), (6, 6), (5, -5)) ['7H-D-4']; 6 6 ((6, 6), (6, -5), (5, -6)) ['7H-S-9']
+open(z49) == open(r14) + closed(7H): True;  open(r14) & closed(7H) empty: True
+  in z49 but not accounted: []
+  accounted but not open in z49: []
+  4 4 ((4, -4), (4, 4), (3, -3)): l == k True; diagonal shape True; symmetric shape False; patterns [(1, -1, -1), (1, -1, 1), (1, 1, -1), (1, 1, 1)] (all four: True); label ['7H-D-2']
+  4 4 ((4, 4), (4, -3), (3, -4)): l == k True; diagonal shape False; symmetric shape True; patterns [(1, -1, -1), (1, -1, 1), (1, 1, -1), (1, 1, 1)] (all four: True); label ['7H-S-7']
+  5 5 ((5, -5), (5, 5), (4, -4)): l == k True; diagonal shape True; symmetric shape False; patterns [(1, -1, -1), (1, -1, 1), (1, 1, -1), (1, 1, 1)] (all four: True); label ['7H-D-3']
+  5 5 ((5, 5), (5, -4), (4, -5)): l == k True; diagonal shape False; symmetric shape True; patterns [(1, -1, -1), (1, -1, 1), (1, 1, -1), (1, 1, 1)] (all four: True); label ['7H-S-8']
+  6 6 ((6, -6), (6, 6), (5, -5)): l == k True; diagonal shape True; symmetric shape False; patterns [(1, -1, -1), (1, -1, 1), (1, 1, -1), (1, 1, 1)] (all four: True); label ['7H-D-4']
+  6 6 ((6, 6), (6, -5), (5, -6)): l == k True; diagonal shape False; symmetric shape True; patterns [(1, -1, -1), (1, -1, 1), (1, 1, -1), (1, 1, 1)] (all four: True); label ['7H-S-9']
+open supports by k + l: {7: 2, 8: 2, 9: 8, 10: 6, 11: 8, 12: 2}
+open patterns by k + l: {7: 8, 8: 8, 9: 24, 10: 16, 11: 24, 12: 8}
+recomputed minor classes of the open supports (all agree with the file unless listed above): {(1, 19, 24): 2, (1, 31, 40): 2, (1, 49, 60): 2, (6, 20, 21): 4, (7, 25, 27): 4, (8, 30, 33): 4, (8, 35, 36): 2, (9, 42, 44): 2, (10, 54, 55): 2, (11, 32, 35): 2, (15, 48, 55): 2}; 11 classes
+supports of the z49 list with two equal |minors| or a zero minor (7H-G-6): 6: [(4, 4, ((4, -4), (4, 4), (3, -3)), (32, 0, 24)), (4, 4, ((4, 4), (4, -3), (3, -4)), (28, 28, 7)), (5, 5, ((5, -5), (5, 5), (4, -4)), (50, 0, 40)), (5, 5, ((5, 5), (5, -4), (4, -5)), (45, 45, 9)), (6, 6, ((6, -6), (6, 6), (5, -5)), (72, 0, 60)), (6, 6, ((6, 6), (6, -5), (5, -6)), (66, 66, 11))]

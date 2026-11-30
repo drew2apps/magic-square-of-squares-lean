@@ -1,0 +1,19 @@
+### (719,161), 2-isogeny descent (closes (440,279) by `partner_forms` at (440,279))
+
+`E`: `y² = x(x² + (-179676)x + 408405464644)`; classes: the 32 signed squarefree divisors `d` of `408405464644`; good: `[1, 102101366161]`
+- real place (d < 0, a < 0, b/d < 0: the form is negative) (16): `-1, -2, -157, -241, -314, -482, -37837, -75674, -2698453, -5396906, -423657121, -650327173, -847314242, -1300654346, -102101366161, -204202732322`
+- no primitive (X, Z) mod 11 with dX⁴ + aX²Z² + (b/d)Z⁴ a square mod 11 (8): `2, 241, 314, 37837, 2698453, 423657121, 1300654346, 204202732322`
+- no primitive (X, Z) mod 16 with dX⁴ + aX²Z² + (b/d)Z⁴ a square mod 16 (4): `482, 75674, 5396906, 847314242`
+- no primitive (X, Z) mod 32 with dX⁴ + aX²Z² + (b/d)Z⁴ a square mod 32 (2): `157, 650327173`
+
+`E'`: `y² = x(x² + (359352)x + -1601338393600)`; classes: the 32 signed squarefree divisors `d` of `-1601338393600`; good: `[1, -1]`
+- no primitive (X, Z) mod 25 with dX⁴ + aX²Z² + (b/d)Z⁴ a square mod 25 (16): `-5, 5, -10, 10, -55, 55, -110, 110, -3595, 3595, -7190, 7190, -39545, 39545, -79090, 79090`
+- no primitive (X, Z) mod 157 with dX⁴ + aX²Z² + (b/d)Z⁴ a square mod 157 (8): `-2, 2, -22, 22, -719, 719, -7909, 7909`
+- no primitive (X, Z) mod 58081 with dX⁴ + aX²Z² + (b/d)Z⁴ a square mod 58081 (4): `-11, 11, -15818, 15818`
+- no primitive (X, Z) mod 516961 with dX⁴ + aX²Z² + (b/d)Z⁴ a square mod 516961 (2): `-1438, 1438`
+
+### (991,263), full 2-descent (closes (627,364) by `partner_forms` at (627,364))
+
+`y² = x(x − 42978642333)(x + 43697445792)`; `S₁ = [2,3,7,11,13,19,263,991]`, `S₂ = [3,5,11,19,29,263,991]`; 2¹⁷ = 131,072 classes; good: `(1,1), (621357,260633), (−329802,−164901), (−521266,−621357)` (the images of O, (e₂,0), (e₃,0), (0,0)); first place outside the exact local image (R, then primes in increasing order): inf 65536, 2 49152, 3 12288, 5 2048, 7 1024, 11 768, 13 128, 19 96, 29 16, 263 12
+
+`Cert.check` semantics (`realExcluded`, `excludedAt` with every prime power ≤ 10⁴ of the primes of S): 109 classes left (4 good + 105), the same set as X9's `lean_sem_991.json`; the 105 are outside the local image only at subsets of {5, 11, 19, 29, 263, 991} (`surv991_places.py`).

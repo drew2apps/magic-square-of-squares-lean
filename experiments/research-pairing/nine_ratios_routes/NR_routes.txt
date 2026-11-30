@@ -1,0 +1,110 @@
+Written by an AI model, not read by a person.
+====================================================================================================
+ratio (991,263), S = 2*725^2, partner (627,364)
+case 0 (tuple of t = 0): quartic 1235, Q(s) = ['258287303', '714954968', '-991433718', '-50355032', '68546479'] (constant term first), root r = 991/263
+   class of Q at this degenerate point: 263; at the other one: 991 (different); d = -263; map x = A/(s - r), y = A Y/(s - r)^2, A = -1516844420000: checked at 9 points
+case infinity (tuple of t = infinity): quartic 1346, Q(s) = ['68546479', '50355032', '-991433718', '-714954968', '258287303'] (constant term first), root r = 991/263
+   class of Q at this degenerate point: 263; at the other one: 991 (different); d = -263; map x = A/(s - r), y = A Y/(s - r)^2, A = -1203462219960000/263: checked at 9 points
+the two Jacobians are isomorphic over Q: True (c4, c6 test)
+E = Jac(Y^2 = -263 Q_1235): y^2 = x^3 + (-1125323725668) x^2 + (392066163268608082800000) x + (-41478493698168770248395462800000000)   (integral model, x scaled by 1^2)
+[PARI, trusted] 2-isogeny class, per curve (minimal model; #torsion; ellrank upper bound; s; #ell2cover):
+   [0, 0, 0, -20815847431221592800963, 1152633316288332833189899145661762]  tors 2  upper 0  s 2  covers 3
+   [0, 0, 0, -1878229119697580700963, 450012107484003566240561001762]  tors 4  upper 0  s 0  covers 2
+   [0, 0, 0, -1281520754464837417443, -17602069085649197834588382803742]  tors 2  upper 0  s 2  covers 3
+   [0, 0, 0, 7512055348102538862717, 3599904287160063595634379894018]  tors 2  upper 0  s 4  covers 5
+   upper bound 0 with s = 0 on some curve of the class (no Cassels pairing needed): True
+own descents [exact script]: E: y^2 = (x - (50319132500))(x - (94016578292))(x - (136995220625))
+   complete 2-descent over Q^3: dim Sel^2 = 2; bad primes [2, 3, 5, 7, 11, 13, 19, 29, 263, 991]; torsion images [(1, 1), (2, -329802), (164901, 621357), (329802, -521266)]
+   2-isogeny with kernel (50319132500, 0): y^2 = x(x^2 + (-130373533917)x + (3787523662304802420000)): |S| = 16, |S'| = 1, bound 2
+   2-isogeny with kernel (94016578292, 0): y^2 = x(x^2 + (718803459)x + (-1878056893560023912736)): |S| = 64, |S'| = 1, bound 4
+   2-isogeny with kernel (136995220625, 0): y^2 = x(x^2 + (129654730458)x + (3725220590347963595625)): |S| = 16, |S'| = 1, bound 2
+   => dim Sel^2 = 2 = dim E(Q)[2]: rank 0 by the complete 2-descent alone
+   brute force (Hensel-lifted search), local image at each bad prime equal to the sampled one: {'2': True, '3': True, '5': True, '7': True, '11': True, '13': True, '19': True, '29': True, '263': True, '991': True}
+   Selmer set equals the four torsion images: True
+torsion: gcd of #E(F_p), p in [17, 23, 31, 37, 41, 43, 47, 53], is 8, a power of 2; no point of order 2 lies in 2E(Q) (descent images not trivial): #E(Q)_tors = 4
+last step, case_0: per torsion point T [degree of F_T, degree of gcd(Re, Im), rational t]: [('O', None, None, ['0', 'infinity']), ('order 2', 2, 0, []), ('order 2', 3, 2, []), ('order 2', 3, 2, [])]
+   rational t returned: ['0', 'infinity']; five-form test: {'0': 'degenerate', 'infinity': 'degenerate'}
+last step, case_infinity: per torsion point T [degree of F_T, degree of gcd(Re, Im), rational t]: [('O', None, None, ['0', 'infinity']), ('order 2', 3, 2, []), ('order 2', 3, 2, []), ('order 2', 3, 2, [])]
+   rational t returned: ['0', 'infinity']; five-form test: {'0': 'degenerate', 'infinity': 'degenerate'}
+====================================================================================================
+ratio (719,161), S = 2*521^2, partner (440,279)
+case 0 (tuple of t = 0): quartic +35, Q(s) = ['87404002', '144813276', '-850928796', '1009043676', '-390332158'] (constant term first), root r = -161/719
+   class of Q at this degenerate point: 322; at the other one: 1438 (different); d = -322; map x = A/(s - r), y = A Y/(s - r)^2, A = -115725772461523840/516961: checked at 9 points
+case infinity (tuple of t = infinity): quartic +25, Q(s) = ['390332158', '-1009043676', '850928796', '-144813276', '-87404002'] (constant term first), root r = -719/161
+   class of Q at this degenerate point: 322; at the other one: 1438 (different); d = 322; map x = A/(s - r), y = A Y/(s - r)^2, A = 718793617773440/161: checked at 9 points
+the two Jacobians are isomorphic over Q: True (c4, c6 test)
+E = Jac(Y^2 = -322 Q_+35): y^2 = x^3 + (274028910501349752) x^2 + (26173055701099607397228495331179520) x + (870178125479433214005662995609674109032542042521600)   (integral model, x scaled by 719^2)
+[PARI, trusted] 2-isogeny class, per curve (minimal model; #torsion; ellrank upper bound; s; #ell2cover):
+   [0, 0, 0, -102773938348, 3050813895486672]  tors 2  upper 0  s 0  covers 1
+   [0, 0, 0, 397644309652, 24030548691937872]  tors 2  upper 0  s 0  covers 1
+   upper bound 0 with s = 0 on some curve of the class (no Cassels pairing needed): True
+own descents [exact script]: E ~ y^2 = x(x^2 + (-179676)x + (408405464644)) (the rational 2-torsion point moved to 0), discriminant class -1
+   2-isogeny descent: bad primes [2, 5, 11, 157, 241, 719, 2698453]
+   S(E) = [1, 102101366161], S(E') = [-1, 1], bound 0
+   both Selmer sets are {1, image of (0,0)}: True  => rank 0 by the descent via 2-isogeny alone
+   brute force (Hensel-lifted search) on the excluded classes: {'checked': 60, 'skipped_large_prime': 0, 'disagree': 0, 'by_place': {'2': 12, '11': 2, 'real': 16, '157': 8, '241': 4, '5': 16, '719': 2}}
+torsion: gcd of #E(F_p), p in [13, 17, 19, 29, 31, 37, 41, 43], is 2, a power of 2; no point of order 2 lies in 2E(Q) (descent images not trivial): #E(Q)_tors = 2
+last step, case_0: per torsion point T [degree of F_T, degree of gcd(Re, Im), rational t]: [('O', None, None, ['0', 'infinity']), ('order 2', 3, 2, [])]
+   rational t returned: ['0', 'infinity']; five-form test: {'0': 'degenerate', 'infinity': 'degenerate'}
+last step, case_infinity: per torsion point T [degree of F_T, degree of gcd(Re, Im), rational t]: [('O', None, None, ['0', 'infinity']), ('order 2', 3, 2, [])]
+   rational t returned: ['0', 'infinity']; five-form test: {'0': 'degenerate', 'infinity': 'degenerate'}
+====================================================================================================
+ratio (809,409), S = 2*641^2, partner (609,200)
+case 0 (tuple of t = 0): quartic 1345, Q(s) = ['135330329', '-203748258', '-461057200', '797157858', '-267682729'] (constant term first), root r = 809/409
+   class of Q at this degenerate point: 809; at the other one: 409 (different); d = -809; map x = A/(s - r), y = A Y/(s - r)^2, A = 129557287655040000/167281: checked at 9 points
+case infinity (tuple of t = infinity): quartic 1236, Q(s) = ['267682729', '797157858', '461057200', '-203748258', '-135330329'] (constant term first), root r = 809/409
+   class of Q at this degenerate point: 809; at the other one: 409 (different); d = 809; map x = A/(s - r), y = A Y/(s - r)^2, A = -1310148071411592/409: checked at 9 points
+the two Jacobians are isomorphic over Q: True (c4, c6 test)
+E = Jac(Y^2 = -809 Q_1345): y^2 = x^3 + (272626934754197600) x^2 + (23156621124032651431803378689280000) x + (608049846804160175065932029242236940353945600000000)   (integral model, x scaled by 409^2)
+[PARI, trusted] 2-isogeny class, per curve (minimal model; #torsion; ellrank upper bound; s; #ell2cover):
+   [0, -1, 0, -4350899660484700737, 3487581724270396365227526273]  tors 2  upper 0  s 0  covers 1
+   [0, -1, 0, -3574149043649500737, -2586462833964112840455847263]  tors 2  upper 2  s 0  covers 3
+   [0, -1, 0, -361498783036403097, 15517144274488637022113625]  tors 4  upper 0  s 2  covers 4
+   [0, -1, 0, 88629413092434108, 1922072259498677822287890]  tors 2  upper 0  s 2  covers 3
+   upper bound 0 with s = 0 on some curve of the class (no Cassels pairing needed): True
+own descents [exact script]: E: y^2 = (x - (-331180816568196))(x - (-219971494748498))(x - (-130415025568800))
+   complete 2-descent over Q^3: dim Sel^2 = 4; bad primes [2, 3, 7, 29, 409, 641, 809]; torsion images [(1, 1), (2, -1618), (809, 818), (1618, -330881)]
+   2-isogeny with kernel (-331180816568196, 0): y^2 = x(x^2 + (-311975112819094)x + (22327027461638057920738902408)): |S| = 4, |S'| = 4, bound 2
+   2-isogeny with kernel (-219971494748498, 0): y^2 = x(x^2 + (21652852640000)x + (-9959514202040900238718091204)): |S| = 8, |S'| = 2, bound 2
+   2-isogeny with kernel (-130415025568800, 0): y^2 = x(x^2 + (290322260179094)x + (17979875373975098003733462408)): |S| = 16, |S'| = 1, bound 2
+   the full-2-torsion curve has dim Sel^2 = 4 > 2: a plain 2-descent on it does not give rank 0
+   2-isogenous curve E' (kernel (-331180816568196,0)): y^2 = x(x^2 + (3729952748)x + (286616173619549764)), x^2 + ... has discriminant 2*2526468168^2: algebra Q x Q(sqrt 2)
+   complete 2-descent over Q x Q(sqrt 2) on E': dim Sel^2 = 1; bad primes [2, 3, 7, 29, 409, 641, 809]; basis of L(S,2): 13 elements
+   Selmer elements: ['(29+4*sqrt2)*(29-4*sqrt2)', '1']; the class of the point (0,0) is not trivial at the place 641, so it is the non-trivial element
+   => dim Sel^2(E') = 1 = dim E'(Q)[2]: rank 0 by the complete 2-descent on E' alone (rank is an isogeny invariant)
+   brute force (Hensel-lifted search), local image at each bad prime equal to the sampled one: {'2': True, '3': True, '7': True, '29': True, '409': True, '641': True, '809': True}
+   2-isogeny E' -> F: |S| = 4, |S'| = 4, bound 2 (so the 2-isogeny descent alone does not give 0: True)
+torsion: gcd of #E(F_p), p in [11, 13, 17, 19, 23, 31, 37, 41], is 4, a power of 2; no point of order 2 lies in 2E(Q) (descent images not trivial): #E(Q)_tors = 4
+last step, case_0: per torsion point T [degree of F_T, degree of gcd(Re, Im), rational t]: [('O', None, None, ['0', 'infinity']), ('order 2', 3, 2, []), ('order 2', 3, 2, []), ('order 2', 3, 2, [])]
+   rational t returned: ['0', 'infinity']; five-form test: {'0': 'degenerate', 'infinity': 'degenerate'}
+last step, case_infinity: per torsion point T [degree of F_T, degree of gcd(Re, Im), rational t]: [('O', None, None, ['0', 'infinity']), ('order 2', 2, 0, []), ('order 2', 3, 2, []), ('order 2', 3, 2, [])]
+   rational t returned: ['0', 'infinity']; five-form test: {'0': 'degenerate', 'infinity': 'degenerate'}
+====================================================================================================
+ratio (223,167), S = 2*197^2, partner (195,28)
+case 0 (tuple of t = 0): quartic 1346, Q(s) = ['6219247', '1561784', '-15747030', '-2784824', '8304743'] (constant term first), root r = 223/167
+   class of Q at this degenerate point: 223; at the other one: 167 (different); d = -223; map x = A/(s - r), y = A Y/(s - r)^2, A = -147429554126400/27889: checked at 9 points
+case infinity (tuple of t = infinity): quartic 1235, Q(s) = ['8304743', '2784824', '-15747030', '-1561784', '6219247'] (constant term first), root r = 223/167
+   class of Q at this degenerate point: 223; at the other one: 167 (different); d = -223; map x = A/(s - r), y = A Y/(s - r)^2, A = -432304938464/167: checked at 9 points
+the two Jacobians are isomorphic over Q: True (c4, c6 test)
+E = Jac(Y^2 = -223 Q_1346): y^2 = x^3 + (-385259611550580) x^2 + (38118724570048053579282835200) x + (-1122620857329284599199098424606155676160000)   (integral model, x scaled by 167^2)
+[PARI, trusted] 2-isogeny class, per curve (minimal model; #torsion; ellrank upper bound; s; #ell2cover):
+   [0, 0, 0, -1487879076695915475, 137818577892532742842367250]  tors 2  upper 0  s 2  covers 3
+   [0, 0, 0, -912535241717639475, -333601165407125188262868750]  tors 4  upper 0  s 0  covers 2
+   [0, 0, 0, -911082390682367475, -334722245305010096078268750]  tors 2  upper 0  s 2  covers 3
+   [0, 0, 0, -360437023303715475, -733271795242149019182504750]  tors 2  upper 0  s 2  covers 3
+   upper bound 0 with s = 0 on some curve of the class (no Cassels pairing needed): True
+own descents [exact script]: E: y^2 = (x - (15782522781480))(x - (17684119744200))(x - (62848260361965))
+   complete 2-descent over Q^3: dim Sel^2 = 2; bad primes [2, 3, 5, 7, 13, 167, 197, 223]; torsion images [(1, 1), (2, -86970), (43485, 32565), (86970, -74482)]
+   2-isogeny with kernel (15782522781480, 0): y^2 = x(x^2 + (-48967334543205)x + (89500063631226837544519200)): |S| = 16, |S'| = 1, bound 2
+   2-isogeny with kernel (17684119744200, 0): y^2 = x(x^2 + (-43262543655045)x + (-85883992622600908474720800)): |S| = 16, |S'| = 1, bound 2
+   2-isogeny with kernel (62848260361965, 0): y^2 = x(x^2 + (92229878198250)x + (2125683590363851184308316025)): |S| = 16, |S'| = 1, bound 2
+   => dim Sel^2 = 2 = dim E(Q)[2]: rank 0 by the complete 2-descent alone
+   brute force (Hensel-lifted search), local image at each bad prime equal to the sampled one: {'2': True, '3': True, '5': True, '7': True, '13': True, '167': True, '197': True, '223': True}
+   Selmer set equals the four torsion images: True
+torsion: gcd of #E(F_p), p in [11, 17, 19, 23, 29, 31, 37, 41], is 4, a power of 2; no point of order 2 lies in 2E(Q) (descent images not trivial): #E(Q)_tors = 4
+last step, case_0: per torsion point T [degree of F_T, degree of gcd(Re, Im), rational t]: [('O', None, None, ['0', 'infinity']), ('order 2', 3, 2, []), ('order 2', 3, 2, []), ('order 2', 3, 2, [])]
+   rational t returned: ['0', 'infinity']; five-form test: {'0': 'degenerate', 'infinity': 'degenerate'}
+last step, case_infinity: per torsion point T [degree of F_T, degree of gcd(Re, Im), rational t]: [('O', None, None, ['0', 'infinity']), ('order 2', 2, 0, []), ('order 2', 3, 2, []), ('order 2', 3, 2, [])]
+   rational t returned: ['0', 'infinity']; five-form test: {'0': 'degenerate', 'infinity': 'degenerate'}
+====================================================================================================
+# matches

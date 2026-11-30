@@ -27,10 +27,11 @@ WHAT IS COMPUTED, EXACTLY (integers and Fractions; the repository's own routines
      pairing checked symmetric and alternating, the same matrix with other tangent points, the images of G and of the
      2-torsion inside Sel^2 and in the kernel of the pairing.  Lower bound: the Kummer image of G is outside the image
      of E[2] (so G is not torsion), and hhat(G) > 0 by (4).
- (4) an enclosure lo <= hhat(G) <= hi (PARI's normalisation) from exact doublings and Silverman's bounds
+ (4) an enclosure lo <= hhat(G) <= hi (PARI's normalisation) from exact doublings and the bounds
      h - hhat <= B, hhat - h <= U on this integral model (exact_last_pair.height_bounds; enclose() below is
-     exact_last_pair.enclose with up to 8 doublings, fewer when x(2^k G) passes 60000 nats; the bounds as
-     quoted in sigma_exact.py and height_sides.py: Silverman 1990 Theorem 1, Cremona-Prickett-Siksek 2006).
+     exact_last_pair.enclose with up to 8 doublings, fewer when x(2^k G) passes 60000 nats; U: Cremona-Prickett-Siksek
+     2006 Theorem 15 and Proposition 8 as quoted in height_sides.py; B: eclib's form of Silverman 1990 Theorem 1.1, and
+     at least the Cremona-Prickett-Siksek bound of Theorem 15, Proposition 8 and Table 1 on this model, review z43).
  (5) every point of infinite order has hhat >= need := hi / (NXT - 1)^2: exact_last_pair.lam_exact on a minimal model
      (hint from PARI, checked: an isomorphism x = u^2 x' + r, y = u^3 y' to an integral model, minimal at every bad
      prime), i.e. Q = mP in E0 at every prime with m = lcm(12, n_p), Cremona-Prickett-Siksek's bound for such Q, and a

@@ -1,0 +1,17 @@
+LL-S g0(-u,v) = conj g0            holds
+LL-S g8(-u,v) = conj g8            holds
+LL-S gL(-u,v) = -i conj gU         holds
+LL-S gU(-u,v) = -i conj gL         holds
+swap g0(n,m) = conj g8(m,n)        holds
+swap g8(n,m) = conj g0(m,n)        holds
+swap gL(n,m) = conj gL             holds
+swap gU(n,m) = -conj gU            holds
+D3 g0(v,u) = i g8                  holds
+D3 g8(v,u) = -i g0                 holds
+D3 gL(v,u) = -conj gL              holds
+D3 gU(v,u) = -conj gU              holds
+-i = (1-i)^2 / 2                   holds
+D2 gL+ = (1+iota) P                holds
+D2 gU- = (1-iota) Q                holds
+(1-iota) = -iota (1+iota)          holds
+# matches

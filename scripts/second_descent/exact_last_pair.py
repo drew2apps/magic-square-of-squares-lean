@@ -287,7 +287,7 @@ def torsion(Em):
 
 # ------------------------------------------------------------------ S5 heights (sigma_exact's bounds, PARI normalisation)
 def height_bounds(E):
-    """B, U with h(x(P)) - hhat(P) <= B and hhat(P) - h(x(P)) <= U for every rational point (Silverman 1990, Thm 1,
+    """B, U with h(x(P)) - hhat(P) <= B and hhat(P) - h(x(P)) <= U for every rational point (Silverman 1990, Thm 1.1,
     doubled for the normalisation of PARI), for an integral model; as in sigma_exact.py."""
     j = Fr(E.c4 ** 3, E.D); jsize = max(abs(j.numerator), j.denominator)
     common = SE.ln_bounds(abs(E.D))[1] / 6 + SE.lnplus_hi(abs(j)) / 6 + SE.lnplus_hi(Fr(abs(E.b2), 12)) + (SE.LN2[1] if E.b2 else 0)
@@ -760,7 +760,7 @@ def main(lmax=199, sieve_N=596309, primes=SIEVE_PRIMES, claimed_ab=CLAIMED_AB, l
     lo, hi, Bh, Uh = enclose(Em, G, 7)
     assert lo > 0
     if hG_claim_lo is not None: assert hG_claim_lo <= hi, 'claimed lower bound for hhat(G) above the proved upper bound'
-    say('S5  hhat(G) (PARI normalisation) in [%.6f, %.6f], from 2^7 G and h - hhat <= %.3f, hhat - h <= %.3f (Silverman 1990, Thm 1)'
+    say('S5  hhat(G) (PARI normalisation) in [%.6f, %.6f], from 2^7 G and h - hhat <= %.3f, hhat - h <= %.3f (Silverman 1990, Thm 1.1)'
         % (float(lo) - 5e-7, float(hi) + 5e-7, float(Bh), float(Uh)))
     assert lam <= hi, 'a lower bound for the heights of points of infinite order above hhat(G) is impossible'
     nxt0 = lmax + 1
@@ -853,7 +853,7 @@ def main(lmax=199, sieve_N=596309, primes=SIEVE_PRIMES, claimed_ab=CLAIMED_AB, l
     assert (M_ + N_, M_ - N_) == (991, 263)
     say('THEOREM A (627,364): the rational t with d Q1(-it), d Q2(-it) both squares in Q(i) are exactly 1 and -1, given the '
         'statements from the literature listed in the header (CVV Theorem 1.2/4.2, Proposition 3.2, Table 1, Theorem 2.2; '
-        'Silverman 1990 Theorem 1; Cremona-Prickett-Siksek 2006 Theorems 2 and 15; the Kodaira-Neron bounds '
+        'Silverman 1990 Theorem 1.1; Cremona-Prickett-Siksek 2006 Theorems 2 and 15; the Kodaira-Neron bounds '
         'for component groups) and the paper arguments of LAST_PAIR.md for Lemmas 2, 3 and 6.')
     save_hints()
     return dict(St=St, L=L, loc=loc, lo=lo, hi=hi)

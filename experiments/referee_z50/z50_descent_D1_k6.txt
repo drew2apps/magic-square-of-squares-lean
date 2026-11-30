@@ -1,0 +1,28 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+Written by an AI model (z50), not read by a person.
+D1, k = 6: H(x) = x^12 + 8*x^11 + 506*x^10 - 14520*x^9 + 149391*x^8 - 639408*x^7 + 1293292*x^6 - 1293424*x^5 + 639375*x^4 - 149336*x^3 + 14586*x^2 - 472*x + 1
+   factors: [x - 1, 1; x^11 + 9*x^10 + 515*x^9 - 14005*x^8 + 135386*x^7 - 504022*x^6 + 789270*x^5 - 504154*x^4 + 135221*x^3 - 14115*x^2 + 471*x - 1, 1]
+   odd model: Y^2 = 24576*x^11 + 123904*x^10 + 168960*x^9 - 70400*x^8 - 292864*x^7 - 108416*x^6 + 97152*x^5 + 43296*x^4 - 8800*x^3 + 660*x^2 + 20*x + 1 (X = 1/(x-1)); monic: X' = 24576*X: f = x^11 + 123904*x^10 + 4152360960*x^9 - 42520176230400*x^8 - 4347099540319371264*x^7 - 39549242833280975241216*x^6 + 870979107001028754278449152*x^5 + 9539266129129875970337324138496*x^4 - 47649797640141429237197170330828800*x^3 + 87828107010308682370001824353783644160*x^2 + 65407986602586247815914085918745055723520*x + 80373333937257981316195228776953924473061376
+  field polredbest: x^11 - x^10 - 4*x^9 + 4*x^8 + 9*x^5 - 9*x^4 + 2*x^3 - 2*x^2 - 3*x + 1; signature [7, 2]; class number 1; bnfcertify = 1  (0.8s)
+  auxiliary primes for the class group: []; S-class number of S u T: 1
+  S = [2, 3, 5, 7, 11, 1667, 2909, 13933]; primes of K above S: 22; dim L(S,2) = 31
+   genus 5; disc f factored: [2, 1390; 3, 90; 1667, 1; 2909, 1; 13933, 1]
+   class-map spot checks against nfislocalpower: mismatches 0
+   place 2: local image dim 6 (target 6) after 160 samples: complete
+   place 3: local image dim 2 (target 2) after 6 samples: complete
+   place 5: local image dim 0 (target 0) after 0 samples: complete
+   place 7: local image dim 1 (target 1) after 1 samples: complete
+   place 11: local image dim 0 (target 0) after 0 samples: complete
+   place 1667: local image dim 2 (target 2) after 4 samples: complete
+   place 2909: local image dim 3 (target 3) after 1 samples: complete
+   place 13933: local image dim 5 (target 5) after 3 samples: complete
+   place inf: local image dim 3 (target 3) after 0 samples: complete
+   dim Sel^2 = 4; dim J(Q)[2] = 0 (f irreducible); rank bound 4  [1.3s]
+   all local images complete: True
+   rational points (orig. x): ['x=0', 'x=-1', 'x=3', 'x=1/3', 'x=inf']; F2-rank of classes in prod_v L_v*/L_v*2: 3
+   quadratic pair {x^2 - 10*x + 5 = 0}: H(x) square in Q(x): True; X' minimal polynomial x^2 + 49152*x - 150994944; class in local images: True
+   quadratic pair {5*x^2 - 10*x + 1 = 0}: H(x) square in Q(x): True; X' minimal polynomial x^2 - 754974720; class in local images: True
+   quadratic pair {x^2 - 14*x + 1 = 0}: H(x) square in Q(x): True; X' minimal polynomial x^2 + 24576*x - 50331648; class in local images: True
+   all known classes: ['x=0', 'x=-1', 'x=3', 'x=1/3', 'x=inf', '{x^2 - 10*x + 5}', '{5*x^2 - 10*x + 1}', '{x^2 - 14*x + 1}']; F2-rank 4  => rank J(Q) >= 4 (J(Q)[2] = 0)
+   #J(F_p) for good odd p < 55: [(5, 8089), (7, 32594), (11, 407353), (13, 443909), (17, 1650344), (19, 3723635), (23, 13331127), (29, 18355408), (31, 31806188), (37, 70469168), (41, 132771868), (43, 172115744), (47, 307477400), (53, 433145208)]; gcd = 1
+   total time 1.8s

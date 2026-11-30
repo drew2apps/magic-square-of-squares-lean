@@ -1,0 +1,19 @@
+  ***   Warning: new maximum stack size = 6000001024 (5722.047 Mbytes).
+Written by an AI model, not read by a person.  Output of lp_theta4_shape_batch.py.
+y^2 = x(x - (-223642))(x - (339979)): conductor about 10^17, root number +1, ellrank [0, 2, 2]; Omega c / T^2 = 0.0757; rank 0 with |Sha| = 64 would need L(E,1) = 4.84
+    kernel (-223642, 0): Theta_4(127, 74) NON-ZERO
+y^2 = x(x - (-2559613))(x - (3364999)): conductor about 10^19, root number +1, ellrank [0, 2, 2]; Omega c / T^2 = 0.0473; rank 0 with |Sha| = 64 would need L(E,1) = 3.03
+    kernel (3364999, 0): Theta_4(52237, -509) NON-ZERO
+y^2 = x(x - (-4728536))(x - (903671)): conductor about 10^18, root number +1, ellrank [0, 2, 2]; Omega c / T^2 = 0.0636; rank 0 with |Sha| = 64 would need L(E,1) = 4.07
+    kernel (-4728536, 0): Theta_4(-2087, 137) NON-ZERO
+y^2 = x(x - (-224167))(x - (2757744)): conductor about 10^17, root number +1, ellrank [0, 2, 2]; Omega c / T^2 = 0.2374; rank 0 with |Sha| = 64 would need L(E,1) = 15.20
+    kernel (-224167, 0): Theta_4(33, 97) NON-ZERO
+y^2 = x(x - (-90713))(x - (339641)): conductor about 10^17, root number +1, ellrank [0, 2, 2]; Omega c / T^2 = 0.1624; rank 0 with |Sha| = 64 would need L(E,1) = 10.40
+    kernel (0, 0): Theta_4(430354, -161) zero
+    kernel (-90713, 0): Theta_4(339641, 1498) zero
+y^2 = x(x - (-732658))(x - (3997247)): conductor about 10^19, root number +1, ellrank [0, 2, 2]; Omega c / T^2 = 0.0964; rank 0 with |Sha| = 64 would need L(E,1) = 6.17
+    kernel (0, 0): Theta_4(89, -3734) zero
+y^2 = x(x - (3898102))(x - (456933)): conductor about 10^19, root number +1, ellrank [0, 2, 2]; Omega c / T^2 = 0.1050; rank 0 with |Sha| = 64 would need L(E,1) = 6.72
+    kernel (456933, 0): Theta_4(958, -29) zero
+values computed: 8; non-zero: 4; zero: 4; curves with two isogenies and equal values: 1
+# matches

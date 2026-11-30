@@ -1,0 +1,14 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+# Written by an AI model (X7), not read by a person.
+128 D2 + P + T = 0 in J(F_3): ok
+E = 128 D2 + P + T: Mumford degree 6, coefficient size 23737 digits
+valuations log P : [1, 1, 1, 1, 1, 1]
+valuations log D2: [3, 1, 2, 1, 1, 2]
+valuations of the 2x2 minors of (log P; log D2): [2, 3, 2, 2, 3, 2, 2, 3, 2, 2, 2, 4, 2, 2, 2]
+min minor valuation 2; precision of the logs about 233
+check 2P (kernel of reduction): valuations of (integral - expected): [237, 239, 239, 239, 239, 239] -> ok
+check 3P + T: valuations of (integral - expected): [237, 237, 237, 237, 237, 237] -> ok
+check 256 D2 (kernel of reduction): valuations of (integral - expected): [46, 47, 47, 46, 46, 46] -> ok
+check 128 D2 + 3P + T: valuations of (integral - expected): [46, 47, 47, 46, 46, 46] -> ok
+RESULT: independent (rank J(Q) = 2)
+# end

@@ -1,0 +1,20 @@
+poly 24*w + 5 irreducible True LC>0 True content 1
+poly 16*w + 3 irreducible True LC>0 True content 1
+poly 144*w + 37 irreducible True LC>0 True content 1
+poly 816*w + 163 irreducible True LC>0 True content 1
+poly 440064*w**2 + 181344*w + 18631 irreducible True LC>0 True content 1
+poly 205056*w**2 + 74016*w + 6569 irreducible True LC>0 True content 1
+poly 343296*w**2 + 138336*w + 13969 irreducible True LC>0 True content 1
+total degree 10
+p = 2 residues w mod p where the product vanishes: [] fixed divisor: False
+p = 3 residues w mod p where the product vanishes: [0] fixed divisor: False
+p = 5 residues w mod p where the product vanishes: [0, 2] fixed divisor: False
+p = 7 residues w mod p where the product vanishes: [2, 3] fixed divisor: False
+(2) congruences r = 4 (8), s = +-1 (8), r +- s = +-3 (8), 7 | s, b0 < 0: hold for w = 0..6719
+sieve to 3000000 by primes < 30000: 31 survivors
+w with all seven values prime: [228766]
+  w = 228766: (r, s) = (109807780, 76865439), (m, n) = (16880846430630840, 6149452835865679); Cand = [12975996119331980516706684367545], sqf(2mn) = 12975996119331980516706684367545, (A): True; dim ker M(a,b,k) = 0
+
+real	0m0.887s
+user	0m0.653s
+sys	0m0.056s

@@ -1,0 +1,33 @@
+PARI stack size set to 200000000 bytes, maximum size set to 200003584
+ratios: 1350269 (L9: 1350269)
+tables to 1153 done, 17.8 s
+bad primes above 1153 done, 274.9 s; failures there: 4062661
+  failures ('7g', 3): z48 675405, L9 675405 same
+  failures ('b', 1): z48 8230533, L9 8230533 same
+  failures ('b', 3): z48 337739, L9 337739 same
+  failures ('g', 1): z48 25020562, L9 25632062 (z48: good p = 1 mod 4 up to 1153 only; L9 to 67,583)
+  failures ('g', 3): z48 2016473, L9 2016473 same
+  q < 60 (7, '7g'): z48 675405, L9 675405 same
+  q < 60 (7, 'b'): z48 337739, L9 337739 same
+  q < 60 (13, 'b'): z48 950007, L9 950007 same
+  q < 60 (17, 'b'): z48 300379, L9 300379 same
+  q < 60 (17, 'g'): z48 600432, L9 600432 same
+  q < 60 (23, 'g'): z48 450482, L9 450482 same
+  q < 60 (29, 'b'): z48 180075, L9 180075 same
+  q < 60 (29, 'g'): z48 720627, L9 720627 same
+  q < 60 (31, 'g'): z48 675814, L9 675814 same
+  q < 60 (37, 'b'): z48 426636, L9 426636 same
+  q < 60 (37, 'g'): z48 569000, L9 569000 same
+  q < 60 (41, 'b'): z48 128268, L9 128268 same
+  q < 60 (41, 'g'): z48 772543, L9 772543 same
+  q < 60 (47, 'g'): z48 225185, L9 225185 same
+  q < 60 (53, 'b'): z48 100145, L9 100145 same
+  q < 60 (53, 'g'): z48 600126, L9 600126 same
+  bad failures dividing octic: z48 4546184, L9 4546184 same
+  bad failures dividing m2+n2: z48 1586273, L9 1586273 same
+  bad failures dividing n: z48 705097, L9 705097 same
+  bad failures dividing m: z48 668440, L9 668440 same
+  bad failures dividing m+n: z48 552883, L9 552883 same
+  bad failures dividing m-n: z48 509395, L9 509395 same
+time 274.9 s
+# matches
