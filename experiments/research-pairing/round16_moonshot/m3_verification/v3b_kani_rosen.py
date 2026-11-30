@@ -7,6 +7,9 @@
 import cypari2, itertools, re
 pari = cypari2.Pari(); pari.allocatemem(10**9, silent=True)
 P = lambda s: pari(s)
+# canonical order of factors (PARI's order of multivariate factors differs between builds; CI compares text)
+P('cfactor(x)=my(M=factor(x),n=#M~,v=vector(n,i,Str(M[i,1])),idx=vecsort(v,,1));matrix(n,2,i,j,M[idx[i],j])')
+P('cnffactor(K,x)=my(M=nffactor(K,x),n=#M~,v=vector(n,i,Str(M[i,1])),idx=vecsort(v,,1));matrix(n,2,i,j,M[idx[i],j])')
 P('[S, a, b, s]'); P('rr = varlower("rr")')
 CELLS = [(i, j) for i in (-1, 0, 1) for j in (-1, 0, 1)]
 
@@ -18,7 +21,7 @@ def data(xS, Kpol=None, exclude=None):
     facs = []
     for f in forms:
         if P(f'poldegree({f},S)') <= 0: continue
-        fl = P(f'nffactor(KK, {f})') if Kpol else P(f'factor({f})')
+        fl = P(f'cnffactor(KK, {f})') if Kpol else P(f'cfactor({f})')
         for i in range(int(pari.matsize(fl)[0])):
             g = P(f'({fl[i, 0]})/pollead({fl[i, 0]},S)')
             if P(f'poldegree({g},S)') == 0: continue

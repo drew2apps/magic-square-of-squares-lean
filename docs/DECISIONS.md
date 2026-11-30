@@ -1,6 +1,15 @@
 Written by an AI model (i17a; §2 by i17f; §3 by i17i), not read by a person.
 
-# Decisions of the repository owner
+# The census's counting rule, and the owner's decisions that introduced it
+
+**What these decisions are, and are not.** No ratio is closed here by decision. Each of the nine ratios that the
+decisions concern is excluded by a theorem checked by the Lean kernel, with no hypotheses beyond the definition of a
+3×3 magic square of nine distinct squares (`IsMSS` with `Nodup`), using the standard axioms only, and reviewed by a
+separate AI agent. Until run 16 the census counted only its original methods (computer algebra, tier B); the decisions
+record the owner's choice to count such a Lean theorem as a closure too, and what a reader must accept to follow that
+choice (the trusted base below). The **counting rule** is therefore: a ratio is closed if a census method of tier B
+closes it, or if a kernel-checked theorem with no hypotheses excludes it and a separate review has passed that theorem.
+A reader who counts only the tier-B methods gets 416 closed and 9 open, the count of release 0.7.0.
 
 This file records the decisions of the repository owner (Drew, `drew2apps`) that change what the repository counts,
 with their grounds and what a reader has to accept to follow them. It was written by AI models (agent I17a, run 17,

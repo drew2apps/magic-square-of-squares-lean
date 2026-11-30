@@ -3,6 +3,9 @@
 import cypari2
 pari = cypari2.Pari(); pari.allocatemem(4*10**9, silent=True)
 P = lambda s: pari(s)
+# canonical order of factors (PARI's order of multivariate factors differs between builds; CI compares text)
+P('cfactor(x)=my(M=factor(x),n=#M~,v=vector(n,i,Str(M[i,1])),idx=vecsort(v,,1));matrix(n,2,i,j,M[idx[i],j])')
+P('cnffactor(K,x)=my(M=nffactor(K,x),n=#M~,v=vector(n,i,Str(M[i,1])),idx=vecsort(v,,1));matrix(n,2,i,j,M[idx[i],j])')
 P('N = (a*db-b*da)^4 - a^2*db^4 - b^2*da^4 - 3*(a^2+b^2)*da^2*db^2 + 4*a*b*da*db*(da^2+db^2) + 3*da^2*db^2')
 P('F = subst(subst(N,da,1),db,p)')                        # N/da^4 with p = db/da
 print('A. F(a, a p - u, p) == 2 a p u (p^2-1) + (u^2-1)(u^2-3p^2):',
@@ -12,7 +15,7 @@ print('   coefficient of da^4 (p^0):', P('polcoef(F,0,p)'), '| of db^4 (p^4):', 
 # B. vanishing locus of omega_4 as a tensor (chart E=1): common zeros of the five coefficients
 P('cf = vector(5,k, polcoef(F,k-1,p))')
 print('\nB. five coefficients of N in da^(4-k) db^k:')
-for k in range(5): print('   k=%d:' % k, P(f'factor(cf[{k+1}])'))
+for k in range(5): print('   k=%d:' % k, P(f'cfactor(cf[{k+1}])'))
 g = P('gcd(cf)')
 print('   gcd of the five coefficients:', g, '(constant => common zero set is finite)')
 # finite common zeros: resultant in b of two coprime coefficients, then test all candidates
@@ -28,7 +31,7 @@ print('   common zeros in chart E=1 (candidates a,b in {0,+-1} forced by k=0,4 c
 
 # C. discriminant of the binary quartic F(p) (and the point p=infinity is a root iff a^2(a^2-1)=0)
 P('Dq = poldisc(F, p)')
-fa = P('factor(Dq)')
+fa = P('cfactor(Dq)')
 print('\nC. discriminant of the quartic form in (da:db), factored over Q:')
 nf = int(pari.matsize(fa)[0])
 comps = []
@@ -53,19 +56,19 @@ P('Kc(x,c) = my(E=x[1],al=x[2],be=x[3],w0=c[1],w1=c[2],w2=c[3]); '
 print('\nD. lines. (i) c0 = 1: line E = -(c1 al + c2 be); conditions = coefficients of al^2, al be, be^2:')
 P('Kl = Kc([-(c1*al+c2*be), al, be], [1,c1,c2])')
 P('e1 = polcoef(polcoef(Kl,2,al),0,be); e2 = polcoef(polcoef(Kl,1,al),1,be); e3 = polcoef(polcoef(Kl,0,al),2,be)')
-for k in (1, 2, 3): print('   e%d =' % k, P(f'factor(e{k})'))
+for k in (1, 2, 3): print('   e%d =' % k, P(f'cfactor(e{k})'))
 P('R12 = polresultant(e1, e2, c2); R13 = polresultant(e1, e3, c2)')
-print('   gcd of resultants in c1:', P('factor(gcd(R12,R13))'))
+print('   gcd of resultants in c1:', P('cfactor(gcd(R12,R13))'))
 # exhaustive solve: roots c1 of gcd, then c2 from common roots
 P('G = gcd(R12,R13)')
 sols = []
-fl = P('factor(G)')
+fl = P('cfactor(G)')
 for i in range(int(pari.matsize(fl)[0])):
     f = fl[i, 0]
     if P(f'poldegree({f})') == 1:
         c1v = P(f'-polcoef({f},0)/polcoef({f},1)')
         gg = P(f'gcd(gcd(subst(e1,c1,{c1v}), subst(e2,c1,{c1v})), subst(e3,c1,{c1v}))')
-        sols.append((str(c1v), str(P(f'factor({gg})'))))
+        sols.append((str(c1v), str(P(f'cfactor({gg})'))))
     else:
         # algebraic c1 (only 3*c1^2-1 occurs): work in Q(r), r^2 = 3, r a fresh lowest-priority variable
         assert P(f'{f}') == P('3*c1^2-1'), f
@@ -77,7 +80,7 @@ for i in range(int(pari.matsize(fl)[0])):
 for s in sols: print('   c1 =', s[0], ' -> common factor in c2:', s[1])
 print('   (ii) c0 = 0: line c1 al + c2 be = 0, points (E, c2 s, -c1 s):')
 P('Kv = Kc([E, c2*s, -c1*s], [0,c1,c2])')
-print('     coefficient of E^2:', P('factor(polcoef(Kv,2,E))'), '; of s^2:', P('factor(polcoef(polcoef(Kv,0,E),2,s))'),
+print('     coefficient of E^2:', P('cfactor(polcoef(Kv,2,E))'), '; of s^2:', P('cfactor(polcoef(polcoef(Kv,0,E),2,s))'),
       '; of E s:', P('polcoef(polcoef(Kv,1,E),1,s)'))
 
 # E. dual transformation and first integral
@@ -91,24 +94,24 @@ P('Fc = Cc*(u^2*w-w^3) - p^3 + p*u^2')
 P('Fa = subst(Fc,w,1)')
 P('R1 = polresultant(Fa, deriv(Fa,p), u); R2 = polresultant(deriv(Fa,u), deriv(Fa,p), u)')
 P('S = polresultant(R1, R2, p)')
-print('   singular members, chart w=1: resultant in C:', P('factor(S)'))
+print('   singular members, chart w=1: resultant in C:', P('cfactor(S)'))
 print('   at w=0 the member meets the line in p(p^2-u^2)=0; dF/dp there = -3p^2+u^2, nonzero at (0:1:0),(1:+-1:0):',
       [P(f'subst(subst(deriv(subst(Fc,w,0),p),p,{pp}),u,{uu})') for (pp, uu) in ((0, 1), (1, 1), (1, -1))])
 for cv in ('0', '1', '-1'):
-    print(f'   member C={cv}:', P(f'factor(subst(Fa,Cc,{cv}))'))
+    print(f'   member C={cv}:', P(f'cfactor(subst(Fa,Cc,{cv}))'))
 print('   member C=oo: w*(u^2-w^2) (three concurrent lines through (1:0:0))')
 print('   base points (C-independent): u^2=w^2 and p^3=p u^2:', '(0,+-1),(+-1,+-1),(0:1:0),(1:+-1:0); 9 distinct')
 # Euler number check
 print('   Euler numbers of singular fibres on the blow-up at the 9 base points: IV + IV + I2 + I2 = 4+4+2+2 = 12 = e(rational elliptic surface)')
 # check line+conic in C=+-1 meet transversally in 2 points away from base points (I2, not III)
 for cv, line, conic in (('1', 'p+1', 'u^2-p^2+p-1'), ('-1', 'p-1', 'u^2-p^2-p-1')):
-    pts = P(f'factor(subst({conic}, p, -polcoef({line},0)))')
+    pts = P(f'cfactor(subst({conic}, p, -polcoef({line},0)))')
     print(f'   C={cv}: line {line}=0 meets conic {conic}=0 in u with', pts, '(distinct roots => I2)')
 
 # F. duals of the two conics: envelope of b = p a - u over u^2 = p^2 -+ p + 1
 for sgn in ('-', '+'):
     P(f'qq = (p*a-b)^2 - (p^2 {sgn} p + 1)')
-    print(f'\nF. conic u^2 = p^2 {sgn} p + 1: envelope (disc in p):', P('factor(poldisc(qq,p))'))
+    print(f'\nF. conic u^2 = p^2 {sgn} p + 1: envelope (disc in p):', P('cfactor(poldisc(qq,p))'))
 # check omega_4 vanishes on Gamma_+-: rational parametrisation through (1/2,-1/2) resp. (1/2,1/2)
 for sgn, pt in (('-', (P('1/2'), P('-1/2'))), ('+', (P('1/2'), P('1/2'))),):
     P(f'Gm = 4*(a^2 {sgn} a*b + b^2) - 3')

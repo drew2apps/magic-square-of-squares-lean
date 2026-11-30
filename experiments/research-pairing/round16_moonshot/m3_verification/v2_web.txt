@@ -2,58 +2,58 @@ A. F(a, a p - u, p) == 2 a p u (p^2-1) + (u^2-1)(u^2-3p^2): True
    coefficient of da^4 (p^0): b^4 - b^2 | of db^4 (p^4): a^4 - a^2
 
 B. five coefficients of N in da^(4-k) db^k:
-   k=0: [b - 1, 1; b, 2; b + 1, 1]
-   k=1: [b - 1, 1; b, 1; b + 1, 1; a, 1]
+   k=0: [b, 2; b + 1, 1; b - 1, 1]
+   k=1: [a, 1; b, 1; b + 1, 1; b - 1, 1]
    k=2: Mat([(2*b^2 - 1)*a^2 + (-b^2 + 1), 1])
-   k=3: [b, 1; a, 1; a - 1, 1; a + 1, 1]
-   k=4: [a - 1, 1; a, 2; a + 1, 1]
+   k=3: [a, 1; a + 1, 1; a - 1, 1; b, 1]
+   k=4: [a, 2; a + 1, 1; a - 1, 1]
    gcd of the five coefficients: 1 (constant => common zero set is finite)
    common zeros in chart E=1 (candidates a,b in {0,+-1} forced by k=0,4 coefficients): [(-1, 0), (0, -1), (0, 1), (1, 0)]
 
 C. discriminant of the quartic form in (da:db), factored over Q:
-   factor b - 1 ^ 1
+   factor a ^ 2
+   factor a + (-b + 1) ^ 1
+   factor a + (-b - 1) ^ 1
+   factor a + (b + 1) ^ 1
+   factor a + (b - 1) ^ 1
+   factor a + 1 ^ 1
+   factor a - 1 ^ 1
+   factor a^4 + (-2*b^2 + 2)*a^2 + (b^4 + 2*b^2 - 3) ^ 1
    factor b ^ 2
    factor b + 1 ^ 1
-   factor a ^ 2
-   factor a - 1 ^ 1
-   factor a + 1 ^ 1
-   factor a + (-b - 1) ^ 1
-   factor a + (b - 1) ^ 1
-   factor a + (-b + 1) ^ 1
-   factor a + (b + 1) ^ 1
-   factor a^4 + (-2*b^2 + 2)*a^2 + (b^4 + 2*b^2 - 3) ^ 1
+   factor b - 1 ^ 1
    integral-curve test of each discriminant component (N(tangent) mod component == 0?):
-      b - 1 : resultant(N(tangent), Delta) == 0 -> True
+      a : resultant(N(tangent), Delta) == 0 -> True
+      a + (-b + 1) : resultant(N(tangent), Delta) == 0 -> True
+      a + (-b - 1) : resultant(N(tangent), Delta) == 0 -> True
+      a + (b + 1) : resultant(N(tangent), Delta) == 0 -> True
+      a + (b - 1) : resultant(N(tangent), Delta) == 0 -> True
+      a + 1 : resultant(N(tangent), Delta) == 0 -> True
+      a - 1 : resultant(N(tangent), Delta) == 0 -> True
+      a^4 + (-2*b^2 + 2)*a^2 + (b^4 + 2*b^2 - 3) : resultant(N(tangent), Delta) == 0 -> False
       b : resultant(N(tangent), Delta) == 0 -> True
       b + 1 : resultant(N(tangent), Delta) == 0 -> True
-      a : resultant(N(tangent), Delta) == 0 -> True
-      a - 1 : resultant(N(tangent), Delta) == 0 -> True
-      a + 1 : resultant(N(tangent), Delta) == 0 -> True
-      a + (-b - 1) : resultant(N(tangent), Delta) == 0 -> True
-      a + (b - 1) : resultant(N(tangent), Delta) == 0 -> True
-      a + (-b + 1) : resultant(N(tangent), Delta) == 0 -> True
-      a + (b + 1) : resultant(N(tangent), Delta) == 0 -> True
-      a^4 + (-2*b^2 + 2)*a^2 + (b^4 + 2*b^2 - 3) : resultant(N(tangent), Delta) == 0 -> False
+      b - 1 : resultant(N(tangent), Delta) == 0 -> True
 
 D. lines. (i) c0 = 1: line E = -(c1 al + c2 be); conditions = coefficients of al^2, al be, be^2:
-   e1 = [3*c2^2 - 1, 1; c1, 2; c1 - 1, 1; c1 + 1, 1]
-   e2 = [c2, 1; c1, 1; (3*c2^2 - 2)*c1^2 + (-2*c2^2 + 1), 1]
-   e3 = [c2 - 1, 1; c2, 2; c2 + 1, 1; 3*c1^2 - 1, 1]
-   gcd of resultants in c1: [c1 - 1, 3; c1, 8; c1 + 1, 3; 3*c1^2 - 1, 2]
-   c1 = 1  -> common factor in c2: [c2 - 1, 1; c2, 1; c2 + 1, 1]
-   c1 = 0  -> common factor in c2: [c2 - 1, 1; c2, 2; c2 + 1, 1]
-   c1 = -1  -> common factor in c2: [c2 - 1, 1; c2, 1; c2 + 1, 1]
+   e1 = [3*c2^2 - 1, 1; c1, 2; c1 + 1, 1; c1 - 1, 1]
+   e2 = [(3*c2^2 - 2)*c1^2 + (-2*c2^2 + 1), 1; c1, 1; c2, 1]
+   e3 = [3*c1^2 - 1, 1; c2, 2; c2 + 1, 1; c2 - 1, 1]
+   gcd of resultants in c1: [3*c1^2 - 1, 2; c1, 8; c1 + 1, 3; c1 - 1, 3]
    c1 = 1/sqrt3  -> common factor in c2: 3*c2^2 - 1
    c1 = -1/sqrt3  -> common factor in c2: 3*c2^2 - 1
+   c1 = 0  -> common factor in c2: [c2, 2; c2 + 1, 1; c2 - 1, 1]
+   c1 = -1  -> common factor in c2: [c2, 1; c2 + 1, 1; c2 - 1, 1]
+   c1 = 1  -> common factor in c2: [c2, 1; c2 + 1, 1; c2 - 1, 1]
    (ii) c0 = 0: line c1 al + c2 be = 0, points (E, c2 s, -c1 s):
-     coefficient of E^2: [c2, 2; c1, 2] ; of s^2: Mat([0, 1]) ; of E s: 0
+     coefficient of E^2: [c1, 2; c2, 2] ; of s^2: Mat([0, 1]) ; of E s: 0
 
 E. dual curve ODE: 2pu(p^2-1) du/dp + (u^2-1)(u^2-3p^2) = 0; C = p(p^2-u^2)/(u^2-1)
    X(C) = 2pu(p^2-1) dC/dp - (u^2-1)(u^2-3p^2) dC/du == 0
    gcd of the two components of the vector field: 1
-   singular members, chart w=1: resultant in C: [Cc - 1, 4; Cc, 8; Cc + 1, 4]
+   singular members, chart w=1: resultant in C: [Cc, 8; Cc + 1, 4; Cc - 1, 4]
    at w=0 the member meets the line in p(p^2-u^2)=0; dF/dp there = -3p^2+u^2, nonzero at (0:1:0),(1:+-1:0): [1, -2, -2]
-   member C=0: [p, 1; p - u, 1; p + u, 1]
+   member C=0: [p, 1; p + u, 1; p - u, 1]
    member C=1: [p + 1, 1; p^2 - p + (-u^2 + 1), 1]
    member C=-1: [p - 1, 1; p^2 + p + (-u^2 + 1), 1]
    member C=oo: w*(u^2-w^2) (three concurrent lines through (1:0:0))

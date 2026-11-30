@@ -51,11 +51,12 @@ Prior art for each row, and what is this repository's part: [NOVELTY.md](NOVELTY
 
 ## The census of edge ratios `m ≤ 1000` (tier B, and nine ratios counted on tier-A rows)
 
-**425 listed, 425 closed, 0 open**, by three decisions of the owner: of 29 November 2026, to count (195,28) and
-(223,167) as closed, and two of 30 November 2026, to count (991,263), (627,364), (719,161) and (440,279) as closed, and
-then (861,620), (609,200) and (809,409), each on the Lean rows above ([docs/DECISIONS.md](docs/DECISIONS.md): the
-grounds, what must be trusted, and the count without the decisions: 422 closed and 3 open without the third, 418
-closed and 7 open without the last two, 416 closed and 9 open without any of them, as in release 0.7.0). Of the 425:
+**425 listed, 425 closed, 0 open.** Nine of the closures are the Lean theorems above, end to end with no hypotheses;
+the census counts them by its counting rule ([docs/DECISIONS.md](docs/DECISIONS.md): a ratio excluded by a
+kernel-checked theorem with no hypotheses, passed by a separate review, counts as closed; the owner adopted the rule
+on 29 and 30 November 2026 for (195,28), (223,167), then (991,263), (627,364), (719,161), (440,279), then (861,620),
+(609,200), (809,409)). Counting only the census's computer-algebra methods gives 416 closed and 9 open, as in
+release 0.7.0 (422 and 3, 418 and 7 at the intermediate steps). Of the 425:
 268 by an elliptic curve of rank 0; 122 + 18 by Demjanenko–Manin; 6 by four points on a curve of rank 2 or 3; 2 by
 Magma's two-cover descent; 9 in Lean, end to end. 233 of the 425 have a Lean proof; 192 rest on PARI, Sage and Magma
 and on derivations read by no person (`LEDGER.md`, tier B). No ratio of the census is open.
