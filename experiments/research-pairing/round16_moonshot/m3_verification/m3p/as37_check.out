@@ -1,0 +1,20 @@
+(('centre', 'corner'), 2, (7, 6, 49, 4, 32)) lines: 6 -> total components 24
+(('centre', 'edge'), 1, (6, 5, 17, 8, 16)) lines: 2 -> total components 16
+(('centre', 'edge'), 2, (5, 4, 5, 16, 8)) lines: 1 -> total components 16
+(('centre', 'edge'), 2, (7, 6, 49, 4, 32)) lines: 4 -> total components 16
+(('corner', 'corner'), 1, (6, 5, 17, 8, 16)) lines: 2 -> total components 16
+(('corner', 'corner'), 2, (7, 6, 49, 4, 32)) lines: 6 -> total components 24
+(('corner', 'edge'), 1, (5, 4, 5, 16, 8)) lines: 4 -> total components 64
+(('corner', 'edge'), 1, (7, 6, 49, 4, 32)) lines: 8 -> total components 32
+(('corner', 'edge'), 2, (5, 4, 5, 16, 8)) lines: 2 -> total components 32
+(('corner', 'edge'), 2, (7, 6, 49, 4, 32)) lines: 16 -> total components 64
+(('edge', 'edge'), 2, (5, 4, 5, 16, 8)) lines: 1 -> total components 16
+(('edge', 'edge'), 2, (7, 6, 49, 4, 32)) lines: 4 -> total components 16
+--- without de-duplication: centre M with c = 2, and every pair with c = 1 (type by |i|+|j|) ---
+('x_P^2 = -x_Q^2', ('centre', '|i|+|j|=1'), (5, 4, 5, 16, 8)) (b, r, genus, components, degree); lines: 4 -> components 64
+('x_P^2 = -x_Q^2', ('centre', '|i|+|j|=2'), (6, 5, 17, 8, 16)) (b, r, genus, components, degree); lines: 4 -> components 32
+('x_P^2 = -x_Q^2', ('|i|+|j|=1', '|i|+|j|=1'), (6, 5, 17, 8, 16)) (b, r, genus, components, degree); lines: 4 -> components 32
+('x_P^2 = -x_Q^2', ('|i|+|j|=1', '|i|+|j|=2'), (5, 4, 5, 16, 8)) (b, r, genus, components, degree); lines: 8 -> components 128
+('x_P^2 = -x_Q^2', ('|i|+|j|=1', '|i|+|j|=2'), (7, 6, 49, 4, 32)) (b, r, genus, components, degree); lines: 8 -> components 32
+('x_Q^2 = -2 x_M^2', '|i|+|j|=1', (7, 6, 49, 4, 32)) (b, r, genus, components, degree); lines: 4 -> components 16
+('x_Q^2 = -2 x_M^2', '|i|+|j|=2', (5, 4, 5, 16, 8)) (b, r, genus, components, degree); lines: 4 -> components 64

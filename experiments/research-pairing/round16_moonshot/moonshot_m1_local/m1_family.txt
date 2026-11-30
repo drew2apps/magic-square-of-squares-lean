@@ -1,0 +1,26 @@
+Written by an AI model, not read by a person.
+Part 1: Lemma M1-X
+  r =  4 forms: genus 1, points over the roots at most 16, bound holds for every q >= 26
+  r =  6 forms: genus 17, points over the roots at most 96, bound holds for every q >= 1340
+  r =  8 forms: genus 129, points over the roots at most 512, bound holds for every q >= 67583
+  r = 10 forms: genus 769, points over the roots at most 2560, bound holds for every q >= 2370560
+  genus 49 (five norms, p = 3 mod 4): p + 1 > 98 sqrt(p) for every p >= 9602 (least prime: 9613)
+  least prime >= 1340: 1361
+Part 2: resultants and irreducibility
+  Res(F4, F0) = 4*(m - n)**2*(m + n)**2*(m**2 + n**2)**2
+  Res(F4, F8) = 4*(m - n)**2*(m + n)**2*(m**2 + n**2)**2
+  Res(F4, GL) = 256*m**2*n**2*(m**2 + n**2)**2
+  Res(F4, GU) = 256*m**2*n**2*(m**2 + n**2)**2
+  disc(F0 F8 GL GU F4) has only the factors 2, m, n, m-n, m+n, m^2+n^2, Q1, Q2: True
+  Q1(x, 1), Q2(x, 1) irreducible over Q: [True, True];  Q2 - Q1 = 4*m*n*(m - n)*(m + n)
+Part 3: the family (m0 + N k : n0), P = 47
+  base (4,3), point (1,1), tuple (2, 1, 1, 7, 2): N has 36 digits, largest prime of D0*Phi 457; identities True
+  base (12,5), point (1,1), tuple (2, 1, 7, 17, 2): N has 47 digits, largest prime of D0*Phi 42841; identities True
+  base (15,8), point (1,1), tuple (1, 2, 7, 23, 1): N has 49 digits, largest prime of D0*Phi 9397; identities True
+  base (21,20), point (1,1), tuple (1, 2, 1, 41, 1): N has 52 digits, largest prime of D0*Phi 741721; identities True
+  base (7,1), point (0,1), tuple (7, 1, 1, 2, 1): N has 38 digits, largest prime of D0*Phi 457; identities True
+  base (17,7), point (0,1), tuple (17, 7, 1, 2, 1): N has 49 digits, largest prime of D0*Phi 42841; identities True
+  base (23,7), point (0,1), tuple (23, 7, 2, 1, 2): N has 51 digits, largest prime of D0*Phi 9397; identities True
+Part 4: reciprocity for primes q = 1 modulo 8 l
+  200 primes q = 1 (mod 1925643720): 0 with some (l/q) != 1
+# matches

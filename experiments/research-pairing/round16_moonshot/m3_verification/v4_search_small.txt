@@ -1,0 +1,5 @@
+p=13 e=1 (plane degree d=2): 1 PGL2-orbit reps of Y0; constant maps 85; time 0.1s
+   no non-constant hit
+p=13 e=2 (plane degree d=4): 3 PGL2-orbit reps of Y0; constant maps 255; time 0.0s
+   image be=0: 26 hits; example E,al,be = ((np.int64(1), np.int64(11), np.int64(4), np.int64(10), np.int64(12)), (np.int64(1), np.int64(11), np.int64(7), np.int64(7), np.int64(3)), (np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0)))
+   image al=0: 26 hits; example E,al,be = ((np.int64(1), np.int64(11), np.int64(4), np.int64(10), np.int64(12)), (np.int64(0), np.int64(0), np.int64(0), np.int64(0), np.int64(0)), (np.int64(1), np.int64(11), np.int64(7), np.int64(7), np.int64(3)))

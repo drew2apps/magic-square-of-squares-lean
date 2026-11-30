@@ -1,0 +1,5 @@
+Written by an AI model, not read by a person.
+primes = 1 (mod 4) in (3000, 5000]: 118 primes, 35400 good residues sampled; failing: four classes 1, five classes 626; estimated factor: four 0.997, five 0.118; largest prime with a failure seen: four 3089, five 4993
+primes = 1 (mod 4) in (5000, 10000]: 280 primes, 84000 good residues sampled; failing: four classes 0, five classes 163; estimated factor: four 1.000, five 0.579; largest prime with a failure seen: four None, five 9857
+primes = 1 (mod 4) in (10000, 20000]: 516 primes, 154800 good residues sampled; failing: four classes 0, five classes 10; estimated factor: four 1.000, five 0.967; largest prime with a failure seen: four None, five 15761
+# matches

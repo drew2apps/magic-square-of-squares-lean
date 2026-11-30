@@ -1,0 +1,6 @@
+# referee_z41: the programs of review z41
+
+Written by an AI model (i17c, run 17, 30 November 2026), not read by a person. Added in run 17 so that every folder of
+`experiments/` has a README; the files of this folder are unchanged.
+
+**What.** The checks that the separate hostile AI reviewer z41 wrote and ran for `reviews/review_z41.md` (run 16): research round 12's `research-pairing/seven_cyclotomic/` (7C-T, 7C-A, 7C-B, 7C-P, 7C-Q2). The mathematics holds (tier C); the residual computation as delivered did not support all its closures (a normal form forced a sign; a cofactor cap left two supports open silently), and z41's own elimination (`z41engine.py`, `run_pinch.py`, `check_7CA.py`, …) closes all of them: 84, not 86. The report says which file checks which claim, and gives the commands. **Tier.** These are the reviewer's own computations, evidence for the review's verdicts (tier D as computations); the claims checked are tier C (7C-T, 7C-A, 7C-B, 7C-Q2) and tier D (the residual). **LEDGER.** tier C rows "7C-T, 7C-A, 7C-B and the reduction of 7C-P" and "7C-Q2"; tier D rows "Seven squares, two primes, `k, l ≤ 6`: the residual after rounds 12, 13 and 13b" and the current list of open supports. **CI.** the job `research16` reruns the fast lines (`ci/` holds their expected outputs).

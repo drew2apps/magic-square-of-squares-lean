@@ -1,0 +1,55 @@
+Written by an AI model, not read by a person.
+orbits of the 256 characters under D4: 51 (sizes sum to 256)
+m = 8, T = {} (orbit of 1): d0 = 33, regular on V~: 1, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0)} (orbit of 8): d0 = 20, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,1)} (orbit of 4): d0 = 22, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (0,0)} (orbit of 4): d0 = 24, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (0,1)} (orbit of 8): d0 = 22, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (1,1)} (orbit of 2): d0 = 22, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,0), (0,-1)} (orbit of 4): d0 = 20, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,0), (0,0)} (orbit of 4): d0 = 22, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,0), (1,0)} (orbit of 2): d0 = 18, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (-1,1), (0,-1)} (orbit of 8): d0 = 14, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (-1,1), (0,0)} (orbit of 4): d0 = 14, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (-1,1), (1,-1)} (orbit of 8): d0 = 14, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (-1,1), (1,0)} (orbit of 4): d0 = 14, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (0,-1), (0,0)} (orbit of 4): d0 = 12, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (0,-1), (0,1)} (orbit of 8): d0 = 14, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (0,-1), (1,1)} (orbit of 4): d0 = 16, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (0,0), (0,1)} (orbit of 8): d0 = 14, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (0,0), (1,-1)} (orbit of 8): d0 = 15, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (0,0), (1,0)} (orbit of 8): d0 = 14, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (0,0), (1,1)} (orbit of 8): d0 = 16, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (0,1), (1,-1)} (orbit of 8): d0 = 17, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (0,1), (1,0)} (orbit of 8): d0 = 15, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (0,1), (1,1)} (orbit of 4): d0 = 16, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (1,-1), (1,0)} (orbit of 4): d0 = 13, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (1,-1), (1,1)} (orbit of 8): d0 = 16, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (1,0), (1,1)} (orbit of 4): d0 = 14, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,1), (0,0), (1,-1)} (orbit of 4): d0 = 16, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,1), (0,0), (1,0)} (orbit of 4): d0 = 18, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,1), (1,-1), (1,1)} (orbit of 1): d0 = 12, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (0,0), (0,1), (1,0)} (orbit of 4): d0 = 16, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,0), (0,-1), (0,0), (0,1)} (orbit of 4): d0 = 12, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,0), (0,-1), (0,1), (1,0)} (orbit of 1): d0 = 12, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (-1,1), (0,-1), (0,0), (0,1)} (orbit of 4): d0 = 9, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (-1,1), (0,-1), (0,0), (1,-1)} (orbit of 4): d0 = 9, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (-1,1), (0,-1), (0,0), (1,0)} (orbit of 8): d0 = 10, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (-1,1), (0,-1), (0,0), (1,1)} (orbit of 8): d0 = 10, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (-1,1), (0,-1), (0,1), (1,-1)} (orbit of 8): d0 = 11, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (-1,1), (0,-1), (0,1), (1,0)} (orbit of 4): d0 = 11, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (-1,1), (0,-1), (1,-1), (1,1)} (orbit of 4): d0 = 11, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (-1,1), (0,-1), (1,0), (1,1)} (orbit of 8): d0 = 12, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (-1,1), (0,0), (1,-1), (1,0)} (orbit of 8): d0 = 11, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (-1,1), (0,0), (1,-1), (1,1)} (orbit of 4): d0 = 9, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (-1,1), (1,-1), (1,0), (1,1)} (orbit of 2): d0 = 10, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (0,-1), (0,0), (0,1), (1,0)} (orbit of 4): d0 = 11, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (0,-1), (0,0), (0,1), (1,1)} (orbit of 8): d0 = 10, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (0,-1), (0,1), (1,0), (1,1)} (orbit of 2): d0 = 11, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (0,0), (0,1), (1,-1), (1,0)} (orbit of 4): d0 = 11, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (0,0), (0,1), (1,-1), (1,1)} (orbit of 4): d0 = 11, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (-1,1), (0,-1), (0,0), (0,1), (1,-1), (1,0)} (orbit of 4): d0 = 9, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (-1,1), (0,-1), (0,0), (0,1), (1,-1), (1,1)} (orbit of 4): d0 = 9, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8, T = {(-1,-1), (-1,0), (-1,1), (0,-1), (0,1), (1,-1), (1,0), (1,1)} (orbit of 1): d0 = 11, regular on V~: 0, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0
+m = 8: sum over all 256 characters: dim of the differentials regular on the smooth locus of V: 3626; regular on V~: 1
+# matches

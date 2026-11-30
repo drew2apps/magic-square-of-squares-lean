@@ -5,7 +5,8 @@ import LeanRank.E1RankGlue
 /-!
 # 2-isogeny descent certificates over `ℚ` for `y² = x(x² + ax + b)`
 
-Written by an AI model (k1, run 16); not read by a person.  Experiment, not counted.
+Written by an AI model (k1, run 16); not read by a person.  Experiment; since run 17 also in the import closure of the end-to-end proof of
+`NoMSS719.lean`, on which the census counts (719,161) and (440,279) as closed (`docs/DECISIONS.md`).
 
 `E1RankGlue.cover` reduces `rank (Wc a b)(ℚ) = 0` to two descent statements, `DescentW a b` (every
 affine point with `x ≠ 0` has `x` or `b/x` a square) and `DescentW' a b` (the same on the isogenous

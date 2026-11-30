@@ -1,0 +1,10 @@
+alpha=0: 3 quadratic subcovers, sum of genera (PARI count) = 0; expected 0
+beta=0: 3 quadratic subcovers, sum of genera (PARI count) = 0; expected 0
+a+b=sqrt3: 63 quadratic subcovers, sum of genera (PARI count) = 49; expected 49
+a-b=sqrt3: 63 quadratic subcovers, sum of genera (PARI count) = 49; expected 49
+conic 4(a^2-ab+b^2)=3: 7 quadratic subcovers, sum of genera (PARI count) = 5; expected 5
+conic 4(a^2+ab+b^2)=3: 7 quadratic subcovers, sum of genera (PARI count) = 5; expected 5
+corner cell (1,0): 31 quadratic subcovers, sum of genera (PARI count) = 17; expected 17
+edge cell (1,1): 15 quadratic subcovers, sum of genera (PARI count) = 5; expected 5
+centre cell (0,0): 7 quadratic subcovers, sum of genera (PARI count) = 1; expected 1
+magma script written, 9069 chars

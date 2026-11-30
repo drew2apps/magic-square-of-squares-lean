@@ -1,0 +1,8 @@
+p=37 e=1 (plane degree d=2): 1 PGL2-orbit reps of Y0; constant maps 1093; time 0.0s
+   no non-constant hit
+p=37 e=2 (plane degree d=4): 3 PGL2-orbit reps of Y0; constant maps 3279; time 0.1s
+   image be=0: 74 hits; example E,al,be = [[1, 35, 16, 22, 10], [1, 35, 32, 6, 14], [0, 0, 0, 0, 0]]
+   image al=0: 74 hits; example E,al,be = [[1, 35, 16, 22, 10], [0, 0, 0, 0, 0], [1, 35, 32, 6, 14]]
+p=13 e=3 (plane degree d=6): 5 PGL2-orbit reps of Y0; constant maps 425; time 0.1s
+   image be=0: 62 hits; example E,al,be = [[1, 11, 4, 1, 8, 6, 4], [1, 11, 1, 11, 9, 2, 3], [0, 0, 0, 0, 0, 0, 0]]
+   image al=0: 62 hits; example E,al,be = [[1, 11, 4, 1, 8, 6, 4], [0, 0, 0, 0, 0, 0, 0], [1, 11, 1, 11, 9, 2, 3]]

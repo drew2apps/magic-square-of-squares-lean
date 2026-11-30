@@ -11,8 +11,8 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24435351
     description: "Zenodo concept DOI; resolves to the latest archived version"
-version: 0.7.0
-date-released: 2026-11-28
+version: 0.8.0
+date-released: 2026-11-30
 abstract: >-
   Lean 4 proofs of the known necessary conditions and reformulations for a 3x3 magic square of
   squares (an open problem), and kernel-checked conditions on two ratios of sums of edge roots.
@@ -21,14 +21,15 @@ abstract: >-
   With the second ratio m' : n' of b + d to f - h: 2 (m^2 + n^2)(m'^2 + n'^2) is a square, and
   either a prime congruent to 1 modulo 8 divides e and divides both numbers to an odd power, or
   one of them is a square and the other is twice a square. One edge root exceeds 500 (far below
-  published search bounds). Computed and not formalized: a census of the ratios with m <= 1000
-  (of 425 ratios left by congruences, 268 are closed by rank 0, 122 and 18 by the Demjanenko-Manin
-  argument on curves of rank 1; 6 more by an argument with four maps derived here and 2 more by a
-  two-cover descent run in Magma, both counted apart; 9 are open). A Lean sub-project on Lean v4.36.0
-  with M. Stoll's Mordell-Weil library proves rank >= 1 on the two elliptic quotients of
+  published search bounds). The census of the ratios with m <= 1000: of 425 ratios left by
+  congruences, all 425 are closed; 233 of the closures have Lean proofs (among them the nine
+  left open by release 0.7.0, excluded end to end in Lean with no hypotheses, using full 2-descents over Q x Q(i) and
+  Q x Q(sqrt 2)), and 192 rest on computations with PARI, Sage and Magma (rank 0, the
+  Demjanenko-Manin argument, four maps). A Lean sub-project on Lean v4.36.0
+  with M. Stoll's Mordell-Weil library holds these proofs and proves rank >= 1 on the two elliptic quotients of
   y^2 = F0 F8 GL for every ratio, and rank >= 2 when m^2 + n^2 is twice a square. The repository also
-  contains experiments that are not counted in the census and that no person has reviewed (reports of
-  AI reviews are in reviews/).
+  contains experiments and written proofs that no person has reviewed, among them a classification of the
+  rational curves on the surface of magic squares of squares (reports of AI reviews are in reviews/).
   The problem itself is not solved, and no novelty is claimed.
   The Lean code and the text were written with Claude, an AI model made by Anthropic.
 keywords:

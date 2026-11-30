@@ -4,11 +4,14 @@ import LeanRank.RankZero195
 /-!
 # `195 : 28` and `223 : 167`, unconditionally
 
-Written by an AI model (k2, run 16), not read by a person. Experiment, not counted; the census is unchanged.
+Written by an AI model (k2, run 16), not read by a person. Since run 16 the census counts `(195,28)` and
+`(223,167)` as closed on `no_mss_195_28`, `no_mss_223_167` below, by the repository owner's decision
+(`docs/DECISIONS.md`; `LEDGER.md`, tier B).
 
 The theorems of `NoMSS195.lean` with their hypothesis `hrank` (rank `0` of `y² = x(x − 77618)(x − 49729)`)
 discharged by L4's `LeanRank.RankZero195.finrank_195_28` (a 2-descent through the `x − T` map, certificate checked by
-the kernel). One Lean environment, standard axioms only.
+the kernel). One Lean environment, standard axioms only. No hypotheses: M. Stoll's Mordell–Weil theorem, which the
+rank-0 step uses, is a theorem of the library `EllipticCurves` (proved there, standard axioms), not a hypothesis here.
 -/
 
 open MagicSquareOfSquares

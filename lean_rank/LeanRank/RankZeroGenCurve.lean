@@ -3,7 +3,8 @@ import LeanRank.RankZeroGen
 /-!
 # `rank E(ℚ) = 0` from a certificate, for `E : y² = x(x − e₂)(x − e₃)`
 
-Written by an AI model; not read by a person.  Experiment, not counted.
+Written by an AI model; not read by a person.  Experiment; since run 16 also used by the end-to-end
+proof of `NoMSS195Final.lean`, on which the census counts (195,28) and (223,167) as closed (`docs/DECISIONS.md`).
 
 `finrank_eq_zero_of`: if a certificate `c` passes `Cert.check` (and its tables of squares are
 right), the primes `S₁`, `S₂` cover `e₂e₃` and `e₂(e₂ − e₃)`, `c.good` has at most four classes

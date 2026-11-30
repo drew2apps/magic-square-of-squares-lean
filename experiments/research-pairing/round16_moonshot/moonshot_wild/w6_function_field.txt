@@ -1,0 +1,29 @@
+Written by an AI model, not read by a person.
+W-6 function-field search; DMAX = 6
+pattern e = s^1 t^0 w^0 (d = 1): 1 types; nine squares: 0 type 4-tuples, 0 with a solution; seven squares: 0 type triples, 0 with a solution (0 of the 0 equal-type triples)
+pattern e = s^1 t^1 w^0 (d = 2): 2 types; nine squares: 15 type 4-tuples, 0 with a solution; seven squares: 7 type triples, 1 with a solution (1 of the 1 equal-type triples)
+pattern e = s^1 t^1 w^1 (d = 3): 4 types; nine squares: 255 type 4-tuples, 0 with a solution; seven squares: 63 type triples, 3 with a solution (3 of the 3 equal-type triples)
+pattern e = s^2 t^0 w^0 (d = 2): 1 types; nine squares: 0 type 4-tuples, 0 with a solution; seven squares: 0 type triples, 0 with a solution (0 of the 0 equal-type triples)
+pattern e = s^2 t^1 w^0 (d = 3): 2 types; nine squares: 15 type 4-tuples, 0 with a solution; seven squares: 7 type triples, 1 with a solution (1 of the 1 equal-type triples)
+pattern e = s^2 t^1 w^1 (d = 4): 5 types; nine squares: 624 type 4-tuples, 0 with a solution; seven squares: 124 type triples, 4 with a solution (4 of the 4 equal-type triples)
+pattern e = s^2 t^2 w^0 (d = 4): 3 types; nine squares: 80 type 4-tuples, 0 with a solution; seven squares: 26 type triples, 2 with a solution (2 of the 2 equal-type triples)
+pattern e = s^2 t^2 w^1 (d = 5): 7 types; nine squares: 2400 type 4-tuples, 0 with a solution; seven squares: 342 type triples, 6 with a solution (6 of the 6 equal-type triples)
+pattern e = s^2 t^2 w^2 (d = 6): 10 types; nine squares: 9999 type 4-tuples, 0 with a solution; seven squares: 999 type triples, 9 with a solution (9 of the 9 equal-type triples)
+pattern e = s^3 t^0 w^0 (d = 3): 1 types; nine squares: 0 type 4-tuples, 0 with a solution; seven squares: 0 type triples, 0 with a solution (0 of the 0 equal-type triples)
+pattern e = s^3 t^1 w^0 (d = 4): 2 types; nine squares: 15 type 4-tuples, 0 with a solution; seven squares: 7 type triples, 1 with a solution (1 of the 1 equal-type triples)
+pattern e = s^3 t^1 w^1 (d = 5): 5 types; nine squares: 624 type 4-tuples, 0 with a solution; seven squares: 124 type triples, 4 with a solution (4 of the 4 equal-type triples)
+pattern e = s^3 t^2 w^0 (d = 5): 3 types; nine squares: 80 type 4-tuples, 0 with a solution; seven squares: 26 type triples, 2 with a solution (2 of the 2 equal-type triples)
+pattern e = s^3 t^2 w^1 (d = 6): 8 types; nine squares: 4095 type 4-tuples, 0 with a solution; seven squares: 511 type triples, 7 with a solution (7 of the 7 equal-type triples)
+pattern e = s^3 t^3 w^0 (d = 6): 4 types; nine squares: 255 type 4-tuples, 0 with a solution; seven squares: 63 type triples, 3 with a solution (3 of the 3 equal-type triples)
+pattern e = s^4 t^0 w^0 (d = 4): 1 types; nine squares: 0 type 4-tuples, 0 with a solution; seven squares: 0 type triples, 0 with a solution (0 of the 0 equal-type triples)
+pattern e = s^4 t^1 w^0 (d = 5): 2 types; nine squares: 15 type 4-tuples, 0 with a solution; seven squares: 7 type triples, 1 with a solution (1 of the 1 equal-type triples)
+pattern e = s^4 t^1 w^1 (d = 6): 5 types; nine squares: 624 type 4-tuples, 0 with a solution; seven squares: 124 type triples, 4 with a solution (4 of the 4 equal-type triples)
+pattern e = s^4 t^2 w^0 (d = 6): 3 types; nine squares: 80 type 4-tuples, 0 with a solution; seven squares: 26 type triples, 2 with a solution (2 of the 2 equal-type triples)
+pattern e = s^5 t^0 w^0 (d = 5): 1 types; nine squares: 0 type 4-tuples, 0 with a solution; seven squares: 0 type triples, 0 with a solution (0 of the 0 equal-type triples)
+pattern e = s^5 t^1 w^0 (d = 6): 2 types; nine squares: 15 type 4-tuples, 0 with a solution; seven squares: 7 type triples, 1 with a solution (1 of the 1 equal-type triples)
+pattern e = s^6 t^0 w^0 (d = 6): 1 types; nine squares: 0 type 4-tuples, 0 with a solution; seven squares: 0 type triples, 0 with a solution (0 of the 0 equal-type triples)
+
+total type 4-tuples examined (nine squares): 19191; with a solution: 0
+control (seven squares, three equal non-self-dual types must be soluble): 51 of 51 found
+seven squares, type triples not all equal with a solution: 0
+# matches

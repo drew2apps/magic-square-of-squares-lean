@@ -1,0 +1,196 @@
+Written by an AI model, not read by a person.
+base (4,3), point (1,1), tuple (2, 1, 1, 7, 2); N = 8 Phi D0 prod(p <= 43) has 34 digits; M1-N primes <= 3000: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 61, 457]
+  ratios: 200 of family A, 200 of family B (coprime), degenerate among them: 0
+  (i) M1-N primes: 6400 (ratio, prime) cases, tuple locally soluble (five forms) in 6400
+  (ii-a) bad primes 11 <= q <= 3000 outside the M1-N primes, exact test against the closed forms CK-C:
+      five classes, q | m   agree: q = 1 (8): 62 of 62; q = 3 (8): 65 of 65; q = 5 (8): 72 of 72; q = 7 (8): 68 of 68
+      five classes, q | n   agree: q = 1 (8): 32 of 32; q = 3 (8): 38 of 38; q = 5 (8): 32 of 32; q = 7 (8): 39 of 39
+      five classes, q | m-n agree: q = 1 (8): 54 of 54; q = 3 (8): 70 of 70; q = 5 (8): 65 of 65; q = 7 (8): 80 of 80
+      five classes, q | m+n agree: q = 1 (8): 61 of 61; q = 3 (8): 73 of 73; q = 5 (8): 63 of 63; q = 7 (8): 81 of 81
+      five classes, q | S   agree: q = 1 (8): 117 of 117; q = 5 (8): 134 of 134
+      five classes, q | Q1  agree: q = 1 (8): 113 of 113; q = 5 (8): 109 of 109
+      five classes, q | Q2  agree: q = 1 (8): 113 of 113; q = 5 (8): 113 of 113
+      five classes, total: 1654 of 1654 agree
+      four classes, q | m   agree: q = 1 (8): 62 of 62; q = 3 (8): 65 of 65; q = 5 (8): 72 of 72; q = 7 (8): 68 of 68
+      four classes, q | n   agree: q = 1 (8): 32 of 32; q = 3 (8): 38 of 38; q = 5 (8): 32 of 32; q = 7 (8): 39 of 39
+      four classes, q | m-n agree: q = 1 (8): 54 of 54; q = 3 (8): 70 of 70; q = 5 (8): 65 of 65; q = 7 (8): 80 of 80
+      four classes, q | m+n agree: q = 1 (8): 61 of 61; q = 3 (8): 73 of 73; q = 5 (8): 63 of 63; q = 7 (8): 81 of 81
+      four classes, q | S   agree: q = 1 (8): 118 of 118; q = 5 (8): 134 of 134
+      four classes, q | Q1  agree: q = 1 (8): 113 of 113; q = 5 (8): 109 of 109
+      four classes, q | Q2  agree: q = 1 (8): 113 of 113; q = 5 (8): 113 of 113
+      four classes, total: 1655 of 1655 agree
+      the table of M1-C5 as printed, five classes: 1654 of 1654 agree
+      the table of M1-C5 as printed, four-class column (LG-C): 1655 of 1655 agree
+      no prediction: q | S  , five classes, valuation even: 1 cases, soluble 0
+  (ii-b) Lemma M1-B (q = 1 mod 8, all entries squares mod q): soluble / cases
+      four classes, proved range (q >= 29): 189 / 189
+      five classes, below the proved range: 150 / 150
+      five classes, proved range (q >= 1361): 39 / 39
+  (iii) good primes <= 3000 outside the M1-N primes: 163945 (ratio, prime) cases; five classes pass 146115, four classes pass 157142
+      primes <= 1153: cases 68655, five pass 54666, four pass 62021;  primes in (1153, 3000]: cases 95290, five fail 3841, four fail 169
+      largest good prime with a failure: five classes 2969, four classes 2861
+      ratios passing every good prime <= 3000: five classes 0, four classes 0 of 400; least number of failing good primes for one ratio: five 32, four 8
+      pass rate four/five at good residues against f4/f5 of m1_density.txt (those are over all of P^1(F_p)): 101: 0.327/0.243 (paper 0.3333/0.2353); 197: 0.712/0.355 (paper 0.6970/0.3485); 397: 0.678/0.448 (paper 0.6784/0.4422); 601: 0.990/0.781 (paper 0.9601/0.7475); 997: 0.884/0.684 (paper 0.8958/0.7134); 1153: 1.000/0.922 (paper 0.9896/0.8752)
+  disagreements: 0
+base (4,3), point (-1,1), tuple (2, 1, 14, 2, 1); N = 8 Phi D0 prod(p <= 43) has 34 digits; M1-N primes <= 3000: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 61, 457]
+  ratios: 200 of family A, 200 of family B (coprime), degenerate among them: 0
+  (i) M1-N primes: 6400 (ratio, prime) cases, tuple locally soluble (five forms) in 6400
+  (ii-a) bad primes 11 <= q <= 3000 outside the M1-N primes, exact test against the closed forms CK-C:
+      five classes, q | m   agree: q = 1 (8): 62 of 62; q = 3 (8): 65 of 65; q = 5 (8): 72 of 72; q = 7 (8): 68 of 68
+      five classes, q | n   agree: q = 1 (8): 32 of 32; q = 3 (8): 38 of 38; q = 5 (8): 32 of 32; q = 7 (8): 39 of 39
+      five classes, q | m-n agree: q = 1 (8): 54 of 54; q = 3 (8): 70 of 70; q = 5 (8): 65 of 65; q = 7 (8): 80 of 80
+      five classes, q | m+n agree: q = 1 (8): 61 of 61; q = 3 (8): 73 of 73; q = 5 (8): 63 of 63; q = 7 (8): 81 of 81
+      five classes, q | S   agree: q = 1 (8): 117 of 117; q = 5 (8): 134 of 134
+      five classes, q | Q1  agree: q = 1 (8): 113 of 113; q = 5 (8): 109 of 109
+      five classes, q | Q2  agree: q = 1 (8): 113 of 113; q = 5 (8): 113 of 113
+      five classes, total: 1654 of 1654 agree
+      four classes, q | m   agree: q = 1 (8): 62 of 62; q = 3 (8): 65 of 65; q = 5 (8): 72 of 72; q = 7 (8): 68 of 68
+      four classes, q | n   agree: q = 1 (8): 32 of 32; q = 3 (8): 38 of 38; q = 5 (8): 32 of 32; q = 7 (8): 39 of 39
+      four classes, q | m-n agree: q = 1 (8): 54 of 54; q = 3 (8): 70 of 70; q = 5 (8): 65 of 65; q = 7 (8): 80 of 80
+      four classes, q | m+n agree: q = 1 (8): 61 of 61; q = 3 (8): 73 of 73; q = 5 (8): 63 of 63; q = 7 (8): 81 of 81
+      four classes, q | S   agree: q = 1 (8): 118 of 118; q = 5 (8): 134 of 134
+      four classes, q | Q1  agree: q = 1 (8): 113 of 113; q = 5 (8): 109 of 109
+      four classes, q | Q2  agree: q = 1 (8): 113 of 113; q = 5 (8): 113 of 113
+      four classes, total: 1655 of 1655 agree
+      the table of M1-C5 as printed, five classes: 1654 of 1654 agree
+      the table of M1-C5 as printed, four-class column (LG-C): 1655 of 1655 agree
+      no prediction: q | S  , five classes, valuation even: 1 cases, soluble 0
+  (ii-b) Lemma M1-B (q = 1 mod 8, all entries squares mod q): soluble / cases
+      four classes, proved range (q >= 29): 189 / 189
+      five classes, below the proved range: 150 / 150
+      five classes, proved range (q >= 1361): 39 / 39
+  (iii) good primes <= 3000 outside the M1-N primes: 163945 (ratio, prime) cases; five classes pass 146115, four classes pass 157142
+      primes <= 1153: cases 68655, five pass 54666, four pass 62021;  primes in (1153, 3000]: cases 95290, five fail 3841, four fail 169
+      largest good prime with a failure: five classes 2969, four classes 2861
+      ratios passing every good prime <= 3000: five classes 0, four classes 0 of 400; least number of failing good primes for one ratio: five 32, four 8
+      pass rate four/five at good residues against f4/f5 of m1_density.txt (those are over all of P^1(F_p)): 101: 0.327/0.243 (paper 0.3333/0.2353); 197: 0.712/0.355 (paper 0.6970/0.3485); 397: 0.678/0.448 (paper 0.6784/0.4422); 601: 0.990/0.781 (paper 0.9601/0.7475); 997: 0.884/0.684 (paper 0.8958/0.7134); 1153: 1.000/0.922 (paper 0.9896/0.8752)
+  disagreements: 0
+base (12,5), point (1,1), tuple (2, 1, 7, 17, 2); N = 8 Phi D0 prod(p <= 43) has 45 digits; M1-N primes <= 3000: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43]
+  ratios: 200 of family A, 100 of family B (coprime), degenerate among them: 0
+  (i) M1-N primes: 4200 (ratio, prime) cases, tuple locally soluble (five forms) in 4200
+  (ii-a) bad primes 11 <= q <= 3000 outside the M1-N primes, exact test against the closed forms CK-C:
+      five classes, q | m   agree: q = 1 (8): 50 of 50; q = 3 (8): 59 of 59; q = 5 (8): 63 of 63; q = 7 (8): 55 of 55
+      five classes, q | n   agree: q = 1 (8): 17 of 17; q = 3 (8): 18 of 18; q = 5 (8): 15 of 15; q = 7 (8): 22 of 22
+      five classes, q | m-n agree: q = 1 (8): 52 of 52; q = 3 (8): 56 of 56; q = 5 (8): 55 of 55; q = 7 (8): 60 of 60
+      five classes, q | m+n agree: q = 1 (8): 48 of 48; q = 3 (8): 52 of 52; q = 5 (8): 48 of 48; q = 7 (8): 61 of 61
+      five classes, q | S   agree: q = 1 (8): 87 of 87; q = 5 (8): 109 of 109
+      five classes, total: 927 of 927 agree
+      four classes, q | m   agree: q = 1 (8): 50 of 50; q = 3 (8): 59 of 59; q = 5 (8): 63 of 63; q = 7 (8): 55 of 55
+      four classes, q | n   agree: q = 1 (8): 17 of 17; q = 3 (8): 18 of 18; q = 5 (8): 15 of 15; q = 7 (8): 22 of 22
+      four classes, q | m-n agree: q = 1 (8): 52 of 52; q = 3 (8): 56 of 56; q = 5 (8): 55 of 55; q = 7 (8): 60 of 60
+      four classes, q | m+n agree: q = 1 (8): 48 of 48; q = 3 (8): 52 of 52; q = 5 (8): 48 of 48; q = 7 (8): 61 of 61
+      four classes, q | S   agree: q = 1 (8): 88 of 88; q = 5 (8): 110 of 110
+      four classes, total: 929 of 929 agree
+      no prediction: q | Q1 , four classes, valuation odd: 206 cases, soluble 37
+      no prediction: q | Q1 , five classes, valuation odd: 206 cases, soluble 37
+      no prediction: q | Q2 , four classes, valuation even: 2 cases, soluble 0
+      no prediction: q | Q2 , four classes, valuation odd: 203 cases, soluble 31
+      no prediction: q | Q2 , five classes, valuation even: 2 cases, soluble 0
+      no prediction: q | Q2 , five classes, valuation odd: 203 cases, soluble 31
+      no prediction: q | S  , five classes, valuation even: 2 cases, soluble 0
+  (ii-b) Lemma M1-B (q = 1 mod 8, all entries squares mod q): soluble / cases
+      four classes, proved range (q >= 29): 50 / 50
+      five classes, below the proved range: 38 / 38
+      five classes, proved range (q >= 1361): 12 / 12
+  (iii) good primes <= 3000 outside the M1-N primes: 123460 (ratio, prime) cases; five classes pass 109099, four classes pass 118404
+      primes <= 1153: cases 51995, five pass 40989, four pass 47167;  primes in (1153, 3000]: cases 71465, five fail 3355, four fail 228
+      largest good prime with a failure: five classes 2969, four classes 2677
+      ratios passing every good prime <= 3000: five classes 0, four classes 0 of 300; least number of failing good primes for one ratio: five 32, four 9
+  disagreements: 0
+base (12,5), point (-1,1), tuple (2, 1, 34, 14, 1); N = 8 Phi D0 prod(p <= 43) has 45 digits; M1-N primes <= 3000: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43]
+  ratios: 200 of family A, 100 of family B (coprime), degenerate among them: 0
+  (i) M1-N primes: 4200 (ratio, prime) cases, tuple locally soluble (five forms) in 4200
+  (ii-a) bad primes 11 <= q <= 3000 outside the M1-N primes, exact test against the closed forms CK-C:
+      five classes, q | m   agree: q = 1 (8): 50 of 50; q = 3 (8): 59 of 59; q = 5 (8): 63 of 63; q = 7 (8): 55 of 55
+      five classes, q | n   agree: q = 1 (8): 17 of 17; q = 3 (8): 18 of 18; q = 5 (8): 15 of 15; q = 7 (8): 22 of 22
+      five classes, q | m-n agree: q = 1 (8): 52 of 52; q = 3 (8): 56 of 56; q = 5 (8): 55 of 55; q = 7 (8): 60 of 60
+      five classes, q | m+n agree: q = 1 (8): 48 of 48; q = 3 (8): 52 of 52; q = 5 (8): 48 of 48; q = 7 (8): 61 of 61
+      five classes, q | S   agree: q = 1 (8): 87 of 87; q = 5 (8): 109 of 109
+      five classes, total: 927 of 927 agree
+      four classes, q | m   agree: q = 1 (8): 50 of 50; q = 3 (8): 59 of 59; q = 5 (8): 63 of 63; q = 7 (8): 55 of 55
+      four classes, q | n   agree: q = 1 (8): 17 of 17; q = 3 (8): 18 of 18; q = 5 (8): 15 of 15; q = 7 (8): 22 of 22
+      four classes, q | m-n agree: q = 1 (8): 52 of 52; q = 3 (8): 56 of 56; q = 5 (8): 55 of 55; q = 7 (8): 60 of 60
+      four classes, q | m+n agree: q = 1 (8): 48 of 48; q = 3 (8): 52 of 52; q = 5 (8): 48 of 48; q = 7 (8): 61 of 61
+      four classes, q | S   agree: q = 1 (8): 88 of 88; q = 5 (8): 110 of 110
+      four classes, total: 929 of 929 agree
+      no prediction: q | Q1 , four classes, valuation odd: 206 cases, soluble 37
+      no prediction: q | Q1 , five classes, valuation odd: 206 cases, soluble 37
+      no prediction: q | Q2 , four classes, valuation even: 2 cases, soluble 0
+      no prediction: q | Q2 , four classes, valuation odd: 203 cases, soluble 31
+      no prediction: q | Q2 , five classes, valuation even: 2 cases, soluble 0
+      no prediction: q | Q2 , five classes, valuation odd: 203 cases, soluble 31
+      no prediction: q | S  , five classes, valuation even: 2 cases, soluble 0
+  (ii-b) Lemma M1-B (q = 1 mod 8, all entries squares mod q): soluble / cases
+      four classes, proved range (q >= 29): 50 / 50
+      five classes, below the proved range: 38 / 38
+      five classes, proved range (q >= 1361): 12 / 12
+  (iii) good primes <= 3000 outside the M1-N primes: 123460 (ratio, prime) cases; five classes pass 109099, four classes pass 118404
+      primes <= 1153: cases 51995, five pass 40989, four pass 47167;  primes in (1153, 3000]: cases 71465, five fail 3355, four fail 228
+      largest good prime with a failure: five classes 2969, four classes 2677
+      ratios passing every good prime <= 3000: five classes 0, four classes 0 of 300; least number of failing good primes for one ratio: five 32, four 9
+  disagreements: 0
+base (7,1), point (0,1), tuple (7, 1, 1, 2, 1); N = 8 Phi D0 prod(p <= 43) has 36 digits; M1-N primes <= 3000: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 61, 457]
+  ratios: 200 of family A, 100 of family B (coprime), degenerate among them: 0
+  (i) M1-N primes: 4800 (ratio, prime) cases, tuple locally soluble (five forms) in 4800
+  (ii-a) bad primes 11 <= q <= 3000 outside the M1-N primes, exact test against the closed forms CK-C:
+      five classes, q | m   agree: q = 1 (8): 45 of 45; q = 3 (8): 55 of 55; q = 5 (8): 45 of 45; q = 7 (8): 50 of 50
+      five classes, q | n   agree: q = 1 (8): 22 of 22; q = 3 (8): 14 of 14; q = 5 (8): 14 of 14; q = 7 (8): 17 of 17
+      five classes, q | m-n agree: q = 1 (8): 40 of 40; q = 3 (8): 57 of 57; q = 5 (8): 62 of 62; q = 7 (8): 58 of 58
+      five classes, q | m+n agree: q = 1 (8): 43 of 43; q = 3 (8): 56 of 56; q = 5 (8): 50 of 50; q = 7 (8): 53 of 53
+      five classes, q | S   agree: q = 1 (8): 98 of 98; q = 5 (8): 103 of 103
+      five classes, total: 882 of 882 agree
+      four classes, q | m   agree: q = 1 (8): 45 of 45; q = 3 (8): 55 of 55; q = 5 (8): 45 of 45; q = 7 (8): 50 of 50
+      four classes, q | n   agree: q = 1 (8): 22 of 22; q = 3 (8): 14 of 14; q = 5 (8): 14 of 14; q = 7 (8): 17 of 17
+      four classes, q | m-n agree: q = 1 (8): 40 of 40; q = 3 (8): 57 of 57; q = 5 (8): 62 of 62; q = 7 (8): 58 of 58
+      four classes, q | m+n agree: q = 1 (8): 43 of 43; q = 3 (8): 56 of 56; q = 5 (8): 50 of 50; q = 7 (8): 53 of 53
+      four classes, q | S   agree: q = 1 (8): 98 of 98; q = 5 (8): 105 of 105
+      four classes, total: 884 of 884 agree
+      no prediction: q | Q1 , four classes, valuation even: 1 cases, soluble 0
+      no prediction: q | Q1 , four classes, valuation odd: 174 cases, soluble 26
+      no prediction: q | Q1 , five classes, valuation even: 1 cases, soluble 0
+      no prediction: q | Q1 , five classes, valuation odd: 174 cases, soluble 26
+      no prediction: q | Q2 , four classes, valuation odd: 164 cases, soluble 59
+      no prediction: q | Q2 , five classes, valuation odd: 164 cases, soluble 59
+      no prediction: q | S  , five classes, valuation even: 2 cases, soluble 1
+  (ii-b) Lemma M1-B (q = 1 mod 8, all entries squares mod q): soluble / cases
+      four classes, proved range (q >= 29): 148 / 148
+      five classes, below the proved range: 121 / 121
+      five classes, proved range (q >= 1361): 27 / 27
+  (iii) good primes <= 3000 outside the M1-N primes: 122977 (ratio, prime) cases; five classes pass 109498, four classes pass 117845
+      primes <= 1153: cases 51526, five pass 40975, four pass 46538;  primes in (1153, 3000]: cases 71451, five fail 2928, four fail 144
+      largest good prime with a failure: five classes 2969, four classes 2861
+      ratios passing every good prime <= 3000: five classes 0, four classes 0 of 300; least number of failing good primes for one ratio: five 31, four 7
+  disagreements: 0
+base (7,1), point (1,0), tuple (2, 14, 1, 2, 2); N = 8 Phi D0 prod(p <= 43) has 36 digits; M1-N primes <= 3000: [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 61, 457]
+  ratios: 200 of family A, 100 of family B (coprime), degenerate among them: 0
+  (i) M1-N primes: 4800 (ratio, prime) cases, tuple locally soluble (five forms) in 4800
+  (ii-a) bad primes 11 <= q <= 3000 outside the M1-N primes, exact test against the closed forms CK-C:
+      five classes, q | m   agree: q = 1 (8): 45 of 45; q = 3 (8): 55 of 55; q = 5 (8): 45 of 45; q = 7 (8): 50 of 50
+      five classes, q | n   agree: q = 1 (8): 22 of 22; q = 3 (8): 14 of 14; q = 5 (8): 14 of 14; q = 7 (8): 17 of 17
+      five classes, q | m-n agree: q = 1 (8): 40 of 40; q = 3 (8): 57 of 57; q = 5 (8): 62 of 62; q = 7 (8): 58 of 58
+      five classes, q | m+n agree: q = 1 (8): 43 of 43; q = 3 (8): 56 of 56; q = 5 (8): 50 of 50; q = 7 (8): 53 of 53
+      five classes, q | S   agree: q = 1 (8): 98 of 98; q = 5 (8): 103 of 103
+      five classes, total: 882 of 882 agree
+      four classes, q | m   agree: q = 1 (8): 45 of 45; q = 3 (8): 55 of 55; q = 5 (8): 45 of 45; q = 7 (8): 50 of 50
+      four classes, q | n   agree: q = 1 (8): 22 of 22; q = 3 (8): 14 of 14; q = 5 (8): 14 of 14; q = 7 (8): 17 of 17
+      four classes, q | m-n agree: q = 1 (8): 40 of 40; q = 3 (8): 57 of 57; q = 5 (8): 62 of 62; q = 7 (8): 58 of 58
+      four classes, q | m+n agree: q = 1 (8): 43 of 43; q = 3 (8): 56 of 56; q = 5 (8): 50 of 50; q = 7 (8): 53 of 53
+      four classes, q | S   agree: q = 1 (8): 98 of 98; q = 5 (8): 105 of 105
+      four classes, total: 884 of 884 agree
+      no prediction: q | Q1 , four classes, valuation even: 1 cases, soluble 0
+      no prediction: q | Q1 , four classes, valuation odd: 174 cases, soluble 26
+      no prediction: q | Q1 , five classes, valuation even: 1 cases, soluble 0
+      no prediction: q | Q1 , five classes, valuation odd: 174 cases, soluble 26
+      no prediction: q | Q2 , four classes, valuation odd: 164 cases, soluble 59
+      no prediction: q | Q2 , five classes, valuation odd: 164 cases, soluble 59
+      no prediction: q | S  , five classes, valuation even: 2 cases, soluble 1
+  (ii-b) Lemma M1-B (q = 1 mod 8, all entries squares mod q): soluble / cases
+      four classes, proved range (q >= 29): 148 / 148
+      five classes, below the proved range: 121 / 121
+      five classes, proved range (q >= 1361): 27 / 27
+  (iii) good primes <= 3000 outside the M1-N primes: 122977 (ratio, prime) cases; five classes pass 109498, four classes pass 117845
+      primes <= 1153: cases 51526, five pass 40975, four pass 46538;  primes in (1153, 3000]: cases 71451, five fail 2928, four fail 144
+      largest good prime with a failure: five classes 2969, four classes 2861
+      ratios passing every good prime <= 3000: five classes 0, four classes 0 of 300; least number of failing good primes for one ratio: five 31, four 7
+  disagreements: 0
+# matches

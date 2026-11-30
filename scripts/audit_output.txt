@@ -42,18 +42,23 @@ MagicSquareOfSquares.CoverDescent.GSqM.of_norm
 MagicSquareOfSquares.CoverDescent.GSqM.scale16
 MagicSquareOfSquares.CoverDescent.GSqM.scale16neg
 MagicSquareOfSquares.CoverDescent.GSqM.scale2
+MagicSquareOfSquares.CoverDescent.GSqP.I_mul
 MagicSquareOfSquares.CoverDescent.GSqP.cj
 MagicSquareOfSquares.CoverDescent.GSqP.cjIf
 MagicSquareOfSquares.CoverDescent.GSqP.gm
+MagicSquareOfSquares.CoverDescent.GSqP.neg
 MagicSquareOfSquares.CoverDescent.GSqP.of_gm_neg_two
 MagicSquareOfSquares.CoverDescent.GSqP.of_gm_two
+MagicSquareOfSquares.CoverDescent.GSqP.of_two_mul
 MagicSquareOfSquares.CoverDescent.P0_exchange
+MagicSquareOfSquares.CoverDescent.P4_congr
 MagicSquareOfSquares.CoverDescent.P8_exchange
 MagicSquareOfSquares.CoverDescent.PL_exchange
 MagicSquareOfSquares.CoverDescent.PU_exchange
 MagicSquareOfSquares.CoverDescent.P_congr
 MagicSquareOfSquares.CoverDescent.Passes.rot
 MagicSquareOfSquares.CoverDescent.Passes.swap
+MagicSquareOfSquares.CoverDescent.Q0_eq
 MagicSquareOfSquares.CoverDescent.Q_congr
 MagicSquareOfSquares.CoverDescent.Q_congr4
 MagicSquareOfSquares.CoverDescent.Q_fff
@@ -61,6 +66,10 @@ MagicSquareOfSquares.CoverDescent.Q_ftt
 MagicSquareOfSquares.CoverDescent.Q_scale
 MagicSquareOfSquares.CoverDescent.Q_tff
 MagicSquareOfSquares.CoverDescent.Q_ttt
+MagicSquareOfSquares.CoverDescent.Qinf_eq
+MagicSquareOfSquares.CoverDescent.Rule5.mk.inj
+MagicSquareOfSquares.CoverDescent.Rule5.mk.injEq
+MagicSquareOfSquares.CoverDescent.Rule5.mk.sizeOf_spec
 MagicSquareOfSquares.CoverDescent.Vb_eq_coords
 MagicSquareOfSquares.CoverDescent.Vb_eq_gm
 MagicSquareOfSquares.CoverDescent.chunk0_ok
@@ -79,6 +88,16 @@ MagicSquareOfSquares.CoverDescent.chunk7_ok
 MagicSquareOfSquares.CoverDescent.chunk8_ok
 MagicSquareOfSquares.CoverDescent.chunk9_ok
 MagicSquareOfSquares.CoverDescent.cj_cj
+MagicSquareOfSquares.CoverDescent.class4_cases
+MagicSquareOfSquares.CoverDescent.class4_one_of_even
+MagicSquareOfSquares.CoverDescent.class4_two_of_even
+MagicSquareOfSquares.CoverDescent.class5_719_161
+MagicSquareOfSquares.CoverDescent.class5_719_161_of_fullSquares
+MagicSquareOfSquares.CoverDescent.class5_809_409
+MagicSquareOfSquares.CoverDescent.class5_809_409_int
+MagicSquareOfSquares.CoverDescent.class5_809_409_needs_even
+MagicSquareOfSquares.CoverDescent.class5_991_263
+MagicSquareOfSquares.CoverDescent.class5_991_263_int
 MagicSquareOfSquares.CoverDescent.classAt_all_of_classAt
 MagicSquareOfSquares.CoverDescent.classAt_norms_all
 MagicSquareOfSquares.CoverDescent.classAt_seven
@@ -116,10 +135,13 @@ MagicSquareOfSquares.CoverDescent.class_one_passes_at_five_of_25
 MagicSquareOfSquares.CoverDescent.class_one_passes_at_five_of_25_nonres
 MagicSquareOfSquares.CoverDescent.class_unique
 MagicSquareOfSquares.CoverDescent.cls_of_entryCls4
+MagicSquareOfSquares.CoverDescent.cls_of_entryCls5
+MagicSquareOfSquares.CoverDescent.cls_of_entryCls5'
 MagicSquareOfSquares.CoverDescent.conic13
 MagicSquareOfSquares.CoverDescent.conic17
 MagicSquareOfSquares.CoverDescent.conic29
 MagicSquareOfSquares.CoverDescent.coveredBy.eq_def
+MagicSquareOfSquares.CoverDescent.dedup5.eq_def
 MagicSquareOfSquares.CoverDescent.dedupL.eq_def
 MagicSquareOfSquares.CoverDescent.dvd_bad_of_dvd_diff
 MagicSquareOfSquares.CoverDescent.dvd_bad_of_dvd_mn
@@ -130,6 +152,9 @@ MagicSquareOfSquares.CoverDescent.e195_ok
 MagicSquareOfSquares.CoverDescent.e223_ok
 MagicSquareOfSquares.CoverDescent.e440_ok
 MagicSquareOfSquares.CoverDescent.e719_ok
+MagicSquareOfSquares.CoverDescent.e719five_ok
+MagicSquareOfSquares.CoverDescent.e809five_ok
+MagicSquareOfSquares.CoverDescent.e991five_ok
 MagicSquareOfSquares.CoverDescent.eul_comp
 MagicSquareOfSquares.CoverDescent.eul_of_sq
 MagicSquareOfSquares.CoverDescent.evenCheck_eq
@@ -146,11 +171,13 @@ MagicSquareOfSquares.CoverDescent.exists_classes4
 MagicSquareOfSquares.CoverDescent.exists_conic_point
 MagicSquareOfSquares.CoverDescent.exists_content
 MagicSquareOfSquares.CoverDescent.exists_foldl_line4
+MagicSquareOfSquares.CoverDescent.exists_foldl_line5
 MagicSquareOfSquares.CoverDescent.exists_gsq_of_norm
 MagicSquareOfSquares.CoverDescent.exists_half_of_sq_sub_sq
 MagicSquareOfSquares.CoverDescent.exists_int_sq_of_isSquare
 MagicSquareOfSquares.CoverDescent.exists_inv
 MagicSquareOfSquares.CoverDescent.exists_line4
+MagicSquareOfSquares.CoverDescent.exists_line5
 MagicSquareOfSquares.CoverDescent.exists_norm2
 MagicSquareOfSquares.CoverDescent.exists_norm5
 MagicSquareOfSquares.CoverDescent.exists_nosq
@@ -159,11 +186,13 @@ MagicSquareOfSquares.CoverDescent.exists_point_of_table
 MagicSquareOfSquares.CoverDescent.exists_pow_mul_not_dvd
 MagicSquareOfSquares.CoverDescent.exists_ratio_of_ne
 MagicSquareOfSquares.CoverDescent.exists_rec4
+MagicSquareOfSquares.CoverDescent.exists_rec5
 MagicSquareOfSquares.CoverDescent.exists_sq_modEq_pow
 MagicSquareOfSquares.CoverDescent.exists_sq_modEq_two
 MagicSquareOfSquares.CoverDescent.exists_sq_root_not_dvd
 MagicSquareOfSquares.CoverDescent.exists_sqrt_mod_five
 MagicSquareOfSquares.CoverDescent.exists_step4
+MagicSquareOfSquares.CoverDescent.exists_step5
 MagicSquareOfSquares.CoverDescent.fact13
 MagicSquareOfSquares.CoverDescent.fact17
 MagicSquareOfSquares.CoverDescent.fact29
@@ -184,8 +213,14 @@ MagicSquareOfSquares.CoverDescent.gsqM_lift_split
 MagicSquareOfSquares.CoverDescent.gsqM_rot
 MagicSquareOfSquares.CoverDescent.gsqM_swap
 MagicSquareOfSquares.CoverDescent.gsqP_class
+MagicSquareOfSquares.CoverDescent.gsq_VQ0_zero
+MagicSquareOfSquares.CoverDescent.gsq_VQinf_inf
 MagicSquareOfSquares.CoverDescent.gsq_Vb
 MagicSquareOfSquares.CoverDescent.gsq_Vb_class
+MagicSquareOfSquares.CoverDescent.gsq_alpha0_zero
+MagicSquareOfSquares.CoverDescent.gsq_alpha8_zero
+MagicSquareOfSquares.CoverDescent.gsq_class_of_rule
+MagicSquareOfSquares.CoverDescent.gsq_of_mul_sq
 MagicSquareOfSquares.CoverDescent.gsq_of_two_roots
 MagicSquareOfSquares.CoverDescent.inv25
 MagicSquareOfSquares.CoverDescent.inv64
@@ -223,6 +258,7 @@ MagicSquareOfSquares.CoverDescent.mask97
 MagicSquareOfSquares.CoverDescent.masks_ok
 MagicSquareOfSquares.CoverDescent.mem_627_364
 MagicSquareOfSquares.CoverDescent.mem_861_620
+MagicSquareOfSquares.CoverDescent.mem_dedup5
 MagicSquareOfSquares.CoverDescent.mem_dedupL
 MagicSquareOfSquares.CoverDescent.mem_exceptions_of_fullSquares
 MagicSquareOfSquares.CoverDescent.mem_exceptions_of_fullSquares_any
@@ -249,6 +285,7 @@ MagicSquareOfSquares.CoverDescent.no_point_of_structOk
 MagicSquareOfSquares.CoverDescent.norm_not_dvd
 MagicSquareOfSquares.CoverDescent.norms5_of_full
 MagicSquareOfSquares.CoverDescent.norms_of_full
+MagicSquareOfSquares.CoverDescent.norms_one_zero
 MagicSquareOfSquares.CoverDescent.not_cube_dvd
 MagicSquareOfSquares.CoverDescent.not_cube_dvd_mul
 MagicSquareOfSquares.CoverDescent.not_dvd_mul_of_prime
@@ -295,6 +332,7 @@ MagicSquareOfSquares.CoverDescent.pick.eq_def
 MagicSquareOfSquares.CoverDescent.pointOkE_false
 MagicSquareOfSquares.CoverDescent.pointOk_false
 MagicSquareOfSquares.CoverDescent.pos_class_of_structOk
+MagicSquareOfSquares.CoverDescent.pos_of_sq_eq
 MagicSquareOfSquares.CoverDescent.prime_mul_passes_at_zero_one
 MagicSquareOfSquares.CoverDescent.prime_mul_unit_passes
 MagicSquareOfSquares.CoverDescent.prime_mul_unit_passes_mod_eight
@@ -315,12 +353,14 @@ MagicSquareOfSquares.CoverDescent.res_zmod
 MagicSquareOfSquares.CoverDescent.ring_norm_split
 MagicSquareOfSquares.CoverDescent.ring_sq_split
 MagicSquareOfSquares.CoverDescent.ring_two_roots
+MagicSquareOfSquares.CoverDescent.rules_of_boxesCls5
 MagicSquareOfSquares.CoverDescent.scale_gsq
 MagicSquareOfSquares.CoverDescent.scale_sq
 MagicSquareOfSquares.CoverDescent.split_half
 MagicSquareOfSquares.CoverDescent.sqOk_of
 MagicSquareOfSquares.CoverDescent.sq_lift
 MagicSquareOfSquares.CoverDescent.sq_of_boxesSqW
+MagicSquareOfSquares.CoverDescent.sq_of_sqIn
 MagicSquareOfSquares.CoverDescent.structChunk0_ok
 MagicSquareOfSquares.CoverDescent.structChunk10_ok
 MagicSquareOfSquares.CoverDescent.structChunk11_ok
@@ -359,6 +399,8 @@ MagicSquareOfSquares.CoverDescent.sum_qc_shift
 MagicSquareOfSquares.CoverDescent.table4_ok
 MagicSquareOfSquares.CoverDescent.table_ok
 MagicSquareOfSquares.CoverDescent.testBit_foldl_or
+MagicSquareOfSquares.CoverDescent.two_VQ0
+MagicSquareOfSquares.CoverDescent.two_VQinf
 MagicSquareOfSquares.CoverDescent.two_cast_dvd
 MagicSquareOfSquares.CoverDescent.two_dvd_class
 MagicSquareOfSquares.CoverDescent.two_mul_prime_passes
@@ -1489,4 +1531,4 @@ MagicSquareOfSquares.two_lines_exhaust
 MagicSquareOfSquares.two_mul_odd_mul_odd_ne_sq
 MagicSquareOfSquares.two_mul_two_odd_ne_sq
 axioms used: [Classical.choice, Quot.sound, propext]
-AUDIT OK: 2774 theorems (including auxiliary ones), standard axioms only
+AUDIT OK: 2835 theorems (including auxiliary ones), standard axioms only

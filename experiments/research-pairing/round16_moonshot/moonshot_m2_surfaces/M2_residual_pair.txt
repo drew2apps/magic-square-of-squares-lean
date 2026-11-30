@@ -1,0 +1,63 @@
+Written by an AI model, not read by a person.
+# (r, s) = (56, 5): square-type ratio (3111, 560), k = 3161; twice-square partner (3671, 2551)
+class  1 sq:1234:+      other  w = -1  PARI bounds [1, 1], s = 2, independent points of infinite order returned and checked: 0
+class  2 sq:1234:-      other  w = -1  PARI bounds [1, 1], s = 2, independent points of infinite order returned and checked: 0
+class  3 sq:1256:+      other  w = +1  PARI bounds [2, 2], s = 0, independent points of infinite order returned and checked: 1
+class  4 sq:1256:-      other  w = -1  PARI bounds [1, 1], s = 2, independent points of infinite order returned and checked: 1
+class  5 sq:1356:+      live   w = -1  PARI bounds [1, 1], s = 0, independent points of infinite order returned and checked: 0
+class  6 sq:1356:-      live   w = -1  PARI bounds [1, 1], s = 0, independent points of infinite order returned and checked: 0
+class  7 sq:1456:+      dead   w = +1  PARI bounds [2, 2], s = 0, independent points of infinite order returned and checked: 1
+class  8 sq:+12:+       dead   w = -1  PARI bounds [3, 3], s = 2, independent points of infinite order returned and checked: 3
+class  9 sq:+12:-       dead   w = -1  PARI bounds [1, 1], s = 2, independent points of infinite order returned and checked: 1
+class 10 sq:+13:+       dead   w = +1  PARI bounds [2, 2], s = 0, independent points of infinite order returned and checked: 1
+class 11 sq:+13:-       dead   w = -1  PARI bounds [1, 1], s = 0, independent points of infinite order returned and checked: 1
+class 12 sq:+14:+       live   w = -1  PARI bounds [1, 1], s = 2, independent points of infinite order returned and checked: 0
+class 13 sq:+14:-       dead   w = +1  PARI bounds [0, 2], s = 2, independent points of infinite order returned and checked: 0
+#   class 13: the section z = 0 of tw:+14:0:+ specialises to a point of infinite order: rank >= 1
+class 14 sq:+23:+       dead   w = +1  PARI bounds [2, 2], s = 2, independent points of infinite order returned and checked: 1
+class 15 sq:+23:-       live   w = -1  PARI bounds [1, 1], s = 2, independent points of infinite order returned and checked: 0
+class 16 sq:+56:+       dead   w = -1  PARI bounds [1, 1], s = 2, independent points of infinite order returned and checked: 1
+class 17 tw:1235:0:+    dead   w = -1  PARI bounds [1, 1], s = 2, independent points of infinite order returned and checked: 1
+class 18 tw:1235:0:-    live   w = -1  PARI bounds [1, 1], s = 0, independent points of infinite order returned and checked: 0
+class 19 tw:1235:inf:+  dead   w = -1  PARI bounds [1, 1], s = 2, independent points of infinite order returned and checked: 1
+class 20 tw:1235:inf:-  live   w = -1  PARI bounds [1, 1], s = 0, independent points of infinite order returned and checked: 0
+class 21 tw:1236:0:+    dead   w = -1  PARI bounds [1, 1], s = 0, independent points of infinite order returned and checked: 1
+class 22 tw:1236:0:-    live   w = -1  PARI bounds [1, 1], s = 0, independent points of infinite order returned and checked: 0
+class 23 tw:1236:inf:+  dead   w = -1  PARI bounds [1, 1], s = 0, independent points of infinite order returned and checked: 1
+class 24 tw:1236:inf:-  live   w = -1  PARI bounds [1, 1], s = 0, independent points of infinite order returned and checked: 0
+class 25 tw:1256:0:+    other  w = -1  PARI bounds [1, 1], s = 0, independent points of infinite order returned and checked: 1
+class 26 tw:1256:0:-    other  w = -1  PARI bounds [1, 1], s = 0, independent points of infinite order returned and checked: 1
+class 27 tw:1356:0:+    dead   w = -1  PARI bounds [1, 3], s = 0, independent points of infinite order returned and checked: 1
+class 28 tw:1356:0:-    live   w = -1  PARI bounds [1, 1], s = 0, independent points of infinite order returned and checked: 0
+class 29 tw:1456:0:+    dead   w = -1  PARI bounds [1, 1], s = 0, independent points of infinite order returned and checked: 1
+class 30 tw:+12:0:+     dead   w = -1  PARI bounds [1, 1], s = 0, independent points of infinite order returned and checked: 1
+class 31 tw:+12:0:-     dead   w = -1  PARI bounds [1, 1], s = 0, independent points of infinite order returned and checked: 1
+class 32 tw:+13:0:+     dead   w = +1  PARI bounds [2, 2], s = 0, independent points of infinite order returned and checked: 1
+class 33 tw:+13:0:-     dead   w = +1  PARI bounds [2, 2], s = 0, independent points of infinite order returned and checked: 1
+class 34 tw:+15:0:+     dead   w = -1  PARI bounds [1, 1], s = 4, independent points of infinite order returned and checked: 1
+class 35 tw:+15:0:-     live   w = -1  PARI bounds [1, 1], s = 2, independent points of infinite order returned and checked: 0
+class 36 tw:+15:inf:+   dead   w = +1  PARI bounds [2, 2], s = 2, independent points of infinite order returned and checked: 2
+class 37 tw:+15:inf:-   live   w = -1  PARI bounds [1, 1], s = 0, independent points of infinite order returned and checked: 0
+class 38 tw:+16:0:+     dead   w = -1  PARI bounds [3, 3], s = 0, independent points of infinite order returned and checked: 3
+class 39 tw:+16:0:-     live   w = -1  PARI bounds [1, 1], s = 0, independent points of infinite order returned and checked: 0
+class 40 tw:+16:inf:+   dead   w = +1  PARI bounds [2, 2], s = 0, independent points of infinite order returned and checked: 1
+class 41 tw:+16:inf:-   live   w = -1  PARI bounds [1, 1], s = 0, independent points of infinite order returned and checked: 0
+class 42 tw:+25:0:+     dead   w = +1  PARI bounds [2, 2], s = 0, independent points of infinite order returned and checked: 1
+class 43 tw:+25:0:-     live   w = -1  PARI bounds [1, 1], s = 0, independent points of infinite order returned and checked: 0
+class 44 tw:+25:inf:+   dead   w = -1  PARI bounds [3, 3], s = 0, independent points of infinite order returned and checked: 2
+class 45 tw:+25:inf:-   live   w = -1  PARI bounds [1, 1], s = 0, independent points of infinite order returned and checked: 0
+class 46 tw:+26:0:+     dead   w = +1  PARI bounds [2, 2], s = 0, independent points of infinite order returned and checked: 2
+class 47 tw:+26:0:-     live   w = -1  PARI bounds [1, 1], s = 0, independent points of infinite order returned and checked: 0
+class 48 tw:+26:inf:+   dead   w = -1  PARI bounds [1, 1], s = 2, independent points of infinite order returned and checked: 1
+class 49 tw:+26:inf:-   live   w = -1  PARI bounds [1, 1], s = 2, independent points of infinite order returned and checked: 0
+class 50 tw:+56:0:+     dead   w = +1  PARI bounds [2, 2], s = 0, independent points of infinite order returned and checked: 1
+class 51 sq:E+          other  w = +1  PARI bounds [2, 2], s = 0, independent points of infinite order returned and checked: 1
+class 52 sq:E-          other  w = +1  PARI bounds [2, 2], s = 0, independent points of infinite order returned and checked: 1
+class 53 tw:E+          other  w = +1  PARI bounds [2, 2], s = 2, independent points of infinite order returned and checked: 2
+class 54 tw:E-          other  w = +1  PARI bounds [2, 2], s = 0, independent points of infinite order returned and checked: 2
+# classes: 54; classes containing a route: 44; classes with upper bound 0: 0
+# dead route classes with a checked point of infinite order (PARI's, or the section z = 0): 27 of 27
+# live classes with root number -1 and upper bound 1 (2-Selmer rank 1 modulo torsion when s = 0; 3 with a pairing of rank 2 when s = 2): 17 of 17
+#   (PARI returns the lower bound 1 for these without a point: that bound assumes that Sha[2^infinity] is finite;
+#    unconditionally: the rank is 1, or it is 0 and Sha contains Q_2/Z_2; in both cases no descent proves rank 0)
+# matches

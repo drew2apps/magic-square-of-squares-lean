@@ -24,7 +24,8 @@ Written by an AI model (Claude, agent K3 of run 16); not read by a person.
 * `seven_p3q : SevenTwoPrimeBounded 3 1`: no hourglass has a centre root `m·p^k·q` with `k ≤ 3`
   (`p ≠ q` primes `≡ 1 (mod 4)`, no prime `≡ 1 (mod 4)` in `m`): with `seven_p2q2`, the exponent
   pairs `(1,1)`, `(2,1)`, `(1,2)`, `(2,2)`, `(3,1)` (and `(1,3)`, naming the primes the other way) of
-  Theorem Hg5. `(3,2)`, `(2,3)`, `(4,1)`, `(1,4)` are not done here.
+  Theorem Hg5. `(3,2)`, `(2,3)`, `(4,1)`, `(1,4)` are not done here (they are in `SevenTwoPrimesP4Q.lean`
+  and `SevenTwoPrimesP3Q2.lean`; `seven_hg5` covers every `k + l ≤ 5`).
 
 **This proves nothing open.** These are necessary conditions on a hypothetical hourglass.
 -/

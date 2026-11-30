@@ -1,0 +1,33 @@
+Written by an AI model, not read by a person.
+sq: chi = N = 4; (4P . O) = 12; Shioda height <P, P> = 2 for P = G
+sq: degrees in T of X(aP) (numerator, denominator): {1: (10, 0), 3: (26, 16), 5: (58, 48), 7: (106, 96), 9: (170, 160), 11: (250, 240)}
+sq ( 3,  1): F is not zero, degree 36, rational roots: -1: bad fibre; 0: bad fibre; 1: bad fibre
+sq ( 5,  1): F is not zero, degree 68, rational roots: -1: bad fibre; 0: bad fibre; 1: bad fibre
+sq ( 5,  3): F is not zero, degree 84, rational roots: -1: bad fibre; 0: bad fibre; 1: bad fibre
+sq ( 7,  3): F is not zero, degree 132, rational roots: -1: bad fibre; 0: bad fibre; 1: bad fibre
+sq ( 7,  5): F is not zero, degree 164, rational roots: -1: bad fibre; 0: bad fibre; 1: bad fibre
+sq ( 9,  7): F is not zero, degree 276, rational roots: -1: bad fibre; 0: bad fibre; 1: bad fibre
+sq (11,  9): F is not zero, degree 420, rational roots: -1: bad fibre; 0: bad fibre; 1: bad fibre
+sq: the set Z of rational roots over all 7 pairs: []
+tw: chi = N = 4; (4P . O) = 28; Shioda height <P, P> = 4 for P = Gd
+    Gd = 2R with R a section over Q(T) (explicit halving, checked by doubling): True; <R, R> = 1
+tw: degrees in T of X(aP) (numerator, denominator): {1: (-1, 0), 2: (20, 8), 3: (44, 32), 4: (68, 56), 5: (108, 96), 6: (148, 136), 7: (204, 192), 8: (260, 248), 9: (332, 320), 10: (404, 392), 11: (492, 480), 12: (580, 568)}
+tw ( 2,  1): F is not zero, degree 24, rational roots: none
+tw ( 3,  1): F is not zero, degree 24, rational roots: none
+tw ( 3,  2): F is not zero, degree 40, rational roots: none
+tw ( 4,  1): F is not zero, degree 24, rational roots: none
+tw ( 4,  2): F is not zero, degree 88, rational roots: none
+tw ( 4,  3): F is not zero, degree 64, rational roots: none
+tw ( 5,  2): F is not zero, degree 120, rational roots: none
+tw ( 5,  3): F is not zero, degree 136, rational roots: none
+tw ( 5,  4): F is not zero, degree 96, rational roots: none
+tw ( 6,  4): F is not zero, degree 200, rational roots: none
+tw ( 6,  5): F is not zero, degree 136, rational roots: none
+tw ( 7,  6): F is not zero, degree 184, rational roots: none
+tw ( 8,  7): F is not zero, degree 240, rational roots: none
+tw ( 9,  8): F is not zero, degree 304, rational roots: none
+tw (10,  9): F is not zero, degree 376, rational roots: none
+tw (11, 10): F is not zero, degree 456, rational roots: none
+tw (12, 11): F is not zero, degree 544, rational roots: none
+tw: the set Z of rational roots over all 17 pairs: []
+# matches

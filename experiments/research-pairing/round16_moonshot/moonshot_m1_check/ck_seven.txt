@@ -1,0 +1,29 @@
+Written by an AI model, not read by a person.
+Part 1: M1-7
+  (a) modulo 7, four norms, m/n in {2,3,4,5}: 192 vectors (u,v); one of F0,F8,L,U is 0 at 0; all are squares at 0
+  (a) modulo 7, five norms, m/n in {2,3,4,5}: 192 vectors (u,v); one of F0,F8,L,U is 0 at 0; all are squares at 0
+  (a) control: residues m/n = 0, 1, 6: 36 vectors with four unit square norms; m/n = infinity: 12
+  (b) modulo 49: 1176 classes (m, n) with 7 not dividing mn(m^2-n^2), 2352 primitive (u, v) each: a norm divisible by 7: 0 times; four norms all squares modulo 49: 0 times
+  (c) exact test at 7, 16 tuples, coprime ratios m <= 60: 7 not dividing mn(m^2-n^2): 552 ratios, with a soluble tuple 0; 7 | mn(m^2-n^2): 549 ratios, with a soluble tuple 549
+Part 2: M1-E'
+  q =  3 (3 mod 8, claim): 501 ratios with q | mn(m^2-n^2) (m: 134, m+n: 123, m-n: 124, n: 120), 16 tuples each; ratios with a soluble tuple 501; soluble tuples  501; with an entry divisible by q: 0 tuples at 0 ratios
+  q =  5 (5 mod 8, claim): 115 ratios with q | mn(m^2-n^2) (m: 28, m+n: 36, m-n: 39, n: 12), 256 tuples each; ratios with a soluble tuple 115; soluble tuples  568; with an entry divisible by q: 0 tuples at 0 ratios
+  q = 11 (3 mod 8, claim): 182 ratios with q | mn(m^2-n^2) (m: 47, m+n: 48, m-n: 47, n: 40), 16 tuples each; ratios with a soluble tuple 182; soluble tuples  182; with an entry divisible by q: 0 tuples at 0 ratios
+  q = 13 (5 mod 8, claim):  55 ratios with q | mn(m^2-n^2) (m: 16, m+n: 22, m-n: 8, n: 9), 256 tuples each; ratios with a soluble tuple  55; soluble tuples  440; with an entry divisible by q: 0 tuples at 0 ratios
+  q = 19 (3 mod 8, claim): 119 ratios with q | mn(m^2-n^2) (m: 41, m+n: 31, m-n: 26, n: 21), 16 tuples each; ratios with a soluble tuple 119; soluble tuples  119; with an entry divisible by q: 0 tuples at 0 ratios
+  q = 29 (5 mod 8, claim):  27 ratios with q | mn(m^2-n^2) (m: 9, m+n: 11, m-n: 3, n: 4), 256 tuples each; ratios with a soluble tuple  27; soluble tuples  216; with an entry divisible by q: 0 tuples at 0 ratios
+  q = 37 (5 mod 8, claim):  24 ratios with q | mn(m^2-n^2) (m: 12, m+n: 7, m-n: 4, n: 1), 256 tuples each; ratios with a soluble tuple  24; soluble tuples  192; with an entry divisible by q: 0 tuples at 0 ratios
+  q =  7 (7 mod 8, control): 260 ratios with q | mn(m^2-n^2) (m: 66, m+n: 68, m-n: 66, n: 60), 16 tuples each; ratios with a soluble tuple 260; soluble tuples  780; with an entry divisible by q: 520 tuples at 260 ratios
+  q = 17 (1 mod 8, control):  44 ratios with q | mn(m^2-n^2) (m: 16, m+n: 9, m-n: 12, n: 7), 256 tuples each; ratios with a soluble tuple  44; soluble tuples  630; with an entry divisible by q: 352 tuples at 44 ratios
+  q = 23 (7 mod 8, control):  85 ratios with q | mn(m^2-n^2) (m: 24, m+n: 25, m-n: 19, n: 17), 16 tuples each; ratios with a soluble tuple  85; soluble tuples  255; with an entry divisible by q: 170 tuples at 85 ratios
+  q = 31 (7 mod 8, control):  82 ratios with q | mn(m^2-n^2) (m: 35, m+n: 24, m-n: 14, n: 9), 16 tuples each; ratios with a soluble tuple  82; soluble tuples  246; with an entry divisible by q: 164 tuples at 82 ratios
+  q = 41 (1 mod 8, control):  12 ratios with q | mn(m^2-n^2) (m: 5, m+n: 7), 256 tuples each; ratios with a soluble tuple  12; soluble tuples  192; with an entry divisible by q: 96 tuples at 12 ratios
+Part 3: steps of M1-Z
+  (a) q =  5: q | n: 181 ratios, soluble unit tuples 852, with chi(dL dU) = -1: 0;  q | m-n: 181 ratios, soluble unit tuples 852, with chi(d0 d8) = -1: 0
+  (a) q = 13: q | n: 77 ratios, soluble unit tuples 616, with chi(dL dU) = -1: 0;  q | m-n: 77 ratios, soluble unit tuples 616, with chi(d0 d8) = -1: 0
+  (a) q = 17: q | n: 59 ratios, soluble unit tuples 354, with chi(dL dU) = -1: 0;  q | m-n: 59 ratios, soluble unit tuples 354, with chi(d0 d8) = -1: 0
+  (a) q = 29: q | n: 31 ratios, soluble unit tuples 248, with chi(dL dU) = -1: 0;  q | m-n: 31 ratios, soluble unit tuples 248, with chi(d0 d8) = -1: 0
+  (b) the prime 2: 1259 coprime ratios m <= 64, 630 with a soluble four-class tuple (256 tuples each); classes of d0 d8 dL dU of the soluble tuples: {2: 2520}; soluble tuples of the shape (a, a, b, b): 0
+Part 4: M1-P
+  coprime ratios m <= 200 with every odd prime of mn(m^2-n^2) = +-3 (mod 8): 1057; of them with 7 | mn(m^2-n^2): 0 (so all of them fall under Part 1)
+# matches

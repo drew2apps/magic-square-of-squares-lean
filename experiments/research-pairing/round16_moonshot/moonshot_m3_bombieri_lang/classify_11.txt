@@ -1,0 +1,35 @@
+Written by an AI model, not read by a person.
+special points: 16 triple points on the four fibres, 4 points (+-i, +-i), 32 crossing points of D_{0,8} with D_{L,U} (distinct: 32)
+self-test t = x: b on (X5, X_exc) = (8, 10) (xexc_curves reports (8, 10))
+self-test t = -1/x: b on (X5, X_exc) = (8, 10) (xexc_curves reports (8, 10))
+T1 (three triple points on three of the four fibres):
+    irreducible curves examined (with repetition): 160
+    is a branch graph (b = 12, genus 17 / 33: xexc_curves): 32
+    point sets: 256
+    reducible (skipped): 64
+    b on X5   : {12: 160}
+    b on X_exc: {12: 160}
+    curves with b <= 4 on X5 or X_exc: 0
+T3 (one point Q and two of the 8 + 32 special points off its fibres):
+    irreducible curves examined (with repetition): 2688
+    point sets: 3120
+    reducible (skipped): 432
+    b on X5   : {8: 224, 12: 96, 14: 448, 15: 1024, 16: 896}
+    b on X_exc: {10: 224, 14: 96, 15: 448, 16: 1024, 17: 896}
+    curves with b <= 4 on X5 or X_exc: 0
+T4 (two points Q and one crossing point):
+    irreducible curves examined (with repetition): 64
+    point sets: 64
+    b on X5   : {8: 32, 12: 32}
+    b on X_exc: {10: 32, 14: 32}
+    curves with b <= 4 on X5 or X_exc: 0
+T6, pencil through (i,i), (-i,-i):  t = (lam x + 1)/(-x + lam): det = (lam^2 + 1); degree in lam of gcd(disc+, disc-) for F0, F8, L, U: [0, 0, 0, 0]
+T6, pencil through (i,-i), (-i,i):  t = (lam x + 1)/(x - lam): det = (-lam^2 - 1); degree in lam of gcd(disc+, disc-) for F0, F8, L, U: [0, 0, 0, 0]
+T6, member t = x: b on (X5, X_exc) = (8, 10), genus (5, 13)
+T6, member t = -1/x: b on (X5, X_exc) = (8, 10), genus (5, 13)
+T6, member t = -x: b on (X5, X_exc) = (8, 10), genus (5, 13)
+T6, member t = 1/x: b on (X5, X_exc) = (8, 10), genus (5, 13)
+distinct irreducible (1,1)-curves examined in all: 2420
+smallest b over all of them: X5 8, X_exc 10
+curves with b <= 4 (genus <= 1) on X5 or on X_exc: 0
+# matches

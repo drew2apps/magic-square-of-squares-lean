@@ -1,0 +1,59 @@
+Written by an AI model, not read by a person.
+Part 1: obstructed good residues of the five norms, against G1_FULL_SYSTEM.md Result 1b
+  p =   7:  4 obstructed good residues (Result 1b: 4)
+  p =  17:  8 obstructed good residues (Result 1b: 8)
+  p =  23:  8 obstructed good residues (Result 1b: 8)
+  p =  31: 16 obstructed good residues (Result 1b: 16)
+  p =  41:  8 obstructed good residues (Result 1b: 8)
+  p =  47: 24 obstructed good residues (Result 1b: 24)
+  p =  73:  8 obstructed good residues (Result 1b: 8)
+  p =  79: 24 obstructed good residues (Result 1b: 24)
+  p =  89: 28 obstructed good residues (Result 1b: 28)
+Part 2: residue tables, 187 primes 11 <= p <= 1153
+  primes: 187;  five-class table contained in the four-class table at every prime: True
+  p     f4      f5      product4    product5
+  11    1.0000  1.0000  1.000e+00   1.000e+00
+  13    0.2857  0.2857  2.857e-01   2.857e-01
+  17    0.3333  0.3333  9.524e-02   9.524e-02
+  29    0.3333  0.1667  2.116e-02   1.058e-02
+  41    0.3333  0.3333  9.282e-04   2.321e-04
+  61    0.2903  0.1935  1.081e-04   4.575e-06
+  101   0.3333  0.2353  1.487e-06   2.773e-08
+  197   0.6970  0.3485  1.694e-09   4.815e-13
+  397   0.6784  0.4422  2.646e-12   1.189e-18
+  601   0.9601  0.7475  2.272e-13   5.852e-22
+  997   0.8958  0.7134  2.585e-14   2.302e-26
+  1153  0.9896  0.8752  1.552e-14   1.138e-27
+  control: the residue of the degenerate ratio 4:3 passes the five-class table at all 187 primes: True
+  product over the 187 primes: four classes 1.5515e-14 (LG.md: 1.552e-14), five classes 1.1384e-27, quotient 7.338e-14
+Part 3: the primes 2, 3, 5, 7, 13 for tau5+ against tau+ (exact_local; random ratios with 4|m, 25|m^2+n^2, 7|m^2-n^2)
+  p =  2  v2(m)=2      ratios 211, four-class pass 211, five-class pass 211, five without four 0
+  p =  2  v2(m)=3      ratios  85, four-class pass  85, five-class pass  85, five without four 0
+  p =  2  v2(m)=4      ratios  45, four-class pass  45, five-class pass  45, five without four 0
+  p =  2  v2(m)=5      ratios  59, four-class pass  59, five-class pass  59, five without four 0
+  p =  3  all          ratios 400, four-class pass 400, five-class pass 400, five without four 0
+  p =  5  v5(S)=2      ratios 315, four-class pass 315, five-class pass 163, five without four 0
+  p =  5  v5(S)=3      ratios  66, four-class pass  66, five-class pass   0, five without four 0
+  p =  5  v5(S)=4      ratios  15, four-class pass  15, five-class pass   7, five without four 0
+  p =  5  v5(S)=5      ratios   4, four-class pass   4, five-class pass   0, five without four 0
+  p =  7  7|m+n        ratios 200, four-class pass 200, five-class pass 200, five without four 0
+  p =  7  7|m-n        ratios 200, four-class pass 200, five-class pass 200, five without four 0
+  p = 13  S            ratios  66, four-class pass   3, five-class pass   0, five without four 0
+  p = 13  mn(m2-n2)    ratios 116, four-class pass   0, five-class pass   0, five without four 0
+  p = 13  octic        ratios 218, four-class pass 109, five-class pass 109, five without four 0
+Part 4: large bad primes (> 1153) at random admissible ratios, 10^8 <= m < 3*10^8
+  ratios 3000 (odd valuations assumed at the primes of m^2+n^2 above 1153)
+  per class, four: mn 0.559, m^2-n^2 0.565, m^2+n^2 0.452, Q1 0.141, Q2 0.315
+  per class, five: mn 0.470, m^2-n^2 0.565, m^2+n^2 0.233, Q1 0.141, Q2 0.315
+  all bad primes above 1153 pass: four classes 22 of 3000 (beta4 = 0.0073; LG.md 11.4: 0.0062), five classes 4 (beta5 = 0.0013)
+Part 4b: good primes p = 1 (mod 4), 1153 < p < 40000: every 8th such prime, 16 random good residues each
+  primes sampled 249, residues 3984; failures: four classes 1 (last at p = 1181), five classes 21 (last at p = 7393)
+  sample estimate of the factor for good primes in (1153, 40000): four classes 0.60 (LG.md 11.4: about 0.5), five classes 1.0e-05
+  (windows: four classes to 67,583, five classes to 2,370,560; beyond the last failures seen the loss is taken as 0)
+Part 5: expected numbers (heuristic: independence of the primes; sample estimates from parts 3-4)
+  wheel class: 13412 of 4863601 coprime pairs with m <= 4000 (1/362.6; LG.md uses 1/360)
+  four classes: ratios passing the primes <= 1153: 1.30e-17 * H^2 (one at H = 2.77e+08)
+     with the large bad primes (0.0073) and the sampled factor 6.0e-01 for good primes above 1153: 5.69e-20 * H^2, one at H = 4.19e+09
+  five classes: ratios passing the primes <= 1153: 4.10e-31 * H^2 (one at H = 1.56e+15)   [factor 0.43 at the prime 5 from part 3]
+     with the large bad primes (0.0013) and the sampled factor 1.0e-05 for good primes above 1153: 5.47e-39 * H^2, one at H = 1.35e+19
+# matches

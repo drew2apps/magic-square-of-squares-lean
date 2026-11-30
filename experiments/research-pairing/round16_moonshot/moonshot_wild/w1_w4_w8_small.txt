@@ -1,0 +1,27 @@
+Written by an AI model, not read by a person.
+W-1  Frey curves Y^2 = X(X - x^2)(X + y^2) of 7 lines of three squares
+  Bremner (x, e, y) = (289, 205, 23): conductor 2564960, v_p(minimal discriminant) at odd p | xye: [(5, 4), (17, 8), (23, 4), (41, 4)]; j of Y^2 = (X-x^2)(X-e^2)(X-y^2): 1728
+  Bremner (x, e, y) = (17, 25, 31): conductor 84320, v_p(minimal discriminant) at odd p | xye: [(5, 8), (17, 4), (31, 4)]; j of Y^2 = (X-x^2)(X-e^2)(X-y^2): 1728
+  Bremner (x, e, y) = (113, 85, 41): conductor 12601760, v_p(minimal discriminant) at odd p | xye: [(5, 4), (17, 4), (41, 4), (113, 4)]; j of Y^2 = (X-x^2)(X-e^2)(X-y^2): 1728
+  Bremner (x, e, y) = (23, 373, 527): conductor 144676256, v_p(minimal discriminant) at odd p | xye: [(17, 4), (23, 4), (31, 4), (373, 4)]; j of Y^2 = (X-x^2)(X-e^2)(X-y^2): 1728
+  Sallows (x, e, y) = (127, 113, 97): conductor 44545504, v_p(minimal discriminant) at odd p | xye: [(97, 4), (113, 4), (127, 4)]; j of Y^2 = (X-x^2)(X-e^2)(X-y^2): 1728
+  Sallows (x, e, y) = (23, 37, 47): conductor 1279904, v_p(minimal discriminant) at odd p | xye: [(23, 4), (37, 4), (47, 4)]; j of Y^2 = (X-x^2)(X-e^2)(X-y^2): 1728
+  Sallows (x, e, y) = (1, 29, 41): conductor 38048, v_p(minimal discriminant) at odd p | xye: [(29, 4), (41, 4)]; j of Y^2 = (X-x^2)(X-e^2)(X-y^2): 1728
+  odd primes of x y e in total: 23; primes where l divides the valuation: {3: 0, 5: 0, 7: 0}
+
+W-4  halving on E_alpha
+  Bremner (289, 205, 23): alpha = -41496, X of the four halves and 'is again a double': [(112632, False), (89908, False), (-19152, False), (-15288, False)]
+  Bremner (17, 25, 31): alpha = 336, X of the four halves and 'is again a double': [(2352, False), (-252, False), (448, False), (-48, False)]
+  Bremner (113, 85, 41): alpha = -5544, X of the four halves and 'is again a double': [(24948, False), (8712, False), (-3528, False), (-1232, False)]
+  Bremner (23, 373, 527): alpha = 138600, X of the four halves and 'is again a double': [(356400, False), (-60984, False), (315000, False), (-53900, False)]
+  Sallows (127, 113, 97): alpha = -3360, X of the four halves and 'is again a double': [(50400, False), (3840, False), (-2940, False), (-224, False)]
+  Sallows (23, 37, 47): alpha = 840, X of the four halves and 'is again a double': [(5040, False), (-600, False), (1176, False), (-140, False)]
+  Sallows (1, 29, 41): alpha = 840, X of the four halves and 'is again a double': [(2100, False), (-360, False), (1960, False), (-336, False)]
+  halves that are again doubles: 0 of 28
+
+W-8  orthogonality
+  J is the same polynomial for the three pairs of rows and the three pairs of columns: True
+  J = 3E^4 - 6E^2(a^2 + b^2) - (a^2 - b^2)^2: True
+  J at the Sallows near miss cannot be evaluated (not magic); at a real magic point E=1, a=0.3, b=0.2: 887/400
+  det(R R^T) = det(3 e^2 I) = 27 e^6 for an orthogonal-up-to-scale root matrix; 27 is not a square: True
+# matches

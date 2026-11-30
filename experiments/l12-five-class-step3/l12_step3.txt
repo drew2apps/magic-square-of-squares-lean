@@ -1,0 +1,39 @@
+ratio (719,161): S = 2*521^2, |D_j| = [16, 16, 2, 32, 32], start 524288 tuples
+  after each prime where the count changed: 2: 8192, 3: 2048, 5: 128, 7: 96, 13: 16, 17: 4, 41: 2
+  primes used: 48 (all p <= 200 and the bad primes [521, 719]); prime of last change 41; left 2
+  tau0   (t = 0)   = (719+0i, 161+0i, 0+1i, -1+1i, -1+1i)  survives
+  tauinf (t = inf) = (0+161i, 0+719i, 1+0i, -1+1i, -1+1i)  survives
+  survivors other than tau0, tauinf: 0
+  q+L3L5    at tau0  : class of Q = -322 (squarefree); Q(0) = 87404002 (same: True), lc(Q) = -390332158 (same: False)
+  q+L3L5    at tauinf: class of Q = -1438 (squarefree); Q(0) = 87404002 (same: False), lc(Q) = -390332158 (same: True)
+  q+L3L5    case 0  : d * Q(0) in +-Q*^2 for d = +-322
+  q+L2L5    at tau0  : class of Q = -1438 (squarefree); Q(0) = 390332158 (same: True), lc(Q) = -87404002 (same: False)
+  q+L2L5    at tauinf: class of Q = -322 (squarefree); Q(0) = 390332158 (same: False), lc(Q) = -87404002 (same: True)
+  q+L2L5    case inf: d * Q(inf) in +-Q*^2 for d = +-322
+  RESULT (719,161): only the two degenerate tuples survive
+ratio (991,263): S = 2*725^2, |D_j| = [8, 8, 2, 64, 64], start 524288 tuples
+  after each prime where the count changed: 2: 8192, 3: 2048, 5: 256, 7: 192, 11: 48, 13: 8, 17: 4, 37: 2
+  primes used: 48 (all p <= 200 and the bad primes [263, 991]); prime of last change 37; left 2
+  tau0   (t = 0)   = (991+0i, 263+0i, 0+1i, 1+1i, 1+1i)  survives
+  tauinf (t = inf) = (0+263i, 0+991i, 1+0i, 1+1i, 1+1i)  survives
+  survivors other than tau0, tauinf: 0
+  L1L2L3L5  at tau0  : class of Q = 263 (squarefree); Q(0) = 258287303 (same: True), lc(Q) = 68546479 (same: False)
+  L1L2L3L5  at tauinf: class of Q = 991 (squarefree); Q(0) = 258287303 (same: False), lc(Q) = 68546479 (same: True)
+  L1L2L3L5  case 0  : d * Q(0) in +-Q*^2 for d = +-263
+  L1L3L4L6  at tau0  : class of Q = 991 (squarefree); Q(0) = 68546479 (same: True), lc(Q) = 258287303 (same: False)
+  L1L3L4L6  at tauinf: class of Q = 263 (squarefree); Q(0) = 68546479 (same: False), lc(Q) = 258287303 (same: True)
+  L1L3L4L6  case inf: d * Q(inf) in +-Q*^2 for d = +-263
+  RESULT (991,263): only the two degenerate tuples survive
+ratio (809,409): S = 2*641^2, |D_j| = [8, 8, 2, 32, 32], start 131072 tuples
+  after each prime where the count changed: 2: 2048, 3: 512, 5: 64, 7: 32, 13: 8, 17: 4, 29: 2
+  primes used: 49 (all p <= 200 and the bad primes [409, 641, 809]); prime of last change 29; left 2
+  tau0   (t = 0)   = (809+0i, 409+0i, 0+1i, 1+1i, 1+1i)  survives
+  tauinf (t = inf) = (0+409i, 0+809i, 1+0i, 1+1i, 1+1i)  survives
+  survivors other than tau0, tauinf: 0
+  L1L3L4L5  at tau0  : class of Q = 809 (squarefree); Q(0) = 135330329 (same: True), lc(Q) = -267682729 (same: False)
+  L1L3L4L5  at tauinf: class of Q = -409 (squarefree); Q(0) = 135330329 (same: False), lc(Q) = -267682729 (same: True)
+  L1L3L4L5  case 0  : d * Q(0) in +-Q*^2 for d = +-809
+  L1L2L3L6  at tau0  : class of Q = 409 (squarefree); Q(0) = 267682729 (same: True), lc(Q) = -135330329 (same: False)
+  L1L2L3L6  at tauinf: class of Q = -809 (squarefree); Q(0) = 267682729 (same: False), lc(Q) = -135330329 (same: True)
+  L1L2L3L6  case inf: d * Q(inf) in +-Q*^2 for d = +-809
+  RESULT (809,409): only the two degenerate tuples survive

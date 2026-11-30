@@ -1,0 +1,47 @@
+Written by an AI model, not read by a person.
+# pairs with r <= 120: 2930
+# degenerate point of finite order: 0 of 5860 curves
+# root number -1: square-type E_a 1436, twice-square E_a 1466
+# E_a route available (rank exactly 1): at the square-type ratio 849, at the twice-square ratio 986, at one of the two 1559 (53.2%)
+# the 25 pairs with r <= 120 left by the rank-0 routes (M2_closure_r120.txt: 24 without a proved rank-0 route, and the residual pair (56, 5)):
+  (r, s) = (23, 20)   (920, 129)       w = +1, rank <= 2 | (1049, 791)      w = -1, rank <= 1 | E_a route available
+  (r, s) = (25, 24)   (1200, 49)       w = +1, rank <= 4 | (1249, 1151)     w = -1, rank <= 3 | E_a route NOT available
+  (r, s) = (56, 5)    (3111, 560)      w = -1, rank <= 1 | (3671, 2551)     w = -1, rank <= 1 | E_a route available
+  (r, s) = (56, 39)   (4368, 1615)     w = -1, rank <= 3 | (5983, 2753)     w = -1, rank <= 3 | E_a route NOT available
+  (r, s) = (57, 16)   (2993, 1824)     w = -1, rank <= 3 | (4817, 1169)     w = -1, rank <= 1 | E_a route available
+  (r, s) = (61, 54)   (6588, 805)      w = -1, rank <= 3 | (7393, 5783)     w = +1, rank <= 2 | E_a route NOT available
+  (r, s) = (61, 58)   (7076, 357)      w = -1, rank <= 1 | (7433, 6719)     w = -1, rank <= 1 | E_a route available
+  (r, s) = (64, 57)   (7296, 847)      w = +1, rank <= 2 | (8143, 6449)     w = -1, rank <= 1 | E_a route available
+  (r, s) = (69, 68)   (9384, 137)      w = -1, rank <= 1 | (9521, 9247)     w = -1, rank <= 3 | E_a route available
+  (r, s) = (70, 17)   (4611, 2380)     w = +1, rank <= 2 | (6991, 2231)     w = -1, rank <= 1 | E_a route available
+  (r, s) = (73, 40)   (5840, 3729)     w = +1, rank <= 2 | (9569, 2111)     w = -1, rank <= 3 | E_a route NOT available
+  (r, s) = (84, 53)   (8904, 4247)     w = -1, rank <= 1 | (13151, 4657)    w = -1, rank <= 1 | E_a route available
+  (r, s) = (85, 22)   (6741, 3740)     w = -1, rank <= 1 | (10481, 3001)    w = +1, rank <= 2 | E_a route available
+  (r, s) = (90, 17)   (7811, 3060)     w = +1, rank <= 2 | (10871, 4751)    w = +1, rank <= 2 | E_a route NOT available
+  (r, s) = (93, 4)    (8633, 744)      w = +1, rank <= 2 | (9377, 7889)     w = -1, rank <= 1 | E_a route available
+  (r, s) = (100, 39)  (8479, 7800)     w = -1, rank <= 1 | (16279, 679)     w = +1, rank <= 2 | E_a route available
+  (r, s) = (104, 25)  (10191, 5200)    w = +1, rank <= 2 | (15391, 4991)    w = +1, rank <= 2 | E_a route NOT available
+  (r, s) = (104, 33)  (9727, 6864)     w = -1, rank <= 3 | (16591, 2863)    w = +1, rank <= 2 | E_a route NOT available
+  (r, s) = (104, 61)  (12688, 7095)    w = -1, rank <= 3 | (19783, 5593)    w = -1, rank <= 3 | E_a route NOT available
+  (r, s) = (108, 41)  (9983, 8856)     w = -1, rank <= 1 | (18839, 1127)    w = +1, rank <= 2 | E_a route available
+  (r, s) = (108, 67)  (14472, 7175)    w = +1, rank <= 2 | (21647, 7297)    w = -1, rank <= 1 | E_a route available
+  (r, s) = (113, 48)  (10848, 10465)   w = +1, rank <= 4 | (21313, 383)     w = +1, rank <= 4 | E_a route NOT available
+  (r, s) = (116, 21)  (13015, 4872)    w = -1, rank <= 3 | (17887, 8143)    w = -1, rank <= 1 | E_a route available
+  (r, s) = (119, 8)   (14097, 1904)    w = +1, rank <= 2 | (16001, 12193)   w = -1, rank <= 3 | E_a route NOT available
+  (r, s) = (120, 71)  (17040, 9359)    w = +1, rank <= 4 | (26399, 7681)    w = +1, rank <= 2 | E_a route NOT available
+# of these 25: E_a route available at 14
+# the twelve residual pairs with r <= 500 (all 17 live routes have root number -1):
+  (r, s) = (56, 5)    (3111, 560)        w = -1, rank <= 1 | (3671, 2551)       w = -1, rank <= 1 | E_a route available
+  (r, s) = (236, 55)  (52671, 25960)     w = +1, rank <= 2 | (78631, 26711)     w = -1, rank <= 1 | E_a route available
+  (r, s) = (236, 95)  (46671, 44840)     w = +1, rank <= 2 | (91511, 1831)      w = -1, rank <= 1 | E_a route available
+  (r, s) = (269, 100) (62361, 53800)     w = -1, rank <= 3 | (116161, 8561)     w = -1, rank <= 1 | E_a route available
+  (r, s) = (297, 32)  (87185, 19008)     w = +1, rank <= 2 | (106193, 68177)    w = -1, rank <= 1 | E_a route available
+  (r, s) = (321, 64)  (98945, 41088)     w = +1, rank <= 4 | (140033, 57857)    w = -1, rank <= 3 | E_a route NOT available
+  (r, s) = (329, 16)  (107985, 10528)    w = +1, rank <= 2 | (118513, 97457)    w = -1, rank <= 3 | E_a route NOT available
+  (r, s) = (349, 116) (108345, 80968)    w = +1, rank <= 4 | (189313, 27377)    w = -1, rank <= 3 | E_a route NOT available
+  (r, s) = (379, 108) (131977, 81864)    w = +1, rank <= 2 | (213841, 50113)    w = -1, rank <= 1 | E_a route available
+  (r, s) = (407, 126) (149773, 102564)   w = -1, rank <= 3 | (252337, 47209)    w = +1, rank <= 2 | E_a route NOT available
+  (r, s) = (484, 105) (223231, 101640)   w = -1, rank <= 1 | (324871, 121591)   w = -1, rank <= 3 | E_a route available
+  (r, s) = (496, 79)  (239775, 78368)    w = +1, rank <= 4 | (318143, 161407)   w = -1, rank <= 1 | E_a route available
+# of these 12: E_a route available at 8
+# matches

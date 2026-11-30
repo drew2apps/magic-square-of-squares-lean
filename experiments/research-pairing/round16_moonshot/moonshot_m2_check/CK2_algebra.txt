@@ -1,0 +1,28 @@
+Written by an AI model, not read by a person.
+A1 phi1 on E_a                                                         holds
+A1 phi2 on E_a                                                         holds
+A2 phi1 e1                                                             holds
+A2 phi1 e2                                                             holds
+A2 phi1 e3                                                             holds
+A2 phi2 e1                                                             holds
+A2 phi2 e2                                                             holds
+A2 phi2 e3                                                             holds
+A3 S = k^2                                                             holds
+A3 G on E_a                                                            holds
+A3 G e1                                                                holds
+A3 G e2                                                                holds
+A3 G e3                                                                holds
+A4 S = 2k^2                                                            holds
+A4 -e_i = s_i^2                                                        holds
+A4 Gd on E_a                                                           holds
+A4 R on the curve (generic s_i)                                        holds
+A4 2R = (0, -+ s1 s2 s3) (generic s_i)                                 holds
+A4 s1 s2 s3 = 2 c m n k                                                holds
+A5 differences                                                         holds
+A5 m^2 - n^2 odd on the square type (r, s of opposite parity): (r^2 - s^2)^2 - (2rs)^2 = (r^2-s^2)^2 mod 4 holds
+A6 discriminant                                                        holds
+A6 scaling                                                             holds
+A7 (3,4), t = 1: class (1, 2, 2)                                       holds
+A7 (7,1), t = 0: class (1, 1, 1)                                       holds
+A7 (7,1), t = 1 (F4 = S = 50 not a square): class (1, 1, 1) fails      holds
+# matches

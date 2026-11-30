@@ -4,7 +4,9 @@ import LeanRank.LemmaDEquiv
 # Lemma D reduced to the Mordell–Weil group of one elliptic curve over `ℚ(√2)`
 
 Written by an AI model (Claude, made by Anthropic) on 25 November 2026 (UTC); not read by a person.
-Experiment, not counted in the census.
+Experiment; since run 17 also in the import closure of the end-to-end proofs of
+`NoMSS991Final.lean` and `NoMSS719.lean`, on which the census counts (991,263), (627,364), (719,161) and (440,279)
+as closed (`docs/DECISIONS.md`).
 
 `D2 : w² = f(x) = 2(x² + 1)(x⁴ − 2x³ + 2x² + 2x + 1)` (UNIFORM_RANK.md §4). Over a field `K` with an element
 `r`, `r² = 2`, put `d = 2 + r` and

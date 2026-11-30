@@ -1,0 +1,24 @@
+Written by an AI model, not read by a person.
+slope of log(max |tensor| on unit tangent vectors) against log(eps), eps = 1e-2 .. 1e-6, rounded; 0 = bounded, -q = pole of order q in the ambient distance
+(a) near general points of the ramification curves x_c = 0 (x_c ~ eps):
+    omega_4                  {'(-1, -1)': 0, '(-1, 0)': 0, '(-1, 1)': 0, '(0, -1)': 0, '(0, 0)': 0, '(0, 1)': 0, '(1, -1)': 0, '(1, 0)': 0, '(1, 1)': 0}
+    omega_3                  {'(-1, -1)': 0, '(-1, 0)': 0, '(-1, 1)': 0, '(0, -1)': 0, '(0, 0)': 0, '(0, 1)': 0, '(1, -1)': 0, '(1, 0)': 0, '(1, 1)': 0}
+    control omega_4/(1-a)    {'(-1, -1)': 0, '(-1, 0)': -2, '(-1, 1)': 0, '(0, -1)': 0, '(0, 0)': 2, '(0, 1)': 0, '(1, -1)': 0, '(1, 0)': 0, '(1, 1)': 0}
+    control db^4/D           {'(-1, -1)': -2, '(-1, 0)': -2, '(-1, 1)': -2, '(0, -1)': 2, '(0, 0)': 4, '(0, 1)': 2, '(1, -1)': -2, '(1, 0)': -2, '(1, 1)': -2}
+(b) near the points over the 12 double points (both coordinates ~ eps): slopes for the 12 points
+    omega_4                  [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    omega_3                  [0, 0, 1, 1, 0, 0, 0, 0, 1, 0, 0, 1]
+    control omega_4/(1-a)    [0, 0, -2, -2, -2, -2, 0, 0, 0, 0, 0, 0]
+    control db^4/D           [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+(c) on the blow-up at the nodes, near general points of the exceptional curves (order of the eight triple points: rows i = -1, 0, 1; columns j = -1, 0, 1; the two diagonals):
+    omega_4                  [0, 0, 0, 0, 0, 0, 0, 0]
+    omega_3                  [0, 1, 0, 0, 1, 0, -1, -1]
+    control omega_4/(1-a)    [-2, 2, 0, 0, 0, 0, 2, 2]
+    control db^4/D           [-2, 12, -2, -2, 0, -2, 0, 0]
+(c') the same, tending to a point where a ramification curve crosses the exceptional curve:
+    omega_4                  [0, 0, 0, 0, 0, 0, 0, 0]
+    omega_3                  [0, 2, 0, 0, 2, 0, -1, -1]
+    control omega_4/(1-a)    [-2, 2, 0, 0, -2, 0, 2, 2]
+    control db^4/D           [-4, 15, -4, -4, -2, -4, -2, -2]
+omega_4 bounded in all 9 + 12 + 8 + 8 families of approach: True
+# matches

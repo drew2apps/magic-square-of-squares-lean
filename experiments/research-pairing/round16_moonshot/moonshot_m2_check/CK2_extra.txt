@@ -1,0 +1,7 @@
+Written by an AI model, not read by a person.
+X1. B + U + 2 log c <= 82 log M + C: 0 violations at 5860 ratios; smallest slack: sq 22.29, tw 23.83
+X2. twice-square ratios with rank bound 1: 986; the congruences mod 3 hold at 986; v_3(X(b Gd)) as predicted in 11832 of 11832 cases (b = 1..12)
+    of the 17 pairs (b, b') the congruence leaves the 10 with exactly one of b, b' divisible by 3: [(3, 1), (3, 2), (4, 3), (5, 3), (6, 4), (6, 5), (7, 6), (9, 8), (10, 9), (12, 11)]
+X3. ratios with rank bound >= 2 examined: 300; with at least two independent points from ellrank: 117; 133812 combinations tested
+    points of C found: the degenerate t = 1 at 49 square-type ratios; non-degenerate t: 0 []; of these with the three forms square: 0
+# matches

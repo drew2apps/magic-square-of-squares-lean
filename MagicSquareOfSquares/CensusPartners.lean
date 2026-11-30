@@ -2,7 +2,7 @@ import MagicSquareOfSquares.G1Full
 import MagicSquareOfSquares.G1Relations
 
 /-!
-# Partner implications for four of the open ratios
+# Partner implications for four of the ratios open in release 0.7.0
 
 Written by an AI model (L4), not read by a person.
 

@@ -1,0 +1,76 @@
+Written by an AI model, not read by a person.
+# pairs (r, s), r > s > 0 coprime of opposite parity, r <= 500: 50765; routes: 17
+# A. square-type ratios with m <= 30000: 5356 (expected 5356 when RMAX >= 190)
+# B. Frey closed form w(E(a,b)) = (-1)^(om(a)+om1(b)+om(k)), w(E(b,a)) = (-1)^(om(b)+om1(a)+om(k)): failures 0 of 50765 pairs; w_2 = -1 on both: failures 0
+# C. w_2 of each route as a function of (r, s) mod 2^j (least j <= 7 consistent with the data; "classes" = populated classes; "-1 classes" = classes with w_2 = -1)
+sq:1356:+     j = 1, classes 2, w_2 = -1 on 2, +1 on 0
+sq:1356:-     j = 1, classes 2, w_2 = -1 on 2, +1 on 0
+sq:+14:+      j = 1, classes 2, w_2 = -1 on 2, +1 on 0
+sq:+23:-      j = 1, classes 2, w_2 = -1 on 2, +1 on 0
+tw:1235:0:-   j = 1, classes 2, w_2 = -1 on 2, +1 on 0
+tw:1346:0:-   j = 1, classes 2, w_2 = -1 on 2, +1 on 0
+tw:1236:0:-   not a function of (r, s) mod 128; w_2 = -(2/u)^v with rs = 2^v u, u odd: holds on all 50765 pairs
+tw:1345:0:-   not a function of (r, s) mod 128; w_2 = -(2/u)^v with rs = 2^v u, u odd: holds on all 50765 pairs
+tw:1356:0:-   j = 1, classes 2, w_2 = -1 on 2, +1 on 0
+tw:+15:0:-    j = 1, classes 2, w_2 = -1 on 2, +1 on 0
+tw:+45:0:-    j = 1, classes 2, w_2 = -1 on 2, +1 on 0
+tw:+16:0:-    j = 1, classes 2, w_2 = -1 on 2, +1 on 0
+tw:+46:0:-    j = 1, classes 2, w_2 = -1 on 2, +1 on 0
+tw:+25:0:-    j = 1, classes 2, w_2 = -1 on 2, +1 on 0
+tw:+35:0:-    j = 1, classes 2, w_2 = -1 on 2, +1 on 0
+tw:+26:0:-    j = 1, classes 2, w_2 = -1 on 2, +1 on 0
+tw:+36:0:-    j = 1, classes 2, w_2 = -1 on 2, +1 on 0
+# D. formula w = -w_2(table from the other pairs) * prod_{p odd} w_p(own formula) against PARI ellrootno: 2000 pairs x 17 routes: agree 34000 of 34000 (classes absent from the training part: 0)
+# E. square-type ratios with m <= 30000 (5356 ratios): affine F_2-rank of (1, the 17 signs) = 17 of 18; relations: 1
+#    relation: product of w over {tw:1235:0:-, tw:1346:0:-, tw:1236:0:-, tw:1345:0:-, tw:+15:0:-, tw:+45:0:-, tw:+16:0:-, tw:+46:0:-, tw:+25:0:-, tw:+35:0:-, tw:+26:0:-, tw:+36:0:-} = +1 on every pair
+#    number of routes with w = +1 -> number of pairs: {0: 1, 1: 3, 2: 14, 3: 47, 4: 96, 5: 213, 6: 463, 7: 810, 8: 1106, 9: 1044, 10: 781, 11: 425, 12: 215, 13: 95, 14: 22, 15: 16, 16: 4, 17: 1}
+#    residual (all 17 routes have w = -1): 1 of 5356 = 0.01867%; expected for 16 independent fair signs (17 signs, one relation): 0.08
+#    both Frey curves w = -1: 1350 (25.21%); all four square-type routes w = -1: 339 (6.33%); all 13 twice-square-only routes w = -1: 12 (0.224%)
+#    residual pairs (r, s) -> ratio: [((56, 5), (3111, 560))]
+#    pairs with all 17 root numbers +1: 1
+#    largest pairwise correlations E[w_i w_j]: ['sq:1356:+,tw:+26:0:-: -0.045', 'sq:+23:-,tw:+25:0:-: -0.035', 'tw:1236:0:-,tw:+45:0:-: -0.033', 'tw:+46:0:-,tw:+26:0:-: 0.029', 'sq:+23:-,tw:+26:0:-: 0.029']
+#    mean of w per route: -0.013 -0.005 -0.012 -0.019 -0.000 -0.012 0.017 -0.021 -0.016 0.007 0.004 0.009 0.001 -0.012 -0.004 -0.001 -0.029
+#    model (5 free fair signs, 12 fair signs with product +1) expectation for the same table: {0: 0.1, 1: 0.4, 2: 6.2, 3: 27.8, 4: 94.8, 5: 256.3, 6: 507.0, 7: 787.5, 8: 997.9, 9: 997.9, 10: 787.5, 11: 507.0, 12: 256.3, 13: 94.8, 14: 27.8, 15: 6.2, 16: 0.4, 17: 0.1}
+#    chi-square against the model over the cells with expectation >= 5: 85.3 on 14 cells
+#    pairs with at most 2 routes of root number +1: 18 (model: 6.7)
+# E. twice-square ratios (b, |a|) with b <= 30000 (3792 ratios): affine F_2-rank of (1, the 17 signs) = 17 of 18; relations: 1
+#    relation: product of w over {tw:1235:0:-, tw:1346:0:-, tw:1236:0:-, tw:1345:0:-, tw:+15:0:-, tw:+45:0:-, tw:+16:0:-, tw:+46:0:-, tw:+25:0:-, tw:+35:0:-, tw:+26:0:-, tw:+36:0:-} = +1 on every pair
+#    number of routes with w = +1 -> number of pairs: {0: 1, 1: 3, 2: 11, 3: 32, 4: 71, 5: 148, 6: 337, 7: 564, 8: 780, 9: 787, 10: 534, 11: 285, 12: 144, 13: 68, 14: 13, 15: 11, 16: 3}
+#    residual (all 17 routes have w = -1): 1 of 3792 = 0.02637%; expected for 16 independent fair signs (17 signs, one relation): 0.06
+#    both Frey curves w = -1: 964 (25.42%); all four square-type routes w = -1: 234 (6.17%); all 13 twice-square-only routes w = -1: 11 (0.290%)
+#    residual pairs (r, s) -> ratio: [((56, 5), (3111, 560))]
+#    pairs with all 17 root numbers +1: 0
+#    largest pairwise correlations E[w_i w_j]: ['sq:1356:+,tw:+26:0:-: -0.052', 'sq:+23:-,tw:+25:0:-: -0.050', 'sq:+14:+,tw:+46:0:-: -0.037', 'tw:+46:0:-,tw:+26:0:-: 0.035', 'tw:+15:0:-,tw:+35:0:-: -0.035']
+#    mean of w per route: -0.011 -0.012 -0.010 -0.008 0.012 -0.016 0.006 -0.027 -0.017 0.002 -0.009 0.003 -0.013 -0.015 0.006 -0.017 -0.037
+#    model (5 free fair signs, 12 fair signs with product +1) expectation for the same table: {0: 0.1, 1: 0.3, 2: 4.4, 3: 19.7, 4: 67.1, 5: 181.5, 6: 359.0, 7: 557.6, 8: 706.5, 9: 706.5, 10: 557.6, 11: 359.0, 12: 181.5, 13: 67.1, 14: 19.7, 15: 4.4, 16: 0.3, 17: 0.1}
+#    chi-square against the model over the cells with expectation >= 5: 58.6 on 12 cells
+#    pairs with at most 2 routes of root number +1: 15 (model: 4.7)
+# E. all pairs r <= 500 (50765): affine F_2-rank of (1, the 17 signs) = 17 of 18; relations: 1
+#    relation: product of w over {tw:1235:0:-, tw:1346:0:-, tw:1236:0:-, tw:1345:0:-, tw:+15:0:-, tw:+45:0:-, tw:+16:0:-, tw:+46:0:-, tw:+25:0:-, tw:+35:0:-, tw:+26:0:-, tw:+36:0:-} = +1 on every pair
+#    number of routes with w = +1 -> number of pairs: {0: 12, 1: 32, 2: 128, 3: 391, 4: 857, 5: 2001, 6: 4203, 7: 7267, 8: 10555, 9: 10641, 10: 7102, 11: 4180, 12: 2048, 13: 821, 14: 353, 15: 129, 16: 38, 17: 7}
+#    residual (all 17 routes have w = -1): 12 of 50765 = 0.02364%; expected for 16 independent fair signs (17 signs, one relation): 0.77
+#    both Frey curves w = -1: 10836 (21.35%); all four square-type routes w = -1: 2750 (5.42%); all 13 twice-square-only routes w = -1: 85 (0.167%)
+#    residual pairs (r, s) -> ratio: [((56, 5), (3111, 560)), ((236, 55), (52671, 25960)), ((236, 95), (46671, 44840)), ((269, 100), (62361, 53800)), ((297, 32), (87185, 19008)), ((321, 64), (98945, 41088)), ((329, 16), (107985, 10528)), ((349, 116), (108345, 80968)), ((379, 108), (131977, 81864)), ((407, 126), (149773, 102564)), ((484, 105), (223231, 101640)), ((496, 79), (239775, 78368))]
+#    pairs with all 17 root numbers +1: 7
+#    largest pairwise correlations E[w_i w_j]: ['sq:1356:+,sq:1356:-: -0.146', 'tw:1236:0:-,tw:+26:0:-: 0.011', 'sq:+23:-,tw:1236:0:-: 0.010', 'tw:1235:0:-,tw:+15:0:-: 0.010', 'sq:1356:+,tw:1346:0:-: 0.009']
+#    mean of w per route: 0.001 -0.000 0.002 -0.001 -0.001 0.001 -0.002 -0.000 0.001 -0.001 0.002 -0.003 -0.003 -0.007 0.002 -0.001 -0.008
+#    model (5 free fair signs, 12 fair signs with product +1) expectation for the same table: {0: 0.8, 1: 3.9, 2: 58.9, 3: 263.4, 4: 898.6, 5: 2429.2, 6: 4805.7, 7: 7464.2, 8: 9458.0, 9: 9458.0, 10: 7464.2, 11: 4805.7, 12: 2429.2, 13: 898.6, 14: 263.4, 15: 58.9, 16: 3.9, 17: 0.8}
+#    chi-square against the model over the cells with expectation >= 5: 856.0 on 14 cells
+#    pairs with at most 2 routes of root number +1: 172 (model: 63.5)
+# F. congruence classes of (r, s) modulo M (classes with at least MINC pairs, MINC = 8 for RMAX < 300, else 30): on how many is w constant
+M =   4: populated classes    8; w(Frey) constant on 0; w(Frey twist) constant on 0; (route, class) pairs with constant w: 0 of 136; classes containing no residual pair: 3
+M =   8: populated classes   32; w(Frey) constant on 0; w(Frey twist) constant on 0; (route, class) pairs with constant w: 0 of 544; classes containing no residual pair: 24
+M =  16: populated classes  128; w(Frey) constant on 0; w(Frey twist) constant on 0; (route, class) pairs with constant w: 0 of 2176; classes containing no residual pair: 118
+M =  32: populated classes  512; w(Frey) constant on 0; w(Frey twist) constant on 0; (route, class) pairs with constant w: 0 of 8704; classes containing no residual pair: 500
+M =   3: populated classes    8; w(Frey) constant on 0; w(Frey twist) constant on 0; (route, class) pairs with constant w: 0 of 136; classes containing no residual pair: 0
+M =   5: populated classes   24; w(Frey) constant on 0; w(Frey twist) constant on 0; (route, class) pairs with constant w: 0 of 408; classes containing no residual pair: 17
+M =   7: populated classes   48; w(Frey) constant on 0; w(Frey twist) constant on 0; (route, class) pairs with constant w: 0 of 816; classes containing no residual pair: 37
+M =  15: populated classes  192; w(Frey) constant on 0; w(Frey twist) constant on 0; (route, class) pairs with constant w: 0 of 3264; classes containing no residual pair: 181
+M =  21: populated classes  384; w(Frey) constant on 0; w(Frey twist) constant on 0; (route, class) pairs with constant w: 0 of 6528; classes containing no residual pair: 372
+M =  35: populated classes 1152; w(Frey) constant on 0; w(Frey twist) constant on 0; (route, class) pairs with constant w: 0 of 19584; classes containing no residual pair: 1140
+M = 105: populated classes    0; w(Frey) constant on 0; w(Frey twist) constant on 0; (route, class) pairs with constant w: 0 of 0; classes containing no residual pair: 0
+M =  24: populated classes  256; w(Frey) constant on 0; w(Frey twist) constant on 0; (route, class) pairs with constant w: 0 of 4352; classes containing no residual pair: 244
+M =  40: populated classes  768; w(Frey) constant on 0; w(Frey twist) constant on 0; (route, class) pairs with constant w: 0 of 13056; classes containing no residual pair: 757
+M =  56: populated classes 1177; w(Frey) constant on 0; w(Frey twist) constant on 0; (route, class) pairs with constant w: 0 of 20009; classes containing no residual pair: 1167
+M = 120: populated classes    0; w(Frey) constant on 0; w(Frey twist) constant on 0; (route, class) pairs with constant w: 0 of 0; classes containing no residual pair: 0
+# matches

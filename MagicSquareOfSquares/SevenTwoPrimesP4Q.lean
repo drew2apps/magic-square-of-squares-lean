@@ -23,7 +23,8 @@ Written by an AI model (Claude, agent K3 of run 16); not read by a person.
 * `endgame2a_82`, `endgame2b_82`: the end games for `K = 8`, `L = 2`.
 * `seven_p4q : SevenTwoPrimeBounded 4 1`: no hourglass has a centre root `m·p^k·q` with `k ≤ 4`.
 * `seven_sum_le_five`: `SevenTwoPrimeBounded k l` for every `k + l ≤ 5` other than `(3, 2)` and
-  `(2, 3)` (those two, finite checks in the written Theorem Hg5, are not formalised).
+  `(2, 3)` (those two are not done here: they are `seven_p3q2` of `SevenTwoPrimesP3Q2.lean`, with the
+  kernel-checked finite check of `SevenTwoPrimesCert64.lean`; `seven_hg5` there covers every `k + l ≤ 5`).
 
 **This proves nothing open.** These are necessary conditions on a hypothetical hourglass.
 -/

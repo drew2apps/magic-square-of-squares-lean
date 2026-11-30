@@ -1,0 +1,8 @@
+Written by an AI model, not read by a person.
+m = 4: 6 tensors; degrees of the numerators: [14]
+order of vanishing of the numerators at the eight triple points: [3, 3, 3, 3, 3, 3, 3, 3]  (denominator: order 6; so the homogeneous degree of the tensor there is >= -3, and nu = 4*degree + 3m >= 0)
+minor of the tensors [1, 2, 3, 4, 5]: total degree 60 = (multiplicities of the nine lines [6, 6, 6, 6, 6, 6, 6, 6, 6], sum 54) + residual of degree 6
+minor of the tensors [2, 3, 4, 5, 6]: total degree 60 = (multiplicities of the nine lines [6, 6, 6, 6, 6, 6, 6, 6, 6], sum 54) + residual of degree 6
+minor of the tensors [1, 2, 3, 4, 6]: total degree 60 = (multiplicities of the nine lines [6, 6, 6, 6, 6, 6, 6, 6, 6], sum 54) + residual of degree 6
+gcd of the residual polynomials: total degree 0
+# matches

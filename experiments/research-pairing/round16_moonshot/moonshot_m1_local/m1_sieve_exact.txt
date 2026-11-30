@@ -1,0 +1,17 @@
+Written by an AI model, not read by a person.
+complete: config prodB, 300000000 < m <= 400000000
+complete: config prodA, 300000000 < m <= 400000000
+coprime survivors of the 187 table primes: 1
+ratio (376037264, 192464677): degenerate False
+   m        = 2^4 * 23502329
+   n        = 29 * 53 * 125221
+   m-n      = 11 * 401 * 41617
+   m+n      = 3 * 7 * 41 * 660281
+   m^2+n^2  = 5^2 * 7137867032372801
+   Q1       = 16737139073191996824293761793488273
+   Q2       = 13 * 93398872496689 * 38667319971592789861
+   bad primes above 7 failing the four-class closed forms LG-C: [(125221, 'n')]
+   bad primes above 7 failing the five-class closed forms M1-C5: [(29, 'n'), (53, 'n'), (125221, 'n')]
+   good primes failing (p = 1 mod 4 below 67,583, p = 7 mod 8 below 1154): [1949]
+ratios passing every prime: 0
+# matches

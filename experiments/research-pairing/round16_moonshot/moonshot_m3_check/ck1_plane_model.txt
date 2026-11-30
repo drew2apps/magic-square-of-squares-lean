@@ -1,0 +1,18 @@
+Written by an AI model, not read by a person.
+1. dimension of the space of 3x3 magic squares (entries, common sum free): 3
+   Lucas square (E-b, E+a+b, E-a / E-a+b, E, E+a-b / E+a, E-a-b, E+b): all eight sums equal 3E: True
+   its nine entries are exactly the nine forms E + i*alpha + j*beta, i, j in {-1,0,1}: True
+   position in the square of the cell (i,j): {'(-1, -1)': 'edge', '(-1, 0)': 'corner', '(-1, 1)': 'edge', '(0, -1)': 'corner', '(0, 0)': 'centre', '(0, 1)': 'corner', '(1, -1)': 'edge', '(1, 0)': 'corner', '(1, 1)': 'edge'}
+2. independent linear relations among the nine cells (= quadrics x_c^2 through V): 6
+3. points on two or more cell lines: 20; on exactly two: 12; on exactly three: 8; on four or more: 0
+   the eight triples are the eight lines of the 3x3 grid of indices: True
+   on the centre line E = 0 (the line at infinity of the chart E = 1): 4 special points, of multiplicities [3, 3, 3, 3]
+   special points per cell line (multiplicities): {'(-1, -1)': [2, 2, 3, 3, 3], '(-1, 0)': [2, 2, 2, 2, 3, 3], '(-1, 1)': [2, 2, 3, 3, 3], '(0, -1)': [2, 2, 2, 2, 3, 3], '(0, 0)': [3, 3, 3, 3], '(0, 1)': [2, 2, 2, 2, 3, 3], '(1, -1)': [2, 2, 3, 3, 3], '(1, 0)': [2, 2, 2, 2, 3, 3], '(1, 1)': [2, 2, 3, 3, 3]}
+4. rank of the Jacobian (6 = smooth): no coordinate zero: 6; one zero: [6]; over the 12 double points: [6]; over the 8 triple points: [5]
+5. at each triple point the third form is lam*l1 + mu*l2 with (lam, mu) = [(-1, 2)] -> local equation z3^2 = lam z1^2 + mu z2^2 with lam*mu != 0 (an ordinary double point): True
+6. points of V over a general point: 2^8 = 256; over a general point of a cell line: 128; over a double point: 64 each (smooth points); over a triple point: 2^6/2 = 32 each; nodes in all: 8 * 32 = 256
+   the stabiliser of a point with exactly one zero coordinate is the sign change of that coordinate: ramification index 2 along each of the nine curves x_c = 0
+7. projective symmetries of the arrangement of the nine lines: 8 (with the 2^8 sign changes: 2048 automorphisms of V of this kind)
+   orbit of the line alpha = 0 (as (c0:c1:c2)): [(0, 0, 1), (0, 1, 0)]
+   orbit of the line alpha + beta = 0: [(0, 1, -1), (0, 1, 1)]
+# matches

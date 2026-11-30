@@ -4,7 +4,9 @@ import LeanRank.LemmaDReduction
 # `E1` over the number field `ℚ(√2)` as a Mathlib Weierstrass curve
 
 Written by an AI model (Claude, made by Anthropic) on 25 November 2026 (UTC); not read by a person.
-Experiment, not counted in the census.
+Experiment; since run 17 also in the import closure of the end-to-end proofs of
+`NoMSS991Final.lean` and `NoMSS719.lean`, on which the census counts (991,263), (627,364), (719,161) and (440,279)
+as closed (`docs/DECISIONS.md`).
 
 `Q2 = ℚ⟮√2⟯ ⊆ ℝ` (a Mathlib `IntermediateField`, with a `NumberField` instance), `s2 = √2 ∈ Q2`, and
 `E1K : y² = x³ + 8(2 + √2)x² − 8(2 + √2)²x` as a `WeierstrassCurve.Affine Q2`. `E1PointsK` says that every

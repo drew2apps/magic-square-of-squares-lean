@@ -1,0 +1,47 @@
+omega_3 homogenisation matches chart formula (without the common sqrt factor): True
+
+(a) omega_4, independent ord routine:
+   triple ((-1, -1), (-1, 0), (-1, 1)) [0, 1, 2, 3, 4]
+   triple ((-1, -1), (0, -1), (1, -1)) [0, 1, 2, 3, 4]
+   triple ((-1, -1), (0, 0), (1, 1)) [0, 1, 2, 3, 4]
+   triple ((-1, 0), (0, 0), (1, 0)) [0, 1, 2, 3, 4]
+   triple ((-1, 1), (0, 0), (1, -1)) [0, 1, 2, 3, 4]
+   triple ((-1, 1), (0, 1), (1, 1)) [0, 1, 2, 3, 4]
+   triple ((0, -1), (0, 0), (0, 1)) [0, 1, 2, 3, 4]
+   triple ((1, -1), (1, 0), (1, 1)) [0, 1, 2, 3, 4]
+   failures: 0
+
+(b) omega_3 (character = 4 corner cells):
+   line (-1, -1) (corner: False): ord_w [1, 0, 1, 0]
+   line (-1, 0) (corner: True): ord_w [2, 1, 0, 1]
+   line (-1, 1) (corner: False): ord_w [1, 0, 1, 0]
+   line (0, -1) (corner: True): ord_w [2, 1, 0, 1]
+   line (0, 0) (corner: False): ord_w [1, 2, 1, 0]
+   line (0, 1) (corner: True): ord_w [2, 1, 0, 1]
+   line (1, -1) (corner: False): ord_w [1, 0, 1, 0]
+   line (1, 0) (corner: True): ord_w [2, 1, 0, 1]
+   line (1, 1) (corner: False): ord_w [1, 0, 1, 0]
+   double (-1, -1),(0, 1): regular True
+   double (-1, -1),(1, 0): regular True
+   double (-1, 0),(0, -1): regular True
+   double (-1, 0),(0, 1): regular True
+   double (-1, 0),(1, -1): regular True
+   double (-1, 0),(1, 1): regular True
+   double (-1, 1),(0, -1): regular True
+   double (-1, 1),(1, 0): regular True
+   double (0, -1),(1, 0): regular True
+   double (0, -1),(1, 1): regular True
+   double (0, 1),(1, -1): regular True
+   double (0, 1),(1, 0): regular True
+   triple ((-1, -1), (-1, 0), (-1, 1)) at [1, 1, 0]: ord_t [0, None, 2, 3]  -> pole order along E_p = 0
+   triple ((-1, -1), (0, -1), (1, -1)) at [1, 0, 1]: ord_t [0, None, 2, 3]  -> pole order along E_p = 0
+   triple ((-1, -1), (0, 0), (1, 1)) at [0, 1, -1]: ord_t [-1, 0, 1, 2]  -> pole order along E_p = 1
+   triple ((-1, 0), (0, 0), (1, 0)) at [0, 0, 1]: ord_t [1, 2, None, 4]  -> pole order along E_p = 0
+   triple ((-1, 1), (0, 0), (1, -1)) at [0, 1, 1]: ord_t [-1, 0, 1, 2]  -> pole order along E_p = 1
+   triple ((-1, 1), (0, 1), (1, 1)) at [1, 0, -1]: ord_t [0, None, 2, 3]  -> pole order along E_p = 0
+   triple ((0, -1), (0, 0), (0, 1)) at [0, 1, 0]: ord_t [1, 2, None, 4]  -> pole order along E_p = 0
+   triple ((1, -1), (1, 0), (1, 1)) at [1, -1, 0]: ord_t [0, None, 2, 3]  -> pole order along E_p = 0
+
+(c) negative control omega_4 * E/(E+al):
+   line (1, 0): ord_w [0, -1, -2, -1, -2]
+   line (0, 0): ord_w [4, 3, 4, 3, 2]

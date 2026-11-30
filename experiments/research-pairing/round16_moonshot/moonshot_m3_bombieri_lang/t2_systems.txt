@@ -1,0 +1,11 @@
+Written by an AI model, not read by a person.
+graphs lie on the forms: True
+type 08, (a,a): tangent to all four graphs, irreducible: Groebner basis is [1]: True
+type LU, (a,a): tangent to all four graphs, irreducible: Groebner basis is [1]: True
+form 0 through both crossing points (pencil (lam, 0, 0, 1), det = lam), tangent to both graphs of 8: degrees of the two discriminants in lam: 1, 1; gcd = lam; every root of the gcd is a root of det (reducible member): True
+form 8 through both crossing points (pencil (0, lam, 1, 0), det = -lam), tangent to both graphs of 0: degrees of the two discriminants in lam: 1, 1; gcd = lam; every root of the gcd is a root of det (reducible member): True
+form L through both crossing points (pencil (lam, 1, 1, lam), det = (lam - 1)*(lam + 1)), tangent to both graphs of U: degrees of the two discriminants in lam: 2, 2; gcd = (lam - 1)*(lam + 1); every root of the gcd is a root of det (reducible member): True
+  member lam = oo of the pencil of L (t = x): discriminants with the graphs of U: [-16*I, 16*I]
+form U through both crossing points (pencil (lam, 1, -1, -lam), det = -(lam - 1)*(lam + 1)), tangent to both graphs of L: degrees of the two discriminants in lam: 2, 2; gcd = (lam - 1)*(lam + 1); every root of the gcd is a root of det (reducible member): True
+  member lam = oo of the pencil of U (t = -x): discriminants with the graphs of L: [-16*I, 16*I]
+# matches

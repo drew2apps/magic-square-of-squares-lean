@@ -1,0 +1,13 @@
+Written by an AI model, not read by a person.
+computed tensor / closed form = -1 (a constant: True)
+W on the line (a0 + pp s, b0 + qq s): [pp*qq*(pp - qq)*(pp + qq), a0**3*qq**3 - 3*a0**2*b0*pp*qq**2 + 3*a0*b0**2*pp**2*qq - a0*qq**3 - b0**3*pp**3 + b0*pp**3]
+direction (0,1): constant term a0*(a0 - 1)*(a0 + 1)
+direction (1,0): constant term -b0*(b0 - 1)*(b0 + 1)
+direction (1,1): constant term (a0 - b0)*(a0 - b0 - 1)*(a0 - b0 + 1)
+direction (1,-1): constant term -(a0 + b0)*(a0 + b0 - 1)*(a0 + b0 + 1)
+so the linear leaves are a = 0, +-1; b = 0, +-1; a - b = 0, +-1; a + b = 0, +-1 (twelve lines: the eight lines of the cells other than the centre, and the four lines a = 0, b = 0, a = +-b)
+d/da of I along solutions: numerator modulo the cubic G(a, b, p) is zero: True
+discriminant of G in p: -27*a**2*b**2*(a - b - 1)*(a - b + 1)*(a + b - 1)*(a + b + 1)
+nu of omega_3 at the triple points (a,b) = (1,0), (-1,0), (0,1), (0,-1); (E:al:be) = (0:1:0), (0:1:1), (0:1:-1); (0:0:1): [3, 3, 3, 3, 5, 1, 1, 5]   (regular along the exceptional curves iff nu >= 3)
+resultant in p of the numerators of omega_3 and omega_4: 27*a**2*b**2*(a - 1)*(a + 1)*(b - 1)*(b + 1)*(a - b - 1)**2*(a - b + 1)**2*(a + b - 1)**2*(a + b + 1)**2
+# matches

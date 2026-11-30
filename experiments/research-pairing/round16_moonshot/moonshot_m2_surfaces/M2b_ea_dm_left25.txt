@@ -1,0 +1,155 @@
+Written by an AI model, not read by a person.
+## (r, s) = (23, 20), ratio (920, 129): PARI upper bound for rank E_a is 2: ea_dm.py not called
+## (r, s) = (23, 20), ratio (1049, 791): CLOSED by ea_dm.py
+   (3) complete 2-descent: bad primes [2, 3, 5, 7, 23, 43, 113, 929, 1049], dim Sel^2 = 3; Cassels-Tate pairing of rank 0 (symmetric, alternating, the same with other tangent points, point images in its kernel) => rank <= 1; the Kummer image of G is outside that 
+   (6) G saturated at 2 (Kummer image) and at every odd prime <= 97 (auxiliary primes up to 1861) => G generates E_a(Q) mod torsion
+   (7) |(a^2 - a'^2) hhat(G)| <= B + U + 2 log c <= 269.873; |a| != |a'| => max(|a|, |a'|) <= 39; 160 candidate X (listing and |a| = |a'| roots)
+   t with X/c a square: 3; points of C among them: t=0 (a=2); non-degenerate points of C: none
+   five forms square at: t=0 degenerate; SOLUTION: none
+   => every t with F0, F8, F4, L, U square at (1049,791) is degenerate (t in {0, +-1, infinity}); so also at the partner (920, 129) for t != 1 (G1.partner_forms / partner_forms_half in Lean assume t - 1 != 0), and t = 1 is degenerate
+## (r, s) = (25, 24), ratio (1200, 49): PARI upper bound for rank E_a is 4: ea_dm.py not called
+## (r, s) = (25, 24), ratio (1249, 1151): PARI upper bound for rank E_a is 3: ea_dm.py not called
+## (r, s) = (56, 5), ratio (3111, 560): CLOSED by ea_dm.py
+   (3) complete 2-descent: bad primes [2, 3, 5, 7, 17, 29, 61, 109, 2551, 3671], dim Sel^2 = 3; Cassels-Tate pairing of rank 0 (symmetric, alternating, the same with other tangent points, point images in its kernel) => rank <= 1; the Kummer image of G is outside 
+   (6) G saturated at 2 (Kummer image) and at every odd prime <= 97 (auxiliary primes up to 1759) => G generates E_a(Q) mod torsion
+   (7) |(a^2 - a'^2) hhat(G)| <= B + U + 2 log c <= 301.160; |a| != |a'| => max(|a|, |a'|) <= 18; 75 candidate X (listing and |a| = |a'| roots)
+   t with X/c a square: 3; points of C among them: t=-1 (a=1 and |a|=|a'|), t=1 (a=1 and |a|=|a'|); non-degenerate points of C: none
+   five forms square at: t=-1 degenerate, t=1 degenerate; SOLUTION: none
+   => every t with F0, F8, F4, L, U square at (3111,560) is degenerate (t in {0, +-1, infinity}); so also at the partner (3671, 2551) for t != 1 (G1.partner_forms / partner_forms_half in Lean assume t - 1 != 0), and t = 1 is degenerate
+## (r, s) = (56, 5), ratio (3671, 2551): CLOSED by ea_dm.py
+   (3) complete 2-descent: bad primes [2, 3, 5, 7, 17, 29, 61, 109, 2551, 3671], dim Sel^2 = 3; Cassels-Tate pairing of rank 0 (symmetric, alternating, the same with other tangent points, point images in its kernel) => rank <= 1; the Kummer image of G is outside 
+   (6) G saturated at 2 (Kummer image) and at every odd prime <= 97 (auxiliary primes up to 1471) => G generates E_a(Q) mod torsion
+   (7) |(a^2 - a'^2) hhat(G)| <= B + U + 2 log c <= 315.601; |a| != |a'| => max(|a|, |a'|) <= 39; 160 candidate X (listing and |a| = |a'| roots)
+   t with X/c a square: 3; points of C among them: t=0 (a=2); non-degenerate points of C: none
+   five forms square at: t=0 degenerate; SOLUTION: none
+   => every t with F0, F8, F4, L, U square at (3671,2551) is degenerate (t in {0, +-1, infinity}); so also at the partner (3111, 560) for t != 1 (G1.partner_forms / partner_forms_half in Lean assume t - 1 != 0), and t = 1 is degenerate
+## (r, s) = (56, 39), ratio (4368, 1615): PARI upper bound for rank E_a is 3: ea_dm.py not called
+## (r, s) = (56, 39), ratio (5983, 2753): PARI upper bound for rank E_a is 3: ea_dm.py not called
+## (r, s) = (57, 16), ratio (2993, 1824): PARI upper bound for rank E_a is 3: ea_dm.py not called
+## (r, s) = (57, 16), ratio (4817, 1169): CLOSED by ea_dm.py
+   (3) complete 2-descent: bad primes [2, 3, 5, 7, 19, 41, 73, 167, 701, 4817], dim Sel^2 = 7; Cassels-Tate pairing of rank 4 (symmetric, alternating, the same with other tangent points, point images in its kernel) => rank <= 1; the Kummer image of G is outside t
+   (6) G saturated at 2 (Kummer image) and at every odd prime <= 97 (auxiliary primes up to 2161) => G generates E_a(Q) mod torsion
+   (7) |(a^2 - a'^2) hhat(G)| <= B + U + 2 log c <= 319.064; |a| != |a'| => max(|a|, |a'|) <= 38; 156 candidate X (listing and |a| = |a'| roots)
+   t with X/c a square: 3; points of C among them: t=0 (a=2); non-degenerate points of C: none
+   five forms square at: t=0 degenerate; SOLUTION: none
+   => every t with F0, F8, F4, L, U square at (4817,1169) is degenerate (t in {0, +-1, infinity}); so also at the partner (2993, 1824) for t != 1 (G1.partner_forms / partner_forms_half in Lean assume t - 1 != 0), and t = 1 is degenerate
+## (r, s) = (61, 54), ratio (6588, 805): PARI upper bound for rank E_a is 3: ea_dm.py not called
+## (r, s) = (61, 54), ratio (7393, 5783): PARI upper bound for rank E_a is 2: ea_dm.py not called
+## (r, s) = (61, 58), ratio (7076, 357): CLOSED by ea_dm.py
+   (3) complete 2-descent: bad primes [2, 3, 5, 7, 13, 17, 29, 61, 109, 6719, 7433], dim Sel^2 = 3; Cassels-Tate pairing of rank 0 (symmetric, alternating, the same with other tangent points, point images in its kernel) => rank <= 1; the Kummer image of G is outs
+   (6) G saturated at 2 (Kummer image) and at every odd prime <= 97 (auxiliary primes up to 2579) => G generates E_a(Q) mod torsion
+   (7) |(a^2 - a'^2) hhat(G)| <= B + U + 2 log c <= 326.263; |a| != |a'| => max(|a|, |a'|) <= 18; 75 candidate X (listing and |a| = |a'| roots)
+   t with X/c a square: 3; points of C among them: t=-1 (a=1 and |a|=|a'|), t=1 (a=1 and |a|=|a'|); non-degenerate points of C: none
+   five forms square at: t=-1 degenerate, t=1 degenerate; SOLUTION: none
+   => every t with F0, F8, F4, L, U square at (7076,357) is degenerate (t in {0, +-1, infinity}); so also at the partner (7433, 6719) for t != 1 (G1.partner_forms / partner_forms_half in Lean assume t - 1 != 0), and t = 1 is degenerate
+## (r, s) = (61, 58), ratio (7433, 6719): CLOSED by ea_dm.py
+   (3) complete 2-descent: bad primes [2, 3, 5, 7, 13, 17, 29, 61, 109, 6719, 7433], dim Sel^2 = 5; Cassels-Tate pairing of rank 2 (symmetric, alternating, the same with other tangent points, point images in its kernel) => rank <= 1; the Kummer image of G is outs
+   (6) G saturated at 2 (Kummer image) and at every odd prime <= 97 (auxiliary primes up to 797) => G generates E_a(Q) mod torsion
+   (7) |(a^2 - a'^2) hhat(G)| <= B + U + 2 log c <= 343.099; |a| != |a'| => max(|a|, |a'|) <= 39; 160 candidate X (listing and |a| = |a'| roots)
+   t with X/c a square: 3; points of C among them: t=0 (a=2); non-degenerate points of C: none
+   five forms square at: t=0 degenerate; SOLUTION: none
+   => every t with F0, F8, F4, L, U square at (7433,6719) is degenerate (t in {0, +-1, infinity}); so also at the partner (7076, 357) for t != 1 (G1.partner_forms / partner_forms_half in Lean assume t - 1 != 0), and t = 1 is degenerate
+## (r, s) = (64, 57), ratio (7296, 847): PARI upper bound for rank E_a is 2: ea_dm.py not called
+## (r, s) = (64, 57), ratio (8143, 6449): CLOSED by ea_dm.py
+   (3) complete 2-descent: bad primes [2, 3, 5, 7, 11, 13, 17, 19, 113, 479, 6449], dim Sel^2 = 5; Cassels-Tate pairing of rank 2 (symmetric, alternating, the same with other tangent points, point images in its kernel) => rank <= 1; the Kummer image of G is outsi
+   (6) G saturated at 2 (Kummer image) and at every odd prime <= 97 (auxiliary primes up to 1171) => G generates E_a(Q) mod torsion
+   (7) |(a^2 - a'^2) hhat(G)| <= B + U + 2 log c <= 346.036; |a| != |a'| => max(|a|, |a'|) <= 39; 160 candidate X (listing and |a| = |a'| roots)
+   t with X/c a square: 3; points of C among them: t=0 (a=2); non-degenerate points of C: none
+   five forms square at: t=0 degenerate; SOLUTION: none
+   => every t with F0, F8, F4, L, U square at (8143,6449) is degenerate (t in {0, +-1, infinity}); so also at the partner (7296, 847) for t != 1 (G1.partner_forms / partner_forms_half in Lean assume t - 1 != 0), and t = 1 is degenerate
+## (r, s) = (69, 68), ratio (9384, 137): CLOSED by ea_dm.py
+   (3) complete 2-descent: bad primes [2, 3, 5, 7, 17, 23, 137, 1321, 1877, 9521], dim Sel^2 = 5; Cassels-Tate pairing of rank 2 (symmetric, alternating, the same with other tangent points, point images in its kernel) => rank <= 1; the Kummer image of G is outsid
+   (6) G saturated at 2 (Kummer image) and at every odd prime <= 97 (auxiliary primes up to 3943) => G generates E_a(Q) mod torsion
+   (7) |(a^2 - a'^2) hhat(G)| <= B + U + 2 log c <= 331.731; |a| != |a'| => max(|a|, |a'|) <= 18; 75 candidate X (listing and |a| = |a'| roots)
+   t with X/c a square: 3; points of C among them: t=-1 (a=1 and |a|=|a'|), t=1 (a=1 and |a|=|a'|); non-degenerate points of C: none
+   five forms square at: t=-1 degenerate, t=1 degenerate; SOLUTION: none
+   => every t with F0, F8, F4, L, U square at (9384,137) is degenerate (t in {0, +-1, infinity}); so also at the partner (9521, 9247) for t != 1 (G1.partner_forms / partner_forms_half in Lean assume t - 1 != 0), and t = 1 is degenerate
+## (r, s) = (69, 68), ratio (9521, 9247): PARI upper bound for rank E_a is 3: ea_dm.py not called
+## (r, s) = (70, 17), ratio (4611, 2380): PARI upper bound for rank E_a is 2: ea_dm.py not called
+## (r, s) = (70, 17), ratio (6991, 2231): CLOSED by ea_dm.py
+   (3) complete 2-descent: bad primes [2, 3, 5, 7, 17, 23, 29, 53, 97, 5189, 6991], dim Sel^2 = 3; Cassels-Tate pairing of rank 0 (symmetric, alternating, the same with other tangent points, point images in its kernel) => rank <= 1; the Kummer image of G is outsi
+   (6) G saturated at 2 (Kummer image) and at every odd prime <= 97 (auxiliary primes up to 3181) => G generates E_a(Q) mod torsion
+   (7) |(a^2 - a'^2) hhat(G)| <= B + U + 2 log c <= 334.235; |a| != |a'| => max(|a|, |a'|) <= 38; 156 candidate X (listing and |a| = |a'| roots)
+   t with X/c a square: 3; points of C among them: t=0 (a=2); non-degenerate points of C: none
+   five forms square at: t=0 degenerate; SOLUTION: none
+   => every t with F0, F8, F4, L, U square at (6991,2231) is degenerate (t in {0, +-1, infinity}); so also at the partner (4611, 2380) for t != 1 (G1.partner_forms / partner_forms_half in Lean assume t - 1 != 0), and t = 1 is degenerate
+## (r, s) = (73, 40), ratio (5840, 3729): PARI upper bound for rank E_a is 2: ea_dm.py not called
+## (r, s) = (73, 40), ratio (9569, 2111): PARI upper bound for rank E_a is 3: ea_dm.py not called
+## (r, s) = (84, 53), ratio (8904, 4247): CLOSED by ea_dm.py
+   (3) complete 2-descent: bad primes [2, 3, 5, 7, 31, 53, 137, 1973, 4657, 13151], dim Sel^2 = 9; Cassels-Tate pairing of rank 6 (symmetric, alternating, the same with other tangent points, point images in its kernel) => rank <= 1; the Kummer image of G is outsi
+   (6) G saturated at 2 (Kummer image) and at every odd prime <= 97 (auxiliary primes up to 1223) => G generates E_a(Q) mod torsion
+   (7) |(a^2 - a'^2) hhat(G)| <= B + U + 2 log c <= 345.247; |a| != |a'| => max(|a|, |a'|) <= 18; 75 candidate X (listing and |a| = |a'| roots)
+   t with X/c a square: 3; points of C among them: t=-1 (a=1 and |a|=|a'|), t=1 (a=1 and |a|=|a'|); non-degenerate points of C: none
+   five forms square at: t=-1 degenerate, t=1 degenerate; SOLUTION: none
+   => every t with F0, F8, F4, L, U square at (8904,4247) is degenerate (t in {0, +-1, infinity}); so also at the partner (13151, 4657) for t != 1 (G1.partner_forms / partner_forms_half in Lean assume t - 1 != 0), and t = 1 is degenerate
+## (r, s) = (84, 53), ratio (13151, 4657): CLOSED by ea_dm.py
+   (3) complete 2-descent: bad primes [2, 3, 5, 7, 31, 53, 137, 1973, 4657, 13151], dim Sel^2 = 5; Cassels-Tate pairing of rank 2 (symmetric, alternating, the same with other tangent points, point images in its kernel) => rank <= 1; the Kummer image of G is outsi
+   (6) G saturated at 2 (Kummer image) and at every odd prime <= 97 (auxiliary primes up to 1447) => G generates E_a(Q) mod torsion
+   (7) |(a^2 - a'^2) hhat(G)| <= B + U + 2 log c <= 358.188; |a| != |a'| => max(|a|, |a'|) <= 38; 156 candidate X (listing and |a| = |a'| roots)
+   t with X/c a square: 3; points of C among them: t=0 (a=2); non-degenerate points of C: none
+   five forms square at: t=0 degenerate; SOLUTION: none
+   => every t with F0, F8, F4, L, U square at (13151,4657) is degenerate (t in {0, +-1, infinity}); so also at the partner (8904, 4247) for t != 1 (G1.partner_forms / partner_forms_half in Lean assume t - 1 != 0), and t = 1 is degenerate
+## (r, s) = (85, 22), ratio (6741, 3740): CLOSED by ea_dm.py
+   (3) complete 2-descent: bad primes [2, 3, 5, 7, 11, 13, 17, 47, 107, 223, 593, 3001], dim Sel^2 = 5; Cassels-Tate pairing of rank 2 (symmetric, alternating, the same with other tangent points, point images in its kernel) => rank <= 1; the Kummer image of G is 
+   (6) G saturated at 2 (Kummer image) and at every odd prime <= 97 (auxiliary primes up to 1301) => G generates E_a(Q) mod torsion
+   (7) |(a^2 - a'^2) hhat(G)| <= B + U + 2 log c <= 336.015; |a| != |a'| => max(|a|, |a'|) <= 18; 75 candidate X (listing and |a| = |a'| roots)
+   t with X/c a square: 3; points of C among them: t=-1 (a=1 and |a|=|a'|), t=1 (a=1 and |a|=|a'|); non-degenerate points of C: none
+   five forms square at: t=-1 degenerate, t=1 degenerate; SOLUTION: none
+   => every t with F0, F8, F4, L, U square at (6741,3740) is degenerate (t in {0, +-1, infinity}); so also at the partner (10481, 3001) for t != 1 (G1.partner_forms / partner_forms_half in Lean assume t - 1 != 0), and t = 1 is degenerate
+## (r, s) = (85, 22), ratio (10481, 3001): PARI upper bound for rank E_a is 2: ea_dm.py not called
+## (r, s) = (90, 17), ratio (7811, 3060): PARI upper bound for rank E_a is 2: ea_dm.py not called
+## (r, s) = (90, 17), ratio (10871, 4751): PARI upper bound for rank E_a is 2: ea_dm.py not called
+## (r, s) = (93, 4), ratio (8633, 744): PARI upper bound for rank E_a is 2: ea_dm.py not called
+## (r, s) = (93, 4), ratio (9377, 7889): CLOSED by ea_dm.py
+   (3) complete 2-descent: bad primes [2, 3, 5, 7, 23, 31, 89, 97, 1733, 9377], dim Sel^2 = 5; Cassels-Tate pairing of rank 2 (symmetric, alternating, the same with other tangent points, point images in its kernel) => rank <= 1; the Kummer image of G is outside t
+   (6) G saturated at 2 (Kummer image) and at every odd prime <= 97 (auxiliary primes up to 1163) => G generates E_a(Q) mod torsion
+   (7) |(a^2 - a'^2) hhat(G)| <= B + U + 2 log c <= 351.591; |a| != |a'| => max(|a|, |a'|) <= 39; 160 candidate X (listing and |a| = |a'| roots)
+   t with X/c a square: 3; points of C among them: t=0 (a=2); non-degenerate points of C: none
+   five forms square at: t=0 degenerate; SOLUTION: none
+   => every t with F0, F8, F4, L, U square at (9377,7889) is degenerate (t in {0, +-1, infinity}); so also at the partner (8633, 744) for t != 1 (G1.partner_forms / partner_forms_half in Lean assume t - 1 != 0), and t = 1 is degenerate
+## (r, s) = (100, 39), ratio (8479, 7800): CLOSED by ea_dm.py
+   (3) complete 2-descent: bad primes [2, 3, 5, 7, 13, 41, 61, 73, 97, 139, 223, 281], dim Sel^2 = 5; Cassels-Tate pairing of rank 2 (symmetric, alternating, the same with other tangent points, point images in its kernel) => rank <= 1; the Kummer image of G is ou
+   (6) G saturated at 2 (Kummer image) and at every odd prime <= 97 (auxiliary primes up to 1249) => G generates E_a(Q) mod torsion
+   (7) |(a^2 - a'^2) hhat(G)| <= B + U + 2 log c <= 347.543; |a| != |a'| => max(|a|, |a'|) <= 19; 79 candidate X (listing and |a| = |a'| roots)
+   t with X/c a square: 3; points of C among them: t=-1 (a=1 and |a|=|a'|), t=1 (a=1 and |a|=|a'|); non-degenerate points of C: none
+   five forms square at: t=-1 degenerate, t=1 degenerate; SOLUTION: none
+   => every t with F0, F8, F4, L, U square at (8479,7800) is degenerate (t in {0, +-1, infinity}); so also at the partner (16279, 679) for t != 1 (G1.partner_forms / partner_forms_half in Lean assume t - 1 != 0), and t = 1 is degenerate
+## (r, s) = (100, 39), ratio (16279, 679): PARI upper bound for rank E_a is 2: ea_dm.py not called
+## (r, s) = (104, 25), ratio (10191, 5200): PARI upper bound for rank E_a is 2: ea_dm.py not called
+## (r, s) = (104, 25), ratio (15391, 4991): PARI upper bound for rank E_a is 2: ea_dm.py not called
+## (r, s) = (104, 33), ratio (9727, 6864): PARI upper bound for rank E_a is 3: ea_dm.py not called
+## (r, s) = (104, 33), ratio (16591, 2863): PARI upper bound for rank E_a is 2: ea_dm.py not called
+## (r, s) = (104, 61), ratio (12688, 7095): PARI upper bound for rank E_a is 3: ea_dm.py not called
+## (r, s) = (104, 61), ratio (19783, 5593): PARI upper bound for rank E_a is 3: ea_dm.py not called
+## (r, s) = (108, 41), ratio (9983, 8856): CLOSED by ea_dm.py
+   (3) complete 2-descent: bad primes [2, 3, 5, 7, 17, 23, 41, 67, 149, 157, 18839], dim Sel^2 = 3; Cassels-Tate pairing of rank 0 (symmetric, alternating, the same with other tangent points, point images in its kernel) => rank <= 1; the Kummer image of G is outs
+   (6) G saturated at 2 (Kummer image) and at every odd prime <= 97 (auxiliary primes up to 1433) => G generates E_a(Q) mod torsion
+   (7) |(a^2 - a'^2) hhat(G)| <= B + U + 2 log c <= 353.691; |a| != |a'| => max(|a|, |a'|) <= 19; 79 candidate X (listing and |a| = |a'| roots)
+   t with X/c a square: 3; points of C among them: t=-1 (a=1 and |a|=|a'|), t=1 (a=1 and |a|=|a'|); non-degenerate points of C: none
+   five forms square at: t=-1 degenerate, t=1 degenerate; SOLUTION: none
+   => every t with F0, F8, F4, L, U square at (9983,8856) is degenerate (t in {0, +-1, infinity}); so also at the partner (18839, 1127) for t != 1 (G1.partner_forms / partner_forms_half in Lean assume t - 1 != 0), and t = 1 is degenerate
+## (r, s) = (108, 41), ratio (18839, 1127): PARI upper bound for rank E_a is 2: ea_dm.py not called
+## (r, s) = (108, 67), ratio (14472, 7175): PARI upper bound for rank E_a is 2: ea_dm.py not called
+## (r, s) = (108, 67), ratio (21647, 7297): CLOSED by ea_dm.py
+   (3) complete 2-descent: bad primes [2, 3, 5, 7, 29, 41, 67, 557, 7297, 21647], dim Sel^2 = 5; Cassels-Tate pairing of rank 2 (symmetric, alternating, the same with other tangent points, point images in its kernel) => rank <= 1; the Kummer image of G is outside
+   (6) G saturated at 2 (Kummer image) and at every odd prime <= 97 (auxiliary primes up to 809) => G generates E_a(Q) mod torsion
+   (7) |(a^2 - a'^2) hhat(G)| <= B + U + 2 log c <= 376.352; |a| != |a'| => max(|a|, |a'|) <= 38; 156 candidate X (listing and |a| = |a'| roots)
+   t with X/c a square: 3; points of C among them: t=0 (a=2); non-degenerate points of C: none
+   five forms square at: t=0 degenerate; SOLUTION: none
+   => every t with F0, F8, F4, L, U square at (21647,7297) is degenerate (t in {0, +-1, infinity}); so also at the partner (14472, 7175) for t != 1 (G1.partner_forms / partner_forms_half in Lean assume t - 1 != 0), and t = 1 is degenerate
+## (r, s) = (113, 48), ratio (10848, 10465): PARI upper bound for rank E_a is 4: ea_dm.py not called
+## (r, s) = (113, 48), ratio (21313, 383): PARI upper bound for rank E_a is 4: ea_dm.py not called
+## (r, s) = (116, 21), ratio (13015, 4872): PARI upper bound for rank E_a is 3: ea_dm.py not called
+## (r, s) = (116, 21), ratio (17887, 8143): CLOSED by ea_dm.py
+   (3) complete 2-descent: bad primes [2, 3, 5, 7, 13, 17, 19, 29, 31, 137, 479, 577, 1069], dim Sel^2 = 3; Cassels-Tate pairing of rank 0 (symmetric, alternating, the same with other tangent points, point images in its kernel) => rank <= 1; the Kummer image of G
+   (6) G saturated at 2 (Kummer image) and at every odd prime <= 97 (auxiliary primes up to 953) => G generates E_a(Q) mod torsion
+   (7) |(a^2 - a'^2) hhat(G)| <= B + U + 2 log c <= 371.094; |a| != |a'| => max(|a|, |a'|) <= 38; 156 candidate X (listing and |a| = |a'| roots)
+   t with X/c a square: 3; points of C among them: t=0 (a=2); non-degenerate points of C: none
+   five forms square at: t=0 degenerate; SOLUTION: none
+   => every t with F0, F8, F4, L, U square at (17887,8143) is degenerate (t in {0, +-1, infinity}); so also at the partner (13015, 4872) for t != 1 (G1.partner_forms / partner_forms_half in Lean assume t - 1 != 0), and t = 1 is degenerate
+## (r, s) = (119, 8), ratio (14097, 1904): PARI upper bound for rank E_a is 2: ea_dm.py not called
+## (r, s) = (119, 8), ratio (16001, 12193): PARI upper bound for rank E_a is 3: ea_dm.py not called
+## (r, s) = (120, 71), ratio (17040, 9359): PARI upper bound for rank E_a is 4: ea_dm.py not called
+## (r, s) = (120, 71), ratio (26399, 7681): PARI upper bound for rank E_a is 2: ea_dm.py not called
+# pairs: 25; closed (at least one of the two ratios closed by ea_dm.py): 14; closed at both ratios: 3
+# matches

@@ -1,0 +1,34 @@
+Written by an AI model, not read by a person.
+four classes, q | Q1 , valuation even:   72 cases, table agrees in   72
+four classes, q | Q1 , valuation odd :  144 cases, table agrees in  144
+four classes, q | Q2 , valuation even:   72 cases, table agrees in   72
+four classes, q | Q2 , valuation odd :  144 cases, table agrees in  144
+four classes, q | S  , valuation even:  160 cases, table agrees in  160
+four classes, q | S  , valuation odd :  320 cases, table agrees in  312
+four classes, q | m  , valuation even:  336 cases, table agrees in  336
+four classes, q | m  , valuation odd :  672 cases, table agrees in  672
+four classes, q | m+n, valuation even:  336 cases, table agrees in  336
+four classes, q | m+n, valuation odd :  672 cases, table agrees in  672
+four classes, q | m-n, valuation even:  336 cases, table agrees in  336
+four classes, q | m-n, valuation odd :  672 cases, table agrees in  672
+four classes, q | n  , valuation even:  336 cases, table agrees in  336
+four classes, q | n  , valuation odd :  672 cases, table agrees in  672
+five classes, q | Q1 , valuation even:   72 cases, table agrees in   72
+five classes, q | Q1 , valuation odd :  144 cases, table agrees in  144
+five classes, q | Q2 , valuation even:   72 cases, table agrees in   72
+five classes, q | Q2 , valuation odd :  144 cases, table agrees in  144
+five classes, q | S  , valuation odd :  320 cases, table agrees in  320
+five classes, q | m  , valuation even:  336 cases, table agrees in  336
+five classes, q | m  , valuation odd :  672 cases, table agrees in  672
+five classes, q | m+n, valuation even:  336 cases, table agrees in  336
+five classes, q | m+n, valuation odd :  672 cases, table agrees in  672
+five classes, q | m-n, valuation even:  336 cases, table agrees in  336
+five classes, q | m-n, valuation odd :  672 cases, table agrees in  672
+five classes, q | n  , valuation even:  336 cases, table agrees in  336
+five classes, q | n  , valuation odd :  672 cases, table agrees in  672
+total 9728 (prime, ratio, tuple, four/five) cases with a table entry, agreement 9720
+disagreements by (classes, kind, q, valuation):
+   four classes, q | S  , q =  13, valuation 1: table says pass, exact test says fail (8 cases)
+no table entry (five classes, q | S, even valuation), by q mod 8: q = 1 (8): soluble 24 of 64; q = 5 (8): soluble 46 of 96
+every disagreement is at q = 13: True
+# matches

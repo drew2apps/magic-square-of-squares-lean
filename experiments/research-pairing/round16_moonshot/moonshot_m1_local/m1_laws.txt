@@ -1,0 +1,54 @@
+Written by an AI model, not read by a person.
+Part 1: the prime 7
+  four norms: points of P^1(F_7) with all norms non-zero squares, over the residues 2, 3, 4, 5: 0
+  five norms: points of P^1(F_7) with all norms non-zero squares, over the residues 2, 3, 4, 5: 0
+  residues with 7 | mn(m^2-n^2) that have such a point modulo 7 (four norms): 4 of 4
+Part 2: the first obstruction of the ratio, every coprime ratio with m <= 5000
+  primes with a row E: [7, 17, 23, 31, 41, 47, 79, 89, 103, 127, 137, 151]
+  coprime ratios: 7600457
+    first obstruction at 2   :  3799445  (0.4999)
+    first obstruction at 5   :  1013390  (0.1333)
+    first obstruction at 13  :   367740  (0.0484)
+    first obstruction at 7   :  1210344  (0.1592)
+    first obstruction at 17  :   537976  (0.0708)
+    first obstruction at 23  :   224392  (0.0295)
+    first obstruction at 31  :   223903  (0.0295)
+    first obstruction at 41  :    42686  (0.0056)
+    first obstruction at 47  :    30157  (0.0040)
+    first obstruction at 79  :    45412  (0.0060)
+    first obstruction at 89  :    14064  (0.0019)
+    first obstruction at 103 :     6974  (0.0009)
+    first obstruction at 127 :     5262  (0.0007)
+    first obstruction at 137 :     4690  (0.0006)
+    first obstruction at 151 :     3883  (0.0005)
+    25 or 169 divides m^2+n^2, decided by class_selmer.empty: 7115 ratios, 0 without a point at 5 or 13
+  ratios with points everywhere: 70139 (COMPLETE.md section 7: 68,616 + 1,523 = 70,139), of them degenerate 1523 (1,523)
+  killed at the level of the ratio: 7530318 of 7600457 = 0.9908
+Part 3: label classes of unit tuples at good primes p = 1 (mod 4), p < 200 (good residues allowing the class)
+  p    p mod 8  good   0000  0001  0010  0011  0100  0101  0110  0111
+  17   1        12        0     4     4     0     4     0     0     4
+  29   5        24        8     8     8     8     8     4     4     8
+  37   5        24       16     8     8    16     8     4     4     8
+  41   1        36        0    12    12    12    12     8     8    12
+  53   5        48        8    24    24     8    24    16    16    24
+  61   5        48       32    24    24    32    24    12    12    24
+  73   1        60        0    20    20    48    20    36    36    20
+  89   1        84       24    36    36    24    36    24    24    36
+  97   1        84       60    44    44    24    44    56    56    44
+  101  5        96       40    48    48    40    48    32    32    48
+  109  5        96       56    56    56    56    56    40    40    56
+  113  1        108      36    56    56    36    56    40    40    56
+  137  1        132      48    88    88    36    88    72    72    88
+  149  5        144      72    88    88    72    88    60    60    88
+  157  5        144     120    72    72   120    72    76    76    72
+  173  5        168     104   120   120   104   120    68    68   120
+  181  5        168     152   104   104   152   104    80    80   104
+  193  1        180      72   116   116   144   116   124   124   116
+  197  5        192     120   136   136   120   136    80    80   136
+  primes p < 200 at which 0000 is allowed at no good residue: [17, 41, 73]
+Part 4: valuations of the classes at the odd primes of mn(m^2-n^2) (exact_local, four forms)
+  q = 1 (mod 8): 60 (ratio, prime) cases with a local point, 60 with a class of odd valuation in the allowed set
+  q = 3 (mod 8): 60 (ratio, prime) cases with a local point, 0 with a class of odd valuation in the allowed set
+  q = 5 (mod 8): 60 (ratio, prime) cases with a local point, 0 with a class of odd valuation in the allowed set
+  q = 7 (mod 8): 60 (ratio, prime) cases with a local point, 60 with a class of odd valuation in the allowed set
+# matches

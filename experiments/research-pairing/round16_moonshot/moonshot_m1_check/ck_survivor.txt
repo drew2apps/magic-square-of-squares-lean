@@ -1,0 +1,10 @@
+Written by an AI model, not read by a person.
+factorisations of m, n, m-n, m+n, S, Q1, Q2 as printed in MOONSHOT_M1.md section 6 (probable primes): True
+primes below 70,000 tested exactly: 6935; primes at which tau+ and tau- differ: none
+four classes: failing bad primes below 70,000: []; failing good primes below 70,000: [1949]
+five classes: failing bad primes below 70,000: [5, 29, 53]; number of failing good primes below 70,000: 43 (first ten: [47, 61, 89, 101, 109, 149, 157, 167, 181, 197])
+bad primes tested exactly: 125221 (5 mod 8, (7/q) = -1): four FAIL, five FAIL; 660281 (1 mod 8, (7/q) = -1): four pass, five pass
+bad primes above 10^6, four classes, random search: 8-digit prime (1 mod 8, (7/q) = 1, (2/q) = 1): unit witness found; 16-digit prime (1 mod 8, (7/q) = 1, (2/q) = 1): unit witness found; 35-digit prime (1 mod 8, (7/q) = 1, (2/q) = 1): unit witness found; 14-digit prime (1 mod 8, (7/q) = 1, (2/q) = 1): unit witness found; 20-digit prime (5 mod 8, (7/q) = -1, (2/q) = -1): unit witness found
+the statement of M1-S1 ("fails at exactly one bad prime, 125221, and exactly one good prime, 1949", four classes) is reproduced for the primes tested: True
+five classes fail at 29 and 53 as stated: True
+# matches

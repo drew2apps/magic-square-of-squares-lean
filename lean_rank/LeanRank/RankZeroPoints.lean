@@ -5,7 +5,8 @@ import EllipticCurves.Mathlib.EllipticCurvePoint
 /-!
 # `E'(ℚ)` has exactly 8 points; Euler's `X⁴ + 14X²Y² + Y⁴ = Z²`; `E_B(ℚ)` has 4 points
 
-Written by an AI model; not read by a person.  Experiment, not counted.
+Written by an AI model; not read by a person.  Experiment; since run 16 also used by the end-to-end
+proof of `NoMSS195Final.lean`, on which the census counts (195,28) and (223,167) as closed (`docs/DECISIONS.md`).
 
 From `rank E'(ℚ) = 0` (`LeanRank.RankZero.finrank_eq_zero`) every point of
 `E' : y² = x(x − 12)(x − 16)` has finite order.  M. Stoll's reduction map at `5`

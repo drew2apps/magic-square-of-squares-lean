@@ -1,0 +1,19 @@
+Written by an AI model, not read by a person.
+## (3671, 2551), NR_step3.py
+ratio (3671,2551): |D_j| = [8, 8, 2, 64, 64], 524288 tuples
+  tuples left after each prime: 2:8192 3:2048 5:256 7:192 11:192 13:16 17:8 19:8 23:8 29:8 31:8 37:2 41:2 43:2 47:2 53:2 59:2 61:2 109:2
+  last prime that removes a tuple: 37
+  tuples left: 2
+  left == {tau_0, tau_infinity}, distinct: True;  delta_4 = i at tau_0 and 1 at tau_infinity (as NR-1 uses): True
+  repository, indep_class.py: tuples left 2; equal to the degenerate tuples: True; tuples: 3671, 2551, 1i, 1+1i, 1+1i | 2551i, 3671i, 1, 1+1i, 1+1i
+  repository, gauss_descent.py: tuples left 2 after primes up to 11941 (last change at p = 37); degenerate solutions present: kept
+  the two tuples of the own test and of indep_class.py are the same classes (products of entries are squares in Z[i]): True
+# matches
+## (3111, 560), indep_class.py
+  tuples left: 2
+  degenerate points [(1, 1), (-1, 1)], tuples:
+  left == the degenerate tuples (and these are distinct): True
+ALL: left == degenerate tuples for every ratio: True
+## (3111, 560), gauss_descent.py
+(3111,560): |D| = 64x64x2x8x8 = 524288, tuples left 2 after primes up to 11941 (last change at p = 37); degenerate solutions present: kept  [28.7 s]
+# matches

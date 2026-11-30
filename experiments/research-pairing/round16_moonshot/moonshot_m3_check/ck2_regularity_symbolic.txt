@@ -1,0 +1,52 @@
+Written by an AI model, not read by a person.
+Step 0: in the chart E = 1 the homogeneous numerators N4, N3 are the numerators of the report: True; degrees: N4 has degree 10 = deg(E^2 P8), N3*sqrt(P4) has degree 9 = deg(E P8)
+Part A: orders along X1 = 0 and X2 = 0 in the coordinates (X1, X2) = (x_c1/x_c3, x_c2/x_c3); 36 pairs
+  omega_4                pairs with a pole along X1 = 0 or X2 = 0: 0 of 36; regular at the points over 12 of 12 double points
+                         order along each of the nine ramification curves (all pairs containing it): {'(-1, -1)': [0], '(-1, 0)': [0], '(-1, 1)': [0], '(0, -1)': [0], '(0, 0)': [0], '(0, 1)': [0], '(1, -1)': [0], '(1, 0)': [0], '(1, 1)': [0]}
+  omega_3                pairs with a pole along X1 = 0 or X2 = 0: 0 of 36; regular at the points over 12 of 12 double points
+                         order along each of the nine ramification curves (all pairs containing it): {'(-1, -1)': [0], '(-1, 0)': [0], '(-1, 1)': [0], '(0, -1)': [0], '(0, 0)': [0], '(0, 1)': [0], '(1, -1)': [0], '(1, 0)': [0], '(1, 1)': [0]}
+  control db^4/D         pairs with a pole along X1 = 0 or X2 = 0: 33 of 36; regular at the points over 0 of 12 double points
+                         order along each of the nine ramification curves (all pairs containing it): {'(-1, -1)': [-2], '(-1, 0)': [-2], '(-1, 1)': [-2], '(0, -1)': [2], '(0, 0)': [4], '(0, 1)': [2], '(1, -1)': [-2], '(1, 0)': [-2], '(1, 1)': [-2]}
+  control omega_4/(1-a)  pairs with a pole along X1 = 0 or X2 = 0: 8 of 36; regular at the points over 8 of 12 double points
+                         order along each of the nine ramification curves (all pairs containing it): {'(-1, -1)': [0], '(-1, 0)': [-2], '(-1, 1)': [0], '(0, -1)': [0], '(0, 0)': [2], '(0, 1)': [0], '(1, -1)': [0], '(1, 0)': [0], '(1, 1)': [0]}
+Part B: the eight triple points (the 32 nodes over each are permuted by the sign changes)
+  omega_4:
+    cells (-1, -1), (-1, 0), (-1, 1): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: 0; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+    cells (0, -1), (0, 0), (0, 1): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: 0; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+    cells (1, -1), (1, 0), (1, 1): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: 0; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+    cells (-1, -1), (0, -1), (1, -1): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: 0; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+    cells (-1, 0), (0, 0), (1, 0): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: 0; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+    cells (-1, 1), (0, 1), (1, 1): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: 0; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+    cells (-1, -1), (0, 0), (1, 1): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: 0; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+    cells (-1, 1), (0, 0), (1, -1): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: 0; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+  omega_3:
+    cells (-1, -1), (-1, 0), (-1, 1): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: 0; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+    cells (0, -1), (0, 0), (0, 1): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: 1; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+    cells (1, -1), (1, 0), (1, 1): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: 0; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+    cells (-1, -1), (0, -1), (1, -1): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: 0; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+    cells (-1, 0), (0, 0), (1, 0): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: 1; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+    cells (-1, 1), (0, 1), (1, 1): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: 0; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+    cells (-1, -1), (0, 0), (1, 1): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: -1; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+    cells (-1, 1), (0, 0), (1, -1): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: -1; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+  control db^4/D:
+    cells (-1, -1), (-1, 0), (-1, 1): order along the three curves on the (s,t)-plane >= -2; integer orders in z: True; order along the exceptional curve: -2; order along the strict transforms of the three ramification curves, on the blow-up: >= -2
+    cells (0, -1), (0, 0), (0, 1): order along the three curves on the (s,t)-plane >= 2; integer orders in z: True; order along the exceptional curve: 12; order along the strict transforms of the three ramification curves, on the blow-up: >= 2
+    cells (1, -1), (1, 0), (1, 1): order along the three curves on the (s,t)-plane >= -2; integer orders in z: True; order along the exceptional curve: -2; order along the strict transforms of the three ramification curves, on the blow-up: >= -2
+    cells (-1, -1), (0, -1), (1, -1): order along the three curves on the (s,t)-plane >= -2; integer orders in z: True; order along the exceptional curve: -2; order along the strict transforms of the three ramification curves, on the blow-up: >= -2
+    cells (-1, 0), (0, 0), (1, 0): order along the three curves on the (s,t)-plane >= -2; integer orders in z: True; order along the exceptional curve: 0; order along the strict transforms of the three ramification curves, on the blow-up: >= -2
+    cells (-1, 1), (0, 1), (1, 1): order along the three curves on the (s,t)-plane >= -2; integer orders in z: True; order along the exceptional curve: -2; order along the strict transforms of the three ramification curves, on the blow-up: >= -2
+    cells (-1, -1), (0, 0), (1, 1): order along the three curves on the (s,t)-plane >= -2; integer orders in z: True; order along the exceptional curve: 0; order along the strict transforms of the three ramification curves, on the blow-up: >= -2
+    cells (-1, 1), (0, 0), (1, -1): order along the three curves on the (s,t)-plane >= -2; integer orders in z: True; order along the exceptional curve: 0; order along the strict transforms of the three ramification curves, on the blow-up: >= -2
+  control omega_4/(1-a):
+    cells (-1, -1), (-1, 0), (-1, 1): order along the three curves on the (s,t)-plane >= -2; integer orders in z: True; order along the exceptional curve: -2; order along the strict transforms of the three ramification curves, on the blow-up: >= -2
+    cells (0, -1), (0, 0), (0, 1): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: 2; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+    cells (1, -1), (1, 0), (1, 1): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: 0; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+    cells (-1, -1), (0, -1), (1, -1): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: 0; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+    cells (-1, 0), (0, 0), (1, 0): order along the three curves on the (s,t)-plane >= -2; integer orders in z: True; order along the exceptional curve: 0; order along the strict transforms of the three ramification curves, on the blow-up: >= -2
+    cells (-1, 1), (0, 1), (1, 1): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: 0; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+    cells (-1, -1), (0, 0), (1, 1): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: 2; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+    cells (-1, 1), (0, 0), (1, -1): order along the three curves on the (s,t)-plane >= 0; integer orders in z: True; order along the exceptional curve: 2; order along the strict transforms of the three ramification curves, on the blow-up: >= 0
+omega_3: poles along the exceptional curves over the triple points of the cells [((-1, -1), (0, 0), (1, 1)), ((-1, 1), (0, 0), (1, -1))] of orders [1, 1] ; orders at all eight: [0, 1, 0, 0, 1, 0, -1, -1]
+omega_4: orders along the exceptional curves at the eight triple points: [0, 0, 0, 0, 0, 0, 0, 0]
+omega_4: no pole along 9 of 9 ramification curves; regular at the points over 12 of 12 double points; regular along the whole exceptional curve (two charts) over 8 of 8 triple points
+# matches

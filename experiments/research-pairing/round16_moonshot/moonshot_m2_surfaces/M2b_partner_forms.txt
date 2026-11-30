@@ -1,0 +1,26 @@
+Written by an AI model, not read by a person.
+# part 1: the five identities hold: True
+# part 2: classes over Q(T) that carry two independent maps from ONE solution (same type and same case):
+#   either two different sets of four forms (modulo conjugation), or one set with both signs (the maps
+#   P + sigma P and P - sigma P; possible only when the curve is its own twist by -1, j = 1728)
+class  7, sq    : sq:1456:+ | sq:1456:-  (one set, both signs)
+class  8, sq    : sq:+12:+ | sq:+34:-  (two sets)
+class  9, sq    : sq:+12:- | sq:+34:+  (two sets)
+class 10, sq    : sq:+13:+ | sq:+24:-  (two sets)
+class 11, sq    : sq:+13:- | sq:+24:+  (two sets)
+class 16, sq    : sq:+56:+ | sq:+56:-  (one set, both signs)
+class 29, tw:0  : tw:1456:0:+ | tw:1456:0:-  (one set, both signs)
+class 29, tw:inf: tw:1456:inf:+ | tw:1456:inf:-  (one set, both signs)
+class 30, tw:0  : tw:+12:0:+ | tw:+34:0:-  (two sets)
+class 30, tw:inf: tw:+12:inf:- | tw:+34:inf:+  (two sets)
+class 31, tw:0  : tw:+12:0:- | tw:+34:0:+  (two sets)
+class 31, tw:inf: tw:+12:inf:+ | tw:+34:inf:-  (two sets)
+class 32, tw:0  : tw:+13:0:+ | tw:+24:0:-  (two sets)
+class 32, tw:inf: tw:+13:inf:- | tw:+24:inf:+  (two sets)
+class 33, tw:0  : tw:+13:0:- | tw:+24:0:+  (two sets)
+class 33, tw:inf: tw:+13:inf:+ | tw:+24:inf:-  (two sets)
+class 50, tw:0  : tw:+56:0:+ | tw:+56:0:-  (one set, both signs)
+class 50, tw:inf: tw:+56:inf:+ | tw:+56:inf:-  (one set, both signs)
+# classes with two independent maps from one solution: [7, 8, 9, 10, 11, 16, 29, 30, 31, 32, 33, 50]
+# the coincidences sq:+14 = tw:+14 and sq:+23 = tw:+23 (classes 12 to 15) are one set each: one map
+# matches

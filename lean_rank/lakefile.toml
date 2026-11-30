@@ -33,7 +33,9 @@ roots = ["MagicSquareOfSquares.G1Sigma", "MagicSquareOfSquares.G1SigmaGeneric",
   "MagicSquareOfSquares.CoverDescent", "MagicSquareOfSquares.G1Census1000",
   "MagicSquareOfSquares.CoverDescentTable", "MagicSquareOfSquares.ClassLocal",
   "MagicSquareOfSquares.CensusCertificates", "MagicSquareOfSquares.CensusLocalStep",
-  "MagicSquareOfSquares.CensusLink"]
+  "MagicSquareOfSquares.CensusLink",
+  "MagicSquareOfSquares.CensusLocalStep5", "MagicSquareOfSquares.CensusLocalStep5At719",
+  "MagicSquareOfSquares.CensusLocalStep5At991", "MagicSquareOfSquares.CensusLocalStep5At809"]
 
 [[lean_lib]]
 name = "LeanRank"

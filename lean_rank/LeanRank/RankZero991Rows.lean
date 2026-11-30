@@ -3,7 +3,8 @@ import LeanRank.RankZeroCert3
 /-!
 # The certificate `c991` and its 512 row checks
 
-Written by an AI model (k1, run 16); not read by a person.  Experiment, not counted.
+Written by an AI model (k1, run 16); not read by a person.  Experiment; since run 17 also in the import closure of the end-to-end proof of
+`NoMSS991Final.lean`, on which the census counts (991,263) and (627,364) as closed (`docs/DECISIONS.md`).
 
 `C991 : y² = x(x − 42978642333)(x + 43697445792)`; `c991 : Cert3` and **`c991_check : c991.check = true`**, checked
 by the kernel one row `d₁` at a time (512 rows of 256 classes).  Used in `RankZero991`.

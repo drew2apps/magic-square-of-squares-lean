@@ -1,0 +1,17 @@
+Written by an AI model, not read by a person.
+m = 2: sum of the dimensions over the 256 characters: 0; characters with a non-zero piece: 0
+m = 3: sum of the dimensions over the 256 characters: 1; characters with a non-zero piece: 1
+    T = {(-1,0), (0,-1), (0,1), (1,0)}: 1
+m = 4: sum of the dimensions over the 256 characters: 16; characters with a non-zero piece: 11
+    T = {}: 6
+    T = {(-1,-1), (0,0)}: 1
+    T = {(-1,-1), (1,1)}: 1
+    T = {(-1,0), (0,0)}: 1
+    T = {(-1,1), (0,0)}: 1
+    T = {(-1,1), (1,-1)}: 1
+    T = {(0,-1), (0,0)}: 1
+    T = {(0,0), (0,1)}: 1
+    T = {(0,0), (1,-1)}: 1
+    T = {(0,0), (1,0)}: 1
+    T = {(0,0), (1,1)}: 1
+# matches

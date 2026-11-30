@@ -1,0 +1,7 @@
+Written by an AI model, not read by a person.
+# square-type ratios with m <= 30000: 5356
+# curves of the prime shape (|alpha|, k prime, primes of beta all 7 mod 8): 637; root number -1 among them: 0
+# XF-2 symbol check (k/|alpha|) = -1 iff alpha* = 9 mod 16: failures 0
+# ratios in Phi: 289 (both curves in Phi: 22); curves in Phi with PARI upper bound 0: 311; with root number +1: 311
+# ratios in Phi and S1: 26; first: [(4, 3), (15, 8), (60, 11), (55, 48), (72, 65), (180, 19), (209, 120), (741, 580), (3432, 415), (1769, 1440), (2881, 1320), (2900, 2739)]
+# matches

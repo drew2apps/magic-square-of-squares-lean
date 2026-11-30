@@ -1,0 +1,241 @@
+Written by an AI model, not read by a person.
+# A. classes of the 24 quartics at the degenerate points
+# square type (m, n) = (T^2 - 1, 2T): class of Q(-i) and Q(+i) in K(T)^*/K(T)^*2, K = Q(i)
+sq 1234   class(-i) = 1                            class(+i) = 1                             even
+sq 1235   class(-i) = not rational                 class(+i) = not rational                  not rational
+sq 1236   class(-i) = not rational                 class(+i) = not rational                  not rational
+sq 1256   class(-i) = 2                            class(+i) = 2                             even
+sq 1345   class(-i) = not rational                 class(+i) = not rational                  not rational
+sq 1346   class(-i) = not rational                 class(+i) = not rational                  not rational
+sq 1356   class(-i) = 1                            class(+i) = 1                             route
+sq 1456   class(-i) = 1                            class(+i) = 1                             route
+sq 3456   class(-i) = 2                            class(+i) = 2                             even
+sq +12    class(-i) = T^4 - 6*T^2 + 1              class(+i) = T^4 - 6*T^2 + 1               route
+sq +13    class(-i) = 2*T^4 - 12*T^2 + 2           class(+i) = 2*T^4 - 12*T^2 + 2            route
+sq +14    class(-i) = 2*T^4 - 12*T^2 + 2           class(+i) = 2*T^4 - 12*T^2 + 2            route
+sq +15    class(-i) = not rational                 class(+i) = not rational                  not rational
+sq +16    class(-i) = not rational                 class(+i) = not rational                  not rational
+sq +23    class(-i) = 2*T^4 - 12*T^2 + 2           class(+i) = 2*T^4 - 12*T^2 + 2            route
+sq +24    class(-i) = 2*T^4 - 12*T^2 + 2           class(+i) = 2*T^4 - 12*T^2 + 2            route
+sq +25    class(-i) = not rational                 class(+i) = not rational                  not rational
+sq +26    class(-i) = not rational                 class(+i) = not rational                  not rational
+sq +34    class(-i) = T^4 - 6*T^2 + 1              class(+i) = T^4 - 6*T^2 + 1               route
+sq +35    class(-i) = not rational                 class(+i) = not rational                  not rational
+sq +36    class(-i) = not rational                 class(+i) = not rational                  not rational
+sq +45    class(-i) = not rational                 class(+i) = not rational                  not rational
+sq +46    class(-i) = not rational                 class(+i) = not rational                  not rational
+sq +56    class(-i) = 2*T^4 - 12*T^2 + 2           class(+i) = 2*T^4 - 12*T^2 + 2            route
+# rational class at both degenerate points (generic T): 12 of 24; of these even: 3
+# twice-square type (m, n) = (T^2 + 2T - 1, T^2 - 2T - 1): squarefree parts of Q(0) (case t = 0) and lc(Q) (case t = infinity)
+tw 1234   Q(0) ~ 1                                  lc(Q) ~ 1                                  mirror 1234  even
+tw 1235   Q(0) ~ T^2 - 2*T - 1                      lc(Q) ~ T^2 + 2*T - 1                      mirror 1346  route
+tw 1236   Q(0) ~ T^2 - 2*T - 1                      lc(Q) ~ -T^2 - 2*T + 1                     mirror 1345  route
+tw 1256   Q(0) ~ 1                                  lc(Q) ~ 1                                  mirror 3456  even
+tw 1345   Q(0) ~ T^2 + 2*T - 1                      lc(Q) ~ -T^2 + 2*T + 1                     mirror 1236  route
+tw 1346   Q(0) ~ T^2 + 2*T - 1                      lc(Q) ~ T^2 - 2*T - 1                      mirror 1235  route
+tw 1356   Q(0) ~ T^4 - 6*T^2 + 1                    lc(Q) ~ T^4 - 6*T^2 + 1                    mirror 1356  route
+tw 1456   Q(0) ~ T^4 - 6*T^2 + 1                    lc(Q) ~ -T^4 + 6*T^2 - 1                   mirror 1456  route
+tw 3456   Q(0) ~ 1                                  lc(Q) ~ 1                                  mirror 1256  even
+tw +12    Q(0) ~ 2                                  lc(Q) ~ -2                                 mirror +34   route
+tw +13    Q(0) ~ 2*T^4 - 12*T^2 + 2                 lc(Q) ~ -2*T^4 + 12*T^2 - 2                mirror +24   route
+tw +14    Q(0) ~ 2*T^4 - 12*T^2 + 2                 lc(Q) ~ 2*T^4 - 12*T^2 + 2                 mirror +14   route
+tw +15    Q(0) ~ 2*T^2 + 4*T - 2                    lc(Q) ~ 2*T^2 - 4*T - 2                    mirror +45   route
+tw +16    Q(0) ~ 2*T^2 + 4*T - 2                    lc(Q) ~ -2*T^2 + 4*T + 2                   mirror +46   route
+tw +23    Q(0) ~ 2*T^4 - 12*T^2 + 2                 lc(Q) ~ 2*T^4 - 12*T^2 + 2                 mirror +23   route
+tw +24    Q(0) ~ 2*T^4 - 12*T^2 + 2                 lc(Q) ~ -2*T^4 + 12*T^2 - 2                mirror +13   route
+tw +25    Q(0) ~ 2*T^2 + 4*T - 2                    lc(Q) ~ -2*T^2 + 4*T + 2                   mirror +35   route
+tw +26    Q(0) ~ 2*T^2 + 4*T - 2                    lc(Q) ~ 2*T^2 - 4*T - 2                    mirror +36   route
+tw +34    Q(0) ~ 2                                  lc(Q) ~ -2                                 mirror +12   route
+tw +35    Q(0) ~ 2*T^2 - 4*T - 2                    lc(Q) ~ -2*T^2 - 4*T + 2                   mirror +25   route
+tw +36    Q(0) ~ 2*T^2 - 4*T - 2                    lc(Q) ~ 2*T^2 + 4*T - 2                    mirror +26   route
+tw +45    Q(0) ~ 2*T^2 - 4*T - 2                    lc(Q) ~ 2*T^2 + 4*T - 2                    mirror +15   route
+tw +46    Q(0) ~ 2*T^2 - 4*T - 2                    lc(Q) ~ -2*T^2 - 4*T + 2                   mirror +16   route
+tw +56    Q(0) ~ 2                                  lc(Q) ~ -2                                 mirror +56   route
+# B. the surfaces
+# name | N, Euler number, kind | singular fibres (over Q-bar; "k x" = k conjugate fibres) | rank of trivial lattice | Shioda-Tate: geometric MW rank <= | number of 2-torsion sections over Q(T) (non-trivial) | iso class | 2-isogeny class
+sq:1234:+        | N=4 e=48 kappa=1 (chi=4) | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I8 at T^2 + 1; 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1; I4 at 1/T | triv=40 | rank<=0 | 2tors=3 | iso 1 | isog 1
+sq:1234:-        | N=4 e=48 kappa=1 (chi=4) | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I8 at T^2 + 1; 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1; I4 at 1/T | triv=40 | rank<=0 | 2tors=3 | iso 2 | isog 2
+sq:1256:+        | N=2 e=24 K3 | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1; I2 at 1/T | triv=18 | rank<=2 | 2tors=3 | iso 3 | isog 3
+sq:1256:-        | N=2 e=24 K3 | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1; I2 at 1/T | triv=18 | rank<=2 | 2tors=3 | iso 4 | isog 4
+sq:1356:+        | N=2 e=24 K3 | 2 x I4 at T^2 + 1; 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1 | triv=20 | rank<=0 | 2tors=3 | iso 5 | isog 5
+sq:1356:-        | N=2 e=24 K3 | 2 x I4 at T^2 + 1; 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1 | triv=20 | rank<=0 | 2tors=3 | iso 6 | isog 6
+sq:1456:+        | N=2 e=24 K3 | 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1 | triv=18 | rank<=2 | 2tors=3 | iso 7 | isog 7
+sq:1456:-        | N=2 e=24 K3 | 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1 | triv=18 | rank<=2 | 2tors=3 | iso 7 | isog 7
+sq:3456:+        | N=2 e=24 K3 | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1; I2 at 1/T | triv=18 | rank<=2 | 2tors=3 | iso 3 | isog 3
+sq:3456:-        | N=2 e=24 K3 | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1; I2 at 1/T | triv=18 | rank<=2 | 2tors=3 | iso 4 | isog 4
+sq:+12:+         | N=6 e=72 kappa=1 (chi=6) | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I4 at 1/T | triv=46 | rank<=14 | 2tors=1 | iso 8 | isog 8
+sq:+12:-         | N=6 e=72 kappa=1 (chi=6) | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I4 at 1/T | triv=46 | rank<=14 | 2tors=1 | iso 9 | isog 9
+sq:+13:+         | N=6 e=72 kappa=1 (chi=6) | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I4 at T^2 + 1; 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I2 at 1/T | triv=44 | rank<=16 | 2tors=1 | iso 10 | isog 10
+sq:+13:-         | N=6 e=72 kappa=1 (chi=6) | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I4 at T^2 + 1; 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I2 at 1/T | triv=44 | rank<=16 | 2tors=1 | iso 11 | isog 11
+sq:+14:+         | N=6 e=72 kappa=1 (chi=6) | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I4 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I2 at 1/T | triv=54 | rank<=6 | 2tors=1 | iso 12 | isog 12
+sq:+14:-         | N=6 e=72 kappa=1 (chi=6) | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I4 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I2 at 1/T | triv=54 | rank<=6 | 2tors=1 | iso 13 | isog 13
+sq:+23:+         | N=6 e=72 kappa=1 (chi=6) | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I4 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; I2 at 1/T | triv=54 | rank<=6 | 2tors=1 | iso 14 | isog 14
+sq:+23:-         | N=6 e=72 kappa=1 (chi=6) | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I4 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; I2 at 1/T | triv=54 | rank<=6 | 2tors=1 | iso 15 | isog 15
+sq:+24:+         | N=6 e=72 kappa=1 (chi=6) | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I4 at T^2 + 1; 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I2 at 1/T | triv=44 | rank<=16 | 2tors=1 | iso 11 | isog 11
+sq:+24:-         | N=6 e=72 kappa=1 (chi=6) | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I4 at T^2 + 1; 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I2 at 1/T | triv=44 | rank<=16 | 2tors=1 | iso 10 | isog 10
+sq:+34:+         | N=6 e=72 kappa=1 (chi=6) | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I4 at 1/T | triv=46 | rank<=14 | 2tors=1 | iso 9 | isog 9
+sq:+34:-         | N=6 e=72 kappa=1 (chi=6) | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I4 at 1/T | triv=46 | rank<=14 | 2tors=1 | iso 8 | isog 8
+sq:+56:+         | N=4 e=48 kappa=1 (chi=4) | I0* at T; I0* at T + 1; I0* at T - 1; 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; I0* at 1/T | triv=34 | rank<=6 | 2tors=1 | iso 16 | isog 16
+sq:+56:-         | N=4 e=48 kappa=1 (chi=4) | I0* at T; I0* at T + 1; I0* at T - 1; 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; I0* at 1/T | triv=34 | rank<=6 | 2tors=1 | iso 16 | isog 16
+tw:1234:0:+      | N=4 e=48 kappa=1 (chi=4) | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I8 at T^2 + 1; 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1; I4 at 1/T | triv=40 | rank<=0 | 2tors=3 | iso 2 | isog 2
+tw:1234:0:-      | N=4 e=48 kappa=1 (chi=4) | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I8 at T^2 + 1; 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1; I4 at 1/T | triv=40 | rank<=0 | 2tors=3 | iso 1 | isog 1
+tw:1234:inf:+    | N=4 e=48 kappa=1 (chi=4) | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I8 at T^2 + 1; 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1; I4 at 1/T | triv=40 | rank<=0 | 2tors=3 | iso 2 | isog 2
+tw:1234:inf:-    | N=4 e=48 kappa=1 (chi=4) | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I8 at T^2 + 1; 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1; I4 at 1/T | triv=40 | rank<=0 | 2tors=3 | iso 1 | isog 1
+tw:1235:0:+      | N=4 e=48 kappa=1 (chi=4) | I4 at T; I0* at T + 1; I0* at T - 1; 2 x I4 at T^2 + 1; 2 x I2 at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; I4 at 1/T | triv=36 | rank<=4 | 2tors=3 | iso 17 | isog 17
+tw:1235:0:-      | N=4 e=48 kappa=1 (chi=4) | I4 at T; I0* at T + 1; I0* at T - 1; 2 x I4 at T^2 + 1; 2 x I2 at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; I4 at 1/T | triv=36 | rank<=4 | 2tors=3 | iso 18 | isog 18
+tw:1235:inf:+    | N=4 e=48 kappa=1 (chi=4) | I4 at T; I0* at T + 1; I0* at T - 1; 2 x I4 at T^2 + 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2 at T^2 - 2*T - 1; I4 at 1/T | triv=36 | rank<=4 | 2tors=3 | iso 19 | isog 19
+tw:1235:inf:-    | N=4 e=48 kappa=1 (chi=4) | I4 at T; I0* at T + 1; I0* at T - 1; 2 x I4 at T^2 + 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2 at T^2 - 2*T - 1; I4 at 1/T | triv=36 | rank<=4 | 2tors=3 | iso 20 | isog 20
+tw:1236:0:+      | N=4 e=48 kappa=1 (chi=4) | I0* at T; I4 at T + 1; I4 at T - 1; 2 x I4 at T^2 + 1; 2 x I2 at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; I0* at 1/T | triv=36 | rank<=4 | 2tors=3 | iso 21 | isog 21
+tw:1236:0:-      | N=4 e=48 kappa=1 (chi=4) | I0* at T; I4 at T + 1; I4 at T - 1; 2 x I4 at T^2 + 1; 2 x I2 at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; I0* at 1/T | triv=36 | rank<=4 | 2tors=3 | iso 22 | isog 22
+tw:1236:inf:+    | N=4 e=48 kappa=1 (chi=4) | I0* at T; I4 at T + 1; I4 at T - 1; 2 x I4 at T^2 + 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2 at T^2 - 2*T - 1; I0* at 1/T | triv=36 | rank<=4 | 2tors=3 | iso 23 | isog 23
+tw:1236:inf:-    | N=4 e=48 kappa=1 (chi=4) | I0* at T; I4 at T + 1; I4 at T - 1; 2 x I4 at T^2 + 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2 at T^2 - 2*T - 1; I0* at 1/T | triv=36 | rank<=4 | 2tors=3 | iso 24 | isog 24
+tw:1256:0:+      | N=2 e=24 K3 | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I2 at T^2 + 2*T - 1; 2 x I2 at T^2 - 2*T - 1; I4 at 1/T | triv=18 | rank<=2 | 2tors=3 | iso 25 | isog 25
+tw:1256:0:-      | N=2 e=24 K3 | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I2 at T^2 + 2*T - 1; 2 x I2 at T^2 - 2*T - 1; I4 at 1/T | triv=18 | rank<=2 | 2tors=3 | iso 26 | isog 26
+tw:1256:inf:+    | N=2 e=24 K3 | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I2 at T^2 + 2*T - 1; 2 x I2 at T^2 - 2*T - 1; I4 at 1/T | triv=18 | rank<=2 | 2tors=3 | iso 25 | isog 25
+tw:1256:inf:-    | N=2 e=24 K3 | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I2 at T^2 + 2*T - 1; 2 x I2 at T^2 - 2*T - 1; I4 at 1/T | triv=18 | rank<=2 | 2tors=3 | iso 26 | isog 26
+tw:1345:0:+      | N=4 e=48 kappa=1 (chi=4) | I0* at T; I4 at T + 1; I4 at T - 1; 2 x I4 at T^2 + 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2 at T^2 - 2*T - 1; I0* at 1/T | triv=36 | rank<=4 | 2tors=3 | iso 23 | isog 23
+tw:1345:0:-      | N=4 e=48 kappa=1 (chi=4) | I0* at T; I4 at T + 1; I4 at T - 1; 2 x I4 at T^2 + 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2 at T^2 - 2*T - 1; I0* at 1/T | triv=36 | rank<=4 | 2tors=3 | iso 24 | isog 24
+tw:1345:inf:+    | N=4 e=48 kappa=1 (chi=4) | I0* at T; I4 at T + 1; I4 at T - 1; 2 x I4 at T^2 + 1; 2 x I2 at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; I0* at 1/T | triv=36 | rank<=4 | 2tors=3 | iso 21 | isog 21
+tw:1345:inf:-    | N=4 e=48 kappa=1 (chi=4) | I0* at T; I4 at T + 1; I4 at T - 1; 2 x I4 at T^2 + 1; 2 x I2 at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; I0* at 1/T | triv=36 | rank<=4 | 2tors=3 | iso 22 | isog 22
+tw:1346:0:+      | N=4 e=48 kappa=1 (chi=4) | I4 at T; I0* at T + 1; I0* at T - 1; 2 x I4 at T^2 + 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2 at T^2 - 2*T - 1; I4 at 1/T | triv=36 | rank<=4 | 2tors=3 | iso 19 | isog 19
+tw:1346:0:-      | N=4 e=48 kappa=1 (chi=4) | I4 at T; I0* at T + 1; I0* at T - 1; 2 x I4 at T^2 + 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2 at T^2 - 2*T - 1; I4 at 1/T | triv=36 | rank<=4 | 2tors=3 | iso 20 | isog 20
+tw:1346:inf:+    | N=4 e=48 kappa=1 (chi=4) | I4 at T; I0* at T + 1; I0* at T - 1; 2 x I4 at T^2 + 1; 2 x I2 at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; I4 at 1/T | triv=36 | rank<=4 | 2tors=3 | iso 17 | isog 17
+tw:1346:inf:-    | N=4 e=48 kappa=1 (chi=4) | I4 at T; I0* at T + 1; I0* at T - 1; 2 x I4 at T^2 + 1; 2 x I2 at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; I4 at 1/T | triv=36 | rank<=4 | 2tors=3 | iso 18 | isog 18
+tw:1356:0:+      | N=4 e=48 kappa=1 (chi=4) | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I4 at T^2 + 1; 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; I4 at 1/T | triv=36 | rank<=4 | 2tors=3 | iso 27 | isog 27
+tw:1356:0:-      | N=4 e=48 kappa=1 (chi=4) | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I4 at T^2 + 1; 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; I4 at 1/T | triv=36 | rank<=4 | 2tors=3 | iso 28 | isog 28
+tw:1356:inf:+    | N=4 e=48 kappa=1 (chi=4) | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I4 at T^2 + 1; 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; I4 at 1/T | triv=36 | rank<=4 | 2tors=3 | iso 27 | isog 27
+tw:1356:inf:-    | N=4 e=48 kappa=1 (chi=4) | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I4 at T^2 + 1; 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; I4 at 1/T | triv=36 | rank<=4 | 2tors=3 | iso 28 | isog 28
+tw:1456:0:+      | N=4 e=48 kappa=1 (chi=4) | I0* at T; I0* at T + 1; I0* at T - 1; 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; I0* at 1/T | triv=34 | rank<=6 | 2tors=3 | iso 29 | isog 16
+tw:1456:0:-      | N=4 e=48 kappa=1 (chi=4) | I0* at T; I0* at T + 1; I0* at T - 1; 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; I0* at 1/T | triv=34 | rank<=6 | 2tors=3 | iso 29 | isog 16
+tw:1456:inf:+    | N=4 e=48 kappa=1 (chi=4) | I0* at T; I0* at T + 1; I0* at T - 1; 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; I0* at 1/T | triv=34 | rank<=6 | 2tors=3 | iso 29 | isog 16
+tw:1456:inf:-    | N=4 e=48 kappa=1 (chi=4) | I0* at T; I0* at T + 1; I0* at T - 1; 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; I0* at 1/T | triv=34 | rank<=6 | 2tors=3 | iso 29 | isog 16
+tw:3456:0:+      | N=2 e=24 K3 | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I2 at T^2 + 2*T - 1; 2 x I2 at T^2 - 2*T - 1; I4 at 1/T | triv=18 | rank<=2 | 2tors=3 | iso 25 | isog 25
+tw:3456:0:-      | N=2 e=24 K3 | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I2 at T^2 + 2*T - 1; 2 x I2 at T^2 - 2*T - 1; I4 at 1/T | triv=18 | rank<=2 | 2tors=3 | iso 26 | isog 26
+tw:3456:inf:+    | N=2 e=24 K3 | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I2 at T^2 + 2*T - 1; 2 x I2 at T^2 - 2*T - 1; I4 at 1/T | triv=18 | rank<=2 | 2tors=3 | iso 25 | isog 25
+tw:3456:inf:-    | N=2 e=24 K3 | I4 at T; I4 at T + 1; I4 at T - 1; 2 x I2 at T^2 + 2*T - 1; 2 x I2 at T^2 - 2*T - 1; I4 at 1/T | triv=18 | rank<=2 | 2tors=3 | iso 26 | isog 26
+tw:+12:0:+       | N=4 e=48 kappa=1 (chi=4) | 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=30 | rank<=10 | 2tors=1 | iso 30 | isog 29
+tw:+12:0:-       | N=4 e=48 kappa=1 (chi=4) | 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=30 | rank<=10 | 2tors=1 | iso 31 | isog 30
+tw:+12:inf:+     | N=4 e=48 kappa=1 (chi=4) | 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=30 | rank<=10 | 2tors=1 | iso 31 | isog 30
+tw:+12:inf:-     | N=4 e=48 kappa=1 (chi=4) | 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=30 | rank<=10 | 2tors=1 | iso 30 | isog 29
+tw:+13:0:+       | N=6 e=72 kappa=1 (chi=6) | 2 x I4 at T^2 + 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=48 | rank<=12 | 2tors=1 | iso 32 | isog 31
+tw:+13:0:-       | N=6 e=72 kappa=1 (chi=6) | 2 x I4 at T^2 + 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=48 | rank<=12 | 2tors=1 | iso 33 | isog 32
+tw:+13:inf:+     | N=6 e=72 kappa=1 (chi=6) | 2 x I4 at T^2 + 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=48 | rank<=12 | 2tors=1 | iso 33 | isog 32
+tw:+13:inf:-     | N=6 e=72 kappa=1 (chi=6) | 2 x I4 at T^2 + 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=48 | rank<=12 | 2tors=1 | iso 32 | isog 31
+tw:+14:0:+       | N=6 e=72 kappa=1 (chi=6) | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I4 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I2 at 1/T | triv=54 | rank<=6 | 2tors=1 | iso 13 | isog 13
+tw:+14:0:-       | N=6 e=72 kappa=1 (chi=6) | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I4 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I2 at 1/T | triv=54 | rank<=6 | 2tors=1 | iso 12 | isog 12
+tw:+14:inf:+     | N=6 e=72 kappa=1 (chi=6) | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I4 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I2 at 1/T | triv=54 | rank<=6 | 2tors=1 | iso 13 | isog 13
+tw:+14:inf:-     | N=6 e=72 kappa=1 (chi=6) | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I4 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I2 at 1/T | triv=54 | rank<=6 | 2tors=1 | iso 12 | isog 12
+tw:+15:0:+       | N=4 e=48 kappa=1 (chi=4) | I2 at T; 2 x I2* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I2 at 1/T | triv=32 | rank<=8 | 2tors=1 | iso 34 | isog 33
+tw:+15:0:-       | N=4 e=48 kappa=1 (chi=4) | I2 at T; 2 x I2* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I2 at 1/T | triv=32 | rank<=8 | 2tors=1 | iso 35 | isog 34
+tw:+15:inf:+     | N=2 e=24 K3 | I2 at T; 2 x I2 at T^2 + 2*T - 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I2 at 1/T | triv=14 | rank<=6 | 2tors=1 | iso 36 | isog 35
+tw:+15:inf:-     | N=2 e=24 K3 | I2 at T; 2 x I2 at T^2 + 2*T - 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I2 at 1/T | triv=14 | rank<=6 | 2tors=1 | iso 37 | isog 36
+tw:+16:0:+       | N=2 e=24 K3 | I2 at T + 1; I2 at T - 1; 2 x I2 at T^2 - 2*T - 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=14 | rank<=6 | 2tors=1 | iso 38 | isog 37
+tw:+16:0:-       | N=2 e=24 K3 | I2 at T + 1; I2 at T - 1; 2 x I2 at T^2 - 2*T - 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=14 | rank<=6 | 2tors=1 | iso 39 | isog 38
+tw:+16:inf:+     | N=4 e=48 kappa=1 (chi=4) | I2 at T + 1; I2 at T - 1; 2 x I0* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=32 | rank<=8 | 2tors=1 | iso 40 | isog 39
+tw:+16:inf:-     | N=4 e=48 kappa=1 (chi=4) | I2 at T + 1; I2 at T - 1; 2 x I0* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=32 | rank<=8 | 2tors=1 | iso 41 | isog 40
+tw:+23:0:+       | N=6 e=72 kappa=1 (chi=6) | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I4 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; I2 at 1/T | triv=54 | rank<=6 | 2tors=1 | iso 14 | isog 14
+tw:+23:0:-       | N=6 e=72 kappa=1 (chi=6) | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I4 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; I2 at 1/T | triv=54 | rank<=6 | 2tors=1 | iso 15 | isog 15
+tw:+23:inf:+     | N=6 e=72 kappa=1 (chi=6) | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I4 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; I2 at 1/T | triv=54 | rank<=6 | 2tors=1 | iso 14 | isog 14
+tw:+23:inf:-     | N=6 e=72 kappa=1 (chi=6) | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I4 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; I2 at 1/T | triv=54 | rank<=6 | 2tors=1 | iso 15 | isog 15
+tw:+24:0:+       | N=6 e=72 kappa=1 (chi=6) | 2 x I4 at T^2 + 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=48 | rank<=12 | 2tors=1 | iso 33 | isog 32
+tw:+24:0:-       | N=6 e=72 kappa=1 (chi=6) | 2 x I4 at T^2 + 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=48 | rank<=12 | 2tors=1 | iso 32 | isog 31
+tw:+24:inf:+     | N=6 e=72 kappa=1 (chi=6) | 2 x I4 at T^2 + 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=48 | rank<=12 | 2tors=1 | iso 32 | isog 31
+tw:+24:inf:-     | N=6 e=72 kappa=1 (chi=6) | 2 x I4 at T^2 + 1; 2 x I2* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=48 | rank<=12 | 2tors=1 | iso 33 | isog 32
+tw:+25:0:+       | N=4 e=48 kappa=1 (chi=4) | I2 at T + 1; I2 at T - 1; 2 x I2* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1 | triv=32 | rank<=8 | 2tors=1 | iso 42 | isog 41
+tw:+25:0:-       | N=4 e=48 kappa=1 (chi=4) | I2 at T + 1; I2 at T - 1; 2 x I2* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1 | triv=32 | rank<=8 | 2tors=1 | iso 43 | isog 42
+tw:+25:inf:+     | N=2 e=24 K3 | I2 at T + 1; I2 at T - 1; 2 x I2 at T^2 + 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1 | triv=14 | rank<=6 | 2tors=1 | iso 44 | isog 43
+tw:+25:inf:-     | N=2 e=24 K3 | I2 at T + 1; I2 at T - 1; 2 x I2 at T^2 + 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1 | triv=14 | rank<=6 | 2tors=1 | iso 45 | isog 44
+tw:+26:0:+       | N=2 e=24 K3 | I2 at T; 2 x I2 at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; I2 at 1/T | triv=14 | rank<=6 | 2tors=1 | iso 46 | isog 45
+tw:+26:0:-       | N=2 e=24 K3 | I2 at T; 2 x I2 at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; I2 at 1/T | triv=14 | rank<=6 | 2tors=1 | iso 47 | isog 46
+tw:+26:inf:+     | N=4 e=48 kappa=1 (chi=4) | I2 at T; 2 x I0* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; I2 at 1/T | triv=32 | rank<=8 | 2tors=1 | iso 48 | isog 47
+tw:+26:inf:-     | N=4 e=48 kappa=1 (chi=4) | I2 at T; 2 x I0* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; I2 at 1/T | triv=32 | rank<=8 | 2tors=1 | iso 49 | isog 48
+tw:+34:0:+       | N=4 e=48 kappa=1 (chi=4) | 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=30 | rank<=10 | 2tors=1 | iso 31 | isog 30
+tw:+34:0:-       | N=4 e=48 kappa=1 (chi=4) | 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=30 | rank<=10 | 2tors=1 | iso 30 | isog 29
+tw:+34:inf:+     | N=4 e=48 kappa=1 (chi=4) | 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=30 | rank<=10 | 2tors=1 | iso 30 | isog 29
+tw:+34:inf:-     | N=4 e=48 kappa=1 (chi=4) | 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=30 | rank<=10 | 2tors=1 | iso 31 | isog 30
+tw:+35:0:+       | N=2 e=24 K3 | I2 at T + 1; I2 at T - 1; 2 x I2 at T^2 + 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1 | triv=14 | rank<=6 | 2tors=1 | iso 44 | isog 43
+tw:+35:0:-       | N=2 e=24 K3 | I2 at T + 1; I2 at T - 1; 2 x I2 at T^2 + 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1 | triv=14 | rank<=6 | 2tors=1 | iso 45 | isog 44
+tw:+35:inf:+     | N=4 e=48 kappa=1 (chi=4) | I2 at T + 1; I2 at T - 1; 2 x I2* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1 | triv=32 | rank<=8 | 2tors=1 | iso 42 | isog 41
+tw:+35:inf:-     | N=4 e=48 kappa=1 (chi=4) | I2 at T + 1; I2 at T - 1; 2 x I2* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1 | triv=32 | rank<=8 | 2tors=1 | iso 43 | isog 42
+tw:+36:0:+       | N=4 e=48 kappa=1 (chi=4) | I2 at T; 2 x I0* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; I2 at 1/T | triv=32 | rank<=8 | 2tors=1 | iso 48 | isog 47
+tw:+36:0:-       | N=4 e=48 kappa=1 (chi=4) | I2 at T; 2 x I0* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; I2 at 1/T | triv=32 | rank<=8 | 2tors=1 | iso 49 | isog 48
+tw:+36:inf:+     | N=2 e=24 K3 | I2 at T; 2 x I2 at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; I2 at 1/T | triv=14 | rank<=6 | 2tors=1 | iso 46 | isog 45
+tw:+36:inf:-     | N=2 e=24 K3 | I2 at T; 2 x I2 at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; I2 at 1/T | triv=14 | rank<=6 | 2tors=1 | iso 47 | isog 46
+tw:+45:0:+       | N=2 e=24 K3 | I2 at T; 2 x I2 at T^2 + 2*T - 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I2 at 1/T | triv=14 | rank<=6 | 2tors=1 | iso 36 | isog 35
+tw:+45:0:-       | N=2 e=24 K3 | I2 at T; 2 x I2 at T^2 + 2*T - 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I2 at 1/T | triv=14 | rank<=6 | 2tors=1 | iso 37 | isog 36
+tw:+45:inf:+     | N=4 e=48 kappa=1 (chi=4) | I2 at T; 2 x I2* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I2 at 1/T | triv=32 | rank<=8 | 2tors=1 | iso 34 | isog 33
+tw:+45:inf:-     | N=4 e=48 kappa=1 (chi=4) | I2 at T; 2 x I2* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I2 at 1/T | triv=32 | rank<=8 | 2tors=1 | iso 35 | isog 34
+tw:+46:0:+       | N=4 e=48 kappa=1 (chi=4) | I2 at T + 1; I2 at T - 1; 2 x I0* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=32 | rank<=8 | 2tors=1 | iso 40 | isog 39
+tw:+46:0:-       | N=4 e=48 kappa=1 (chi=4) | I2 at T + 1; I2 at T - 1; 2 x I0* at T^2 + 2*T - 1; 2 x I2* at T^2 - 2*T - 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=32 | rank<=8 | 2tors=1 | iso 41 | isog 40
+tw:+46:inf:+     | N=2 e=24 K3 | I2 at T + 1; I2 at T - 1; 2 x I2 at T^2 - 2*T - 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=14 | rank<=6 | 2tors=1 | iso 38 | isog 37
+tw:+46:inf:-     | N=2 e=24 K3 | I2 at T + 1; I2 at T - 1; 2 x I2 at T^2 - 2*T - 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1 | triv=14 | rank<=6 | 2tors=1 | iso 39 | isog 38
+tw:+56:0:+       | N=2 e=24 K3 | 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1 | triv=18 | rank<=2 | 2tors=1 | iso 50 | isog 7
+tw:+56:0:-       | N=2 e=24 K3 | 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1 | triv=18 | rank<=2 | 2tors=1 | iso 50 | isog 7
+tw:+56:inf:+     | N=2 e=24 K3 | 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1 | triv=18 | rank<=2 | 2tors=1 | iso 50 | isog 7
+tw:+56:inf:-     | N=2 e=24 K3 | 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1 | triv=18 | rank<=2 | 2tors=1 | iso 50 | isog 7
+sq:E+            | N=6 e=72 kappa=1 (chi=6) | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I8 at T^2 + 1; 2 x I6 at T^2 + 2*T - 1; 2 x I2 at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I2 at 1/T | triv=48 | rank<=12 | 2tors=1 | iso 51 | isog 49
+sq:E-            | N=6 e=72 kappa=1 (chi=6) | I2 at T; I2 at T + 1; I2 at T - 1; 2 x I8 at T^2 + 1; 2 x I2 at T^2 + 2*T - 1; 2 x I6 at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I2 at 1/T | triv=48 | rank<=12 | 2tors=1 | iso 52 | isog 50
+tw:E+            | N=6 e=72 kappa=1 (chi=6) | I2 at T; I6 at T + 1; I6 at T - 1; 2 x I8 at T^2 + 1; 2 x I2 at T^2 + 2*T - 1; 2 x I2 at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I2 at 1/T | triv=48 | rank<=12 | 2tors=1 | iso 53 | isog 51
+tw:E-            | N=6 e=72 kappa=1 (chi=6) | I6 at T; I2 at T + 1; I2 at T - 1; 2 x I8 at T^2 + 1; 2 x I2 at T^2 + 2*T - 1; 2 x I2 at T^2 - 2*T - 1; 8 x I2 at T^8 + 4*T^7 + 4*T^6 - 28*T^5 + 6*T^4 + 28*T^3 + 4*T^2 - 4*T + 1; 8 x I2 at T^8 - 4*T^7 + 4*T^6 + 28*T^5 + 6*T^4 - 28*T^3 + 4*T^2 + 4*T + 1; I6 at 1/T | triv=48 | rank<=12 | 2tors=1 | iso 54 | isog 52
+sq:Frey          | N=2 e=24 K3 | 2 x I4 at T^2 + 1; 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1 | triv=20 | rank<=0 | 2tors=3 | iso 5 | isog 5
+sq:Frey(-1)      | N=2 e=24 K3 | 2 x I4 at T^2 + 1; 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1 | triv=20 | rank<=0 | 2tors=3 | iso 6 | isog 6
+# C. classes
+# curves listed: 126; isomorphism classes over Q(T): 54; 2-isogeny classes over Q(T): 52
+isog  1: N=4 (kappa=1 (chi=4)), ST bound 0, 3 curve names in 1 iso classes: sq:1234:+ tw:1234:0:- tw:1234:inf:-
+isog  2: N=4 (kappa=1 (chi=4)), ST bound 0, 3 curve names in 1 iso classes: sq:1234:- tw:1234:0:+ tw:1234:inf:+
+isog  3: N=2 (K3), ST bound 2, 2 curve names in 1 iso classes: sq:1256:+ sq:3456:+
+isog  4: N=2 (K3), ST bound 2, 2 curve names in 1 iso classes: sq:1256:- sq:3456:-
+isog  5: N=2 (K3), ST bound 0, 2 curve names in 1 iso classes: sq:1356:+ sq:Frey
+isog  6: N=2 (K3), ST bound 0, 2 curve names in 1 iso classes: sq:1356:- sq:Frey(-1)
+isog  7: N=2 (K3), ST bound 2, 6 curve names in 2 iso classes: sq:1456:+ sq:1456:- tw:+56:0:+ tw:+56:0:- tw:+56:inf:+ tw:+56:inf:-
+isog  8: N=6 (kappa=1 (chi=6)), ST bound 14, 2 curve names in 1 iso classes: sq:+12:+ sq:+34:-
+isog  9: N=6 (kappa=1 (chi=6)), ST bound 14, 2 curve names in 1 iso classes: sq:+12:- sq:+34:+
+isog 10: N=6 (kappa=1 (chi=6)), ST bound 16, 2 curve names in 1 iso classes: sq:+13:+ sq:+24:-
+isog 11: N=6 (kappa=1 (chi=6)), ST bound 16, 2 curve names in 1 iso classes: sq:+13:- sq:+24:+
+isog 12: N=6 (kappa=1 (chi=6)), ST bound 6, 3 curve names in 1 iso classes: sq:+14:+ tw:+14:0:- tw:+14:inf:-
+isog 13: N=6 (kappa=1 (chi=6)), ST bound 6, 3 curve names in 1 iso classes: sq:+14:- tw:+14:0:+ tw:+14:inf:+
+isog 14: N=6 (kappa=1 (chi=6)), ST bound 6, 3 curve names in 1 iso classes: sq:+23:+ tw:+23:0:+ tw:+23:inf:+
+isog 15: N=6 (kappa=1 (chi=6)), ST bound 6, 3 curve names in 1 iso classes: sq:+23:- tw:+23:0:- tw:+23:inf:-
+isog 16: N=4 (kappa=1 (chi=4)), ST bound 6, 6 curve names in 2 iso classes: sq:+56:+ sq:+56:- tw:1456:0:+ tw:1456:0:- tw:1456:inf:+ tw:1456:inf:-
+isog 17: N=4 (kappa=1 (chi=4)), ST bound 4, 2 curve names in 1 iso classes: tw:1235:0:+ tw:1346:inf:+
+isog 18: N=4 (kappa=1 (chi=4)), ST bound 4, 2 curve names in 1 iso classes: tw:1235:0:- tw:1346:inf:-
+isog 19: N=4 (kappa=1 (chi=4)), ST bound 4, 2 curve names in 1 iso classes: tw:1235:inf:+ tw:1346:0:+
+isog 20: N=4 (kappa=1 (chi=4)), ST bound 4, 2 curve names in 1 iso classes: tw:1235:inf:- tw:1346:0:-
+isog 21: N=4 (kappa=1 (chi=4)), ST bound 4, 2 curve names in 1 iso classes: tw:1236:0:+ tw:1345:inf:+
+isog 22: N=4 (kappa=1 (chi=4)), ST bound 4, 2 curve names in 1 iso classes: tw:1236:0:- tw:1345:inf:-
+isog 23: N=4 (kappa=1 (chi=4)), ST bound 4, 2 curve names in 1 iso classes: tw:1236:inf:+ tw:1345:0:+
+isog 24: N=4 (kappa=1 (chi=4)), ST bound 4, 2 curve names in 1 iso classes: tw:1236:inf:- tw:1345:0:-
+isog 25: N=2 (K3), ST bound 2, 4 curve names in 1 iso classes: tw:1256:0:+ tw:1256:inf:+ tw:3456:0:+ tw:3456:inf:+
+isog 26: N=2 (K3), ST bound 2, 4 curve names in 1 iso classes: tw:1256:0:- tw:1256:inf:- tw:3456:0:- tw:3456:inf:-
+isog 27: N=4 (kappa=1 (chi=4)), ST bound 4, 2 curve names in 1 iso classes: tw:1356:0:+ tw:1356:inf:+
+isog 28: N=4 (kappa=1 (chi=4)), ST bound 4, 2 curve names in 1 iso classes: tw:1356:0:- tw:1356:inf:-
+isog 29: N=4 (kappa=1 (chi=4)), ST bound 10, 4 curve names in 1 iso classes: tw:+12:0:+ tw:+12:inf:- tw:+34:0:- tw:+34:inf:+
+isog 30: N=4 (kappa=1 (chi=4)), ST bound 10, 4 curve names in 1 iso classes: tw:+12:0:- tw:+12:inf:+ tw:+34:0:+ tw:+34:inf:-
+isog 31: N=6 (kappa=1 (chi=6)), ST bound 12, 4 curve names in 1 iso classes: tw:+13:0:+ tw:+13:inf:- tw:+24:0:- tw:+24:inf:+
+isog 32: N=6 (kappa=1 (chi=6)), ST bound 12, 4 curve names in 1 iso classes: tw:+13:0:- tw:+13:inf:+ tw:+24:0:+ tw:+24:inf:-
+isog 33: N=4 (kappa=1 (chi=4)), ST bound 8, 2 curve names in 1 iso classes: tw:+15:0:+ tw:+45:inf:+
+isog 34: N=4 (kappa=1 (chi=4)), ST bound 8, 2 curve names in 1 iso classes: tw:+15:0:- tw:+45:inf:-
+isog 35: N=2 (K3), ST bound 6, 2 curve names in 1 iso classes: tw:+15:inf:+ tw:+45:0:+
+isog 36: N=2 (K3), ST bound 6, 2 curve names in 1 iso classes: tw:+15:inf:- tw:+45:0:-
+isog 37: N=2 (K3), ST bound 6, 2 curve names in 1 iso classes: tw:+16:0:+ tw:+46:inf:+
+isog 38: N=2 (K3), ST bound 6, 2 curve names in 1 iso classes: tw:+16:0:- tw:+46:inf:-
+isog 39: N=4 (kappa=1 (chi=4)), ST bound 8, 2 curve names in 1 iso classes: tw:+16:inf:+ tw:+46:0:+
+isog 40: N=4 (kappa=1 (chi=4)), ST bound 8, 2 curve names in 1 iso classes: tw:+16:inf:- tw:+46:0:-
+isog 41: N=4 (kappa=1 (chi=4)), ST bound 8, 2 curve names in 1 iso classes: tw:+25:0:+ tw:+35:inf:+
+isog 42: N=4 (kappa=1 (chi=4)), ST bound 8, 2 curve names in 1 iso classes: tw:+25:0:- tw:+35:inf:-
+isog 43: N=2 (K3), ST bound 6, 2 curve names in 1 iso classes: tw:+25:inf:+ tw:+35:0:+
+isog 44: N=2 (K3), ST bound 6, 2 curve names in 1 iso classes: tw:+25:inf:- tw:+35:0:-
+isog 45: N=2 (K3), ST bound 6, 2 curve names in 1 iso classes: tw:+26:0:+ tw:+36:inf:+
+isog 46: N=2 (K3), ST bound 6, 2 curve names in 1 iso classes: tw:+26:0:- tw:+36:inf:-
+isog 47: N=4 (kappa=1 (chi=4)), ST bound 8, 2 curve names in 1 iso classes: tw:+26:inf:+ tw:+36:0:+
+isog 48: N=4 (kappa=1 (chi=4)), ST bound 8, 2 curve names in 1 iso classes: tw:+26:inf:- tw:+36:0:-
+isog 49: N=6 (kappa=1 (chi=6)), ST bound 12, 1 curve names in 1 iso classes: sq:E+
+isog 50: N=6 (kappa=1 (chi=6)), ST bound 12, 1 curve names in 1 iso classes: sq:E-
+isog 51: N=6 (kappa=1 (chi=6)), ST bound 12, 1 curve names in 1 iso classes: tw:E+
+isog 52: N=6 (kappa=1 (chi=6)), ST bound 12, 1 curve names in 1 iso classes: tw:E-
+# mirror check (NR-1 part 4): tw:key:inf:sign isomorphic over Q(T) to tw:mirror(key):0:+ or -
+# mirror failures: 0 of 48
+# D. cross-check against NR_lib at numerical (T -> m, n)
+# numerical models compared: 240, different: 0
+# sq:1356:+ iso class 5, sq:1356:- iso class 6, Frey 5, Frey(-1) 6
+# matches

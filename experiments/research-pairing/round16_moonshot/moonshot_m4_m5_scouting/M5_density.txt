@@ -1,0 +1,38 @@
+Written by an AI model, not read by a person.
+square-type ratios with m <= 30000: 5356
+totals: {'r0': 2030, 'r0p': 2153, 'A': 3051, 'Ap': 4412, 'S3': 3436, 'U': 1162, 'Up': 1695, 'X': 1331, 'UpX': 1774, 'step': 4570, 'any': 1838}
+recorded counts reproduced (5356; {'r0': 2030, 'r0p': 2153, 'U': 1162, 'Up': 1695, 'S3': 3436, 'X': 1331, 'UpX': 1774, 'any': 1838}): True
+parity: both curves odd 1350 (0.252), exactly one even 2703 (0.505), both even 1303 (0.243)   [heuristic limit 1/4, 1/2, 1/4]
+rank 0 never claimed where both are odd: True
+windows of m (width 5000): n = ratios; columns are proportions of the n ratios of the window
+  window          n   par>=1   r0     r0p    step   U      U'     XF-8   any    any/par>=1  any/r0p
+  (    0, 5000]  890   0.739   0.420  0.451  0.872  0.263  0.361  0.303  0.389  0.526       0.863
+  ( 5000,10000]  898   0.743   0.381  0.410  0.842  0.216  0.313  0.242  0.344  0.463       0.840
+  (10000,15000]  890   0.758   0.388  0.415  0.862  0.234  0.331  0.263  0.357  0.471       0.862
+  (15000,20000]  895   0.756   0.370  0.392  0.853  0.202  0.309  0.232  0.339  0.448       0.863
+  (20000,25000]  894   0.742   0.364  0.378  0.834  0.198  0.287  0.221  0.313  0.422       0.828
+  (25000,30000]  889   0.749   0.352  0.367  0.857  0.189  0.297  0.229  0.317  0.423       0.865
+cumulative: m <= M: n, proportion closed by all routes together
+  M =  1000: n =  179, any =   90 (0.503), U' or XF-8 =   87 (0.486), U =   60 (0.335)
+  M =  3000: n =  534, any =  226 (0.423), U' or XF-8 =  220 (0.412), U =  157 (0.294)
+  M =  5000: n =  890, any =  346 (0.389), U' or XF-8 =  337 (0.379), U =  234 (0.263)
+  M = 10000: n = 1788, any =  655 (0.366), U' or XF-8 =  632 (0.353), U =  428 (0.239)
+  M = 15000: n = 2678, any =  973 (0.363), U' or XF-8 =  940 (0.351), U =  636 (0.237)
+  M = 20000: n = 3573, any = 1276 (0.357), U' or XF-8 = 1228 (0.344), U =  817 (0.229)
+  M = 25000: n = 4467, any = 1556 (0.348), U' or XF-8 = 1497 (0.335), U =  994 (0.223)
+  M = 30000: n = 5356, any = 1838 (0.343), U' or XF-8 = 1774 (0.331), U = 1162 (0.217)
+by number of distinct primes of a*b*k: n, par>=1, r0p, any (proportions)
+  omega = 2: n =    3, par>=1 1.000, r0p 1.000, any 1.000
+  omega = 3: n =  316, par>=1 0.769, r0p 0.592, any 0.405
+  omega = 4: n = 1348, par>=1 0.734, r0p 0.444, any 0.369
+  omega = 5: n = 1974, par>=1 0.751, r0p 0.372, any 0.318
+  omega = 6: n = 1317, par>=1 0.762, r0p 0.362, any 0.330
+  omega = 7: n =  357, par>=1 0.723, r0p 0.378, any 0.361
+  omega = 8: n =   39, par>=1 0.667, r0p 0.462, any 0.462
+  omega = 9: n =    2, par>=1 0.000, r0p 0.000, any 0.000
+min over the two curves of corank M: [(0, 2030), (1, 2486), (2, 754), (3, 84), (4, 2)]
+twice-square ratios with m <= 30000 (partners (m+n, m-n)): 3792; closed with their partner (any): 1338 (0.353)
+  twice-square, window (    0,10000]: n = 1259, any 0.382
+  twice-square, window (10000,20000]: n = 1268, any 0.333
+  twice-square, window (20000,30000]: n = 1265, any 0.344
+# matches

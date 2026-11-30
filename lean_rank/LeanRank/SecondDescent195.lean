@@ -1,9 +1,10 @@
 import LeanRank.CensusClosure
 
 /-!
-# The second descent at `195 : 28`: steps 6, 8 and 9 of `SECOND_DESCENT_CHAIN.md` in Lean
+# The second descent at `195 : 28`: steps 5, 6, 8 and 9 of `SECOND_DESCENT_CHAIN.md` in Lean
 
-Written by an AI model (k2, run 16), not read by a person. Experiment, not counted.
+Written by an AI model (k2, run 16), not read by a person. Part of the end-to-end proof of `NoMSS195Final.lean`,
+on which the census counts `(195,28)` and `(223,167)` as closed since run 16 (`docs/DECISIONS.md`).
 
 `E : y² = x(x − 77618)(x − 49729)` (`curve 77618 49729`, the curve of L4's `RankZero195.finrank_195_28`) is
 the Frey curve `y² = X(X + 223²)(X − 167²)` of `GaussDescent.quartic_b_frey` at `m : n = 195 : 28`, moved by

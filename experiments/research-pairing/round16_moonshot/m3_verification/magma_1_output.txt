@@ -1,0 +1,19 @@
+Verbatim lines of the Magma calculator response (V2.29-10) to magma_1_regularity.m, request time 2026-11-30 14:03:29 (Mac clock, UTC); full raw XML in ~/rh-replay/mss/magma_open/m3v_raw.txt on the owner's Mac.
+chart identity: true
+q1^2+q2^2 = 2 q3^2: true
+TRIPLE POINTS (xi-cover): [mid = q3^2, other lines units at 0, nu = min order, orders k=0..4]
+[[-1,-1],[0,-1],[1,-1]] true true 4 1 [ 4, 4, 4, 4, 4 ]
+[[-1,0],[0,0],[1,0]]    true true 4 1 [ 4, 4, 4, 4, 4 ]
+[[-1,1],[0,1],[1,1]]    true true 4 1 [ 4, 4, 4, 4, 4 ]
+[[-1,-1],[-1,0],[-1,1]] true true 4 1 [ 4, 4, 4, 4, 4 ]
+[[0,-1],[0,0],[0,1]]    true true 4 1 [ 4, 4, 4, 4, 4 ]
+[[1,-1],[1,0],[1,1]]    true true 4 1 [ 4, 4, 4, 4, 4 ]
+[[-1,-1],[0,0],[1,1]]   true true 4 1 [ 4, 4, 4, 4, 4 ]
+[[-1,1],[0,0],[1,-1]]   true true 4 1 [ 4, 4, 4, 4, 4 ]
+LINES (general point, cell = u^2): ord_u of coefficients k=0..4
+[-1,-1] [2,1,0,1,0]; [0,-1] [2,1,0,1,0]; [1,-1] [2,1,0,1,0]; [-1,0] [2,1,0,1,0]; [0,0] [2,1,2,1,0];
+[1,0] [2,1,0,1,0]; [-1,1] [2,1,0,1,0]; [0,1] [2,1,0,1,0]; [1,1] [2,1,0,1,0]
+NEGATIVE CONTROL omega_4*E/(E+al) on line (1,0): [ 0, -1, -2, -1, -2 ]
+DOUBLE POINTS: 12
+all double points regular: true
+(The "4 1" is Magma's Min returning value and index.)

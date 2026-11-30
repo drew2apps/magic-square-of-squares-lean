@@ -1,0 +1,20 @@
+Written by an AI model, not read by a person.
+1. special points: 8 on three lines, 12 on two lines, 0 on more; double points on the centre line: 0
+2. a2 at the twelve double points: [-1/4, 1/8, -1/4, 1/8, 1/8, 1/8, -1/4, 1/8, -1/4, 1/8, 1/8, 1/8]
+3. lines (other than cell lines) meeting the nine cell lines only at special points: 2
+   line 0*E + 0*al + 1*be = 0: through 3 triple and 0 double points; b = 3, r = 2, genus 0, 64 components
+   line 0*E + 1*al + 0*be = 0: through 3 triple and 0 double points; b = 3, r = 2, genus 0, 64 components
+   lines of this list carrying curves of genus 1: 0
+4. C = 2: the nine base points lie on the cubic and the eliminant has degree 6: True; number of points of tangency other than P_i (distinct values of a general coordinate): [4, 4, 4, 4, 4, 4, 3, 4, 4]; the nine sets are pairwise disjoint: True
+4. C = 3: the nine base points lie on the cubic and the eliminant has degree 6: True; number of points of tangency other than P_i (distinct values of a general coordinate): [4, 4, 4, 4, 4, 4, 3, 4, 4]; the nine sets are pairwise disjoint: True
+   restriction of the cubic to its tangent line p + C z = 0 at (0 : 1 : 0): Cs*z**3*(Cs - 1)*(Cs + 1) (a flex); so the centre line meets the leaf with multiplicity 3 at one point and 1 at three others
+   so b = 8*4 + 4 = 36, r = 8: the preimage of a general leaf is one curve of genus 1 + 2^6 * 36 = 2305
+5. common zeros of the five coefficients of Q in the chart E = 1: [('-1', '0'), ('0', '-1'), ('0', '1'), ('1', '0')]
+   (these are four of the triple points; off the cell lines omega_4 vanishes nowhere as a tensor; on the centre line its restriction is dc^4/(c^2 (c^2-1)^2), sd_theorem.py)
+6. order in f = a - 1 of the coefficient of df^k ds^(4-k), k = 0..4, along the line a = 1: [0, 0, -1, -1, -1]
+   the same along the line a + b = 1: [0, 0, -1, -1, -1]
+   the same along the centre line e = 0: [0, None, 0, -1, 0] (None: the coefficient is zero)
+7. on the line a = b: omega_4 = 3 dtau^4 / (-(tau - 1)**2*(tau + 1)**2*(2*tau - 1)*(2*tau + 1))
+   orders on the line at tau = 1, -1, 1/2, -1/2, oo: [-2, -2, -1, -1], -2; each of these five points has 8 points of ramification index 2 above it, where the order is 2*order + 4: total number of zeros of omega_4 on a component = 32 = 4(2g - 2) for g = 5: True
+   (zeros of order 2 exactly over the two transversal crossings at simple points; none over the double points and the triple point: the local orders used in M3-15)
+# matches

@@ -1,0 +1,33 @@
+Written by an AI model, not read by a person.
+MagicSquareOfSquares/CensusLink.lean                  2 of  2 declared
+MagicSquareOfSquares/CensusLocalStep.lean            16 of 16 declared
+MagicSquareOfSquares/CensusPartners.lean              1 of  1 declared
+MagicSquareOfSquares/ClassHensel.lean                 3 of  3 declared
+MagicSquareOfSquares/ClassLocal.lean                  1 of  1 declared
+MagicSquareOfSquares/ClassPadic.lean                  1 of  1 declared
+MagicSquareOfSquares/CoverDescent.lean               14 of 14 declared
+MagicSquareOfSquares/CoverDescentTable.lean           2 of  2 declared
+MagicSquareOfSquares/Defs.lean                        2 of  2 declared
+MagicSquareOfSquares/G1.lean                          1 of  1 declared
+MagicSquareOfSquares/G1Bridge.lean                    1 of  1 declared
+MagicSquareOfSquares/G1Full.lean                      2 of  2 declared
+MagicSquareOfSquares/G1Relations.lean                 1 of  1 declared
+MagicSquareOfSquares/GaussDescent.lean                1 of  1 declared
+MagicSquareOfSquares/LocalLaw.lean                   18 of 18 declared
+MagicSquareOfSquares/LocalLawFive.lean               44 of 44 declared
+MagicSquareOfSquares/LocalLawFiveTable.lean           4 of  4 declared
+MagicSquareOfSquares/LocalLawTwo.lean                 2 of  2 declared
+MagicSquareOfSquares/SecondDescentIdentities.lean     2 of  2 declared
+lean_rank/LeanRank/CensusClosureMSS.lean              1 of  1 declared
+lean_rank/LeanRank/NoMSS195.lean                      9 of  9 declared
+lean_rank/LeanRank/NoMSS195Final.lean                 3 of  3 declared
+lean_rank/LeanRank/RankZero195.lean                   8 of  8 declared
+lean_rank/LeanRank/RankZeroGen.lean                   7 of  7 declared
+lean_rank/LeanRank/RankZeroGenCurve.lean              3 of  3 declared
+lean_rank/LeanRank/SecondDescent195.lean             24 of 24 declared
+declarations found: 173 of 173
+names from M. Stoll's library used in the files named: 2 of 2
+#print axioms lines present in the sources: 7 of 7
+CI line "ok = {'propext', 'Classical.choice', 'Quot.sound'}" present in .github/workflows/ci.yml: True
+lines with native_decide other than the docstring sentences 'No native_decide' in these files: 0
+# matches

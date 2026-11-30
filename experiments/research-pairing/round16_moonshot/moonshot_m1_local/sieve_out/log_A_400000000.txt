@@ -1,0 +1,27 @@
+start: config experiments/research-pairing/weak_form_tau/lg_sieve_cfg/prodA.cfg X0 300000000 X1 400000000 W 415148743100 slots 9 tests 91 lattices from 0
+checkpoint: lattices 0..99999 done, points 4215350495, written 0
+checkpoint: lattices 0..199999 done, points 8430659913, written 0
+checkpoint: lattices 0..299999 done, points 12646028137, written 0
+checkpoint: lattices 0..399999 done, points 16861526166, written 0
+checkpoint: lattices 0..499999 done, points 21076959065, written 0
+checkpoint: lattices 0..599999 done, points 25292332814, written 0
+checkpoint: lattices 0..699999 done, points 29507681256, written 0
+checkpoint: lattices 0..799999 done, points 33723127102, written 0
+checkpoint: lattices 0..899999 done, points 37938512610, written 1
+checkpoint: lattices 0..999999 done, points 42154356851, written 1
+checkpoint: lattices 0..1099999 done, points 46369738969, written 1
+checkpoint: lattices 0..1199999 done, points 50585028710, written 1
+checkpoint: lattices 0..1299999 done, points 54800521818, written 1
+checkpoint: lattices 0..1399999 done, points 59015721323, written 1
+checkpoint: lattices 0..1499999 done, points 63232371066, written 1
+checkpoint: lattices 0..1599999 done, points 67449975728, written 1
+checkpoint: lattices 0..1699999 done, points 71665403718, written 1
+checkpoint: lattices 0..1799999 done, points 75880818321, written 1
+checkpoint: lattices 0..1899999 done, points 80097311389, written 1
+checkpoint: lattices 0..1999999 done, points 84312681840, written 1
+checkpoint: lattices 0..2099999 done, points 88528885730, written 1
+checkpoint: lattices 0..2199999 done, points 92770125495, written 1
+checkpoint: lattices 0..2299999 done, points 96987142996, written 1
+checkpoint: lattices 0..2399999 done, points 101203513596, written 1
+done: lattices in the configuration 2419200, processed 2419200, rows 636160772, points 102012884526, written 1, non-coprime passing 43773000
+stages: 73:30360599987 101:10159276813 113:3781469143 137:1517073268 173:646976626 89:308161498 193:170371171 97:111698110 181:84268970 53:70497399 31:62739197 157:59564536 293:57924493 109:56662768 281:56071917 233:55628073 229:55285416 337:55066560 269:54829953 149:54438629 349:54272558 23:51905049 241:51688184 397:51554291 197:51287009 79:50618590 569:50530794 373:50392676 277:50210154 401:50082900 461:49977049 509:49881646 313:49723064 257:49526488 449:49414510 677:49341528 433:49224409 409:49101888 47:48062448 797:48004890

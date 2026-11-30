@@ -1,0 +1,31 @@
+Written by an AI model, not read by a person.
+Part 1: the polynomials of the family (m, n) = (2s(s+1), 2s+1)
+  s                            degree 1, irreducible over Q: True, value at s = 1: 1 = 1 * 1: True, leading coefficient > 0: True
+  (s+1)/2                      degree 1, irreducible over Q: True, value at s = 1: 2 = 2 * 1: True, leading coefficient > 0: True
+  (2s+1)/3                     degree 1, irreducible over Q: True, value at s = 1: 3 = 3 * 1: True, leading coefficient > 0: True
+  2s^2-1 = m-n                 degree 2, irreducible over Q: True, value at s = 1: 1 = 1 * 1: True, leading coefficient > 0: True
+  (2s^2+4s+1)/7 = (m+n)/7      degree 2, irreducible over Q: True, value at s = 1: 7 = 7 * 1: True, leading coefficient > 0: True
+  (2s^2+2s+1)/5 = k/5          degree 2, irreducible over Q: True, value at s = 1: 5 = 5 * 1: True, leading coefficient > 0: True
+  Q1(m,n)/457                  degree 8, irreducible over Q: True, value at s = 1: 457 = 457 * 1: True, leading coefficient > 0: True
+  Q2(m,n)/793                  degree 8, irreducible over Q: True, value at s = 1: 793 = 793 * 1: True, leading coefficient > 0: True
+  m - n = 2s^2 - 1, m + n = 2s^2 + 4s + 1, m^2 + n^2 = (2s^2 + 2s + 1)^2: True
+  base (4,3): the five-tuple (2, 1, 1, 7, 2) is the class of (u, v) = (1, 1) (square test at all primes below 200): True
+  base (4,3): the five-tuple (2, 1, 14, 2, 1) is the class of (u, v) = (-1, 1) (square test at all primes below 200): True
+  on s = 1 (mod 4261835760): residues modulo 56 of the eight values (modulo 8 for m - n): [1]
+Part 2: closed forms for the five-form tuple (2,1,1,7; d4 = 2) at large primes of square-type ratios
+  Q1       q=1 (4)    predicted fail  cases  11, disagreements 0
+  Q1       q=1 (4)    predicted pass  cases   5, disagreements 0
+  Q2       q=1 (4)    predicted fail  cases   6, disagreements 0
+  Q2       q=1 (4)    predicted pass  cases  10, disagreements 0
+  k        q=1 (4)    predicted fail  cases  10, disagreements 0
+  k        q=1 (4)    predicted pass  cases  12, disagreements 0
+  m        q=1 (4)    predicted fail  cases   3, disagreements 0
+  m        q=1 (4)    predicted pass  cases   7, disagreements 0
+  m        q=3 (4)    predicted pass  cases   5, disagreements 0
+  m^2-n^2  q=1 (4)    predicted pass  cases  12, disagreements 0
+  m^2-n^2  q=3 (4)    predicted pass  cases  12, disagreements 0
+  n        q=1 (4)    predicted fail  cases  10, disagreements 0
+  n        q=1 (4)    predicted pass  cases   4, disagreements 0
+  n        q=3 (4)    predicted pass  cases   9, disagreements 0
+  distinct (ratio, prime) cases: 116; disagreements: 0 []
+# matches

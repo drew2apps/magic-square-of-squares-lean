@@ -1,0 +1,49 @@
+{
+  "_comment": "Written by an AI model (i17a, run 17; the second census decision by i17f, the third by i17i, run 17), not read by a person. The moving numbers of the repository, read by scripts/check_counts.py. Change them here, and only by a decision of the repository owner for the census (docs/DECISIONS.md).",
+  "census": {
+    "listed": 425,
+    "closed": 425,
+    "open": 0,
+    "release_0_7_0": {"closed": 416, "open": 9},
+    "run_16": {"closed": 418, "open": 7},
+    "run_17_four": {"closed": 422, "open": 3},
+    "degenerate": 306,
+    "non_degenerate": 119
+  },
+  "open_ratios": [],
+  "closed_by_lean_run16": [[195, 28], [223, 167]],
+  "closed_by_lean_run17": [[991, 263], [627, 364], [719, 161], [440, 279]],
+  "closed_by_lean_run17_three": [[861, 620], [609, 200], [809, 409]],
+  "census_closure_lean": [[4, 3], [7, 1], [12, 5], [24, 7], [17, 7], [31, 17]],
+  "tier_b_rows": {"rank0": 268, "dm_three_curves": 122, "sigma18": 18, "four_point": 6, "two_cover": 2},
+  "sigma18": [[91, 60], [151, 31], [209, 120], [329, 89], [420, 341], [761, 79], [572, 555], [608, 105], [713, 503],
+              [680, 111], [791, 569], [741, 580], [760, 39], [799, 721], [945, 248], [72, 65], [137, 7], [920, 129]],
+  "two_cover": [[820, 799], [889, 320]],
+  "breakdown": {
+    "lean": 233,
+    "lean_cover_descent": 119,
+    "lean_census_closure": 6,
+    "lean_run16": 2,
+    "lean_run17": 7,
+    "lean_census_rows": 99,
+    "census_rows_also_cover_descent": 26,
+    "computation_only": 192,
+    "computation_only_by_method": {"rank0": 78, "dm_three_curves": 94, "sigma18": 18, "four_point": 2}
+  },
+  "seven_squares_residual": {"file": "experiments/research-pairing/seven_cone_residual/residual_k6_l6_round14.txt",
+                             "supports": 28, "sign_patterns": 88, "cone_supports_closed_round14": 6},
+  "counted_lean_roots": ["LeanRank.NoMSS195Final", "LeanRank.NoMSS195Census", "LeanRank.NoMSS991Census",
+                         "LeanRank.NoMSS719Census", "LeanRank.NoMSS861Final", "LeanRank.NoMSS809Closed",
+                         "LeanRank.CensusRowsCensus"],
+  "files": {"readme": "README.md", "map": "MAP.md", "overview": "docs/OVERVIEW.md", "paper": "docs/PAPER.md",
+            "decisions": "docs/DECISIONS.md", "reading": "docs/reading"},
+  "sources": {
+    "census_list": "MagicSquareOfSquares/G1Census1000.lean",
+    "cover_descent_table": "MagicSquareOfSquares/CoverDescentTable.lean",
+    "census_closure": "lean_rank/LeanRank/CensusClosureMSS.lean",
+    "census_rows": "lean_rank/LeanRank/CensusRows.lean",
+    "open_pairs": "scripts/g1_full/open_pairs_1000.txt",
+    "dm_closures": "scripts/g1_full/dm_closures.txt",
+    "declared_theorems": "scripts/declared_theorems.txt"
+  }
+}

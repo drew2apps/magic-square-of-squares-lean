@@ -1,0 +1,80 @@
+=== cell lines (reduced preimage; the other 8 forms) ===
+   => b = 5, r = 4, genus of each component = 5, number of components = 8
+   => b = 6, r = 5, genus of each component = 17, number of components = 4
+   => b = 5, r = 4, genus of each component = 5, number of components = 8
+   => b = 6, r = 5, genus of each component = 17, number of components = 4
+cell line (0, 0): parametrisation degree 1; special points (factor degree: valuations of the 8 forms):
+                            S + 1 (deg 1): [1, 0, 0, 0, 0, 0, 0, 1]
+                                S (deg 1): [0, 1, 0, 0, 0, 0, 1, 0]
+                            S - 1 (deg 1): [0, 0, 1, 0, 0, 1, 0, 0]
+                                T (deg 1): [0, 0, 0, 1, 1, 0, 0, 0]
+   => b = 4, r = 3, genus of each component = 1, number of components = 16
+   => b = 6, r = 5, genus of each component = 17, number of components = 4
+   => b = 5, r = 4, genus of each component = 5, number of components = 8
+cell line (1, 0): parametrisation degree 1; special points (factor degree: valuations of the 8 forms):
+                          S - 1/2 (deg 1): [1, 0, 0, 0, 0, 0, 0, 0]
+                                S (deg 1): [0, 1, 0, 0, 1, 0, 0, 0]
+                          S + 1/2 (deg 1): [0, 0, 1, 0, 0, 0, 0, 0]
+                            S - 1 (deg 1): [0, 0, 0, 1, 0, 0, 0, 0]
+                            S + 1 (deg 1): [0, 0, 0, 0, 0, 1, 0, 0]
+                                T (deg 1): [0, 0, 0, 0, 0, 0, 1, 1]
+   => b = 6, r = 5, genus of each component = 17, number of components = 4
+cell line (1, 1): parametrisation degree 1; special points (factor degree: valuations of the 8 forms):
+                                S (deg 1): [1, 0, 0, 0, 1, 0, 0, 0]
+                            S - 1 (deg 1): [0, 1, 0, 0, 0, 0, 0, 0]
+                          S + 1/2 (deg 1): [0, 0, 0, 1, 0, 0, 0, 0]
+                            S + 1 (deg 1): [0, 0, 0, 0, 0, 0, 1, 1]
+                                T (deg 1): [0, 0, 1, 0, 0, 1, 0, 0]
+   => b = 5, r = 4, genus of each component = 5, number of components = 8
+
+=== non-cell rational leaves ===
+alpha = 0: parametrisation degree 1; special points (factor degree: valuations of the 9 forms):
+                            S - 1 (deg 1): [1, 0, 0, 1, 0, 0, 1, 0, 0]
+                                S (deg 1): [0, 1, 0, 0, 1, 0, 0, 1, 0]
+                            S + 1 (deg 1): [0, 0, 1, 0, 0, 1, 0, 0, 1]
+                                T (deg 1): [0, 0, 0, 0, 0, 0, 0, 0, 0]
+   => b = 3, r = 2, genus of each component = 0, number of components = 64
+beta = 0: parametrisation degree 1; special points (factor degree: valuations of the 9 forms):
+                            S - 1 (deg 1): [1, 1, 1, 0, 0, 0, 0, 0, 0]
+                                S (deg 1): [0, 0, 0, 1, 1, 1, 0, 0, 0]
+                            S + 1 (deg 1): [0, 0, 0, 0, 0, 0, 1, 1, 1]
+                                T (deg 1): [0, 0, 0, 0, 0, 0, 0, 0, 0]
+   => b = 3, r = 2, genus of each component = 0, number of components = 64
+a + b = +sqrt3 (over Q(sqrt3)): parametrisation degree 1; special points (factor degree: valuations of the 9 forms):
+                            S - 1 (deg 1): [0, 1, 0, 0, 0, 0, 0, 0, 0]
+     S + Mod(-1/2*rr - 1/2, rr^2 - 3) (deg 1): [0, 0, 1, 0, 0, 0, 0, 0, 0]
+       S + Mod(-rr + 1, rr^2 - 3) (deg 1): [0, 0, 0, 1, 0, 0, 0, 0, 0]
+       S + Mod(-rr - 1, rr^2 - 3) (deg 1): [0, 0, 0, 0, 0, 1, 0, 0, 0]
+     S + Mod(-1/2*rr + 1/2, rr^2 - 3) (deg 1): [0, 0, 0, 0, 0, 0, 1, 0, 0]
+                            S + 1 (deg 1): [0, 0, 0, 0, 0, 0, 0, 1, 0]
+                                T (deg 1): [1, 0, 0, 0, 1, 0, 0, 0, 1]
+   => b = 7, r = 6, genus of each component = 49, number of components = 4
+   => b = 7, r = 6, genus of each component = 49, number of components = 4
+   => b = 7, r = 6, genus of each component = 49, number of components = 4
+   => b = 7, r = 6, genus of each component = 49, number of components = 4
+conic 4(a^2 - ab + b^2) = 3: parametrisation degree 2; special points (factor degree: valuations of the 9 forms):
+                    S^2 + 2*S - 5 (deg 2): [1, 0, 0, 0, 0, 0, 0, 0, 0]
+                            S - 2 (deg 1): [0, 2, 0, 0, 0, 0, 0, 0, 0]
+                            S - 1 (deg 1): [0, 0, 2, 0, 0, 0, 0, 0, 0]
+                      S^2 - S + 1 (deg 2): [0, 0, 0, 0, 1, 0, 0, 0, 0]
+                          S - 1/2 (deg 1): [0, 0, 0, 0, 0, 2, 0, 0, 0]
+                            S + 1 (deg 1): [0, 0, 0, 0, 0, 0, 2, 0, 0]
+                                S (deg 1): [0, 0, 0, 0, 0, 0, 0, 2, 0]
+                S^2 - 2/5*S - 1/5 (deg 2): [0, 0, 0, 0, 0, 0, 0, 0, 1]
+                                T (deg 1): [0, 0, 0, 2, 0, 0, 0, 0, 0]
+   => b = 6, r = 3, genus of each component = 5, number of components = 32
+conic 4(a^2 + ab + b^2) = 3: parametrisation degree 2; special points (factor degree: valuations of the 9 forms):
+                            S + 1 (deg 1): [2, 0, 0, 0, 0, 0, 0, 0, 0]
+                            S + 2 (deg 1): [0, 2, 0, 0, 0, 0, 0, 0, 0]
+                    S^2 - 2*S - 5 (deg 2): [0, 0, 1, 0, 0, 0, 0, 0, 0]
+                          S + 1/2 (deg 1): [0, 0, 0, 2, 0, 0, 0, 0, 0]
+                      S^2 + S + 1 (deg 2): [0, 0, 0, 0, 1, 0, 0, 0, 0]
+                S^2 + 2/5*S - 1/5 (deg 2): [0, 0, 0, 0, 0, 0, 1, 0, 0]
+                                S (deg 1): [0, 0, 0, 0, 0, 0, 0, 2, 0]
+                            S - 1 (deg 1): [0, 0, 0, 0, 0, 0, 0, 0, 2]
+                                T (deg 1): [0, 0, 0, 0, 0, 2, 0, 0, 0]
+   => b = 6, r = 3, genus of each component = 5, number of components = 32
+
+=== control: general line 2E + 3 al - 7 be = 0 (and 2E+3al-5be through the double point [1,1,1]) ===
+   => b = 9, r = 8, genus of each component = 321, number of components = 1
+   => b = 8, r = 7, genus of each component = 129, number of components = 2

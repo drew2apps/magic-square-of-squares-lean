@@ -1,0 +1,44 @@
+Written by an AI model, not read by a person.
+base (4,3), point (1,1), tuple (2, 1, 1, 7, 2): part (i) for k = 1..50 (integral, = 1 mod 8 and mod every prime <= 43): True
+   f1: k = [5, 8, 15]; digits of the prime [34, 34, 35]; every entry of the tuple a square modulo it: True; witness found: True
+   f2: k = [2, 18, 25]; digits of the prime [34, 35, 35]; every entry of the tuple a square modulo it: True; witness found: True
+   f3: k = [6, 12, 13]; digits of the prime [34, 34, 34]; every entry of the tuple a square modulo it: True; witness found: True
+   f4: k = [29, 34, 42]; digits of the prime [69, 69, 70]; every entry of the tuple a square modulo it: True; witness found: True
+   f5: k = [16, 55, 64]; digits of the prime [137, 139, 139]; every entry of the tuple a square modulo it: True; witness found: True
+   f6: k = [15, 46, 105]; digits of the prime [137, 139, 140]; every entry of the tuple a square modulo it: True; witness found: True
+base (4,3), point (-1,1), tuple (2, 1, 14, 2, 1): part (i) for k = 1..50 (integral, = 1 mod 8 and mod every prime <= 43): True
+   f1: k = [5, 8, 15]; digits of the prime [34, 34, 35]; every entry of the tuple a square modulo it: True; witness found: True
+   f2: k = [2, 18, 25]; digits of the prime [34, 35, 35]; every entry of the tuple a square modulo it: True; witness found: True
+   f3: k = [6, 12, 13]; digits of the prime [34, 34, 34]; every entry of the tuple a square modulo it: True; witness found: True
+   f4: k = [29, 34, 42]; digits of the prime [69, 69, 70]; every entry of the tuple a square modulo it: True; witness found: True
+   f5: k = [16, 55, 64]; digits of the prime [137, 139, 139]; every entry of the tuple a square modulo it: True; witness found: True
+   f6: k = [15, 46, 105]; digits of the prime [137, 139, 140]; every entry of the tuple a square modulo it: True; witness found: True
+base (12,5), point (1,1), tuple (2, 1, 7, 17, 2): part (i) for k = 1..50 (integral, = 1 mod 8 and mod every prime <= 43): True
+   f1: k = [19, 25, 82]; digits of the prime [45, 45, 46]; every entry of the tuple a square modulo it: True; witness found: True
+   f2: k = [4, 36, 63]; digits of the prime [45, 46, 46]; every entry of the tuple a square modulo it: True; witness found: True
+   f3: k = [12, 16, 29]; digits of the prime [45, 45, 45]; every entry of the tuple a square modulo it: True; witness found: True
+   f4: k = [3, 22, 32]; digits of the prime [88, 90, 90]; every entry of the tuple a square modulo it: True; witness found: True
+   f5: k = [10, 91, 93]; digits of the prime [178, 182, 182]; every entry of the tuple a square modulo it: True; witness found: True
+   f6: k = [22, 49, 89]; digits of the prime [179, 181, 182]; every entry of the tuple a square modulo it: True; witness found: True
+base (7,1), point (0,1), tuple (7, 1, 1, 2, 1): part (i) for k = 1..50 (integral, = 1 mod 8 and mod every prime <= 43): True
+   f1: k = [10, 30, 48]; digits of the prime [36, 37, 37]; every entry of the tuple a square modulo it: True; witness found: True
+   f2: k = [29, 34, 45]; digits of the prime [37, 37, 37]; every entry of the tuple a square modulo it: True; witness found: True
+   f3: k = [60, 75, 77]; digits of the prime [37, 37, 37]; every entry of the tuple a square modulo it: True; witness found: True
+   f4: k = [24, 54, 89]; digits of the prime [73, 74, 74]; every entry of the tuple a square modulo it: True; witness found: True
+   f5: k = [51, 108, 117]; digits of the prime [147, 148, 148]; every entry of the tuple a square modulo it: True; witness found: True
+   f6: k = [72, 95, 117]; digits of the prime [147, 148, 148]; every entry of the tuple a square modulo it: True; witness found: True
+base (7,1), point (1,0), tuple (2, 14, 1, 2, 2): part (i) for k = 1..50 (integral, = 1 mod 8 and mod every prime <= 43): True
+   f1: k = [10, 30, 48]; digits of the prime [36, 37, 37]; every entry of the tuple a square modulo it: True; witness found: True
+   f2: k = [29, 34, 45]; digits of the prime [37, 37, 37]; every entry of the tuple a square modulo it: True; witness found: True
+   f3: k = [60, 75, 77]; digits of the prime [37, 37, 37]; every entry of the tuple a square modulo it: True; witness found: True
+   f4: k = [24, 54, 89]; digits of the prime [73, 74, 74]; every entry of the tuple a square modulo it: True; witness found: True
+   f5: k = [51, 108, 117]; digits of the prime [147, 148, 148]; every entry of the tuple a square modulo it: True; witness found: True
+   f6: k = [72, 95, 117]; digits of the prime [147, 148, 148]; every entry of the tuple a square modulo it: True; witness found: True
+base (17,7), point (0,1), tuple (17, 7, 1, 2, 1): part (i) for k = 1..50 (integral, = 1 mod 8 and mod every prime <= 43): True
+   f1: k = [5, 7, 25]; digits of the prime [47, 47, 47]; every entry of the tuple a square modulo it: True; witness found: True
+   f2: k = [6, 7, 24]; digits of the prime [47, 47, 48]; every entry of the tuple a square modulo it: True; witness found: True
+   f3: k = [8, 18, 32]; digits of the prime [47, 47, 47]; every entry of the tuple a square modulo it: True; witness found: True
+   f4: k = [58, 126, 158]; digits of the prime [95, 95, 96]; every entry of the tuple a square modulo it: True; witness found: True
+   f5: k = [2, 23, 140]; digits of the prime [183, 188, 191]; every entry of the tuple a square modulo it: True; witness found: True
+   f6: k = [157, 195, 210]; digits of the prime [191, 191, 191]; every entry of the tuple a square modulo it: True; witness found: True
+# matches

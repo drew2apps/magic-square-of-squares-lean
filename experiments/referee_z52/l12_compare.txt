@@ -1,0 +1,10 @@
+identities PL = (1+i) conj(gL), PU = (1+i) gU: ok (sympy expand)
+ratio (719, 161): L12 survivors [((0, 161), (0, 719), (1, 0), (-1, 1), (-1, 1)), ((719, 0), (161, 0), (0, 1), (-1, 1), (-1, 1))]; indep_class survivors [((0, 161), (0, 719), (1, 0), (-1, 1), (-1, 1)), ((719, 0), (161, 0), (0, 1), (-1, 1), (-1, 1))]; equal: True
+  L12 survivors in the Lean encoding: [(322, 1438, 1, 1, 2), (719, 161, 2, 1, 2)]; Lean classes of the points (0,1), (1,0): [(322, 1438, 1, 1, 2), (719, 161, 2, 1, 2)]; equal: True
+  Lean certificate boxes: [(322, 1438, 1, 1, 2), (719, 161, 2, 1, 2)]; equal to L12 mapped: True
+ratio (809, 409): L12 survivors [((0, 409), (0, 809), (1, 0), (1, 1), (1, 1)), ((809, 0), (409, 0), (0, 1), (1, 1), (1, 1))]; indep_class survivors [((0, 409), (0, 809), (1, 0), (1, 1), (1, 1)), ((809, 0), (409, 0), (0, 1), (1, 1), (1, 1))]; equal: True
+  L12 survivors in the Lean encoding: [(809, 409, 2, 2, 1), (818, 1618, 1, 2, 1)]; Lean classes of the points (0,1), (1,0): [(809, 409, 2, 2, 1), (818, 1618, 1, 2, 1)]; equal: True
+ratio (991, 263): L12 survivors [((0, 263), (0, 991), (1, 0), (1, 1), (1, 1)), ((991, 0), (263, 0), (0, 1), (1, 1), (1, 1))]; indep_class survivors [((0, 263), (0, 991), (1, 0), (1, 1), (1, 1)), ((991, 0), (263, 0), (0, 1), (1, 1), (1, 1))]; equal: True
+  L12 survivors in the Lean encoding: [(526, 1982, 1, 2, 1), (991, 263, 2, 2, 1)]; Lean classes of the points (0,1), (1,0): [(526, 1982, 1, 2, 1), (991, 263, 2, 2, 1)]; equal: True
+  Lean certificate boxes: [(526, 1982, 1, 2, 1), (991, 263, 2, 2, 1)]; equal to L12 mapped: True
+ALL EQUAL

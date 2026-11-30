@@ -1,0 +1,10 @@
+Written by an AI model, not read by a person.
+on x = i: F0 = t^2 - 1, F8 = -F0, L = (2 - 2i)^2 t, U = -L, F4 = 0: True
+y^2 = x^3 + 4x: conductor 32, j = 1728, rank bounds over Q [0, 0], torsion over Q [4]; twist by -1: rank bounds [0, 0], isomorphic to the curve itself over Q: True
+y^2 = x^3 - x: conductor 32, j = 1728, rank bounds over Q [0, 0], torsion over Q [2, 2]; twist by -1: rank bounds [0, 0], isomorphic to the curve itself over Q: True
+hence rank over Q(i) = rank over Q + rank of the twist by -1 over Q = 0 for both curves
+E: y^2 = x^3 + 4x over Q(i): torsion order 8, structure [4, 2]
+Jacobian of y^2 = s^4 - 1 is Y^2 = X^3 + 324 X = (x^3 + 4x) scaled by 3: True
+points of y1^2 = s^4 - 1 over Q(i) with s in {0, oo, +-1, +-i}: 8; values of t = s^2 at them: ['-1', '0', '1', 'oo']
+number of points found = order of the torsion group: True  (so, the rank being 0, these are all the points over Q(i); all lie on the fibres t in {0, oo, 1, -1})
+# matches

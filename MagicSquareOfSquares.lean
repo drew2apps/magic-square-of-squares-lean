@@ -55,6 +55,10 @@ import MagicSquareOfSquares.CensusCertificates
 import MagicSquareOfSquares.CensusPartners
 import MagicSquareOfSquares.CensusLocalStep
 import MagicSquareOfSquares.CensusLink
+import MagicSquareOfSquares.CensusLocalStep5
+import MagicSquareOfSquares.CensusLocalStep5At719
+import MagicSquareOfSquares.CensusLocalStep5At991
+import MagicSquareOfSquares.CensusLocalStep5At809
 import MagicSquareOfSquares.SevenTwoPrimes
 import MagicSquareOfSquares.SevenTwoPrimesSmall
 import MagicSquareOfSquares.SevenTwoPrimesChecks

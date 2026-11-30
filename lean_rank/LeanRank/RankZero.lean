@@ -4,7 +4,8 @@ import EllipticCurves.MordellWeil
 /-!
 # `rank E'(ℚ) = 0` for `E' : y² = x(x − 12)(x − 16)`, through the `x − T` map, with the bad place `2`
 
-Written by an AI model; not read by a person.  Experiment, not counted.
+Written by an AI model; not read by a person.  Experiment; since run 16 also used by the end-to-end
+proof of `NoMSS195Final.lean`, on which the census counts (195,28) and (223,167) as closed (`docs/DECISIONS.md`).
 
 `E'` is the curve `y² = x(x² − 28x + 192)` of the proof of Lemma B of `UNIFORM_RANK.md`: it is
 2-isogenous to `E_B : y² = x(x² + 14x + 1)`, the curve of Euler's equation

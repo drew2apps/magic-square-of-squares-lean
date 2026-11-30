@@ -4,6 +4,12 @@
 > and one printed message of `ea_dm.py` (below). Experiment, not counted: (195,28), (223,167), (609,200), (809,409)
 > stay open in the census; whether and how they are counted is the owner's decision.**
 >
+> Integrator's note (run 17, I17a): since run 16, by the owner's decision, (195,28) and (223,167) are counted closed on
+> their Lean proofs (`LeanRank.NoMSS195Final`, not on this folder; `docs/DECISIONS.md`); (609,200), (809,409) stay open.
+>
+> Integrator's note (run 17, i17i): since the third decision of run 17 (`docs/DECISIONS.md` §3) (609,200) and (809,409)
+> are counted closed too, on their Lean proofs (`LeanRank.NoMSS809Closed`), not on this folder: none of the four is open.
+>
 > **Verdict (z26): holds.** At (223,167), (609,200), (809,409): rank `E_a(ℚ) = 1` (`dim Sel²` 5, 5, 3; pairing rank 2,
 > 2, 0; at (809,409) the plain 2-descent suffices; `rank_second.py`, review z7's separate code, PARI and eclib's
 > `mwrank` agree), `G` generates (the exact route; eclib's saturation and a Cremona–Siksek lower bound agree

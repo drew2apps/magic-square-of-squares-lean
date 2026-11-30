@@ -1,0 +1,11 @@
+Written by an AI model, not read by a person.
+Part 1: all smooth conics over F_l whose F_l-points all satisfy the web condition
+  l =  7: 16758 smooth conics; 4 pass on all their F_l-points; 2 of these are exactly invariant; they are the two expected conics: True
+  l = 11: 160930 smooth conics; 2 pass on all their F_l-points; 2 of these are exactly invariant; they are the two expected conics: True
+  l = 13: 371124 smooth conics; 2 pass on all their F_l-points; 2 of these are exactly invariant; they are the two expected conics: True
+Part 2: leaves with a tangent line of slope p0 through the initial condition u = t, all t in F_l
+  l =  211, slope 2: 202 initial conditions, 9 skipped (singular initial condition); leaf of degree <= 5 up to order 44 for 0 values of t; these are exactly the t with t^2 = p0^2 -+ p0 + 1 (0 values): True; control: degree-6 relation found for all but 0
+  l =  211, slope 3: 202 initial conditions, 9 skipped (singular initial condition); leaf of degree <= 5 up to order 44 for 2 values of t; these are exactly the t with t^2 = p0^2 -+ p0 + 1 (2 values): True; control: degree-6 relation found for all but 0
+  l = 1009, slope 2: 1004 initial conditions, 5 skipped (singular initial condition); leaf of degree <= 5 up to order 44 for 4 values of t; these are exactly the t with t^2 = p0^2 -+ p0 + 1 (4 values): True
+  l = 1009, slope 5: 1004 initial conditions, 5 skipped (singular initial condition); leaf of degree <= 5 up to order 44 for 2 values of t; these are exactly the t with t^2 = p0^2 -+ p0 + 1 (2 values): True
+# matches

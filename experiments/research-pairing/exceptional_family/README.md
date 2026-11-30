@@ -8,7 +8,7 @@ DES-31); XF-2: forced symbols; XF-3/XF-4: the Cassels–Tate pairing as a produc
 are prime and every prime of `b` is `≡ 7 (mod 8)`; XF-7: why an unconditional infinite family meets the parity problem
 (an assessment); XF-8: a finite criterion S3 under which every five-form solution has `d0·d8 = 2`, so that with rank 0
 and X8's step C (R3) the ratio and its partner are closed: 1,331 of the 5,356 square-type ratios `m ≤ 30000`,
-containing Theorem U's 1,162; with U′, 1,774; none of the nine open census ratios. Nothing changes the census.
+containing Theorem U's 1,162; with U′, 1,774; none of the nine census ratios open in 0.7.0. Nothing here changes the census.
 
 **Tier.** C (XF-1, XF-2, L1–L3 and XF-8 by hand; XF-3/XF-4 given Cassels' formula as quoted, T4 at 3–11 not proved, the
 factor at 2 an enumeration) and D (the counts and tests).

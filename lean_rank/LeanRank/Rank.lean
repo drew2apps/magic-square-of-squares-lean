@@ -5,7 +5,9 @@ import MagicSquareOfSquares.TwoDescentCertificates
 /-!
 # `rank E(ℚ) ≥ 2` for the twice-square curves
 
-Written by an AI model; not read by a person.  Experiment, not counted.
+Written by an AI model; not read by a person.  Experiment; since run 17 also in the import closure of the end-to-end proofs of
+`NoMSS991Final.lean` and `NoMSS719.lean`, on which the census counts (991,263), (627,364), (719,161) and (440,279)
+as closed (`docs/DECISIONS.md`).
 
 `rank` here is `Module.finrank ℤ E(ℚ)`, the notion used by Michael Stoll's `EllipticCurves`
 (`card_range_μ`, `finrank_point_le_one`): for a finitely generated abelian group it is the rank of

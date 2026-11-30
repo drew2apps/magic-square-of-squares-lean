@@ -3,7 +3,8 @@ import LeanRank.RankZero
 /-!
 # A rank-0 certificate checker for `y² = x(x − e₂)(x − e₃)` over `ℚ`
 
-Written by an AI model; not read by a person.  Experiment, not counted.
+Written by an AI model; not read by a person.  Experiment; since run 16 also used by the end-to-end
+proof of `NoMSS195Final.lean`, on which the census counts (195,28) and (223,167) as closed (`docs/DECISIONS.md`).
 
 The argument of `LeanRank.RankZero`, for any curve `E : y² = x(x − e₂)(x − e₃)` with integers
 `e₂ ≠ e₃`, both nonzero.  A point with `x(x − e₂)(x − e₃) ≠ 0` has `x = n/e²`, and

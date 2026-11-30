@@ -1,0 +1,64 @@
+Written by an AI model, not read by a person.
+ratio (2664,73): degenerate tuples [(2, 1, 2591, 2737), (2, 1, 5474, 5182)]; extra tuples after the bad primes and the good primes to 600: [(2, 1, 17, 417151), (2, 1, 834302, 34)]
+  primes of 2mn(m^2-n^2)(m^2+n^2): [2, 3, 5, 7, 13, 17, 23, 37, 41, 73, 2591]
+  quotients extra/degenerate: [(1, 1, 322, 322), (1, 1, 44047, 44047)]
+  extra tuple (2, 1, 17, 417151): A: excluded at the primes [677, 797] (600 < p <= 2000); B: no witness found at [677, 797] (p <= 2000);
+      primes where B finds no witness and A does not exclude (undecided by B; bad primes, where the box of B is too small): []
+  extra tuple (2, 1, 834302, 34): A: excluded at the primes [677, 797] (600 < p <= 2000); B: no witness found at [677, 797] (p <= 2000);
+      primes where B finds no witness and A does not exclude (undecided by B; bad primes, where the box of B is too small): []
+  degenerate tuple (2, 1, 2591, 2737): no witness found at [] (p <= 2000)
+  degenerate tuple (2, 1, 5474, 5182): no witness found at [] (p <= 2000)
+  C: five forms: degenerate five-tuples [(2, 1, 2591, 2737, 2), (2, 1, 5474, 5182, 1)] pass every prime below 300: True
+  C: five forms: extra tuple (2, 1, 17, 417151) excluded for both d4 at the primes [5, 41, 73, 229]
+  C: five forms: extra tuple (2, 1, 834302, 34) excluded for both d4 at the primes [5, 41, 73, 229]
+ratio (2737,2591): degenerate tuples [(2737, 2591, 1, 2), (5182, 5474, 1, 2)]; extra tuples after the bad primes and the good primes to 600: [(34, 834302, 1, 2), (417151, 17, 1, 2)]
+  primes of 2mn(m^2-n^2)(m^2+n^2): [2, 3, 5, 7, 13, 17, 23, 37, 41, 73, 2591]
+  quotients extra/degenerate: [(322, 322, 1, 1), (44047, 44047, 1, 1)]
+  extra tuple (34, 834302, 1, 2): A: excluded at the primes [677, 797] (600 < p <= 2000); B: no witness found at [5, 677, 797] (p <= 2000);
+      primes where B finds no witness and A does not exclude (undecided by B; bad primes, where the box of B is too small): [5]
+  extra tuple (417151, 17, 1, 2): A: excluded at the primes [677, 797] (600 < p <= 2000); B: no witness found at [5, 677, 797] (p <= 2000);
+      primes where B finds no witness and A does not exclude (undecided by B; bad primes, where the box of B is too small): [5]
+  degenerate tuple (2737, 2591, 1, 2): no witness found at [] (p <= 2000)
+  degenerate tuple (5182, 5474, 1, 2): no witness found at [] (p <= 2000)
+  C: five forms: degenerate five-tuples [(2737, 2591, 1, 2, 1), (5182, 5474, 1, 2, 2)] pass every prime below 300: True
+  C: five forms: extra tuple (34, 834302, 1, 2) excluded for both d4 at the primes [5, 41, 73, 229]
+  C: five forms: extra tuple (417151, 17, 1, 2) excluded for both d4 at the primes [5, 41, 73, 229]
+ratio (5073,2336): degenerate tuples [(1, 2, 2737, 7409), (1, 2, 14818, 5474)]; extra tuples after the bad primes and the good primes to 600: [(1, 2, 34, 2385698), (1, 2, 1192849, 17)]
+  primes of 2mn(m^2-n^2)(m^2+n^2): [2, 3, 5, 7, 17, 19, 23, 31, 73, 89, 239, 1117]
+  quotients extra/degenerate: [(1, 1, 322, 322), (1, 1, 125953, 125953)]
+  extra tuple (1, 2, 34, 2385698): A: excluded at the primes [797, 1861] (600 < p <= 2000); B: no witness found at [797, 1861] (p <= 2000);
+      primes where B finds no witness and A does not exclude (undecided by B; bad primes, where the box of B is too small): []
+  extra tuple (1, 2, 1192849, 17): A: excluded at the primes [797, 1861] (600 < p <= 2000); B: no witness found at [797, 1861] (p <= 2000);
+      primes where B finds no witness and A does not exclude (undecided by B; bad primes, where the box of B is too small): []
+  degenerate tuple (1, 2, 2737, 7409): no witness found at [] (p <= 2000)
+  degenerate tuple (1, 2, 14818, 5474): no witness found at [] (p <= 2000)
+  C: five forms: degenerate five-tuples [(1, 2, 2737, 7409, 1), (1, 2, 14818, 5474, 2)] pass every prime below 300: True
+  C: five forms: extra tuple (1, 2, 34, 2385698) excluded for both d4 at the primes [5, 73, 277]
+  C: five forms: extra tuple (1, 2, 1192849, 17) excluded for both d4 at the primes [5, 73, 277]
+ratio (5936,327): degenerate tuples [(2, 1, 5609, 6263), (2, 1, 12526, 11218)]; extra tuples after the bad primes and the good primes to 600: [(2, 1, 2, 70258334), (2, 1, 35129167, 1)]
+  primes of 2mn(m^2-n^2)(m^2+n^2): [2, 3, 5, 7, 29, 41, 53, 71, 79, 109, 6263]
+  quotients extra/degenerate: [(1, 1, 6263, 6263), (1, 1, 11218, 11218)]
+  extra tuple (2, 1, 2, 70258334): A: excluded at the primes [821] (600 < p <= 2000); B: no witness found at [821] (p <= 2000);
+      primes where B finds no witness and A does not exclude (undecided by B; bad primes, where the box of B is too small): []
+  extra tuple (2, 1, 35129167, 1): A: excluded at the primes [821] (600 < p <= 2000); B: no witness found at [821] (p <= 2000);
+      primes where B finds no witness and A does not exclude (undecided by B; bad primes, where the box of B is too small): []
+  degenerate tuple (2, 1, 5609, 6263): no witness found at [] (p <= 2000)
+  degenerate tuple (2, 1, 12526, 11218): no witness found at [] (p <= 2000)
+  C: five forms: degenerate five-tuples [(2, 1, 5609, 6263, 2), (2, 1, 12526, 11218, 1)] pass every prime below 300: True
+  C: five forms: extra tuple (2, 1, 2, 70258334) excluded for both d4 at the primes [5, 97]
+  C: five forms: extra tuple (2, 1, 35129167, 1) excluded for both d4 at the primes [5, 97]
+ratio (6263,5609): degenerate tuples [(6263, 5609, 1, 2), (11218, 12526, 1, 2)]; extra tuples after the bad primes and the good primes to 600: [(1, 35129167, 1, 2), (70258334, 2, 1, 2)]
+  primes of 2mn(m^2-n^2)(m^2+n^2): [2, 3, 5, 7, 29, 41, 53, 71, 79, 109, 6263]
+  quotients extra/degenerate: [(6263, 6263, 1, 1), (11218, 11218, 1, 1)]
+  extra tuple (1, 35129167, 1, 2): A: excluded at the primes [821] (600 < p <= 2000); B: no witness found at [5, 821] (p <= 2000);
+      primes where B finds no witness and A does not exclude (undecided by B; bad primes, where the box of B is too small): [5]
+  extra tuple (70258334, 2, 1, 2): A: excluded at the primes [821] (600 < p <= 2000); B: no witness found at [5, 821] (p <= 2000);
+      primes where B finds no witness and A does not exclude (undecided by B; bad primes, where the box of B is too small): [5]
+  degenerate tuple (6263, 5609, 1, 2): no witness found at [] (p <= 2000)
+  degenerate tuple (11218, 12526, 1, 2): no witness found at [] (p <= 2000)
+  C: five forms: degenerate five-tuples [(6263, 5609, 1, 2, 1), (11218, 12526, 1, 2, 2)] pass every prime below 300: True
+  C: five forms: extra tuple (1, 35129167, 1, 2) excluded for both d4 at the primes [5, 97]
+  C: five forms: extra tuple (70258334, 2, 1, 2) excluded for both d4 at the primes [5, 97]
+conclusion: at each of the five ratios the extra tuples are excluded by a good prime between 600 and 2000 (see the lines A);
+            with these primes the four-class descent set is the set of degenerate tuples.
+# matches

@@ -1,0 +1,45 @@
+Written by an AI model, not read by a person.
+I. identities and congruences of the proof
+  iota mod 5^5 = 2057 (Lean: 2057); iota mod 25 = 7 (Lean: 7)
+  8 expansions, P, Q, the swap (u,v)->(v,u), both scalings: 2000 random residue quadruples mod 5^40
+  congruences of cases A, B, C modulo 5, both choices of iota: 192 + 192 + 384 points, exhaustive
+  labels of (2,1,1,7) and (2,1,14,2) are (-,+,+,-); at 4:3 they are squares in Z[i] at (1,1), (-1,1)
+N. necessity (exhaustive)
+  N1 modulo 5, 5 does not divide m^2+n^2: 768 of 768 points dead (16 pairs (m,n) x 24 points x 2 iota)
+  N2 modulo 25, 5 || m^2+n^2: 160 pairs (m,n); 96000 of 96000 points dead
+  N3 tau+ (2,1,1,7): 600 x 600 primitive (m,n), (u,v) mod 25; 800 points pass the squares-mod-25 test, 0 of them with 25 not dividing m^2+n^2; pairs (m,n) with a passing point: 40 (of 40 with 25 | m^2+n^2)
+  N3 tau- (2,1,14,2): 600 x 600 primitive (m,n), (u,v) mod 25; 800 points pass the squares-mod-25 test, 0 of them with 25 not dividing m^2+n^2; pairs (m,n) with a passing point: 40 (of 40 with 25 | m^2+n^2)
+S. sufficiency: the witness families of the proof
+  all primitive (m, n) mod 5^5 with 25 | m^2+n^2: 625000 pairs; witness of the proof valid (all eight components decided mod 5^5, even valuation, characters s*(-,+,+,-) with the stated s): 625000
+    D1 c=2 chi(w)=-chi(n)       125000 pairs; valuations of the eight components (sorted): [4, 2, 0, 0, 0, 0, 0, 0]
+    D1 c=2 chi(w)=chi(n)        125000 pairs; valuations of the eight components (sorted): [2, 2, 0, 0, 0, 0, 0, 0]
+    D1 c>=3                      62500 pairs; valuations of the eight components (sorted): [2, 2, 0, 0, 0, 0, 0, 0]
+    D2 c=2 chi(w)=-chi(n)       125000 pairs; valuations of the eight components (sorted): [2, 2, 0, 0, 0, 0, 0, 0]
+    D2 c=2 chi(w)=chi(n)        125000 pairs; valuations of the eight components (sorted): [4, 2, 0, 0, 0, 0, 0, 0]
+    D2 c>=3                      62500 pairs; valuations of the eight components (sorted): [2, 2, 0, 0, 0, 0, 0, 0]
+  largest valuation of a component at a witness: 4
+  case D2, c = 2, chi(w) = chi(n) (classes t mod 5^5, n = 1, 2, 3, 4): 200 cases;
+    P/5^4 = 2n mod 5 and chi*(P) = -chi(n): 200;  Q/25 = 2w mod 5 and chi*(Q) = -chi(n): 200
+    with the term 25*iota*w*v' dropped, P/5^4 = -4n mod 5 and the character is chi(n) (wrong): 200
+    shifts v' = w/(2n) + {0,25,50,75,100}: dead, dead, witness, undecided mod 5^5, witness: 200
+  definition GSqF with explicit a, b modulo 5^40 at the (rescaled) witness, tau+ and tau-, 250 classes (t, 1): 500 of 500
+  alternatives (1,1) for D1, c=2, chi(w)=chi(n) and (1,0) for D2, c=2, chi(w)=-chi(n): 100 of 100 classes
+T. independent exhaustive decision of P^1(Z/5^N) by refinement of discs (own code)
+  N = 1:     6 classes: pass    0, fail    4, undecided   2; decided classes against the rule: 0
+  N = 2:    30 classes: pass    0, fail   28, undecided   2; decided classes against the rule: 0
+  N = 3:   150 classes: pass    6, fail  140, undecided   4; decided classes against the rule: 0
+  N = 4:   750 classes: pass   30, fail  700, undecided  20; decided classes against the rule: 0
+  N = 5:  3750 classes: pass  250, fail 3500, undecided   0; decided classes against the rule: 0
+L. the Lean table (MagicSquareOfSquares/LocalLawFiveTable.lean), recomputed in Python
+  250 entries; EntryOk recomputed: 250; the t of the table = the 250 classes with 25 | t^2+1: True
+  kinds of point in the table: 5 | u: 52, 5 | v: 73, u, v units: 125
+  shape predicted by the proof (t = 3 mod 5: u = +-v mod 5, units; t = 2 mod 5: 5 | uv): 250 of 250 entries
+R. random ratios
+  R1 3000 distinct random coprime integer pairs, |m|, |n| < 10^9: exact decision = rule in 3000 (203 pass)
+  R2 3000 distinct coprime integer pairs with v_5(m^2+n^2) = c, c = 1..12: exact decision = rule in 3000; witness of the proof with true square roots mod 5^40 (both tuples): 2770 of 2770 passing
+  R3 2000 random 5-adic approximations (m, n) mod 5^40 with v_5(m - (+-iota) n) = c, c in 2..30 or m = +-iota n mod 5^40: witness of the proof with true square roots mod 5^40: 2000
+C. controls (the checks can fail)
+  C1 the recipe of the neighbouring case (other eta for c >= 3, other character of w for c = 2) is dead: 250 of 250 classes
+  C2 label (+,+,+,+) on P^1(Z/5^5): fail 3250, pass 500; against '25 | mn or 25 | m^2-n^2': 0 differ
+  C3 six unit tests of the status function
+# matches

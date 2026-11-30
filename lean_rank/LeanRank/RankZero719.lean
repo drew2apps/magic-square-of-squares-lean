@@ -5,9 +5,10 @@ import MagicSquareOfSquares.G1Sigma
 /-!
 # Rank 0 of a second-descent curve for `719 : 161` (and `440 : 279`), by a 2-isogeny descent
 
-Written by an AI model (k1, run 16); not read by a person.  Experiment, not counted.
+Written by an AI model (k1, run 16); not read by a person.  Experiment; since run 17 also in the import closure of the end-to-end proof of
+`NoMSS719.lean`, on which the census counts (719,161) and (440,279) as closed (`docs/DECISIONS.md`).
 
-The route is X9's (`/home/claude/conductor/x9/LEANABLE_ROUTES.md`, run 16;
+The route is X9's (`experiments/research-pairing/x9_plain_descent_routes/LEANABLE_ROUTES.md`, run 16;
 reviewed by z46, `reports/z46.md`: holds, with the gaps stated there): for `S = 2k²`
 (here `S = 719² + 161² = 2·521²`) the local step leaves the tuples of `t = 0` and `t = ∞`; in the case
 `t = 0` the class of the quartic `Q = q₊·L3·L5` is `Q(0) ≡ 322`, and the chain's curve is `E⁽⁻¹⁾` of

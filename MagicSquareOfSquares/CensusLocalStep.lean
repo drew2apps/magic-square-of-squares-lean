@@ -4,7 +4,7 @@ import MagicSquareOfSquares.SecondDescentIdentities
 import MagicSquareOfSquares.CensusCertificates
 
 /-!
-# The local step at four open ratios: the class of `v⁴·Q_b(−iu/v)` from a certificate
+# The local step at four ratios open in release 0.7.0: the class of `v⁴·Q_b(−iu/v)` from a certificate
 
 Written by an AI model (L4), not read by a person. Targets T1–T7 of review z43
 (`LEAN_TARGETS_LOCAL_STEP.md`, run 16).

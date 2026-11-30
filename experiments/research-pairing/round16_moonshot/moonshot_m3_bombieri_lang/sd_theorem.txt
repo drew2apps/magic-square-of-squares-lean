@@ -1,0 +1,27 @@
+Written by an AI model, not read by a person.
+0. computed tensor / (Q/D) = 1/74
+1. pole condition along the eight lines of the chart E = 1 and along the centre line: [True, True, True, True, True, True, True, True, True]
+   negative control: db^4 / D fails the pole condition along a = 1: True
+   restriction of omega_4 to the centre line: dc^4 * 1/(c**2*(c - 1)**2*(c + 1)**2)  (= (dc^2/(c(c^2-1)))^2, the fourth power of the invariant differential of y^2 = c(c^2 - 1), as it must be on the 16 curves of genus 1)
+2. homogeneous degree of omega_4 at the eight triple points: [-2, -2, -2, -2, -2, -2, -2, -2]; nu = 4*degree + 12: [4, 4, 4, 4, 4, 4, 4, 4]
+   control: degree of db^4 / D at (1, 0): -3
+3. Q(a, ap-u; 1, p) = 2apu(p^2-1) + (u^2-1)(u^2-3p^2): True
+   dC/dp along du/dp = -(u^2-1)(u^2-3p^2)/(2pu(p^2-1)) is zero: True
+   singular members of u^2(p + Cz) = p^3 + Cz^3 (finite C), by charts: ['[1]', '[C*(C - 1)*(C + 1)]']
+   C = 1:  -(p + 1)*(p**2 - p - u**2 + 1);   C = -1:  -(p - 1)*(p**2 + p - u**2 + 1);   C = 0:  -p*(p - u)*(p + u);   C = oo:  -z*(-u + z)*(u + z)
+4. Q on the line b = p0 a - u0: coefficients in a: [2*p0*u0*(p0 - 1)*(p0 + 1), -(3*p0**2 - u0**2)*(u0 - 1)*(u0 + 1)]
+   lines that are leaves (p0, u0): ['(-1, -1)', '(-1, -sqrt(3))', '(-1, 1)', '(-1, sqrt(3))', '(0, -1)', '(0, 0)', '(0, 1)', '(1, -1)', '(1, -sqrt(3))', '(1, 1)', '(1, sqrt(3))']; vertical lines a = a0: Q = a**2*(a - 1)*(a + 1) db^4
+   conic 4(a^2 - ab + b^2) = 3: parametrised by the tangent lines of u^2 = p^2 - p + 1 (on the conic: True; u = ap - b: True; a = du/dp: True); Q vanishes on it: True
+   conic 4(a^2 + ab + b^2) = 3: parametrised by the tangent lines of u^2 = p^2 + p + 1 (on the conic: True; u = ap - b: True; a = du/dp: True); Q vanishes on it: True
+5. preimages in V (b = number of branch points, r = rank, genus of each component, number of components):
+   line a = 0: b = 3, r = 2, genus 0, 64 components
+   line b = 0: b = 3, r = 2, genus 0, 64 components
+   line a - b = sqrt(3): b = 7, r = 6, genus 49, 4 components
+   line a + b = sqrt(3): b = 7, r = 6, genus 49, 4 components
+   line a = b: b = 5, r = 4, genus 5, 16 components
+   conic 4(a^2 - ab + b^2) = 3: tangent to 6 of the nine lines; b = 6, r = 3, genus 5, 32 components
+   conic 4(a^2 + ab + b^2) = 3: tangent to 6 of the nine lines; b = 6, r = 3, genus 5, 32 components
+   cell line of (1,0) (a corner cell of the square): b = 6, r = 5, genus 17, 4 components
+   cell line of (1,1) (an edge cell of the square): b = 5, r = 4, genus 5, 8 components
+   cell line of (0,0) (the centre): b = 4, r = 3, genus 1, 16 components
+# matches

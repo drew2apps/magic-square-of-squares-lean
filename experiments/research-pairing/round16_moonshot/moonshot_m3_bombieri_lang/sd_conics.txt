@@ -1,0 +1,9 @@
+Written by an AI model, not read by a person.
+family A: five-subsets of the lines with a unique smooth dual conic: 28
+family B: five-subsets of the special points with a unique smooth conic: 3368
+family C: members found with rational parameter: 0; quadruples with a non-rational common root (not decided): 0
+distinct smooth conics examined: 2691
+genus of the components of the preimage: {'5': 2, '13': 4, '17': 12, '65': 28, '81': 48, '97': 24, '161': 128, '193': 309, '225': 192, '257': 96, '385': 284, '449': 812, '513': 612, '577': 140}
+conics with components of genus <= 1: 0
+conics tangent to exactly six of the nine lines: 2 (the conics 4(a^2 -+ ab + b^2) = 3 of M3-12 are among them: True)
+# matches

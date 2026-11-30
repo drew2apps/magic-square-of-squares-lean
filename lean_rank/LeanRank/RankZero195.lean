@@ -20,8 +20,10 @@ is not imported here).
 * `finrank_195_28`: **`rank E(ℚ) = 0`**, by `finrank_eq_zero_of`, with the points of order 2
   `(0, 0)`, `(e₂, 0)`, `(e₃, 0)` in the classes `(2, −2)`, `(2, 2)`, `(1, −1)`.
 
-That `E(ℚ)` is finite says nothing yet about the five-form system at `195 : 28`: the map from a
-solution to a point of `E` and the torsion are separate steps (not in Lean).
+That `E(ℚ)` is finite says nothing by itself about the five-form system at `195 : 28`: the map from a
+solution to a point of `E` and the torsion are separate steps, in Lean since run 16 in `SecondDescent195.lean`
+(`core_195`: the point `P` and `R = P + σP`; `points_195`: `E(ℚ)` is the four points `O`, `(0, 0)`, `(e₂, 0)`,
+`(e₃, 0)`, by reduction at 3), assembled end to end with this theorem in `NoMSS195Final.lean`.
 -/
 
 open WeierstrassCurve WeierstrassCurve.Affine

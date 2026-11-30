@@ -1,0 +1,33 @@
+Written by an AI model (k5, run 17), not read by a person.
+
+== 719:161  candidates A = [1, 719, 23, 16537, 7, 5033, 161, 115759, 2, 1438, 46, 33074, 14, 10066, 322, 231518], B = [1, 31, 2, 62], P4: [1, 2]
+  lines [(2, 3), (5, 1), (13, 1), (17, 1), (41, 1)]  roots [644]  entryCls5 (twin): True
+  boxes left: [((719,), (161,), (2,), (1,), (2,)), ((322,), (1438,), (1,), (1,), (2,))]
+  Lean: entryCls5 masks (719, 161, [2, 3, 5, 7, 11, 23, 31, 719], [(2, 3), (5, 1), (13, 1), (17, 1), (41, 1)])
+        [⟨2, (false, true, true, true, true), 644⟩, ⟨1, (true, false, true, true, true), 644⟩] [644] = true
+  forged (one quartic for both cases (NR_LEMMA F2)): False
+  forged (class of gamma4 left out (NR_LEMMA F1)): False
+  forged (factor 2 of 2v^2q+ dropped): False
+  forged (cases swapped): False
+  forged (line (2, 3) dropped): False
+  forged (line (5, 1) dropped): False
+  forged (line (13, 1) dropped): False
+  forged (line (17, 1) dropped): False
+  forged (line (41, 1) dropped): False
+  forged (wrong roots): False
+  forged (prime 719 missing): False
+
+== 991:263  candidates A = [1, 991, 263, 260633, 2, 1982, 526, 521266], B = [1, 7, 2, 14], P4: [1, 2]
+  lines [(2, 3), (5, 1), (41, 1)]  roots [263]  entryCls5 (twin): True
+  boxes left: [((991,), (263,), (2,), (2,), (1,)), ((526,), (1982,), (1,), (2,), (1,))]
+  Lean: entryCls5 masks (991, 263, [2, 3, 7, 11, 13, 19, 263, 991], [(2, 3), (5, 1), (41, 1)])
+        [⟨2, (false, true, false, false, false), 263⟩] [263] = true
+  forged (class 1 instead of 263): False
+  forged (the rule for d4 = 1): False
+  forged (line (2, 3) dropped): False
+  forged (line (5, 1) dropped): False
+  forged (line (41, 1) dropped): False
+  forged (wrong roots): False
+  forged (prime 991 missing): False
+
+ALL CHECKS PASSED

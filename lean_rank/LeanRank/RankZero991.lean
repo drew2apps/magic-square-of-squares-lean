@@ -6,9 +6,10 @@ import MagicSquareOfSquares.G1Sigma
 /-!
 # Rank 0 for a second-descent curve of the last pair `991 : 263` (X9's route, case `t = 0`)
 
-Written by an AI model (k1, run 16); not read by a person.  Experiment, not counted.
+Written by an AI model (k1, run 16); not read by a person.  Experiment; since run 17 also in the import closure of the end-to-end proof of
+`NoMSS991Final.lean`, on which the census counts (991,263) and (627,364) as closed (`docs/DECISIONS.md`).
 
-X9 (`/home/claude/conductor/x9/LEANABLE_ROUTES.md`, run 16;
+X9 (`experiments/research-pairing/x9_plain_descent_routes/LEANABLE_ROUTES.md`, run 16;
 reviewed by z46, `reports/z46.md`: holds, with the gaps stated there): for `S = 991² + 263² = 2k²` the local
 step leaves the tuples of `t = 0` and `t = ∞`; in the case `t = 0` the class of `Q = L1·L2·L3·L5` is
 `Q(0) ≡ 263`, and the chain's curve is `E⁽⁻¹⁾` of `Y² = 263·L1L2L3L5(s)` (rational root `s = 1`), in the model of

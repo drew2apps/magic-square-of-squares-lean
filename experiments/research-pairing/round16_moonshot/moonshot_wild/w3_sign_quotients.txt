@@ -1,0 +1,38 @@
+Written by an AI model, not read by a person.
+triple points: 8
+full even code: dim 8, p_g = 111 (V: complete intersection of 6 quadrics in P^8, h^0(O(3)) - 6*9 = 111)
+coordinate projection to 5 cells (intersection of 2 quadrics in P^4): p_g values [0] (expected 0)
+coordinate projection to 6 cells (intersection of 3 quadrics in P^5): p_g values [1] (expected 1)
+coordinate projection to 7 cells (intersection of 4 quadrics in P^6): p_g values [7] (expected 7)
+coordinate projection to 8 cells (intersection of 5 quadrics in P^7): p_g values [31] (expected 31)
+
+codes with p_g = 0 (all non-zero words of weight 2 or 4): 10356
+orbits under D4: 1444
+support size s | dim k | only rational double points | K^2 on the normal cover = 2^k (s/2-3)^2 | sign of K | number of D4-orbits
+  s = 2 | k = 1 | yes | K^2 = 8 | K < 0 (rational) | 8
+  s = 3 | k = 2 | no | K^2 = 9 | K < 0 (rational) | 3
+  s = 3 | k = 2 | yes | K^2 = 9 | K < 0 (rational) | 13
+  s = 4 | k = 1 | yes | K^2 = 2 | K < 0 (rational) | 23
+  s = 4 | k = 2 | yes | K^2 = 4 | K < 0 (rational) | 59
+  s = 4 | k = 3 | yes | K^2 = 8 | K < 0 (rational) | 23
+  s = 5 | k = 2 | no | K^2 = 1 | K < 0 (rational) | 54
+  s = 5 | k = 2 | yes | K^2 = 1 | K < 0 (rational) | 120
+  s = 5 | k = 3 | no | K^2 = 2 | K < 0 (rational) | 21
+  s = 5 | k = 3 | yes | K^2 = 2 | K < 0 (rational) | 153
+  s = 5 | k = 4 | yes | K^2 = 4 | K < 0 (rational) | 23
+  s = 6 | k = 2 | no | K^2 = 0 | K = 0 numerically | 107
+  s = 6 | k = 2 | yes | K^2 = 0 | K = 0 numerically | 71
+  s = 6 | k = 3 | no | K^2 = 0 | K = 0 numerically | 169
+  s = 6 | k = 3 | yes | K^2 = 0 | K = 0 numerically | 335
+  s = 6 | k = 4 | no | K^2 = 0 | K = 0 numerically | 23
+  s = 6 | k = 4 | yes | K^2 = 0 | K = 0 numerically | 95
+  s = 7 | k = 3 | no | K^2 = 2 | K > 0 | 73
+  s = 7 | k = 3 | yes | K^2 = 2 | K > 0 | 71
+maximal codes with p_g = 0: 2046, in 285 D4-orbits
+codes with p_g = 0 and support of size >= 7 (K > 0 on the normal cover): 144 D4-orbits
+  s = 7 k = 3 weights [4, 4, 4, 4, 4, 4, 4] rational double points only: no: 73 orbits
+  s = 7 k = 3 weights [4, 4, 4, 4, 4, 4, 4] rational double points only: yes: 71 orbits
+of these, (Z/2)^3-covers branched on 7 lines with rational double points only (p_g = q = 0, K^2 = 2: the invariants of a numerical Campedelli surface): 71 orbits
+
+words of weight 6 (double planes branched on six lines, K3 with rational double points): 84, in 16 D4-orbits
+# matches

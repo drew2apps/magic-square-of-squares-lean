@@ -1,0 +1,14 @@
+rc=0  unchanged  
+rc=1  block removed  FAIL hc1: blocks do not tile 10^7 < M <= 10^8
+rc=1  flagged=1 in a block  FAIL hc1 sweep_61000000_62000000.txt: flagged=1
+rc=1  A4 line added  FAIL hc1 sweep_61000000_62000000.txt: not one COUNTERS line
+rc=1  hi changed in file  FAIL hc1 sweep_61000000_62000000.txt: lo/hi differ from the name
+rc=1  block renamed (gap+overlap)  FAIL hc1: blocks do not tile 10^7 < M <= 10^8
+rc=1  extra overlapping half block  FAIL hc1: blocks do not tile 10^7 < M <= 10^8
+rc=1  hc2 part missing  FAIL hc2 k1_50000000000_60000000000_1.txt missing
+rc=1  hc2 deferred=1  FAIL hc2 k1_50000000000_60000000000_1.txt: deferred=1
+rc=1  hc2 sols=1  FAIL hc2 k1_20000000000_30000000000_0.txt: sols=1
+rc=1  hc2 part header 0/2 -> 1/2  FAIL hc2 k1_20000000000_30000000000_0.txt: header
+rc=0  k2 fourth=1 (not an event for k >= 2)  
+rc=1  k2 sols=1  FAIL hc2 k2: not one COUNTS line with sols=0 zeroC=0
+rc=1  SOL line added to a k1 file  FAIL hc2 k1_20000000000_30000000000_0.txt: not one COUNTS line

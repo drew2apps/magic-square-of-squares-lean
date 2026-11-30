@@ -1,0 +1,10 @@
+Written by an AI model, not read by a person.
+20 ratios (r, s, type): [(2, 1, 'sq'), (35, 18, 'sq'), (52, 23, 'sq'), (63, 44, 'sq'), (73, 26, 'sq'), (83, 56, 'sq'), (92, 31, 'sq'), (100, 39, 'sq'), (107, 104, 'sq'), (115, 76, 'sq'), (2, 1, 'tw'), (35, 12, 'tw'), (55, 8, 'tw'), (65, 42, 'tw'), (77, 8, 'tw'), (86, 61, 'tw'), (94, 19, 'tw'), (101, 46, 'tw'), (108, 67, 'tw'), (115, 26, 'tw')]
+N1. my B, U against exact_last_pair.height_bounds: agree to 0.01 at 20 of 20
+N2. |h(X(64P))/4096 - ellheight(P)| <= max(B, U)/4096 at 20 of 20 (PARI normalisation: hhat = lim h(X(2^k P))/4^k)
+N3. -U <= h(X(jP)) - j^2 hhat(P) <= B for j = 1..12: 240 of 240 inside; the difference ranges over [0.160 U below, 0.391 B above] (as fractions of the bounds)
+N4. K at the 20 ratios: sq in [36.03, 37.03] (M2c: [35.69, 37.06] on 849), tw in [18.50, 19.27] (M2c: [17.09, 20.00] on 986)
+    typical sizes: B = 23.5, U = 22.2, 2 log c = 17.8 at the first ratio; B = 132.7, U = 122.7, 2 log c = 115.4 at the last
+N5. with hhat halved (the other normalisation, B and U kept) K would be: sq in [72.07, 74.06], tw in [36.99, 38.54]: above 48 and 24
+N6. |h(c^2/x) - h(x)| <= 2 log c on 2,000 random rationals: 0 violations
+# matches

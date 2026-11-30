@@ -7,7 +7,7 @@ of the second-descent curve `E: y² = x(x + a²)(x − b²)` (`a = r² + 2rs −
 twist is `2 + dim ker M` for a Rédei matrix `M` (Theorem B); prime-case congruences B1/B2; the Cassels–Tate pairing in the
 prime case as a mod-16 law (Theorem P); step C uniform; Theorem U (a closure on an explicit family: 1,162 of 5,356
 square-type ratios `M ≤ 30000`) and Theorem U′ (with Theorem G: 1,695; it closes (195,28)/(223,167) again without the
-local class step). Nothing here changes the census (418 closed, 7 open since run 16).
+local class step). Nothing here changes the census (425 closed, 0 open since the third decision of run 17).
 
 **Tier.** Theorems B, P, U, U′, B1/B2, step C: tier C (written proofs read by no person). Counts and checks: tier D.
 Theorem P: tier C with Cassels' formula and the quartic supplementary law quoted. Theorem U′ is conditional on formula (3)

@@ -4,7 +4,9 @@ import LeanRank.E1RankGlue
 /-!
 # Finiteness of `E(ℚ)` along explicit maps of points
 
-Written by an AI model (k1, run 16); not read by a person.  Experiment, not counted.
+Written by an AI model (k1, run 16); not read by a person.  Experiment; since run 17 also in the import closure of the end-to-end proofs of
+`NoMSS991Final.lean` and `NoMSS719.lean`, on which the census counts (991,263), (627,364), (719,161) and (440,279)
+as closed (`docs/DECISIONS.md`).
 
 `Wg A₂ A₄ A₆ : y² = x³ + A₂x² + A₄x + A₆`; the translation `shift` (to `Wc a b`) and the change of
 variable `scale` (`(X, Y) ↦ (X/4, Y/8)`, to `curve e₂ e₃`) are injective maps of points (no group law);

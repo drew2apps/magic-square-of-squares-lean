@@ -5,7 +5,9 @@ import LeanRank.TwoIsogenyMaps
 # Rank 0 from the two descent statements (2-isogeny descent, glue part)
 
 Written by an AI model (Claude, made by Anthropic) on 26 November 2026 (UTC); not read by a person.
-Experiment, not counted in the census.
+Experiment; since run 17 also in the import closure of the end-to-end proofs of
+`NoMSS991Final.lean` and `NoMSS719.lean`, on which the census counts (991,263), (627,364), (719,161) and (440,279)
+as closed (`docs/DECISIONS.md`).
 
 For `W : y² = x(x² + ax + b)` over a field `F` of characteristic 0 (`b ≠ 0`, `a² − 4b ≠ 0`) and the
 isogenous `W' : Y² = X(X² − 2aX + (a² − 4b))`, with the explicit maps

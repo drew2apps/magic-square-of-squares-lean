@@ -1,0 +1,39 @@
+Written by an AI model, not read by a person.
+# route: form -> kind (mult: the constant or expression c_f; add)
+sq:1356:+     k: mult c=1  b: mult c=-1  a: mult c=1
+sq:1356:-     k: mult c=1  b: mult c=1  a: mult c=-1
+sq:+14:+      r: mult c=-2  r+s: mult c=-2  r-s: mult c=-2  b: add  a: add  G-: mult c=1  s: mult c=-2
+sq:+23:-      r: mult c=-2  r+s: mult c=-2  r-s: mult c=-2  b: add  a: add  G+: mult c=1  s: mult c=-2
+tw:1235:0:-   r: mult c=-1  r+s: add  r-s: add  k: mult c=s*(s-r)  b: mult c=1  a: add  s: mult c=-1
+tw:1346:0:-   r: mult c=-1  r+s: add  r-s: add  k: mult c=s*(s+r)  b: add  a: mult c=1  s: mult c=-1
+tw:1236:0:-   r: add  r+s: mult c=-1  r-s: mult c=-1  k: mult c=s*(s+r)  b: mult c=1  a: add  s: add
+tw:1345:0:-   r: add  r+s: mult c=-1  r-s: mult c=-1  k: mult c=s*(s-r)  b: add  a: mult c=1  s: add
+tw:1356:0:-   r: mult c=-1  r+s: mult c=-1  r-s: mult c=-1  k: mult c=2  b: add  a: add  s: mult c=-1
+tw:+15:0:-    r: mult c=-2  b: add  a: add  G-: mult c=r*s  s: mult c=-2
+tw:+45:0:-    r: mult c=-2  b: mult c=-1  G-: mult c=2*r*s  s: mult c=-2
+tw:+16:0:-    r+s: mult c=-2  r-s: mult c=-2  a: mult c=-1  G-: mult c=r*s
+tw:+46:0:-    r+s: mult c=-2  r-s: mult c=-2  b: add  a: add  G-: mult c=2*r*s
+tw:+25:0:-    r+s: mult c=-2  r-s: mult c=-2  b: add  a: add  G+: mult c=2*r*s
+tw:+35:0:-    r+s: mult c=-2  r-s: mult c=-2  b: mult c=-1  G+: mult c=r*s
+tw:+26:0:-    r: mult c=-2  a: mult c=-1  G+: mult c=2*r*s  s: mult c=-2
+tw:+36:0:-    r: mult c=-2  b: add  a: add  G+: mult c=r*s  s: mult c=-2
+# test against PARI ellrootno, pairs with r <= 110: 2480
+sq:1356:+     agree 2480 of 2480 (skipped: 0)
+sq:1356:-     agree 2480 of 2480 (skipped: 0)
+sq:+14:+      agree 2241 of 2241 (skipped: 239)
+sq:+23:-      agree 2241 of 2241 (skipped: 239)
+tw:1235:0:-   agree 1796 of 1796 (skipped: 684)
+tw:1346:0:-   agree 1792 of 1792 (skipped: 688)
+tw:1236:0:-   agree 1838 of 1838 (skipped: 642)
+tw:1345:0:-   agree 1844 of 1844 (skipped: 636)
+tw:1356:0:-   agree 2241 of 2241 (skipped: 239)
+tw:+15:0:-    agree 2241 of 2241 (skipped: 239)
+tw:+45:0:-    agree 2480 of 2480 (skipped: 0)
+tw:+16:0:-    agree 2480 of 2480 (skipped: 0)
+tw:+46:0:-    agree 2241 of 2241 (skipped: 239)
+tw:+25:0:-    agree 2241 of 2241 (skipped: 239)
+tw:+35:0:-    agree 2480 of 2480 (skipped: 0)
+tw:+26:0:-    agree 2480 of 2480 (skipped: 0)
+tw:+36:0:-    agree 2241 of 2241 (skipped: 239)
+# total: agree 37837 of 37837; pairs: 2480
+# matches

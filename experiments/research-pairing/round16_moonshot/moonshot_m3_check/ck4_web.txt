@@ -1,0 +1,32 @@
+Written by an AI model, not read by a person.
+1. Q(a, ap-u; 1, p) = 2apu(p^2-1) + (u^2-1)(u^2-3p^2): True
+2. C_p + a*C_u = -Q/(u^2-1)^2 identically in (a, p, u): True
+   Q is linear in a for fixed (p, u): coefficient of a: 2*p*u*(p - 1)*(p + 1) ; constant term: -(3*p**2 - u**2)*(u - 1)*(u + 1)
+3. on the line b = p0*a - u0:  Q = (2*p0*u0*(p0 - 1)*(p0 + 1))*a + (-(3*p0**2 - u0**2)*(u0 - 1)*(u0 + 1))
+   non-vertical lines that are leaves, (p0, u0): [(-1, -1), (-1, -sqrt(3)), (-1, 1), (-1, sqrt(3)), (0, -1), (0, 0), (0, 1), (1, -1), (1, -sqrt(3)), (1, 1), (1, sqrt(3))]  number: 11
+   of these, cell lines (1 + i a + j b = 0, j != 0): 6 ; others: [(-1, -sqrt(3)), (-1, sqrt(3)), (0, 0), (1, -sqrt(3)), (1, sqrt(3))]
+   on a vertical line a = a0 (da = 0):  Q = a**2*(a - 1)*(a + 1) -> leaves a = 0, a = 1, a = -1
+   the line at infinity of the chart is the centre cell line E = 0 (a ramification curve, treated separately)
+   so the lines that are leaves and not cell lines: a = 0, b = 0, and the four lines b = +-a -+ sqrt(3), +-a +- sqrt(3) (a +- b = +- sqrt 3): 6 lines
+4. pencil  lam*p(p^2-u^2) + mu*w(w^2-u^2);  with w = 1, lam = 1, mu = C it is  p^3 + C - u^2 (p + C) = 0, the level curve of C: True
+   base points: affine [(-1, -1), (-1, 1), (0, -1), (0, 1), (1, -1), (1, 1)] and at infinity (p:u:0) with p/u in [-1, 0, 1] -> 9 distinct base points
+   the six affine base points are the duals (p, u) = (-i/j, 1/j) of the cell lines with j != 0: True ; the three at infinity are the duals of a = 1, a = -1 (vertical) and of the line at infinity E = 0
+   chart {w: 1}, lam=1: singular members where mu*(mu - 1)*(mu + 1) = 0
+   chart {p: 1}, lam=1: singular members where (mu - 1)*(mu + 1) = 0
+   chart {u: 1}, lam=1: singular members where (mu - 1)*(mu + 1) = 0
+   chart {w: 1}, mu=1: singular members where (lam - 1)*(lam + 1) = 0
+   chart {p: 1}, mu=1: singular members where lam*(lam - 1)*(lam + 1) = 0
+   chart {u: 1}, mu=1: singular members where (lam - 1)*(lam + 1) = 0
+   singular members, C = mu/lam in: ['-1', '0', '1', 'oo']
+   C = 0: p*(p - u)*(p + u) ;  C = oo: -w*(u - w)*(u + w) ;  C = 1: (p + w)*(p**2 - p*w - u**2 + w**2) ;  C = -1: (p - w)*(p**2 + p*w - u**2 + w**2)
+   C = 1: conic p**2 - p*w - u**2 + w**2 (discriminant of the form: -6, smooth) and line p + w meet in 2 distinct points
+   C = -1: conic p**2 + p*w - u**2 + w**2 (discriminant of the form: -6, smooth) and line p - w meet in 2 distinct points
+   Euler numbers: three concurrent lines 4, conic + transversal line 2: 4 + 4 + 2 + 2 = 12 = the Euler number of the blow-up of the plane in 9 distinct points; so there is no further singular member (independent of the elimination)
+   dual of u^2 = p^2 - (1)p + 1 is the conic 4(a^2 - (1)ab + b^2) = 3: True; Q vanishes on it: True
+   dual of u^2 = p^2 - (-1)p + 1 is the conic 4(a^2 - (-1)ab + b^2) = 3: True; Q vanishes on it: True
+   omega_4 = Q/D is invariant under a <-> b, a -> -a, b -> -b (generators of the group of order 8): [True, True, True]
+6. leading coefficient of Q in p: a**2*(a - 1)*(a + 1)
+   discriminant of Q in p: -432*a**2*b**2*(a - 1)*(a + 1)*(b - 1)*(b + 1)*(a - b - 1)*(a - b + 1)*(a + b - 1)*(a + b + 1)*(a**4 - 2*a**2*b**2 + 2*a**2 + b**4 + 2*b**2 - 3)
+   = -432 a^2 b^2 * D * T,  T = (a^2-b^2)^2 + 2(a^2+b^2) - 3: True
+   the quartic T (two directions of the web coincide along it) is itself an integral curve: False   (remainder of Q(T_b, -T_a) modulo T is zero: False)
+# matches

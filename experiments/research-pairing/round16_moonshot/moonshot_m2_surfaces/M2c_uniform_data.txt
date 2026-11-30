@@ -1,0 +1,16 @@
+Written by an AI model, not read by a person.
+# check against ea_dm.py: B + U + 2 log c = 301.160 at (3111,560) (ea_dm.py: 301.160), 315.601 at (3671,2551) (ea_dm.py: 315.601)
+## r <= 120: 2930 pairs
+sq: rank upper bound 1 at 849 ratios; K in [35.69, 37.06] (threshold 48): K >= threshold at 0 []; section divisible by a prime <= 13 modulo torsion at 0;
+    B + U + 2 log c > 82 log M + 32.08 at 0; hhat - 2 log M in [0.14, 0.82]; hypotheses of M2-U (rank 1, K < threshold, no divisibility found) at 849
+tw: rank upper bound 1 at 986 ratios; K in [17.09, 20.00] (threshold 24): K >= threshold at 0 []; section divisible by a prime <= 13 modulo torsion at 0;
+    B + U + 2 log c > 82 log M + 47.30 at 0; hhat - 4 log M in [0.03, 1.38]; hypotheses of M2-U (rank 1, K < threshold, no divisibility found) at 986
+pairs with the hypotheses at one of the two ratios: 1559 of 2930
+of the 25 pairs left by the rank-0 routes: 14
+## sample 120 < r <= 500: 299 pairs
+sq: rank upper bound 1 at 80 ratios; K in [35.93, 37.03] (threshold 48): K >= threshold at 0 []; section divisible by a prime <= 13 modulo torsion at 0;
+    B + U + 2 log c > 82 log M + 32.08 at 0; hhat - 2 log M in [0.13, 0.82]; hypotheses of M2-U (rank 1, K < threshold, no divisibility found) at 80
+tw: rank upper bound 1 at 94 ratios; K in [17.84, 19.18] (threshold 24): K >= threshold at 0 []; section divisible by a prime <= 13 modulo torsion at 0;
+    B + U + 2 log c > 82 log M + 47.30 at 0; hhat - 4 log M in [0.02, 1.38]; hypotheses of M2-U (rank 1, K < threshold, no divisibility found) at 94
+pairs with the hypotheses at one of the two ratios: 151 of 299
+# matches

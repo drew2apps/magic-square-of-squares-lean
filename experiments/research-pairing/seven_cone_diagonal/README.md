@@ -8,7 +8,7 @@ relation (E) gives a rational `t` with `1 + t²`, `P(t)`, `P(−t)` squares, hen
 of genus `k − 1`. A 2-descent bounds rank `J(D1)(ℚ)` by `k − 2` (class groups certified with `bnfcertify`, no GRH),
 explicit classes reach the bound, and Chabauty–Coleman with the congruence conditions of the problem at two primes
 per `k` (5, 7; 23, 19; 13, 11) leaves only the known points: no solution with two Gaussian blocks on these supports.
-For `k = 4`, `D1(ℚ)` has exactly 11 points. Nothing here changes the census (418 closed, 7 open since run 16).
+For `k = 4`, `D1(ℚ)` has exactly 11 points. Nothing here changes the census (425 closed, 0 open since the third decision of run 17).
 
 **Tier.** D (computed): the reduction 7H-D-0 is a written argument with exact identity checks; the ranks and the
 `p`-adic integrations are programs (PARI; the Chabauty scripts use passagemath's Coleman integration).

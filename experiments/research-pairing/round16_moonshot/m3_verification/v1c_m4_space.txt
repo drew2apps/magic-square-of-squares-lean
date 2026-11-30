@@ -1,0 +1,28 @@
+Written by an AI model (i17h): the output of m3v's v1c_m4_space.py, run by i17h on 30 November 2026 (UTC; 46 s, python3 -I -B from this folder); m3v did not save it. A rerun reproduces this file from its second line on.
+basis tensors: 6
+   triple ((-1, -1), (-1, 0), (-1, 1)) min t-order over basis: -2
+   triple ((-1, -1), (0, -1), (1, -1)) min t-order over basis: -2
+   triple ((-1, -1), (0, 0), (1, 1)) min t-order over basis: -2
+   triple ((-1, 0), (0, 0), (1, 0)) min t-order over basis: -2
+   triple ((-1, 1), (0, 0), (1, -1)) min t-order over basis: -2
+   triple ((-1, 1), (0, 1), (1, 1)) min t-order over basis: -2
+   triple ((0, -1), (0, 0), (0, 1)) min t-order over basis: -2
+   triple ((1, -1), (1, 0), (1, 1)) min t-order over basis: -2
+   triple ((-1, -1), (-1, 0), (-1, 1)) min t-order over basis: -2
+   triple ((-1, -1), (0, -1), (1, -1)) min t-order over basis: -2
+   triple ((-1, -1), (0, 0), (1, 1)) min t-order over basis: -2
+   triple ((-1, 0), (0, 0), (1, 0)) min t-order over basis: -2
+   triple ((-1, 1), (0, 0), (1, -1)) min t-order over basis: -2
+   triple ((-1, 1), (0, 1), (1, 1)) min t-order over basis: -2
+   triple ((0, -1), (0, 0), (0, 1)) min t-order over basis: -2
+   triple ((1, -1), (1, 0), (1, 1)) min t-order over basis: -2
+   triple ((-1, -1), (-1, 0), (-1, 1)) min t-order over basis: -2
+   triple ((-1, -1), (0, -1), (1, -1)) min t-order over basis: -2
+   triple ((-1, -1), (0, 0), (1, 1)) min t-order over basis: -2
+   triple ((-1, 0), (0, 0), (1, 0)) min t-order over basis: -2
+   triple ((-1, 1), (0, 0), (1, -1)) min t-order over basis: -2
+   triple ((-1, 1), (0, 1), (1, 1)) min t-order over basis: -2
+   triple ((0, -1), (0, 0), (0, 1)) min t-order over basis: -2
+   triple ((1, -1), (1, 0), (1, 1)) min t-order over basis: -2
+conditions: 240 ; rank: 5 ; dimension of the subspace regular on all exceptional curves (3 generic s values): 1
+kernel vector(s): [0; 0; 0; 0; -37; 1845]

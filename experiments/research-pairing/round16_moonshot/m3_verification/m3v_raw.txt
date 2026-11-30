@@ -1,0 +1,160 @@
+=== 2026-11-30 14:03:29 UTC
+--- input
+// Written by an AI model (m3v), not read by a person.
+// Magma check 1: regularity of omega_4 on the resolution of V (independent of the PARI scripts).
+// Triple points: pull back to C^2_xi through z1=q1, z2=q2, z3=q3 (q1^2+q2^2=2q3^2, the cone is C^2/+-1),
+// require the coefficients of dxi1^(4-k) dxi2^k to be regular at 0 of order nu >= 4 (then regular on the blow-up).
+// Lines: general point, f = u^2; double points: (u^2, v^2).
+Q := Rationals();
+Nt := func< x, w | x[1]^2*w[1]^4 - x[2]^2*w[2]^4 - x[3]^2*w[3]^4 - 3*(x[2]^2+x[3]^2)*w[2]^2*w[3]^2
+                    - 4*x[2]*x[3]*w[2]*w[3]*(w[2]^2+w[3]^2) + 3*x[1]^2*w[2]^2*w[3]^2 >;
+Den := func< x | x[1]^2 * &*[ x[1]+i*x[2]+j*x[3] : i in [-1..1], j in [-1..1] | not (i eq 0 and j eq 0) ] >;
+Cr := func< x, y | [x[2]*y[3]-x[3]*y[2], x[3]*y[1]-x[1]*y[3], x[1]*y[2]-x[2]*y[1]] >;
+R<u,v,T> := PolynomialRing(Q, 3);
+ordv := function(f, i)
+  if f eq 0 then return 10^6; end if;
+  return Min([ Exponents(m)[i] : m in Monomials(f) ]);
+end function;
+mindeg := function(f)
+  if f eq 0 then return 10^6; end if;
+  return Min([ Exponents(m)[1]+Exponents(m)[2] : m in Monomials(f) ]);
+end function;
+Frame := function(c1, c2)
+  for c0 in [[1,0,0],[0,1,0],[0,0,1],[1,2,3]] do
+    M := Matrix(Q, 3, 3, c0 cat c1 cat c2);
+    if Determinant(M) ne 0 then return M^-1; end if;
+  end for;
+end function;
+Pull := function(Mi, Aexp, Bexp)
+  x := [ Mi[i,1] + Mi[i,2]*Aexp + Mi[i,3]*Bexp : i in [1..3] ];
+  dx := [ Derivative(x[i], 1) + T*Derivative(x[i], 2) : i in [1..3] ];
+  N := Nt(x, Cr(x, dx)); D := Den(x);
+  return [ Coefficient(N, 3, k) : k in [0..4] ], D, x;
+end function;
+// chart identity with the brief's formula, E=1
+S<a,b,da,db> := PolynomialRing(Q, 4);
+xc := [S!1, a, b]; dxc := [S!0, da, db];
+Nchart := (a*db-b*da)^4 - a^2*db^4 - b^2*da^4 - 3*(a^2+b^2)*da^2*db^2 + 4*a*b*da*db*(da^2+db^2) + 3*da^2*db^2;
+Dchart := (1-a^2)*(1-b^2)*(1-(a-b)^2)*(1-(a+b)^2);
+print "chart identity:", Nt(xc, Cr(xc, dxc))*Dchart eq Nchart*Den(xc);
+trip := [ [[-1,j],[0,j],[1,j]] : j in [-1..1] ] cat [ [[i,-1],[i,0],[i,1]] : i in [-1..1] ]
+        cat [ [[-1,-1],[0,0],[1,1]], [[-1,1],[0,0],[1,-1]] ];
+q1 := u^2 + 2*u*v - v^2; q2 := -u^2 + 2*u*v + v^2; q3 := u^2 + v^2;
+print "q1^2+q2^2 = 2 q3^2:", q1^2 + q2^2 eq 2*q3^2;
+print "TRIPLE POINTS (xi-cover): [mid = q3^2, other lines units at 0, nu = min order, orders k=0..4]";
+for t in trip do
+  c1 := [1, t[1][1], t[1][2]]; c2 := [1, t[3][1], t[3][2]]; cm := [1, t[2][1], t[2][2]];
+  Mi := Frame(c1, c2);
+  cfs, D, x := Pull(Mi, q1^2, q2^2);
+  mid := &+[ cm[i]*x[i] : i in [1..3] ];
+  ok := true; ords := [];
+  for c in cfs do
+    if c eq 0 then Append(~ords, 10^6); continue; end if;
+    g := GCD(c, D); n := c div g; d := D div g;
+    if Evaluate(d, [0,0,0]) eq 0 then ok := false; end if;
+    Append(~ords, mindeg(n) - mindeg(d));
+  end for;
+  print t, mid eq q3^2, ok, Min(ords), ords;
+end for;
+print "LINES (general point, cell = u^2): ord_u of coefficients k=0..4";
+cells := [ [i,j] : i in [-1..1], j in [-1..1] ];
+for c in cells do
+  M := Matrix(Q, 3, 3, [3,5,-7] cat [1,c[1],c[2]] cat [2,-11,13]); Mi := M^-1;
+  cfs, D := Pull(Mi, u^2, v);
+  print c, [ (cf eq 0) select 999 else ordv(cf,1) - ordv(D,1) : cf in cfs ];
+end for;
+print "NEGATIVE CONTROL omega_4*E/(E+al) on line (1,0):";
+M := Matrix(Q, 3, 3, [3,5,-7] cat [1,1,0] cat [2,-11,13]); Mi := M^-1;
+cfs, D, x := Pull(Mi, u^2, v);
+print [ (cf eq 0) select 999 else ordv(cf*x[1],1) - ordv(D*(x[1]+x[2]),1) : cf in cfs ];
+pairs := [ [cells[i], cells[j]] : i in [1..9], j in [1..9] | i lt j ];
+dbl := [ p : p in pairs | #[ t : t in trip | p[1] in t and p[2] in t ] eq 0 ];
+print "DOUBLE POINTS:", #dbl;
+allok := true;
+for p in dbl do
+  Mi := Frame([1,p[1][1],p[1][2]], [1,p[2][1],p[2][2]]);
+  cfs, D := Pull(Mi, u^2, v^2);
+  for cf in cfs do
+    if cf ne 0 then g := GCD(cf, D); d := D div g; if Evaluate(d,[0,0,0]) eq 0 then allok := false; end if; end if;
+  end for;
+end for;
+print "all double points regular:", allok;
+--- response
+<?xml version="1.0"?>
+<calculator><headers><max_time>60</max_time><max_input>50000</max_input><seed>3483971985</seed><version>2.29-10</version><time>0.090</time><memory>32.09MB</memory></headers><results><line>chart identity: true</line><line>q1^2+q2^2 = 2 q3^2: true</line><line>TRIPLE POINTS (xi-cover): [mid = q3^2, other lines units at 0, nu = min order,</line><line>orders k=0..4]</line><line>[</line><line>    [ -1, -1 ],</line><line>    [ 0, -1 ],</line><line>    [ 1, -1 ]</line><line>]</line><line>true true 4 1 [ 4, 4, 4, 4, 4 ]</line><line>[</line><line>    [ -1, 0 ],</line><line>    [ 0, 0 ],</line><line>    [ 1, 0 ]</line><line>]</line><line>true true 4 1 [ 4, 4, 4, 4, 4 ]</line><line>[</line><line>    [ -1, 1 ],</line><line>    [ 0, 1 ],</line><line>    [ 1, 1 ]</line><line>]</line><line>true true 4 1 [ 4, 4, 4, 4, 4 ]</line><line>[</line><line>    [ -1, -1 ],</line><line>    [ -1, 0 ],</line><line>    [ -1, 1 ]</line><line>]</line><line>true true 4 1 [ 4, 4, 4, 4, 4 ]</line><line>[</line><line>    [ 0, -1 ],</line><line>    [ 0, 0 ],</line><line>    [ 0, 1 ]</line><line>]</line><line>true true 4 1 [ 4, 4, 4, 4, 4 ]</line><line>[</line><line>    [ 1, -1 ],</line><line>    [ 1, 0 ],</line><line>    [ 1, 1 ]</line><line>]</line><line>true true 4 1 [ 4, 4, 4, 4, 4 ]</line><line>[</line><line>    [ -1, -1 ],</line><line>    [ 0, 0 ],</line><line>    [ 1, 1 ]</line><line>]</line><line>true true 4 1 [ 4, 4, 4, 4, 4 ]</line><line>[</line><line>    [ -1, 1 ],</line><line>    [ 0, 0 ],</line><line>    [ 1, -1 ]</line><line>]</line><line>true true 4 1 [ 4, 4, 4, 4, 4 ]</line><line>LINES (general point, cell = u^2): ord_u of coefficients k=0..4</line><line>[ -1, -1 ]</line><line>[ 2, 1, 0, 1, 0 ]</line><line>[ 0, -1 ]</line><line>[ 2, 1, 0, 1, 0 ]</line><line>[ 1, -1 ]</line><line>[ 2, 1, 0, 1, 0 ]</line><line>[ -1, 0 ]</line><line>[ 2, 1, 0, 1, 0 ]</line><line>[ 0, 0 ]</line><line>[ 2, 1, 2, 1, 0 ]</line><line>[ 1, 0 ]</line><line>[ 2, 1, 0, 1, 0 ]</line><line>[ -1, 1 ]</line><line>[ 2, 1, 0, 1, 0 ]</line><line>[ 0, 1 ]</line><line>[ 2, 1, 0, 1, 0 ]</line><line>[ 1, 1 ]</line><line>[ 2, 1, 0, 1, 0 ]</line><line>NEGATIVE CONTROL omega_4*E/(E+al) on line (1,0):</line><line>[ 0, -1, -2, -1, -2 ]</line><line>DOUBLE POINTS: 12</line><line>all double points regular: true</line><line></line></results></calculator>
+
+=== 2026-11-30 14:04:31 UTC
+--- input
+// Written by an AI model (m3v), not read by a person.
+// Magma check 2 (Groebner bases; independent of the PARI resultant computations):
+// (a) points where the quartic form of omega_4 vanishes identically (chart E=1);
+// (b) discriminant of the quartic form; the non-linear factor: absolutely irreducible? genus?
+// (c) all lines c0 E + c1 al + c2 be = 0 on which omega_4 restricts to 0 (Nt(x; c) divisible by c.x);
+// (d) singular members of the pencil C(u^2 w - w^3) = p^3 - p u^2; (e) first integral identity.
+Q := Rationals();
+P2<a,b> := PolynomialRing(Q, 2);
+Pp<p> := PolynomialRing(P2);
+F := (a*p-b)^4 - a^2*p^4 - b^2 - 3*(a^2+b^2)*p^2 + 4*a*b*p*(1+p^2) + 3*p^2;
+I := ideal< P2 | Coefficients(F) >;
+print "(a) vanishing locus: dimension", Dimension(I), "; radical components:";
+for J in RadicalDecomposition(I) do print Basis(J); end for;
+D := Discriminant(F);
+fa := Factorization(D);
+print "(b) discriminant factors (factor, multiplicity):";
+for f in fa do print f[1], f[2]; end for;
+q4 := [ f[1] : f in fa | TotalDegree(f[1]) eq 4 ];
+if #q4 gt 0 then
+  A2 := AffineSpace(P2);
+  Cq := Curve(A2, q4[1]);
+  print "    quartic factor absolutely irreducible:", IsAbsolutelyIrreducible(Cq), "; geometric genus:", Genus(ProjectiveClosure(Cq));
+end if;
+L<l0,l1,l2,c0,c1,c2> := PolynomialRing(Q, 6);
+AA := c0^4 + 3*c1^2*c2^2; BB := -(c1^4 + 3*c1^2*c2^2); CC := -(c2^4 + 3*c1^2*c2^2); DD := -4*c1*c2*(c1^2+c2^2);
+eqs := [c0*l0 - AA, c1*l1 - BB, c2*l2 - CC, c1*l2 + c2*l1 - DD, c0*l1 + c1*l0, c0*l2 + c2*l0];
+J := EliminationIdeal(ideal< L | eqs >, 3);
+J := Saturation(J, ideal< L | c0, c1, c2 >);
+print "(c) lines with omega_4|line = 0: components of the elimination ideal in (c0,c1,c2):";
+comps := RadicalDecomposition(J);
+print "    number of components:", #comps;
+for K in comps do print "   ", Basis(K); end for;
+H<Cc,pp,uu,ww> := PolynomialRing(Q, 4);
+G := Cc*(uu^2*ww - ww^3) - pp^3 + pp*uu^2;
+S := ideal< H | G, Derivative(G,2), Derivative(G,3), Derivative(G,4) >;
+S := Saturation(S, ideal< H | pp, uu, ww >);
+print "(d) singular members (C finite):", Basis(EliminationIdeal(S, {Cc}));
+Kf<P,U> := FunctionField(Q, 2);
+Cfi := P*(P^2-U^2)/(U^2-1);
+print "(e) X(C) = 0:", 2*P*U*(P^2-1)*Derivative(Cfi,1) - (U^2-1)*(U^2-3*P^2)*Derivative(Cfi,2) eq 0;
+--- response
+<?xml version="1.0"?>
+<calculator><headers><max_time>60</max_time><max_input>50000</max_input><seed>3686606277</seed><version>2.29-10</version><time>0.080</time><memory>32.09MB</memory></headers><results><line>(a) vanishing locus: dimension 0 []</line><line>; radical components:</line><line>[</line><line>    a + 1,</line><line>    b</line><line>]</line><line>[</line><line>    a - 1,</line><line>    b</line><line>]</line><line>[</line><line>    a,</line><line>    b + 1</line><line>]</line><line>[</line><line>    a,</line><line>    b - 1</line><line>]</line><line>(b) discriminant factors (factor, multiplicity):</line><line>b</line><line>2</line><line>b - 1</line><line>1</line><line>b + 1</line><line>1</line><line>a</line><line>2</line><line>a - 1</line><line>1</line><line>a + 1</line><line>1</line><line>a - b - 1</line><line>1</line><line>a - b + 1</line><line>1</line><line>a + b - 1</line><line>1</line><line>a + b + 1</line><line>1</line><line>a^4 - 2*a^2*b^2 + 2*a^2 + b^4 + 2*b^2 - 3</line><line>1</line><line>    quartic factor absolutely irreducible: true ; geometric genus: 1</line><line>(c) lines with omega_4|line = 0: components of the elimination ideal in</line><line>(c0,c1,c2):</line><line>    number of components: 13</line><line>    [</line><line>    c0^2 - 3*c2^2,</line><line>    c1 + c2</line><line>]</line><line>    [</line><line>    c0^2 - 3*c2^2,</line><line>    c1 - c2</line><line>]</line><line>    [</line><line>    c0 + c1,</line><line>    c2</line><line>]</line><line>    [</line><line>    c0 - c1,</line><line>    c2</line><line>]</line><line>    [</line><line>    c0 + c2,</line><line>    c1 + c2</line><line>]</line><line>    [</line><line>    c0 + c2,</line><line>    c1 - c2</line><line>]</line><line>    [</line><line>    c0 + c2,</line><line>    c1</line><line>]</line><line>    [</line><line>    c0 - c2,</line><line>    c1 + c2</line><line>]</line><line>    [</line><line>    c0 - c2,</line><line>    c1 - c2</line><line>]</line><line>    [</line><line>    c0 - c2,</line><line>    c1</line><line>]</line><line>    [</line><line>    c0,</line><line>    c1</line><line>]</line><line>    [</line><line>    c0,</line><line>    c2</line><line>]</line><line>    [</line><line>    c1,</line><line>    c2</line><line>]</line><line>(d) singular members (C finite): [</line><line>    Cc^3 - Cc</line><line>]</line><line>(e) X(C) = 0: true</line><line></line></results></calculator>
+
+=== 2026-11-30 14:05:58 UTC
+--- input
+// Written by an AI model (m3v), not read by a person.
+// Magma check 3: genus of each component over the rational leaves and cell lines as the sum of the genera of
+// its quadratic subcovers y^2 = f_chi (Kani-Rosen); radicands generated by v3b_kani_rosen.py (PARI).
+K<r> := QuadraticField(3); Fr<S> := RationalFunctionField(K); Py<y> := PolynomialRing(Fr);
+gq := func< f | Genus(FunctionField(y^2 - f)) >;
+L := [ ((S)*(S + 1)), ((S - 1)*(S + 1)), ((S - 1)*(S)) ];
+print "alpha=0: #chi =", #L, "; sum of Magma genera =", &+[ gq(Fr!f) : f in L ], "(expected 0)";
+L := [ ((S)*(S + 1)), ((S - 1)*(S + 1)), ((S - 1)*(S)) ];
+print "beta=0: #chi =", #L, "; sum of Magma genera =", &+[ gq(Fr!f) : f in L ], "(expected 0)";
+L := [ ((S + 1)), ((S + (-1/2*r + 1/2))), ((S + (-1/2*r + 1/2))*(S + 1)), ((S + (-r - 1))), ((S + (-r - 1))*(S + 1)), ((S + (-r - 1))*(S + (-1/2*r + 1/2))), ((S + (-r - 1))*(S + (-1/2*r + 1/2))*(S + 1)), ((S + (-r + 1))), ((S + (-r + 1))*(S + 1)), ((S + (-r + 1))*(S + (-1/2*r + 1/2))), ((S + (-r + 1))*(S + (-1/2*r + 1/2))*(S + 1)), ((S + (-r + 1))*(S + (-r - 1))), ((S + (-r + 1))*(S + (-r - 1))*(S + 1)), ((S + (-r + 1))*(S + (-r - 1))*(S + (-1/2*r + 1/2))), ((S + (-r + 1))*(S + (-r - 1))*(S + (-1/2*r + 1/2))*(S + 1)), ((S + (-1/2*r - 1/2))), ((S + (-1/2*r - 1/2))*(S + 1)), ((S + (-1/2*r - 1/2))*(S + (-1/2*r + 1/2))), ((S + (-1/2*r - 1/2))*(S + (-1/2*r + 1/2))*(S + 1)), ((S + (-1/2*r - 1/2))*(S + (-r - 1))), ((S + (-1/2*r - 1/2))*(S + (-r - 1))*(S + 1)), ((S + (-1/2*r - 1/2))*(S + (-r - 1))*(S + (-1/2*r + 1/2))), ((S + (-1/2*r - 1/2))*(S + (-r - 1))*(S + (-1/2*r + 1/2))*(S + 1)), ((S + (-1/2*r - 1/2))*(S + (-r + 1))), ((S + (-1/2*r - 1/2))*(S + (-r + 1))*(S + 1)), ((S + (-1/2*r - 1/2))*(S + (-r + 1))*(S + (-1/2*r + 1/2))), ((S + (-1/2*r - 1/2))*(S + (-r + 1))*(S + (-1/2*r + 1/2))*(S + 1)), ((S + (-1/2*r - 1/2))*(S + (-r + 1))*(S + (-r - 1))), ((S + (-1/2*r - 1/2))*(S + (-r + 1))*(S + (-r - 1))*(S + 1)), ((S + (-1/2*r - 1/2))*(S + (-r + 1))*(S + (-r - 1))*(S + (-1/2*r + 1/2))), ((S + (-1/2*r - 1/2))*(S + (-r + 1))*(S + (-r - 1))*(S + (-1/2*r + 1/2))*(S + 1)), ((S - 1)), ((S - 1)*(S + 1)), ((S - 1)*(S + (-1/2*r + 1/2))), ((S - 1)*(S + (-1/2*r + 1/2))*(S + 1)), ((S - 1)*(S + (-r - 1))), ((S - 1)*(S + (-r - 1))*(S + 1)), ((S - 1)*(S + (-r - 1))*(S + (-1/2*r + 1/2))), ((S - 1)*(S + (-r - 1))*(S + (-1/2*r + 1/2))*(S + 1)), ((S - 1)*(S + (-r + 1))), ((S - 1)*(S + (-r + 1))*(S + 1)), ((S - 1)*(S + (-r + 1))*(S + (-1/2*r + 1/2))), ((S - 1)*(S + (-r + 1))*(S + (-1/2*r + 1/2))*(S + 1)), ((S - 1)*(S + (-r + 1))*(S + (-r - 1))), ((S - 1)*(S + (-r + 1))*(S + (-r - 1))*(S + 1)), ((S - 1)*(S + (-r + 1))*(S + (-r - 1))*(S + (-1/2*r + 1/2))), ((S - 1)*(S + (-r + 1))*(S + (-r - 1))*(S + (-1/2*r + 1/2))*(S + 1)), ((S - 1)*(S + (-1/2*r - 1/2))), ((S - 1)*(S + (-1/2*r - 1/2))*(S + 1)), ((S - 1)*(S + (-1/2*r - 1/2))*(S + (-1/2*r + 1/2))), ((S - 1)*(S + (-1/2*r - 1/2))*(S + (-1/2*r + 1/2))*(S + 1)), ((S - 1)*(S + (-1/2*r - 1/2))*(S + (-r - 1))), ((S - 1)*(S + (-1/2*r - 1/2))*(S + (-r - 1))*(S + 1)), ((S - 1)*(S + (-1/2*r - 1/2))*(S + (-r - 1))*(S + (-1/2*r + 1/2))), ((S - 1)*(S + (-1/2*r - 1/2))*(S + (-r - 1))*(S + (-1/2*r + 1/2))*(S + 1)), ((S - 1)*(S + (-1/2*r - 1/2))*(S + (-r + 1))), ((S - 1)*(S + (-1/2*r - 1/2))*(S + (-r + 1))*(S + 1)), ((S - 1)*(S + (-1/2*r - 1/2))*(S + (-r + 1))*(S + (-1/2*r + 1/2))), ((S - 1)*(S + (-1/2*r - 1/2))*(S + (-r + 1))*(S + (-1/2*r + 1/2))*(S + 1)), ((S - 1)*(S + (-1/2*r - 1/2))*(S + (-r + 1))*(S + (-r - 1))), ((S - 1)*(S + (-1/2*r - 1/2))*(S + (-r + 1))*(S + (-r - 1))*(S + 1)), ((S - 1)*(S + (-1/2*r - 1/2))*(S + (-r + 1))*(S + (-r - 1))*(S + (-1/2*r + 1/2))), ((S - 1)*(S + (-1/2*r - 1/2))*(S + (-r + 1))*(S + (-r - 1))*(S + (-1/2*r + 1/2))*(S + 1)) ];
+print "a+b=sqrt3: #chi =", #L, "; sum of Magma genera =", &+[ gq(Fr!f) : f in L ], "(expected 49)";
+L := [ ((S + (-1/2*r + 1/2))), ((S + 1)), ((S + 1)*(S + (-1/2*r + 1/2))), ((S + (-r + 1))), ((S + (-r + 1))*(S + (-1/2*r + 1/2))), ((S + (-r + 1))*(S + 1)), ((S + (-r + 1))*(S + 1)*(S + (-1/2*r + 1/2))), ((S + (-r - 1))), ((S + (-r - 1))*(S + (-1/2*r + 1/2))), ((S + (-r - 1))*(S + 1)), ((S + (-r - 1))*(S + 1)*(S + (-1/2*r + 1/2))), ((S + (-r - 1))*(S + (-r + 1))), ((S + (-r - 1))*(S + (-r + 1))*(S + (-1/2*r + 1/2))), ((S + (-r - 1))*(S + (-r + 1))*(S + 1)), ((S + (-r - 1))*(S + (-r + 1))*(S + 1)*(S + (-1/2*r + 1/2))), ((S - 1)), ((S - 1)*(S + (-1/2*r + 1/2))), ((S - 1)*(S + 1)), ((S - 1)*(S + 1)*(S + (-1/2*r + 1/2))), ((S - 1)*(S + (-r + 1))), ((S - 1)*(S + (-r + 1))*(S + (-1/2*r + 1/2))), ((S - 1)*(S + (-r + 1))*(S + 1)), ((S - 1)*(S + (-r + 1))*(S + 1)*(S + (-1/2*r + 1/2))), ((S - 1)*(S + (-r - 1))), ((S - 1)*(S + (-r - 1))*(S + (-1/2*r + 1/2))), ((S - 1)*(S + (-r - 1))*(S + 1)), ((S - 1)*(S + (-r - 1))*(S + 1)*(S + (-1/2*r + 1/2))), ((S - 1)*(S + (-r - 1))*(S + (-r + 1))), ((S - 1)*(S + (-r - 1))*(S + (-r + 1))*(S + (-1/2*r + 1/2))), ((S - 1)*(S + (-r - 1))*(S + (-r + 1))*(S + 1)), ((S - 1)*(S + (-r - 1))*(S + (-r + 1))*(S + 1)*(S + (-1/2*r + 1/2))), ((S + (-1/2*r - 1/2))), ((S + (-1/2*r - 1/2))*(S + (-1/2*r + 1/2))), ((S + (-1/2*r - 1/2))*(S + 1)), ((S + (-1/2*r - 1/2))*(S + 1)*(S + (-1/2*r + 1/2))), ((S + (-1/2*r - 1/2))*(S + (-r + 1))), ((S + (-1/2*r - 1/2))*(S + (-r + 1))*(S + (-1/2*r + 1/2))), ((S + (-1/2*r - 1/2))*(S + (-r + 1))*(S + 1)), ((S + (-1/2*r - 1/2))*(S + (-r + 1))*(S + 1)*(S + (-1/2*r + 1/2))), ((S + (-1/2*r - 1/2))*(S + (-r - 1))), ((S + (-1/2*r - 1/2))*(S + (-r - 1))*(S + (-1/2*r + 1/2))), ((S + (-1/2*r - 1/2))*(S + (-r - 1))*(S + 1)), ((S + (-1/2*r - 1/2))*(S + (-r - 1))*(S + 1)*(S + (-1/2*r + 1/2))), ((S + (-1/2*r - 1/2))*(S + (-r - 1))*(S + (-r + 1))), ((S + (-1/2*r - 1/2))*(S + (-r - 1))*(S + (-r + 1))*(S + (-1/2*r + 1/2))), ((S + (-1/2*r - 1/2))*(S + (-r - 1))*(S + (-r + 1))*(S + 1)), ((S + (-1/2*r - 1/2))*(S + (-r - 1))*(S + (-r + 1))*(S + 1)*(S + (-1/2*r + 1/2))), ((S + (-1/2*r - 1/2))*(S - 1)), ((S + (-1/2*r - 1/2))*(S - 1)*(S + (-1/2*r + 1/2))), ((S + (-1/2*r - 1/2))*(S - 1)*(S + 1)), ((S + (-1/2*r - 1/2))*(S - 1)*(S + 1)*(S + (-1/2*r + 1/2))), ((S + (-1/2*r - 1/2))*(S - 1)*(S + (-r + 1))), ((S + (-1/2*r - 1/2))*(S - 1)*(S + (-r + 1))*(S + (-1/2*r + 1/2))), ((S + (-1/2*r - 1/2))*(S - 1)*(S + (-r + 1))*(S + 1)), ((S + (-1/2*r - 1/2))*(S - 1)*(S + (-r + 1))*(S + 1)*(S + (-1/2*r + 1/2))), ((S + (-1/2*r - 1/2))*(S - 1)*(S + (-r - 1))), ((S + (-1/2*r - 1/2))*(S - 1)*(S + (-r - 1))*(S + (-1/2*r + 1/2))), ((S + (-1/2*r - 1/2))*(S - 1)*(S + (-r - 1))*(S + 1)), ((S + (-1/2*r - 1/2))*(S - 1)*(S + (-r - 1))*(S + 1)*(S + (-1/2*r + 1/2))), ((S + (-1/2*r - 1/2))*(S - 1)*(S + (-r - 1))*(S + (-r + 1))), ((S + (-1/2*r - 1/2))*(S - 1)*(S + (-r - 1))*(S + (-r + 1))*(S + (-1/2*r + 1/2))), ((S + (-1/2*r - 1/2))*(S - 1)*(S + (-r - 1))*(S + (-r + 1))*(S + 1)), ((S + (-1/2*r - 1/2))*(S - 1)*(S + (-r - 1))*(S + (-r + 1))*(S + 1)*(S + (-1/2*r + 1/2))) ];
+print "a-b=sqrt3: #chi =", #L, "; sum of Magma genera =", &+[ gq(Fr!f) : f in L ], "(expected 49)";
+L := [ ((S^2 - 2/5*S - 1/5)), ((S^2 - S + 1)), ((S^2 - S + 1)*(S^2 - 2/5*S - 1/5)), ((S^2 + 2*S - 5)), ((S^2 + 2*S - 5)*(S^2 - 2/5*S - 1/5)), ((S^2 + 2*S - 5)*(S^2 - S + 1)), ((S^2 + 2*S - 5)*(S^2 - S + 1)*(S^2 - 2/5*S - 1/5)) ];
+print "conic 4(a^2-ab+b^2)=3: #chi =", #L, "; sum of Magma genera =", &+[ gq(Fr!f) : f in L ], "(expected 5)";
+L := [ ((S^2 + 2/5*S - 1/5)), ((S^2 + S + 1)), ((S^2 + S + 1)*(S^2 + 2/5*S - 1/5)), ((S^2 - 2*S - 5)), ((S^2 - 2*S - 5)*(S^2 + 2/5*S - 1/5)), ((S^2 - 2*S - 5)*(S^2 + S + 1)), ((S^2 - 2*S - 5)*(S^2 + S + 1)*(S^2 + 2/5*S - 1/5)) ];
+print "conic 4(a^2+ab+b^2)=3: #chi =", #L, "; sum of Magma genera =", &+[ gq(Fr!f) : f in L ], "(expected 5)";
+L := [ ((S + 1)), ((S - 1)), ((S - 1)*(S + 1)), ((S + 1/2)), ((S + 1/2)*(S + 1)), ((S + 1/2)*(S - 1)), ((S + 1/2)*(S - 1)*(S + 1)), ((S)), ((S)*(S + 1)), ((S)*(S - 1)), ((S)*(S - 1)*(S + 1)), ((S)*(S + 1/2)), ((S)*(S + 1/2)*(S + 1)), ((S)*(S + 1/2)*(S - 1)), ((S)*(S + 1/2)*(S - 1)*(S + 1)), ((S - 1/2)), ((S - 1/2)*(S + 1)), ((S - 1/2)*(S - 1)), ((S - 1/2)*(S - 1)*(S + 1)), ((S - 1/2)*(S + 1/2)), ((S - 1/2)*(S + 1/2)*(S + 1)), ((S - 1/2)*(S + 1/2)*(S - 1)), ((S - 1/2)*(S + 1/2)*(S - 1)*(S + 1)), ((S - 1/2)*(S)), ((S - 1/2)*(S)*(S + 1)), ((S - 1/2)*(S)*(S - 1)), ((S - 1/2)*(S)*(S - 1)*(S + 1)), ((S - 1/2)*(S)*(S + 1/2)), ((S - 1/2)*(S)*(S + 1/2)*(S + 1)), ((S - 1/2)*(S)*(S + 1/2)*(S - 1)), ((S - 1/2)*(S)*(S + 1/2)*(S - 1)*(S + 1)) ];
+print "corner cell (1,0): #chi =", #L, "; sum of Magma genera =", &+[ gq(Fr!f) : f in L ], "(expected 17)";
+L := [ ((S + 1)), ((S + 1/2)), ((S + 1/2)*(S + 1)), ((S - 1)), ((S - 1)*(S + 1)), ((S - 1)*(S + 1/2)), ((S - 1)*(S + 1/2)*(S + 1)), ((S)), ((S)*(S + 1)), ((S)*(S + 1/2)), ((S)*(S + 1/2)*(S + 1)), ((S)*(S - 1)), ((S)*(S - 1)*(S + 1)), ((S)*(S - 1)*(S + 1/2)), ((S)*(S - 1)*(S + 1/2)*(S + 1)) ];
+print "edge cell (1,1): #chi =", #L, "; sum of Magma genera =", &+[ gq(Fr!f) : f in L ], "(expected 5)";
+L := [ ((S - 1)), ((S)), ((S)*(S - 1)), ((S + 1)), ((S + 1)*(S - 1)), ((S + 1)*(S)), ((S + 1)*(S)*(S - 1)) ];
+print "centre cell (0,0): #chi =", #L, "; sum of Magma genera =", &+[ gq(Fr!f) : f in L ], "(expected 1)";
+--- response
+<?xml version="1.0"?>
+<calculator><headers><max_time>60</max_time><max_input>50000</max_input><seed>3400271086</seed><version>2.29-10</version><time>0.390</time><memory>32.09MB</memory></headers><results><line>alpha=0: #chi = 3 ; sum of Magma genera = 0 (expected 0)</line><line>beta=0: #chi = 3 ; sum of Magma genera = 0 (expected 0)</line><line>a+b=sqrt3: #chi = 63 ; sum of Magma genera = 49 (expected 49)</line><line>a-b=sqrt3: #chi = 63 ; sum of Magma genera = 49 (expected 49)</line><line>conic 4(a^2-ab+b^2)=3: #chi = 7 ; sum of Magma genera = 5 (expected 5)</line><line>conic 4(a^2+ab+b^2)=3: #chi = 7 ; sum of Magma genera = 5 (expected 5)</line><line>corner cell (1,0): #chi = 31 ; sum of Magma genera = 17 (expected 17)</line><line>edge cell (1,1): #chi = 15 ; sum of Magma genera = 5 (expected 5)</line><line>centre cell (0,0): #chi = 7 ; sum of Magma genera = 1 (expected 1)</line><line></line></results></calculator>
+

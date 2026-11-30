@@ -1,0 +1,58 @@
+Written by an AI model, not read by a person.
+Part A: lifting near a degenerate ratio (M1-N), P = 47
+  base (4,3) point (1,1) tuple (2, 1, 1, 7, 2)  modulus of 27 digits
+  base (4,3) point (-1,1) tuple (2, 1, 14, 2, 1)  modulus of 27 digits
+  base (12,5) point (1,1) tuple (2, 1, 7, 17, 2)  modulus of 32 digits
+  base (12,5) point (-1,1) tuple (2, 1, 34, 14, 1)  modulus of 32 digits
+  base (15,8) point (1,1) tuple (1, 2, 7, 23, 1)  modulus of 33 digits
+  base (15,8) point (-1,1) tuple (1, 2, 46, 14, 2)  modulus of 33 digits
+  base (21,20) point (1,1) tuple (1, 2, 1, 41, 1)  modulus of 33 digits
+  base (21,20) point (-1,1) tuple (1, 2, 82, 2, 2)  modulus of 33 digits
+  base (7,1) point (0,1) tuple (7, 1, 1, 2, 1)  modulus of 27 digits
+  base (7,1) point (1,0) tuple (2, 14, 1, 2, 2)  modulus of 27 digits
+  base (17,7) point (0,1) tuple (17, 7, 1, 2, 1)  modulus of 32 digits
+  base (17,7) point (1,0) tuple (14, 34, 1, 2, 2)  modulus of 32 digits
+  base (23,7) point (0,1) tuple (23, 7, 2, 1, 2)  modulus of 33 digits
+  base (23,7) point (1,0) tuple (14, 46, 2, 1, 1)  modulus of 33 digits
+  own test: 6300 of 6300 (ratio, prime, form) values are local squares
+  exact_local, five forms: tuple allowed in 180 of 180 (ratio, prime) cases
+Part B: a tuple of squares at a bad prime q = 1 (mod 8) (M1-B)
+  kind m    primes tested 129, with a witness 129, largest prime without a witness: none
+  kind n    primes tested 129, with a witness 129, largest prime without a witness: none
+  kind m-n  primes tested 129, with a witness 129, largest prime without a witness: none
+  kind m+n  primes tested 129, with a witness 129, largest prime without a witness: none
+  kind S    primes tested 129, with a witness 129, largest prime without a witness: none
+  kind Q1   primes tested  61, with a witness  61, largest prime without a witness: none
+  kind Q2   primes tested  61, with a witness  61, largest prime without a witness: none
+Part C: closed forms M1-C5 for tau5+ = (2,1,1,7;2), tau5- = (2,1,14,2;1) against exact_local (five forms)
+  kind Q1   q = 1 (mod 8):   60 cases,   60 agree
+  kind Q1   q = 5 (mod 8):  120 cases,  120 agree
+  kind Q2   q = 1 (mod 8):   60 cases,   60 agree
+  kind Q2   q = 5 (mod 8):  120 cases,  120 agree
+  kind S    q = 1 (mod 8):  160 cases,  160 agree
+  kind S    q = 5 (mod 8):  240 cases,  240 agree
+  kind m    q = 1 (mod 8):  160 cases,  160 agree
+  kind m    q = 3 (mod 8):  220 cases,  220 agree
+  kind m    q = 5 (mod 8):  240 cases,  240 agree
+  kind m    q = 7 (mod 8):  220 cases,  220 agree
+  kind m+n  q = 1 (mod 8):  160 cases,  160 agree
+  kind m+n  q = 3 (mod 8):  220 cases,  220 agree
+  kind m+n  q = 5 (mod 8):  240 cases,  240 agree
+  kind m+n  q = 7 (mod 8):  220 cases,  220 agree
+  kind m-n  q = 1 (mod 8):  160 cases,  160 agree
+  kind m-n  q = 3 (mod 8):  220 cases,  220 agree
+  kind m-n  q = 5 (mod 8):  240 cases,  240 agree
+  kind m-n  q = 7 (mod 8):  220 cases,  220 agree
+  kind n    q = 1 (mod 8):  160 cases,  160 agree
+  kind n    q = 3 (mod 8):  220 cases,  220 agree
+  kind n    q = 5 (mod 8):  240 cases,  240 agree
+  kind n    q = 7 (mod 8):  220 cases,  220 agree
+  total 4120 (prime, ratio, tuple) cases, 0 disagree
+Part D: M1-B at large primes q = 1 (mod 8*3*5*7*17*23*41), exact_local with five forms, the 14 degenerate tuples of part A
+  q = 40398121: 7 kinds, 14 tuples each
+  q = 94262281: 7 kinds, 14 tuples each
+  q = 1050351121: 7 kinds, 14 tuples each
+  q = 1000001596441: 7 kinds, 14 tuples each
+  q = 1000000007447281: 7 kinds, 14 tuples each
+  tuples allowed: 490 of 490 (prime, kind, tuple) cases
+# matches

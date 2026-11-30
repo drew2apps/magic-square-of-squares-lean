@@ -1,0 +1,28 @@
+Written by an AI model, not read by a person.
+A. numbers
+  195^2+28^2 = 197^2; 197^2 -+ 2*195*28 = 167^2, 223^2; e2 = 77618 = 2*197^2 = 223^2+167^2; e3 = 49729 = 223^2;
+  e2 - e3 = 27889 = 167^2; mn = 5460; m^2-n^2 = 37241 = 167*223; y^2 = x^3 - 127347 x^2 + 3859865522 x
+  primes of 2mn(m-n)(m+n): [2, 3, 5, 7, 13, 167, 223]; those that are 2 or +-1 mod 8: for P0, P8: [2, 7]; for PL, PU: [2, 167, 223]; candidate tuples: 1024
+B. identities (random integers, exact)
+  Vb = P0*conj(P8)*(u^2+v^2); the point (z + 49729, Y) is on y^2 = x(x-77618)(x-49729); z*conj(z) = 37241^2: 500 random (u, v)
+  x(P+(0,0)) = e2e3/x, x(P+(e2,0)) = e2 + e2(e2-e3)/(x-e2), x(P+(e3,0)) = e3 + e3(e3-e2)/(x-e3): 4938 points over F_10007 (chord law)
+  e2*e3 - e3^2 = 37241^2; e2*(e2-e3) - (e2-e3)^2 = 37241^2; e3*(e3-e2) = -37241^2
+  (u, v, a, b) = (-1, 1, 223, 167) satisfies the two equations of core_195
+D. reduction modulo 3
+  y^2 = x^3 + 2x over F_3: affine points [(0, 0), (1, 0), (2, 0)], with O: 4; discriminant 16(e2 e3 (e2-e3))^2 is prime to 3
+E. images of the points of order 2 (the classes left by the rank certificate)
+  (0,0) -> (2, -2), (e2,0) -> (2, 2), (e3,0) -> (1, -1); with (1,1): the four classes of c_195_28.good
+  primes of e2*e3: 2, 197, 223; primes of e2*(e2-e3): 2, 167, 197; classes to test: 16 x 16 = 256
+F. the local certificate's numbers
+  2S*1*2 = 394^2, 2S*7*14 = 2758^2 (2S = 77618); at (u,v) = (1,1): P0 = 195+28i = (14+i)^2 (class 1), 2*P8 = 2(28+195i) = (15+13i)^2 (class 2)
+F2. the local step at 195:28, by an independent brute force (own code; not the Lean checker)
+  points (u,v) not both divisible by p: 48 modulo 8, 600 modulo 25; distinct boxes: 2, 4; after both: 8
+  pairs (d0, d8) allowed modulo 8 alone: [(1, 2), (1, 14), (7, 2), (7, 14)]
+  pairs (d0, d8) allowed modulo 25 alone: [(1, 2), (1, 7), (2, 1), (2, 14), (7, 1), (7, 14), (14, 2), (14, 7)]
+  pairs (d0, d8) allowed by both: [(1, 2), (7, 14)] (the certificate's list: (1, 2), (7, 14))
+G. the control square and step 11
+  197 223 167 / 167 197 223 / 223 -167 197: squares magic with sum 116427, (b+d)*28 = (h+f)*195 = 10920, distinct squares: 3 (so distinctness is needed)
+  step 11 on |b|,|d|,|f|,|h| <= 15: 2790 quadruples with b^2+h^2 = d^2+f^2, b != d, (h+f)/(b-d) in {0,1,-1}; without (h+f = 0 or b^2 = f^2): 0
+H. PARI cross-check (a program's output, not a proof)
+  ellrank bounds: 0 <= rank <= 0; torsion order 4, structure [2, 2]; conductor 234767264
+# matches

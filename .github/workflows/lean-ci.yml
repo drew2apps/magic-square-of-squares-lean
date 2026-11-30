@@ -1,0 +1,389 @@
+# Written by an AI model (i17b), not read by a person.
+name: lean-ci
+
+# Lean builds of candidate trees on GitHub's runners, for the Lean builders of a run. A tree is pushed from the owner's
+# computer to a branch lean-ci/NAME of this repository (never main, never a tag; the branch is deleted after the build)
+# by scratch/lean_ci/lean_ci_build.sh (REPRODUCE.md, "Lean builds of candidate trees"). ci.yml does not run on these
+# branches (it runs on pushes to main, tags, pull requests and by hand); this workflow runs on nothing else.
+# Two jobs, copied from ci.yml: `main` is the Lean part of ci.yml's `build` (lake build, scripts/Audit.lean,
+# scripts/AuditInternal.lean, the checks and the forges; not the Python and C steps before lean-action), `rank` is
+# ci.yml's `rank` (lean_rank/ on Lean v4.36.0), all of it. The same pinned actions as ci.yml, and two more:
+# actions/cache/restore at the commit that lean-action itself pins (restore only: these branches never save a cache, so
+# they cannot evict main's caches, which already fill most of the 10 GB of the repository), and actions/upload-artifact
+# v7.0.2 (the logs). lean-action runs with build, test, lint and its own cache off; the job runs `lake build` itself, so
+# that the log is a file.
+# Control files in the candidate tree (all optional):
+#   .lean-ci/strict    the diffs against the committed scripts/audit_line.txt, audit_output.txt, audit_internal.txt and
+#                      declared_theorems.txt fail the job; without it they are reported (summary, *.diff) and do not
+#                      fail it (builders add theorems before the integrator regenerates those files)
+#   .lean-ci/only      `main` or `rank`: only that job runs (the other shows as skipped)
+#   .lean-ci/targets   lines `main:TARGET` / `rank:TARGET` (a lake target: a module name, `Mod:olean`, `+Mod`, a lib):
+#                      that job runs `lake build TARGET...` instead of the whole build and skips what needs the whole
+#                      library (Audit.lean, AuditInternal.lean, the checks and forges; in `rank`, the requirement that
+#                      every #print axioms line of the sources is answered)
+#   .lean-ci/run       lines `main:FILE.lean` / `rank:FILE.lean` (path from the package directory: the repository root,
+#                      or lean_rank/): after the build, `lake env lean FILE`; its output and the lines of its errors are
+#                      reported; never fails the job (for a new forge file, whose lines ci.yml does not know yet)
+#   Blank lines and lines starting with # are ignored; any other line that does not have this form fails the job
+#   `config`.
+# What fails a job whatever the control files say: lake build failing; `sorry` in the build log; scripts/Audit.lean failing
+# or printing no AUDIT OK line (it fails on any axiom other than propext, Classical.choice, Quot.sound); in `rank`, a
+# #print axioms line answered with another axiom; the checks and the forges of ci.yml (a check refused, a forged claim
+# accepted, or refused at a line other than the one ci.yml expects).
+# Logs: every job uploads ci-logs/ as the artifact logs-<job> (build.txt, audit.txt, internal.txt, the diffs, every
+# check and forge output, timing.txt, summary.md), also when it fails or is cancelled; summary.md is the job summary.
+on:
+  push:
+    branches: ['lean-ci/**']
+  workflow_dispatch:
+
+concurrency:
+  group: lean-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  config:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      main: ${{ steps.cfg.outputs.main }}
+      rank: ${{ steps.cfg.outputs.rank }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+        with:
+          sparse-checkout: .lean-ci
+      - name: Read the control files in .lean-ci/
+        id: cfg
+        shell: bash
+        run: |
+          only=""
+          if [ -f .lean-ci/only ]; then only=$(tr -d ' \t\r\n' < .lean-ci/only); fi
+          case "$only" in
+            ''|main|rank) ;;
+            *) echo "::error title=lean-ci::.lean-ci/only must contain main or rank"; exit 1;;
+          esac
+          for f in targets run; do
+            [ -f .lean-ci/$f ] || continue
+            if [ $f = targets ]; then re='^(main|rank):[A-Za-z0-9_.+@/:-]+$'; else re='^(main|rank):[A-Za-z0-9_./-]+\.lean$'; fi
+            n=$(grep -vE '^[[:space:]]*(#.*)?$' .lean-ci/$f | grep -cvE "$re" || true)
+            if [ "$n" != 0 ] || grep -vE '^[[:space:]]*(#.*)?$' .lean-ci/$f | grep -q '\.\.'; then
+              echo "::error title=lean-ci::.lean-ci/$f: $n line(s) not of the form main:X or rank:X (or a '..' in a path)"; exit 1
+            fi
+          done
+          if [ "$only" != rank ]; then echo main=true; else echo main=false; fi >> "$GITHUB_OUTPUT"
+          if [ "$only" != main ]; then echo rank=true; else echo rank=false; fi >> "$GITHUB_OUTPUT"
+          {
+            echo "### lean-ci configuration"
+            echo "- commit ${GITHUB_SHA::7} on ${GITHUB_REF_NAME}"
+            echo "- jobs: ${only:-main and rank}"
+            echo "- strict: $([ -f .lean-ci/strict ] && echo yes || echo no)"
+            for f in targets run; do [ -f .lean-ci/$f ] && echo "- .lean-ci/$f: $(grep -vcE '^[[:space:]]*(#.*)?$' .lean-ci/$f) line(s)"; done
+            true
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  main:
+    # The Lean part of ci.yml's job `build` (main library, Lean v4.33.1).
+    needs: config
+    if: needs.config.outputs.main == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 115
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - name: Control files of this job
+        id: ctl
+        shell: bash
+        run: |
+          mkdir -p ci-logs
+          : > ci-logs/targets.txt; : > ci-logs/run.txt; : > ci-logs/soft.txt; : > ci-logs/hard.txt
+          if [ -f .lean-ci/targets ]; then sed -n 's/^main:\([A-Za-z0-9_.+@/:-]*\)$/\1/p' .lean-ci/targets > ci-logs/targets.txt; fi
+          if [ -f .lean-ci/run ]; then sed -n 's/^main:\([A-Za-z0-9_./-]*\.lean\)$/\1/p' .lean-ci/run | { grep -v '\.\.' || true; } > ci-logs/run.txt; fi
+          if [ -s ci-logs/targets.txt ]; then echo mode=targets; else echo mode=full; fi >> "$GITHUB_OUTPUT"
+          if [ -f .lean-ci/strict ]; then echo strict=true; else echo strict=false; fi >> "$GITHUB_OUTPUT"
+          git log -1 --format='%H %s' > ci-logs/commit.txt
+          echo "job start $(date -u +%FT%TZ)" > ci-logs/timing.txt
+      - uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25 # v5, the commit lean-action pins; restore only
+        id: cache
+        with:
+          # the same path and keys as lean-action's own cache step (lake-package-directory "."), so main's caches match
+          path: ./.lake
+          key: lake-${{ runner.os }}-${{ runner.arch}}-${{ hashFiles(format('{0}/lean-toolchain', '.')) }}-${{ hashFiles(format('{0}/lake-manifest.json', '.')) }}-${{ github.sha }}
+          restore-keys: lake-${{ runner.os }}-${{ runner.arch}}-${{ hashFiles(format('{0}/lean-toolchain', '.')) }}-${{ hashFiles(format('{0}/lake-manifest.json', '.')) }}
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+        with:
+          build: false
+          test: false
+          lint: false
+          use-github-cache: false
+      - name: lake build (the whole library, or the targets of .lean-ci/targets); no sorry in the log
+        id: build
+        shell: bash
+        run: |
+          echo "cache: $([ -n "$MATCHED" ] && echo "restored $MATCHED" || echo 'none restored')" >> ci-logs/timing.txt
+          mapfile -t T < ci-logs/targets.txt
+          echo "lake build ${T[*]}" > ci-logs/build_cmd.txt
+          s=$(date +%s)
+          if lake build "${T[@]}" > ci-logs/build.txt 2>&1; then rc=0; else rc=$?; fi
+          echo "lake build ${T[*]}: exit $rc, $(( $(date +%s) - s )) s" >> ci-logs/timing.txt
+          tail -n 3 ci-logs/build.txt
+          [ $rc = 0 ] || echo "lake build failed: exit $rc (build.txt)" >> ci-logs/hard.txt
+          if grep -n "declaration uses 'sorry'\|declaration uses \`sorry\`\|sorryAx" ci-logs/build.txt > ci-logs/sorry.txt; then
+            echo "sorry in the build log ($(wc -l < ci-logs/sorry.txt) lines, sorry.txt)" >> ci-logs/hard.txt; rc=1
+          fi
+          exit $rc
+        env:
+          MATCHED: ${{ steps.cache.outputs.cache-matched-key }}
+      - name: Axiom audit (Audit.lean must pass; the diffs against the committed files fail the job only with .lean-ci/strict)
+        if: steps.build.outcome == 'success' && steps.ctl.outputs.mode == 'full'
+        shell: bash
+        run: |
+          s=$(date +%s); f0=$(wc -l < ci-logs/hard.txt); hard() { echo "$1" >> ci-logs/hard.txt; echo "::error title=Axiom audit::$1"; }
+          soft() { echo "$1" >> ci-logs/soft.txt; echo "::warning title=Committed audit files::$1"; }
+          lake env lean scripts/Audit.lean > ci-logs/audit.txt 2> ci-logs/audit_stderr.txt || hard "scripts/Audit.lean failed (audit.txt)"
+          grep -q '^AUDIT OK:' ci-logs/audit.txt || hard "no AUDIT OK line in audit.txt"
+          echo "::notice title=Axiom audit::$(grep '^AUDIT OK:' ci-logs/audit.txt || echo 'no AUDIT OK line')"
+          diff <(grep '^AUDIT OK:' ci-logs/audit.txt) scripts/audit_line.txt > ci-logs/audit_line.diff || soft "AUDIT OK line differs from scripts/audit_line.txt (audit_line.diff)"
+          diff <(sort ci-logs/audit.txt) <(sort scripts/audit_output.txt) > ci-logs/audit_output.diff || soft "audit.txt differs from scripts/audit_output.txt: $(grep -c '^<' ci-logs/audit_output.diff || true) line(s) new, $(grep -c '^>' ci-logs/audit_output.diff || true) gone (audit_output.diff)"
+          lake env lean scripts/AuditInternal.lean > ci-logs/internal.txt 2> ci-logs/internal_stderr.txt || hard "scripts/AuditInternal.lean failed (internal.txt)"
+          diff <(sort ci-logs/internal.txt) <(sort scripts/audit_internal.txt) > ci-logs/audit_internal.diff || soft "internal.txt differs from scripts/audit_internal.txt: $(grep -c '^<' ci-logs/audit_internal.diff || true) line(s) new, $(grep -c '^>' ci-logs/audit_internal.diff || true) gone (audit_internal.diff)"
+          n=$(cat MagicSquareOfSquares/*.lean | grep -c '^theorem \|^private theorem ' || true)
+          echo "theorem and private theorem lines in MagicSquareOfSquares/*.lean: $n; scripts/declared_theorems.txt: $(cat scripts/declared_theorems.txt)" > ci-logs/declared.txt
+          [ "$n" = "$(cat scripts/declared_theorems.txt)" ] || soft "$(cat ci-logs/declared.txt)"
+          echo "audit: $(( $(date +%s) - s )) s" >> ci-logs/timing.txt
+          if [ -s ci-logs/soft.txt ] && [ "$STRICT" = true ]; then echo "strict: $(wc -l < ci-logs/soft.txt) diff(s) against the committed files" >> ci-logs/hard.txt; fi
+          [ "$(wc -l < ci-logs/hard.txt)" = "$f0" ]
+        env:
+          STRICT: ${{ steps.ctl.outputs.strict }}
+      - name: The checks of ci.yml (CoverDescentChecks, TwoDescentChecks) and its forge (LocalLawForge, at its lines)
+        # also after a failed audit step, so that one run shows every failure
+        if: ${{ !cancelled() && steps.build.outcome == 'success' && steps.ctl.outputs.mode == 'full' }}
+        shell: bash
+        run: |
+          s=$(date +%s); f0=$(wc -l < ci-logs/hard.txt)
+          hard() { echo "$1" >> ci-logs/hard.txt; echo "::error title=Checks::$1"; }
+          for c in CoverDescentChecks TwoDescentChecks; do
+            lake env lean scripts/$c.lean > ci-logs/$c.txt 2>&1 || hard "scripts/$c.lean refused ($c.txt)"
+          done
+          if lake env lean scripts/LocalLawForge.lean > ci-logs/LocalLawForge.txt 2>&1; then hard "forged claims accepted in LocalLawForge"; fi
+          got=$(sed -n 's/^scripts\/LocalLawForge.lean:\([0-9]*\):[0-9]*: error.*/\1/p' ci-logs/LocalLawForge.txt | tr '\n' ' ')
+          [ "$got" = "26 29 32 40 43 46 49 53 " ] || hard "LocalLawForge: errors at lines '$got', expected '26 29 32 40 43 46 49 53 '"
+          echo "checks and forges: $(( $(date +%s) - s )) s" >> ci-logs/timing.txt
+          [ "$(wc -l < ci-logs/hard.txt)" = "$f0" ]
+      - name: Extra files of .lean-ci/run (reported, never fail the job)
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        shell: bash
+        run: |
+          : > ci-logs/run_results.txt
+          while read -r f; do
+            [ -n "$f" ] || continue
+            o=ci-logs/run_$(echo "$f" | tr '/' '_').txt
+            if [ ! -f "$f" ]; then echo "$f: no such file" >> ci-logs/run_results.txt; continue; fi
+            if lake env lean "$f" > "$o" 2>&1 < /dev/null; then rc=0; else rc=$?; fi
+            lines=$(sed -n "s|^$f:\([0-9]*\):[0-9]*: error.*|\1|p" "$o" | tr '\n' ' ')
+            echo "$f: exit $rc; errors at lines: ${lines:-none} ($(basename "$o"))" >> ci-logs/run_results.txt
+          done < ci-logs/run.txt
+          cat ci-logs/run_results.txt
+      - name: Job summary
+        if: always()
+        shell: bash
+        run: |
+          echo "job end $(date -u +%FT%TZ)" >> ci-logs/timing.txt
+          {
+            echo "### main (Lean $(cat lean-toolchain | sed 's/.*://')): $([ -s ci-logs/hard.txt ] && echo FAILED || echo passed)"
+            echo "- commit: $(cut -c1-7 ci-logs/commit.txt) $(cut -d' ' -f2- ci-logs/commit.txt | cut -c1-100)"
+            echo "- mode: ${MODE}$([ -s ci-logs/targets.txt ] && echo ": $(tr '\n' ' ' < ci-logs/targets.txt)"); strict: ${STRICT}"
+            echo "- $(grep -m1 '^AUDIT OK:' ci-logs/audit.txt 2>/dev/null || echo 'AUDIT: not run or no AUDIT OK line')"
+            echo "- build: $(tail -n 1 ci-logs/build.txt 2>/dev/null | cut -c1-200 || echo 'no build log')"
+            echo; echo '```'; cat ci-logs/timing.txt; echo '```'
+            if [ -s ci-logs/hard.txt ]; then echo "**Failures**"; echo '```'; cat ci-logs/hard.txt; echo '```'; fi
+            if [ -s ci-logs/soft.txt ]; then echo "**Differences from the committed audit files** ($([ "$STRICT" = true ] && echo 'fail: strict' || echo 'reported only'))"; echo '```'; cat ci-logs/soft.txt; echo '```'; fi
+            if [ -s ci-logs/run_results.txt ]; then echo "**.lean-ci/run**"; echo '```'; cat ci-logs/run_results.txt; echo '```'; fi
+            if grep -q 'error' ci-logs/build.txt 2>/dev/null; then echo "**First errors of build.txt**"; echo '```'; grep -m 20 'error' ci-logs/build.txt | cut -c1-400; echo '```'; fi
+            for g in ci-logs/sorry.txt; do [ -s $g ] && { echo "**sorry**"; echo '```'; head -n 10 $g | cut -c1-300; echo '```'; }; done
+            true
+          } > ci-logs/summary.md
+          cat ci-logs/summary.md >> "$GITHUB_STEP_SUMMARY"
+        env:
+          MODE: ${{ steps.ctl.outputs.mode }}
+          STRICT: ${{ steps.ctl.outputs.strict }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: logs-main
+          path: ci-logs/
+          retention-days: 14
+
+  rank:
+    # ci.yml's job `rank`: lean_rank/ on Lean v4.36.0 with Stoll's EllipticCurves, including the main-tree modules it
+    # compiles (srcDir = "..").
+    needs: config
+    if: needs.config.outputs.rank == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 115
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - name: Control files of this job
+        id: ctl
+        shell: bash
+        run: |
+          mkdir -p ci-logs
+          : > ci-logs/targets.txt; : > ci-logs/run.txt; : > ci-logs/hard.txt
+          if [ -f .lean-ci/targets ]; then sed -n 's/^rank:\([A-Za-z0-9_.+@/:-]*\)$/\1/p' .lean-ci/targets > ci-logs/targets.txt; fi
+          if [ -f .lean-ci/run ]; then sed -n 's/^rank:\([A-Za-z0-9_./-]*\.lean\)$/\1/p' .lean-ci/run | { grep -v '\.\.' || true; } > ci-logs/run.txt; fi
+          if [ -s ci-logs/targets.txt ]; then echo mode=targets; else echo mode=full; fi >> "$GITHUB_OUTPUT"
+          git log -1 --format='%H %s' > ci-logs/commit.txt
+          echo "job start $(date -u +%FT%TZ)" > ci-logs/timing.txt
+      - uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25 # v5, the commit lean-action pins; restore only
+        id: cache
+        with:
+          # the same path and keys as lean-action's own cache step with lake-package-directory lean_rank
+          path: lean_rank/.lake
+          key: lake-${{ runner.os }}-${{ runner.arch}}-${{ hashFiles(format('{0}/lean-toolchain', 'lean_rank')) }}-${{ hashFiles(format('{0}/lake-manifest.json', 'lean_rank')) }}-${{ github.sha }}
+          restore-keys: lake-${{ runner.os }}-${{ runner.arch}}-${{ hashFiles(format('{0}/lean-toolchain', 'lean_rank')) }}-${{ hashFiles(format('{0}/lake-manifest.json', 'lean_rank')) }}
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+        with:
+          lake-package-directory: lean_rank
+          build: false
+          test: false
+          lint: false
+          use-github-cache: false
+      - name: lake build (log in build.txt); the version; no sorry; every print-axioms line answered, standard axioms only
+        id: build
+        shell: bash
+        working-directory: lean_rank
+        run: |
+          L=$GITHUB_WORKSPACE/ci-logs
+          echo "cache: $([ -n "$MATCHED" ] && echo "restored $MATCHED" || echo 'none restored')" >> $L/timing.txt
+          lake --version > $L/lakever.txt
+          grep -q 'Lean version 4.36.0' $L/lakever.txt || { echo "not Lean 4.36.0: $(cat $L/lakever.txt)" >> $L/hard.txt; exit 1; }
+          mapfile -t T < $L/targets.txt
+          echo "lake build ${T[*]}" > $L/build_cmd.txt
+          s=$(date +%s)
+          if lake build "${T[@]}" > $L/build.txt 2>&1; then rc=0; else rc=$?; fi
+          echo "lake build ${T[*]}: exit $rc, $(( $(date +%s) - s )) s" >> $L/timing.txt
+          tail -n 3 $L/build.txt
+          [ $rc = 0 ] || { echo "lake build failed (build.txt)" >> $L/hard.txt; exit $rc; }
+          # every `#print axioms` line of LeanRank/*.lean and of the main-tree modules that lean_rank compiles (its roots
+          # and their imports, printed as ../MagicSquareOfSquares/*.lean; since run 16 four of them have such lines) (file
+          # and line) is answered in the output of lake build, with the standard axioms only; no sorry. With
+          # .lean-ci/targets only the lines of the modules built are answered: then answered lines must be standard, and
+          # the count of the others is reported.
+          python3 - "$L/build.txt" "$MODE" > $L/axioms.txt <<'PY' || { cat $L/axioms.txt >> $L/hard.txt; cat $L/axioms.txt; exit 1; }
+          import glob, re, sys, tomllib
+          ok = {'propext', 'Classical.choice', 'Quot.sound'}
+          build = open(sys.argv[1]).read()
+          full = sys.argv[2] == 'full'
+          todo = [r for lib in tomllib.load(open('lakefile.toml', 'rb'))['lean_lib'] if lib['name'] == 'MagicSquareOfSquares'
+                  for r in lib.get('roots', [])]
+          todo += [l.split()[1] for f in glob.glob('LeanRank/*.lean') for l in open(f) if l.startswith('import MagicSquareOfSquares.')]
+          seen = set()
+          while todo:
+              m = todo.pop()
+              if m not in seen:
+                  seen.add(m)
+                  todo += [l.split()[1] for l in open('../' + m.replace('.', '/') + '.lean') if l.startswith('import MagicSquareOfSquares.')]
+          main = ['../' + m.replace('.', '/') + '.lean' for m in seen]
+          src = {(f, i + 1) for f in glob.glob('LeanRank/*.lean') + main
+                 for i, l in enumerate(open(f).read().split('\n')) if l.startswith('#print axioms ')}
+          # a long name makes Lean wrap the axiom list over several lines
+          pat = re.compile(r"^info: (\S+?):(\d+):\d+: '.*?' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)", re.M)
+          got, bad = set(), []
+          for m in pat.finditer(build):
+              got.add((m.group(1), int(m.group(2))))
+              if m.group(3) is not None and not {a.strip() for a in m.group(3).split(',')} <= ok:
+                  bad.append(m.group(0))
+          print(len(src), 'print-axioms lines in the sources;', len(got), 'answered by lake build;', len(bad), 'with a non-standard axiom')
+          sorry = 'sorryAx' in build or "declaration uses 'sorry'" in build or 'declaration uses `sorry`' in build
+          for b in bad: print('non-standard:', b[:300])
+          if sorry: print('sorry in the build log')
+          if full and got != src:
+              for x in sorted(src - got)[:20]: print('not answered:', x)
+              for x in sorted(got - src)[:20]: print('answered but not in the sources:', x)
+          sys.exit(1 if bad or sorry or (full and got != src) else 0)
+          PY
+          cat $L/axioms.txt
+        env:
+          MATCHED: ${{ steps.cache.outputs.cache-matched-key }}
+          MODE: ${{ steps.ctl.outputs.mode }}
+      - name: The checks of ci.yml, and each forged claim refused at its own line
+        if: steps.build.outcome == 'success' && steps.ctl.outputs.mode == 'full'
+        shell: bash
+        working-directory: lean_rank
+        run: |
+          L=$GITHUB_WORKSPACE/ci-logs; s=$(date +%s)
+          hard() { echo "$1" >> $L/hard.txt; echo "::error title=rank checks::$1"; }
+          # run 16 (K1): forged rank-0 certificates of 223:167, 719:161, 991:263 refused (`= false` by `decide +kernel`) and the
+          # non-vacuity controls: every example must compile (run 17, i17g: the controls of K8's Descent861, Descent809 and K7's rank-0 rows)
+          for c in RankChecks RankZeroForge RankZeroCensusForge E1RankChecks CensusClosureChecks CensusClosureAxioms \
+              RankZero223Forge RankZero719Forge RankZero991Forge \
+              Descent861Checks Descent809Checks CensusRowsChecks CensusTorsionChecks CensusIsogChecks; do
+            lake env lean scripts/$c.lean > $L/$c.txt 2>&1 || hard "scripts/$c.lean refused ($c.txt)"
+          done
+          # each forged claim fails, at its own line, and nothing else fails (run 16, K2: SecondDescent195Forge, F1-F8; run 17,
+          # i17d: NoMSS195CensusForge, F1-F8, the census forms of NoMSS195Census; i17e: NoMSS719Forge, F1-F10, K5's chain at
+          # 719:161 and 440:279; NoMSS991Forge, F1-F11, K6's chain at 991:263 and 627:364; i17g: SecondDescent861Forge, F1-F12,
+          # K10's chain at 861:620; Descent861Forge, F1-F12, K8's rank 0 of its curve; NoMSS809Forge, F1-F15, K9's chain at 809:409
+          # and 609:200 and its closure by K8's rank 0; Descent809Forge, 13 claims, K8's rank 0 over Q x Q(sqrt2); CensusRowsForge F1-F12, CensusTorsionForge T1-T7, CensusIsogForge I1-I5, K7's rank-0 rows;
+          # CensusRowsCensusForge, X1-X15, review r17o's forged claims against K7's rows and their census form)
+          for spec in 'RankForge:19 23 27 33' 'FamilyForge:20 24 29 34 42 46 64 71' 'LemmaDForge:25 31 52 57 64' 'LemmaDBridgeForge:25 28' \
+              'E1DescentForge:20 25 30 30 35' 'TorsionE1Forge:26 32 35 40 46 50 54' \
+              'CensusClosureForge:27 30 35 39 42 45 58 64 72 76 83 91 100' 'CensusClosureAxiomsForge:15' \
+              'TwoDescentCertForge:35 43 47 51 55 65 69 73 77 81 85 89 97 102' 'UniformRankAllForge:26 30 34 38 41 45 56 60 64' \
+              'SecondDescent195Forge:24 29 32 39 48 53 61 67' \
+              'NoMSS195CensusForge:26 31 36 41 46 51 56 61' \
+              'NoMSS719Forge:27 32 37 42 47 50 53 61 70 75' 'NoMSS991Forge:26 31 34 41 48 52 59 65 71 76 80' \
+              'SecondDescent861Forge:28 33 36 45 49 58 66 70 76 81 86 91' 'Descent861Forge:27 33 38 44 47 50 59 69 72 75 78 83' \
+              'NoMSS809Forge:34 39 42 49 56 61 68 74 80 86 91 97 102 107 111' 'Descent809Forge:30 35 39 42 45 53 61 69 77 80 83 86 91' \
+              'CensusRowsForge:27 30 37 44 57 60 65 69 72 75 83 92' 'CensusTorsionForge:23 29 40 43 51 54 59' \
+              'CensusIsogForge:23 28 31 35 38' \
+              'CensusRowsCensusForge:18 21 32 35 40 48 56 59 69 74 79 83 87 91 97'; do
+            f=${spec%%:*}; want=${spec#*:}
+            if lake env lean scripts/$f.lean > $L/$f.txt 2>&1; then hard "forged claims accepted in $f"; continue; fi
+            got=$(sed -n "s/^scripts\/$f.lean:\([0-9]*\):[0-9]*: error.*/\1/p" $L/$f.txt | tr '\n' ' ')
+            [ "$got" = "$want " ] || hard "$f: errors at lines '$got', expected '$want '"
+          done
+          echo "checks and forges: $(( $(date +%s) - s )) s" >> $L/timing.txt
+          [ ! -s $L/hard.txt ]
+      - name: Extra files of .lean-ci/run (reported, never fail the job)
+        if: ${{ !cancelled() && steps.build.outcome == 'success' }}
+        shell: bash
+        working-directory: lean_rank
+        run: |
+          L=$GITHUB_WORKSPACE/ci-logs; : > $L/run_results.txt
+          while read -r f; do
+            [ -n "$f" ] || continue
+            o=$L/run_$(echo "$f" | tr '/' '_').txt
+            if [ ! -f "$f" ]; then echo "$f: no such file" >> $L/run_results.txt; continue; fi
+            if lake env lean "$f" > "$o" 2>&1 < /dev/null; then rc=0; else rc=$?; fi
+            lines=$(sed -n "s|^$f:\([0-9]*\):[0-9]*: error.*|\1|p" "$o" | tr '\n' ' ')
+            echo "$f: exit $rc; errors at lines: ${lines:-none} ($(basename "$o"))" >> $L/run_results.txt
+          done < $L/run.txt
+          cat $L/run_results.txt
+      - name: Job summary
+        if: always()
+        shell: bash
+        run: |
+          echo "job end $(date -u +%FT%TZ)" >> ci-logs/timing.txt
+          {
+            echo "### rank (Lean $(cat lean_rank/lean-toolchain | sed 's/.*://')): $([ -s ci-logs/hard.txt ] && echo FAILED || echo passed)"
+            echo "- commit: $(cut -c1-7 ci-logs/commit.txt) $(cut -d' ' -f2- ci-logs/commit.txt | cut -c1-100)"
+            echo "- mode: ${MODE}$([ -s ci-logs/targets.txt ] && echo ": $(tr '\n' ' ' < ci-logs/targets.txt)")"
+            echo "- axioms: $(head -n 1 ci-logs/axioms.txt 2>/dev/null || echo 'not checked')"
+            echo "- build: $(tail -n 1 ci-logs/build.txt 2>/dev/null | cut -c1-200 || echo 'no build log')"
+            echo; echo '```'; cat ci-logs/timing.txt; echo '```'
+            if [ -s ci-logs/hard.txt ]; then echo "**Failures**"; echo '```'; cut -c1-400 ci-logs/hard.txt | head -n 40; echo '```'; fi
+            if [ -s ci-logs/run_results.txt ]; then echo "**.lean-ci/run**"; echo '```'; cat ci-logs/run_results.txt; echo '```'; fi
+            if grep -q 'error' ci-logs/build.txt 2>/dev/null; then echo "**First errors of build.txt**"; echo '```'; grep -m 20 'error' ci-logs/build.txt | cut -c1-400; echo '```'; fi
+            true
+          } > ci-logs/summary.md
+          cat ci-logs/summary.md >> "$GITHUB_STEP_SUMMARY"
+        env:
+          MODE: ${{ steps.ctl.outputs.mode }}
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: logs-rank
+          path: ci-logs/
+          retention-days: 14

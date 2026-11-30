@@ -1,0 +1,27 @@
+Written by an AI model, not read by a person.
+# pairs with r <= 120: 2930
+# a route of proved rank 0 found: 2905 (first such route in the order of LIVE: {'sq:1356:+': 1045, 'sq:1356:-': 761, 'sq:+14:+': 227, 'sq:+23:-': 154, 'tw:1235:0:-': 214, 'tw:1346:0:-': 130, 'tw:1236:0:-': 100, 'tw:1345:0:-': 54, 'tw:1356:0:-': 66, 'tw:+15:0:-': 27, 'tw:+45:0:-': 33, 'tw:+16:0:-': 37, 'tw:+46:0:-': 20, 'tw:+25:0:-': 11, 'tw:+35:0:-': 16, 'tw:+26:0:-': 8, 'tw:+36:0:-': 2})
+#   of these by one of the two Frey curves: 1806
+# some route with w = +1, none of proved rank 0: 24
+#   (r, s, least upper bound over the w = +1 routes): [(23, 20, 2), (25, 24, 2), (56, 39, 2), (57, 16, 2), (61, 54, 2), (61, 58, 2), (64, 57, 2), (69, 68, 2), (70, 17, 2), (73, 40, 2), (84, 53, 2), (85, 22, 2), (90, 17, 2), (93, 4, 2), (100, 39, 2), (104, 25, 2), (104, 33, 2), (104, 61, 2), (108, 41, 2), (108, 67, 2), (113, 48, 2), (116, 21, 2), (119, 8, 2), (120, 71, 2)]
+# no route with w = +1 (residual): 1: [(56, 5)]
+# parity violations (w = +1 and proved odd rank): 0
+# the residual pair (56, 5), ratio (3111, 560): root number and PARI bounds [lo, hi] of each route (hi is proved; lo = 1 is returned without a point and assumes Sha[2^inf] finite)
+#   sq:1356:+     w = -1  bounds [1, 1]
+#   sq:1356:-     w = -1  bounds [1, 1]
+#   sq:+14:+      w = -1  bounds [1, 1]
+#   sq:+23:-      w = -1  bounds [1, 1]
+#   tw:1235:0:-   w = -1  bounds [1, 1]
+#   tw:1346:0:-   w = -1  bounds [1, 1]
+#   tw:1236:0:-   w = -1  bounds [1, 1]
+#   tw:1345:0:-   w = -1  bounds [1, 1]
+#   tw:1356:0:-   w = -1  bounds [1, 1]
+#   tw:+15:0:-    w = -1  bounds [1, 1]
+#   tw:+45:0:-    w = -1  bounds [1, 1]
+#   tw:+16:0:-    w = -1  bounds [1, 1]
+#   tw:+46:0:-    w = -1  bounds [1, 1]
+#   tw:+25:0:-    w = -1  bounds [1, 1]
+#   tw:+35:0:-    w = -1  bounds [1, 1]
+#   tw:+26:0:-    w = -1  bounds [1, 1]
+#   tw:+36:0:-    w = -1  bounds [1, 1]
+# matches

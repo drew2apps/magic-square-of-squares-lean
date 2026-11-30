@@ -1,0 +1,27 @@
+Written by an AI model, not read by a person.
+arrangement: 9 lines, 8 triple points, 12 double points
+patterns (support, partition into >= 2 direction classes) examined: 115463
+patterns passing the combinatorial conditions (D), (T): 8
+patterns with a non-proportional resonant pair: 8
+  support [(-1, -1), (-1, 0), (-1, 1)] classes [[0], [1], [2]] (local: a triple point)
+  support [(-1, -1), (0, -1), (1, -1)] classes [[0], [3], [6]] (local: a triple point)
+  support [(-1, -1), (0, 0), (1, 1)] classes [[0], [4], [8]] (local: a triple point)
+  support [(-1, 0), (0, 0), (1, 0)] classes [[1], [4], [7]] (local: a triple point)
+  support [(-1, 1), (0, 0), (1, -1)] classes [[2], [4], [6]] (local: a triple point)
+  support [(-1, 1), (0, 1), (1, 1)] classes [[2], [5], [8]] (local: a triple point)
+  support [(0, -1), (0, 0), (0, 1)] classes [[3], [4], [5]] (local: a triple point)
+  support [(1, -1), (1, 0), (1, 1)] classes [[6], [7], [8]] (local: a triple point)
+
+abc qualities q = log c / log rad(abc) of the triples x^2 + y^2 = 2 e^2 (after removing the gcd)
+  Bremner (seven squares): 83521 + 529 = 2*42025  quality 0.9461
+  Bremner (seven squares): 83521 + 277729 = 2*180625  quality 0.8321
+  Bremner (seven squares): 319225 + 42025 = 2*180625  quality 0.7055
+  Bremner (seven squares): 529 + 277729 = 2*139129  quality 0.7827
+  Bremner (seven squares): 4 lines of three squares in arithmetic progression among the cells
+  Sallows (nine squares, one diagonal wrong): 16129 + 9409 = 2*12769  quality 0.6838
+  Sallows (nine squares, one diagonal wrong): 2116 + 8836 = 2*5476  quality 0.7011
+  Sallows (nine squares, one diagonal wrong): 4 + 6724 = 2*3364  quality 0.9555
+  Sallows (nine squares, one diagonal wrong): 3 lines of three squares in arithmetic progression among the cells
+  300 random primitive three squares in arithmetic progression (p, q < 2000): quality min 0.6715 mean 0.6915 max 0.8503
+  largest quality seen: 0.9555 (near misses), 0.8503 (sample); all below 1: True
+# matches

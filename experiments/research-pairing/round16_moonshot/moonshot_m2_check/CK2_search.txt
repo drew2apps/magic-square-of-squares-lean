@@ -1,0 +1,19 @@
+Written by an AI model, not read by a person.
+1a. lists to height 10^4: brute force 2519 (A) + 3578 (B) pairs (u, v); parametrisation gives the same set: True
+1b. box m, n <= 60, H = 400: C scan 4574 hits, Python scan 4574 hits, equal: True; hits with m != n, u != v, uv != 0: 4, e.g. [(2, 7, 26, 8, 15), (2, 7, 26, 15, 8), (2, 26, 7, 8, 15)]
+2. lists to height 10^6: 252575 (A), 357202 (B) pairs (u, v); 1786646610 candidate (ratio, t) in all
+2. sq, rank bound 1: 849 ratios; ratios with a non-degenerate t of height <= 10^6 with F0, F8, F4 squares: 0 []
+2. sq, rank bound 2: 1401 ratios; ratios with a non-degenerate t of height <= 10^6 with F0, F8, F4 squares: 0 []
+2. sq, rank bound >= 3: 680 ratios; ratios with a non-degenerate t of height <= 10^6 with F0, F8, F4 squares: 0 []
+2. sq: the degenerate t (t = 1) found at 2930 of 2930 ratios (control)
+2. tw, rank bound 1: 986 ratios; ratios with a non-degenerate t of height <= 10^6 with F0, F8, F4 squares: 0 []
+2. tw, rank bound 2: 1428 ratios; ratios with a non-degenerate t of height <= 10^6 with F0, F8, F4 squares: 0 []
+2. tw, rank bound >= 3: 516 ratios; ratios with a non-degenerate t of height <= 10^6 with F0, F8, F4 squares: 0 []
+2. tw: the degenerate t (t = 0 and infinity) found at 2930 of 2930 ratios (control)
+3. sq, rank bound 1: 40 ratios; 0 have points of C with t > 0 not degenerate, height <= 3000: 0 points; with the three forms square: 0; with the class of G: 0; e.g. none
+   controls: the degenerate point (t = 1, resp. t = 0) found at 40 of 40; a planted point t = 3/2 on the twist found at 40 of 40
+3. tw, rank bound 1: 40 ratios; 0 have points of C with t > 0 not degenerate, height <= 3000: 0 points; with the three forms square: 0; with the class of G: 0; e.g. none
+   controls: the degenerate point (t = 1, resp. t = 0) found at 40 of 40; a planted point t = 3/2 on the twist found at 40 of 40
+3. rank bound >= 2: 40 ratios; 0 have points of C with t > 0 not degenerate, height <= 3000: 0 points; with the three forms square: 0; with the class of G: 0; e.g. none
+   controls: the degenerate point (t = 1, resp. t = 0) found at 40 of 40; a planted point t = 3/2 on the twist found at 40 of 40
+# matches

@@ -1,0 +1,22 @@
+Written by an AI model, not read by a person.
+Part 1: the 12 primes printed in m1_density.txt part 2 (f4, f5 over the p + 1 residues)
+  p =   11: reviewer 1.0000 1.0000   m1_density.txt 1.0000 1.0000   equal to 4 decimals: True
+  p =   13: reviewer 0.2857 0.2857   m1_density.txt 0.2857 0.2857   equal to 4 decimals: True
+  p =   17: reviewer 0.3333 0.3333   m1_density.txt 0.3333 0.3333   equal to 4 decimals: True
+  p =   29: reviewer 0.3333 0.1667   m1_density.txt 0.3333 0.1667   equal to 4 decimals: True
+  p =   41: reviewer 0.3333 0.3333   m1_density.txt 0.3333 0.3333   equal to 4 decimals: True
+  p =   61: reviewer 0.2903 0.1935   m1_density.txt 0.2903 0.1935   equal to 4 decimals: True
+  p =  101: reviewer 0.3333 0.2353   m1_density.txt 0.3333 0.2353   equal to 4 decimals: True
+  p =  197: reviewer 0.6970 0.3485   m1_density.txt 0.6970 0.3485   equal to 4 decimals: True
+  p =  397: reviewer 0.6784 0.4422   m1_density.txt 0.6784 0.4422   equal to 4 decimals: True
+  p =  601: reviewer 0.9601 0.7475   m1_density.txt 0.9601 0.7475   equal to 4 decimals: True
+  p =  997: reviewer 0.8958 0.7134   m1_density.txt 0.8958 0.7134   equal to 4 decimals: True
+  p = 1153: reviewer 0.9896 0.8752   m1_density.txt 0.9896 0.8752   equal to 4 decimals: True
+Part 2: products over the 187 primes 11 <= p <= 1153
+  four classes: reviewer 1.5515e-14, m1_density.txt 1.5515e-14;  five classes: reviewer 1.1384e-27, m1_density.txt 1.1384e-27
+Part 3: the tail 1153 < p <= 3000, good residues only (491592 residues at 239 primes)
+  failing good residues: four classes 692, five classes 17566
+  product of the pass densities at good residues: four classes 0.6399, five classes 3.5357e-05 (primes = 1 mod 4 alone: 0.6399, 3.5357e-05)
+  largest prime <= 3000 with a failing good residue: four classes 2861, five classes 2969; largest such prime = 3 (mod 4): four 151, five 607
+  M1-D uses for ALL good primes in (1153, 40000) the sampled factors 0.60 (four) and 1.0e-05 (five), with "last failure at 1181" (four)
+# matches

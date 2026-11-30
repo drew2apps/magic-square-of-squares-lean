@@ -15,8 +15,10 @@ Written by an AI model (Claude, agent K3 of run 16); not read by a person.
   `≡ 1 (mod 4)`, `k + l ≤ 4` and no prime `≡ 1 (mod 4)` in `m`.** The written Theorem Hg5
   (`experiments/research-pairing/seven_two_primes/SEVEN_TWO_PRIMES.md` §6.5, tier C) claims `k + l ≤ 5`;
   the pairs `(4,1)`, `(1,4)` are proved in `SevenTwoPrimesP4Q.lean` (`seven_p4q`, and `seven_sum_le_five`
-  for every `k + l ≤ 5` except `(3,2)`, `(2,3)`); `(3,2)`, `(2,3)` (finite checks in the written proof)
-  are not formalised. The full two-prime statement (`SevenTwoPrimeStatement`) is open.
+  for every `k + l ≤ 5` except `(3,2)`, `(2,3)`); `(3,2)` and `(2,3)` are proved in `SevenTwoPrimesP3Q2.lean`
+  (`seven_p3q2`, with the kernel-checked finite check `check64_ok`, `fin64` of `SevenTwoPrimesCert64.lean`, and
+  `bounded_swap`), so `seven_hg5` there covers every `k + l ≤ 5`, `(3,2)` and `(2,3)` included. The full
+  two-prime statement (`SevenTwoPrimeStatement`) is open.
 
 **This proves nothing open.** It is a necessary condition on a hypothetical hourglass (and on a
 hypothetical 3×3 magic square of nine distinct squares); it decides nothing about existence.

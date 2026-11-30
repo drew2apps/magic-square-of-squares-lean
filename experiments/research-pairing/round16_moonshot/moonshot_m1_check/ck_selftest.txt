@@ -1,0 +1,21 @@
+Written by an AI model, not read by a person.
+p =  2, 4 forms: 24 ratios (14 with a soluble tuple),  6144 (ratio, tuple) cases; disc: soluble   56, all   56 witnesses certified by the third criterion: True; naive (K = 7, 8):   56, all inside disc: True; disc tuples deeper than the naive precision: 0
+p =  2, 5 forms:  8 ratios ( 6 with a soluble tuple),  8192 (ratio, tuple) cases; disc: soluble   24, all   24 witnesses certified by the third criterion: True; naive (K = 7, 8):   24, all inside disc: True; disc tuples deeper than the naive precision: 0
+p =  3, 4 forms: 24 ratios (24 with a soluble tuple),   384 (ratio, tuple) cases; disc: soluble   24, all   24 witnesses certified by the third criterion: True; naive (K = 4, 5):   24, all inside disc: True; disc tuples deeper than the naive precision: 0
+p =  3, 5 forms:  8 ratios ( 8 with a soluble tuple),   256 (ratio, tuple) cases; disc: soluble    8, all    8 witnesses certified by the third criterion: True; naive (K = 4, 5):    8, all inside disc: True; disc tuples deeper than the naive precision: 0
+p =  5, 4 forms: 24 ratios (18 with a soluble tuple),  6144 (ratio, tuple) cases; disc: soluble   84, all   84 witnesses certified by the third criterion: True; naive (K = 3, 4):   68, all inside disc: True; disc tuples deeper than the naive precision: 16
+p =  5, 5 forms:  8 ratios ( 5 with a soluble tuple),  8192 (ratio, tuple) cases; disc: soluble   20, all   20 witnesses certified by the third criterion: True; naive (K = 3, 4):   20, all inside disc: True; disc tuples deeper than the naive precision: 0
+p =  7, 4 forms: 24 ratios (15 with a soluble tuple),   384 (ratio, tuple) cases; disc: soluble   45, all   45 witnesses certified by the third criterion: True; naive (K = 3, 3):   45, all inside disc: True; disc tuples deeper than the naive precision: 0
+p =  7, 5 forms:  8 ratios ( 8 with a soluble tuple),   256 (ratio, tuple) cases; disc: soluble   24, all   24 witnesses certified by the third criterion: True; naive (K = 3, 3):   24, all inside disc: True; disc tuples deeper than the naive precision: 0
+p = 11, 4 forms: 24 ratios (24 with a soluble tuple),   384 (ratio, tuple) cases; disc: soluble   24, all   24 witnesses certified by the third criterion: True; naive (K = 2, 3):   24, all inside disc: True; disc tuples deeper than the naive precision: 0
+p = 11, 5 forms:  8 ratios ( 8 with a soluble tuple),   256 (ratio, tuple) cases; disc: soluble    8, all    8 witnesses certified by the third criterion: True; naive (K = 2, 3):    8, all inside disc: True; disc tuples deeper than the naive precision: 0
+p = 13, 4 forms: 24 ratios (21 with a soluble tuple),  6144 (ratio, tuple) cases; disc: soluble  100, all  100 witnesses certified by the third criterion: True; naive (K = 2, 2):   92, all inside disc: True; disc tuples deeper than the naive precision: 8
+p = 13, 5 forms:  8 ratios ( 8 with a soluble tuple),  8192 (ratio, tuple) cases; disc: soluble   32, all   32 witnesses certified by the third criterion: True; naive (K = 2, 2):   24, all inside disc: True; disc tuples deeper than the naive precision: 8
+p = 17, 4 forms: 24 ratios (19 with a soluble tuple),  6144 (ratio, tuple) cases; disc: soluble  206, all  206 witnesses certified by the third criterion: True; naive (K = 2, 2):  118, all inside disc: True; disc tuples deeper than the naive precision: 88
+p = 17, 5 forms:  8 ratios ( 7 with a soluble tuple),  8192 (ratio, tuple) cases; disc: soluble   60, all   60 witnesses certified by the third criterion: True; naive (K = 2, 2):   36, all inside disc: True; disc tuples deeper than the naive precision: 24
+classes of the five forms at ratio (4,3), point (1,1): (2, 1, 1, 7, 2); MOONSHOT_M1 / m1_family.txt: (2, 1, 1, 7, 2); equal: True
+classes of the five forms at ratio (4,3), point (-1,1): (2, 1, 14, 2, 1); MOONSHOT_M1 / m1_family.txt: (2, 1, 14, 2, 1); equal: True
+classes of the five forms at ratio (12,5), point (1,1): (2, 1, 7, 17, 2); MOONSHOT_M1 / m1_family.txt: (2, 1, 7, 17, 2); equal: True
+classes of the five forms at ratio (7,1), point (0,1): (7, 1, 1, 2, 1); MOONSHOT_M1 / m1_family.txt: (7, 1, 1, 2, 1); equal: True
+total (ratio, tuple) cases 59264, of them soluble 715 (certified by the third criterion), of them beyond the naive precision 144
+# matches

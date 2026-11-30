@@ -7,7 +7,9 @@ import MagicSquareOfSquares.G1Bridge
 /-!
 # No magic square of nine distinct squares has edge ratio `195 : 28` or `223 : 167`
 
-Written by an AI model (k2, run 16), not read by a person. Experiment, not counted; the census is unchanged.
+Written by an AI model (k2, run 16), not read by a person. Since run 16 the census counts `(195,28)` and
+`(223,167)` as closed on `NoMSS195Final.no_mss_195_28`, `no_mss_223_167`, by the repository owner's decision
+(`docs/DECISIONS.md`; `LEDGER.md`, tier B).
 
 The second-descent chain of `SECOND_DESCENT_CHAIN.md` for `(195,28)`, end to end, in one Lean environment
 (lean_rank, Lean v4.36.0, Mathlib v4.36.0 and M. Stoll's `EllipticCurves`), standard axioms only:

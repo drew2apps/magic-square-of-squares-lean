@@ -1,0 +1,13 @@
+Written by an AI model, not read by a person.
+S. 30 ratios (r, s, type): [(5, 4, 'sq'), (28, 11, 'sq'), (43, 12, 'sq'), (52, 45, 'sq'), (61, 24, 'sq'), (67, 42, 'sq'), (73, 56, 'sq'), (80, 23, 'sq'), (86, 65, 'sq'), (92, 79, 'sq'), (98, 13, 'sq'), (103, 38, 'sq'), (108, 37, 'sq'), (113, 38, 'sq'), (117, 82, 'sq'), (5, 4, 'tw'), (29, 22, 'tw'), (43, 34, 'tw'), (55, 38, 'tw'), (62, 15, 'tw'), (70, 59, 'tw'), (77, 30, 'tw'), (83, 42, 'tw'), (89, 26, 'tw'), (94, 31, 'tw'), (99, 34, 'tw'), (103, 102, 'tw'), (108, 95, 'tw'), (113, 2, 'tw'), (116, 103, 'tw')]
+S1. gcd of #E(F_q), good q < 400, equals 4 (torsion = E[2]): 30 of 30
+S2. G (resp. R) not in 2E(Q) + E[2] (2-descent class not a torsion class): 30 of 30
+S3. G (resp. R) not in l E(Q) + E[2], certified by a prime q < 20000: l = 3: 30 of 30, l = 5: 30 of 30, l = 7: 30 of 30, l = 11: 30 of 30, l = 13: 30 of 30, l = 17: 30 of 30, l = 19: 30 of 30
+S-all. the same three tests at every ratio with rank bound 1, r <= 120 (1835 ratios):
+S-all1. gcd of #E(F_q), good q < 400, equals 4 (torsion = E[2]): 1835 of 1835
+S-all2. G (resp. R) not in 2E(Q) + E[2] (2-descent class not a torsion class): 1835 of 1835
+S-all3. G (resp. R) not in l E(Q) + E[2], certified by a prime q < 20000: l = 3: 1835 of 1835, l = 5: 1835 of 1835, l = 7: 1835 of 1835, l = 11: 1835 of 1835, l = 13: 1835 of 1835, l = 17: 1835 of 1835, l = 19: 1835 of 1835
+S-all2, negative control: the class of Gd = 2R is trivial (the test of S2 calls it divisible) at 986 of 986 twice-square ratios
+D. sq: 849 ratios with rank bound 1; X(aP) X(a'P) = c^2 for a listed pair: 0 of 5943 tests; multiples a with X(aP)/c a non-zero square: {1: 849}
+D. tw: 986 ratios with rank bound 1; X(aP) X(a'P) = c^2 for a listed pair: 0 of 16762 tests; multiples a with X(aP)/c a non-zero square: none
+# matches

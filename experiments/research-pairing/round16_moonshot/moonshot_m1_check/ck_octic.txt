@@ -1,0 +1,59 @@
+Written by an AI model, not read by a person.
+Part 1: discriminants, resultants, bounds
+  disc(F0) = -4*m**2*n**2
+  Res(F0, F8) = (m - n)**2*(m + n)**2*(m**2 + n**2)**2
+  Res(F0, GL) = 4*(m**4 - 2*m**3*n + 2*m**2*n**2 + 2*m*n**3 + n**4)*(m**4 + 2*m**3*n + 2*m**2*n**2 - 2*m*n**3 + n**4)
+  Res(F0, GU) = 4*(m**4 - 2*m**3*n + 2*m**2*n**2 + 2*m*n**3 + n**4)*(m**4 + 2*m**3*n + 2*m**2*n**2 - 2*m*n**3 + n**4)
+  Res(F0, F4) = 4*(m - n)**2*(m + n)**2*(m**2 + n**2)**2
+  disc(F8) = -4*m**2*n**2
+  Res(F8, GL) = 4*(m**4 - 2*m**3*n + 2*m**2*n**2 + 2*m*n**3 + n**4)*(m**4 + 2*m**3*n + 2*m**2*n**2 - 2*m*n**3 + n**4)
+  Res(F8, GU) = 4*(m**4 - 2*m**3*n + 2*m**2*n**2 + 2*m*n**3 + n**4)*(m**4 + 2*m**3*n + 2*m**2*n**2 - 2*m*n**3 + n**4)
+  Res(F8, F4) = 4*(m - n)**2*(m + n)**2*(m**2 + n**2)**2
+  disc(GL) = -16*(m - n)**2*(m + n)**2
+  Res(GL, GU) = 1024*m**2*n**2*(m**2 + n**2)**2
+  Res(GL, F4) = 256*m**2*n**2*(m**2 + n**2)**2
+  disc(GU) = -16*(m - n)**2*(m + n)**2
+  Res(GU, F4) = 256*m**2*n**2*(m**2 + n**2)**2
+  disc(F4) = -16*(m**2 + n**2)**2
+  every factor of the ten resultants is one of m, n, m-n, m+n, m^2+n^2, Q1, Q2 (up to sign and constants): True
+  Q1*Q2 - (m^8 + 14 m^4 n^4 + n^8) = 0
+  r =  4: genus 1, points over the roots 16, least q with q + 1 - 2g sqrt(q) > that number: 26
+  r =  6: genus 17, points over the roots 96, least q with q + 1 - 2g sqrt(q) > that number: 1340
+  r =  8: genus 129, points over the roots 512, least q with q + 1 - 2g sqrt(q) > that number: 67583
+  r = 10: genus 769, points over the roots 2560, least q with q + 1 - 2g sqrt(q) > that number: 2370560
+  genus 49: least q with q + 1 > 98 sqrt(q): 9602; least prime = 3 (mod 4) from there: 9619
+Part 2: the octic in L = Q(zeta_12), exact (PARI)
+  roots of x^8 + 14 x^4 + 1 in L: 8
+  4 roots of Q1: 4 proportional pairs among the eight components [{0,L}: lambda square; {0,U}: 2 lambda square; {8,L}: 2 lambda square; {8,U}: lambda square]; components of g4 proportional to none: True
+  4 roots of Q2: 4 proportional pairs among the eight components [{0,L}: 2 lambda square; {0,U}: lambda square; {8,L}: lambda square; {8,U}: 2 lambda square]; components of g4 proportional to none: True
+  this is the statement of LG-6 (LG.md section 3) as quoted by M1-B: True
+Part 3: the octic primes below 3000, modulo q
+  primes q = 1 (mod 12) below 3000: 99
+  roots of Q1, q =  1 (mod 24):  184 roots (4 per prime); distinct roots of the ten components: 6; Legendre symbols of the four lambda: (1, 1, 1, 1)
+  roots of Q1, q = 13 (mod 24):  212 roots (4 per prime); distinct roots of the ten components: 6; Legendre symbols of the four lambda: (-1, -1, 1, 1)
+  roots of Q2, q =  1 (mod 24):  184 roots (4 per prime); distinct roots of the ten components: 6; Legendre symbols of the four lambda: (1, 1, 1, 1)
+  roots of Q2, q = 13 (mod 24):  212 roots (4 per prime); distinct roots of the ten components: 6; Legendre symbols of the four lambda: (-1, -1, 1, 1)
+Part 4: Lemma M1-B for every prime q = 1 (mod 8), 17 <= q < 3000: the tuple (1,1,1,1,1)
+  kind Q1  five                       :  138 (prime, ratio) cases, not soluble   0; primes with a failure: none
+  kind Q1  four                       :  138 (prime, ratio) cases, not soluble   0; primes with a failure: none
+  kind Q2  five                       :  138 (prime, ratio) cases, not soluble   0; primes with a failure: none
+  kind Q2  four                       :  138 (prime, ratio) cases, not soluble   0; primes with a failure: none
+  kind S1  five                       :  303 (prime, ratio) cases, not soluble   0; primes with a failure: none
+  kind S1  four                       :  303 (prime, ratio) cases, not soluble   0; primes with a failure: none
+  kind S2  five (not claimed by M1-B) :  303 (prime, ratio) cases, not soluble   0; primes with a failure: none
+  kind S2  four                       :  303 (prime, ratio) cases, not soluble   0; primes with a failure: none
+  kind m   five                       :  303 (prime, ratio) cases, not soluble   0; primes with a failure: none
+  kind m   four                       :  303 (prime, ratio) cases, not soluble   0; primes with a failure: none
+  kind m+n five                       :  303 (prime, ratio) cases, not soluble   0; primes with a failure: none
+  kind m+n four                       :  303 (prime, ratio) cases, not soluble   0; primes with a failure: none
+  kind m-n five                       :  303 (prime, ratio) cases, not soluble   0; primes with a failure: none
+  kind m-n four                       :  303 (prime, ratio) cases, not soluble   0; primes with a failure: none
+  kind n   five                       :  303 (prime, ratio) cases, not soluble   0; primes with a failure: none
+  kind n   four                       :  303 (prime, ratio) cases, not soluble   0; primes with a failure: none
+Part 5: Lemma M1-B at large primes q = 1 (mod 24)
+  q = 2370673: witnesses found: m 3/3, n 3/3, m-n 3/3, m+n 3/3, Q1 3/3, Q2 3/3, S (odd valuation, point u = iota v + q w, third criterion) 3/3
+  q = 1000000009: witnesses found: m 3/3, n 3/3, m-n 3/3, m+n 3/3, Q1 3/3, Q2 3/3, S (odd valuation, point u = iota v + q w, third criterion) 3/3
+  q = 1000000000177: witnesses found: m 3/3, n 3/3, m-n 3/3, m+n 3/3, Q1 3/3, Q2 3/3, S (odd valuation, point u = iota v + q w, third criterion) 3/3
+  q = 1000000000000249: witnesses found: m 3/3, n 3/3, m-n 3/3, m+n 3/3, Q1 3/3, Q2 3/3, S (odd valuation, point u = iota v + q w, third criterion) 3/3
+  total 84 of 84 (prime, kind, ratio) cases with a witness
+# matches

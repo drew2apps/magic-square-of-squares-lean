@@ -1,0 +1,18 @@
+Written by an AI model (i17h, run 17), not read by a person: the output of python3 -I -B experiments/l6-els-sieve/l6_exact.py '2,1,1,7;2,1,14,2' experiments/l6-els-sieve/data/survivors_3e8_rule.txt, one run on one core (nice 10), 5525 s, 30 November 2026 (UTC), on a clone of run17_i17h at 5d4d134; exit 0. A rerun reproduces this file from its second line on.
+L6 exact stage: 423 pairs from survivors_3e8_rule.txt. Written by an AI model; not read by a person. Experiment, not counted.
+tuple (2, 1, 1, 7): counts [non-degenerate, degenerate] after each step:
+  pairs    [423, 0]
+  coprime  [423, 0]
+  support  [423, 0]
+  good     [260, 0]
+  bad      [0, 0]
+  first good prime above 1153 that excludes it: [(1181, 24), (1193, 1), (1217, 1), (1229, 3), (1237, 19), (1277, 12), (1289, 14), (1301, 6), (1409, 3), (1549, 1), (1613, 12), (1637, 2), (1669, 6), (1693, 5), (1741, 3), (1861, 1), (1913, 9), (1949, 7), (1973, 1), (2017, 7), (2081, 2), (2141, 1), (2153, 2), (2297, 4), (2357, 1), (2477, 1), (2677, 1), (2693, 1), (2753, 4), (3089, 8), (3373, 1)]
+  first bad prime that excludes it (of those past the good primes): [(13, 182), (17, 26), (29, 17), (37, 18), (41, 2), (53, 5), (61, 2), (73, 2), (89, 1), (97, 1), (101, 1), (109, 1), (157, 1), (829, 1)]
+tuple (2, 1, 14, 2): counts [non-degenerate, degenerate] after each step:
+  pairs    [423, 0]
+  coprime  [423, 0]
+  support  [423, 0]
+  good     [260, 0]
+  bad      [0, 0]
+  first good prime above 1153 that excludes it: [(1181, 24), (1193, 1), (1217, 1), (1229, 3), (1237, 19), (1277, 12), (1289, 14), (1301, 6), (1409, 3), (1549, 1), (1613, 12), (1637, 2), (1669, 6), (1693, 5), (1741, 3), (1861, 1), (1913, 9), (1949, 7), (1973, 1), (2017, 7), (2081, 2), (2141, 1), (2153, 2), (2297, 4), (2357, 1), (2477, 1), (2677, 1), (2693, 1), (2753, 4), (3089, 8), (3373, 1)]
+  first bad prime that excludes it (of those past the good primes): [(13, 182), (17, 26), (29, 17), (37, 18), (41, 2), (53, 5), (61, 2), (73, 2), (89, 1), (97, 1), (101, 1), (109, 1), (157, 1), (829, 1)]

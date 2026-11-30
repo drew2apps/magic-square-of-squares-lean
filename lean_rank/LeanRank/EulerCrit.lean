@@ -3,7 +3,9 @@ import LeanRank.RankZero
 /-!
 # Euler's criterion, the direction used by the rank-0 certificates
 
-Written by an AI model (k1, run 16); not read by a person.  Experiment, not counted.
+Written by an AI model (k1, run 16); not read by a person.  Experiment; since run 17 also in the import closure of the end-to-end proofs of
+`NoMSS991Final.lean` and `NoMSS719.lean`, on which the census counts (991,263), (627,364), (719,161) and (440,279)
+as closed (`docs/DECISIONS.md`).
 
 `euler_of_sq`: if `z·w² ≡ m²` modulo an odd prime `p` with `p ∤ m`, then `z^((p−1)/2) ≡ 1 (mod p)`
 (from Fermat's little theorem, `Int.ModEq.pow_card_sub_one_eq_one`).  `qr p z` is the Boolean test

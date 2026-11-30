@@ -3,7 +3,8 @@ import LeanRank.RankZeroCert3
 /-!
 # More local tests for the certificates of `y² = x(x − e₂)(x − e₃)`: three cluster types
 
-Written by an AI model (k1, run 16); not read by a person.  Experiment, not counted.
+Written by an AI model (k1, run 16); not read by a person.  Experiment; since run 17 also in the import closure of the end-to-end proof of
+`NoMSS991Final.lean`, on which the census counts (991,263) and (627,364) as closed (`docs/DECISIONS.md`).
 
 Each test is a necessary condition on the class `(d₁, d₂)` of a rational point, derived by a valuation
 case split and read with Euler's criterion (`EulerCrit.qr`), for an odd prime `p` of one of three types:

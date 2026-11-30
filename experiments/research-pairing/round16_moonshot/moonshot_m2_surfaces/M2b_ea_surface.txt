@@ -1,0 +1,8 @@
+Written by an AI model, not read by a person.
+sq: E_a  N = 4, Euler number 48; fibres: I4 at T; I4 at T + 1; I4 at T - 1; 2 x I4 at T^2 + 1; 2 x I0* at T^2 + 2*T - 1; 2 x I0* at T^2 - 2*T - 1; I4 at 1/T; trivial lattice 36; Shioda-Tate bound 4
+   degenerate section of infinite order (checked at T = 3/2): True
+   Gusic-Tadic hypothesis holds at T = 6/1, PARI upper bound there 1: generic rank exactly 1
+tw: E_a  N = 4, Euler number 48; fibres: I0* at T; I0* at T + 1; I0* at T - 1; 2 x I4 at T^2 + 1; 2 x I4 at T^2 + 2*T - 1; 2 x I4 at T^2 - 2*T - 1; I0* at 1/T; trivial lattice 36; Shioda-Tate bound 4
+   degenerate section of infinite order (checked at T = 3/2): True
+   Gusic-Tadic hypothesis holds at T = 7/4, PARI upper bound there 1: generic rank exactly 1
+# matches

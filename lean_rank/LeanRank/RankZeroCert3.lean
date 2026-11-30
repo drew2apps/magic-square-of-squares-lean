@@ -3,7 +3,8 @@ import LeanRank.RankZeroTwist
 /-!
 # Definitions of the cluster tests and of `Cert3` (no proofs)
 
-Written by an AI model (k1, run 16); not read by a person.  Experiment, not counted.
+Written by an AI model (k1, run 16); not read by a person.  Experiment; since run 17 also in the import closure of the end-to-end proof of
+`NoMSS991Final.lean`, on which the census counts (991,263) and (627,364) as closed (`docs/DECISIONS.md`).
 
 The executable part of `RankZeroTwist2`: the tests `m1E`, `m0E`, `x2`, `m2E`, the test list `LTest2` and the
 certificate `Cert3` with its check.  Their soundness and `finrank_eq_zero_of₃` are in `RankZeroTwist2`; the kernel

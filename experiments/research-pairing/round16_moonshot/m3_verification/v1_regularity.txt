@@ -1,0 +1,44 @@
+0. homogeneous form restricted to chart E=1 equals brief formula: True
+   weight check (Nt degree (2 in x, 4 in w), Den degree 10): True True
+   cross(lam x, lam dx + dlam x) = lam^2 cross(x,dx): True
+
+1. General point of each of the nine cell lines (w^2 = cell, s transversal param on the line):
+   cell (-1, -1): ord_w of coeff of dw^(4-k) ds^k, k=0..4: [2, 1, 0, 1, 0]  regular: True
+   cell (-1, 0): ord_w of coeff of dw^(4-k) ds^k, k=0..4: [2, 1, 0, 1, 0]  regular: True
+   cell (-1, 1): ord_w of coeff of dw^(4-k) ds^k, k=0..4: [2, 1, 0, 1, 0]  regular: True
+   cell (0, -1): ord_w of coeff of dw^(4-k) ds^k, k=0..4: [2, 1, 0, 1, 0]  regular: True
+   cell (0, 0): ord_w of coeff of dw^(4-k) ds^k, k=0..4: [2, 1, 2, 1, 0]  regular: True
+   cell (0, 1): ord_w of coeff of dw^(4-k) ds^k, k=0..4: [2, 1, 0, 1, 0]  regular: True
+   cell (1, -1): ord_w of coeff of dw^(4-k) ds^k, k=0..4: [2, 1, 0, 1, 0]  regular: True
+   cell (1, 0): ord_w of coeff of dw^(4-k) ds^k, k=0..4: [2, 1, 0, 1, 0]  regular: True
+   cell (1, 1): ord_w of coeff of dw^(4-k) ds^k, k=0..4: [2, 1, 0, 1, 0]  regular: True
+
+2. 8 concurrent triples of cell lines (expected 8); no 4 concurrent: True
+   12 pairs not in a triple (double points, expected 12)
+
+   Double points (A = w1^2, B = w2^2; V smooth there): each coefficient regular at (0,0)?
+   lines (-1, -1),(0, 1) at point [1, 2, -1]: regular True
+   lines (-1, -1),(1, 0) at point [1, -1, 2]: regular True
+   lines (-1, 0),(0, -1) at point [1, 1, 1]: regular True
+   lines (-1, 0),(0, 1) at point [1, 1, -1]: regular True
+   lines (-1, 0),(1, -1) at point [1, 1, 2]: regular True
+   lines (-1, 0),(1, 1) at point [1, 1, -2]: regular True
+   lines (-1, 1),(0, -1) at point [1, 2, 1]: regular True
+   lines (-1, 1),(1, 0) at point [1, -1, -2]: regular True
+   lines (0, -1),(1, 0) at point [1, -1, 1]: regular True
+   lines (0, -1),(1, 1) at point [1, -2, 1]: regular True
+   lines (0, 1),(1, -1) at point [1, -2, -1]: regular True
+   lines (0, 1),(1, 0) at point [1, -1, -1]: regular True
+
+   Triple points: blow-up chart z1=t, z2=t*s, z3=t*r (A=t^2, B=t^2 s^2); exceptional curve t=0.
+   ord_t of coefficients of dt^(4-k) ds^k (>=0 means regular along E_p), both charts (A<->B):
+   triple (-1, -1),(-1, 0),(-1, 1) at [1, 1, 0]: chart1 [0, 1, 2, 3, 4], chart2 [0, 1, 2, 3, 4];  delta(min ord of dA,dB coeffs) = -2, nu = 4*delta+12 = 4
+   triple (-1, -1),(0, -1),(1, -1) at [1, 0, 1]: chart1 [0, 1, 2, 3, 4], chart2 [0, 1, 2, 3, 4];  delta(min ord of dA,dB coeffs) = -2, nu = 4*delta+12 = 4
+   triple (-1, -1),(0, 0),(1, 1) at [0, 1, -1]: chart1 [0, 1, 2, 3, 4], chart2 [0, 1, 2, 3, 4];  delta(min ord of dA,dB coeffs) = -2, nu = 4*delta+12 = 4
+   triple (-1, 0),(0, 0),(1, 0) at [0, 0, 1]: chart1 [0, 1, 2, 3, 4], chart2 [0, 1, 2, 3, 4];  delta(min ord of dA,dB coeffs) = -2, nu = 4*delta+12 = 4
+   triple (-1, 1),(0, 0),(1, -1) at [0, 1, 1]: chart1 [0, 1, 2, 3, 4], chart2 [0, 1, 2, 3, 4];  delta(min ord of dA,dB coeffs) = -2, nu = 4*delta+12 = 4
+   triple (-1, 1),(0, 1),(1, 1) at [1, 0, -1]: chart1 [0, 1, 2, 3, 4], chart2 [0, 1, 2, 3, 4];  delta(min ord of dA,dB coeffs) = -2, nu = 4*delta+12 = 4
+   triple (0, -1),(0, 0),(0, 1) at [0, 1, 0]: chart1 [0, 1, 2, 3, 4], chart2 [0, 1, 2, 3, 4];  delta(min ord of dA,dB coeffs) = -2, nu = 4*delta+12 = 4
+   triple (1, -1),(1, 0),(1, 1) at [1, -1, 0]: chart1 [0, 1, 2, 3, 4], chart2 [0, 1, 2, 3, 4];  delta(min ord of dA,dB coeffs) = -2, nu = 4*delta+12 = 4
+
+ALL REGULARITY CHECKS PASS: True

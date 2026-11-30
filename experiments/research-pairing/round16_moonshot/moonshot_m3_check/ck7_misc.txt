@@ -1,0 +1,18 @@
+Written by an AI model, not read by a person.
+1. omega_4 on the direction dc at the points of E = 0: dc**4/(c**2*(c - 1)**2*(c + 1)**2)
+   = dc^4/(c^2 (c^2-1)^2), the 4th power of dc/y on y^2 = c(c^2-1): True
+2. Q3(a, ap-u; 1, p) = (u^3-u) - a (p^3-p): True
+   I = (u^2-1)p^2/(u^2(p^2-1)):  I_p + a*I_u = -2p*Q3/(u^3 (p^2-1)^2): True
+   non-vertical linear leaves (p0, u0): [(-1, -1), (-1, 0), (-1, 1), (0, -1), (0, 0), (0, 1), (1, -1), (1, 0), (1, 1)] ; vertical: a^3 - a = 0  -> 12 lines
+   resultant in p of Q3 and Q4: 27*a**2*b**2*(a - 1)*(a + 1)*(b - 1)*(b + 1)*(a - b - 1)**2*(a - b + 1)**2*(a + b - 1)**2*(a + b + 1)**2
+   = +-27 a^2 b^2 (a^2-1)(b^2-1)((a-b)^2-1)^2((a+b)^2-1)^2: True
+3. tangent lines through base points of the pencil  p^3 + C = u^2 (p + C):
+   base point (0,1), dual of the corner-cell line b = -1: tangency condition in the slope m: C**2*m**4 - 4*C*m**3 + 8*C*m + 4  (degree 4 in m);
+      tangent at the base point itself: -2*C*m - 1 = 0; discriminant in m of the condition: -110592*C**4*(C - 1)**2*(C + 1)**2
+      -> the tangency slopes are distinct unless C in [-1, 0, 1]
+   base point (1,1), dual of the edge-cell line b = a - 1: tangency condition in the slope m: C**2*m**4 + 2*C*m**4 - 4*C*m**3 - 6*C*m**2 + 8*C*m + m**4 - 4*m**3 + 6*m**2 - 4*m + 1  (degree 4 in m);
+      tangent at the base point itself: -2*(C*m + m - 1) = 0; discriminant in m of the condition: -110592*C**4*(C - 1)**2*(C + 1)**2
+      -> the tangency slopes are distinct unless C in [-1, 0, 1]
+   base point (0:1:0) (dual of the centre line): the lines p = p1; u^2 = (p1^3 + C)/(p1 + C); tangent for p1^3 + C = 0 (three distinct values for C != 0) and for p1 = -C (the tangent at the base point, a flex: it meets the cubic nowhere else since C^3 - C != 0)
+   vertical line through an affine base point: p = 0: u^2 C = C, two distinct points; p = 1: u^2 = 1, two distinct points: not tangent
+# matches
