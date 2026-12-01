@@ -29,7 +29,8 @@ contraction of the leading form with the radial vector field can vanish; e.g. `(
 M3-12 (§10.5) uses only the "if": `ω₄` has `ν = 4 = m` at each of the eight triple points (checked exactly by m3v
 in PARI on the blow-up charts, orders `0, 1, 2, 3, 4` of the coefficients of `dt^(4−k) ds^k`, and in Magma through the
 `ξ`-cover, order exactly 4; and by REVIEW_M3 in its own coordinates). **M3-12 stands**, and so do its corollaries
-(no non-constant rational family of magic squares of nine distinct squares over `ℂ`; the 128 conics are all the
+(no non-constant rational family of magic squares of nine distinct squares over `ℂ`, that is, no non-constant rational
+map `ℙ¹ → V`, families being taken up to a common factor (wording of run 18, §7); the 128 conics are all the
 conics on `V`). The other uses of the criterion in §10 that bound a pole from above are the "if" direction and
 are not affected: §10.6 (`H_6`, poles of order at most 2; "every rational curve meets the exceptional curves at
 least 6 times") and the `ω₃` statement of §10.6.
@@ -83,3 +84,82 @@ So the retest that the erratum calls for is that of M3-S and of the last column 
 criterion as `v1c_m4_space.py` does at `m = 4`. M3-14 (second statement) to M3-17 stay tier D for another reason: no
 agent other than their author has checked them (§11 had no review in round 16, and m3v's brief stopped at what
 M3-12 needs).
+
+## 5. The retest (p18, run 18, 30 November 2026, UTC)
+
+Written by an AI model (p18), not read by a person. Programs and outputs in `../m3_verification/p18_retest/`
+(`README.md` there). Own code: no code shared with `sd_common.py`/`sd_scan.py` or with m3v's `v1c_m4_space.py`.
+
+**Method.** For every `m = 2, …, 8` and every one of the 256 characters (one per orbit of the group of order 8, 51
+orbits): `H_m^T` as the subspace of `H⁰(ℙ², S^mΩ(N + m)) = {Σ F_γ(x) w^γ}` (`w = x × dx`, a basis of normal forms)
+cut out by the pole conditions along the nine lines, and inside it the subspace regular along the 256 exceptional
+curves with the **exact** condition: in the chart `A = t²`, `B = t²s²` of the resolution, no negative power of `t`
+in any coefficient of `dt^(m−l) ds^l`, written as explicit linear conditions on the Taylor coefficients of the
+numerator at each triple point (`sdx.node_conditions`; the bookkeeping checked against a direct symbolic
+expansion in 40 cases, `node_formula_check.py`). Linear algebra modulo `p = 10⁹ + 7` (python-flint): a dimension
+modulo `p` is an upper bound over `ℚ`; 0 is proved.
+
+**Results** (`scan_m2345.txt`, `scan_m678.txt`, `compare_research.txt`):
+- `dim H_m^T` and the count with `ν ≥ m` agree with the research session's `sd_scan_m345.txt`, `sd_scan_m6.txt`,
+  `sd_scan_m7.txt`, `sd_scan_m8.txt` in every orbit (other code, other prime): sums 0, 1, 16, 12, 226, 1076, 3626
+  for `m = 2, …, 8`.
+- **The exact count equals the `ν ≥ m` count in every orbit.** Regular on `Ṽ`: `⟨ω₄⟩` at `m = 4` (trivial
+  character), a space of dimension 1 at `m = 8` (trivial character), which is `⟨ω₄²⟩` because `ω₄²` is regular;
+  0 for every other `(m, T)` with `m ≤ 8`, in particular for the ten two-line characters at `m = 4`. Inside
+  `⟨ω₄⟩` and `⟨ω₄²⟩` no tensor vanishes on the pull-back of a general line, on the 256 exceptional curves, or on the
+  128 conics.
+- Checks not using `sdx.node_conditions`: `m6_exact_pari.py` (PARI over `ℚ`, the chart of m3v re-implemented, on the
+  research's exact basis `sd_basis_m6.txt`): the regular subspace of `H_6` (trivial) is 0 (rank 10 of 336
+  conditions; positive control at `m = 4`: dimension 1); `twisted_exact_check.py`: the unique tensor of each of
+  the 3 + 4 orbits with `dim H_m^T = 1` at `m = 4, 5`, lifted to `ℚ`, lies in `H_m^T` and its square has a pole
+  along exceptional curves; the public Magma calculator (`p18_magma_1.m`, log `p18_raw.txt`) gives the same orders for
+one of them and order 0 for `ω₄²` at all eight triple points. Controls (`controls.py`): `ω₄` satisfies every condition; `ω₃` and `ω₃²` fail exactly
+  over `(0 : 1 : ±1)`.
+
+**Status of the rows of §3.** Every row marked "retest pending" now **holds with the exact criterion**, as a
+computation modulo a prime whose zeros are proved: §10.3, last column, `m = 6` (0) and `m = 8` (1, `⟨ω₄²⟩`); the
+last sentence of §10.7 for degree 6; §11.1 (M3-S), row "regular on `Ṽ`" (`m = 4` in the ten two-line characters:
+0; `m = 5, 6, 7, 8`: 0, 0, 0, 1 = `⟨ω₄²⟩`), the row "vanishing on `H`, on the exceptional curves, or on the
+conics" (0 for `m ≤ 8`), consequences 1–3 ("no second regular tensor for `m ≤ 8` other than `ω₄²`, in any
+character"; "no vanishing section for `m ≤ 8`"; "the first such `m` … is ≥ 9"), the kill-test verdict at the
+head of §11 and the second bullet of §11.7, and the corresponding lines of `ROUND16_NOTES_2026-11-30.md` and
+`NOTES.md`. The replacement texts of §3 (m3v's) are therefore no longer needed for these rows; the statements
+can stand as written, read as "computed modulo a prime; the zeros are proved". The correction of §10.1 (4) itself
+(§1: "if", not "if and only if") stands: the retest shows only that, for `m ≤ 9`, no tensor of these spaces is
+regular with `ν < m` at some node.
+
+**Beyond the brief** (`scan_m9.txt`): at `m = 9` no tensor is regular on `Ṽ` in any of the 256 characters
+(`Σ dim H_9^T = 6880`); so no symmetric differential regular on `Ṽ` exists in degrees `m ≤ 9` other than `ω₄`, `ω₄²`,
+and the first `m` with a section of `S^mΩ(−H)` is at least 10. For the trivial character alone, also nothing at
+`m = 10` and `m = 11` (`dim H = 68, 81`; `scan_m10_trivial.txt`, `scan_m11_trivial.txt`); the other characters
+were not scanned for `m ≥ 10`.
+
+**M3-14 to M3-17: none changes.** As traced in §4, none of them uses the counts of §3; each rests on `ω₄` alone.
+The retest adds no constraint on curves of genus 1 (no new regular tensor in degrees `≤ 8`). Their tier stays D,
+for the reason given in §4 (no second agent has checked M3-14's second statement, M3-15, M3-16, M3-17).
+
+## 6. Prior art for Consequence 2 of §10.5 (i18, run 18, 30 November 2026, UTC)
+
+Written by an AI model (i18), not read by a person. `MOONSHOT_M3.md` §10.5, *Consequences*, item 2 ("The 128 conics
+are all the conics on `V` … Auel–Singer leave the question for conics open (their Remark A.2 …)") is kept as
+delivered. Its conic statement was **proved earlier, by another route**: MagicNumbers (labs.ofertiber.com,
+`research/conic-classification-20260912/`, 12 September 2026; AI-written and AI-reviewed, read by no person, as far as
+its files say) proves by an elementary argument over an algebraically closed field of characteristic 0 that `V ⊂ ℙ⁸`
+has no lines and exactly 128 conics. Found by p18 in run 18; exact statements, dates and limits in
+`reviews/review_m3p.md`, "Addendum (p18…)", and `NOVELTY.md` (M3-12, M3-12c). What M3-12 adds (`ω₄`, the web, all
+rational curves, Corollary (a)) was not found in the sources searched.
+
+## 7. "Non-constant family" means non-constant up to a common factor (i18, run 18, 30 November 2026, UTC)
+
+Written by an AI model (i18), not read by a person. A hostile referee of the M3-12 note (an AI agent, run 18) found
+that the corollary "no non-constant rational (or polynomial) family of magic squares of nine distinct squares", as
+`MOONSHOT_M3.md` §10.5 Consequence 1 and §2 above state it, is false if "family" means a vector of rational functions:
+over `K = ℚ(√2, √3, √5, √7)`, `z_c = s·a_c`, where `a_c²` is the Lo Shu square (entries 1, …, 9), is a family of magic
+squares of nine distinct squares in `K(s)`, non-constant as a vector, constant as a point of `V ⊂ ℙ⁸`. What M3-12 gives
+is: no non-constant rational family (that is, no non-constant rational map `ℙ¹ → V`; families are taken up to a common
+factor). `MOONSHOT_M3.md` is kept as delivered; read its Consequence 1 with this proviso. M3-12 is not affected. Other places
+that state the corollary without the proviso and are not rewritten (records): the 0.8.0 entry of `CHANGES.md`
+(run 17, "Research round 16 …"), `ROUND16_NOTES_2026-11-30.md`, `moonshot_m3_check/REVIEW_M3.md` (delivered files)
+and the first part of `reviews/review_m3p.md` (a review record); the run-18 addendum of `review_m3p.md` carries the
+proviso in brackets, and `reviews/review_m3v.md` (item 5) already defines a family as a rational map `ℙ¹ ⇢ V`, "up to a
+common factor".

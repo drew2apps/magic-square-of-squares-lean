@@ -21,6 +21,12 @@ name: lean-ci
 #                      that job runs `lake build TARGET...` instead of the whole build and skips what needs the whole
 #                      library (Audit.lean, AuditInternal.lean, the checks and forges; in `rank`, the requirement that
 #                      every #print axioms line of the sources is answered)
+#   .lean-ci/threads   one number from 1 to 64 (run 18): LEAN_NUM_THREADS for `lake build` in both jobs, in place of the
+#                      jobs' default LEAN_CI_THREADS = 2 (Lean's own default is the number of cores, 4 on GitHub's runner;
+#                      a full build of lean_rank/ with 4 used 13.2 of 16 GB and all 3 GB of swap, run 46524910618)
+#   .lean-ci/serial    lines `main:MODULE` / `rank:MODULE` (run 18): in full mode, these modules are built first, one at
+#                      a time, each by its own `lake build MODULE`, before the whole build (for heavy kernel checks that
+#                      must not run beside each other); default none (LEAN_CI_SERIAL)
 #   .lean-ci/run       lines `main:FILE.lean` / `rank:FILE.lean` (path from the package directory: the repository root,
 #                      or lean_rank/): after the build, `lake env lean FILE`; its output and the lines of its errors are
 #                      reported; never fails the job (for a new forge file, whose lines ci.yml does not know yet)
@@ -32,6 +38,8 @@ name: lean-ci
 # accepted, or refused at a line other than the one ci.yml expects).
 # Logs: every job uploads ci-logs/ as the artifact logs-<job> (build.txt, audit.txt, internal.txt, the diffs, every
 # check and forge output, timing.txt, summary.md), also when it fails or is cancelled; summary.md is the job summary.
+# Since run 18 also mem.txt (scripts/ci_memlog.sh, every 15 s, printed to the step log as well), mem_peak.txt,
+# time_v.txt (/usr/bin/time -v of each lake build) and build_serial.txt; the build steps have a timeout of 90 minutes.
 on:
   push:
     branches: ['lean-ci/**']
@@ -65,9 +73,12 @@ jobs:
             ''|main|rank) ;;
             *) echo "::error title=lean-ci::.lean-ci/only must contain main or rank"; exit 1;;
           esac
-          for f in targets run; do
+          if [ -f .lean-ci/threads ] && ! tr -d ' \t\r\n' < .lean-ci/threads | grep -qxE '([1-9]|[1-5][0-9]|6[0-4])'; then
+            echo "::error title=lean-ci::.lean-ci/threads must contain one number from 1 to 64"; exit 1
+          fi
+          for f in targets run serial; do
             [ -f .lean-ci/$f ] || continue
-            if [ $f = targets ]; then re='^(main|rank):[A-Za-z0-9_.+@/:-]+$'; else re='^(main|rank):[A-Za-z0-9_./-]+\.lean$'; fi
+            if [ $f != run ]; then re='^(main|rank):[A-Za-z0-9_.+@/:-]+$'; else re='^(main|rank):[A-Za-z0-9_./-]+\.lean$'; fi
             n=$(grep -vE '^[[:space:]]*(#.*)?$' .lean-ci/$f | grep -cvE "$re" || true)
             if [ "$n" != 0 ] || grep -vE '^[[:space:]]*(#.*)?$' .lean-ci/$f | grep -q '\.\.'; then
               echo "::error title=lean-ci::.lean-ci/$f: $n line(s) not of the form main:X or rank:X (or a '..' in a path)"; exit 1
@@ -80,7 +91,8 @@ jobs:
             echo "- commit ${GITHUB_SHA::7} on ${GITHUB_REF_NAME}"
             echo "- jobs: ${only:-main and rank}"
             echo "- strict: $([ -f .lean-ci/strict ] && echo yes || echo no)"
-            for f in targets run; do [ -f .lean-ci/$f ] && echo "- .lean-ci/$f: $(grep -vcE '^[[:space:]]*(#.*)?$' .lean-ci/$f) line(s)"; done
+            for f in targets run serial; do [ -f .lean-ci/$f ] && echo "- .lean-ci/$f: $(grep -vcE '^[[:space:]]*(#.*)?$' .lean-ci/$f) line(s)"; done
+            [ -f .lean-ci/threads ] && echo "- .lean-ci/threads: $(tr -d ' \t\r\n' < .lean-ci/threads)"
             true
           } >> "$GITHUB_STEP_SUMMARY"
 
@@ -90,6 +102,9 @@ jobs:
     if: needs.config.outputs.main == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 115
+    env:
+      LEAN_CI_THREADS: '2'
+      LEAN_CI_SERIAL: ''
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
       - name: Control files of this job
@@ -102,6 +117,12 @@ jobs:
           if [ -f .lean-ci/run ]; then sed -n 's/^main:\([A-Za-z0-9_./-]*\.lean\)$/\1/p' .lean-ci/run | { grep -v '\.\.' || true; } > ci-logs/run.txt; fi
           if [ -s ci-logs/targets.txt ]; then echo mode=targets; else echo mode=full; fi >> "$GITHUB_OUTPUT"
           if [ -f .lean-ci/strict ]; then echo strict=true; else echo strict=false; fi >> "$GITHUB_OUTPUT"
+          # run 18 (i18): LEAN_NUM_THREADS for lake build (.lean-ci/threads, else the job's LEAN_CI_THREADS; empty = Lean's
+          # default, the number of cores) and the modules built one at a time first (.lean-ci/serial, else LEAN_CI_SERIAL)
+          th=$LEAN_CI_THREADS; if [ -f .lean-ci/threads ]; then th=$(tr -d ' \t\r\n' < .lean-ci/threads); fi
+          if [ -f .lean-ci/serial ]; then sed -n 's/^main:\([A-Za-z0-9_.+@/:-]*\)$/\1/p' .lean-ci/serial > ci-logs/serial.txt
+          else printf '%s\n' $LEAN_CI_SERIAL > ci-logs/serial.txt; fi
+          echo "threads=$th" >> "$GITHUB_OUTPUT"; echo "serial_n=$(grep -c . ci-logs/serial.txt || true)" >> "$GITHUB_OUTPUT"
           git log -1 --format='%H %s' > ci-logs/commit.txt
           echo "job start $(date -u +%FT%TZ)" > ci-logs/timing.txt
       - uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25 # v5, the commit lean-action pins; restore only
@@ -120,21 +141,53 @@ jobs:
       - name: lake build (the whole library, or the targets of .lean-ci/targets); no sorry in the log
         id: build
         shell: bash
+        timeout-minutes: 90
         run: |
-          echo "cache: $([ -n "$MATCHED" ] && echo "restored $MATCHED" || echo 'none restored')" >> ci-logs/timing.txt
-          mapfile -t T < ci-logs/targets.txt
-          echo "lake build ${T[*]}" > ci-logs/build_cmd.txt
-          s=$(date +%s)
-          if lake build "${T[@]}" > ci-logs/build.txt 2>&1; then rc=0; else rc=$?; fi
-          echo "lake build ${T[*]}: exit $rc, $(( $(date +%s) - s )) s" >> ci-logs/timing.txt
-          tail -n 3 ci-logs/build.txt
-          [ $rc = 0 ] || echo "lake build failed: exit $rc (build.txt)" >> ci-logs/hard.txt
-          if grep -n "declaration uses 'sorry'\|declaration uses \`sorry\`\|sorryAx" ci-logs/build.txt > ci-logs/sorry.txt; then
-            echo "sorry in the build log ($(wc -l < ci-logs/sorry.txt) lines, sorry.txt)" >> ci-logs/hard.txt; rc=1
+          L=$GITHUB_WORKSPACE/ci-logs
+          echo "cache: $([ -n "$MATCHED" ] && echo "restored $MATCHED" || echo 'none restored')" >> $L/timing.txt
+          # run 18 (i18): the memory log of scripts/ci_memlog.sh (every 15 s; also printed to the step log, which survives a
+          # runner that dies before the artifact is uploaded) and LEAN_NUM_THREADS (default 2: with Lean's default of four
+          # parallel processes a full build of lean_rank/ used 13.2 of 16 GB and all of the swap, run 46524910618)
+          echo "runner: $(nproc) cores, $(awk '/^MemTotal:/{printf "%d MB", $2/1024}' /proc/meminfo) memory, $(awk '/^SwapTotal:/{printf "%d MB", $2/1024}' /proc/meminfo) swap; LEAN_NUM_THREADS=${THREADS:-unset}; one at a time first: ${SERIAL_N} module(s)" >> $L/timing.txt
+          ECHO=1 bash "$GITHUB_WORKSPACE/scripts/ci_memlog.sh" loop $L/mem.txt & MEM=$!
+          [ -z "$THREADS" ] || export LEAN_NUM_THREADS=$THREADS
+          TV=(); if [ -x /usr/bin/time ]; then TV=(/usr/bin/time -v -a -o "$L/time_v.txt"); fi
+          mapfile -t T < $L/targets.txt
+          mapfile -t S < $L/serial.txt
+          rc=0
+          # the modules of serial.txt first, each by its own `lake build` (in full mode only): the heaviest kernel checks then
+          # do not run beside each other; the whole build after them replays their output
+          if [ "$MODE" = full ]; then
+            for m in "${S[@]}"; do
+              [ -n "$m" ] || continue
+              s=$(date +%s); echo "== lake build $m" >> $L/time_v.txt
+              if "${TV[@]}" lake build "$m" >> $L/build_serial.txt 2>&1; then r=0; else r=$?; fi
+              echo "lake build $m (one at a time, before the whole build): exit $r, $(( $(date +%s) - s )) s" >> $L/timing.txt
+              if [ $r != 0 ]; then rc=$r; echo "lake build $m failed: exit $r (build_serial.txt)" >> $L/hard.txt; break; fi
+            done
+          fi
+          echo "lake build ${T[*]}" > $L/build_cmd.txt
+          if [ $rc = 0 ]; then
+            s=$(date +%s); echo "== lake build ${T[*]}" >> $L/time_v.txt
+            if "${TV[@]}" lake build "${T[@]}" > $L/build.txt 2>&1; then rc=0; else rc=$?; fi
+            echo "lake build ${T[*]}: exit $rc, $(( $(date +%s) - s )) s" >> $L/timing.txt
+            [ $rc = 0 ] || echo "lake build failed: exit $rc (build.txt)" >> $L/hard.txt
+          fi
+          kill $MEM 2>/dev/null || true
+          bash "$GITHUB_WORKSPACE/scripts/ci_memlog.sh" summary $L/mem.txt > $L/mem_peak.txt || true
+          cat $L/mem_peak.txt >> $L/timing.txt
+          if [ -f $L/time_v.txt ]; then grep -E '^== |Maximum resident|Elapsed|Exit status' $L/time_v.txt >> $L/timing.txt || true; fi
+          touch $L/build_serial.txt $L/build.txt
+          tail -n 3 $L/build.txt 2>/dev/null || true
+          if grep -n "declaration uses 'sorry'\|declaration uses \`sorry\`\|sorryAx" $L/build_serial.txt $L/build.txt > $L/sorry.txt; then
+            echo "sorry in the build log ($(wc -l < $L/sorry.txt) lines, sorry.txt)" >> $L/hard.txt; rc=1
           fi
           exit $rc
         env:
           MATCHED: ${{ steps.cache.outputs.cache-matched-key }}
+          MODE: ${{ steps.ctl.outputs.mode }}
+          THREADS: ${{ steps.ctl.outputs.threads }}
+          SERIAL_N: ${{ steps.ctl.outputs.serial_n }}
       - name: Axiom audit (Audit.lean must pass; the diffs against the committed files fail the job only with .lean-ci/strict)
         if: steps.build.outcome == 'success' && steps.ctl.outputs.mode == 'full'
         shell: bash
@@ -169,6 +222,8 @@ jobs:
           if lake env lean scripts/LocalLawForge.lean > ci-logs/LocalLawForge.txt 2>&1; then hard "forged claims accepted in LocalLawForge"; fi
           got=$(sed -n 's/^scripts\/LocalLawForge.lean:\([0-9]*\):[0-9]*: error.*/\1/p' ci-logs/LocalLawForge.txt | tr '\n' ' ')
           [ "$got" = "26 29 32 40 43 46 49 53 " ] || hard "LocalLawForge: errors at lines '$got', expected '26 29 32 40 43 46 49 53 '"
+          # run 18 (REF18, F15): a forged claim must be refused, not broken: no unknown name, recursion limit, timeout or parse error
+          ! grep -qE "unknown (identifier|constant|namespace|tactic)|deep recursion|maximum recursion|deterministic\) timeout|unexpected token" ci-logs/LocalLawForge.txt || hard "LocalLawForge: an error that is not a refusal (unknown name, recursion, timeout or parse error)"
           echo "checks and forges: $(( $(date +%s) - s )) s" >> ci-logs/timing.txt
           [ "$(wc -l < ci-logs/hard.txt)" = "$f0" ]
       - name: Extra files of .lean-ci/run (reported, never fail the job)
@@ -222,6 +277,9 @@ jobs:
     if: needs.config.outputs.rank == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 115
+    env:
+      LEAN_CI_THREADS: '2'
+      LEAN_CI_SERIAL: ''
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
       - name: Control files of this job
@@ -233,6 +291,11 @@ jobs:
           if [ -f .lean-ci/targets ]; then sed -n 's/^rank:\([A-Za-z0-9_.+@/:-]*\)$/\1/p' .lean-ci/targets > ci-logs/targets.txt; fi
           if [ -f .lean-ci/run ]; then sed -n 's/^rank:\([A-Za-z0-9_./-]*\.lean\)$/\1/p' .lean-ci/run | { grep -v '\.\.' || true; } > ci-logs/run.txt; fi
           if [ -s ci-logs/targets.txt ]; then echo mode=targets; else echo mode=full; fi >> "$GITHUB_OUTPUT"
+          # run 18 (i18): as in the job main (threads, the modules built one at a time first)
+          th=$LEAN_CI_THREADS; if [ -f .lean-ci/threads ]; then th=$(tr -d ' \t\r\n' < .lean-ci/threads); fi
+          if [ -f .lean-ci/serial ]; then sed -n 's/^rank:\([A-Za-z0-9_.+@/:-]*\)$/\1/p' .lean-ci/serial > ci-logs/serial.txt
+          else printf '%s\n' $LEAN_CI_SERIAL > ci-logs/serial.txt; fi
+          echo "threads=$th" >> "$GITHUB_OUTPUT"; echo "serial_n=$(grep -c . ci-logs/serial.txt || true)" >> "$GITHUB_OUTPUT"
           git log -1 --format='%H %s' > ci-logs/commit.txt
           echo "job start $(date -u +%FT%TZ)" > ci-logs/timing.txt
       - uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25 # v5, the commit lean-action pins; restore only
@@ -253,18 +316,47 @@ jobs:
         id: build
         shell: bash
         working-directory: lean_rank
+        timeout-minutes: 90
         run: |
           L=$GITHUB_WORKSPACE/ci-logs
           echo "cache: $([ -n "$MATCHED" ] && echo "restored $MATCHED" || echo 'none restored')" >> $L/timing.txt
           lake --version > $L/lakever.txt
           grep -q 'Lean version 4.36.0' $L/lakever.txt || { echo "not Lean 4.36.0: $(cat $L/lakever.txt)" >> $L/hard.txt; exit 1; }
+          # run 18 (i18): the memory log of scripts/ci_memlog.sh (every 15 s; also printed to the step log, which survives a
+          # runner that dies before the artifact is uploaded) and LEAN_NUM_THREADS (default 2: with Lean's default of four
+          # parallel processes a full build of lean_rank/ used 13.2 of 16 GB and all of the swap, run 46524910618)
+          echo "runner: $(nproc) cores, $(awk '/^MemTotal:/{printf "%d MB", $2/1024}' /proc/meminfo) memory, $(awk '/^SwapTotal:/{printf "%d MB", $2/1024}' /proc/meminfo) swap; LEAN_NUM_THREADS=${THREADS:-unset}; one at a time first: ${SERIAL_N} module(s)" >> $L/timing.txt
+          ECHO=1 bash "$GITHUB_WORKSPACE/scripts/ci_memlog.sh" loop $L/mem.txt & MEM=$!
+          [ -z "$THREADS" ] || export LEAN_NUM_THREADS=$THREADS
+          TV=(); if [ -x /usr/bin/time ]; then TV=(/usr/bin/time -v -a -o "$L/time_v.txt"); fi
           mapfile -t T < $L/targets.txt
+          mapfile -t S < $L/serial.txt
+          rc=0
+          # the modules of serial.txt first, each by its own `lake build` (in full mode only): the heaviest kernel checks then
+          # do not run beside each other; the whole build after them replays their output
+          if [ "$MODE" = full ]; then
+            for m in "${S[@]}"; do
+              [ -n "$m" ] || continue
+              s=$(date +%s); echo "== lake build $m" >> $L/time_v.txt
+              if "${TV[@]}" lake build "$m" >> $L/build_serial.txt 2>&1; then r=0; else r=$?; fi
+              echo "lake build $m (one at a time, before the whole build): exit $r, $(( $(date +%s) - s )) s" >> $L/timing.txt
+              if [ $r != 0 ]; then rc=$r; echo "lake build $m failed: exit $r (build_serial.txt)" >> $L/hard.txt; break; fi
+            done
+          fi
           echo "lake build ${T[*]}" > $L/build_cmd.txt
-          s=$(date +%s)
-          if lake build "${T[@]}" > $L/build.txt 2>&1; then rc=0; else rc=$?; fi
-          echo "lake build ${T[*]}: exit $rc, $(( $(date +%s) - s )) s" >> $L/timing.txt
-          tail -n 3 $L/build.txt
-          [ $rc = 0 ] || { echo "lake build failed (build.txt)" >> $L/hard.txt; exit $rc; }
+          if [ $rc = 0 ]; then
+            s=$(date +%s); echo "== lake build ${T[*]}" >> $L/time_v.txt
+            if "${TV[@]}" lake build "${T[@]}" > $L/build.txt 2>&1; then rc=0; else rc=$?; fi
+            echo "lake build ${T[*]}: exit $rc, $(( $(date +%s) - s )) s" >> $L/timing.txt
+            [ $rc = 0 ] || echo "lake build failed: exit $rc (build.txt)" >> $L/hard.txt
+          fi
+          kill $MEM 2>/dev/null || true
+          bash "$GITHUB_WORKSPACE/scripts/ci_memlog.sh" summary $L/mem.txt > $L/mem_peak.txt || true
+          cat $L/mem_peak.txt >> $L/timing.txt
+          if [ -f $L/time_v.txt ]; then grep -E '^== |Maximum resident|Elapsed|Exit status' $L/time_v.txt >> $L/timing.txt || true; fi
+          touch $L/build_serial.txt $L/build.txt
+          tail -n 3 $L/build.txt 2>/dev/null || true
+          [ $rc = 0 ] || exit $rc
           # every `#print axioms` line of LeanRank/*.lean and of the main-tree modules that lean_rank compiles (its roots
           # and their imports, printed as ../MagicSquareOfSquares/*.lean; since run 16 four of them have such lines) (file
           # and line) is answered in the output of lake build, with the standard axioms only; no sorry. With
@@ -307,6 +399,8 @@ jobs:
         env:
           MATCHED: ${{ steps.cache.outputs.cache-matched-key }}
           MODE: ${{ steps.ctl.outputs.mode }}
+          THREADS: ${{ steps.ctl.outputs.threads }}
+          SERIAL_N: ${{ steps.ctl.outputs.serial_n }}
       - name: The checks of ci.yml, and each forged claim refused at its own line
         if: steps.build.outcome == 'success' && steps.ctl.outputs.mode == 'full'
         shell: bash
@@ -326,7 +420,9 @@ jobs:
           # 719:161 and 440:279; NoMSS991Forge, F1-F11, K6's chain at 991:263 and 627:364; i17g: SecondDescent861Forge, F1-F12,
           # K10's chain at 861:620; Descent861Forge, F1-F12, K8's rank 0 of its curve; NoMSS809Forge, F1-F15, K9's chain at 809:409
           # and 609:200 and its closure by K8's rank 0; Descent809Forge, 13 claims, K8's rank 0 over Q x Q(sqrt2); CensusRowsForge F1-F12, CensusTorsionForge T1-T7, CensusIsogForge I1-I5, K7's rank-0 rows;
-          # CensusRowsCensusForge, X1-X15, review r17o's forged claims against K7's rows and their census form)
+          # CensusRowsCensusForge, X1-X15, review r17o's forged claims against K7's rows and their census form; run 18, K11:
+          # HeadlineForge, H1-H12, the census capstone with a pair removed from its list, and the list's checks; review r18h:
+          # R18hForge, G1-G14, a pair moved between the list and the Lean-closed lists, a wrong ratio, order, pairing or count, Nodup dropped)
           for spec in 'RankForge:19 23 27 33' 'FamilyForge:20 24 29 34 42 46 64 71' 'LemmaDForge:25 31 52 57 64' 'LemmaDBridgeForge:25 28' \
               'E1DescentForge:20 25 30 30 35' 'TorsionE1Forge:26 32 35 40 46 50 54' \
               'CensusClosureForge:27 30 35 39 42 45 58 64 72 76 83 91 100' 'CensusClosureAxiomsForge:15' \
@@ -338,11 +434,15 @@ jobs:
               'NoMSS809Forge:34 39 42 49 56 61 68 74 80 86 91 97 102 107 111' 'Descent809Forge:30 35 39 42 45 53 61 69 77 80 83 86 91' \
               'CensusRowsForge:27 30 37 44 57 60 65 69 72 75 83 92' 'CensusTorsionForge:23 29 40 43 51 54 59' \
               'CensusIsogForge:23 28 31 35 38' \
-              'CensusRowsCensusForge:18 21 32 35 40 48 56 59 69 74 79 83 87 91 97'; do
+              'CensusRowsCensusForge:18 21 32 35 40 48 56 59 69 74 79 83 87 91 97' \
+              'HeadlineForge:18 25 32 35 38 41 44 48 52 56 62 65' \
+              'R18hForge:16 19 22 25 30 33 36 42 48 54 60 64 67 69'; do
             f=${spec%%:*}; want=${spec#*:}
             if lake env lean scripts/$f.lean > $L/$f.txt 2>&1; then hard "forged claims accepted in $f"; continue; fi
             got=$(sed -n "s/^scripts\/$f.lean:\([0-9]*\):[0-9]*: error.*/\1/p" $L/$f.txt | tr '\n' ' ')
             [ "$got" = "$want " ] || hard "$f: errors at lines '$got', expected '$want '"
+            # run 18 (REF18, F15): each claim refused, not broken
+            ! grep -qE "unknown (identifier|constant|namespace|tactic)|deep recursion|maximum recursion|deterministic\) timeout|unexpected token" $L/$f.txt || hard "$f: an error that is not a refusal (unknown name, recursion, timeout or parse error)"
           done
           echo "checks and forges: $(( $(date +%s) - s )) s" >> $L/timing.txt
           [ ! -s $L/hard.txt ]

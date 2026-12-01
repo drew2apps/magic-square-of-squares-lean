@@ -1,0 +1,30 @@
+Written by an AI model (p18), not read by a person: output of twisted_exact_check.py.
+m = 4, T = {(-1,-1), (0,0)} (orbit of 4), dim H_m^T = 1 (mod p):
+   in H_m^T (no pole of theta^2 along the nine cell lines, double-cover chart, s = 5/11): True
+   minimal t-order of theta^2 along the exceptional curves over the eight triple points [(-1, -1, 0), (1, 0, 1), (0, -1, 1), (0, 0, 1), (0, 1, 1), (-1, 0, 1), (0, -1, 0), (1, -1, 0)]: [-2, -2, 0, -2, -2, -4, -2, -4]
+   => NOT regular on V~ (a pole along some exceptional curve)
+m = 4, T = {(-1,-1), (1,1)} (orbit of 2), dim H_m^T = 1 (mod p):
+   in H_m^T (no pole of theta^2 along the nine cell lines, double-cover chart, s = 5/11): True
+   minimal t-order of theta^2 along the exceptional curves over the eight triple points [(-1, -1, 0), (1, 0, 1), (0, -1, 1), (0, 0, 1), (0, 1, 1), (-1, 0, 1), (0, -1, 0), (1, -1, 0)]: [-2, -2, 0, 0, -4, -2, 0, -2]
+   => NOT regular on V~ (a pole along some exceptional curve)
+m = 4, T = {(-1,0), (0,0)} (orbit of 4), dim H_m^T = 1 (mod p):
+   in H_m^T (no pole of theta^2 along the nine cell lines, double-cover chart, s = 5/11): True
+   minimal t-order of theta^2 along the exceptional curves over the eight triple points [(-1, -1, 0), (1, 0, 1), (0, -1, 1), (0, 0, 1), (0, 1, 1), (-1, 0, 1), (0, -1, 0), (1, -1, 0)]: [-2, -4, -2, 0, -2, -4, -2, -4]
+   => NOT regular on V~ (a pole along some exceptional curve)
+m = 5, T = {(-1,-1), (1,1)} (orbit of 2), dim H_m^T = 1 (mod p):
+   in H_m^T (no pole of theta^2 along the nine cell lines, double-cover chart, s = 5/11): True
+   minimal t-order of theta^2 along the exceptional curves over the eight triple points [(-1, -1, 0), (1, 0, 1), (0, -1, 1), (0, 0, 1), (0, 1, 1), (-1, 0, 1), (0, -1, 0), (1, -1, 0)]: [-4, -4, 0, -2, -2, -4, -2, -4]
+   => NOT regular on V~ (a pole along some exceptional curve)
+m = 5, T = {(-1,0), (0,-1)} (orbit of 4), dim H_m^T = 1 (mod p):
+   in H_m^T (no pole of theta^2 along the nine cell lines, double-cover chart, s = 5/11): True
+   minimal t-order of theta^2 along the exceptional curves over the eight triple points [(-1, -1, 0), (1, 0, 1), (0, -1, 1), (0, 0, 1), (0, 1, 1), (-1, 0, 1), (0, -1, 0), (1, -1, 0)]: [-4, -4, -2, 0, -2, -2, 0, -2]
+   => NOT regular on V~ (a pole along some exceptional curve)
+m = 5, T = {(-1,0), (1,0)} (orbit of 2), dim H_m^T = 1 (mod p):
+   in H_m^T (no pole of theta^2 along the nine cell lines, double-cover chart, s = 5/11): True
+   minimal t-order of theta^2 along the exceptional curves over the eight triple points [(-1, -1, 0), (1, 0, 1), (0, -1, 1), (0, 0, 1), (0, 1, 1), (-1, 0, 1), (0, -1, 0), (1, -1, 0)]: [-4, -2, -2, 0, -2, -2, -2, -4]
+   => NOT regular on V~ (a pole along some exceptional curve)
+m = 5, T = {(-1,-1), (-1,0), (-1,1), (0,0)} (orbit of 4), dim H_m^T = 1 (mod p):
+   in H_m^T (no pole of theta^2 along the nine cell lines, double-cover chart, s = 5/11): True
+   minimal t-order of theta^2 along the exceptional curves over the eight triple points [(-1, -1, 0), (1, 0, 1), (0, -1, 1), (0, 0, 1), (0, 1, 1), (-1, 0, 1), (0, -1, 0), (1, -1, 0)]: [-2, -4, -2, -2, -2, -4, 0, -2]
+   => NOT regular on V~ (a pole along some exceptional curve)
+every such character has regular subspace 0: True

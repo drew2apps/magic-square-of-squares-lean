@@ -1,4 +1,4 @@
-Written by an AI model (i17c), not read by a person.
+Written by an AI model (i17c; the rows of run 18 by d18, k11, p18 and i18), not read by a person.
 
 # Map of the repository
 
@@ -27,6 +27,7 @@ folders has a `README.md` (one paragraph: what, tier, `LEDGER.md` row, review, C
 | `REPRODUCE.md`, `OUTPUTS.md` | How to check a copy and rerun everything; the committed outputs that CI does not regenerate |
 | `CHANGES.md` | The history, run by run (a record) |
 | `MANIFEST.sha256`, `scripts/verify_manifest.py` | The SHA-256 of every file, checked by CI |
+| `scripts/ci_memlog.sh` | The memory log of the Lean jobs of `ci.yml` and `lean-ci.yml` (run 18: every 15 s; the peak at the end of the job; why the jobs set `LEAN_NUM_THREADS=2`: `REPRODUCE.md`, section 4a) |
 | `scripts/check_counts.py`, `scripts/check_links.py` | The counts stated in the text against their sources; every relative Markdown link resolves and this map names every Lean file, document and experiments folder |
 | `CITATION.cff`, `LICENSE` | Citation; Apache 2.0 |
 | `lakefile.toml`, `lake-manifest.json`, `lean-toolchain`, `MagicSquareOfSquares.lean` | The main Lean project (Lean v4.33.1, Mathlib `0df444a`) |
@@ -42,6 +43,7 @@ is in the file table of `docs/OVERVIEW.md` ("Files"); the statements are listed 
 
 | Topic | Files (`MagicSquareOfSquares/` unless said) |
 |---|---|
+| **Start here** (run 18, K11; revised by i18 after the review R18H): `lean_rank/LeanRank/`, the definition written out, the nine exclusions under one name each, and the census capstone `census_capstone` (a ratio `m ≤ 1000` of a square of nine distinct squares is one of the 192 pairs of `computationOnly192`; the ratio `1 : 1` cannot occur, `edge_sums_ne`); forged variants in `lean_rank/scripts/HeadlineForge.lean` (K11) and `lean_rank/scripts/R18hForge.lean` (R18H) | `Headline`, `HeadlineCensus` |
 | Definitions, the nine conditions of the Wikipedia list, Robertson's reformulations, examples | `Defs`, `Basic`, `Primes`, `Residues`, `Primitive`, `Progressions`, `Curve`, `Elliptic`, `Triangles`, `Examples`, `Statement` |
 | The G1 system and the congruence census (`m : n` avoids 484 classes; 425 pairs to 1000; an edge root exceeds 500) | `G1`, `G1Classes`, `G1Primes`, `G1Certificates` (generated), `G1Full`, `G1FullCertificates` (generated), `G1Bridge`, `G1Census1000` (generated), `G1Norm`, `G1Centre`, `G1Statement`, `G1Size`, `G1SizeCheck` (generated) |
 | Algebra behind tiers B and C (identities; no curve, height or rank) | `G1Relations`, `G1FourPoints`, `G1Sigma`, `G1SigmaGeneric`, `GaussDescent`, `SecondDescentIdentities`, `SevenSquares` |
@@ -78,6 +80,7 @@ is in the file table of `docs/OVERVIEW.md` ("Files"); the statements are listed 
 | `docs/PAPER.md` | A short note on release 0.5.0, not updated (a status line points to the present state) |
 | `scripts/g1_full/`, `scripts/cover_descent/`, `scripts/gauss_descent/`, `scripts/g1_audit.py`, `scripts/g1_census.py`, `scripts/g1_good_primes.py`, `scripts/g1_three_kinds.py`, `scripts/degenerate_squares.py` | The programs and their outputs (`open_pairs_1000.txt`, `dm_closures.txt`, `dm_evidence.txt`, Magma transcripts `*_raw.txt`) |
 | `scripts/check_counts.py`, `scripts/check_counts_data.json` | The moving numbers against their sources and against the sentences that state them |
+| `docs/CENSUS_TABLE.md`, `scripts/census_table.py` | One row per census pair (425): `m`, `n`, the type of `m² + n²`, the tier-B method and its files, the Lean theorem if any, the tier of the closure (Lean / computation only), the programs and any second program; generated from the files above (run 18, d18), regenerated and compared by CI's job `quick` |
 | CI jobs | `quick`, `four-points`, `scan-5000`, `scan-15000` (`REPRODUCE.md` §4) |
 
 ## 3. The nine ratios open in 0.7.0 (none open since the third decision of run 17) and the second descent
@@ -162,7 +165,7 @@ is in the file table of `docs/OVERVIEW.md` ("Files"); the statements are listed 
 | Path | What | Tier |
 |---|---|---|
 | `experiments/research-pairing/xexc_geometry/`, `xexc_curves/`, `xexc_prior_art/` | The surfaces `X5` (the five forms) and `X_exc`: their geometry, curves of genus ≤ 1 on them, prior art (rounds 6–7, 8; reviews z24, z30) | C, D |
-| `experiments/research-pairing/round16_moonshot/` | Research round 16, "the moon shot" (integrated in run 17; `README.md` there, `ROUND16_NOTES_2026-11-30.md`): **M3-12**, the curves of genus 0 on the resolution of the surface of magic squares of squares are the 256 exceptional curves and the 128 conics, so no non-constant rational family of magic squares of nine distinct squares over `ℂ` (`moonshot_m3_bombieri_lang/` with `ERRATUM_M3.md`; the round's review `moonshot_m3_check/`; the independent verification and prior art `m3_verification/`, reviews m3v, m3p); Theorem M2-U and the locus as elliptic surfaces (`moonshot_m2_surfaces/`, `moonshot_m2_check/`); the negative results M1, M4, M5 (`moonshot_m1_local/`, `moonshot_m1_check/`, `moonshot_m4_m5_scouting/`); outside ideas (`moonshot_wild/`); the LL-5 note and the reading guide to `no_mss_195_28` (`ll5_note_and_guide/`) | C (M3-12), D |
+| `experiments/research-pairing/round16_moonshot/` | Research round 16, "the moon shot" (integrated in run 17; `README.md` there, `ROUND16_NOTES_2026-11-30.md`): **M3-12**, the curves of genus 0 on the resolution of the surface of magic squares of squares are the 256 exceptional curves and the 128 conics, so no non-constant rational family of magic squares of nine distinct squares over `ℂ` (that is, no non-constant rational map `ℙ¹ → V`; families are taken up to a common factor) (`moonshot_m3_bombieri_lang/` with `ERRATUM_M3.md`; the round's review `moonshot_m3_check/`; the independent verification and prior art `m3_verification/`, reviews m3v, m3p); Theorem M2-U and the locus as elliptic surfaces (`moonshot_m2_surfaces/`, `moonshot_m2_check/`); the negative results M1, M4, M5 (`moonshot_m1_local/`, `moonshot_m1_check/`, `moonshot_m4_m5_scouting/`); outside ideas (`moonshot_wild/`); the LL-5 note and the reading guide to `no_mss_195_28` (`ll5_note_and_guide/`) | C (M3-12), D |
 | `experiments/genus3/` | See section 3 | C |
 
 ## 9. Beyond the census (`m > 1000`; not counted)
@@ -194,7 +197,7 @@ is in the file table of `docs/OVERVIEW.md` ("Files"); the statements are listed 
 `referee_z26/`, `referee_z27/`, `referee_z28/`, `referee_z29/`, `referee_z31/`, `referee_z33/`, `referee_z34/`,
 `referee_z36/`, `referee_z37/`, `referee_z38/`, `referee_z39/`, `referee_z41/`, `referee_z42/`, `referee_z43/`,
 `referee_z44/`, `referee_z45/`, `referee_z46/`, `referee_z47/`, `referee_z48/`, `referee_z49/`, `referee_z50/`,
-`referee_z51/`, `referee_z52/`. The other reviews (the s, t, v, w, y series, x1, x2, z10, z30, z32, z35, z40, `review_bundle.md`, and run 17's separate Lean reviews `review_r17l.md`, whose census-form controls are in `lean_rank/LeanRank/NoMSS195Census.lean`, `review_r17m.md`, the review of the chains of K5, K6, K9 and K10, and `review_r17n.md`, the review of K8's full 2-descents, whose own controls are not in the repository, and `review_r17o.md`, the review of K7's census closures, whose controls are `lean_rank/LeanRank/CensusRowsCensus.lean`) have no such folder;
+`referee_z51/`, `referee_z52/`. The other reviews (the s, t, v, w, y series, x1, x2, z10, z30, z32, z35, z40, `review_bundle.md`, and run 17's separate Lean reviews `review_r17l.md`, whose census-form controls are in `lean_rank/LeanRank/NoMSS195Census.lean`, `review_r17m.md`, the review of the chains of K5, K6, K9 and K10, and `review_r17n.md`, the review of K8's full 2-descents, whose own controls are not in the repository, and `review_r17o.md`, the review of K7's census closures, whose controls are `lean_rank/LeanRank/CensusRowsCensus.lean`, and run 18's `review_r18h.md`, the review of K11's census capstone, whose forge file is `lean_rank/scripts/R18hForge.lean` and two of whose controls are in `lean_rank/LeanRank/HeadlineCensus.lean`) have no such folder;
 `reviews/referee_*.md` and `panel_*.md` are the reviews of whole integrated diffs before publication.
 The programs of run 17's `review_m3v.md` and `review_m3p.md` (Theorem M3-12 of research round 16) are in `experiments/research-pairing/round16_moonshot/m3_verification/`.
 
@@ -214,6 +217,9 @@ four census closures worked out by hand.
 | `docs/reading/THREE_CENTRE_PRIMES.md` | (d) `centre_three_split`, three primes `≡ 1 (mod 4)` in the centre root (tier A) |
 | `docs/reading/FIVE_CLASS_STEP.md` | (e) a stub: the five-class local step and the exclusions at 991:263, 627:364, 719:161, 440:279 (tier A) |
 | `docs/reading/FULL_DESCENTS_861_809.md` | (f) a stub: the full 2-descents of run 17 and the exclusions at 861:620, 809:409, 609:200 (tier A) |
+| `docs/reading/M3_12_referee_packet.md` | (g) a referee packet for M3-12, the rational curves on the resolved surface of magic squares of squares (tier C; run 18, p18) |
+| `docs/reading/ratio_195_28.md`, `docs/reading/ratio_223_167.md`, `docs/reading/ratio_991_263.md`, `docs/reading/ratio_627_364.md`, `docs/reading/ratio_719_161.md`, `docs/reading/ratio_440_279.md`, `docs/reading/ratio_861_620.md`, `docs/reading/ratio_809_409.md`, `docs/reading/ratio_609_200.md` | One page for each of the nine census closures counted on Lean (run 18, d18): the statement, the chain in at most twelve steps with the Lean name and file of each, the curves and how rank 0 is proved, what is trusted, the separate review, what to check first (tier A) |
+| `docs/CENSUS_TABLE.md` | Every census pair with its method, files, Lean theorem and the tier of its closure (generated; section 2) |
 
 ## 13. Old name → new place
 

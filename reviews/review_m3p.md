@@ -282,3 +282,97 @@ Done.
 - Bremner, Robertson and Vojta's 2000 paper were not opened.
 - MathPages, multimagie.com, Zenodo, GitHub and zbMATH were not searched.
 - No review of M3-12's proof itself (that is m3v's brief).
+
+## Addendum (p18, 30 November 2026, UTC): MagicNumbers, and the other 2025–26 sources
+
+Written by an AI model (p18), not read by a person. An outside review of run 17 pointed to "an independently
+developed AI research archive reporting a classification of 128 conics on the surface", a source m3p did not
+search. It is **MagicNumbers** (Ofer Tiber Labs, labs.ofertiber.com/magic-square/; AI-written by Codex agents and
+AI-reviewed, unrefereed, reviewed by no person; already in `NOVELTY.md`'s list of sources for other rows).
+
+**How it was read.** The container's proxy refuses the host; the files were read through a page-summarising reader
+(WebFetch) only: the index `research.html` and the archive's export `research-data.json` (2,624,500 characters,
+`generatedAt` 2026-10-04T06:29:14Z, revision `28f3de3f…`; every document's HTML inline), in chunks at offsets 0.1,
+0.6, 0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3, 2.0, 2.1, 2.2, 2.3, 2.4, 2.5 million characters. Quotations below are the
+reader's, at most 125 characters; no full text was seen, so theorem statements are as summarised, not verbatim.
+Dates are those of the document paths (`…-20260912`).
+
+**What it states about curves on V** (12 September 2026, all three items):
+
+1. `research/conic-classification-20260912/` (`PROOF.md` "Lines and conics on the magic-square surface", `README.md`
+   "Characteristic-zero conic classification complete", `AI_REVIEW.md`, `ASSESSMENT_REVIEW.md`, `REFERENCES.md`).
+   - *Statement* (as summarised): over an algebraically closed field of characteristic 0, the nine-root surface
+     `V ⊂ ℙ⁸` (the same `V`: six quadrics, Auel–Singer's) has **no lines and exactly 128 geometric integral curves of
+     degree 2**; they form two lists of 64, parametrised by the conic `b² + c² = 2a²` with six independent signs, are
+     defined over `ℚ`, and are Auel–Singer's `Z₃` boundary families (Prop. 3.1). Quotations from `PROOF.md` (second
+     reading, the reader's extraction, math markup dropped): "Let k be an algebraically closed field of characteristic
+     zero"; "contains no lines and exactly 128 geometric integral curves of degree two in this"; "This theorem does not
+     exclude higher-degree rational curves, genus-one curves,". `README.md`: "The proof resolves the geometric
+     integral-conic question as formulated in Auel–Singer v1, Remark A.2". Index summary: "The surface of all magic
+     squares of squares contains no lines and exactly 128 conics."
+   - *All conics, which model.* All geometric integral degree-2 curves of `V ⊂ ℙ⁸` (the scope was narrowed in
+     `ASSESSMENT_REVIEW.md` from "over any field" to characteristic 0 and from "all conics" to geometric integral
+     degree-2 curves; non-reduced Hilbert-scheme structure and positive characteristic not covered).
+   - *Proved how.* An elementary written proof, "built from a supplied sketch" (an earlier Claude response proposed
+     the unique-factorisation reduction; a Codex stage wrote the proof): binary-form reduction, unique factorisation,
+     a Veronese-conic argument and a case analysis of the centre `M` (zero, double root, distinct roots); no computer
+     algebra, no Picard lattice, no point search. `AI_REVIEW.md`: a separate AI context read §§1–7, ran nothing ("I
+     found no required mathematical correction."); not a human review or a formal verification.
+   - *Claims of priority.* The page says the 128 boundary conics were known and that the exhaustion "settles a
+     question left open by Auel–Singer" (Remark A.2); `REFERENCES.md` finds no identical statement in Bremner 1999 or
+     2001 (Bremner 2001 classifies conics on a six-square K3 surface: "a related predecessor"), Boyer 2005 not read,
+     novelty "not established".
+   - *Scope stated there:* higher-degree curves, genus-1 curves and isolated points are not classified.
+2. `research/center-divisor-assessment-20260912/` (`PROOF.md` "A uniform restriction on the center divisor",
+   `DERIVATION.md`, `AI_REVIEW.md`, `README.md`, `REFERENCES.md`) and `research/center-divisor-review-packet-20260912/`
+   (`TECHNICAL_APPENDIX.md`, `ASSESSMENT.md`, `README.md`, `REFERENCES.md`). *Statement* (as summarised): for every
+   non-constant morphism `ℙ¹ → V` given by nine base-point-free forms of degree `d` (characteristic 0, algebraically
+   closed; zero coordinates allowed), the centre `M` is not identically 0 and `ord_x(M) ≤ ⌊d/2⌋` at every point;
+   so its support has at least `⌈d/⌊d/2⌋⌉` points, and `d = 1` is impossible; sharp on multiple covers of the
+   boundary conics. It applies to the normalisation of every geometrically rational curve on `V`. Quotations: "ord_x(M)
+   <= floor(d/2)."; "This is a necessary condition on rational families, not their classification". Proof: factor
+   each opposite pair `(P + iP′)(P − iP′) = 2M²`, base-point-freeness, Riemann–Hurwitz for `M = 0`; no computation.
+   The `M = 0` exclusion is attributed there to Auel–Singer's Prop. 3.3 (sixteen elliptic curves). AI-reviewed (a
+   sharpness example corrected); "Human review is pending/unavailable."
+3. `research/low-genus-feasibility-20260912/README.md` "Low-genus classification: bounded feasibility assessment"
+   (and `REFERENCES.md`): "NO-GO for launching a complete curve-classification computation now"; no unconditional degree
+   bound, no explicit differential certificate; a conditional certificate: if two degree-`m` sections with non-zero
+   resultant were constructed, rational curves would be bounded by `64(3m² − 2m)`; no `m` certified; stopped.
+   Also `research/auel-singer-assessment-20260912/README.md`: Auel–Singer's Appendix A "does not classify conics or
+   higher-degree curves" (written before item 1 the same day).
+
+Nothing in the chunks read mentions symmetric differentials, Bogomolov, Vojta, a web of integral curves, `ω₄`, or a
+classification of rational curves of degree > 2. A later record (`near-miss-curves-20260928`) searches for
+rational families of six- and seven-square boards and mentions "the expectation from Bombieri–Lang"; it is about
+other surfaces (congruent-number curves, genus-5 curves), not about curves on `V`.
+
+**Consequences for M3-12's credits (exact).**
+- §2.3 above ("**Answer to AS's open question.** M3-12, Consequence 2, answers AS's Remark A.2 …") and the bottom
+  line's "AS leave open whether the 128 conics are all the conics on V": **MagicNumbers answered Remark A.2 first**
+  (12 September 2026), with an elementary proof, in characteristic 0. M3-12's Consequence 2 is a second proof (the
+  degree-2 case of the classification of all rational curves), 30 November 2026. Replacement text for §2.3's last
+  paragraph: "**Auel–Singer's open question.** Their Remark A.2 (are the 128 conics all the conics on V?) was
+  answered in the affirmative by MagicNumbers (`research/conic-classification-20260912/PROOF.md`, 12 September 2026;
+  AI-written and AI-reviewed, unrefereed; an elementary proof in characteristic 0); M3-12, Consequence 2, gives the
+  same answer as the degree-2 case of a classification of all rational curves. No contradiction."
+- §4, "Novelty of M3-12": add "MagicNumbers (not searched by m3p) has the conic statement and a necessary condition
+  on the centre of a rational curve (`ord_x M ≤ ⌊d/2⌋`), both elementary, and an explicit 'NO-GO' on finding a
+  differential; it has no differential, no web, and no list of rational curves of degree > 2".
+- What stays "not found in the sources searched": `ω₄` (and `ω₃`), the web and its integration, the list of all
+  rational curves on `Ṽ`, and the corollary that no non-constant rational family of magic squares of nine distinct
+  squares exists over a field of characteristic 0 [up to a common factor, that is, no non-constant rational map
+  `ℙ¹ → V`: qualifier added in run 18 by the integrator i18; see `ERRATUM_M3.md` §7] (MagicNumbers' centre bound restricts such families; it does not
+  exclude them).
+- `NOVELTY.md` rows M3-12, M3-12c and the M3-12 line of §1: updated by p18 accordingly (run 18).
+
+**Other 2025–26 sources searched by p18** (30 November 2026): GitHub repository search "magic square of squares"
+(40 repositories, updated 2014–2026); GitHub code search for "conic", "rational curve", "symmetric differential",
+"genus 0", "Bombieri" in uwe-schwarz/magic-squares-of-squares, Kepler71/magic-square-of-squares,
+Kantharr/MagicSquareOfSquaresResearch, thearchitector/msos, senamakel/math-superagent and
+BenSinger2005/A-Geometric-Approach-to-3-x-3-Magic-Squares-of-Squares (Auel–Singer's Magma code; last commit 16 August
+2026; no conic code): hits only in senamakel/math-superagent (head of 1 September 2026; sparse clone of
+`workspace/conjectures/magic-square-of-squares/`, read, nothing run), whose rational curves are Bremner's on a
+six-square K3 surface, not on `V`; arXiv:2609.09351 has one version (v1, 8 September 2026); four web searches
+(symmetric differentials / rational curves / conics on the surface; Zenodo; "no parametric family of nine distinct
+squares"): nothing beyond Bruin–Thomas–Várilly-Alvarado, Auel–Singer, Rome–Yamagishi. Not searched: MathPages,
+multimagie.com, zbMATH, MathSciNet. No source found states the rational curves of `V` beyond degree 2, `ω₄`, or `ω₃`.

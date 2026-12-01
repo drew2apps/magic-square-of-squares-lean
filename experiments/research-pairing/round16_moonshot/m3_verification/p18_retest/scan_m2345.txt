@@ -1,0 +1,15 @@
+Written by an AI model (p18), not read by a person: output of scan.py "2 3 4 5" 1000000007.
+orbits of the 256 characters under D4: 51 (sizes sum to 256)
+m = 2: sums over the 256 characters: d0 = 0, nu >= m: 0, regular on V~ (exact): 0  [0 s]
+m = 3, T = {(-1,0), (0,-1), (0,1), (1,0)} (orbit of 1): unknowns 120, d0 = 1, nu >= m: 0, regular on V~ (exact): 0  [0 s]
+m = 3: sums over the 256 characters: d0 = 1, nu >= m: 0, regular on V~ (exact): 0  [1 s]
+m = 4, T = {} (orbit of 1): unknowns 440, d0 = 6, nu >= m: 1, regular on V~ (exact): 1; inside it, vanishing on H: 0, on the exceptional curves: 0, on the conics: 0  [1 s]
+m = 4, T = {(-1,-1), (0,0)} (orbit of 4): unknowns 375, d0 = 1, nu >= m: 0, regular on V~ (exact): 0  [0 s]
+m = 4, T = {(-1,-1), (1,1)} (orbit of 2): unknowns 375, d0 = 1, nu >= m: 0, regular on V~ (exact): 0  [0 s]
+m = 4, T = {(-1,0), (0,0)} (orbit of 4): unknowns 375, d0 = 1, nu >= m: 0, regular on V~ (exact): 0  [0 s]
+m = 4: sums over the 256 characters: d0 = 16, nu >= m: 1, regular on V~ (exact): 1  [6 s]
+m = 5, T = {(-1,-1), (1,1)} (orbit of 2): unknowns 480, d0 = 1, nu >= m: 0, regular on V~ (exact): 0  [1 s]
+m = 5, T = {(-1,0), (0,-1)} (orbit of 4): unknowns 480, d0 = 1, nu >= m: 0, regular on V~ (exact): 0  [1 s]
+m = 5, T = {(-1,0), (1,0)} (orbit of 2): unknowns 480, d0 = 1, nu >= m: 0, regular on V~ (exact): 0  [1 s]
+m = 5, T = {(-1,-1), (-1,0), (-1,1), (0,0)} (orbit of 4): unknowns 561, d0 = 1, nu >= m: 0, regular on V~ (exact): 0  [1 s]
+m = 5: sums over the 256 characters: d0 = 12, nu >= m: 0, regular on V~ (exact): 0  [16 s]

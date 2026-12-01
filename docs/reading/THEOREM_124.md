@@ -52,7 +52,7 @@ the support, four vectors `X1, X2, S1, S2` and `192(2k − 1)(2l − 1)` cases (
 
 | # | File | What | Time |
 |---|---|---|---|
-| 1 | `NINE_TWO_PRIMES.md` §0 | The results, what the proof uses, why 124 (`5⁴ | 2^{250} + 1`) | 15 min |
+| 1 | `NINE_TWO_PRIMES.md` §0 | The results, what the proof uses, why 124 (`5⁴ \| 2^{250} + 1`) | 15 min |
 | 2 | `NINE_TWO_PRIMES.md` §1 | The set-up: reduction, parametrisation, Step U, the support, the equations | 1 h |
 | 3 | `NINE_TWO_PRIMES.md` §3 | The first step at both places: Lemma FS, Propositions FS2 and A (the heart of the method) | 1–2 h |
 | 4 | `NINE_TWO_PRIMES.md` §4 | The proof of Theorem 124 from §1, §3 and the two computations | 30 min |

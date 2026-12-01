@@ -10,8 +10,8 @@ and **it is not solved here**.
 programs, the reviews and this page) was written by AI models (Claude, made by Anthropic), directed by the
 repository's owner, Drew (`drew2apps`). No person has read any of it. The reviews in `reviews/` are by separate AI
 agents. What the Lean kernel checks does not depend on this; everything else does, and [LEDGER.md](LEDGER.md) says
-which is which. Last release: 0.8.0 (30 November 2026; Zenodo DOI above); it contains runs 13 to 17 (rows so
-marked came after release 0.7.0).
+which is which. Last release: 0.8.1 (1 December 2026; Zenodo DOI above); it contains runs 13 to 18 (rows so
+marked came after release 0.7.0; rows marked 0.8.1 or run 18 are new in 0.8.1).
 
 ## Proved in Lean (tier A)
 
@@ -24,6 +24,7 @@ nine entries are distinct).
 
 | Statement | Lean | File | Since |
 |---|---|---|---|
+| **Start here.** The definition written out (`isMSS_iff`); the nine exclusions of the second-descent chains under one name each (`no_mss_ratio_195_28`, …); the census reduced in Lean to 192 pairs: if a magic square of nine distinct squares has edge ratio `\|b + d\| : \|h + f\| = m : n` (lowest terms, either order, `n < m ≤ 1000`), then `(m, n)` is one of the 192 census pairs that only computation closes (`census_capstone`, `computationOnly192`) | `census_capstone`, `isMSS_iff`, `no_mss_ratio_m_n` | `lean_rank/LeanRank/Headline` (read first), `HeadlineCensus` | 0.8.1 |
 | The nine necessary conditions of the Wikipedia list (entries odd, `≡ 1 (mod 24)`, …); Robertson's three reformulations; the published examples | `IsMSS.odd`, …, `openStatement_iff_three_progressions` | `Basic`, `Primes`, `Residues`, `Statement`, `Progressions`, `Examples`, … | 0.5.0 |
 | `m : n` avoids 484 residue classes at 34 primes; for `m ≤ 1000` it is one of 425 pairs; if the entries are distinct, an edge root exceeds 500 in absolute value | `IsMSS.ratio_ne_of_le_1000`, `IsMSS.edge_root_gt_500` | `G1Census1000`, `G1Size` | 0.5.0 |
 | For 119 of the 425 there is no square; for the other 306, `m² + n²` is a square or twice a square | `IsMSS.ratio_norm_sq_or_two_sq_of_le_1000` | `CoverDescent`, `CoverDescentTable` | 0.6.0 |
@@ -47,7 +48,7 @@ The Lean of run 16 has been built and audited, and reviewed as Lean in run 17 by
 The Lean of run 17 was reviewed as Lean by separate AI agents: the chains at 991:263, 627:364, 719:161 and 440:279, and those at 861:620 and 809:409, 609:200 with the rank 0 of their curve as a hypothesis, by R17M ([reviews/review_r17m.md](reviews/review_r17m.md)); the two full 2-descents that discharge that hypothesis by R17N ([reviews/review_r17n.md](reviews/review_r17n.md)); the 125 census closures by R17O ([reviews/review_r17o.md](reviews/review_r17o.md)). Every counted theorem holds with no hypothesis; the gaps were wording, fixed in run 17; no person has read it.
 Prior art for each row, and what is this repository's part: [NOVELTY.md](NOVELTY.md); nothing is claimed as new.
 
-**Tier C (a written proof with exact computations, not in Lean; run 17, from research round 16):** the curves of geometric genus 0 on the resolution of the surface of 3×3 magic squares of squares are exactly the 256 exceptional curves and the 128 conics of the locus with three distinct entries (Theorem M3-12), so there is no non-constant rational family of magic squares of nine distinct squares over `ℂ`; checked by two AI agents with sympy, PARI and Magma, read by no person ([LEDGER.md](LEDGER.md), section "Round 16"; [experiments/research-pairing/round16_moonshot/](experiments/research-pairing/round16_moonshot/README.md); [reviews/review_m3v.md](reviews/review_m3v.md)). It does not decide whether such a square exists (a square could lie on a curve of genus 1 or outside every curve), and it changes no count.
+**Tier C (a written proof with exact computations, not in Lean; run 17, from research round 16):** the curves of geometric genus 0 on the resolution of the surface of 3×3 magic squares of squares are exactly the 256 exceptional curves and the 128 conics of the locus with three distinct entries (Theorem M3-12), so there is no non-constant rational family of magic squares of nine distinct squares over `ℂ` (that is, no non-constant rational map `ℙ¹ → V`; families are taken up to a common factor); checked by two AI agents with sympy, PARI and Magma, read by no person ([LEDGER.md](LEDGER.md), section "Round 16"; [experiments/research-pairing/round16_moonshot/](experiments/research-pairing/round16_moonshot/README.md); [reviews/review_m3v.md](reviews/review_m3v.md)). It does not decide whether such a square exists (a square could lie on a curve of genus 1 or outside every curve), and it changes no count.
 
 ## The census of edge ratios `m ≤ 1000` (tier B, and nine ratios counted on tier-A rows)
 
@@ -59,7 +60,10 @@ on 29 and 30 November 2026 for (195,28), (223,167), then (991,263), (627,364), (
 release 0.7.0 (422 and 3, 418 and 7 at the intermediate steps). Of the 425:
 268 by an elliptic curve of rank 0; 122 + 18 by Demjanenko–Manin; 6 by four points on a curve of rank 2 or 3; 2 by
 Magma's two-cover descent; 9 in Lean, end to end. 233 of the 425 have a Lean proof; 192 rest on PARI, Sage and Magma
-and on derivations read by no person (`LEDGER.md`, tier B). No ratio of the census is open.
+and on derivations read by no person (`LEDGER.md`, tier B). No ratio of the census is open. Every pair, with its method,
+files, Lean theorem and the tier of its closure, is a row of [docs/CENSUS_TABLE.md](docs/CENSUS_TABLE.md), generated from the
+repository's data by `scripts/census_table.py` and compared by CI; each of the nine Lean closures has a one-page packet in
+[docs/reading/](docs/reading/README.md).
 
 ## Not proved here
 

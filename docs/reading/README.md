@@ -1,4 +1,4 @@
-Written by an AI model (i17c; packet (e) by i17f, packet (f) by i17i), not read by a person.
+Written by an AI model (i17c; packet (e) by i17f, packet (f) by i17i, packet (g) by p18; the nine one-page packets by d18, run 18), not read by a person.
 
 # Reader packets: cover pages for a person asked to check one result
 
@@ -19,6 +19,27 @@ are already in the repository.
 | [(e)](FIVE_CLASS_STEP.md) (a stub) | The five-class local step (`cls_of_entryCls5`) and the exclusions of 991:263, 627:364, 719:161, 440:279 that use it (X9's case split, end to end); counted in the census by the owner's decision of 30 November 2026 | A | `MagicSquareOfSquares/CensusLocalStep5.lean`; `lean_rank/LeanRank/NoMSS991Census.lean`, `NoMSS719Census.lean` | not estimated |
 | [(f)](FULL_DESCENTS_861_809.md) (a stub) | Rank 0 by a full 2-descent over `ℚ × ℚ(i)` and `ℚ × ℚ(√2)`, and the exclusions of 861:620, 809:409, 609:200 that use it, end to end; counted in the census by the owner's third decision of 30 November 2026 (with it no ratio of the census is open) | A | `lean_rank/LeanRank/Descent861.lean`, `Descent809.lean`; `NoMSS861Final.lean`, `NoMSS809Closed.lean` | not estimated |
 | [(d)](THREE_CENTRE_PRIMES.md) | The centre root of a 3×3 magic square of nine distinct squares has three distinct prime factors `≡ 1 (mod 4)` (statement claimed earlier by github.com/uwe-schwarz/magic-squares-of-squares) | A | `MagicSquareOfSquares/NineTwoPrimesFinal.lean` (`centre_three_split`) | about 7 hours |
+| [(g)](M3_12_referee_packet.md) (a referee packet, up to eight pages; p18, run 18) | M3-12: the curves of geometric genus 0 on the minimal resolution of the surface of 3×3 magic squares of squares are the 256 exceptional curves and the 128 conics of the locus with three distinct entries (the conic case was proved earlier by MagicNumbers, by another route) | C | `experiments/research-pairing/round16_moonshot/moonshot_m3_bombieri_lang/MOONSHOT_M3.md` §10 with `ERRATUM_M3.md`; `reviews/review_m3v.md` | not estimated |
+
+## One page per counted Lean closure (run 18)
+
+The nine census ratios counted closed on Lean proofs, one page each (written by agent d18, run 18, 30 November 2026,
+from the Lean files, `docs/SECOND_DESCENT_CHAIN.md`, `LEDGER.md` and the reviews R17L, R17M, R17N): the statement (Lean
+name, words, hypotheses), the chain in at most twelve steps with the Lean name and file of each, the curves with their
+Weierstrass coefficients and how rank 0 is proved, what is trusted, the separate review, and what to check first. Every
+census pair, with its method and the tier of its closure, is in [`docs/CENSUS_TABLE.md`](../CENSUS_TABLE.md).
+
+| Ratio | Counted since | Rank-0 curve, and how | Separate review |
+|---|---|---|---|
+| [195 : 28](ratio_195_28.md) | run 16 | `y² = x(x − 77618)(x − 49729)`; full 2-descent certificate | R17L |
+| [223 : 167](ratio_223_167.md) | run 16 | through its partner 195 : 28 | R17L |
+| [991 : 263](ratio_991_263.md) | run 17 (second decision) | `C991 : y² = x(x − 42978642333)(x + 43697445792)`; full 2-descent certificate | R17M |
+| [627 : 364](ratio_627_364.md) | run 17 (second decision) | through its partner 991 : 263 | R17M |
+| [719 : 161](ratio_719_161.md) | run 17 (second decision) | two curves carried into `y² = x(x² − 179676x + 408405464644)`; 2-isogeny descent | R17M |
+| [440 : 279](ratio_440_279.md) | run 17 (second decision) | through its partner 719 : 161 | R17M |
+| [861 : 620](ratio_861_620.md) | run 17 (third decision) | `y² = x(x² + 2289517201409088004x + 1384466520307932706250913766056326404)`; full 2-descent over `ℚ × ℚ(i)` | R17M, R17N |
+| [809 : 409](ratio_809_409.md) | run 17 (third decision) | `y² = x(x² + 3729952748x + 286616173619549764)`; full 2-descent over `ℚ × ℚ(√2)` | R17M, R17N |
+| [609 : 200](ratio_609_200.md) | run 17 (third decision) | through its partner 809 : 409 | R17M, R17N |
 
 What a reader may assume in every packet: nothing has been read by a person; the reviews named are by separate AI
 agents (`reviews/README.md`); the tiers are those of `LEDGER.md`; prior art is in `NOVELTY.md`. Where a packet says a

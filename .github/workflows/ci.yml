@@ -16,6 +16,12 @@ name: CI
 # commit message contains [full ci]. A green mark on a push without [full ci] therefore says less than a green mark on a
 # full run: the long jobs show as skipped. They do not regenerate everything: OUTPUTS.md lists the committed outputs that no
 # job reruns (the wide runs, the scan beyond 1100, the Magma transcripts and others).
+# Since run 18 (i18) the Lean jobs `build` and `rank` set LEAN_NUM_THREADS=2 (Lean's default is the number of cores, 4
+# here): a build of lean_rank/ that compiled every module with four parallel Lean processes used 13.2 of the runner's
+# 16 GB and all 3 GB of swap (lean-ci run 46524910618), with two 10.8 GB and 1.6 GB (run 46524912129, 7 minutes slower on
+# that full build, no slower for the main library); two lean-ci runs (exit 143 in lake build) and this file's `rank` on
+# 44bf07b (runner lost) had died in such builds. Their steps have timeouts, and scripts/ci_memlog.sh logs the memory
+# every 15 s (the peak is printed at the end of the job, also when it fails).
 # The three actions are pinned by commit hash (the tag is in the comment: lean-action as of 24 November 2026; checkout and
 # setup-python moved on 26 November 2026 from v4 and v5, which run on the deprecated Node 20, to v5.1.0 and v6.3.0, which
 # run on Node 24); Python packages by version.  REPRODUCE.md lists every pin and what is not pinned.
@@ -29,8 +35,13 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      LEAN_NUM_THREADS: '2'
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - name: Memory log in the background (scripts/ci_memlog.sh, every 15 s; its peak is printed by the last step)
+        shell: bash
+        run: nohup bash scripts/ci_memlog.sh loop "$RUNNER_TEMP/mem.txt" > /dev/null 2>&1 &
       - name: Generated Lean files match their generators
         shell: bash
         run: |
@@ -67,7 +78,9 @@ jobs:
           python3 -I -B scripts/census_local_step5/gen_cert5.py | cmp - scripts/census_local_step5/gen_cert5.txt
           git diff --exit-code
       - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+        timeout-minutes: 120
       - name: Axiom audit
+        timeout-minutes: 45
         shell: bash
         run: |
           set -o pipefail
@@ -79,6 +92,7 @@ jobs:
           lake env lean scripts/AuditInternal.lean > internal.txt
           diff <(sort internal.txt) <(sort scripts/audit_internal.txt)
       - name: The count 306 + 119 = 425, and forged certificates are refused
+        timeout-minutes: 30
         shell: bash
         run: |
           set -e -o pipefail
@@ -90,6 +104,12 @@ jobs:
           # `decide +kernel`), SevenTwoPrimesChecks* (`fail_if_success`, and false variants proved false).
           if lake env lean scripts/LocalLawForge.lean > LocalLawForge.txt 2>&1; then echo "forged claims accepted in LocalLawForge"; exit 1; fi
           test "$(sed -n 's/^scripts\/LocalLawForge.lean:\([0-9]*\):[0-9]*: error.*/\1/p' LocalLawForge.txt | tr '\n' ' ')" = "26 29 32 40 43 46 49 53 "
+          # run 18 (REF18, F15): a forged claim must be refused, not broken: no unknown name, recursion limit, timeout or parse error
+          if grep -qE "unknown (identifier|constant|namespace|tactic)|deep recursion|maximum recursion|deterministic\) timeout|unexpected token" LocalLawForge.txt; then echo "LocalLawForge: an error that is not a refusal"; exit 1; fi
+      - name: Memory (the peak of the log)
+        if: always()
+        shell: bash
+        run: bash scripts/ci_memlog.sh summary "$RUNNER_TEMP/mem.txt" | tee -a "$GITHUB_STEP_SUMMARY"
 
   rank:
     # lean_rank/: rank E(Q) >= 2 on the 254 twice-square curves m <= 1000 (UNIFORM_RANK.md, section 7), a sub-project on
@@ -99,12 +119,19 @@ jobs:
     # proofs for both toolchains). The main library stays on v4.33.1.
     runs-on: ubuntu-latest
     timeout-minutes: 240
+    env:
+      LEAN_NUM_THREADS: '2'
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - name: Memory log in the background (scripts/ci_memlog.sh, every 15 s; its peak is printed by the last step)
+        shell: bash
+        run: nohup bash scripts/ci_memlog.sh loop "$RUNNER_TEMP/mem.txt" > /dev/null 2>&1 &
       - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+        timeout-minutes: 150
         with:
           lake-package-directory: lean_rank
       - name: Axioms of every headline theorem (the print-axioms lines replayed by lake build), the checks, forged claims refused
+        timeout-minutes: 60
         shell: bash
         working-directory: lean_rank
         run: |
@@ -164,7 +191,9 @@ jobs:
           # 719:161 and 440:279; NoMSS991Forge, F1-F11, K6's chain at 991:263 and 627:364; i17g: SecondDescent861Forge, F1-F12,
           # K10's chain at 861:620; Descent861Forge, F1-F12, K8's rank 0 of its curve; NoMSS809Forge, F1-F15, K9's chain at 809:409
           # and 609:200 and its closure by K8's rank 0; Descent809Forge, 13 claims, K8's rank 0 over Q x Q(sqrt2); CensusRowsForge F1-F12, CensusTorsionForge T1-T7, CensusIsogForge I1-I5, K7's rank-0 rows;
-          # CensusRowsCensusForge, X1-X15, review r17o's forged claims against K7's rows and their census form)
+          # CensusRowsCensusForge, X1-X15, review r17o's forged claims against K7's rows and their census form; run 18, K11:
+          # HeadlineForge, H1-H12, the census capstone with a pair removed from its list, and the list's checks; review r18h:
+          # R18hForge, G1-G14, a pair moved between the list and the Lean-closed lists, a wrong ratio, order, pairing or count, Nodup dropped)
           for spec in 'RankForge:19 23 27 33' 'FamilyForge:20 24 29 34 42 46 64 71' 'LemmaDForge:25 31 52 57 64' 'LemmaDBridgeForge:25 28' \
               'E1DescentForge:20 25 30 30 35' 'TorsionE1Forge:26 32 35 40 46 50 54' \
               'CensusClosureForge:27 30 35 39 42 45 58 64 72 76 83 91 100' 'CensusClosureAxiomsForge:15' \
@@ -176,12 +205,20 @@ jobs:
               'NoMSS809Forge:34 39 42 49 56 61 68 74 80 86 91 97 102 107 111' 'Descent809Forge:30 35 39 42 45 53 61 69 77 80 83 86 91' \
               'CensusRowsForge:27 30 37 44 57 60 65 69 72 75 83 92' 'CensusTorsionForge:23 29 40 43 51 54 59' \
               'CensusIsogForge:23 28 31 35 38' \
-              'CensusRowsCensusForge:18 21 32 35 40 48 56 59 69 74 79 83 87 91 97'; do
+              'CensusRowsCensusForge:18 21 32 35 40 48 56 59 69 74 79 83 87 91 97' \
+              'HeadlineForge:18 25 32 35 38 41 44 48 52 56 62 65' \
+              'R18hForge:16 19 22 25 30 33 36 42 48 54 60 64 67 69'; do
             f=${spec%%:*}; want=${spec#*:}
             if lake env lean scripts/$f.lean > $f.txt 2>&1; then echo "forged claims accepted in $f"; exit 1; fi
             got=$(sed -n "s/^scripts\/$f.lean:\([0-9]*\):[0-9]*: error.*/\1/p" $f.txt | tr '\n' ' ')
             test "$got" = "$want "
+            # run 18 (REF18, F15): each claim refused, not broken (no unknown name, recursion limit, timeout or parse error)
+            if grep -qE "unknown (identifier|constant|namespace|tactic)|deep recursion|maximum recursion|deterministic\) timeout|unexpected token" $f.txt; then echo "$f: an error that is not a refusal"; exit 1; fi
           done
+      - name: Memory (the peak of the log)
+        if: always()
+        shell: bash
+        run: bash scripts/ci_memlog.sh summary "$RUNNER_TEMP/mem.txt" | tee -a "$GITHUB_STEP_SUMMARY"
 
   quick:
     # On every push: what can be checked in a few minutes.  The transcripts of Magma against the committed outputs, the
@@ -202,6 +239,9 @@ jobs:
       - name: the links check of run 17 (scripts/check_links.py, I17c), every relative Markdown link resolves and MAP.md names every Lean file, docs file and experiments folder
         shell: bash
         run: python3 -I -B scripts/check_links.py
+      - name: the census table of run 18 (scripts/census_table.py, d18), regenerated from the repository's data and compared byte for byte with docs/CENSUS_TABLE.md (under a second)
+        shell: bash
+        run: python3 -I -B scripts/census_table.py | cmp - docs/CENSUS_TABLE.md
       - name: transcript checkers, counts, and a small rerun of each descent program
         shell: bash
         run: |

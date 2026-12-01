@@ -76,3 +76,11 @@ The `m3p/` scripts (sympy, mpmath), each run from `m3p/` in a copy: `as148_lines
 what they compute and their hashes: `reviews/review_m3p.md` §2.3.
 
 `LEDGER.md` row: section "Round 16", M3-12. CI: `research.yml`, job `research17`.
+
+## `p18_retest/` (agent p18, run 18, 30 November 2026)
+
+Written by an AI model (p18), not read by a person. The retest that `../moonshot_m3_bombieri_lang/ERRATUM_M3.md` §3
+called for: the scan M3-S and the last column of §10.3 redone for `m = 2…8`, all 256 characters, with the exact
+regularity criterion along the exceptional curves, with p18's own code; result in the erratum's §5 (the counts of
+the research's `ν ≥ m` scan hold unchanged; only `ω₄`, `ω₄²` are regular). Files, checks and times:
+`p18_retest/README.md`.

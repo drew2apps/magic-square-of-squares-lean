@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
-"""Written by an AI model (i17a, run 17; the second decision of run 17 by i17f, the third by i17i; rule C7 edited by z52, rule C9 added by i17h, run 17), not read by a person.
+"""Written by an AI model (i17a, run 17; the second decision of run 17 by i17f, the third by i17i; rule C7 edited by z52, rule C9 added by i17h, run 17; the check of the capstone's list added by k11, run 18), not read by a person.
 
 The counts check: the moving numbers of the repository (scripts/check_counts_data.json) against
 
   A. the sources they come from: the 425 pairs of G1Census1000.lean, the 119 of CoverDescentTable.lean, the six of
      CensusClosureMSS.lean, the 144 ratios of the batches of CensusRows.lean (K7, run 17), scripts/g1_full/
      open_pairs_1000.txt and dm_closures.txt (the tier-B methods), the seven-square residual file; and what the 425
-     closures rest on (233 with a Lean proof, 192 on computations only); the counts of release 0.7.0 (416 / 9), of
+     closures rest on (233 with a Lean proof, 192 on computations only), and (k11, run 18) the list `computationOnly192`
+     of lean_rank/LeanRank/HeadlineCensus.lean, on which the capstone `LeanRank.Headline.census_capstone` rests: it
+     must be exactly the 192, and its `nineRatios` the nine closures counted on Lean; the counts of release 0.7.0 (416 / 9), of
      run 16 (418 / 7) and of run 17 before its last decision (422 / 3) follow from them by leaving out the closures
      counted by the owner's decisions of run 16 (2) and of run 17 (4, then 3);
   B. the sentences of the current-state files that state them (LEDGER's header and census rows, the census line of
@@ -87,6 +89,26 @@ def lean_list(text, name):
     if not m:
         return None
     return pairs_in(m.group(1))
+
+
+def strip_comments(text):
+    """Lean source without its comments: block comments `/- … -/` (docstrings included; nested ones too, as Lean nests
+    them) and line comments `-- …` (run 18: review r18h, gap G5; nesting after review REF18, F6). A list inside a
+    comment must not be read as the definition."""
+    out, i, depth, n = [], 0, 0, len(text)
+    while i < n:
+        if text.startswith('/-', i):
+            depth, i = depth + 1, i + 2
+        elif depth and text.startswith('-/', i):
+            depth, i = depth - 1, i + 2
+        elif depth == 0 and text.startswith('--', i):
+            j = text.find('\n', i)
+            i = n if j < 0 else j
+        else:
+            if depth == 0:
+                out.append(text[i])
+            i += 1
+    return ''.join(out)
 
 
 def is_sq(x):
@@ -219,6 +241,45 @@ def check_sources(root, D, fail):
     if len(rows) != R['supports'] or sum(l.count('OPEN') for l in rows) != R['sign_patterns']:
         fail('A', R['file'], f'{len(rows)} supports, {sum(l.count("OPEN") for l in rows)} patterns; data '
              f'{R["supports"]}, {R["sign_patterns"]}')
+    return comp, set(two)
+
+
+# ------------------------------------------------------------------------- A2: the list of the capstone (k11, run 18)
+def in_def(text, key, old, new):
+    """Replace the first `old` after the first `key` (for the mutated copies of the negative tests)."""
+    i = text.find(key)
+    if i < 0:
+        return text
+    return text[:i] + text[i:].replace(old, new, 1)
+
+
+def check_headline(root, D, fail, res, text=None):
+    """The list `computationOnly192` of lean_rank/LeanRank/HeadlineCensus.lean, on which the capstone
+    `LeanRank.Headline.census_capstone` rests, is exactly the set of closures that rest on computations only (`comp` of
+    check_sources), with the count of its `computationOnly192_length`; its `nineRatios` are the nine closures counted
+    on a Lean proof by the decisions of runs 16 and 17."""
+    rel = D['sources']['headline_census']
+    if text is None:
+        text = read_or_fail(root, rel, fail, 'A')
+    if res is None:
+        fail('A', rel, 'the census sources were not read, so the list was not compared')
+        return
+    comp, nine = res
+    text = strip_comments(text)
+    lst = lean_list(text, 'computationOnly192')
+    if lst is None:
+        fail('A', rel, 'no computationOnly192 list')
+        return
+    S = set(lst)
+    if len(lst) != len(S) or S != comp or len(lst) != D['breakdown']['computation_only']:
+        fail('A', rel, f'computationOnly192: {len(lst)} pairs ({len(S)} distinct), {len(S - comp)} not on computations '
+             f'only, {len(comp - S)} on computations only missing; data {D["breakdown"]["computation_only"]}')
+    m = re.search(r'theorem computationOnly192_length : computationOnly192\.length = (\d+) :=', text)
+    if not m or int(m.group(1)) != len(lst):
+        fail('A', rel, 'computationOnly192_length does not state the length of the list')
+    nl = lean_list(text, 'nineRatios')
+    if nl is None or len(nl) != len(nine) or set(nl) != nine:
+        fail('A', rel, 'nineRatios is not the set of the nine closures counted on a Lean proof (runs 16 and 17)')
 
 
 # -------------------------------------------------------------------------------------- B: sentences with numbers
@@ -508,7 +569,8 @@ def run(root, D):
 
     def fail(kind, where, what):
         fails.append(f'FAIL {kind}: {where}: {what}')
-    check_sources(root, D, fail)
+    res = check_sources(root, D, fail)
+    check_headline(root, D, fail, res)
     check_statements(root, D, fail)
     nfiles = check_text(root, D, fail)
     return fails, nfiles
@@ -562,6 +624,34 @@ def negative(root, D):
         ('C3', 'LEDGER.md', 'The census: 425 listed, 422 closed, 3 open.', {}),
         ('C8', 'Z.lean', 'Written by an AI model (k8). Experiment, not counted.', {'lean': True, 'closure': True}),
     ]
+    # (k11, run 18) mutated copies of HeadlineCensus.lean: the capstone's list must match the data exactly
+    res = check_sources(root, D, lambda *a: None)
+    try:
+        htext = read(root, D['sources']['headline_census'])
+    except OSError:
+        htext = ''
+    hl = lean_list(htext, 'computationOnly192') or [(0, 0)]
+    first, last = '({}, {})'.format(*hl[0]), '({}, {})'.format(*hl[-1])
+    k = 'def computationOnly192 '
+    hmut = [in_def(htext, k, first + ', ', ''),                                          # a pair removed
+            in_def(htext, k, last + ']', ']'),                                           # the last pair removed
+            in_def(htext, k, first, first + ', (195, 28)'),                              # a pair closed in Lean added
+            in_def(htext, k, first, '(45, 28)'),                                         # replaced by one closed in Lean
+            in_def(htext, 'theorem computationOnly192_length', '= 192', '= 191'),        # a wrong count
+            in_def(htext, 'def nineRatios', ', (809, 409)', '')]                         # one of the nine dropped
+    # (i18, run 18; review r18h, G5) a decoy: the right list inside a comment, a list without its first pair in the code
+    if k in htext:
+        dk = htext.replace(k, '/- ' + k, 1)
+        i0 = dk.index('/- ' + k)
+        i1 = dk.index(']', i0)
+        hmut.append(dk[:i1 + 1] + ' -/\n' + dk[i0 + 3:i1 + 1].replace(first + ', ', '', 1) + dk[i1 + 1:])
+        # (i18, run 18; review REF18, F6) the same inside a nested block comment: /- /- -/ right list -/ wrong list
+        hmut.append(dk[:i0] + '/- /- -/ ' + dk[i0 + 3:i1 + 1] + ' -/\n' + dk[i0 + 3:i1 + 1].replace(first + ', ', '', 1)
+                    + dk[i1 + 1:])
+    for t in hmut:
+        f = []
+        check_headline(root, D, lambda *a: f.append(a), res, text=t)
+        refused += bool(f)
     for kind, path, text, kw in planted:
         f = []
         scan_unit(path, 1, text, D, lambda k, w, s: f.append(k), **kw)
@@ -581,7 +671,7 @@ def negative(root, D):
                  'Before the third decision the census was 425 listed, 422 closed, 3 open; (861,620) was not counted.',
                  'Without the third decision: 422 closed and 3 open.']:
         scan_unit('Z.md', 1, text, D, lambda k, w, s: ok.append(k))
-    return refused, len(tests) + len(planted), not ok
+    return refused, len(tests) + len(planted) + len(hmut), not ok
 
 
 def main(argv):

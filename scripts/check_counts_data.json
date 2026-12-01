@@ -44,6 +44,6 @@
     "census_rows": "lean_rank/LeanRank/CensusRows.lean",
     "open_pairs": "scripts/g1_full/open_pairs_1000.txt",
     "dm_closures": "scripts/g1_full/dm_closures.txt",
-    "declared_theorems": "scripts/declared_theorems.txt"
+    "declared_theorems": "scripts/declared_theorems.txt", "headline_census": "lean_rank/LeanRank/HeadlineCensus.lean"
   }
 }

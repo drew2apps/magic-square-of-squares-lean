@@ -1,4 +1,4 @@
-# Written by an AI model (i17b; the job research17 by i17h), not read by a person.
+# Written by an AI model (i17b; the job research17 by i17h; its p18 lines by i18, run 18), not read by a person.
 name: research
 
 # The experiments: LEDGER.md tiers C and D, not counted in the census. Moved out of ci.yml in run 17 (I17b), as outside
@@ -622,7 +622,7 @@ jobs:
         run: |
           set -e -o pipefail
           export SYMPY_GROUND_TYPES=gmpy
-          pip install -q cypari2==2.2.9 sympy==1.14.0 numpy==2.5.5
+          pip install -q cypari2==2.2.9 sympy==1.14.0 numpy==2.5.5 python-flint==0.9.0
           W="$GITHUB_WORKSPACE"; cd "$W"
           T=$(mktemp -d)
           L8=experiments/l8-hc-extend; L6=experiments/l6-els-sieve; L12=experiments/l12-five-class-step3; Z=experiments/referee_z52
@@ -649,6 +649,11 @@ jobs:
           (cd "$T/m3" && python3 -I -B v4_search.py 37:1 37:2 13:3 | sed -E 's/time [0-9.]+s//' | diff - <(sed -E 's/time [0-9.]+s//' "$M3/v4_search_a.txt"))   # 1 s: rational curves on V over F_37, F_13 without omega_4
           (cd "$T/m3" && python3 -I -B v4b_search_Q.py | diff - "$M3/v4b_search_Q.txt")   # 37 s: the same over Q, small height
           for s in v1c_m4_space v1d_m4_identify; do (cd "$T/m3" && python3 -I -B $s.py | diff - <(tail -n +2 "$M3/$s.txt")); done   # 44 s: the regular subspace of H_4 with the exact criterion is <omega_4>
+          # ---- run 18 (i18, after review REF18): p18's retest (m3_verification/p18_retest, python-flint 0.9.0 for sdx.py), the
+          # three fast scripts, in place (they only read; -B writes no bytecode): the comparison with the research's scan, the
+          # controls of sdx.py, the exact PARI check of the seven orbits with dim H = 1. Dry run by i18 on a fresh copy of the
+          # tree with the pinned versions: byte-identical, no file written, 65 s on 2 shared cores at nice 10.
+          (cd "$M3/p18_retest" && python3 -I -B compare_research.py | diff - compare_research.txt && python3 -I -B controls.py | diff - controls.txt && python3 -I -B twisted_exact_check.py | diff - twisted_exact_check.txt)
           rm -rf "$T"
           cd "$W"
           # no program of this job may rewrite a committed file, or leave a new file

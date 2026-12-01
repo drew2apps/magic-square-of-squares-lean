@@ -1,0 +1,4 @@
+omega_4 (m = 4, T = {}): violated line conditions on cell lines none; exact node conditions violated at none; nu >= m violated at none
+omega_3 (m = 3, T = {(-1,0), (0,-1), (0,1), (1,0)}): violated line conditions on cell lines none; exact node conditions violated at ['(0:-1:1)', '(0:1:1)']; nu >= m violated at ['(0:-1:1)', '(0:1:1)']
+omega_3^2 (m = 6, T = {}): violated line conditions on cell lines none; exact node conditions violated at ['(0:-1:1)', '(0:1:1)']; nu >= m violated at ['(0:-1:1)', '(0:1:1)']
+omega_4 * E / l_(1,0) (m = 4, T = {}): violated line conditions on cell lines [(1, 0)]; exact node conditions violated at ['(1:-1:0)']; nu >= m violated at ['(1:-1:0)']
