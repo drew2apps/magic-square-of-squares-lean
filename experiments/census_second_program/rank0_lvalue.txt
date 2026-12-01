@@ -1,0 +1,63 @@
+# Written by an AI model (h18, run 18), not read by a person. rank0_lvalue.py --check: the records of
+# rank0_lvalue.jsonl (L(E,1) > 0 certified without PARI) against the closing curves of closing_curves_192.tsv.
+40,9 w*K N = 2135280: L(E,1) in [2.011909407984, 2.011909408257], 6873 terms, w = +1, guard passes: certified positive
+49,31 w*f0*f8 N = 2135280: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (40,9) certified above: certified by isogeny
+55,48 w*f0*f8 N = 17368890: L(E,1) in [14.555225340237, 14.555225341162], 19486 terms, w = +1, guard passes: certified positive
+103,7 w*K N = 17368890: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (55,48) certified above: certified by isogeny
+153,104 w*f0*f8 N = 441312690: L(E,1) in [12.472890393581, 12.472890393808], 108349 terms, w = +1, guard passes: certified positive
+257,49 w*K N = 441312690: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (153,104) certified above: certified by isogeny
+80,39 w*K N = 1354800720: L(E,1) in [4.079896870820, 4.079896871657], 185447 terms, w = +1, guard passes: certified positive
+119,41 w*f0*f8 N = 1354800720: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (80,39) certified above: certified by isogeny
+144,17 w*K N = 2419289040: L(E,1) in [2.482366600173, 2.482366600381], 261020 terms, w = +1, guard passes: certified positive
+161,127 w*f0*f8 N = 2419289040: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (144,17) certified above: certified by isogeny
+272,225 w*f0*f8 N = 4205320770: L(E,1) in [5.001231523217, 5.001231524006], 333188 terms, w = +1, guard passes: certified positive
+497,47 w*K N = 4205320770: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (272,225) certified above: certified by isogeny
+105,88 w*K N = 8306704560: L(E,1) in [0.686752915319, 0.686752915530], 492360 terms, w = +1, guard passes: certified positive
+193,17 w*f0*f8 N = 8306704560: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (105,88) certified above: certified by isogeny
+275,252 w*f0*f8 N = 10443817230: L(E,1) in [11.861208754318, 11.861208754735], 542847 terms, w = +1, guard passes: certified positive
+527,23 w*K N = 10443817230: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (275,252) certified above: certified by isogeny
+312,25 w*f0*f8 N = 11806488330: L(E,1) in [4.332041826046, 4.332041826718], 569999 terms, w = +1, guard passes: certified positive
+337,287 w*K N = 11806488330: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (312,25) certified above: certified by isogeny
+168,95 w*f0*f8 N = 14784573930: L(E,1) in [11.924067686975, 11.924067687217], 659875 terms, w = +1, guard passes: certified positive
+263,73 w*K N = 14784573930: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (168,95) certified above: certified by isogeny
+231,160 w*f0*f8 N = 18019942710: L(E,1) in [21.553329742790, 21.553329743069], 727531 terms, w = +1, guard passes: certified positive
+391,71 w*K N = 18019942710: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (231,160) certified above: certified by isogeny
+208,105 w*f0*f8 N = 20506905510: L(E,1) in [12.646552643124, 12.646552643631], 763917 terms, w = +1, guard passes: certified positive
+313,103 w*K N = 20506905510: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (208,105) certified above: certified by isogeny
+364,27 w*K N = 210078763440: L(E,1) in [0.776962981251, 0.776962981482], 2587349 terms, w = +1, guard passes: certified positive
+391,337 w*f0*f8 N = 210078763440: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (364,27) certified above: certified by isogeny
+800,369 w*f0*f8 N = 545975055570: L(E,1) in [1.210914220537, 1.210914220794], 4214639 terms, w = +1, guard passes: certified positive
+391,120 w*f0*f8 N = 664372291170: L(E,1) in [6.438417842278, 6.438417842568], 4646659 terms, w = +1, guard passes: certified positive
+511,271 w*K N = 664372291170: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (391,120) certified above: certified by isogeny
+525,92 w*f0*f8 N = 687776606790: L(E,1) in [9.264421356891, 9.264421357435], 4646659 terms, w = +1, guard passes: certified positive
+617,433 w*K N = 687776606790: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (525,92) certified above: certified by isogeny
+480,31 w*K N = 821079582960: L(E,1) in [0.446806231610, 0.446806232043], 5122961 terms, w = +1, guard passes: certified positive
+511,449 w*f0*f8 N = 821079582960: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (480,31) certified above: certified by isogeny
+840,41 w*K N = 1406092280880: L(E,1) in [3.647387122269, 3.647387122510], 6865322 terms, w = +1, guard passes: certified positive
+881,799 w*f0*f8 N = 1406092280880: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (840,41) certified above: certified by isogeny
+600,481 w*f0*f8 N = 1427464532130: L(E,1) in [5.638250137722, 5.638250138041], 6865322 terms, w = +1, guard passes: certified positive
+713,216 w*f0*f8 N = 1471530119430: L(E,1) in [2.924215120848, 2.924215121406], 6865322 terms, w = +1, guard passes: certified positive
+929,497 w*K N = 1471530119430: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (713,216) certified above: certified by isogeny
+837,116 w*K N = 1927269511440: L(E,1) in [0.293913103270, 0.293913103693], 7947498 terms, w = +1, guard passes: certified positive
+953,721 w*f0*f8 N = 1927269511440: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (837,116) certified above: certified by isogeny
+551,240 w*f0*f8 N = 2443904314530: L(E,1) in [3.972648618021, 3.972648618196], 9200252 terms, w = +1, guard passes: certified positive
+791,311 w*K N = 2443904314530: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (551,240) certified above: certified by isogeny
+855,832 w*K N = 2744047073040: L(E,1) in [13.899300082793, 13.899300083051], 9660274 terms, w = +1, guard passes: certified positive
+816,287 w*K N = 5139152573520: L(E,1) in [7.760008369275, 7.760008370031], 12945756 terms, w = +1, guard passes: certified positive
+825,232 w*f0*f8 N = 5140702133490: L(E,1) in [3.025886000697, 3.025886001456], 12945756 terms, w = +1, guard passes: certified positive
+624,407 w*f0*f8 N = 5291315819790: L(E,1) in [9.301799335029, 9.301799335250], 13593053 terms, w = +1, guard passes: certified positive
+999,320 w*K N = 8342630787120: L(E,1) in [0.025855752020, 0.025855752925], 16522482 terms, w = +1, guard passes: certified positive
+756,533 w*K N = 9523487042160: L(E,1) in [0.386234882337, 0.386234882645], 18216056 terms, w = +1, guard passes: certified positive
+528,455 w*K N = 12015849365520: L(E,1) in [0.893442416705, 0.893442417390], 20083221 terms, w = +1, guard passes: certified positive
+983,73 w*f0*f8 N = 12015849365520: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (528,455) certified above: certified by isogeny
+456,217 w*K N = 16075293667440: L(E,1) in [3.135070019691, 3.135070020459], 23248869 terms, w = +1, guard passes: certified positive
+673,239 w*f0*f8 N = 16075293667440: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (456,217) certified above: certified by isogeny
+728,615 w*f0*f8 N = 16188024781110: L(E,1) in [7.305722866209, 7.305722867085], 23248869 terms, w = +1, guard passes: certified positive
+924,43 w*K N = 25048085037360: L(E,1) in [0.060287375387, 0.060287375811], 29672156 terms, w = +1, guard passes: certified positive
+967,881 w*f0*f8 N = 25048085037360: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (924,43) certified above: certified by isogeny
+952,495 w*f0*f8 N = 27864121452090: L(E,1) in [25.235834145769, 25.235834146297], 31155773 terms, w = +1, guard passes: certified positive
+663,616 w*K N = 44436640488240: L(E,1) in [0.640493976618, 0.640493977067], 39763590 terms, w = +1, guard passes: certified positive
+805,348 w*f0*f8 N = 64727708060190: L(E,1) in [2.493447143775, 2.493447144190], 48332932 terms, w = +1, guard passes: certified positive
+651,260 w*K N = 169054789853040: L(E,1) in [0.244473347278, 0.244473347776], 78729374 terms, w = +1, guard passes: certified positive
+911,391 w*f0*f8 N = 169054789853040: an exact chain of 2 rational 2-isogenies (Velu) from the curve of (651,260) certified above: certified by isogeny
+certified: 60 of 60 pairs (36 classes of 36); not reached: 0

@@ -1,0 +1,3 @@
+# Written by an AI model (x9k, run 18), not read by a person. torsion_check.py: global.py torsion_w + classify_t
+curve 1470 (6557,324) w*f0*f8: torsion order 16, w-values ['None', '-104976/42994249', '-166/6399', '6723/158', '1', '-1', '-6399/166', '158/6723', '0', '-42994249/104976', '-6399/166', '158/6723', '1', '-1', '-166/6399', '6723/158'], rational t ['-1', '0', '1', 'inf'], verdicts ['degenerate', 'no'] -> closes given rank 0
+curve 1548 (6881,6233) w*K: torsion order 4, w-values ['None', '1', '0', '1'], rational t ['-1', '0', '1', 'inf'], verdicts ['degenerate', 'no'] -> closes given rank 0

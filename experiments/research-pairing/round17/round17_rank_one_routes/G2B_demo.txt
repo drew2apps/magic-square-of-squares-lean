@@ -1,0 +1,94 @@
+Written by an AI model, not read by a person.
+G2B_demo.py: route G2B-V in exact arithmetic (routines of ea_dm.py).
+pair (56, 5): square-type ratio (3111, 560), k = 3161;  V: Y^2 = X (X + 19356642)(X + 627200),  G = (627200, 3965158400)
+  (2) torsion V[2] = Z/2 x Z/2 exactly (gcd of #V(F_q) = 4 over 160 good primes 17 <= q < 1000)
+  (3) complete 2-descent: dim Sel^2 = 3; Cassels-Tate pairing of rank 0 => rank <= 1; Kummer image of G outside that of V[2] => rank >= 1
+  (4) 8.30075 <= hhat(G) <= 8.30570 (2^7 G exact; B <= 44.535, U <= 36.694 on this model)
+  (5) minimal model [0, -1, 0, -120977494497921, 510286342539967406721]; m = lcm(12, n_p) = 12; no x = a/e^2 with |a|, e^2 <= 348 is a point => G = k G1 + T with k <= 100
+  (6) G saturated at 2 and at every odd prime <= 97 (auxiliary primes up to 1667) => V(Q) = <G> + V[2]: (H1) holds
+  (7) K = (B + U + 2 log max(m, n))/hhat(G) <= 11.724  (threshold 16): (H2) holds
+      listing of a G + T, |a| <= 5: t with X = 2 n^2 t^2: [('1', 'degenerate'), ('194842763757460551/384127604755600720', 'no'), ('3111/560', 'no'), ('35623391509083719218414793863587911923355234169/21408086022590768660291071589081456695664650160', 'no'), ('38228725040340658321948342123359744099401161/11450784798805438514437413649497882328304479', 'no'), ('685942151349287/62630268003041', 'no')]
+  => by G2B-1 every rational t with F0, F8, F4 squares at (3111, 560) is t = +-1 (degenerate); the partner (3671, 2551) is closed with it (Lean partner_forms)
+pair (25, 24): square-type ratio (1200, 49), k = 1201;  V: Y^2 = X (X + 2880000)(X + 4802),  G = (4802, 11534404)
+  (2) torsion V[2] = Z/2 x Z/2 exactly (gcd of #V(F_q) = 4 over 162 good primes 17 <= q < 1000)
+  (3) complete 2-descent: dim Sel^2 = 3; Cassels-Tate pairing of rank 0 => rank <= 1; Kummer image of G outside that of V[2] => rank >= 1
+  (4) 7.25761 <= hhat(G) <= 7.26205 (2^7 G exact; B <= 39.764, U <= 32.868 on this model)
+  (5) minimal model [0, -1, 0, -2760197766401, 1765040026122886401]; m = lcm(12, n_p) = 24; no x = a/e^2 with |a|, e^2 <= 2083 is a point => G = k G1 + T with k <= 100
+  (6) G saturated at 2 and at every odd prime <= 97 (auxiliary primes up to 1223) => V(Q) = <G> + V[2]: (H1) holds
+  (7) K = (B + U + 2 log max(m, n))/hhat(G) <= 11.962  (threshold 16): (H2) holds
+      listing of a G + T, |a| <= 5: t with X = 2 n^2 t^2: [('1', 'degenerate'), ('1200/49', 'no'), ('14549768635199/2038985246393', 'no'), ('2446782295671600/712938663124751', 'no'), ('3272424035115721972661122894826820529200/18052944218819165953652640084228462465649', 'no'), ('368427433037125835788829389474050254401/2727020029263101643884269079022350441', 'no')]
+  => by G2B-1 every rational t with F0, F8, F4 squares at (1200, 49) is t = +-1 (degenerate); the partner (1249, 1151) is closed with it (Lean partner_forms)
+pair (73, 40): square-type ratio (5840, 3729), k = 6929;  V: Y^2 = X (X + 68211200)(X + 27810882),  G = (27810882, 385403202756)
+  (2) torsion V[2] = Z/2 x Z/2 exactly (gcd of #V(F_q) = 4 over 160 good primes 17 <= q < 1000)
+  (3) complete 2-descent: dim Sel^2 = 3; Cassels-Tate pairing of rank 0 => rank <= 1; Kummer image of G outside that of V[2] => rank >= 1
+  (4) 9.17492 <= hhat(G) <= 9.18024 (2^7 G exact; B <= 47.810, U <= 39.401 on this model)
+  (5) minimal model [0, -1, 0, -1176399776259841, 4862835149445452087041]; m = lcm(12, n_p) = 12; no x = a/e^2 with |a|, e^2 <= 105 is a point => G = k G1 + T with k <= 100
+  (6) G saturated at 2 and at every odd prime <= 97 (auxiliary primes up to 1867) => V(Q) = <G> + V[2]: (H1) holds
+  (7) K = (B + U + 2 log max(m, n))/hhat(G) <= 11.396  (threshold 16): (H2) holds
+      listing of a G + T, |a| <= 5: t with X = 2 n^2 t^2: [('1', 'degenerate'), ('12691516455811519/4932871160167367', 'no'), ('253028607349673028954208311831439443012712381759/850357027223806752444241419239297614642644631319', 'no'), ('28807967575377423280/47326664863721154351', 'no'), ('4966085038987031434274369888357498069513044646902960/943543676806930724970242794819437682994404471579311', 'no'), ('5840/3729', 'no')]
+  => by G2B-1 every rational t with F0, F8, F4 squares at (5840, 3729) is t = +-1 (degenerate); the partner (9569, 2111) is closed with it (Lean partner_forms)
+pair (104, 33): square-type ratio (9727, 6864), k = 11905;  V: Y^2 = X (X + 189229058)(X + 94228992),  G = (94228992, 2243592299520)
+  (2) torsion V[2] = Z/2 x Z/2 exactly (gcd of #V(F_q) = 4 over 157 good primes 17 <= q < 1000)
+  (3) complete 2-descent: dim Sel^2 = 5; Cassels-Tate pairing of rank 2 => rank <= 1; Kummer image of G outside that of V[2] => rank >= 1
+  (4) 9.72041 <= hhat(G) <= 9.72602 (2^7 G exact; B <= 50.415, U <= 41.498 on this model)
+  (5) minimal model [0, -1, 0, -8951958644151297, 2300860191031892071425]; m = lcm(12, n_p) = 12; no x = a/e^2 with |a|, e^2 <= 103 is a point => G = k G1 + T with k <= 100
+  (6) G saturated at 2 and at every odd prime <= 97 (auxiliary primes up to 1997) => V(Q) = <G> + V[2]: (H1) holds
+  (7) K = (B + U + 2 log max(m, n))/hhat(G) <= 11.345  (threshold 16): (H2) holds
+      listing of a G + T, |a| <= 5: t with X = 2 n^2 t^2: [('1', 'degenerate'), ('105020746433032711/51163679516570111', 'no'), ('255936351053075212949714411235475788679127207081431/583281274119448163734985647832872147275931430917631', 'no'), ('497669110657677469697/720862403516336528304', 'no'), ('5673576953359872288650205396470347376552985028535796737/1756747113628308261686839718720305813493529149406942384', 'no'), ('9727/6864', 'no')]
+  => by G2B-1 every rational t with F0, F8, F4 squares at (9727, 6864) is t = +-1 (degenerate); the partner (16591, 2863) is closed with it (Lean partner_forms)
+pair (104, 61): square-type ratio (12688, 7095), k = 14537;  V: Y^2 = X (X + 321970688)(X + 100678050),  G = (100678050, 2927113625700)
+  (2) torsion V[2] = Z/2 x Z/2 exactly (gcd of #V(F_q) = 4 over 156 good primes 17 <= q < 1000)
+  (3) complete 2-descent: dim Sel^2 = 5; Cassels-Tate pairing of rank 2 => rank <= 1; Kummer image of G outside that of V[2] => rank >= 1
+  (4) 9.90858 <= hhat(G) <= 9.91432 (2^7 G exact; B <= 51.646, U <= 42.452 on this model)
+  (5) minimal model [0, -1, 0, -27128604219332481, 1025713430376198813540225]; m = lcm(12, n_p) = 12; no x = a/e^2 with |a|, e^2 <= 116 is a point => G = k G1 + T with k <= 100
+  (6) G saturated at 2 and at every odd prime <= 97 (auxiliary primes up to 1801) => V(Q) = <G> + V[2]: (H1) holds
+  (7) K = (B + U + 2 log max(m, n))/hhat(G) <= 11.404  (threshold 16): (H2) holds
+      listing of a G + T, |a| <= 5: t with X = 2 n^2 t^2: [('1', 'degenerate'), ('12688/7095', 'no'), ('259918402004133727/72860293645352039', 'no'), ('617719120397864703362517049977157815262029289179679/5684354331574860342739519496041530228364585153449719', 'no'), ('72123087759021828028679023365774935537489856426970034672/4382717159222850070357058469587934699284097806729822505', 'no'), ('924451405772226670832/1844121062219328793065', 'no')]
+  => by G2B-1 every rational t with F0, F8, F4 squares at (12688, 7095) is t = +-1 (degenerate); the partner (19783, 5593) is closed with it (Lean partner_forms)
+pair (113, 48): square-type ratio (10848, 10465), k = 15073;  V: Y^2 = X (X + 235358208)(X + 219032450),  G = (219032450, 6602952237700)
+  (2) torsion V[2] = Z/2 x Z/2 exactly (gcd of #V(F_q) = 4 over 159 good primes 17 <= q < 1000)
+  (3) complete 2-descent: dim Sel^2 = 3; Cassels-Tate pairing of rank 0 => rank <= 1; Kummer image of G outside that of V[2] => rank >= 1
+  (4) 9.96391 <= hhat(G) <= 9.96963 (2^7 G exact; B <= 51.380, U <= 42.299 on this model)
+  (5) minimal model [0, -1, 0, -17272538433374721, -858596793345578675385855]; m = lcm(12, n_p) = 12; no x = a/e^2 with |a|, e^2 <= 242 is a point => G = k G1 + T with k <= 100
+  (6) G saturated at 2 and at every odd prime <= 97 (auxiliary primes up to 1663) => V(Q) = <G> + V[2]: (H1) holds
+  (7) K = (B + U + 2 log max(m, n))/hhat(G) <= 11.267  (threshold 16): (H2) holds
+      listing of a G + T, |a| <= 5: t with X = 2 n^2 t^2: [('1', 'degenerate'), ('10848/10465', 'no'), ('213822509404073087/198985965564135559', 'no'), ('2158599754439742544032/2237652560913624855455', 'no'), ('8465982786081823602583298308107710049015562523821439/9098059486099016872229846323966380974272601445851479', 'no'), ('98695749305202135029949372922387300808909180484596844192/88596509856346284001034216794347185662947861811791359135', 'no')]
+  => by G2B-1 every rational t with F0, F8, F4 squares at (10848, 10465) is t = +-1 (degenerate); the partner (21313, 383) is closed with it (Lean partner_forms)
+pair (119, 8): square-type ratio (14097, 1904), k = 14225;  V: Y^2 = X (X + 397450818)(X + 7250432),  G = (7250432, 206274790400)
+  (2) torsion V[2] = Z/2 x Z/2 exactly (gcd of #V(F_q) = 4 over 157 good primes 17 <= q < 1000)
+  (3) complete 2-descent: dim Sel^2 = 5; Cassels-Tate pairing of rank 2 => rank <= 1; Kummer image of G outside that of V[2] => rank >= 1
+  (4) 9.78559 <= hhat(G) <= 9.79138 (2^7 G exact; B <= 52.086, U <= 42.731 on this model)
+  (5) minimal model [0, -1, 0, -51712677121267457, 4521127411262579073791745]; m = lcm(12, n_p) = 12; no x = a/e^2 with |a|, e^2 <= 475 is a point => G = k G1 + T with k <= 100
+  (6) G saturated at 2 and at every odd prime <= 97 (auxiliary primes up to 1103) => V(Q) = <G> + V[2]: (H1) holds
+  (7) K = (B + U + 2 log max(m, n))/hhat(G) <= 11.642  (threshold 16): (H2) holds
+      listing of a G + T, |a| <= 5: t with X = 2 n^2 t^2: [('1', 'degenerate'), ('14097/1904', 'no'), ('2728723063132107836230377190835790224991606062614249/432655130559778364922674106261336670512034414290751', 'no'), ('283633600407607751/32195567521757249', 'no'), ('453860915354211939153/540038375176085157904', 'no'), ('6099139375501195610314936875966063044208149138256716847/5195488712203533320182638171351344588384017943217530096', 'no')]
+  => by G2B-1 every rational t with F0, F8, F4 squares at (14097, 1904) is t = +-1 (degenerate); the partner (16001, 12193) is closed with it (Lean partner_forms)
+pair (120, 71): square-type ratio (17040, 9359), k = 19441;  V: Y^2 = X (X + 580723200)(X + 175181762),  G = (175181762, 6811417270084)
+  (2) torsion V[2] = Z/2 x Z/2 exactly (gcd of #V(F_q) = 4 over 160 good primes 17 <= q < 1000)
+  (3) complete 2-descent: dim Sel^2 = 5; Cassels-Tate pairing of rank 2 => rank <= 1; Kummer image of G outside that of V[2] => rank >= 1
+  (4) 10.19813 <= hhat(G) <= 10.20403 (2^7 G exact; B <= 53.116, U <= 43.626 on this model)
+  (5) minimal model [0, -1, 0, -88731990448462081, 6360677186764219120154881]; m = lcm(12, n_p) = 24; no x = a/e^2 with |a|, e^2 <= 183 is a point => G = k G1 + T with k <= 100
+  (6) G saturated at 2 and at every odd prime <= 97 (auxiliary primes up to 1709) => V(Q) = <G> + V[2]: (H1) holds
+  (7) K = (B + U + 2 log max(m, n))/hhat(G) <= 11.397  (threshold 16): (H2) holds
+      listing of a G + T, |a| <= 5: t with X = 2 n^2 t^2: [('1', 'degenerate'), ('15151124136150660515153054958286080227722637993661119/183405148608489950520855417894393441991499124981117079', 'no'), ('17040/9359', 'no'), ('3125223732288668756875376320920464251535145089678235026160/141799370790234031761317441354599424851256168982674412721', 'no'), ('3812283573270160324080/7831865131881338833201', 'no'), ('836827132373259839/223725561811629127', 'no')]
+  => by G2B-1 every rational t with F0, F8, F4 squares at (17040, 9359) is t = +-1 (degenerate); the partner (26399, 7681) is closed with it (Lean partner_forms)
+pair (321, 64): square-type ratio (98945, 41088), k = 107137;  V: Y^2 = X (X + 19580226050)(X + 3376447488),  G = (3376447488, 723484909043712)
+  (2) torsion V[2] = Z/2 x Z/2 exactly (gcd of #V(F_q) = 4 over 157 good primes 17 <= q < 1000)
+  (3) the repository's exact descent REFUSES (('no local point found', 2): its search for a local point fails; a refusal, not a counterexample).
+      Replaced by PARI: ellrank upper bound 1 (2-descent and Cassels pairing inside PARI, not checked here); rank >= 1 and 2-saturation of G: by hand (class (2, 2, 1), G2B-1 step 1)
+  (4) 11.88503 <= hhat(G) <= 11.89189 (2^7 G exact; B <= 61.868, U <= 50.599 on this model)
+  (5) minimal model [0, -1, 0, -109558014915775150081, 390274736628422263970027649025]; m = lcm(12, n_p) = 12; no x = a/e^2 with |a|, e^2 <= 156 is a point => G = k G1 + T with k <= 100
+  (6) G saturated at 2 and at every odd prime <= 97 (auxiliary primes up to 1693) => V(Q) = <G> + V[2]: (H1) holds
+  (7) K = (B + U + 2 log max(m, n))/hhat(G) <= 11.398  (threshold 16): (H2) holds
+      listing of a G + T, |a| <= 5: t with X = 2 n^2 t^2: [('1', 'degenerate'), ('10600595187176583669869415503448505291612998842641582162887654006655/1577923306546683871801376253486815975518587934141293942544342758528', 'no'), ('38403507266031052175851252275282709684545072384669342448995881/107136239195275998482686497583996212962888461697322574792942079', 'no'), ('833353104538603832839/89383395478849648127', 'no'), ('8844040065654778433926015/34240812359282154283688832', 'no'), ('98945/41088', 'no')]
+  => by G2B-1 every rational t with F0, F8, F4 squares at (98945, 41088) is t = +-1 (degenerate); the partner (140033, 57857) is closed with it (Lean partner_forms) GIVEN PARI's rank bound (the exact certificate was refused)
+pair (329, 16): square-type ratio (107985, 10528), k = 108497;  V: Y^2 = X (X + 23321520450)(X + 221677568),  G = (221677568, 48102702190592)
+  (2) torsion V[2] = Z/2 x Z/2 exactly (gcd of #V(F_q) = 4 over 157 good primes 17 <= q < 1000)
+  (3) complete 2-descent: dim Sel^2 = 3; Cassels-Tate pairing of rank 0 => rank <= 1; Kummer image of G outside that of V[2] => rank >= 1
+  (4) 11.79836 <= hhat(G) <= 11.80526 (2^7 G exact; B <= 62.264, U <= 50.871 on this model)
+  (5) minimal model [0, -1, 0, -179590866369501443841, 926063518862554468113380136705]; m = lcm(12, n_p) = 12; no x = a/e^2 with |a|, e^2 <= 679 is a point => G = k G1 + T with k <= 100
+  (6) G saturated at 2 and at every odd prime <= 97 (auxiliary primes up to 1427) => V(Q) = <G> + V[2]: (H1) holds
+  (7) K = (B + U + 2 log max(m, n))/hhat(G) <= 11.554  (threshold 16): (H2) holds
+      listing of a G + T, |a| <= 5: t with X = 2 n^2 t^2: [('1', 'degenerate'), ('107551955935633336747327090750402205860967593571472224704894441/7697603946960145139822546315895704532718170906655744954310719', 'no'), ('107985/10528', 'no'), ('13278125813372617278623505/10156631777717323746801632', 'no'), ('831225762212491272923737663921997653965571685355220618891242991215/1132306992090347769275859611420234423304266825120459581693128674848', 'no'), ('964725662777101419719/122962687534126196033', 'no')]
+  => by G2B-1 every rational t with F0, F8, F4 squares at (107985, 10528) is t = +-1 (degenerate); the partner (118513, 97457) is closed with it (Lean partner_forms)
+# matches

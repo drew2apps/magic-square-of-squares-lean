@@ -10,6 +10,11 @@ The source write-up is `R16/moonshot_m3_bombieri_lang/MOONSHOT_M3.md` §10 (kept
 `LEDGER.md` (a written proof whose computational steps were recomputed exactly by two AI agents other than its
 author); no person has read it.
 
+*Added in release 0.8.2 (run 19, i19, an AI model; not read by a person):* the paper written from this proof is posted
+on aiXiv as aiXiv:2612.00004v1, <https://aixiv.online/abs/2612.00004> (not peer reviewed; not in this release; its numbering differs from this packet's). Some of its algebra
+and finite computations are kernel-checked in Lean (`LEDGER.md`, section "Round 16", the row on M3-12's Lean check, in
+the wording of the review REFK13); the geometry is not, and the theorem stays tier C.
+
 ## 1. The statement
 
 **Surface.** Index the cells of a 3×3 square by `(i, j) ∈ {−1, 0, 1}²` and write every 3×3 magic square (rows,

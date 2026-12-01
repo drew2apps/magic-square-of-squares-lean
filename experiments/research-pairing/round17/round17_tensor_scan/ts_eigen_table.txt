@@ -1,0 +1,15 @@
+Written by an AI model, not read by a person.
+Full computations (degree, eigenspace: prime -> unknowns, dim H, node conditions, rank, regular dimension):
+  m = 24, (+,+): 4 primes [67108739, 67108757, 67108763, 67108859]; all rows equal: True; unknowns 7387, dim H 343, node conditions 5490, rank 334, regular dimension [9]
+  m = 24, (+,-): 3 primes [67108757, 67108763, 67108859]; all rows equal: True; unknowns 7074, dim H 333, node conditions 5328, rank 332, regular dimension [1]
+  m = 24, (-,+): 3 primes [67108757, 67108763, 67108859]; all rows equal: True; unknowns 7362, dim H 333, node conditions 5304, rank 332, regular dimension [1]
+  m = 24, (-,-): 3 primes [67108757, 67108763, 67108859]; all rows equal: True; unknowns 7074, dim H 336, node conditions 5167, rank 333, regular dimension [3]
+  m = 25, (-,-): 1 primes [67108763]; all rows equal: True; unknowns 7488, dim H 372, node conditions 4887, rank 372, regular dimension [0]
+  m = 26, (+,+): 1 primes [67108763]; all rows equal: True; unknowns 9328, dim H 438, node conditions 5769, rank 424, regular dimension [14]
+  m = 24: all four eigenspaces: dim H = 1345, regular dimension modulo p = 14; least number of primes per eigenspace: 3
+Support-restricted computations (eigenspace: primes; dimension found = dimension expected):
+  m = 24, (+,+): primes [67108753, 67108859]: True
+  m = 24, (+,-): primes [67108721, 67108729, 67108739, 67108747, 67108753]: True
+  m = 24, (-,+): primes [67108729, 67108739, 67108747, 67108753]: True
+  m = 24, (-,-): primes [67108729, 67108747, 67108753]: True
+# matches

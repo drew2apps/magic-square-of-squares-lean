@@ -104,8 +104,10 @@ jobs:
           # `decide +kernel`), SevenTwoPrimesChecks* (`fail_if_success`, and false variants proved false).
           if lake env lean scripts/LocalLawForge.lean > LocalLawForge.txt 2>&1; then echo "forged claims accepted in LocalLawForge"; exit 1; fi
           test "$(sed -n 's/^scripts\/LocalLawForge.lean:\([0-9]*\):[0-9]*: error.*/\1/p' LocalLawForge.txt | tr '\n' ' ')" = "26 29 32 40 43 46 49 53 "
-          # run 18 (REF18, F15): a forged claim must be refused, not broken: no unknown name, recursion limit, timeout or parse error
-          if grep -qE "unknown (identifier|constant|namespace|tactic)|deep recursion|maximum recursion|deterministic\) timeout|unexpected token" LocalLawForge.txt; then echo "LocalLawForge: an error that is not a refusal"; exit 1; fi
+          # run 18 (REF18, F15): a forged claim must be refused, not broken: no unknown name, recursion limit, timeout or parse error;
+          # run 19 (REFK13, H1): nor an ambiguous name, a failed instance synthesis or a non-function applied ("(kernel) application
+          # type mismatch" stays a refusal: it is how `decide +kernel` rejects a false claim)
+          if grep -qE "unknown (identifier|constant|namespace|tactic)|deep recursion|maximum recursion|deterministic\) timeout|unexpected token|[Aa]mbiguous|failed to synthesize|function expected" LocalLawForge.txt; then echo "LocalLawForge: an error that is not a refusal"; exit 1; fi
       - name: Memory (the peak of the log)
         if: always()
         shell: bash
@@ -186,6 +188,12 @@ jobs:
           lake env lean scripts/CensusRowsChecks.lean
           lake env lean scripts/CensusTorsionChecks.lean
           lake env lean scripts/CensusIsogChecks.lean
+          # run 18 (k12): the non-vacuity controls of the general checker QuadCert over Q x Q(sqrt D) (C1-C6: the surviving and
+          # trivial classes of 809 and 861 pass every stage-2 test, the norms of eta, finrank_E861/finrank_E809 definitionally
+          # equal to K8's, (0, 0) on both curves, the survivor of QuadCertDm1 passes the prime-power test): every example must compile
+          lake env lean scripts/QuadCertChecks.lean
+          # run 19 (K13, REFK13): the non-vacuity controls of the M3-12 modules (C1-C7, P1-P2)
+          lake env lean scripts/M3IdentitiesChecks.lean
           # each forged claim fails, at its own line, and nothing else fails (run 16, K2: SecondDescent195Forge, F1-F8; run 17,
           # i17d: NoMSS195CensusForge, F1-F8, the census forms of NoMSS195Census; i17e: NoMSS719Forge, F1-F10, K5's chain at
           # 719:161 and 440:279; NoMSS991Forge, F1-F11, K6's chain at 991:263 and 627:364; i17g: SecondDescent861Forge, F1-F12,
@@ -193,7 +201,9 @@ jobs:
           # and 609:200 and its closure by K8's rank 0; Descent809Forge, 13 claims, K8's rank 0 over Q x Q(sqrt2); CensusRowsForge F1-F12, CensusTorsionForge T1-T7, CensusIsogForge I1-I5, K7's rank-0 rows;
           # CensusRowsCensusForge, X1-X15, review r17o's forged claims against K7's rows and their census form; run 18, K11:
           # HeadlineForge, H1-H12, the census capstone with a pair removed from its list, and the list's checks; review r18h:
-          # R18hForge, G1-G14, a pair moved between the list and the Lean-closed lists, a wrong ratio, order, pairing or count, Nodup dropped)
+          # R18hForge, G1-G14, a pair moved between the list and the Lean-closed lists, a wrong ratio, order, pairing or count, Nodup dropped; run 18, k12:
+          # QuadCertForge, F1-F17, forged certificates against the general checker QuadCert;
+          # run 19, K13: M3IdentitiesForge, F1-F26 and review REFK13's R1-R12, the identities and finite facts of M3-12)
           for spec in 'RankForge:19 23 27 33' 'FamilyForge:20 24 29 34 42 46 64 71' 'LemmaDForge:25 31 52 57 64' 'LemmaDBridgeForge:25 28' \
               'E1DescentForge:20 25 30 30 35' 'TorsionE1Forge:26 32 35 40 46 50 54' \
               'CensusClosureForge:27 30 35 39 42 45 58 64 72 76 83 91 100' 'CensusClosureAxiomsForge:15' \
@@ -207,13 +217,16 @@ jobs:
               'CensusIsogForge:23 28 31 35 38' \
               'CensusRowsCensusForge:18 21 32 35 40 48 56 59 69 74 79 83 87 91 97' \
               'HeadlineForge:18 25 32 35 38 41 44 48 52 56 62 65' \
-              'R18hForge:16 19 22 25 30 33 36 42 48 54 60 64 67 69'; do
+              'R18hForge:16 19 22 25 30 33 36 42 48 54 60 64 67 69' \
+              'QuadCertForge:18 21 26 31 34 37 40 43 46 50 56 62 67 70 77 80 85' \
+              'M3IdentitiesForge:26 29 32 35 38 41 44 47 50 53 56 59 62 65 68 71 74 77 80 83 86 89 92 95 98 101 106 109 112 115 118 121 124 127 130 133 136 139'; do
             f=${spec%%:*}; want=${spec#*:}
             if lake env lean scripts/$f.lean > $f.txt 2>&1; then echo "forged claims accepted in $f"; exit 1; fi
             got=$(sed -n "s/^scripts\/$f.lean:\([0-9]*\):[0-9]*: error.*/\1/p" $f.txt | tr '\n' ' ')
             test "$got" = "$want "
-            # run 18 (REF18, F15): each claim refused, not broken (no unknown name, recursion limit, timeout or parse error)
-            if grep -qE "unknown (identifier|constant|namespace|tactic)|deep recursion|maximum recursion|deterministic\) timeout|unexpected token" $f.txt; then echo "$f: an error that is not a refusal"; exit 1; fi
+            # run 18 (REF18, F15): each claim refused, not broken (no unknown name, recursion limit, timeout or parse error);
+            # run 19 (REFK13, H1): nor an ambiguous name, a failed instance synthesis or a non-function applied
+            if grep -qE "unknown (identifier|constant|namespace|tactic)|deep recursion|maximum recursion|deterministic\) timeout|unexpected token|[Aa]mbiguous|failed to synthesize|function expected" $f.txt; then echo "$f: an error that is not a refusal"; exit 1; fi
           done
       - name: Memory (the peak of the log)
         if: always()
@@ -242,6 +255,12 @@ jobs:
       - name: the census table of run 18 (scripts/census_table.py, d18), regenerated from the repository's data and compared byte for byte with docs/CENSUS_TABLE.md (under a second)
         shell: bash
         run: python3 -I -B scripts/census_table.py | cmp - docs/CENSUS_TABLE.md
+      - name: the closing curves and second programs of run 18 (h18; experiments/census_second_program/README.md), every model of scripts/g1_full/closing_curves_192.tsv rebuilt from (m, n), and the committed Magma transcript, own 2-descent and exact L-value records re-checked against the curves (the records, not the series), forged transcripts refused, and the torsion step of the 60 rank-0 closures rerun without PARI (pure Python and sympy, no Magma, no PARI; about two minutes)
+        shell: bash
+        run: pip install -q sympy==1.14.0 && python3 -I -B scripts/g1_full/closing_curves_192.py && python3 -I -B experiments/census_second_program/check_second_program.py && python3 -I -B experiments/census_second_program/check_second_program.py --negative && python3 -I -B experiments/census_second_program/rank0_torsion.py
+      - name: the extended census table of run 18 (x9k; experiments/census-extended/README.md, not counted), rebuilt from its committed inputs (curves, the Magma transcript, routes) and compared with the committed table and files, then 19 forged inputs that must be refused (pure Python, no Magma, no PARI; seconds)
+        shell: bash
+        run: python3 -I -B experiments/census-extended/build_table.py && python3 -I -B experiments/census-extended/build_table.py --negative
       - name: transcript checkers, counts, and a small rerun of each descent program
         shell: bash
         run: |

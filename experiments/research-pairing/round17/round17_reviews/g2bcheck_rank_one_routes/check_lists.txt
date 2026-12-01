@@ -1,0 +1,56 @@
+Written by an AI model, not read by a person.
+V: odd a > a_ >= 3 with a^2 - a_^2 < 16: [] (with a_ = 1 allowed: [(3, 1)], handled by X(G) => t^2 = 1)
+W: b > b_ >= 1 with b^2 - b_^2 < 5: [(2, 1)]
+E+-, D: b > b_ >= 1 with b^2 - b_^2 < 20: 13 pairs [(2, 1), (3, 1), (3, 2), (4, 1), (4, 2), (4, 3), (5, 3), (5, 4), (6, 5), (7, 6), (8, 7), (9, 8), (10, 9)]
+W (b,b_)=(1,2) eps=0 eps_=0: n^2 X(phi2) - m^2 X(phi1): degree 36, rational roots []; after removing T, T-1, T+1: no root mod p for p = 7
+W (b,b_)=(1,2) eps=0 eps_=1: n^2 X(phi2) - m^2 X(phi1): degree 42, rational roots ['-1', '0', '1']; after removing T, T-1, T+1: no root mod p for p = 5
+W (b,b_)=(1,2) eps=1 eps_=0: n^2 X(phi2) - m^2 X(phi1): degree 36, rational roots []; after removing T, T-1, T+1: no root mod p for p = 5
+W (b,b_)=(1,2) eps=1 eps_=1: n^2 X(phi2) - m^2 X(phi1): degree 48, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+W (b,b_)=(2,1) eps=0 eps_=0: n^2 X(phi2) - m^2 X(phi1): degree 36, rational roots []; after removing T, T-1, T+1: no root mod p for p = 7
+W (b,b_)=(2,1) eps=0 eps_=1: n^2 X(phi2) - m^2 X(phi1): degree 36, rational roots []; after removing T, T-1, T+1: no root mod p for p = 5
+W (b,b_)=(2,1) eps=1 eps_=0: n^2 X(phi2) - m^2 X(phi1): degree 42, rational roots ['-1', '0', '1']; after removing T, T-1, T+1: no root mod p for p = 5
+W (b,b_)=(2,1) eps=1 eps_=1: n^2 X(phi2) - m^2 X(phi1): degree 48, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+W: 8 sign/torsion cases done, 0 s
+E+ (2,1): X_b X_b_ - c^2: degree 24, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E+ (3,1): X_b X_b_ - c^2: degree 24, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E+ (3,2): X_b X_b_ - c^2: degree 44, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E+ (4,1): X_b X_b_ - c^2: degree 24, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E+ (4,2): X_b X_b_ - c^2: degree 112, rational roots []; after removing T, T-1, T+1: no root mod p for p = 5
+E+ (4,3): X_b X_b_ - c^2: degree 76, rational roots []; after removing T, T-1, T+1: no root mod p for p = 19
+E+ (5,3): X_b X_b_ - c^2: degree 172, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E+ (5,4): X_b X_b_ - c^2: degree 120, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E+ (6,5): X_b X_b_ - c^2: degree 172, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E+ (7,6): X_b X_b_ - c^2: degree 236, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E+ (8,7): X_b X_b_ - c^2: degree 312, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E+ (9,8): X_b X_b_ - c^2: degree 396, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E+ (10,9): X_b X_b_ - c^2: degree 492, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E+ done, 75 s
+E- (2,1): X_b X_b_ - c^2: degree 24, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E- (3,1): X_b X_b_ - c^2: degree 24, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E- (3,2): X_b X_b_ - c^2: degree 44, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E- (4,1): X_b X_b_ - c^2: degree 24, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E- (4,2): X_b X_b_ - c^2: degree 112, rational roots []; after removing T, T-1, T+1: no root mod p for p = 5
+E- (4,3): X_b X_b_ - c^2: degree 76, rational roots []; after removing T, T-1, T+1: no root mod p for p = 19
+E- (5,3): X_b X_b_ - c^2: degree 172, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E- (5,4): X_b X_b_ - c^2: degree 120, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E- (6,5): X_b X_b_ - c^2: degree 172, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E- (7,6): X_b X_b_ - c^2: degree 236, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E- (8,7): X_b X_b_ - c^2: degree 312, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E- (9,8): X_b X_b_ - c^2: degree 396, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E- (10,9): X_b X_b_ - c^2: degree 492, rational roots []; after removing T, T-1, T+1: no root mod p for p = 11
+E- done, 155 s
+D (2,1): X_a + X_a_ - A: degree 16, rational roots []; after removing T, T-1, T+1: no root mod p for p = 5
+D (3,1): X_a + X_a_ - A: degree 42, rational roots ['-1', '0', '1']; after removing T, T-1, T+1: no root mod p for p = 11
+D (3,2): X_a + X_a_ - A: degree 48, rational roots []; after removing T, T-1, T+1: no root mod p for p = 5
+D (4,1): X_a + X_a_ - A: degree 64, rational roots []; after removing T, T-1, T+1: no root mod p for p = 5
+D (4,2): X_a + X_a_ - A: degree 64, rational roots []; after removing T, T-1, T+1: no root mod p for p = 7
+D (4,3): X_a + X_a_ - A: degree 96, rational roots []; after removing T, T-1, T+1: no root mod p for p = 5
+D (5,3): X_a + X_a_ - A: degree 138, rational roots ['-1', '0', '1']; after removing T, T-1, T+1: no root mod p for p = 11
+D (5,4): X_a + X_a_ - A: degree 160, rational roots []; after removing T, T-1, T+1: no root mod p for p = 5
+D (6,5): X_a + X_a_ - A: degree 240, rational roots []; after removing T, T-1, T+1: no root mod p for p = 5
+D (7,6): X_a + X_a_ - A: degree 336, rational roots []; after removing T, T-1, T+1: no root mod p for p = 5
+D (8,7): X_a + X_a_ - A: degree 448, rational roots []; after removing T, T-1, T+1: no root mod p for p = 5
+D (9,8): X_a + X_a_ - A: degree 576, rational roots []; after removing T, T-1, T+1: no root mod p for p = 5
+D (10,9): X_a + X_a_ - A: degree 720, rational roots []; after removing T, T-1, T+1: no root mod p for p = 5
+D done, 156 s
+# matches

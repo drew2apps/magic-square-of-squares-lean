@@ -1,0 +1,12 @@
+Written by an AI model, not read by a person.  Output of check_counter.py (referee g3check, round 17).
+       counterexample, chart 1: {1: 1/4} ; chart 2: {1: -h**2/4, 2: -h*z, 3: -z**2}
+[ok]   counterexample (xi1 dxi2 - xi2 dxi1) dxi1^2: nu = 1 < m = 3, radial contraction 0
+[ok]   chart 1: (1/4) dz^2 dh
+[ok]   chart 2: -(1/4) h^2 dz^2 dh - z h dz dh^2 - z^2 dh^3   [(2.13) with (z',h') written (z,h)]
+[ok]   so it is regular along E in both charts (pole order 0)
+[ok]   xi1 dxi1^3 = dz^3/(8z): pole of order 1 = (m-nu)/2
+       (xi1 dxi2 - xi2 dxi1) dxi1^4, chart 1: {1: 1/(16*z)}
+[ok]   example missing from the text: (xi1 dxi2 - xi2 dxi1) dxi1^4 has m = 5, nu = 1, R = 0 and a pole of order 1 (not 0, and not (m-nu)/2 = 2)
+[ok]   Lemma 2.8 (iv): pole order <= max(0,(m-nu)/2) in 40 random invariant tensors
+[ok]   Lemma 2.8 (v): pole order = max(0,(m-nu)/2) in the 40 of them with R != 0
+# matches

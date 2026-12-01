@@ -1,0 +1,31 @@
+Written by an AI model, not read by a person.
+VW: cubic(2 S n^2 t^2) = (2 S n^2 t)^2 F0 F4                                                         True
+VW: cubic(2 S m^2 t^2) = (2 S m^2 t)^2 F8 F4                                                         True
+V: cubicV(2 n^2 t^2) * S = (2 n^2 t)^2 F0 F4   [so a rational point iff F0 F4 / S is a square]       True
+V: cubicV(2 m^2 t^2) * S = (2 m^2 t)^2 F8 F4                                                         True
+V: X1 + 2m^2 = 2 F0;  X1 + 2n^2 = n^2 F4 / S                                                         True
+V: X2 + 2m^2 = m^2 F4 / S;  X2 + 2n^2 = 2 F8                                                         True
+V: G = (2n^2, 4 n^2 k) on the curve when k^2 = S                                                     True
+W: cubicW(n^2 t^2) * 2S = (n^2 t)^2 F0 F4   [rational point iff F0 F4 / 2S is a square]              True
+W: cubicW(m^2 t^2) * 2S = (m^2 t)^2 F8 F4                                                            True
+W: X1 + m^2 = F0, X1 + n^2 = n^2 F4/(2S); X2 + m^2 = m^2 F4/(2S), X2 + n^2 = F8                      True
+W: G_W = (-S/2, k (m^2-n^2)/2) on curve when 2k^2 = S: cubicW(-S/2) = (S/2) ((m^2-n^2)/2)^2          True
+W: G_W classes: X = -k^2, X + m^2 = (m^2-n^2)/2, X + n^2 = -(m^2-n^2)/2                              True
+W: T4 = (mn, mn(m+n)) on curve                                                                       True
+W: 2 T4 = (0,0)                                                                                      True
+L U = LU(t^2)                                                                                        True
+E+: cubicB(n^2 S^2 t^2) = (S^2 n^2/2)^2 F0 L U                                                       True
+E+: t^6 cubicB(n^2 S^2/t^2) = (S^2 n^2/2)^2 F8 L U   [phi2 rational iff t^2 F8 LU square iff F8 LU square] True
+E+: alpha(phi1) = S^2 F0, alpha(phi2) = S^2 F8 / t^2                                                 True
+E+: Q0 = (0, S^3 m n^2) on curve (general model)                                                     True
+E+: disc of the quadratic factor = -64*m**2*n**6*(m - n)**2*(m + n)**2  (negative for m != n: one rational 2-torsion point)
+D: q(x) * 4S = F0 F4 LU (x = t^2)                                                                    True
+D: x^4 q(1/x) * 4S = F8 F4 LU                                                                        True
+D: q(-1) = 0 and A = q'(-1) = 32 m^2 n^2 (m^2 - n^2)                                                 True
+D: Weierstrass(A/(x+1)) = (A/(x+1)^2)^2 q(x)                                                         True
+D: X1 + X2 = A                                                                                       True
+D: e1 = X(x = -m^2/n^2) is a root                                                                    True
+D: X1 - e1 = A F0 / ((t^2+1)(m^2-n^2))                                                               True
+D: X2 - e1 = A F8 / ((t^2+1)(m^2-n^2))                                                               True
+D: A/(m^2-n^2) = 32*m**2*n**2  => alpha(phi1) ~ 2 F0 (t^2+1) ~ F0 F4 / S;  alpha(T1) = W'(e1) = 64*m**2*n**2*(m**4 - 2*m**3*n + 2*m**2*n**2 + 2*m*n**3 + n**4)*(m**4 + 2*m**3*n + 2*m**2*n**2 - 2*m*n**3 + n**4)
+# matches

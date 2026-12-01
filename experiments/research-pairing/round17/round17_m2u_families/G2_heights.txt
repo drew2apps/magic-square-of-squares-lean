@@ -1,0 +1,44 @@
+Written by an AI model, not read by a person.
+A sq: identities True; x(2G) = k^4/(4w^2); x(4G) = (k^8 + 64 D0^2 m^2 n^2)^2/(4 w k^2 (3m^2-n^2)(m^2-3n^2))^2
+A sq: resultants in m of N4 = k^8 + 64 D0^2 m^2 n^2 with k^2, 3m^2-n^2, m^2-3n^2, m^2-n^2: [65536*n**16, 1048576*n**16, 1048576*n**16, 256*n**16]
+A tw: identities True; x(2Gd) = (m^4 - m^2 n^2 + n^4)^2/(2 m n w)^2
+A tw: x(4Gd) = (m**16 - 4*m**14*n**2 + 10*m**12*n**4 - 13*m**8*n**8 + 10*m**4*n**12 - 4*m**2*n**14 + n**16)**2 / 16*m**2*n**2*w**2*(m**4 - m**2*n**2 - n**4)**2*(m**4 - m**2*n**2 + n**4)**2*(m**4 + m**2*n**2 - n**4)**2
+A tw: degrees in (m,n) of the numerator factors [16], denominator factors ['m', 'm**4 - m**2*n**2 - n**4', 'm**4 - m**2*n**2 + n**4', 'm**4 + m**2*n**2 - n**4']; resultants: [n**16, 65536*n**64, 65536*n**64, 65536*n**64]
+A tw: P(mu) - 1/256 = (2*mu - 1)**2*(1088*mu**6 - 3264*mu**5 + 8880*mu**4 - 12320*mu**3 + 7668*mu**2 - 2052*mu + 255)/256; its real roots: [1/2, 1/2] (so N16 >= k^16)
+B sq: structure formula on 737 curves (r <= 60): largest |hhat - formula| = 5.33e-15; hhat -  log k in [0.00066, 0.23105]
+B tw: structure formula on 737 curves (r <= 60): largest |hhat - formula| = 7.11e-15; hhat - 2 log k in [0.03030, 0.69315]
+B alpha(mu) on 1999 grid points of (1/2, 1) and at 1/2 + 10^-j, 1 - 10^-j (j = 4, 8, 12, 20, 30): min -5.551e-17, max 0.231049 (at mu = 0.9330); end values ['9.14e-05', '1.30e-01', '9.14e-09', '7.33e-02', '9.14e-13', '5.11e-02', '-5.55e-17', '3.18e-02', '-5.55e-17', '2.16e-02']
+B alpha'(mu) on 1999 grid points of (1/2, 1) and at 1/2 + 10^-j, 1 - 10^-j (j = 4, 8, 12, 20, 30): min 0.000e+00, max 0.693147 (at mu = 0.9998); end values ['1.83e-04', '6.93e-01', '1.83e-08', '6.93e-01', '1.83e-12', '6.93e-01', '0.00e+00', '6.93e-01', '0.00e+00', '6.93e-01']
+B pointwise: hhat - log k = alpha(mu*) (sq), hhat - 2 log k = alpha'(mu) (tw) on 262 curves (r <= 25): largest difference 1.78e-15
+C check of B + U + 2 log c against ea_dm.py as quoted in M2c_uniform_data.txt: 301.160 at (3111,560) (301.160), 315.601 at (3671,2551) (315.601)
+C G2-9 prime: 145 - f(t) = t * (a cubic without root in [0, 1/4], positive at 1/8): True; |coefficients of P| <= binomial(8, i): True
+C sq: 4582 curves (all pairs r <= 150): B+U+2log c <= 37 log k + 7.896 violated at 0 (least slack 2.928); the proved lower bound for hhat violated at 0 (least slack 0.282); K in [35.68, 37.08]; K >= 48 at 0 []
+    pairs where the PROVED bounds do not give K < 48 (so K is computed directly): [(2, 1, 5, 36.9)]
+    the upper bound of G2-9 prime for 16 hhat violated at 0 (least slack 13.305)
+C tw: 4582 curves (all pairs r <= 150): B+U+2log c <= 37 log k + 20.720 violated at 0 (least slack 2.582); the proved lower bound for hhat violated at 0 (least slack 0.294); K in [17.09, 20.02]; K >= 24 at 0 []
+    pairs where the PROVED bounds do not give K < 24 (so K is computed directly): [(2, 1, 5, 19.27), (3, 2, 13, 20.0), (4, 1, 17, 19.57)]
+    the upper bound of G2-9 prime for 16 hhat violated at 0 (least slack 10.927)
+D T=O,T1: Jacobian of y^2 = x^4-6x^2+1, Y^2 = X(X+4)(X+8): conductor 32, rank bounds [0, 0], torsion order 4
+D T1: Jacobian of y^2 = -(x^4-6x^2+1), Y^2 = X(X-4)(X-8): conductor 32, rank bounds [0, 0], torsion order 4
+D T2: y^2 = -x(x^2-2x-1): conductor 128, rank bounds [0, 0], torsion order 2
+D T3: y^2 = x(x^2+2x-1): conductor 128, rank bounds [0, 0], torsion order 2
+D y^2 = x^4 - 6x^2 + 1 -> Y^2 = X(X^2 - 6X + 1): rank bounds [0, 0], torsion [2], X = x^2 at the torsion points: ['0']; those that are rational squares: ['0']
+D y^2 = -(x^4 - 6x^2 + 1) -> Y^2 = W(W^2 + 6W + 1), W = -x^2: rank bounds [0, 0], torsion [4], X = x^2 at the torsion points: ['0', '1']; those that are rational squares: ['0', '1']
+D torsion points of y^2 = x^3 + 2x^2 - x: ['[0, 0]', '[0]']
+D R not in 2E(Q) + E[2] (exact 2-descent classes): 4582 of 4582 twice-square ratios with r <= 150
+E sq (r, s) = (3, 2): x(pP) = x(section): p = 3: degree 9, factor degrees over Q [9]; p = 5: degree 25, factor degrees over Q [25]
+E sq (r, s) = (7, 4): x(pP) = x(section): p = 3: degree 9, factor degrees over Q [9]; p = 5: degree 25, factor degrees over Q [25]
+E tw (r, s) = (3, 2): x(pP) = x(section): p = 3: degree 9, factor degrees over Q [9]; p = 5: degree 25, factor degrees over Q [25]
+E tw (r, s) = (7, 4): x(pP) = x(section): p = 3: degree 9, factor degrees over Q [9]; p = 5: degree 25, factor degrees over Q [25]
+E2 sq (r, s) = (3, 2): mod-p image contains SL_2(F_p): p = 3: q = 19 (unipotent Frobenius), q = 11 (irreducible); p = 5: q = 31 (unipotent Frobenius), q = 11 (irreducible); p = 7: q = 827 (unipotent Frobenius), q = 19 (irreducible); p = 11: q = 331 (unipotent Frobenius), q = 19 (irreducible); p = 13: q = 2237 (unipotent Frobenius), q = 11 (irreducible)
+E2 tw (r, s) = (3, 2): mod-p image contains SL_2(F_p): p = 3: q = 67 (unipotent Frobenius), q = 19 (irreducible); p = 5: q = 31 (unipotent Frobenius), q = 23 (irreducible); p = 7: q = 29 (unipotent Frobenius), q = 11 (irreducible); p = 11: q = 463 (unipotent Frobenius), q = 23 (irreducible); p = 13: q = 3511 (unipotent Frobenius), q = 11 (irreducible)
+F flex identity x(x+M)(x+N) - (lambda x + c^3)^2 = (x - c^2)^3 for M = c^2 t(t+2), N = c^2(2t+1)/t^2: True
+F Y^2 = X(X-1)(X-4): conductor 48, rank bounds [0, 0], torsion [2, 2]; X of the torsion points: ['0', '1', '4']; t = -X/2: ['0', '-1/2', '-2']
+F   t = 0: degenerate (M N (M - N) = 0)
+F   t = -1/2: degenerate (M N (M - N) = 0)
+F   t = -2: degenerate (M N (M - N) = 0)
+F PARI elltors = Z/2 x Z/2 at 9164 of 9164 curves (r <= 150)
+G sq: chi = 4; fibres: I_4 over a place of degree 1; I_4 over a place of degree 1; I_4 over a place of degree 1; I_0^* over a place of degree 2; I_4 over a place of degree 2; I_0^* over a place of degree 2; at infinity: v(c4) = 0, v(Delta) = 4; Euler number 48 (must be 12 chi = 48)
+G tw: chi = 4; fibres: I_0^* over a place of degree 1; I_0^* over a place of degree 1; I_0^* over a place of degree 1; I_4 over a place of degree 2; I_4 over a place of degree 2; I_4 over a place of degree 2; at infinity: v(c4) = 2, v(Delta) = 6; Euler number 48 (must be 12 chi = 48)
+G genus of D_p for p odd, with 6 fibres I_4 and 4 fibres I_0^*: 2g - 2 = -2p^2 + 6(p-1)^2 + 4(p^2-1)/2, g = 3(p-1)^2: p = 3: 12, p = 5: 48, p = 7: 108
+# matches

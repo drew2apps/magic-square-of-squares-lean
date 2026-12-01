@@ -1,0 +1,219 @@
+# Written by an AI model (h18, run 18), not read by a person. Output of rank0_torsion.py: the torsion step of
+# the 60 rank-0 closures by ellrank alone, without PARI (torsion_exact.py, then global.py's classify_t/analyse).
+40 9     w*K      B = 8 (gcd of #E(F_p), 162 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -19138175078400, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [17]
+                  x of the torsion points (number of points): 0 (1), 2825761 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+49 31    w*f0*f8  B = 8 (gcd of #E(F_p), 162 good odd p < 1000); E(Q)_tors = Z/2 x Z/4, order 8: 2-part of B attained
+                  x of the torsion points (number of points): -5764801 (1), -2307361 (2), -923521 (1), 0 (1), 2307361 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+55 48    w*f0*f8  B = 16 (gcd of #E(F_p), 161 good odd p < 1000); E(Q)_tors = Z/2 x Z/8, order 16: 2-part of B attained
+                  x of the torsion points (number of points): -9150625 (1), -8448000 (2), -6969600 (2), -5749920 (2), -5308416 (1), 0 (1), 1188000 (2), 6969600 (2), 40888320 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+55 48    w*K      B = 8 (gcd of #E(F_p), 161 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -231877365350400, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [17]
+                  x of the torsion points (number of points): 0 (1), 28398241 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+80 39    w*K      B = 8 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -14830329430425600, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [29]
+                  x of the torsion points (number of points): 0 (1), 62742241 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+103 7    w*f0*f8  B = 8 (gcd of #E(F_p), 161 good odd p < 1000); E(Q)_tors = Z/2 x Z/4, order 8: 2-part of B attained
+                  x of the torsion points (number of points): -112550881 (1), -519841 (2), -2401 (1), 0 (1), 519841 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+103 7    w*K      B = 16 (gcd of #E(F_p), 161 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (16) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -3710037845606400, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [13]
+                  x of the torsion points (number of points): 0 (1), 113592964 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+105 88   w*K      B = 8 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -58821538193510400, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [29]
+                  x of the torsion points (number of points): 0 (1), 352275361 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+119 41   w*f0*f8  B = 8 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/2 x Z/4, order 8: 2-part of B attained
+                  x of the torsion points (number of points): -200533921 (1), -23804641 (2), -2825761 (1), 0 (1), 23804641 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+144 17   w*K      B = 8 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -160347426797666304, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [41]
+                  x of the torsion points (number of points): 0 (1), 442050625 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+153 104  w*f0*f8  B = 16 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/2 x Z/8, order 16: 2-part of B attained
+                  x of the torsion points (number of points): -547981281 (1), -435638736 (2), -253191744 (2), -147154176 (2), -116985856 (1), 0 (1), 41243904 (2), 253191744 (2), 1554315984 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+153 104  w*K      B = 8 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -2569732522252406784, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [29]
+                  x of the torsion points (number of points): 0 (1), 1171350625 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+161 127  w*f0*f8  B = 8 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/2 x Z/4, order 8: 2-part of B attained
+                  x of the torsion points (number of points): -671898241 (1), -418079809 (2), -260144641 (1), 0 (1), 418079809 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+168 95   w*f0*f8  B = 16 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/2 x Z/8, order 16: 2-part of B attained
+                  x of the torsion points (number of points): -796594176 (1), -564632880 (2), -254721600 (2), -114912000 (2), -81450625 (1), 0 (1), 39102000 (2), 254721600 (2), 1659329280 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+193 17   w*f0*f8  B = 8 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/2 x Z/4, order 8: 2-part of B attained
+                  x of the torsion points (number of points): -1387488001 (1), -10764961 (2), -83521 (1), 0 (1), 10764961 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+208 105  w*f0*f8  B = 16 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/2 x Z/8, order 16: 2-part of B attained
+                  x of the torsion points (number of points): -1871773696 (1), -1232824320 (2), -476985600 (2), -184548000 (2), -121550625 (1), 0 (1), 69888000 (2), 476985600 (2), 3255426720 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+231 160  w*f0*f8  B = 16 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/2 x Z/8, order 16: 2-part of B attained
+                  x of the torsion points (number of points): -2847396321 (1), -2289745920 (2), -1366041600 (2), -814968000 (2), -655360000 (1), 0 (1), 223608000 (2), 1366041600 (2), 8345272320 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+257 49   w*f0*f8  B = 8 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/2 x Z/4, order 8: 2-part of B attained
+                  x of the torsion points (number of points): -4362470401 (1), -158583649 (2), -5764801 (1), 0 (1), 158583649 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+257 49   w*K      B = 16 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (16) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -41115720356038508544, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [29]
+                  x of the torsion points (number of points): 0 (1), 4685402500 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+263 73   w*K      B = 16 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (16) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -96144168518944358400, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [13]
+                  x of the torsion points (number of points): 0 (1), 5549952004 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+272 225  w*f0*f8  B = 16 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/2 x Z/8, order 16: 2-part of B attained
+                  x of the torsion points (number of points): -5473632256 (1), -4896000000 (2), -3745440000 (2), -2865261600 (2), -2562890625 (1), 0 (1), 634521600 (2), 3745440000 (2), 22108500000 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+275 252  w*f0*f8  B = 16 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/2 x Z/8, order 16: 2-part of B attained
+                  x of the torsion points (number of points): -5719140625 (1), -5433674400 (2), -4802490000 (2), -4244625000 (2), -4032758016 (1), 0 (1), 821759400 (2), 4802490000 (2), 28066500000 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+312 25   w*f0*f8  B = 16 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/2 x Z/8, order 16: 2-part of B attained
+                  x of the torsion points (number of points): -9475854336 (1), -1404000000 (2), -60840000 (2), -2636400 (2), -390625 (1), 0 (1), 2246400 (2), 60840000 (2), 1647750000 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+312 25   w*K      B = 8 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -36424430862543360000, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [17]
+                  x of the torsion points (number of points): 0 (1), 9597924961 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+313 103  w*K      B = 16 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (16) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -507654627360826982400, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [17]
+                  x of the torsion points (number of points): 0 (1), 11789182084 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+337 287  w*f0*f8  B = 8 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/2 x Z/4, order 8: 2-part of B attained
+                  x of the torsion points (number of points): -12897917761 (1), -9354564961 (2), -6784652161 (1), 0 (1), 9354564961 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+337 287  w*K      B = 16 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (16) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -582790893800693760000, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [17]
+                  x of the torsion points (number of points): 0 (1), 38391699844 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+364 27   w*K      B = 8 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -107330607160122737664, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [29]
+                  x of the torsion points (number of points): 0 (1), 17748900625 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+391 71   w*K      B = 16 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (16) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -1078038060326741606400, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [13]
+                  x of the torsion points (number of points): 0 (1), 24939358084 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+391 120  w*f0*f8  B = 16 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/2 x Z/8, order 16: 2-part of B attained
+                  x of the torsion points (number of points): -23372600161 (1), -10847904000 (2), -2201486400 (2), -446772240 (2), -207360000 (1), 0 (1), 244077840 (2), 2201486400 (2), 19856544000 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+391 120  w*K      B = 8 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -2701944119565656985600, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [29]
+                  x of the torsion points (number of points): 0 (1), 27982932961 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+391 337  w*f0*f8  B = 8 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/2 x Z/4, order 8: 2-part of B attained
+                  x of the torsion points (number of points): -23372600161 (1), -17362542289 (2), -12897917761 (1), 0 (1), 17362542289 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+456 217  w*K      B = 8 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -16212689202670267797504, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [17]
+                  x of the torsion points (number of points): 0 (1), 65037750625 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+480 31   w*K      B = 8 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -745968207596632473600, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [17]
+                  x of the torsion points (number of points): 0 (1), 53527912321 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+497 47   w*K      B = 16 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (16) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -2092720816345743360000, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [13]
+                  x of the torsion points (number of points): 0 (1), 62109611524 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+511 271  w*f0*f8  B = 8 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/2 x Z/4, order 8: 2-part of B attained
+                  x of the torsion points (number of points): -68184176641 (1), -19176987361 (2), -5393580481 (1), 0 (1), 19176987361 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+511 271  w*K      B = 16 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (16) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -43231105913050511769600, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [13]
+                  x of the torsion points (number of points): 0 (1), 111931731844 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+511 449  w*f0*f8  B = 8 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/2 x Z/4, order 8: 2-part of B attained
+                  x of the torsion points (number of points): -68184176641 (1), -52642254721 (2), -40642963201 (1), 0 (1), 52642254721 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+525 92   w*f0*f8  B = 16 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/2 x Z/8, order 16: 2-part of B attained
+                  x of the torsion points (number of points): -75969140625 (1), -22535717400 (2), -2332890000 (2), -241500000 (2), -71639296 (1), 0 (1), 170402400 (2), 2332890000 (2), 31938375000 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+527 23   w*K      B = 16 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (16) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -722509111517276160000, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [13]
+                  x of the torsion points (number of points): 0 (1), 77427514564 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+528 455  w*K      B = 8 (gcd of #E(F_p), 158 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -19020563024545680998400, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [29]
+                  x of the torsion points (number of points): 0 (1), 236010384481 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+551 240  w*f0*f8  B = 16 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/2 x Z/8, order 16: 2-part of B attained
+                  x of the torsion points (number of points): -92173567201 (1), -54994913280 (2), -17487417600 (2), -5560692000 (2), -3317760000 (1), 0 (1), 2386932000 (2), 17487417600 (2), 128118343680 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+551 240  w*K      B = 8 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -67729738707746983526400, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [17]
+                  x of the torsion points (number of points): 0 (1), 130466162401 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+600 481  w*f0*f8  B = 16 (gcd of #E(F_p), 158 good odd p < 1000); E(Q)_tors = Z/2 x Z/8, order 16: 2-part of B attained
+                  x of the torsion points (number of points): -129600000000 (1), -113786899200 (2), -83289960000 (2), -60966750000 (2), -53527912321 (1), 0 (1), 14046739200 (2), 83289960000 (2), 493866750000 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+600 481  w*K      B = 8 (gcd of #E(F_p), 158 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -88210023583769418240000, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [29]
+                  x of the torsion points (number of points): 0 (1), 349707832321 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+617 433  w*K      B = 16 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (16) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -170506264131278530560000, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [17]
+                  x of the torsion points (number of points): 0 (1), 322826239684 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+624 407  w*f0*f8  B = 16 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/2 x Z/8, order 16: 2-part of B attained
+                  x of the torsion points (number of points): -151613669376 (1), -117516580896 (2), -64499745024 (2), -35401107456 (2), -27439591201 (1), 0 (1), 10386783264 (2), 64499745024 (2), 400529885184 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+651 260  w*K      B = 8 (gcd of #E(F_p), 158 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -232637068074794444006400, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [29]
+                  x of the torsion points (number of points): 0 (1), 241474942801 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+663 616  w*K      B = 8 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -38574940064219587252224, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [29]
+                  x of the torsion points (number of points): 0 (1), 670801950625 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+673 239  w*f0*f8  B = 8 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/2 x Z/4, order 8: 2-part of B attained
+                  x of the torsion points (number of points): -205144679041 (1), -25871757409 (2), -3262808641 (1), 0 (1), 25871757409 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+713 216  w*f0*f8  B = 16 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/2 x Z/8, order 16: 2-part of B attained
+                  x of the torsion points (number of points): -258439040161 (1), -118783598256 (2), -23718464064 (2), -4736054016 (2), -2176782336 (1), 0 (1), 2607047424 (2), 23718464064 (2), 215786461104 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+728 615  w*f0*f8  B = 16 (gcd of #E(F_p), 158 good odd p < 1000); E(Q)_tors = Z/2 x Z/8, order 16: 2-part of B attained
+                  x of the torsion points (number of points): -280883040256 (1), -254384654160 (2), -200453198400 (2), -157955616000 (2), -143054150625 (1), 0 (1), 34049106000 (2), 200453198400 (2), 1180103957760 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+756 533  w*K      B = 8 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -858605258240157016802304, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [17]
+                  x of the torsion points (number of points): 0 (1), 732094140625 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+791 311  w*f0*f8  B = 8 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/2 x Z/4, order 8: 2-part of B attained
+                  x of the torsion points (number of points): -391476713761 (1), -60516492001 (2), -9354951841 (1), 0 (1), 60516492001 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+791 311  w*K      B = 16 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (16) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -1083675819323951736422400, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [13]
+                  x of the torsion points (number of points): 0 (1), 521864649604 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+800 369  w*f0*f8  B = 16 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/2 x Z/8, order 16: 2-part of B attained
+                  x of the torsion points (number of points): -409600000000 (1), -254070374400 (2), -87143040000 (2), -29889000000 (2), -18539817921 (1), 0 (1), 12242534400 (2), 87143040000 (2), 620289000000 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+805 348  w*f0*f8  B = 16 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/2 x Z/8, order 16: 2-part of B attained
+                  x of the torsion points (number of points): -419936400625 (1), -249262408920 (2), -78478419600 (2), -24708348000 (2), -14666178816 (1), 0 (1), 10669972320 (2), 78478419600 (2), 577214463000 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+816 287  w*K      B = 8 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -1195051039289173769601024, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [29]
+                  x of the torsion points (number of points): 0 (1), 559840650625 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+825 232  w*f0*f8  B = 16 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/2 x Z/8, order 16: 2-part of B attained
+                  x of the torsion points (number of points): -463250390625 (1), -201209250000 (2), -36633960000 (2), -6669907200 (2), -2897022976 (1), 0 (1), 3828000000 (2), 36633960000 (2), 350586997200 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+837 116  w*K      B = 8 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -284841457370717424436224, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [17]
+                  x of the torsion points (number of points): 0 (1), 509831700625 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+840 41   w*K      B = 8 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -37614183160053665894400, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [73]
+                  x of the torsion points (number of points): 0 (1), 500246412961 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+855 832  w*K      B = 8 (gcd of #E(F_p), 160 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -48757866423072384614400, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [17]
+                  x of the torsion points (number of points): 0 (1), 2025637716001 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+881 799  w*f0*f8  B = 8 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/2 x Z/4, order 8: 2-part of B attained
+                  x of the torsion points (number of points): -602425897921 (1), -495501958561 (2), -407555836801 (1), 0 (1), 495501958561 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+911 391  w*f0*f8  B = 8 (gcd of #E(F_p), 158 good odd p < 1000); E(Q)_tors = Z/2 x Z/4, order 8: 2-part of B attained
+                  x of the torsion points (number of points): -688768866241 (1), -126879152401 (2), -23372600161 (1), 0 (1), 126879152401 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+924 43   w*K      B = 8 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -73327282867940734854144, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [17]
+                  x of the torsion points (number of points): 0 (1), 732094140625 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+929 497  w*K      B = 16 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (16) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -5177626567981443538550784, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [13]
+                  x of the torsion points (number of points): 0 (1), 1232211002500 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+952 495  w*f0*f8  B = 16 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/2 x Z/8, order 16: 2-part of B attained
+                  x of the torsion points (number of points): -821386940416 (1), -551562858000 (2), -222067137600 (2), -89407422720 (2), -60037250625 (1), 0 (1), 32957583120 (2), 222067137600 (2), 1496281248000 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+952 495  w*K      B = 8 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -6214894074377969070182400, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [61]
+                  x of the torsion points (number of points): 0 (1), 1325558466241 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+953 721  w*f0*f8  B = 8 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/2 x Z/4, order 8: 2-part of B attained
+                  x of the torsion points (number of points): -824843587681 (1), -472124274769 (2), -270234665281 (1), 0 (1), 472124274769 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+967 881  w*f0*f8  B = 8 (gcd of #E(F_p), 159 good odd p < 1000); E(Q)_tors = Z/2 x Z/4, order 8: 2-part of B attained
+                  x of the torsion points (number of points): -874391437921 (1), -725779613329 (2), -602425897921 (1), 0 (1), 725779613329 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+983 73   w*f0*f8  B = 8 (gcd of #E(F_p), 158 good odd p < 1000); E(Q)_tors = Z/2 x Z/4, order 8: 2-part of B attained
+                  x of the torsion points (number of points): -933714431521 (1), -5149354081 (2), -28398241 (1), 0 (1), 5149354081 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 no, t = 0 degenerate, t = 1 no, w = inf degenerate; global.py analyse: closes
+999 320  w*K      B = 8 (gcd of #E(F_p), 162 good odd p < 1000); E(Q)_tors = Z/4, order 4: 2-part of B (8) not attained by T (4): E(Q)[2] in T (the quadratic cofactor has discriminant -5246142060951956363673600, not a square); the 2 points of T[2^inf] with no half in T are not doubles modulo [17]
+                  x of the torsion points (number of points): 0 (1), 1210882360801 (2)
+                  torsion t (w = t^2) and global.py classify_t: t = -1 degenerate, t = 0 no, t = 1 degenerate, w = inf degenerate; global.py analyse: closes
+torsion step without PARI: 72 of 72 closing curves certified, no torsion point gives a solution; with rank 0, global.py's analyse closes 60 of the 60 pairs

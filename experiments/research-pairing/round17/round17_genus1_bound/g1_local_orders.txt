@@ -1,0 +1,168 @@
+Written by an AI model, not read by a person.
+1. homogeneous form: omega_4 = N_4(w)/(E^2 P_8), w = x cross dx (so the numerator is a section of Sym^4 Omega(10))
+   [ok] chart formula = N_4/(E^2 P_8)
+   [ok] N_4 vanishes on the centre line E = 0 restricted to its own tangent direction
+2. the centre line (the 16 known curves of genus 1): chart al = 1, e = E/al, c = be/al, restricted to e = 0
+   omega_4 on E = 0: (1/(c**6 - 2*c**4 + c**2)) dc^4
+   [ok] equals dc^4/(c^2 (c^2-1)^2)
+   orders: -2 at c = 0, 1, -1 and at c = infinity (4 - 8 + ... : numerator degree 0, denominator degree 6, so order 6 - 8 = -2): sum -8
+   the four points are the triple points of the centre line; the cover (degree 8, 16 components) has e = 2 there: upstairs order 2*(-2) + 4 = 0: omega_4 has no zero on a centre curve
+3. the line a = b (the 32 curves of genus 5 of the non-distinct locus; E = 1 + 3 tau to move infinity off the lines)
+line al = be: plane degree 1
+   contacts (1,) (no centre line): order -1 at 2 point(s)
+   contacts (1, 1) (no centre line): order -2 at 2 point(s)
+   contacts (1, 1, 1) (centre line among them): order -2 at 1 point(s)
+   zeros off the cell lines (with multiplicity): Z = 0; order at tau = infinity: 0; sum of all orders: -8
+   [ok] no pole off the cell lines
+   [ok] sum of orders = -8
+   [ok] orders at contacts (1,): all in [-1], at 2 point(s)
+   [ok] orders at contacts (1, 1): all in [-2], at 2 point(s)
+   [ok] orders at contacts (1, 1, 1): all in [-2], at 1 point(s)
+   [ok] Z = 0
+   branch points b = 5 (two crossings, two double points, one triple point), cover of degree 16: zeros upstairs 2 at each of the 8 points over a crossing: 32 = 4(2g-2), g = 5
+4. general curves (all 9d crossings transversal): Z = 9d - 8
+conic: plane degree 2
+   contacts (1,) (centre line among them): order -1 at 2 point(s)
+   contacts (1,) (no centre line): order -1 at 16 point(s)
+   zeros off the cell lines (with multiplicity): Z = 10; order at tau = infinity: 0; sum of all orders: -8
+   [ok] no pole off the cell lines
+   [ok] sum of orders = -8
+   [ok] orders at contacts (1,): all in [-1], at 18 point(s)
+   [ok] Z = 10
+   first integral on the conic: dF/dtau = -p' Q(a',b')/(a'^4 (u^2-1)^2): True; deg F = 6; 3 d* - (tangent cell lines) = 6; ramification 2N - 2 = 10
+   [ok] identity for dF
+   [ok] deg F = 6
+cubic: plane degree 3
+   contacts (1,) (centre line among them): order -1 at 3 point(s)
+   contacts (1,) (no centre line): order -1 at 24 point(s)
+   zeros off the cell lines (with multiplicity): Z = 19; order at tau = infinity: 0; sum of all orders: -8
+   [ok] no pole off the cell lines
+   [ok] sum of orders = -8
+   [ok] orders at contacts (1,): all in [-1], at 27 point(s)
+   [ok] Z = 19
+   first integral on the cubic: dF/dtau = -p' Q(a',b')/(a'^4 (u^2-1)^2): True; deg F = 12; 3 d* - (tangent cell lines) = 12; ramification 2N - 2 = 22
+   [ok] identity for dF
+   [ok] deg F = 12
+   (cubic: ramification of F = 22 = Z + 3 flexes; conic: 10 = Z)
+nodal cubic through a triple point (found by accident): plane degree 3
+   contacts (1,) (centre line among them): order -1 at 3 point(s)
+   contacts (1,) (no centre line): order -1 at 21 point(s)
+   contacts (1, 1, 1) (no centre line): order -2 at 1 point(s)
+   zeros off the cell lines (with multiplicity): Z = 18; order at tau = infinity: 0; sum of all orders: -8
+   [ok] no pole off the cell lines
+   [ok] sum of orders = -8
+   [ok] orders at contacts (1,): all in [-1], at 24 point(s)
+   [ok] orders at contacts (1, 1, 1): all in [-2], at 1 point(s)
+   [ok] Z = 18
+   first integral on this cubic: dF/dtau = -p' Q(a',b')/(a'^4 (u^2-1)^2): True; deg F = 12; 3 d* - (tangent cell lines) = 12; ramification 2N - 2 = 22
+   [ok] identity for dF
+   [ok] deg F = 12
+   (ramification of F = 22 = Z + 3 flexes + 1 at the passage through the triple point, as in G1-4)
+quartic: plane degree 4
+   contacts (1,) (centre line among them): order -1 at 4 point(s)
+   contacts (1,) (no centre line): order -1 at 32 point(s)
+   zeros off the cell lines (with multiplicity): Z = 28; order at tau = infinity: 0; sum of all orders: -8
+   [ok] no pole off the cell lines
+   [ok] sum of orders = -8
+   [ok] orders at contacts (1,): all in [-1], at 36 point(s)
+   [ok] Z = 28
+5. special passages
+conic through the triple point (1:1:0): plane degree 2
+   contacts (1,) (centre line among them): order -1 at 2 point(s)
+   contacts (1,) (no centre line): order -1 at 13 point(s)
+   contacts (1, 1, 1) (no centre line): order -2 at 1 point(s)
+   zeros off the cell lines (with multiplicity): Z = 9; order at tau = infinity: 0; sum of all orders: -8
+   [ok] no pole off the cell lines
+   [ok] sum of orders = -8
+   [ok] orders at contacts (1, 1, 1): all in [-2], at 1 point(s)
+   [ok] Z = 9
+   first integral on this conic: dF/dtau = -p' Q(a',b')/(a'^4 (u^2-1)^2): True; deg F = 6; 3 d* - (tangent cell lines) = 6; ramification 2N - 2 = 10
+   [ok] identity for dF
+   [ok] deg F = 6
+conic through the double point (1:1:1): plane degree 2
+   contacts (1,) (centre line among them): order -1 at 2 point(s)
+   contacts (1,) (no centre line): order -1 at 14 point(s)
+   contacts (1, 1) (no centre line): order -2 at 1 point(s)
+   zeros off the cell lines (with multiplicity): Z = 10; order at tau = infinity: 0; sum of all orders: -8
+   [ok] no pole off the cell lines
+   [ok] sum of orders = -8
+   [ok] orders at contacts (1, 1): all in [-2], at 1 point(s)
+   [ok] Z = 10
+   first integral on this conic: dF/dtau = -p' Q(a',b')/(a'^4 (u^2-1)^2): True; deg F = 6; 3 d* - (tangent cell lines) = 6; ramification 2N - 2 = 10
+   [ok] identity for dF
+   [ok] deg F = 6
+conic tangent to E = al at the simple point (3:3:1): plane degree 2
+   contacts (1,) (centre line among them): order -1 at 2 point(s)
+   contacts (1,) (no centre line): order -1 at 14 point(s)
+   contacts (2,) (no centre line): order 0 at 1 point(s)
+   zeros off the cell lines (with multiplicity): Z = 8; order at tau = infinity: 0; sum of all orders: -8
+   [ok] no pole off the cell lines
+   [ok] sum of orders = -8
+   [ok] orders at contacts (2,): all in [0], at 1 point(s)
+   [ok] Z = 8
+   first integral on this conic: dF/dtau = -p' Q(a',b')/(a'^4 (u^2-1)^2): True; deg F = 5; 3 d* - (tangent cell lines) = 5; ramification 2N - 2 = 8
+   [ok] identity for dF
+   [ok] deg F = 5
+conic tangent to the centre line at the simple point (0:1:3): plane degree 2
+   contacts (1,) (no centre line): order -1 at 16 point(s)
+   contacts (2,) (centre line among them): order 0 at 1 point(s)
+   zeros off the cell lines (with multiplicity): Z = 8; order at tau = infinity: 0; sum of all orders: -8
+   [ok] no pole off the cell lines
+   [ok] sum of orders = -8
+   [ok] orders at contacts (2,): all in [0], at 1 point(s)
+   [ok] Z = 8
+cubic with a cusp (2,2) at the double point (1:1:1): plane degree 3
+   contacts (1,) (no centre line): order -1 at 20 point(s)
+   contacts (2, 2) (no centre line): order 0 at 1 point(s)
+   contacts (3,) (centre line among them): order 0 at 1 point(s)
+   zeros off the cell lines (with multiplicity): Z = 12; order at tau = infinity: 0; sum of all orders: -8
+   [ok] no pole off the cell lines
+   [ok] sum of orders = -8
+   [ok] orders at contacts (2, 2): all in [0], at 1 point(s)
+cubic with a cusp (2,2,2) at the triple point (1:1:0): plane degree 3
+   contacts (1,) (no centre line): order -1 at 18 point(s)
+   contacts (2, 2, 2) (no centre line): order 0 at 1 point(s)
+   contacts (3,) (centre line among them): order 0 at 1 point(s)
+   zeros off the cell lines (with multiplicity): Z = 10; order at tau = infinity: 0; sum of all orders: -8
+   [ok] no pole off the cell lines
+   [ok] sum of orders = -8
+   [ok] orders at contacts (2, 2, 2): all in [0], at 1 point(s)
+cubic, smooth branch tangent to E = al at the double point (1:1:1): contacts (2,1): plane degree 3
+   contacts (1,) (no centre line): order -1 at 21 point(s)
+   contacts (2, 1) (no centre line): order -1 at 1 point(s)
+   contacts (3,) (centre line among them): order 0 at 1 point(s)
+   zeros off the cell lines (with multiplicity): Z = 14; order at tau = infinity: 0; sum of all orders: -8
+   [ok] no pole off the cell lines
+   [ok] sum of orders = -8
+   [ok] orders at contacts (2, 1): all in [-1], at 1 point(s)
+cubic, smooth branch tangent to E = al at the triple point (1:1:0): contacts (2,1,1): plane degree 3
+   contacts (1,) (no centre line): order -1 at 20 point(s)
+   contacts (2, 1, 1) (no centre line): order -2 at 1 point(s)
+   contacts (3,) (centre line among them): order 0 at 1 point(s)
+   zeros off the cell lines (with multiplicity): Z = 14; order at tau = infinity: 0; sum of all orders: -8
+   [ok] no pole off the cell lines
+   [ok] sum of orders = -8
+   [ok] orders at contacts (2, 1, 1): all in [-2], at 1 point(s)
+cubic with a flex tangent E = al at the simple point (3:3:1): contact 3: plane degree 3
+   contacts (1,) (no centre line): order -1 at 19 point(s)
+   contacts (3,) (no centre line): order 0 at 1 point(s)
+   contacts (3, 1, 1) (centre line among them): order -2 at 1 point(s)
+   zeros off the cell lines (with multiplicity): Z = 13; order at tau = infinity: 0; sum of all orders: -8
+   [ok] no pole off the cell lines
+   [ok] sum of orders = -8
+   [ok] orders at contacts (3,): all in [0], at 1 point(s)
+cubic with a cusp at the simple point (3:3:1) of E = al, cuspidal tangent transversal: contact 2: plane degree 3
+   contacts (1,) (no centre line): order -1 at 20 point(s)
+   contacts (2,) (no centre line): order 2 at 1 point(s)
+   contacts (3, 1, 1) (centre line among them): order -2 at 1 point(s)
+   zeros off the cell lines (with multiplicity): Z = 12; order at tau = infinity: 0; sum of all orders: -8
+   [ok] no pole off the cell lines
+   [ok] sum of orders = -8
+   [ok] orders at contacts (2,): all in [2], at 1 point(s)
+cubic with a cusp at the point (1/3, 1/5) off the cell lines: order of omega_4 at the cusp = 4
+   [ok] order 4 at a cusp off the lines
+6. numerical types: for every degree the conditions are consistent with Bezout on the nine lines, Pluecker and Riemann-Hurwitz for F
+   degrees 4..40, g0 = 0, 1, all n3: deg F = (3d + rho)/2 - 6 + 6 g0 >= 1 and 2N + 2 g0 - 2 = flexes + n3 in every case: True
+   [ok] numerical consistency in all degrees 4..40
+   expected dimension of the family (parameters 3d - 1 + g0, one condition per tangency and per passage):  [(4, -7), (6, -10), (8, -13), (10, -16)]  for g0 = 0, four double-point passages: negative and decreasing, but never used as a proof
+# matches

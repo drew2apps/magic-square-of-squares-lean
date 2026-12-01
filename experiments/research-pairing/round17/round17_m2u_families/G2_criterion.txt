@@ -1,0 +1,27 @@
+Written by an AI model, not read by a person.
+## r <= 120: 2930 pairs, 5860 curves
+sq: 2930 curves; residual set empty (saturated at every odd prime with no auxiliary prime) at 2929 (100.0 %); residual primes histogram [(3, 1)]
+    curves with a residual prime that divides no Tamagawa number: 1 (largest M among them: 2)
+    Szpiro ratio log|Delta_min|/log N: min 3.252, max 4.102, mean 3.501; curves with an odd prime dividing a Tamagawa number: 38; exponent e > 4 at 455
+    e3 / (2 |d| k^2 / 3) (d the squarefree part of m^2 - n^2): min 1.0001, max 1.4999; (log e3 - Binf)/log k: min 0.314, max 3.440; q0^2 hhat/(log e3 - Binf): max 13.590 (second largest 3.173)
+    test of the bound on the section itself: q0^2 hhat(sigma)/(log e3 - Binf) >= 1 at 2930 of 2930 curves (smallest 1.185)
+    of the 849 curves with rank bound 1 (G2_index.jsonl): residual set empty at 848
+tw: 2930 curves; residual set empty (saturated at every odd prime with no auxiliary prime) at 2929 (100.0 %); residual primes histogram [(3, 1), (5, 1), (7, 1), (11, 1), (13, 1), (17, 1), (19, 1), (23, 1), (29, 1), (31, 1), (37, 1), (41, 1), (43, 1), (47, 1), (53, 1), (59, 1), (61, 1), (67, 1), (71, 1), (73, 1), (79, 1), (83, 1), (89, 1), (97, 1)]
+    curves with a residual prime that divides no Tamagawa number: 1 (largest M among them: 2)
+    Szpiro ratio log|Delta_min|/log N: min 2.709, max 4.175, mean 3.407; curves with an odd prime dividing a Tamagawa number: 33; exponent e > 4 at 328
+    e3 / (2 |d| k^2 / 3) (d the squarefree part of m^2 - n^2): min 1.0000, max 1.4916; (log e3 - Binf)/log k: min -0.840, max 3.305; q0^2 hhat/(log e3 - Binf): max 1000000000.000 (second largest 7.545)
+    test of the bound on the section itself: q0^2 hhat(sigma)/(log e3 - Binf) >= 1 at 2929 of 2929 curves (smallest 2.466)
+    of the 986 curves with rank bound 1 (G2_index.jsonl): residual set empty at 985
+pairs with rank bound 1 at one of the two ratios: 1559; with rank bound 1 and empty residual set at one ratio: 1558
+## 120 < r <= 500: 47835 pairs, 95670 curves
+sq: 47835 curves; residual set empty (saturated at every odd prime with no auxiliary prime) at 47835 (100.0 %); residual primes histogram []
+    curves with a residual prime that divides no Tamagawa number: 0 (largest M among them: 0)
+    Szpiro ratio log|Delta_min|/log N: min 3.353, max 4.225, mean 3.493; curves with an odd prime dividing a Tamagawa number: 1085; exponent e > 4 at 8212
+    e3 / (2 |d| k^2 / 3) (d the squarefree part of m^2 - n^2): min 1.0000, max 1.5000; (log e3 - Binf)/log k: min 1.918, max 3.565; q0^2 hhat/(log e3 - Binf): max 2.122 (second largest 2.014)
+    test of the bound on the section itself: q0^2 hhat(sigma)/(log e3 - Binf) >= 1 at 47835 of 47835 curves (smallest 1.139)
+tw: 47835 curves; residual set empty (saturated at every odd prime with no auxiliary prime) at 47835 (100.0 %); residual primes histogram []
+    curves with a residual prime that divides no Tamagawa number: 0 (largest M among them: 0)
+    Szpiro ratio log|Delta_min|/log N: min 3.277, max 4.126, mean 3.418; curves with an odd prime dividing a Tamagawa number: 505; exponent e > 4 at 5353
+    e3 / (2 |d| k^2 / 3) (d the squarefree part of m^2 - n^2): min 1.0000, max 1.4980; (log e3 - Binf)/log k: min 1.701, max 3.461; q0^2 hhat/(log e3 - Binf): max 4.870 (second largest 4.848)
+    test of the bound on the section itself: q0^2 hhat(sigma)/(log e3 - Binf) >= 1 at 47835 of 47835 curves (smallest 2.345)
+# matches

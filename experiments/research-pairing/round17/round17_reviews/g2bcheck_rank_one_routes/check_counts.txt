@@ -1,0 +1,37 @@
+Written by an AI model, not read by a person.
+pairs with r <= 120: 2930; rows in K_2_120_*: 2930; all pairs present: True
+rank bound 1 (r <= 120): {'V': 1014, 'W': 1021, 'B+': 747, 'B-': 753, 'D': 699}
+applicable (r <= 120): {'V': 1014, 'W': 1021, 'B+': 747, 'B-': 753, 'D': 699}  some new route: 2380 of 2930
+K ranges (r <= 120): {'V': (11.26, 12.61), 'W': (2.93, 4.6), 'B+': (13.25, 14.76), 'B-': (14.3, 15.53), 'D': (15.25, 17.08)}
+oddities: [] 0
+pairs in K_left not in the r <= 120 scan: 11 [(236, 55), (236, 95), (269, 100), (297, 32), (321, 64), (329, 16), (349, 116), (379, 108), (407, 126), (484, 105), (496, 79)]
+rank bound 1 on r <= 120 plus those extra pairs: {'V': 1019, 'W': 1025, 'B+': 750, 'B-': 755, 'D': 701}  (note says V 1,019, W 1,025, E+ 750, E- 755, D 701)
+  the 11 (25, 24)   new routes applicable: ['V', 'W']
+  the 11 (56, 39)   new routes applicable: ['D']
+  the 11 (61, 54)   new routes applicable: []
+  the 11 (73, 40)   new routes applicable: ['V', 'B-']
+  the 11 (90, 17)   new routes applicable: []
+  the 11 (104, 25)  new routes applicable: ['B-']
+  the 11 (104, 33)  new routes applicable: ['V', 'D']
+  the 11 (104, 61)  new routes applicable: ['V', 'B-']
+  the 11 (113, 48)  new routes applicable: ['V', 'W', 'B+', 'D']
+  the 11 (119, 8)   new routes applicable: ['V', 'W']
+  the 11 (120, 71)  new routes applicable: ['V', 'D']
+  the 4 (321, 64)  new routes applicable: ['V']
+  the 4 (329, 16)  new routes applicable: ['V']
+  the 4 (349, 116) new routes applicable: []
+  the 4 (407, 126) new routes applicable: ['B+', 'B-', 'D']
+  K_left vs K_2_120 differ at (23, 20) B+ (0, 2) (2, 2)
+  K_left vs K_2_120 differ at (23, 20) D (0, 2) (2, 2)
+  K_left vs K_2_120 differ at (56, 39) B- (0, 2) (2, 2)
+  K_left vs K_2_120 differ at (61, 54) B+ (2, 2) (0, 2)
+  K_left vs K_2_120 differ at (64, 57) D (2, 4) (0, 4)
+  K_left vs K_2_120 differ at (70, 17) B+ (2, 2) (0, 2)
+  K_left vs K_2_120 differ at (73, 40) B+ (2, 2) (0, 2)
+  K_left vs K_2_120 differ at (84, 53) B- (2, 4) (0, 4)
+  K_left vs K_2_120 differ at (90, 17) B+ (2, 4) (0, 4)
+  K_left vs K_2_120 differ at (93, 4) B+ (2, 4) (0, 4)
+  K_left vs K_2_120 differ at (104, 25) D (2, 2) (0, 2)
+  K_left vs K_2_120 differ at (116, 21) B- (2, 2) (0, 2)
+K_left vs K_2_120 overlap disagreements in [lo, hi]: 12
+# matches

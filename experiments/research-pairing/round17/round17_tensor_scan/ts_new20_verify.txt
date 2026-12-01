@@ -1,0 +1,12 @@
+Written by an AI model, not read by a person.
+primes with data: [67108721, 67108729, 67108747, 67108753, 67108757, 67108763, 67108859]
+prime 67108721: dimension of the regular space 2; direct chart test of the basis: 1932 conditions tested, 0 violated; negative control violates 169; omega_4^5 lies in the space: True; pivots of the echelon basis [10, 12]
+prime 67108729: dimension of the regular space 2; direct chart test of the basis: 1932 conditions tested, 0 violated; negative control violates 169; omega_4^5 lies in the space: True; pivots of the echelon basis [10, 12]
+prime 67108747: dimension of the regular space 2; direct chart test of the basis: 1932 conditions tested, 0 violated; negative control violates 169; omega_4^5 lies in the space: True; pivots of the echelon basis [10, 12]
+prime 67108753: dimension of the regular space 2; direct chart test of the basis: 1932 conditions tested, 0 violated; negative control violates 169; omega_4^5 lies in the space: True; pivots of the echelon basis [10, 12]
+prime 67108757: dimension of the regular space 2; direct chart test of the basis: 1932 conditions tested, 0 violated; negative control violates 169; omega_4^5 lies in the space: True; pivots of the echelon basis [10, 12]
+prime 67108763: dimension of the regular space 2; direct chart test of the basis: 1932 conditions tested, 0 violated; negative control violates 169; omega_4^5 lies in the space: True; pivots of the echelon basis [10, 12]
+prime 67108859: dimension of the regular space 2; direct chart test of the basis: 1932 conditions tested, 0 violated; negative control violates 169; omega_4^5 lies in the space: True; pivots of the echelon basis [10, 12]
+lift: Chinese remainders over the primes [67108763, 67108859, 67108757, 67108747, 67108753, 67108729] (product of 156 bits); the two shortest integer vectors of the plane (LLL on 16 coordinates) have entries of at most 36 and 103 bits and 3561 and 5260 non-zero coordinates; their reduction modulo the unused prime 67108721 lies in the plane computed for it, coordinate by coordinate: True
+new20_exact.json written: eta20 has 21 non-zero numerators A_k, 12236 monomials in all, largest coefficient with 34 digits; SHA-256 of the file 45bfad5300609652aece3d5b067a6e15d0c4bffee48edadd7c080df9adcda62f
+# matches

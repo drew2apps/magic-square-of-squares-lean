@@ -1,0 +1,30 @@
+Written by an AI model, not read by a person.  Output of check_genus.py (referee g3check, round 17).
+[ok]   own parametrisation lies on Gamma_+
+       alpha=0                b = 3, r = 2, genus of each component = 0, components = 64
+[ok]   alpha=0: equals the table of M3_PROOFS.tex (3, 2, 0, 64)
+       beta=0                 b = 3, r = 2, genus of each component = 0, components = 64
+[ok]   beta=0: equals the table of M3_PROOFS.tex (3, 2, 0, 64)
+       corner E+alpha=0       b = 6, r = 5, genus of each component = 17, components = 4
+[ok]   corner E+alpha=0: equals the table of M3_PROOFS.tex (6, 5, 17, 4)
+       edge E+alpha+beta=0    b = 5, r = 4, genus of each component = 5, components = 8
+[ok]   edge E+alpha+beta=0: equals the table of M3_PROOFS.tex (5, 4, 5, 8)
+       centre E=0             b = 4, r = 3, genus of each component = 1, components = 16
+[ok]   centre E=0: equals the table of M3_PROOFS.tex (4, 3, 1, 16)
+       Gamma_+                b = 6, r = 3, genus of each component = 5, components = 32
+[ok]   Gamma_+: equals the table of M3_PROOFS.tex (6, 3, 5, 32)
+       Gamma_-                b = 6, r = 3, genus of each component = 5, components = 32
+[ok]   Gamma_-: equals the table of M3_PROOFS.tex (6, 3, 5, 32)
+       a+b=sqrt3              b = 7, r = 6, genus of each component = 49, components = 4
+[ok]   a+b=sqrt3: equals the table of M3_PROOFS.tex (7, 6, 49, 4)
+== smooth leaves: Gamma = dual of K_c, c = 3 (generic) and c = 2 (the leaf through double points) ==
+[ok]   the two changes of coordinates are invertible
+[ok]   c = 3: centre cell: one point of order 3 and 3 simple points; every other cell: one point of order 2 and 4 simple points (both projections)
+[ok]   c = 3: the odd points of two different cells are distinct (coprime odd parts in a projection), so b = 4 + 8*4 = 36 points with parity vectors the nine unit vectors
+[ok]   c = 2: centre cell: one point of order 3 and 3 simple points; every other cell: one point of order 2 and 4 simple points (both projections)
+[ok]   c = 2: the odd points of two different cells are distinct (coprime odd parts in a projection), so b = 4 + 8*4 = 36 points with parity vectors the nine unit vectors
+       b = 36, r = 8, components = 1, genus = 2305
+[ok]   the preimage of the leaf (c = 3, and also the special c = 2) is irreducible of geometric genus 2305
+== side computation (not about M3_PROOFS.tex): values of c where the odd part of some cell is not squarefree ==
+       factors in c of the discriminants common to both projections: ['c', 'c + 1', 'c - 1']
+[ok]   the multiplicity pattern degenerates only for c in {0, 1, -1}: 36 odd points, genus 2305, for every smooth leaf (computed with two projections; a projection artefact common to both would show as an extra factor)
+# matches

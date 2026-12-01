@@ -1,0 +1,10 @@
+Written by an AI model, not read by a person.
+1. m = 4, trivial character: dim H = 6, regular on V~: 1; the regular tensor is a constant multiple of the closed form omega_4 at 30 random points: True
+2. m = 8, trivial character, eigenspace (+,+): dim H = 11, regular on V~: 1; the regular tensor is a constant multiple of (omega_4)^2: True
+2. m = 12, trivial character, eigenspace (+,+): dim H = 37, regular on V~: 1; the regular tensor is a constant multiple of (omega_4)^3: True
+2. m = 16, trivial character, eigenspace (+,+): dim H = 93, regular on V~: 1; the regular tensor is a constant multiple of (omega_4)^4: True
+3. second chart of the blow-up at the affine triple points: 60 pairs (m, T, point) compared (12 pairs (m, T) with dim H > 0 among the listed ones, 5 points each), same subspace in 60
+4. squares: 47 tensors tau from 14 twisted pairs (m, T); 376 comparisons (tensor, triple point), of which 54 with tau regular along the exceptional curve; "tau passes" equals "tau^2 passes (trivial character, degree 2m)" in 376
+6. negative control: with n_p replaced by its parity (the literal reading of "eps(E_p) = 1 if an odd number of the three lines lie in T") at the five affine triple points, 12 of 235 comparisons of item 4 disagree with the squares (so the rule must use n_p itself when eta*sqrt(prod_T l) is written with the plane equations of the lines): True
+5. m = 3, T = {(-1,0), (0,-1), (0,1), (1,0)}: dim H = 1; fails exactly at the triple points ['p(1,-1)', 'p(-1,1)'] (expected: the two points E = 0, alpha = +-beta, i.e. (x,y) = (1,-1), (-1,1)): True
+# matches

@@ -10,8 +10,8 @@ and **it is not solved here**.
 programs, the reviews and this page) was written by AI models (Claude, made by Anthropic), directed by the
 repository's owner, Drew (`drew2apps`). No person has read any of it. The reviews in `reviews/` are by separate AI
 agents. What the Lean kernel checks does not depend on this; everything else does, and [LEDGER.md](LEDGER.md) says
-which is which. Last release: 0.8.1 (1 December 2026; Zenodo DOI above); it contains runs 13 to 18 (rows so
-marked came after release 0.7.0; rows marked 0.8.1 or run 18 are new in 0.8.1).
+which is which. Last release: 0.8.2 (1 December 2026; Zenodo DOI above); it contains runs 13 to 19 (rows so
+marked came after release 0.7.0; rows marked 0.8.1 are new in 0.8.1, rows marked 0.8.2 in 0.8.2).
 
 ## Proved in Lean (tier A)
 
@@ -43,12 +43,15 @@ nine entries are distinct).
 | No 3×3 magic square of nine distinct squares has edge ratio 861:620 (the second-descent chain, end to end, no hypotheses; for the census's `\|b + d\| : \|h + f\|` in both orders) | `no_mss_861_620_abs`, `no_mss_861_620_abs_rev` (signed: `no_mss_861_620`) | `lean_rank/LeanRank/NoMSS861Final`; `NoMSS861Census`, `NoMSS861` | run 17 |
 | The same for 809:409 and 609:200 (the chain with the case split, end to end, no hypotheses) | `no_mss_809_409_abs`, `no_mss_809_409_abs_rev`, `no_mss_609_200_abs`, `no_mss_609_200_abs_rev` (signed: `no_mss_809_409`, `no_mss_609_200`) | `lean_rank/LeanRank/NoMSS809Closed`; `NoMSS809Final`, `NoMSS809` | run 17 |
 | No 3×3 magic square of nine distinct squares has one of 144 listed edge ratios: 125 census pairs closed in tier B by an elliptic curve of rank 0 (99 of them had no Lean proof before; the other 26 are in the cover-descent table above) and 19 partners with `m > 1000`; for the census's `\|b + d\| : \|h + f\|` in both orders | `no_mss_rows_census` (signed: `CensusRows.no_mss_rows`) | `lean_rank/LeanRank/CensusRowsCensus`; `CensusRows`, `CensusRowsB1`–`B9`, `RankZeroRows`, `RankZeroNode`, `CensusTorsion` | run 17 |
+| A general checker for rank 0 by a full 2-descent over `ℚ × ℚ(√D)` (any square-free `D ≠ 1`): a certificate that the kernel accepts (`c.check = true`), with every number of its list `c.primes` prime, gives `rank E(ℚ) = 0` for `y² = x(x² + ax + b)`, `a² − 4b = f²D`; K8's two descents re-derived through it (definitionally equal statements) and eight demonstrations; no census closure moves (0 of the 78 rank-0 computation-only closures can be closed by a 2-descent on the curves checked) | `QuadCert.finrank_eq_zero_of_cert` | `lean_rank/LeanRank/QuadCert`, `QuadDescent`, `QuadCert861`, `QuadCert809`, … | 0.8.2 |
+| Some of the algebra and finite computations of the proof of Theorem M3-12 (below): identities, the solutions of Lemma 5.2, the smoothness statements of Lemma 5.4, the dual conics `Γ±`, Lemma 2.1, and, row by row in Table 1, the parity supports, `b`, the dimension `r + 1` of the span of 1 and the parity vectors over `F₂`, and the values of the genus and component formulas (numbering of the paper posted on aiXiv as aiXiv:2612.00004v1, <https://aixiv.online/abs/2612.00004>, not peer reviewed, not in this release; exactly as `LEDGER.md` lists them); the geometry is not formalised, so M3-12 stays tier C | 127 theorems (`table1_ranks`, `kappa_first_integral`, …) | `lean_rank/LeanRank/M3Identities`, `M3Finite`, `M3Rank` | 0.8.2 |
 
 The Lean of run 16 has been built and audited, and reviewed as Lean in run 17 by R17L, a separate AI agent ([reviews/review_r17l.md](reviews/review_r17l.md): every counted theorem holds; the gaps were wording, fixed in run 17); no person has read it.
 The Lean of run 17 was reviewed as Lean by separate AI agents: the chains at 991:263, 627:364, 719:161 and 440:279, and those at 861:620 and 809:409, 609:200 with the rank 0 of their curve as a hypothesis, by R17M ([reviews/review_r17m.md](reviews/review_r17m.md)); the two full 2-descents that discharge that hypothesis by R17N ([reviews/review_r17n.md](reviews/review_r17n.md)); the 125 census closures by R17O ([reviews/review_r17o.md](reviews/review_r17o.md)). Every counted theorem holds with no hypothesis; the gaps were wording, fixed in run 17; no person has read it.
+The Lean of 0.8.2 was reviewed by separate AI agents: the general checker `QuadCert` by REFK12 ([reviews/review_refk12.md](reviews/review_refk12.md): holds; the triage's wording fixed), the M3-12 modules against the paper by REFK13 ([reviews/review_refk13.md](reviews/review_refk13.md): all 127 statements true; only its rewritten wording may be used for what they check, `LEDGER.md` row "The Lean check of M3-12's algebra"); no person has read it.
 Prior art for each row, and what is this repository's part: [NOVELTY.md](NOVELTY.md); nothing is claimed as new.
 
-**Tier C (a written proof with exact computations, not in Lean; run 17, from research round 16):** the curves of geometric genus 0 on the resolution of the surface of 3×3 magic squares of squares are exactly the 256 exceptional curves and the 128 conics of the locus with three distinct entries (Theorem M3-12), so there is no non-constant rational family of magic squares of nine distinct squares over `ℂ` (that is, no non-constant rational map `ℙ¹ → V`; families are taken up to a common factor); checked by two AI agents with sympy, PARI and Magma, read by no person ([LEDGER.md](LEDGER.md), section "Round 16"; [experiments/research-pairing/round16_moonshot/](experiments/research-pairing/round16_moonshot/README.md); [reviews/review_m3v.md](reviews/review_m3v.md)). It does not decide whether such a square exists (a square could lie on a curve of genus 1 or outside every curve), and it changes no count.
+**Tier C (a written proof with exact computations, not in Lean; run 17, from research round 16):** the curves of geometric genus 0 on the resolution of the surface of 3×3 magic squares of squares are exactly the 256 exceptional curves and the 128 conics of the locus with three distinct entries (Theorem M3-12), so there is no non-constant rational family of magic squares of nine distinct squares over `ℂ` (that is, no non-constant rational map `ℙ¹ → V`; families are taken up to a common factor); checked by two AI agents with sympy, PARI and Magma, read by no person ([LEDGER.md](LEDGER.md), section "Round 16"; [experiments/research-pairing/round16_moonshot/](experiments/research-pairing/round16_moonshot/README.md); [reviews/review_m3v.md](reviews/review_m3v.md)). It does not decide whether such a square exists (a square could lie on a curve of genus 1 or outside every curve), and it changes no count. Since 0.8.2 some of its algebra and finite computations are also kernel-checked in Lean (the table above; the geometry is not); the M3-12 paper is posted on aiXiv as aiXiv:2612.00004, <https://aixiv.online/abs/2612.00004> (not peer reviewed; not in this release). Research round 17 (0.8.2; tier D; [experiments/research-pairing/round17/](experiments/research-pairing/round17/README.md), `LEDGER.md` section "Round 17") found regular symmetric differentials of degree 20 and 24 on the resolution `Ṽ` of the surface and, computed modulo primes on random lines, evidence, not a proof, that the 16 known curves of genus 1 are the only ones.
 
 ## The census of edge ratios `m ≤ 1000` (tier B, and nine ratios counted on tier-A rows)
 
@@ -60,7 +63,11 @@ on 29 and 30 November 2026 for (195,28), (223,167), then (991,263), (627,364), (
 release 0.7.0 (422 and 3, 418 and 7 at the intermediate steps). Of the 425:
 268 by an elliptic curve of rank 0; 122 + 18 by Demjanenko–Manin; 6 by four points on a curve of rank 2 or 3; 2 by
 Magma's two-cover descent; 9 in Lean, end to end. 233 of the 425 have a Lean proof; 192 rest on PARI, Sage and Magma
-and on derivations read by no person (`LEDGER.md`, tier B). No ratio of the census is open. Every pair, with its method,
+and on derivations read by no person (`LEDGER.md`, tier B); since 0.8.2 the closing curve of each of the 192 is in
+`scripts/g1_full/closing_curves_192.tsv` (every model rebuilt from `(m, n)` by CI; which of `global.py`'s curves
+closes each of the 60 rank-0 rows is PARI's, class B in `OUTPUTS.md`) and each has a second program for its rank step
+([experiments/census_second_program/](experiments/census_second_program/README.md); review refh18), which changes no
+count and no tier. No ratio of the census is open. Every pair, with its method,
 files, Lean theorem and the tier of its closure, is a row of [docs/CENSUS_TABLE.md](docs/CENSUS_TABLE.md), generated from the
 repository's data by `scripts/census_table.py` and compared by CI; each of the nine Lean closures has a one-page packet in
 [docs/reading/](docs/reading/README.md).
@@ -72,7 +79,7 @@ repository's data by `scripts/census_table.py` and compared by CI; each of the n
   by no person (tier B); the other 233 have Lean proofs, which no person has read either.
 - Seven squares with a centre root `m·p^k·q^l` for general exponents: open; for `k, l ≤ 6`, 28 supports are left
   (tier D, conditional; `LEDGER.md`, tier D).
-- Anything beyond `m ≤ 1000` in the census: the scans of `experiments/` are tier D, not counted.
+- Anything beyond `m ≤ 1000` in the census: the scans of `experiments/` are tier D, not counted (since 0.8.2 most rank steps of the extended table `1000 < m ≤ 11000` (degenerate types to 14000) have a second program, Magma's descents (rank 0 on 3,212 of 3,234 curves; rank 1 with saturation at primes ≤ 2000 on 176 of 182; tier D), in [experiments/census-extended/](experiments/census-extended/README.md)).
 
 ## Where to look
 

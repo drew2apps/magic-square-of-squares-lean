@@ -1,0 +1,11 @@
+Written by an AI model, not read by a person.
+m = 4: 177 unknowns, 344 condition rows; dim H_m = 6; regular dimension <= 1; reviewed table: (dim H, regular) = (6, 1)   [1s]
+m = 5: 216 unknowns, 385 condition rows; dim H_m = 0; regular dimension <= 0; reviewed table: (dim H, regular) = (0, 0)   [1s]
+m = 6: 529 unknowns, 1023 condition rows; dim H_m = 10; regular dimension <= 0; reviewed table: (dim H, regular) = (10, 0)   [7s]
+m = 7: 624 unknowns, 1108 condition rows; dim H_m = 10; regular dimension <= 0; reviewed table: (dim H, regular) = (10, 0)   [10s]
+m = 8: 1185 unknowns, 2266 condition rows; dim H_m = 33; regular dimension <= 1; reviewed table: (dim H, regular) = (33, 1)   [26s]
+m = 9: 1360 unknowns, 2411 condition rows; dim H_m = 29; regular dimension <= 0; reviewed table: (dim H, regular) = (29, 0)   [36s]
+m = 10: 2241 unknowns, 4244 condition rows; dim H_m = 68; regular dimension <= 0; reviewed table: (dim H, regular) = (68, 0)   [78s]
+m = 11: 2520 unknowns, 4465 condition rows; dim H_m = 81; regular dimension <= 0; reviewed table: (dim H, regular) = (81, 0)   [109s]
+m = 12: 3793 unknowns, 7126 condition rows; dim H_m = 133; regular dimension <= 1; reviewed table: (dim H, regular) = (133, 1)   [226s]
+# matches

@@ -1,0 +1,133 @@
+Written by an AI model, not read by a person.
+( 61, 54) V  rank [2,2] w=+1 tors [2, 2] hhat=9.0207 B+U+rel=105.55 K=11.701 (thr 16) section divisible mod torsion by [] | - | agrees
+( 61, 54) W  rank [2,2] w=+1 tors [4, 2] hhat=8.7967 B+U+rel=104.65 K=2.974 (thr 5) section divisible mod torsion by [] | - | agrees
+( 61, 54) E+ rank [2,2] w=+1 tors [2] hhat=23.9517 B+U+rel=345.28 K=14.416 (thr 20) section divisible mod torsion by [2] | - | DISAGREE: rank/w theirs [0,2] w=1
+( 61, 54) E- rank [1,3] w=-1 tors [2] hhat=23.8340 B+U+rel=351.18 K=14.735 (thr 20) section divisible mod torsion by [2] | - | agrees
+( 61, 54) D  rank [2,2] w=+1 tors [2] hhat=17.6900 B+U+rel=287.40 K=16.246 (thr 20) section divisible mod torsion by [] | - | agrees
+( 90, 17) V  rank [2,2] w=+1 tors [2, 2] hhat=9.3373 B+U+rel=107.53 K=11.516 (thr 16) section divisible mod torsion by [] | - | agrees
+( 90, 17) W  rank [4,4] w=+1 tors [4, 2] hhat=8.9989 B+U+rel=108.42 K=3.012 (thr 5) section divisible mod torsion by [] | - | agrees
+( 90, 17) E+ rank [0,4] w=+1 tors [2] hhat=24.8924 B+U+rel=357.95 K=14.380 (thr 20) section divisible mod torsion by [2] | - | agrees
+( 90, 17) E- rank [0,2] w=+1 tors [2] hhat=24.3587 B+U+rel=356.14 K=14.621 (thr 20) section divisible mod torsion by [2] | - | DISAGREE: rank/w theirs [2,2] w=1
+( 90, 17) D  rank [0,2] w=+1 tors [2] hhat=18.2801 B+U+rel=299.67 K=16.393 (thr 20) section divisible mod torsion by [] | - | agrees
+(349,116) V  rank [3,3] w=-1 tors [2, 2] hhat=12.1563 B+U+rel=136.88 K=11.260 (thr 16) section divisible mod torsion by [] | - | agrees
+(349,116) W  rank [4,4] w=+1 tors [4, 2] hhat=11.6989 B+U+rel=139.73 K=2.986 (thr 5) section divisible mod torsion by [] | - | agrees
+(349,116) E+ rank [2,2] w=+1 tors [2] hhat=32.5286 B+U+rel=463.14 K=14.238 (thr 20) section divisible mod torsion by [2] | - | agrees
+(349,116) E- rank [2,2] w=+1 tors [2] hhat=31.7323 B+U+rel=470.00 K=14.811 (thr 20) section divisible mod torsion by [2] | - | agrees
+(349,116) D  rank [0,4] w=+1 tors [2] hhat=23.9561 B+U+rel=387.27 K=16.166 (thr 20) section divisible mod torsion by [] | - | agrees
+( 56, 39) V  rank [3,3] w=-1 tors [2, 2] hhat=8.7444 B+U+rel=101.12 K=11.564 (thr 16) section divisible mod torsion by [] | - | agrees
+( 56, 39) W  rank [2,2] w=+1 tors [4, 2] hhat=8.4140 B+U+rel=101.87 K=3.027 (thr 5) section divisible mod torsion by [] | - | agrees
+( 56, 39) E+ rank [1,3] w=-1 tors [2] hhat=23.3011 B+U+rel=335.03 K=14.378 (thr 20) section divisible mod torsion by [2] | - | agrees
+( 56, 39) E- rank [0,2] w=+1 tors [2] hhat=22.7983 B+U+rel=334.94 K=14.692 (thr 20) section divisible mod torsion by [2] | - | DISAGREE: rank/w theirs [2,2] w=1
+( 56, 39) D  rank [1,1] w=-1 tors [2] hhat=17.0938 B+U+rel=281.07 K=16.443 (thr 20) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+(104, 25) V  rank [2,2] w=+1 tors [2, 2] hhat=9.6665 B+U+rel=110.54 K=11.435 (thr 16) section divisible mod torsion by [] | - | agrees
+(104, 25) W  rank [2,2] w=+1 tors [4, 2] hhat=9.2866 B+U+rel=112.18 K=3.020 (thr 5) section divisible mod torsion by [] | - | agrees
+(104, 25) E+ rank [1,3] w=-1 tors [2] hhat=25.8231 B+U+rel=369.51 K=14.309 (thr 20) section divisible mod torsion by [2] | - | agrees
+(104, 25) E- rank [1,1] w=-1 tors [2] hhat=25.1533 B+U+rel=374.60 K=14.893 (thr 20) section divisible mod torsion by [2] | rank bound 1 and K below threshold | agrees
+(104, 25) D  rank [2,2] w=+1 tors [2] hhat=18.9486 B+U+rel=309.48 K=16.332 (thr 20) section divisible mod torsion by [] | - | DISAGREE: rank/w theirs [0,2] w=1
+(407,126) V  rank [2,2] w=+1 tors [2, 2] hhat=12.4471 B+U+rel=140.32 K=11.273 (thr 16) section divisible mod torsion by [] | - | agrees
+(407,126) W  rank [2,2] w=+1 tors [4, 2] hhat=12.0100 B+U+rel=142.90 K=2.975 (thr 5) section divisible mod torsion by [] | - | agrees
+(407,126) E+ rank [1,1] w=-1 tors [2] hhat=33.2934 B+U+rel=475.57 K=14.284 (thr 20) section divisible mod torsion by [2] | rank bound 1 and K below threshold | agrees
+(407,126) E- rank [1,1] w=-1 tors [2] hhat=32.5153 B+U+rel=482.89 K=14.851 (thr 20) section divisible mod torsion by [2] | rank bound 1 and K below threshold | agrees
+(407,126) D  rank [1,1] w=-1 tors [2] hhat=24.5317 B+U+rel=395.44 K=16.119 (thr 20) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+(321, 64) V  rank [1,1] w=-1 tors [2, 2] hhat=11.8889 B+U+rel=135.47 K=11.395 (thr 16) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+(321, 64) W  rank [2,2] w=+1 tors [4, 2] hhat=11.5419 B+U+rel=136.52 K=2.957 (thr 5) section divisible mod torsion by [] | - | DISAGREE: rank/w theirs [0,2] w=1
+(321, 64) E+ rank [2,2] w=+1 tors [2] hhat=31.7073 B+U+rel=457.23 K=14.420 (thr 20) section divisible mod torsion by [2] | - | DISAGREE: rank/w theirs [0,2] w=1
+(321, 64) E- rank [2,2] w=+1 tors [2] hhat=31.1426 B+U+rel=458.78 K=14.732 (thr 20) section divisible mod torsion by [2] | - | agrees
+(321, 64) D  rank [0,4] w=+1 tors [2] hhat=23.3842 B+U+rel=380.68 K=16.279 (thr 20) section divisible mod torsion by [] | - | agrees
+(329, 16) V  rank [1,1] w=-1 tors [2, 2] hhat=11.8022 B+U+rel=136.31 K=11.550 (thr 16) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+(329, 16) W  rank [2,2] w=+1 tors [4, 2] hhat=11.5921 B+U+rel=135.28 K=2.918 (thr 5) section divisible mod torsion by [] | - | agrees
+(329, 16) E+ rank [0,4] w=+1 tors [2] hhat=31.3658 B+U+rel=456.61 K=14.558 (thr 20) section divisible mod torsion by [2] | - | agrees
+(329, 16) E- rank [0,4] w=+1 tors [2] hhat=31.2813 B+U+rel=460.30 K=14.715 (thr 20) section divisible mod torsion by [2] | - | DISAGREE: rank/w theirs [2,4] w=1
+(329, 16) D  rank [0,2] w=+1 tors [2] hhat=23.2633 B+U+rel=375.15 K=16.126 (thr 20) section divisible mod torsion by [] | - | DISAGREE: rank/w theirs [2,2] w=1
+( 25, 24) V  rank [1,1] w=-1 tors [2, 2] hhat=7.2601 B+U+rel=86.81 K=11.957 (thr 16) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+( 25, 24) W  rank [1,1] w=-1 tors [4, 2] hhat=7.0905 B+U+rel=85.54 K=3.016 (thr 5) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+( 25, 24) E+ rank [2,2] w=+1 tors [2] hhat=19.2564 B+U+rel=283.15 K=14.704 (thr 20) section divisible mod torsion by [2] | - | agrees
+( 25, 24) E- rank [1,3] w=-1 tors [2] hhat=19.2344 B+U+rel=284.48 K=14.790 (thr 20) section divisible mod torsion by [2] | - | agrees
+( 25, 24) D  rank [1,3] w=-1 tors [2] hhat=14.2163 B+U+rel=224.29 K=15.777 (thr 20) section divisible mod torsion by [] | - | agrees
+( 73, 40) V  rank [1,1] w=-1 tors [2, 2] hhat=9.1782 B+U+rel=104.56 K=11.392 (thr 16) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+( 73, 40) W  rank [2,4] w=+1 tors [4, 2] hhat=8.7560 B+U+rel=106.91 K=3.053 (thr 5) section divisible mod torsion by [] | - | agrees
+( 73, 40) E+ rank [0,2] w=+1 tors [2] hhat=24.5651 B+U+rel=348.78 K=14.198 (thr 20) section divisible mod torsion by [2] | - | agrees
+( 73, 40) E- rank [1,1] w=-1 tors [2] hhat=23.8065 B+U+rel=355.79 K=14.945 (thr 20) section divisible mod torsion by [2] | rank bound 1 and K below threshold | agrees
+( 73, 40) D  rank [2,2] w=+1 tors [2] hhat=17.9884 B+U+rel=292.99 K=16.287 (thr 20) section divisible mod torsion by [] | - | DISAGREE: rank/w theirs [0,2] w=1
+(104, 33) V  rank [1,1] w=-1 tors [2, 2] hhat=9.7240 B+U+rel=110.28 K=11.341 (thr 16) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+(104, 33) W  rank [2,2] w=+1 tors [4, 2] hhat=9.2801 B+U+rel=112.95 K=3.043 (thr 5) section divisible mod torsion by [] | - | agrees
+(104, 33) E+ rank [1,3] w=-1 tors [2] hhat=26.0357 B+U+rel=369.02 K=14.174 (thr 20) section divisible mod torsion by [2] | - | agrees
+(104, 33) E- rank [1,3] w=-1 tors [2] hhat=25.2505 B+U+rel=376.38 K=14.906 (thr 20) section divisible mod torsion by [2] | - | agrees
+(104, 33) D  rank [1,1] w=-1 tors [2] hhat=19.0875 B+U+rel=302.82 K=15.865 (thr 20) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+(104, 61) V  rank [1,1] w=-1 tors [2, 2] hhat=9.9118 B+U+rel=112.99 K=11.400 (thr 16) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+(104, 61) W  rank [2,2] w=+1 tors [4, 2] hhat=9.5156 B+U+rel=114.92 K=3.019 (thr 5) section divisible mod torsion by [] | - | agrees
+(104, 61) E+ rank [2,2] w=+1 tors [2] hhat=26.4962 B+U+rel=378.47 K=14.284 (thr 20) section divisible mod torsion by [2] | - | agrees
+(104, 61) E- rank [1,1] w=-1 tors [2] hhat=25.7859 B+U+rel=384.48 K=14.910 (thr 20) section divisible mod torsion by [2] | rank bound 1 and K below threshold | agrees
+(104, 61) D  rank [2,4] w=+1 tors [2] hhat=19.4454 B+U+rel=317.50 K=16.328 (thr 20) section divisible mod torsion by [] | - | agrees
+(113, 48) V  rank [1,1] w=-1 tors [2, 2] hhat=9.9672 B+U+rel=112.26 K=11.263 (thr 16) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+(113, 48) W  rank [1,1] w=-1 tors [4, 2] hhat=9.4178 B+U+rel=115.69 K=3.071 (thr 5) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+(113, 48) E+ rank [1,1] w=-1 tors [2] hhat=26.6891 B+U+rel=369.33 K=13.838 (thr 20) section divisible mod torsion by [2] | rank bound 1 and K below threshold | agrees
+(113, 48) E- rank [2,2] w=+1 tors [2] hhat=25.8860 B+U+rel=386.76 K=14.941 (thr 20) section divisible mod torsion by [2] | - | agrees
+(113, 48) D  rank [1,1] w=-1 tors [2] hhat=19.5876 B+U+rel=319.01 K=16.286 (thr 20) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+(119,  8) V  rank [1,1] w=-1 tors [2, 2] hhat=9.7890 B+U+rel=113.92 K=11.638 (thr 16) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+(119,  8) W  rank [1,1] w=-1 tors [4, 2] hhat=9.5582 B+U+rel=113.10 K=2.958 (thr 5) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+(119,  8) E+ rank [1,3] w=-1 tors [2] hhat=26.0028 B+U+rel=367.64 K=14.139 (thr 20) section divisible mod torsion by [2] | - | agrees
+(119,  8) E- rank [1,3] w=-1 tors [2] hhat=25.8669 B+U+rel=380.75 K=14.720 (thr 20) section divisible mod torsion by [2] | - | agrees
+(119,  8) D  rank [2,2] w=+1 tors [2] hhat=19.2220 B+U+rel=312.50 K=16.257 (thr 20) section divisible mod torsion by [] | - | agrees
+(120, 71) V  rank [1,1] w=-1 tors [2, 2] hhat=10.2014 B+U+rel=116.23 K=11.393 (thr 16) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+(120, 71) W  rank [1,3] w=-1 tors [4, 2] hhat=9.8084 B+U+rel=118.10 K=3.010 (thr 5) section divisible mod torsion by [] | - | agrees
+(120, 71) E+ rank [2,2] w=+1 tors [2] hhat=27.2648 B+U+rel=389.89 K=14.300 (thr 20) section divisible mod torsion by [2] | - | agrees
+(120, 71) E- rank [1,3] w=-1 tors [2] hhat=26.5620 B+U+rel=395.74 K=14.899 (thr 20) section divisible mod torsion by [2] | - | agrees
+(120, 71) D  rank [1,1] w=-1 tors [2] hhat=20.0233 B+U+rel=326.78 K=16.320 (thr 20) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+( 56,  5) V  rank [1,1] w=-1 tors [2, 2] hhat=8.3035 B+U+rel=97.31 K=11.720 (thr 16) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+( 56,  5) W  rank [1,1] w=-1 tors [4, 2] hhat=8.0507 B+U+rel=96.77 K=3.005 (thr 5) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+( 56,  5) E+ rank [2,2] w=+1 tors [2] hhat=22.0519 B+U+rel=318.41 K=14.439 (thr 20) section divisible mod torsion by [2] | - | agrees
+( 56,  5) E- rank [2,2] w=+1 tors [2] hhat=21.8482 B+U+rel=320.47 K=14.668 (thr 20) section divisible mod torsion by [2] | - | agrees
+( 56,  5) D  rank [1,3] w=-1 tors [2] hhat=16.2370 B+U+rel=266.27 K=16.399 (thr 20) section divisible mod torsion by [] | - | agrees
+(  2,  1) V  rank [1,1] w=-1 tors [2, 2] hhat=1.9510 B+U+rel=24.61 K=12.614 (thr 16) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+(  2,  1) W  rank [1,1] w=-1 tors [4, 2] hhat=1.4926 B+U+rel=27.47 K=4.601 (thr 5) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+(  2,  1) E+ rank [3,3] w=-1 tors [2] hhat=5.3146 B+U+rel=65.08 K=12.246 (thr 20) section divisible mod torsion by [2] | - | agrees
+(  2,  1) E- rank [2,2] w=+1 tors [2] hhat=4.5178 B+U+rel=71.84 K=15.901 (thr 20) section divisible mod torsion by [2] | - | agrees
+(  2,  1) D  rank [2,2] w=+1 tors [2] hhat=3.5456 B+U+rel=60.82 K=17.154 (thr 20) section divisible mod torsion by [] | - | agrees
+(  5,  2) V  rank [1,1] w=-1 tors [2, 2] hhat=3.7137 B+U+rel=43.49 K=11.711 (thr 16) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+(  5,  2) W  rank [2,2] w=+1 tors [4, 2] hhat=3.1730 B+U+rel=46.90 K=3.695 (thr 5) section divisible mod torsion by [] | - | agrees
+(  5,  2) E+ rank [2,2] w=+1 tors [2] hhat=10.0154 B+U+rel=126.67 K=12.648 (thr 20) section divisible mod torsion by [2] | - | agrees
+(  5,  2) E- rank [2,2] w=+1 tors [2] hhat=9.2103 B+U+rel=142.85 K=15.510 (thr 20) section divisible mod torsion by [2] | - | agrees
+(  5,  2) D  rank [1,1] w=-1 tors [2] hhat=7.0806 B+U+rel=119.12 K=16.823 (thr 20) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+(  7,  4) V  rank [1,1] w=-1 tors [2, 2] hhat=4.5048 B+U+rel=53.37 K=11.848 (thr 16) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+(  7,  4) W  rank [2,2] w=+1 tors [4, 2] hhat=4.0987 B+U+rel=55.47 K=3.384 (thr 5) section divisible mod torsion by [] | - | agrees
+(  7,  4) E+ rank [2,2] w=+1 tors [2] hhat=12.0880 B+U+rel=167.21 K=13.833 (thr 20) section divisible mod torsion by [2] | - | agrees
+(  7,  4) E- rank [1,1] w=-1 tors [2] hhat=11.3570 B+U+rel=173.66 K=15.291 (thr 20) section divisible mod torsion by [2] | rank bound 1 and K below threshold | agrees
+(  7,  4) D  rank [3,3] w=-1 tors [2] hhat=8.6354 B+U+rel=144.28 K=16.708 (thr 20) section divisible mod torsion by [] | - | agrees
+(  6,  1) V  rank [2,2] w=+1 tors [2, 2] hhat=3.9034 B+U+rel=48.01 K=12.301 (thr 16) section divisible mod torsion by [] | - | agrees
+(  6,  1) W  rank [1,1] w=-1 tors [4, 2] hhat=3.5831 B+U+rel=48.58 K=3.389 (thr 5) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+(  6,  1) E+ rank [1,1] w=-1 tors [2] hhat=10.3796 B+U+rel=146.48 K=14.112 (thr 20) section divisible mod torsion by [2] | rank bound 1 and K below threshold | agrees
+(  6,  1) E- rank [1,3] w=-1 tors [2] hhat=9.9163 B+U+rel=148.09 K=14.934 (thr 20) section divisible mod torsion by [2] | - | agrees
+(  6,  1) D  rank [3,3] w=-1 tors [2] hhat=7.4122 B+U+rel=126.45 K=17.060 (thr 20) section divisible mod torsion by [] | - | agrees
+(  7,  6) V  rank [1,1] w=-1 tors [2, 2] hhat=4.6775 B+U+rel=57.58 K=12.309 (thr 16) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+(  7,  6) W  rank [1,1] w=-1 tors [4, 2] hhat=4.4367 B+U+rel=56.87 K=3.205 (thr 5) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+(  7,  6) E+ rank [1,1] w=-1 tors [2] hhat=12.3762 B+U+rel=175.98 K=14.220 (thr 20) section divisible mod torsion by [2] | rank bound 1 and K below threshold | agrees
+(  7,  6) E- rank [2,2] w=+1 tors [2] hhat=12.2112 B+U+rel=180.64 K=14.793 (thr 20) section divisible mod torsion by [2] | - | DISAGREE: rank/w theirs [0,2] w=1
+(  7,  6) D  rank [1,1] w=-1 tors [2] hhat=8.9924 B+U+rel=149.59 K=16.635 (thr 20) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+( 12,  1) V  rank [2,2] w=+1 tors [2, 2] hhat=5.2168 B+U+rel=63.43 K=12.159 (thr 16) section divisible mod torsion by [] | - | agrees
+( 12,  1) W  rank [2,2] w=+1 tors [4, 2] hhat=4.9698 B+U+rel=62.81 K=3.159 (thr 5) section divisible mod torsion by [] | - | agrees
+( 12,  1) E+ rank [2,2] w=+1 tors [2] hhat=13.8177 B+U+rel=197.70 K=14.308 (thr 20) section divisible mod torsion by [2] | - | agrees
+( 12,  1) E- rank [2,2] w=+1 tors [2] hhat=13.6328 B+U+rel=200.97 K=14.742 (thr 20) section divisible mod torsion by [2] | - | agrees
+( 12,  1) D  rank [2,2] w=+1 tors [2] hhat=10.0672 B+U+rel=167.21 K=16.609 (thr 20) section divisible mod torsion by [] | - | DISAGREE: rank/w theirs [0,2] w=1
+( 57, 16) V  rank [2,2] w=+1 tors [2, 2] hhat=8.4942 B+U+rel=97.16 K=11.439 (thr 16) section divisible mod torsion by [] | - | agrees
+( 57, 16) W  rank [1,1] w=-1 tors [4, 2] hhat=8.0815 B+U+rel=99.37 K=3.074 (thr 5) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+( 57, 16) E+ rank [1,3] w=-1 tors [2] hhat=22.7328 B+U+rel=322.52 K=14.188 (thr 20) section divisible mod torsion by [2] | - | agrees
+( 57, 16) E- rank [1,1] w=-1 tors [2] hhat=21.9896 B+U+rel=329.22 K=14.972 (thr 20) section divisible mod torsion by [2] | rank bound 1 and K below threshold | agrees
+( 57, 16) D  rank [2,4] w=+1 tors [2] hhat=16.6168 B+U+rel=271.69 K=16.350 (thr 20) section divisible mod torsion by [] | - | agrees
+( 23, 20) V  rank [2,2] w=+1 tors [2, 2] hhat=7.0627 B+U+rel=83.90 K=11.880 (thr 16) section divisible mod torsion by [] | - | agrees
+( 23, 20) W  rank [2,2] w=+1 tors [4, 2] hhat=6.8292 B+U+rel=83.11 K=3.042 (thr 5) section divisible mod torsion by [] | - | agrees
+( 23, 20) E+ rank [2,2] w=+1 tors [2] hhat=18.7336 B+U+rel=266.79 K=14.241 (thr 20) section divisible mod torsion by [2] | - | agrees
+( 23, 20) E- rank [1,3] w=-1 tors [2] hhat=18.5902 B+U+rel=274.25 K=14.752 (thr 20) section divisible mod torsion by [2] | - | agrees
+( 23, 20) D  rank [2,2] w=+1 tors [2] hhat=13.7675 B+U+rel=225.44 K=16.375 (thr 20) section divisible mod torsion by [] | - | agrees
+(117, 44) V  rank [2,2] w=+1 tors [2, 2] hhat=10.0021 B+U+rel=112.80 K=11.278 (thr 16) section divisible mod torsion by [] | - | agrees
+(117, 44) W  rank [2,2] w=+1 tors [4, 2] hhat=9.4988 B+U+rel=116.06 K=3.055 (thr 5) section divisible mod torsion by [] | - | agrees
+(117, 44) E+ rank [2,4] w=+1 tors [2] hhat=26.7908 B+U+rel=375.93 K=14.032 (thr 20) section divisible mod torsion by [2] | - | DISAGREE: rank/w theirs [0,4] w=1
+(117, 44) E- rank [2,4] w=+1 tors [2] hhat=25.9807 B+U+rel=387.70 K=14.922 (thr 20) section divisible mod torsion by [2] | - | DISAGREE: rank/w theirs [0,4] w=1
+(117, 44) D  rank [0,2] w=+1 tors [2] hhat=19.6555 B+U+rel=320.60 K=16.311 (thr 20) section divisible mod torsion by [] | - | DISAGREE: rank/w theirs [2,2] w=1
+( 88, 45) V  rank [1,1] w=-1 tors [2, 2] hhat=9.5271 B+U+rel=108.05 K=11.341 (thr 16) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+( 88, 45) W  rank [1,1] w=-1 tors [4, 2] hhat=9.0779 B+U+rel=110.79 K=3.051 (thr 5) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+( 88, 45) E+ rank [1,1] w=-1 tors [2] hhat=25.5136 B+U+rel=361.06 K=14.152 (thr 20) section divisible mod torsion by [2] | rank bound 1 and K below threshold | agrees
+( 88, 45) E- rank [2,2] w=+1 tors [2] hhat=24.7237 B+U+rel=368.36 K=14.899 (thr 20) section divisible mod torsion by [2] | - | agrees
+( 88, 45) D  rank [1,1] w=-1 tors [2] hhat=18.6955 B+U+rel=301.20 K=16.111 (thr 20) section divisible mod torsion by [] | rank bound 1 and K below threshold | agrees
+compared 130 (pair, route) rows; disagreements: 14
+# DIFFERS

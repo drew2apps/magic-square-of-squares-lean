@@ -1,0 +1,4 @@
+Written by an AI model, not read by a person.
+{'m': 24, 'p': 67108757, 'sym': ('klein', -1, -1), 'unknowns': 7074, 'dimH': 336, 'node_conds': 5167, 'rank': 333, 'dreg': 3, 'sec': 459.6}
+saved (3, 28897)
+experiments/research-pairing/round17_tensor_scan/run_chain2.sh: line 9: 17128 Killed                  python3 -I -u $D/$job

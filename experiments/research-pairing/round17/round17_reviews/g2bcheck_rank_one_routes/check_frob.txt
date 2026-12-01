@@ -1,0 +1,54 @@
+Written by an AI model, not read by a person.
+ratio (4, 3) [square type, pair (2,1)]: primes [11, 17, 19, 23, 29, 31, 37, 41, 43, 47]; 260 traces of hyperellcharpoly agree with the naive count
+    VW-model X(X+2Sm^2)(X+2Sn^2) [= Jac(F0F4)]    multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [8, 18, 12, 20, 8, 18, 2, 10, 8, 6]  => mu <= 2
+    Ea: y^2 = F0F8F4(x)                           multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [5, 16, 3, 20, 8, 18, 2, 14, 11, 2]  => mu <= 2
+    E+ model                                      multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [4, 7, 6, 20, 8, 4, 12, 3, 8, 4]  => mu <= 3
+    E- model                                      multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [6, 18, 4, 20, 6, 4, 12, 8, 11, 8]  => mu <= 4
+    D: y^2 = F0F4LU(x)                            multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [4, 16, 4, 20, 7, 4, 10, 10, 8, 8]  => mu <= 4
+    E_mix model                                   multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [8, 18, 12, 14, 7, 8, 10, 14, 11, 5]  => mu <= 5
+    E_08: x(x-A^2)(x-C^2)                         multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [8, 7, 3, 14, 9, 18, 6, 8, 11, 6]  => mu <= 3
+    E_LU: x(x-B^2)(x-C^2)                         multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [5, 7, 12, 3, 9, 18, 6, 8, 8, 6]  => mu <= 3
+    number of degree-2 factors (with multiplicity) of prod_I P(Y_I), per prime: [37, 45, 33, 45, 33, 45, 41, 45, 33, 29]  => elliptic dimension <= 29
+    Q(i)       least number of factors of degree <= 2 of P(Y_I) over split primes < 260 (bound for the elliptic dimension of Jac Y_I over K): [('084', 2), ('08L', 2), ('08U', 2), ('04L', 0), ('04U', 0), ('0LU', 2), ('84L', 0), ('84U', 0), ('8LU', 2), ('4LU', 2), ('084L', 1), ('084U', 1), ('08LU', 3), ('04LU', 1), ('84LU', 1), ('084LU', 0)]
+    Q(sqrt2)   least number of factors of degree <= 2 of P(Y_I) over split primes < 260 (bound for the elliptic dimension of Jac Y_I over K): [('084', 2), ('08L', 2), ('08U', 2), ('04L', 0), ('04U', 0), ('0LU', 2), ('84L', 0), ('84U', 0), ('8LU', 2), ('4LU', 2), ('084L', 1), ('084U', 1), ('08LU', 3), ('04LU', 1), ('84LU', 1), ('084LU', 0)]
+    Q(sqrt-2)  least number of factors of degree <= 2 of P(Y_I) over split primes < 260 (bound for the elliptic dimension of Jac Y_I over K): [('084', 2), ('08L', 2), ('08U', 2), ('04L', 0), ('04U', 0), ('0LU', 2), ('84L', 0), ('84U', 0), ('8LU', 2), ('4LU', 2), ('084L', 1), ('084U', 1), ('08LU', 3), ('04LU', 1), ('84LU', 1), ('084LU', 0)]
+ratio (7, 1) [twice-square type, pair (2,1)]: primes [11, 17, 19, 23, 29, 31, 37, 41, 43, 47]; 260 traces of hyperellcharpoly agree with the naive count
+    VW-model X(X+2Sm^2)(X+2Sn^2) [= Jac(F0F4)]    multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [8, 18, 12, 20, 9, 18, 6, 10, 8, 6]  => mu <= 6
+    Ea: y^2 = F0F8F4(x)                           multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [8, 16, 2, 14, 6, 18, 12, 10, 8, 3]  => mu <= 2
+    E+ model                                      multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [6, 7, 6, 6, 6, 4, 12, 10, 2, 4]  => mu <= 2
+    E- model                                      multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [4, 18, 2, 2, 8, 4, 9, 10, 2, 8]  => mu <= 2
+    D: y^2 = F0F4LU(x)                            multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [4, 16, 2, 6, 3, 4, 9, 8, 8, 8]  => mu <= 2
+    E_mix model                                   multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [8, 18, 12, 14, 7, 8, 10, 14, 11, 5]  => mu <= 5
+    E_08: x(x-A^2)(x-C^2)                         multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [5, 7, 12, 3, 9, 18, 6, 8, 8, 6]  => mu <= 3
+    E_LU: x(x-B^2)(x-C^2)                         multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [8, 7, 3, 14, 9, 18, 6, 8, 11, 6]  => mu <= 3
+    number of degree-2 factors (with multiplicity) of prod_I P(Y_I), per prime: [37, 45, 33, 45, 33, 45, 41, 45, 33, 29]  => elliptic dimension <= 29
+    Q(i)       least number of factors of degree <= 2 of P(Y_I) over split primes < 260 (bound for the elliptic dimension of Jac Y_I over K): [('084', 2), ('08L', 2), ('08U', 2), ('04L', 0), ('04U', 0), ('0LU', 2), ('84L', 0), ('84U', 0), ('8LU', 2), ('4LU', 2), ('084L', 1), ('084U', 1), ('08LU', 3), ('04LU', 1), ('84LU', 1), ('084LU', 0)]
+    Q(sqrt2)   least number of factors of degree <= 2 of P(Y_I) over split primes < 260 (bound for the elliptic dimension of Jac Y_I over K): [('084', 2), ('08L', 2), ('08U', 2), ('04L', 0), ('04U', 0), ('0LU', 2), ('84L', 0), ('84U', 0), ('8LU', 2), ('4LU', 2), ('084L', 1), ('084U', 1), ('08LU', 3), ('04LU', 1), ('84LU', 1), ('084LU', 0)]
+    Q(sqrt-2)  least number of factors of degree <= 2 of P(Y_I) over split primes < 260 (bound for the elliptic dimension of Jac Y_I over K): [('084', 2), ('08L', 2), ('08U', 2), ('04L', 0), ('04U', 0), ('0LU', 2), ('84L', 0), ('84U', 0), ('8LU', 2), ('4LU', 2), ('084L', 1), ('084U', 1), ('08LU', 3), ('04LU', 1), ('84LU', 1), ('084LU', 0)]
+ratio (12, 5) [square type, pair (3,2)]: primes [11, 19, 23, 29, 31, 37, 41, 43, 47, 53]; 260 traces of hyperellcharpoly agree with the naive count
+    VW-model X(X+2Sm^2)(X+2Sn^2) [= Jac(F0F4)]    multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [8, 13, 20, 4, 17, 4, 15, 6, 6, 6]  => mu <= 4
+    Ea: y^2 = F0F8F4(x)                           multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [5, 12, 14, 7, 17, 6, 15, 3, 3, 16]  => mu <= 3
+    E+ model                                      multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [6, 12, 6, 5, 9, 7, 8, 6, 4, 16]  => mu <= 4
+    E- model                                      multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [4, 13, 2, 7, 17, 10, 4, 4, 8, 16]  => mu <= 2
+    D: y^2 = F0F4LU(x)                            multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [4, 4, 6, 9, 7, 10, 8, 6, 8, 16]  => mu <= 4
+    E_mix model                                   multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [8, 12, 14, 8, 17, 4, 8, 5, 5, 16]  => mu <= 4
+    E_08: x(x-A^2)(x-C^2)                         multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [8, 13, 3, 7, 7, 6, 4, 6, 6, 11]  => mu <= 3
+    E_LU: x(x-B^2)(x-C^2)                         multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [5, 12, 14, 7, 7, 6, 4, 3, 6, 11]  => mu <= 3
+    number of degree-2 factors (with multiplicity) of prod_I P(Y_I), per prime: [37, 49, 45, 33, 41, 37, 41, 29, 29, 37]  => elliptic dimension <= 29
+    Q(i)       least number of factors of degree <= 2 of P(Y_I) over split primes < 260 (bound for the elliptic dimension of Jac Y_I over K): [('084', 2), ('08L', 2), ('08U', 2), ('04L', 0), ('04U', 0), ('0LU', 2), ('84L', 0), ('84U', 0), ('8LU', 2), ('4LU', 2), ('084L', 1), ('084U', 1), ('08LU', 3), ('04LU', 1), ('84LU', 1), ('084LU', 0)]
+    Q(sqrt2)   least number of factors of degree <= 2 of P(Y_I) over split primes < 260 (bound for the elliptic dimension of Jac Y_I over K): [('084', 2), ('08L', 2), ('08U', 2), ('04L', 0), ('04U', 0), ('0LU', 2), ('84L', 0), ('84U', 0), ('8LU', 2), ('4LU', 2), ('084L', 1), ('084U', 1), ('08LU', 3), ('04LU', 1), ('84LU', 1), ('084LU', 0)]
+    Q(sqrt-2)  least number of factors of degree <= 2 of P(Y_I) over split primes < 260 (bound for the elliptic dimension of Jac Y_I over K): [('084', 2), ('08L', 2), ('08U', 2), ('04L', 0), ('04U', 0), ('0LU', 2), ('84L', 0), ('84U', 0), ('8LU', 2), ('4LU', 2), ('084L', 1), ('084U', 1), ('08LU', 3), ('04LU', 1), ('84LU', 1), ('084LU', 0)]
+ratio (17, 7) [twice-square type, pair (3,2)]: primes [11, 19, 23, 29, 31, 37, 41, 43, 47, 53]; 260 traces of hyperellcharpoly agree with the naive count
+    VW-model X(X+2Sm^2)(X+2Sn^2) [= Jac(F0F4)]    multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [8, 13, 20, 9, 9, 10, 15, 6, 6, 11]  => mu <= 6
+    Ea: y^2 = F0F8F4(x)                           multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [8, 10, 20, 8, 17, 6, 4, 2, 2, 2]  => mu <= 2
+    E+ model                                      multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [6, 4, 20, 9, 4, 6, 4, 4, 8, 11]  => mu <= 4
+    E- model                                      multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [4, 10, 20, 9, 4, 7, 4, 2, 4, 11]  => mu <= 2
+    D: y^2 = F0F4LU(x)                            multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [4, 10, 20, 4, 4, 4, 15, 6, 8, 16]  => mu <= 4
+    E_mix model                                   multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [8, 12, 14, 8, 17, 4, 8, 5, 5, 16]  => mu <= 4
+    E_08: x(x-A^2)(x-C^2)                         multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [5, 12, 14, 7, 7, 6, 4, 3, 6, 11]  => mu <= 3
+    E_LU: x(x-B^2)(x-C^2)                         multiplicity of its Frobenius factor in prod_I P(Y_I), per prime: [8, 13, 3, 7, 7, 6, 4, 6, 6, 11]  => mu <= 3
+    number of degree-2 factors (with multiplicity) of prod_I P(Y_I), per prime: [37, 49, 45, 33, 41, 37, 41, 29, 29, 37]  => elliptic dimension <= 29
+    Q(i)       least number of factors of degree <= 2 of P(Y_I) over split primes < 260 (bound for the elliptic dimension of Jac Y_I over K): [('084', 2), ('08L', 2), ('08U', 2), ('04L', 0), ('04U', 0), ('0LU', 2), ('84L', 0), ('84U', 0), ('8LU', 2), ('4LU', 2), ('084L', 1), ('084U', 1), ('08LU', 3), ('04LU', 1), ('84LU', 1), ('084LU', 0)]
+    Q(sqrt2)   least number of factors of degree <= 2 of P(Y_I) over split primes < 260 (bound for the elliptic dimension of Jac Y_I over K): [('084', 2), ('08L', 2), ('08U', 2), ('04L', 0), ('04U', 0), ('0LU', 2), ('84L', 0), ('84U', 0), ('8LU', 2), ('4LU', 2), ('084L', 1), ('084U', 1), ('08LU', 3), ('04LU', 1), ('84LU', 1), ('084LU', 0)]
+    Q(sqrt-2)  least number of factors of degree <= 2 of P(Y_I) over split primes < 260 (bound for the elliptic dimension of Jac Y_I over K): [('084', 2), ('08L', 2), ('08U', 2), ('04L', 0), ('04U', 0), ('0LU', 2), ('84L', 0), ('84U', 0), ('8LU', 2), ('4LU', 2), ('084L', 1), ('084U', 1), ('08LU', 3), ('04LU', 1), ('84LU', 1), ('084LU', 0)]
+# matches

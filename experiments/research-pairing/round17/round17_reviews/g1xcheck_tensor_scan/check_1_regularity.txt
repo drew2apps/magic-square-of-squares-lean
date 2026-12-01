@@ -1,0 +1,113 @@
+Written by an AI model, not read by a person.
+row1 * const == omega_4^5 built from the closed form of M3 10.4 (identity of the 21 numerators): True, const = 1
+time 2s
+== eta20 (chart0 and the three charts centred at P1, P2, P3; two parametrisations of each node)
+  chart0 (x,y)                                     beta=0 exponent in the denominator: 0 ; lines so far 9 ; node charts so far 10 ; 611s
+  P1chart (x=v/u, y=1/u)                           beta=0 exponent in the denominator: 0 ; lines so far 17 ; node charts so far 22 ; 649s
+  P2chart (x=1/u, y=v/u)                           beta=0 exponent in the denominator: 0 ; lines so far 25 ; node charts so far 34 ; 696s
+  P3chart (x=1/u, y=(v-1)/u)                       beta=0 exponent in the denominator: 0 ; lines so far 33 ; node charts so far 46 ; 750s
+ eta20: failures: none
+   node over (E:alpha:beta) = (0, 0, 1): 2 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 3, 2, 1, 0]
+   node over (E:alpha:beta) = (0, 1, -1): 8 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 3, 2, 1, 0]
+   node over (E:alpha:beta) = (0, 1, 0): 6 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 3, 2, 1, 0]
+   node over (E:alpha:beta) = (0, 1, 1): 8 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 3, 2, 1, 0]
+   node over (E:alpha:beta) = (1, -1, 0): 4 charts/parametrisations, min order [0], order profiles all equal: False ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 1, 0, 1, 0, 1, 0]
+   node over (E:alpha:beta) = (1, 0, -1): 8 charts/parametrisations, min order [0], order profiles all equal: False ; profile (dz^j dh^(m-j), j=0..m): [14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 1, 0, 1, 0, 1, 0]
+   node over (E:alpha:beta) = (1, 0, 1): 8 charts/parametrisations, min order [0], order profiles all equal: False ; profile (dz^j dh^(m-j), j=0..m): [14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 1, 0, 1, 0, 1, 0]
+   node over (E:alpha:beta) = (1, 1, 0): 2 charts/parametrisations, min order [0], order profiles all equal: False ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 1, 0, 1, 0, 1, 0]
+ lines of chart0 also tested with a second transversal coordinate: 3
+== row1 = omega_4^5 (positive control)
+  chart0 (x,y)                                     beta=0 exponent in the denominator: 0 ; lines so far 9 ; node charts so far 5 ; 771s
+  P1chart (x=v/u, y=1/u)                           beta=0 exponent in the denominator: 0 ; lines so far 9 ; node charts so far 11 ; 777s
+  P2chart (x=1/u, y=v/u)                           beta=0 exponent in the denominator: 0 ; lines so far 9 ; node charts so far 17 ; 790s
+  P3chart (x=1/u, y=(v-1)/u)                       beta=0 exponent in the denominator: 0 ; lines so far 9 ; node charts so far 23 ; 803s
+ row1: failures: none
+   node over (E:alpha:beta) = (0, 0, 1): 1 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0]
+   node over (E:alpha:beta) = (0, 1, -1): 4 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0]
+   node over (E:alpha:beta) = (0, 1, 0): 3 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0]
+   node over (E:alpha:beta) = (0, 1, 1): 4 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0]
+   node over (E:alpha:beta) = (1, -1, 0): 2 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0]
+   node over (E:alpha:beta) = (1, 0, -1): 4 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0]
+   node over (E:alpha:beta) = (1, 0, 1): 4 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0]
+   node over (E:alpha:beta) = (1, 1, 0): 1 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0]
+== negative control 1: omega_3^2 (degree 6)
+  chart0 (x,y)                                     beta=0 exponent in the denominator: 0 ; lines so far 9 ; node charts so far 10 ; 803s
+  P1chart (x=v/u, y=1/u)                           beta=0 exponent in the denominator: 0 ; lines so far 9 ; node charts so far 22 ; 803s
+  P2chart (x=1/u, y=v/u)                           beta=0 exponent in the denominator: 0 ; lines so far 9 ; node charts so far 34 ; 804s
+  P3chart (x=1/u, y=(v-1)/u)                       beta=0 exponent in the denominator: 0 ; lines so far 9 ; node charts so far 46 ; 804s
+  generic chart (x=u/(1+2u+5v), y=v/(1+2u+5v))     beta=0 exponent in the denominator: 0 ; lines so far 9 ; node charts so far 62 ; 805s
+ omega_3^2: failures: [('node', (0, 1, -1)), ('node', (0, 1, 1))]
+   node over (E:alpha:beta) = (0, 0, 1): 4 charts/parametrisations, min order [2], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [8, 7, 6, 5, 4, 3, 2]
+   node over (E:alpha:beta) = (0, 1, -1): 10 charts/parametrisations, min order [-2], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [4, 3, 2, 1, 0, -1, -2]
+   node over (E:alpha:beta) = (0, 1, 0): 8 charts/parametrisations, min order [2], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [8, 7, 6, 5, 4, 3, 2]
+   node over (E:alpha:beta) = (0, 1, 1): 10 charts/parametrisations, min order [-2], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [4, 3, 2, 1, 0, -1, -2]
+   node over (E:alpha:beta) = (1, -1, 0): 6 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [6, 5, 4, 3, 2, 1, 0]
+   node over (E:alpha:beta) = (1, 0, -1): 10 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [6, 5, 4, 3, 2, 1, 0]
+   node over (E:alpha:beta) = (1, 0, 1): 10 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [6, 5, 4, 3, 2, 1, 0]
+   node over (E:alpha:beta) = (1, 1, 0): 4 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [6, 5, 4, 3, 2, 1, 0]
+== negative control 2: eta20 + omega_4^2 * omega_3^4 (in H_20; poles expected exactly over (0:1:+-1))
+  chart0 (x,y)                                     beta=0 exponent in the denominator: 0 ; lines so far 9 ; node charts so far 5 ; 871s
+  P1chart (x=v/u, y=1/u)                           beta=0 exponent in the denominator: 0 ; lines so far 9 ; node charts so far 11 ; 889s
+  P2chart (x=1/u, y=v/u)                           beta=0 exponent in the denominator: 0 ; lines so far 9 ; node charts so far 17 ; 907s
+  P3chart (x=1/u, y=(v-1)/u)                       beta=0 exponent in the denominator: 0 ; lines so far 9 ; node charts so far 23 ; 925s
+ eta20 + omega_4^2 omega_3^4: failures: [('node', (0, 1, -1)), ('node', (0, 1, 1))]
+   node over (E:alpha:beta) = (0, 0, 1): 1 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 3, 2, 1, 0]
+   node over (E:alpha:beta) = (0, 1, -1): 4 charts/parametrisations, min order [-4], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, -1, -2, -3, -4]
+   node over (E:alpha:beta) = (0, 1, 0): 3 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 3, 2, 1, 0]
+   node over (E:alpha:beta) = (0, 1, 1): 4 charts/parametrisations, min order [-4], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, -1, -2, -3, -4]
+   node over (E:alpha:beta) = (1, -1, 0): 2 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 1, 0, 1, 0, 1, 0]
+   node over (E:alpha:beta) = (1, 0, -1): 4 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 1, 0, 1, 0, 1, 0]
+   node over (E:alpha:beta) = (1, 0, 1): 4 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 1, 0, 1, 0, 1, 0]
+   node over (E:alpha:beta) = (1, 1, 0): 1 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 1, 0, 1, 0, 1, 0]
+== negative control 3: the same tensor, with the two bad nodes sent to infinity first (chart a = alpha/E, b = beta/E), then
+   brought back by the charts centred at (0:1:1) and (0:1:-1): tests the treatment of nodes at infinity
+  abchart                                          beta=0 exponent in the denominator: 0 ; lines so far 0 ; node charts so far 4 ; 957s
+  centred(0:1:1)                                   beta=0 exponent in the denominator: 0 ; lines so far 0 ; node charts so far 9 ; 966s
+  centred(0:1:-1)                                  beta=0 exponent in the denominator: 0 ; lines so far 0 ; node charts so far 14 ; 975s
+ control 3: failures: [('node', (0, 1, -1)), ('node', (0, 1, 1))]
+   node over (E:alpha:beta) = (0, 1, -1): 2 charts/parametrisations, min order [-4], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, -1, -2, -3, -4]
+   node over (E:alpha:beta) = (0, 1, 0): 2 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 3, 2, 1, 0]
+   node over (E:alpha:beta) = (0, 1, 1): 2 charts/parametrisations, min order [-4], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, -1, -2, -3, -4]
+   node over (E:alpha:beta) = (1, -1, 0): 3 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 1, 0, 1, 0, 1, 0]
+   node over (E:alpha:beta) = (1, 0, -1): 1 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 1, 0, 1, 0, 1, 0]
+   node over (E:alpha:beta) = (1, 0, 1): 1 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 1, 0, 1, 0, 1, 0]
+   node over (E:alpha:beta) = (1, 1, 0): 3 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 1, 0, 1, 0, 1, 0]
+  abchart                                          beta=0 exponent in the denominator: 0 ; lines so far 0 ; node charts so far 4 ; 996s
+  centred(0:1:1)                                   beta=0 exponent in the denominator: 0 ; lines so far 0 ; node charts so far 9 ; 1005s
+  centred(0:1:-1)                                  beta=0 exponent in the denominator: 0 ; lines so far 0 ; node charts so far 14 ; 1013s
+ eta20 through the same three charts: failures: none
+   node over (E:alpha:beta) = (0, 1, -1): 2 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 3, 2, 1, 0]
+   node over (E:alpha:beta) = (0, 1, 0): 2 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 3, 2, 1, 0]
+   node over (E:alpha:beta) = (0, 1, 1): 2 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 3, 2, 1, 0]
+   node over (E:alpha:beta) = (1, -1, 0): 3 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 1, 0, 1, 0, 1, 0]
+   node over (E:alpha:beta) = (1, 0, -1): 1 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 1, 0, 1, 0, 1, 0]
+   node over (E:alpha:beta) = (1, 0, 1): 1 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 1, 0, 1, 0, 1, 0]
+   node over (E:alpha:beta) = (1, 1, 0): 3 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 1, 0, 1, 0, 1, 0]
+== negative control 4: eta20 with x^5 y^6 added to A_10 (the control of the reviewed script)
+  chart0 (x,y)                                     beta=0 exponent in the denominator: 0 ; lines so far 9 ; node charts so far 5 ; 1031s
+  P1chart (x=v/u, y=1/u)                           beta=0 exponent in the denominator: 0 ; lines so far 9 ; node charts so far 11 ; 1041s
+  P2chart (x=1/u, y=v/u)                           beta=0 exponent in the denominator: 0 ; lines so far 9 ; node charts so far 17 ; 1056s
+  P3chart (x=1/u, y=(v-1)/u)                       beta=0 exponent in the denominator: 0 ; lines so far 9 ; node charts so far 23 ; 1074s
+ eta20 + x^5y^6 dx^10dy^10/Den: failures: [('line', 'chart0 (x,y)', 'x + (y + 2)'), ('line', 'chart0 (x,y)', 'x + (y - 2)'), ('line', 'chart0 (x,y)', 'x + 1'), ('line', 'chart0 (x,y)', 'x + y'), ('line', 'chart0 (x,y)', 'x - 1'), ('line', 'chart0 (x,y)', 'y + 1'), ('line', 'chart0 (x,y)', 'y - 1'), ('node', (0, 0, 1)), ('node', (0, 1, -1)), ('node', (0, 1, 1)), ('node', (1, 0, -1)), ('node', (1, 0, 1))]
+   node over (E:alpha:beta) = (0, 0, 1): 1 charts/parametrisations, min order [-18], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [2, 1, 0, -1, -2, -3, -4, -5, -6, -7, -8, -9, -10, -11, -12, -13, -14, -15, -16, -17, -18]
+   node over (E:alpha:beta) = (0, 1, -1): 4 charts/parametrisations, min order [-40], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [-20, -21, -22, -23, -24, -25, -26, -27, -28, -29, -30, -31, -32, -33, -34, -35, -36, -37, -38, -39, -40]
+   node over (E:alpha:beta) = (0, 1, 0): 3 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 3, 2, 1, 0]
+   node over (E:alpha:beta) = (0, 1, 1): 4 charts/parametrisations, min order [-40], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [-20, -21, -22, -23, -24, -25, -26, -27, -28, -29, -30, -31, -32, -33, -34, -35, -36, -37, -38, -39, -40]
+   node over (E:alpha:beta) = (1, -1, 0): 2 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 1, 0, 1, 0, 1, 0]
+   node over (E:alpha:beta) = (1, 0, -1): 4 charts/parametrisations, min order [-40], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [-20, -21, -22, -23, -24, -25, -26, -27, -28, -29, -30, -31, -32, -33, -34, -35, -36, -37, -38, -39, -40]
+   node over (E:alpha:beta) = (1, 0, 1): 4 charts/parametrisations, min order [-40], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [-20, -21, -22, -23, -24, -25, -26, -27, -28, -29, -30, -31, -32, -33, -34, -35, -36, -37, -38, -39, -40]
+   node over (E:alpha:beta) = (1, 1, 0): 1 charts/parametrisations, min order [0], order profiles all equal: True ; profile (dz^j dh^(m-j), j=0..m): [16, 15, 14, 13, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 1, 0, 1, 0, 1, 0]
+== negative control 5: eta20 + omega_4^5 * (x+y)/(x+y+1)  (pole along a line that is not a branch line) -- skipped: not in the ansatz
+brute-force comparison (no use of the homogeneous structure, h = 3/7 and h = -5/2): eta20 at the five affine nodes of chart0
+   node (1, 0, -1) h = 3/7 orders >= 0: True ; consistent with the symbolic-h orders: True
+   node (1, 0, -1) h = -5/2 orders >= 0: True ; consistent with the symbolic-h orders: True
+   node (0, 1, 1) h = 3/7 orders >= 0: True ; consistent with the symbolic-h orders: True
+   node (0, 1, 1) h = -5/2 orders >= 0: True ; consistent with the symbolic-h orders: True
+   node (0, 0, 1) h = 3/7 orders >= 0: True ; consistent with the symbolic-h orders: True
+   node (0, 0, 1) h = -5/2 orders >= 0: True ; consistent with the symbolic-h orders: True
+   node (0, 1, -1) h = 3/7 orders >= 0: True ; consistent with the symbolic-h orders: True
+   node (0, 1, -1) h = -5/2 orders >= 0: True ; consistent with the symbolic-h orders: True
+   node (1, 0, 1) h = 3/7 orders >= 0: True ; consistent with the symbolic-h orders: True
+   node (1, 0, 1) h = -5/2 orders >= 0: True ; consistent with the symbolic-h orders: True
+total time 1142s
+# matches

@@ -1,0 +1,15 @@
+Written by an AI model, not read by a person.
+pairs: 1500  (each: both types)
+sq curves 1500  K in [35.635, 37.084] (max at (8, 3)), threshold 48
+   least slack of the numerator bound: 2.928
+   least slack of hhat >= mult*log k - (2.640 + log(j)/4)/16: 0.281 ; of the second inequality: 0.0601
+   2sigma', 4sigma' outside E0 at some bad prime: 0 ; numerator of x'(4sigma') below k^16: 0
+   max of h(x'(Q)) - hhat(Q) - Binf: Q = 4sigma': -4.503 ; Q = 2sigma': -4.503 ; violations 0
+   |4^-7 h(x(2^7 P)) - ellheight| on 6 curves: 1.58e-04 (bounded by (B+U)/4^7, about 0.01)
+tw curves 1500  K in [16.990, 20.025] (max at (4, 3)), threshold 24
+   least slack of the numerator bound: 2.582
+   least slack of hhat >= mult*log k - (2.640 + log(j)/4)/16: 0.288 ; of the second inequality: 0.0217
+   2sigma', 4sigma' outside E0 at some bad prime: 0 ; numerator of x'(4sigma') below k^32: 0
+   max of h(x'(Q)) - hhat(Q) - Binf: Q = 4sigma': -3.850 ; Q = 2sigma': -3.834 ; violations 0
+   |4^-7 h(x(2^7 P)) - ellheight| on 6 curves: 4.35e-04 (bounded by (B+U)/4^7, about 0.01)
+# matches

@@ -1,0 +1,44 @@
+Written by an AI model, not read by a person.  Output of check_local.py (referee g3check, round 17).
+== (A) along the lines, l = w^2 ==
+       corner a=1                   orders in w of coeff of dw^(4-j) ds^j, j=0..4: [2, 1, 0, 1, 0]
+[ok]   no pole along w=0: corner a=1
+       edge a+b=1                   orders in w of coeff of dw^(4-j) ds^j, j=0..4: [2, 1, 0, 1, 0]
+[ok]   no pole along w=0: edge a+b=1
+       centre, (e,c)=(w^2,s)        orders in w of coeff of dw^(4-j) ds^j, j=0..4: [4, 1, 2, None, 0]
+[ok]   no pole along w=0: centre, (e,c)=(w^2,s)
+       centre, (e,c)=(w^2,s+w^2)    orders in w of coeff of dw^(4-j) ds^j, j=0..4: [2, 1, 2, 1, 0]
+[ok]   no pole along w=0: centre, (e,c)=(w^2,s+w^2)
+       centre, chart beta=1         orders in w of coeff of dw^(4-j) ds^j, j=0..4: [4, 1, 2, None, 0]
+[ok]   no pole along w=0: centre, chart beta=1
+       restriction to the ramification curve: corner: 1/(s**2*(s - 2)*(s - 1)*(s + 1)*(s + 2)) ds^4 ; centre: 1/(s**2*(s - 1)**2*(s + 1)**2) ds^4
+[ok]   (C) corner: ds^4/(s^2(1-s^2)(4-s^2)); centre: ds^4/(s^2(s^2-1)^2)
+== (B) triple points ==
+[ok]   y1^2 + y2^2 = 2 ym^2
+       (1,0): Phi^*omega_4 holomorphic at xi=0: True; orders of the 5 coefficients: [4, 4, 4, 4, 4]
+[ok]   (1,0): nu = min order = 4 = m (holomorphic in xi)
+       (1,0): radial contraction of the leading form R = 1024*xi1**2*xi2**2*(xi1 - xi2)**2*(xi1 + xi2)**2
+       (1,0) chart 1: orders in z of coeff of dz^(4-l) dh^l: [0, 1, 2, 3, 4]; points h of E where a reduced denominator vanishes: none
+            coefficient of dz^4 on E (z=0): 64*h**2*(h - 1)**2*(h + 1)**2
+[ok]   (1,0) chart 1: regular at EVERY point of the exceptional line of the chart, orders 0..4
+       (1,0) chart 2: orders in z of coeff of dz^(4-l) dh^l: [0, 1, 2, 3, 4]; points h of E where a reduced denominator vanishes: none
+            coefficient of dz^4 on E (z=0): 64*h**2*(h - 1)**2*(h + 1)**2
+[ok]   (1,0) chart 2: regular at EVERY point of the exceptional line of the chart, orders 0..4
+       (0:1:0): Phi^*omega_4 holomorphic at xi=0: True; orders of the 5 coefficients: [4, 4, 4, 4, 4]
+[ok]   (0:1:0): nu = min order = 4 = m (holomorphic in xi)
+       (0:1:0): radial contraction of the leading form R = 4096*xi1**2*xi2**2*(xi1 - xi2)**2*(xi1 + xi2)**2
+       (0:1:0) chart 1: orders in z of coeff of dz^(4-l) dh^l: [0, 1, 2, 3, 4]; points h of E where a reduced denominator vanishes: none
+            coefficient of dz^4 on E (z=0): 256*h**2*(h - 1)**2*(h + 1)**2
+[ok]   (0:1:0) chart 1: regular at EVERY point of the exceptional line of the chart, orders 0..4
+       (0:1:0) chart 2: orders in z of coeff of dz^(4-l) dh^l: [0, 1, 2, 3, 4]; points h of E where a reduced denominator vanishes: none
+            coefficient of dz^4 on E (z=0): 256*h**2*(h - 1)**2*(h + 1)**2
+[ok]   (0:1:0) chart 2: regular at EVERY point of the exceptional line of the chart, orders 0..4
+       (0:1:1): Phi^*omega_4 holomorphic at xi=0: True; orders of the 5 coefficients: [4, 4, 4, 4, 4]
+[ok]   (0:1:1): nu = min order = 4 = m (holomorphic in xi)
+       (0:1:1): radial contraction of the leading form R = -64*(3*xi1**8 - 4*xi1**6*xi2**2 + 50*xi1**4*xi2**4 - 4*xi1**2*xi2**6 + 3*xi2**8)
+       (0:1:1) chart 1: orders in z of coeff of dz^(4-l) dh^l: [0, 1, 2, 3, 4]; points h of E where a reduced denominator vanishes: none
+            coefficient of dz^4 on E (z=0): -4*(3*h**8 - 4*h**6 + 50*h**4 - 4*h**2 + 3)
+[ok]   (0:1:1) chart 1: regular at EVERY point of the exceptional line of the chart, orders 0..4
+       (0:1:1) chart 2: orders in z of coeff of dz^(4-l) dh^l: [0, 1, 2, 3, 4]; points h of E where a reduced denominator vanishes: none
+            coefficient of dz^4 on E (z=0): -4*(3*h**8 - 4*h**6 + 50*h**4 - 4*h**2 + 3)
+[ok]   (0:1:1) chart 2: regular at EVERY point of the exceptional line of the chart, orders 0..4
+# matches

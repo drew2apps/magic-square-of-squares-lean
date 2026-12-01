@@ -1,0 +1,11 @@
+Written by an AI model, not read by a person.
+prime 67108763: rank of the matrix (S_i, dS_i/dx, dS_i/dy, dS_i/du) of the 9 tensors at two points of the projectivised tangent bundle of the plane: [4, 4] (4 = the map to P^8 is an immersion there)
+prime 67108763: dimension of the regular space (eigenspace (+,+), degree 24) 9; pivots [12, 14, 16, 18, 20, 22, 24, 26, 60]; direct chart test of the 9 basis tensors: 5175 conditions tested, 0 violated; negative control violates 201
+prime 67108859: rank of the matrix (S_i, dS_i/dx, dS_i/dy, dS_i/du) of the 9 tensors at two points of the projectivised tangent bundle of the plane: [4, 4] (4 = the map to P^8 is an immersion there)
+prime 67108859: dimension of the regular space (eigenspace (+,+), degree 24) 9; pivots [12, 14, 16, 18, 20, 22, 24, 26, 60]; direct chart test of the 9 basis tensors: 5175 conditions tested, 0 violated; negative control violates 201
+prime 67108763, file new24_p67108763.npy: 9 basis tensors; direct chart test at a second value of s: 5175 conditions tested, 0 violated
+prime 67108763, file new24_s1-1_p67108763.npy: 1 basis tensors; direct chart test at a second value of s: 575 conditions tested, 0 violated
+prime 67108763, file new24_s-11_p67108763.npy: 1 basis tensors; direct chart test at a second value of s: 575 conditions tested, 0 violated
+prime 67108763, file new24_s-1-1_p67108763.npy: 3 basis tensors; direct chart test at a second value of s: 1725 conditions tested, 0 violated
+prime 67108763: sum of the regular dimensions of the four eigenspaces in degree 24: 14
+# matches

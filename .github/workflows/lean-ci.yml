@@ -222,8 +222,10 @@ jobs:
           if lake env lean scripts/LocalLawForge.lean > ci-logs/LocalLawForge.txt 2>&1; then hard "forged claims accepted in LocalLawForge"; fi
           got=$(sed -n 's/^scripts\/LocalLawForge.lean:\([0-9]*\):[0-9]*: error.*/\1/p' ci-logs/LocalLawForge.txt | tr '\n' ' ')
           [ "$got" = "26 29 32 40 43 46 49 53 " ] || hard "LocalLawForge: errors at lines '$got', expected '26 29 32 40 43 46 49 53 '"
-          # run 18 (REF18, F15): a forged claim must be refused, not broken: no unknown name, recursion limit, timeout or parse error
-          ! grep -qE "unknown (identifier|constant|namespace|tactic)|deep recursion|maximum recursion|deterministic\) timeout|unexpected token" ci-logs/LocalLawForge.txt || hard "LocalLawForge: an error that is not a refusal (unknown name, recursion, timeout or parse error)"
+          # run 18 (REF18, F15): a forged claim must be refused, not broken: no unknown name, recursion limit, timeout or parse error;
+          # run 19 (REFK13, H1): nor an ambiguous name, a failed instance synthesis or a non-function applied ("(kernel) application
+          # type mismatch" stays a refusal: it is how `decide +kernel` rejects a false claim)
+          ! grep -qE "unknown (identifier|constant|namespace|tactic)|deep recursion|maximum recursion|deterministic\) timeout|unexpected token|[Aa]mbiguous|failed to synthesize|function expected" ci-logs/LocalLawForge.txt || hard "LocalLawForge: an error that is not a refusal (unknown name, recursion, timeout, parse error, ambiguity, failed synthesis or non-function)"
           echo "checks and forges: $(( $(date +%s) - s )) s" >> ci-logs/timing.txt
           [ "$(wc -l < ci-logs/hard.txt)" = "$f0" ]
       - name: Extra files of .lean-ci/run (reported, never fail the job)
@@ -409,10 +411,12 @@ jobs:
           L=$GITHUB_WORKSPACE/ci-logs; s=$(date +%s)
           hard() { echo "$1" >> $L/hard.txt; echo "::error title=rank checks::$1"; }
           # run 16 (K1): forged rank-0 certificates of 223:167, 719:161, 991:263 refused (`= false` by `decide +kernel`) and the
-          # non-vacuity controls: every example must compile (run 17, i17g: the controls of K8's Descent861, Descent809 and K7's rank-0 rows)
+          # non-vacuity controls: every example must compile (run 17, i17g: the controls of K8's Descent861, Descent809 and K7's rank-0 rows;
+          # run 18, k12: QuadCertChecks, C1-C6; run 19, K13: M3IdentitiesChecks, C1-C7 and REFK13's P1-P2)
           for c in RankChecks RankZeroForge RankZeroCensusForge E1RankChecks CensusClosureChecks CensusClosureAxioms \
               RankZero223Forge RankZero719Forge RankZero991Forge \
-              Descent861Checks Descent809Checks CensusRowsChecks CensusTorsionChecks CensusIsogChecks; do
+              Descent861Checks Descent809Checks CensusRowsChecks CensusTorsionChecks CensusIsogChecks \
+              QuadCertChecks M3IdentitiesChecks; do
             lake env lean scripts/$c.lean > $L/$c.txt 2>&1 || hard "scripts/$c.lean refused ($c.txt)"
           done
           # each forged claim fails, at its own line, and nothing else fails (run 16, K2: SecondDescent195Forge, F1-F8; run 17,
@@ -422,7 +426,9 @@ jobs:
           # and 609:200 and its closure by K8's rank 0; Descent809Forge, 13 claims, K8's rank 0 over Q x Q(sqrt2); CensusRowsForge F1-F12, CensusTorsionForge T1-T7, CensusIsogForge I1-I5, K7's rank-0 rows;
           # CensusRowsCensusForge, X1-X15, review r17o's forged claims against K7's rows and their census form; run 18, K11:
           # HeadlineForge, H1-H12, the census capstone with a pair removed from its list, and the list's checks; review r18h:
-          # R18hForge, G1-G14, a pair moved between the list and the Lean-closed lists, a wrong ratio, order, pairing or count, Nodup dropped)
+          # R18hForge, G1-G14, a pair moved between the list and the Lean-closed lists, a wrong ratio, order, pairing or count, Nodup dropped; run 18, k12:
+          # QuadCertForge, F1-F17, forged certificates against the general checker QuadCert;
+          # run 19, K13: M3IdentitiesForge, F1-F26 and review REFK13's R1-R12, the identities and finite facts of M3-12)
           for spec in 'RankForge:19 23 27 33' 'FamilyForge:20 24 29 34 42 46 64 71' 'LemmaDForge:25 31 52 57 64' 'LemmaDBridgeForge:25 28' \
               'E1DescentForge:20 25 30 30 35' 'TorsionE1Forge:26 32 35 40 46 50 54' \
               'CensusClosureForge:27 30 35 39 42 45 58 64 72 76 83 91 100' 'CensusClosureAxiomsForge:15' \
@@ -436,13 +442,15 @@ jobs:
               'CensusIsogForge:23 28 31 35 38' \
               'CensusRowsCensusForge:18 21 32 35 40 48 56 59 69 74 79 83 87 91 97' \
               'HeadlineForge:18 25 32 35 38 41 44 48 52 56 62 65' \
-              'R18hForge:16 19 22 25 30 33 36 42 48 54 60 64 67 69'; do
+              'R18hForge:16 19 22 25 30 33 36 42 48 54 60 64 67 69' \
+              'QuadCertForge:18 21 26 31 34 37 40 43 46 50 56 62 67 70 77 80 85' \
+              'M3IdentitiesForge:26 29 32 35 38 41 44 47 50 53 56 59 62 65 68 71 74 77 80 83 86 89 92 95 98 101 106 109 112 115 118 121 124 127 130 133 136 139'; do
             f=${spec%%:*}; want=${spec#*:}
             if lake env lean scripts/$f.lean > $L/$f.txt 2>&1; then hard "forged claims accepted in $f"; continue; fi
             got=$(sed -n "s/^scripts\/$f.lean:\([0-9]*\):[0-9]*: error.*/\1/p" $L/$f.txt | tr '\n' ' ')
             [ "$got" = "$want " ] || hard "$f: errors at lines '$got', expected '$want '"
-            # run 18 (REF18, F15): each claim refused, not broken
-            ! grep -qE "unknown (identifier|constant|namespace|tactic)|deep recursion|maximum recursion|deterministic\) timeout|unexpected token" $L/$f.txt || hard "$f: an error that is not a refusal (unknown name, recursion, timeout or parse error)"
+            # run 18 (REF18, F15): each claim refused, not broken; run 19 (REFK13, H1): also no ambiguity, failed synthesis, non-function
+            ! grep -qE "unknown (identifier|constant|namespace|tactic)|deep recursion|maximum recursion|deterministic\) timeout|unexpected token|[Aa]mbiguous|failed to synthesize|function expected" $L/$f.txt || hard "$f: an error that is not a refusal (unknown name, recursion, timeout, parse error, ambiguity, failed synthesis or non-function)"
           done
           echo "checks and forges: $(( $(date +%s) - s )) s" >> $L/timing.txt
           [ ! -s $L/hard.txt ]

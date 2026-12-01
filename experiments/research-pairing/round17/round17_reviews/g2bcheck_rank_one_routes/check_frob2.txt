@@ -1,0 +1,28 @@
+Written by an AI model, not read by a person.
+ratio (12, 5) [square type, pair (3,2)]: 25 primes 503..659
+    Jac(F0F4) = X(X+2Sm^2)(X+2Sn^2)   [V at sq, W at tw]           per prime: [3, 2, 8, 4, 6, 5, 4, 4, 6, 4, 10, 4, 6, 3, 8, 4, 4, 4, 10, 5, 4, 8, 2, 2, 6] => mu <= 2
+    Jac(F4L) (as quartic in t)        [W-pair at sq, V-pair at tw] per prime: [5, 2, 8, 4, 4, 5, 2, 4, 6, 4, 10, 4, 6, 3, 8, 2, 3, 4, 10, 3, 4, 8, 9, 2, 6] => mu <= 2
+    E_a: y^2 = F0F8F4(x)                                           per prime: [5, 6, 8, 9, 2, 2, 8, 2, 3, 2, 2, 3, 2, 2, 6, 5, 4, 2, 10, 6, 6, 2, 9, 8, 5] => mu <= 2
+    y^2 = F4 LU (x)                   [E_a of the partner]         per prime: [7, 4, 4, 2, 3, 2, 2, 2, 4, 2, 4, 2, 6, 2, 2, 5, 2, 4, 2, 5, 6, 2, 5, 5, 2] => mu <= 2
+    E+ model: y^2 ~ F0 LU(x)                                       per prime: [2, 3, 2, 2, 6, 2, 3, 2, 2, 4, 2, 2, 10, 2, 8, 4, 2, 6, 2, 2, 2, 2, 2, 6, 2] => mu <= 2
+    E- model                                                       per prime: [2, 6, 2, 2, 6, 2, 6, 4, 4, 2, 4, 2, 10, 2, 6, 2, 4, 4, 4, 2, 2, 2, 5, 2, 5] => mu <= 2
+    D: y^2 = F0F4LU(x)                                             per prime: [2, 2, 2, 9, 8, 2, 9, 2, 2, 3, 2, 2, 2, 2, 3, 3, 2, 2, 2, 2, 2, 4, 2, 2, 2] => mu <= 2
+    Jac(F0L) (as quartic in t)        [E_mix]                      per prime: [7, 6, 4, 9, 8, 7, 6, 4, 4, 4, 5, 4, 10, 4, 4, 4, 6, 6, 10, 6, 4, 8, 9, 4, 4] => mu <= 4
+    E_mix model x(x-2(C^2-AB))(x-2(C^2+AB))                        per prime: [7, 6, 4, 9, 8, 7, 6, 4, 4, 4, 5, 4, 10, 4, 4, 4, 6, 6, 10, 6, 4, 8, 9, 4, 4] => mu <= 4
+    Jac(F0F8) (quartic in t)          [E_08]                       per prime: [5, 2, 8, 9, 4, 1, 9, 1, 6, 3, 2, 1, 2, 3, 3, 3, 6, 4, 1, 3, 6, 1, 1, 8, 1] => mu <= 1
+    Jac(LU) (quartic in t)            [E_LU]                       per prime: [3, 2, 8, 4, 4, 7, 9, 4, 6, 1, 2, 1, 2, 3, 3, 5, 6, 4, 1, 5, 6, 1, 1, 8, 6] => mu <= 1
+    factors of degree <= 2 in prod_I P(Y_I), least over the primes: 29 (elliptic dimension over Q <= this)
+ratio (17, 7) [twice-square type, pair (3,2)]: 25 primes 503..659
+    Jac(F0F4) = X(X+2Sm^2)(X+2Sn^2)   [V at sq, W at tw]           per prime: [5, 2, 8, 4, 4, 5, 2, 4, 6, 4, 10, 4, 6, 3, 8, 2, 3, 4, 10, 3, 4, 8, 9, 2, 6] => mu <= 2
+    Jac(F4L) (as quartic in t)        [W-pair at sq, V-pair at tw] per prime: [3, 2, 8, 4, 6, 5, 4, 4, 6, 4, 10, 4, 6, 3, 8, 4, 4, 4, 10, 5, 4, 8, 2, 2, 6] => mu <= 2
+    E_a: y^2 = F0F8F4(x)                                           per prime: [7, 4, 4, 2, 3, 2, 2, 2, 4, 2, 4, 2, 6, 2, 2, 5, 2, 4, 2, 5, 6, 2, 5, 5, 2] => mu <= 2
+    y^2 = F4 LU (x)                   [E_a of the partner]         per prime: [5, 6, 8, 9, 2, 2, 8, 2, 3, 2, 2, 3, 2, 2, 6, 5, 4, 2, 10, 6, 6, 2, 9, 8, 5] => mu <= 2
+    E+ model: y^2 ~ F0 LU(x)                                       per prime: [2, 6, 4, 2, 2, 7, 9, 2, 2, 2, 10, 2, 2, 2, 4, 2, 4, 4, 2, 2, 6, 4, 2, 8, 2] => mu <= 2
+    E- model                                                       per prime: [2, 4, 2, 2, 2, 2, 9, 2, 2, 4, 4, 2, 4, 4, 4, 2, 2, 2, 2, 4, 6, 2, 2, 8, 2] => mu <= 2
+    D: y^2 = F0F4LU(x)                                             per prime: [2, 2, 3, 2, 2, 2, 8, 2, 2, 2, 2, 2, 4, 4, 2, 2, 2, 2, 4, 2, 6, 2, 2, 5, 2] => mu <= 2
+    Jac(F0L) (as quartic in t)        [E_mix]                      per prime: [7, 6, 4, 9, 8, 7, 6, 4, 4, 4, 5, 4, 10, 4, 4, 4, 6, 6, 10, 6, 4, 8, 9, 4, 4] => mu <= 4
+    E_mix model x(x-2(C^2-AB))(x-2(C^2+AB))                        per prime: [7, 6, 4, 9, 8, 7, 6, 4, 4, 4, 5, 4, 10, 4, 4, 4, 6, 6, 10, 6, 4, 8, 9, 4, 4] => mu <= 4
+    Jac(F0F8) (quartic in t)          [E_08]                       per prime: [3, 2, 8, 4, 4, 7, 9, 4, 6, 1, 2, 1, 2, 3, 3, 5, 6, 4, 1, 5, 6, 1, 1, 8, 6] => mu <= 1
+    Jac(LU) (quartic in t)            [E_LU]                       per prime: [5, 2, 8, 9, 4, 1, 9, 1, 6, 3, 2, 1, 2, 3, 3, 3, 6, 4, 1, 3, 6, 1, 1, 8, 1] => mu <= 1
+    factors of degree <= 2 in prod_I P(Y_I), least over the primes: 29 (elliptic dimension over Q <= this)
+# matches

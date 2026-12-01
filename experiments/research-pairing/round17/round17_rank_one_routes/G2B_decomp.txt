@@ -1,0 +1,238 @@
+Written by an AI model, not read by a person.
+## sq type, pair (5, 2): ratio (21, 20), partner (41, 1); primes [11, 17, 19, 23, 31, 37, 43, 47, 53, 59, 61, 67, 71]
+  mu_Q = 4  mu_Q(i) = 4  mu_Q(sqrt2) = 4  mu_Q(sqrt-2) = 4  rank over Q <= 3    in: {'0L': 1, '0U': 1, '8L': 1, '8U': 1}  names: J(0L), J(0U), J(8L), J(8U)
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 4  rank over Q <= 1    in: {'04': 1, '84': 1}  names: J(04), J(84), R[04]/ih, R[84]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 4  rank over Q <= 2    in: {'4L': 1, '4U': 1}  names: J(4L), J(4U), P[04]/ih, P[84]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 3    in: {'084L': 1, '084U': 1}  names: P[04LU]/i, P[84LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 1    in: {'4LU': 2}  names: P[084]/i, P[084]/ih, R[4LU]/i, R[4LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'08L': 1, '08U': 1}  names: P[0LU]/i, P[8LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'08L': 1, '08U': 1}  names: P[0LU]/ih, P[8LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 1    in: {'084': 2}  names: P[4LU]/i, P[4LU]/ih, R[084]/i, R[084]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 1    in: {'04LU': 1, '84LU': 1}  names: R[04LU]/i, R[84LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 3    in: {'0LU': 1, '8LU': 1}  names: R[0LU]/i, R[8LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 3    in: {'0LU': 1, '8LU': 1}  names: R[0LU]/ih, R[8LU]/i
+  mu_Q = 1  mu_Q(i) = 2  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 1    in: {'08': 1}  names: J(08), P[LU]/ih, R[08]/ih
+  mu_Q = 1  mu_Q(i) = 2  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 1    in: {'LU': 1}  names: J(LU), P[08]/ih, R[LU]/ih
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 1    in: {'08LU': 1}  names: P[08LU]/i
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 1    in: {'08LU': 1}  names: R[08LU]/i
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 3    in: {'08LU': 1}  names: R[08LU]/it
+  Y_04L: genus 2, elliptic factors found 0; the rest has factor degrees [[4], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_04U: genus 2, elliptic factors found 0; the rest has factor degrees [[4], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_84L: genus 2, elliptic factors found 0; the rest has factor degrees [[4], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_84U: genus 2, elliptic factors found 0; the rest has factor degrees [[4], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_084L: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [2, 2], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_084U: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [2, 2], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_04LU: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_84LU: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_084LU: genus 4, elliptic factors found 0; the rest has factor degrees [[4, 4], [4, 4], [2, 2, 2, 2], [2, 2, 2, 2]] at the first primes; no further elliptic factor over Q: True
+  dimensions explained by elliptic curves: 29 of 49
+  non-elliptic parts: a split prime (< 260) at which the part has no factor of degree 2, for K = Q(i), Q(sqrt2), Q(sqrt-2): {'04L': {'Q(sqrt-2)': 11, 'Q(sqrt2)': 31, 'Q(i)': 37}, '04U': {'Q(sqrt-2)': 11, 'Q(sqrt2)': 31, 'Q(i)': 37}, '84L': {'Q(sqrt-2)': 11, 'Q(sqrt2)': 31, 'Q(i)': 37}, '84U': {'Q(sqrt-2)': 11, 'Q(sqrt2)': 31, 'Q(i)': 37}, '084L': {'Q(sqrt2)': 23, 'Q(i)': 37, 'Q(sqrt-2)': 67}, '084U': {'Q(sqrt2)': 23, 'Q(i)': 37, 'Q(sqrt-2)': 67}, '04LU': {'Q(sqrt-2)': 43, 'Q(sqrt2)': 47, 'Q(i)': 101}, '84LU': {'Q(sqrt-2)': 43, 'Q(sqrt2)': 47, 'Q(i)': 101}, '084LU': {'Q(sqrt-2)': 11, 'Q(i)': 17, 'Q(sqrt2)': 17}}
+  => no elliptic curve over K (Q-curve or not) in the non-elliptic parts, for all three K: True
+## sq type, pair (7, 4): ratio (56, 33), partner (89, 23); primes [17, 19, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71]
+  mu_Q = 4  mu_Q(i) = 4  mu_Q(sqrt2) = 4  mu_Q(sqrt-2) = 4  rank over Q <= 4    in: {'0L': 1, '0U': 1, '8L': 1, '8U': 1}  names: J(0L), J(0U), J(8L), J(8U)
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 4  rank over Q <= 1    in: {'04': 1, '84': 1}  names: J(04), J(84), R[04]/ih, R[84]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 4  rank over Q <= 2    in: {'4L': 1, '4U': 1}  names: J(4L), J(4U), P[04]/ih, P[84]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 4    in: {'084L': 1, '084U': 1}  names: P[04LU]/i, P[84LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 1    in: {'4LU': 2}  names: P[084]/i, P[084]/ih, R[4LU]/i, R[4LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'08L': 1, '08U': 1}  names: P[0LU]/i, P[8LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 1    in: {'08L': 1, '08U': 1}  names: P[0LU]/ih, P[8LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 1    in: {'084': 2}  names: P[4LU]/i, P[4LU]/ih, R[084]/i, R[084]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 3    in: {'04LU': 1, '84LU': 1}  names: R[04LU]/i, R[84LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 4    in: {'0LU': 1, '8LU': 1}  names: R[0LU]/i, R[8LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 3    in: {'0LU': 1, '8LU': 1}  names: R[0LU]/ih, R[8LU]/i
+  mu_Q = 1  mu_Q(i) = 2  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 0    in: {'08': 1}  names: J(08), P[LU]/ih, R[08]/ih
+  mu_Q = 1  mu_Q(i) = 2  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 0    in: {'LU': 1}  names: J(LU), P[08]/ih, R[LU]/ih
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 4    in: {'08LU': 1}  names: P[08LU]/i
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 4    in: {'08LU': 1}  names: R[08LU]/i
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 3    in: {'08LU': 1}  names: R[08LU]/it
+  Y_04L: genus 2, elliptic factors found 0; the rest has factor degrees [[2, 2], [4], [4], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_04U: genus 2, elliptic factors found 0; the rest has factor degrees [[2, 2], [4], [4], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_84L: genus 2, elliptic factors found 0; the rest has factor degrees [[2, 2], [4], [4], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_84U: genus 2, elliptic factors found 0; the rest has factor degrees [[2, 2], [4], [4], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_084L: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [4], [4], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_084U: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [4], [4], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_04LU: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_84LU: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_084LU: genus 4, elliptic factors found 0; the rest has factor degrees [[4, 4], [4, 4], [4, 4], [2, 2, 2, 2]] at the first primes; no further elliptic factor over Q: True
+  dimensions explained by elliptic curves: 29 of 49
+  non-elliptic parts: a split prime (< 260) at which the part has no factor of degree 2, for K = Q(i), Q(sqrt2), Q(sqrt-2): {'04L': {'Q(sqrt-2)': 19, 'Q(i)': 29, 'Q(sqrt2)': 31}, '04U': {'Q(sqrt-2)': 19, 'Q(i)': 29, 'Q(sqrt2)': 31}, '84L': {'Q(sqrt-2)': 19, 'Q(i)': 29, 'Q(sqrt2)': 31}, '84U': {'Q(sqrt-2)': 19, 'Q(i)': 29, 'Q(sqrt2)': 31}, '084L': {'Q(sqrt-2)': 19, 'Q(i)': 29, 'Q(sqrt2)': 47}, '084U': {'Q(sqrt-2)': 19, 'Q(i)': 29, 'Q(sqrt2)': 47}, '04LU': {'Q(i)': 41, 'Q(sqrt2)': 41, 'Q(sqrt-2)': 41}, '84LU': {'Q(i)': 41, 'Q(sqrt2)': 41, 'Q(sqrt-2)': 41}, '084LU': {'Q(i)': 17, 'Q(sqrt2)': 17, 'Q(sqrt-2)': 17}}
+  => no elliptic curve over K (Q-curve or not) in the non-elliptic parts, for all three K: True
+## sq type, pair (56, 5): ratio (3111, 560), partner (3671, 2551); primes [11, 19, 23, 31, 37, 41, 43, 47, 53, 59, 67, 71, 73]
+  mu_Q = 4  mu_Q(i) = 4  mu_Q(sqrt2) = 4  mu_Q(sqrt-2) = 4  rank over Q <= 3    in: {'0L': 1, '0U': 1, '8L': 1, '8U': 1}  names: J(0L), J(0U), J(8L), J(8U)
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 4  rank over Q <= 1    in: {'04': 1, '84': 1}  names: J(04), J(84), R[04]/ih, R[84]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 4  rank over Q <= 1    in: {'4L': 1, '4U': 1}  names: J(4L), J(4U), P[04]/ih, P[84]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 3    in: {'084L': 1, '084U': 1}  names: P[04LU]/i, P[84LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 1    in: {'4LU': 2}  names: P[084]/i, P[084]/ih, R[4LU]/i, R[4LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'08L': 1, '08U': 1}  names: P[0LU]/i, P[8LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'08L': 1, '08U': 1}  names: P[0LU]/ih, P[8LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 1    in: {'084': 2}  names: P[4LU]/i, P[4LU]/ih, R[084]/i, R[084]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 3    in: {'04LU': 1, '84LU': 1}  names: R[04LU]/i, R[84LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'0LU': 1, '8LU': 1}  names: R[0LU]/i, R[8LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'0LU': 1, '8LU': 1}  names: R[0LU]/ih, R[8LU]/i
+  mu_Q = 1  mu_Q(i) = 2  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 1    in: {'08': 1}  names: J(08), P[LU]/ih, R[08]/ih
+  mu_Q = 1  mu_Q(i) = 2  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 1    in: {'LU': 1}  names: J(LU), P[08]/ih, R[LU]/ih
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 1    in: {'08LU': 1}  names: P[08LU]/i
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 3    in: {'08LU': 1}  names: R[08LU]/i
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 3    in: {'08LU': 1}  names: R[08LU]/it
+  Y_04L: genus 2, elliptic factors found 0; the rest has factor degrees [[4], [2, 2], [2, 2], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_04U: genus 2, elliptic factors found 0; the rest has factor degrees [[4], [2, 2], [2, 2], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_84L: genus 2, elliptic factors found 0; the rest has factor degrees [[4], [2, 2], [2, 2], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_84U: genus 2, elliptic factors found 0; the rest has factor degrees [[4], [2, 2], [2, 2], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_084L: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_084U: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_04LU: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [4], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_84LU: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [4], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_084LU: genus 4, elliptic factors found 0; the rest has factor degrees [[4, 4], [2, 2, 2, 2], [2, 2, 2, 2], [2, 2, 2, 2]] at the first primes; no further elliptic factor over Q: True
+  dimensions explained by elliptic curves: 29 of 49
+  non-elliptic parts: a split prime (< 260) at which the part has no factor of degree 2, for K = Q(i), Q(sqrt2), Q(sqrt-2): {'04L': {'Q(sqrt-2)': 11, 'Q(sqrt2)': 31, 'Q(i)': 37}, '04U': {'Q(sqrt-2)': 11, 'Q(sqrt2)': 31, 'Q(i)': 37}, '84L': {'Q(sqrt-2)': 11, 'Q(sqrt2)': 31, 'Q(i)': 37}, '84U': {'Q(sqrt-2)': 11, 'Q(sqrt2)': 31, 'Q(i)': 37}, '084L': {'Q(i)': 37, 'Q(sqrt2)': 41, 'Q(sqrt-2)': 41}, '084U': {'Q(i)': 37, 'Q(sqrt2)': 41, 'Q(sqrt-2)': 41}, '04LU': {'Q(sqrt2)': 23, 'Q(sqrt-2)': 59, 'Q(i)': 73}, '84LU': {'Q(sqrt2)': 23, 'Q(sqrt-2)': 59, 'Q(i)': 73}, '084LU': {'Q(sqrt-2)': 11, 'Q(i)': 37, 'Q(sqrt2)': 47}}
+  => no elliptic curve over K (Q-curve or not) in the non-elliptic parts, for all three K: True
+## tw type, pair (5, 2): ratio (41, 1), partner (21, 20); primes [11, 17, 19, 23, 31, 37, 43, 47, 53, 59, 61, 67, 71]
+  mu_Q = 4  mu_Q(i) = 4  mu_Q(sqrt2) = 4  mu_Q(sqrt-2) = 4  rank over Q <= 3    in: {'0L': 1, '0U': 1, '8L': 1, '8U': 1}  names: J(0L), J(0U), J(8L), J(8U)
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 4  rank over Q <= 2    in: {'04': 1, '84': 1}  names: J(04), J(84), R[04]/ih, R[84]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 4  rank over Q <= 1    in: {'4L': 1, '4U': 1}  names: J(4L), J(4U), P[04]/ih, P[84]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 1    in: {'084L': 1, '084U': 1}  names: P[04LU]/i, P[84LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 1    in: {'4LU': 2}  names: P[084]/i, P[084]/ih, R[4LU]/i, R[4LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 3    in: {'08L': 1, '08U': 1}  names: P[0LU]/i, P[8LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 3    in: {'08L': 1, '08U': 1}  names: P[0LU]/ih, P[8LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 1    in: {'084': 2}  names: P[4LU]/i, P[4LU]/ih, R[084]/i, R[084]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 3    in: {'04LU': 1, '84LU': 1}  names: R[04LU]/i, R[84LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'0LU': 1, '8LU': 1}  names: R[0LU]/i, R[8LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'0LU': 1, '8LU': 1}  names: R[0LU]/ih, R[8LU]/i
+  mu_Q = 1  mu_Q(i) = 2  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 1    in: {'08': 1}  names: J(08), P[LU]/ih, R[08]/ih
+  mu_Q = 1  mu_Q(i) = 2  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 1    in: {'LU': 1}  names: J(LU), P[08]/ih, R[LU]/ih
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 1    in: {'08LU': 1}  names: P[08LU]/i
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 1    in: {'08LU': 1}  names: R[08LU]/i
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 3    in: {'08LU': 1}  names: R[08LU]/it
+  Y_04L: genus 2, elliptic factors found 0; the rest has factor degrees [[4], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_04U: genus 2, elliptic factors found 0; the rest has factor degrees [[4], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_84L: genus 2, elliptic factors found 0; the rest has factor degrees [[4], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_84U: genus 2, elliptic factors found 0; the rest has factor degrees [[4], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_084L: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_084U: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_04LU: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [2, 2], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_84LU: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [2, 2], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_084LU: genus 4, elliptic factors found 0; the rest has factor degrees [[4, 4], [4, 4], [2, 2, 2, 2], [2, 2, 2, 2]] at the first primes; no further elliptic factor over Q: True
+  dimensions explained by elliptic curves: 29 of 49
+  non-elliptic parts: a split prime (< 260) at which the part has no factor of degree 2, for K = Q(i), Q(sqrt2), Q(sqrt-2): {'04L': {'Q(sqrt-2)': 11, 'Q(sqrt2)': 31, 'Q(i)': 37}, '04U': {'Q(sqrt-2)': 11, 'Q(sqrt2)': 31, 'Q(i)': 37}, '84L': {'Q(sqrt-2)': 11, 'Q(sqrt2)': 31, 'Q(i)': 37}, '84U': {'Q(sqrt-2)': 11, 'Q(sqrt2)': 31, 'Q(i)': 37}, '084L': {'Q(sqrt-2)': 43, 'Q(sqrt2)': 47, 'Q(i)': 101}, '084U': {'Q(sqrt-2)': 43, 'Q(sqrt2)': 47, 'Q(i)': 101}, '04LU': {'Q(sqrt2)': 23, 'Q(i)': 37, 'Q(sqrt-2)': 67}, '84LU': {'Q(sqrt2)': 23, 'Q(i)': 37, 'Q(sqrt-2)': 67}, '084LU': {'Q(sqrt-2)': 11, 'Q(i)': 17, 'Q(sqrt2)': 17}}
+  => no elliptic curve over K (Q-curve or not) in the non-elliptic parts, for all three K: True
+## tw type, pair (7, 4): ratio (89, 23), partner (56, 33); primes [17, 19, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71]
+  mu_Q = 4  mu_Q(i) = 4  mu_Q(sqrt2) = 4  mu_Q(sqrt-2) = 4  rank over Q <= 4    in: {'0L': 1, '0U': 1, '8L': 1, '8U': 1}  names: J(0L), J(0U), J(8L), J(8U)
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 4  rank over Q <= 2    in: {'04': 1, '84': 1}  names: J(04), J(84), R[04]/ih, R[84]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 4  rank over Q <= 1    in: {'4L': 1, '4U': 1}  names: J(4L), J(4U), P[04]/ih, P[84]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 3    in: {'084L': 1, '084U': 1}  names: P[04LU]/i, P[84LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 1    in: {'4LU': 2}  names: P[084]/i, P[084]/ih, R[4LU]/i, R[4LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 4    in: {'08L': 1, '08U': 1}  names: P[0LU]/i, P[8LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 3    in: {'08L': 1, '08U': 1}  names: P[0LU]/ih, P[8LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 1    in: {'084': 2}  names: P[4LU]/i, P[4LU]/ih, R[084]/i, R[084]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 4    in: {'04LU': 1, '84LU': 1}  names: R[04LU]/i, R[84LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'0LU': 1, '8LU': 1}  names: R[0LU]/i, R[8LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 1    in: {'0LU': 1, '8LU': 1}  names: R[0LU]/ih, R[8LU]/i
+  mu_Q = 1  mu_Q(i) = 2  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 0    in: {'08': 1}  names: J(08), P[LU]/ih, R[08]/ih
+  mu_Q = 1  mu_Q(i) = 2  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 0    in: {'LU': 1}  names: J(LU), P[08]/ih, R[LU]/ih
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 4    in: {'08LU': 1}  names: P[08LU]/i
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 4    in: {'08LU': 1}  names: R[08LU]/i
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 3    in: {'08LU': 1}  names: R[08LU]/it
+  Y_04L: genus 2, elliptic factors found 0; the rest has factor degrees [[2, 2], [4], [4], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_04U: genus 2, elliptic factors found 0; the rest has factor degrees [[2, 2], [4], [4], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_84L: genus 2, elliptic factors found 0; the rest has factor degrees [[2, 2], [4], [4], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_84U: genus 2, elliptic factors found 0; the rest has factor degrees [[2, 2], [4], [4], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_084L: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_084U: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_04LU: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [4], [4], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_84LU: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [4], [4], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_084LU: genus 4, elliptic factors found 0; the rest has factor degrees [[4, 4], [4, 4], [4, 4], [2, 2, 2, 2]] at the first primes; no further elliptic factor over Q: True
+  dimensions explained by elliptic curves: 29 of 49
+  non-elliptic parts: a split prime (< 260) at which the part has no factor of degree 2, for K = Q(i), Q(sqrt2), Q(sqrt-2): {'04L': {'Q(sqrt-2)': 19, 'Q(i)': 29, 'Q(sqrt2)': 31}, '04U': {'Q(sqrt-2)': 19, 'Q(i)': 29, 'Q(sqrt2)': 31}, '84L': {'Q(sqrt-2)': 19, 'Q(i)': 29, 'Q(sqrt2)': 31}, '84U': {'Q(sqrt-2)': 19, 'Q(i)': 29, 'Q(sqrt2)': 31}, '084L': {'Q(i)': 41, 'Q(sqrt2)': 41, 'Q(sqrt-2)': 41}, '084U': {'Q(i)': 41, 'Q(sqrt2)': 41, 'Q(sqrt-2)': 41}, '04LU': {'Q(sqrt-2)': 19, 'Q(i)': 29, 'Q(sqrt2)': 47}, '84LU': {'Q(sqrt-2)': 19, 'Q(i)': 29, 'Q(sqrt2)': 47}, '084LU': {'Q(i)': 17, 'Q(sqrt2)': 17, 'Q(sqrt-2)': 17}}
+  => no elliptic curve over K (Q-curve or not) in the non-elliptic parts, for all three K: True
+## tw type, pair (56, 5): ratio (3671, 2551), partner (3111, 560); primes [11, 19, 23, 31, 37, 41, 43, 47, 53, 59, 67, 71, 73]
+  mu_Q = 4  mu_Q(i) = 4  mu_Q(sqrt2) = 4  mu_Q(sqrt-2) = 4  rank over Q <= 3    in: {'0L': 1, '0U': 1, '8L': 1, '8U': 1}  names: J(0L), J(0U), J(8L), J(8U)
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 4  rank over Q <= 1    in: {'04': 1, '84': 1}  names: J(04), J(84), R[04]/ih, R[84]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 4  rank over Q <= 1    in: {'4L': 1, '4U': 1}  names: J(4L), J(4U), P[04]/ih, P[84]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 3    in: {'084L': 1, '084U': 1}  names: P[04LU]/i, P[84LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 1    in: {'4LU': 2}  names: P[084]/i, P[084]/ih, R[4LU]/i, R[4LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'08L': 1, '08U': 1}  names: P[0LU]/i, P[8LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'08L': 1, '08U': 1}  names: P[0LU]/ih, P[8LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 1    in: {'084': 2}  names: P[4LU]/i, P[4LU]/ih, R[084]/i, R[084]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 3    in: {'04LU': 1, '84LU': 1}  names: R[04LU]/i, R[84LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'0LU': 1, '8LU': 1}  names: R[0LU]/i, R[8LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'0LU': 1, '8LU': 1}  names: R[0LU]/ih, R[8LU]/i
+  mu_Q = 1  mu_Q(i) = 2  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 1    in: {'08': 1}  names: J(08), P[LU]/ih, R[08]/ih
+  mu_Q = 1  mu_Q(i) = 2  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 1    in: {'LU': 1}  names: J(LU), P[08]/ih, R[LU]/ih
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 3    in: {'08LU': 1}  names: P[08LU]/i
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 1    in: {'08LU': 1}  names: R[08LU]/i
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 3    in: {'08LU': 1}  names: R[08LU]/it
+  Y_04L: genus 2, elliptic factors found 0; the rest has factor degrees [[4], [2, 2], [2, 2], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_04U: genus 2, elliptic factors found 0; the rest has factor degrees [[4], [2, 2], [2, 2], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_84L: genus 2, elliptic factors found 0; the rest has factor degrees [[4], [2, 2], [2, 2], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_84U: genus 2, elliptic factors found 0; the rest has factor degrees [[4], [2, 2], [2, 2], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_084L: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [4], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_084U: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [4], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_04LU: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_84LU: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_084LU: genus 4, elliptic factors found 0; the rest has factor degrees [[4, 4], [2, 2, 2, 2], [2, 2, 2, 2], [2, 2, 2, 2]] at the first primes; no further elliptic factor over Q: True
+  dimensions explained by elliptic curves: 29 of 49
+  non-elliptic parts: a split prime (< 260) at which the part has no factor of degree 2, for K = Q(i), Q(sqrt2), Q(sqrt-2): {'04L': {'Q(sqrt-2)': 11, 'Q(sqrt2)': 31, 'Q(i)': 37}, '04U': {'Q(sqrt-2)': 11, 'Q(sqrt2)': 31, 'Q(i)': 37}, '84L': {'Q(sqrt-2)': 11, 'Q(sqrt2)': 31, 'Q(i)': 37}, '84U': {'Q(sqrt-2)': 11, 'Q(sqrt2)': 31, 'Q(i)': 37}, '084L': {'Q(sqrt2)': 23, 'Q(sqrt-2)': 59, 'Q(i)': 73}, '084U': {'Q(sqrt2)': 23, 'Q(sqrt-2)': 59, 'Q(i)': 73}, '04LU': {'Q(i)': 37, 'Q(sqrt2)': 41, 'Q(sqrt-2)': 41}, '84LU': {'Q(i)': 37, 'Q(sqrt2)': 41, 'Q(sqrt-2)': 41}, '084LU': {'Q(sqrt-2)': 11, 'Q(i)': 37, 'Q(sqrt2)': 47}}
+  => no elliptic curve over K (Q-curve or not) in the non-elliptic parts, for all three K: True
+## generic (control): ratio (5, 3), partner (4, 1); primes [7, 11, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61]
+  mu_Q = 4  mu_Q(i) = 4  mu_Q(sqrt2) = 4  mu_Q(sqrt-2) = 4  rank over Q <= 1    in: {'0L': 1, '0U': 1, '8L': 1, '8U': 1}  names: J(0L), J(0U), J(8L), J(8U)
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 4  rank over Q <= 2    in: {'04': 1, '84': 1}  names: J(04), J(84), R[04]/ih, R[84]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 4  rank over Q <= 2    in: {'4L': 1, '4U': 1}  names: J(4L), J(4U), P[04]/ih, P[84]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 3    in: {'084L': 1, '084U': 1}  names: P[04LU]/i, P[84LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'4LU': 2}  names: P[084]/i, P[084]/ih, R[4LU]/i, R[4LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'08L': 1, '08U': 1}  names: P[0LU]/i, P[8LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'08L': 1, '08U': 1}  names: P[0LU]/ih, P[8LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 0    in: {'084': 2}  names: P[4LU]/i, P[4LU]/ih, R[084]/i, R[084]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'04LU': 1, '84LU': 1}  names: R[04LU]/i, R[84LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 3    in: {'0LU': 1, '8LU': 1}  names: R[0LU]/i, R[8LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'0LU': 1, '8LU': 1}  names: R[0LU]/ih, R[8LU]/i
+  mu_Q = 1  mu_Q(i) = 2  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 1    in: {'08': 1}  names: J(08), P[LU]/ih, R[08]/ih
+  mu_Q = 1  mu_Q(i) = 2  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 0    in: {'LU': 1}  names: J(LU), P[08]/ih, R[LU]/ih
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 1    in: {'08LU': 1}  names: P[08LU]/i
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 2    in: {'08LU': 1}  names: R[08LU]/i
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 1    in: {'08LU': 1}  names: R[08LU]/it
+  Y_04L: genus 2, elliptic factors found 0; the rest has factor degrees [[2, 2], [4], [4], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_04U: genus 2, elliptic factors found 0; the rest has factor degrees [[2, 2], [4], [4], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_84L: genus 2, elliptic factors found 0; the rest has factor degrees [[2, 2], [4], [4], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_84U: genus 2, elliptic factors found 0; the rest has factor degrees [[2, 2], [4], [4], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_084L: genus 3, elliptic factors found 1; the rest has factor degrees [[4], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_084U: genus 3, elliptic factors found 1; the rest has factor degrees [[4], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_04LU: genus 3, elliptic factors found 1; the rest has factor degrees [[4], [2, 2], [4], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_84LU: genus 3, elliptic factors found 1; the rest has factor degrees [[4], [2, 2], [4], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_084LU: genus 4, elliptic factors found 0; the rest has factor degrees [[4, 4], [4, 4], [4, 4], [2, 2, 2, 2]] at the first primes; no further elliptic factor over Q: True
+  dimensions explained by elliptic curves: 29 of 49
+  non-elliptic parts: a split prime (< 260) at which the part has no factor of degree 2, for K = Q(i), Q(sqrt2), Q(sqrt-2): {'04L': {'Q(sqrt-2)': 11, 'Q(i)': 29, 'Q(sqrt2)': 31}, '04U': {'Q(sqrt-2)': 11, 'Q(i)': 29, 'Q(sqrt2)': 31}, '84L': {'Q(sqrt-2)': 11, 'Q(i)': 29, 'Q(sqrt2)': 31}, '84U': {'Q(sqrt-2)': 11, 'Q(i)': 29, 'Q(sqrt2)': 31}, '084L': {'Q(sqrt2)': 7, 'Q(i)': 37, 'Q(sqrt-2)': 43}, '084U': {'Q(sqrt2)': 7, 'Q(i)': 37, 'Q(sqrt-2)': 43}, '04LU': {'Q(sqrt2)': 7, 'Q(sqrt-2)': 19, 'Q(i)': 29}, '84LU': {'Q(sqrt2)': 7, 'Q(sqrt-2)': 19, 'Q(i)': 29}, '084LU': {'Q(sqrt2)': 7, 'Q(sqrt-2)': 11, 'Q(i)': 29}}
+  => no elliptic curve over K (Q-curve or not) in the non-elliptic parts, for all three K: True
+## generic (control): ratio (7, 2), partner (9, 5); primes [11, 17, 19, 23, 29, 31, 37, 41, 43, 47, 59, 61, 67]
+  mu_Q = 4  mu_Q(i) = 4  mu_Q(sqrt2) = 4  mu_Q(sqrt-2) = 4  rank over Q <= 1    in: {'0L': 1, '0U': 1, '8L': 1, '8U': 1}  names: J(0L), J(0U), J(8L), J(8U)
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 4  rank over Q <= 1    in: {'04': 1, '84': 1}  names: J(04), J(84), R[04]/ih, R[84]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 4  rank over Q <= 1    in: {'4L': 1, '4U': 1}  names: J(4L), J(4U), P[04]/ih, P[84]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'084L': 1, '084U': 1}  names: P[04LU]/i, P[84LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 1    in: {'4LU': 2}  names: P[084]/i, P[084]/ih, R[4LU]/i, R[4LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 1    in: {'08L': 1, '08U': 1}  names: P[0LU]/i, P[8LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'08L': 1, '08U': 1}  names: P[0LU]/ih, P[8LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 0    in: {'084': 2}  names: P[4LU]/i, P[4LU]/ih, R[084]/i, R[084]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 2    in: {'04LU': 1, '84LU': 1}  names: R[04LU]/i, R[84LU]/i
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 1    in: {'0LU': 1, '8LU': 1}  names: R[0LU]/i, R[8LU]/ih
+  mu_Q = 2  mu_Q(i) = 2  mu_Q(sqrt2) = 2  mu_Q(sqrt-2) = 2  rank over Q <= 1    in: {'0LU': 1, '8LU': 1}  names: R[0LU]/ih, R[8LU]/i
+  mu_Q = 1  mu_Q(i) = 2  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 0    in: {'08': 1}  names: J(08), P[LU]/ih, R[08]/ih
+  mu_Q = 1  mu_Q(i) = 2  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 1    in: {'LU': 1}  names: J(LU), P[08]/ih, R[LU]/ih
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 2    in: {'08LU': 1}  names: P[08LU]/i
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 2    in: {'08LU': 1}  names: R[08LU]/i
+  mu_Q = 1  mu_Q(i) = 1  mu_Q(sqrt2) = 1  mu_Q(sqrt-2) = 1  rank over Q <= 2    in: {'08LU': 1}  names: R[08LU]/it
+  Y_04L: genus 2, elliptic factors found 0; the rest has factor degrees [[4], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_04U: genus 2, elliptic factors found 0; the rest has factor degrees [[4], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_84L: genus 2, elliptic factors found 0; the rest has factor degrees [[4], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_84U: genus 2, elliptic factors found 0; the rest has factor degrees [[4], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_084L: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_084U: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [2, 2], [2, 2]] at the first primes; no further elliptic factor over Q: True
+  Y_04LU: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [2, 2], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_84LU: genus 3, elliptic factors found 1; the rest has factor degrees [[2, 2], [2, 2], [2, 2], [4]] at the first primes; no further elliptic factor over Q: True
+  Y_084LU: genus 4, elliptic factors found 0; the rest has factor degrees [[4, 4], [4, 4], [2, 2, 2, 2], [4, 4]] at the first primes; no further elliptic factor over Q: True
+  dimensions explained by elliptic curves: 29 of 49
+  non-elliptic parts: a split prime (< 260) at which the part has no factor of degree 2, for K = Q(i), Q(sqrt2), Q(sqrt-2): {'04L': {'Q(sqrt-2)': 11, 'Q(i)': 29, 'Q(sqrt2)': 31}, '04U': {'Q(sqrt-2)': 11, 'Q(i)': 29, 'Q(sqrt2)': 31}, '84L': {'Q(sqrt-2)': 11, 'Q(i)': 29, 'Q(sqrt2)': 31}, '84U': {'Q(sqrt-2)': 11, 'Q(i)': 29, 'Q(sqrt2)': 31}, '084L': {'Q(sqrt2)': 31, 'Q(sqrt-2)': 43, 'Q(i)': 61}, '084U': {'Q(sqrt2)': 31, 'Q(sqrt-2)': 43, 'Q(i)': 61}, '04LU': {'Q(sqrt2)': 23, 'Q(i)': 29, 'Q(sqrt-2)': 67}, '84LU': {'Q(sqrt2)': 23, 'Q(i)': 29, 'Q(sqrt-2)': 67}, '084LU': {'Q(sqrt-2)': 11, 'Q(i)': 17, 'Q(sqrt2)': 17}}
+  => no elliptic curve over K (Q-curve or not) in the non-elliptic parts, for all three K: True
+# sq: the table (mu_Q, where) is the same at all ratios of the type: True
+# tw: the table (mu_Q, where) is the same at all ratios of the type: True
+# gen: the table (mu_Q, where) is the same at all ratios of the type: True
+# no elliptic factor over Q(i), Q(sqrt 2), Q(sqrt -2) in the non-elliptic parts at all ratios tested: True
+# matches

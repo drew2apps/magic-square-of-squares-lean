@@ -1,0 +1,17 @@
+Written by an AI model, not read by a person.
+eigenspace (+,+): 9 vectors
+rank of the values of the 9 vectors at 6 tangent points: 6 ; with omega_4^6 and omega_4*eta_20 added: 6 (equal = the two products lie in the span of the 9 at these points; 6 points bound the rank by 6)
+ vector 0: rank of (omega_4^6, omega_4*eta_20, vector) at 6 points = 3  => outside the span of the two products
+  (+,+) vector 0: 9 lines, 8 nodes, beta = 0 tested; failures: none   [368s]
+  negative control: vector 0 with x^5y^6 added to A_3: 9 lines, 5 nodes tested; failures: ['line x + 1', 'line x', 'line x - 1', 'line y + 1', 'line y - 1', 'line x + (y + 2)', 'line x + y', 'line x + (y - 2)', 'node (1, 0, -1)', 'node (0, 1, 1)', 'node (0, 0, 1)', 'node (0, 1, -1)', 'node (1, 0, 1)']   [532s]
+  negative control: vector 0 + omega_4^3*omega_3^4 (poles expected over (0:1:+-1) only): 9 lines, 5 nodes tested; failures: ['node (0, 1, 1)', 'node (0, 1, -1)']   [681s]
+ vector 4: rank of (omega_4^6, omega_4*eta_20, vector) at 6 points = 3  => outside the span of the two products
+  (+,+) vector 4: 9 lines, 8 nodes, beta = 0 tested; failures: none   [921s]
+ vector 8: rank of (omega_4^6, omega_4*eta_20, vector) at 6 points = 3  => outside the span of the two products
+  (+,+) vector 8: 9 lines, 8 nodes, beta = 0 tested; failures: none   [1157s]
+eigenspace (-,-): 3 vectors (automatically outside the span of the two products, which are (+,+))
+  (-,-) vector 0: 9 lines, 8 nodes, beta = 0 tested; failures: none   [1352s]
+  new24_s-11_p67108763.npy vector 0: 9 lines, 8 nodes, beta = 0 tested; failures: none   [1518s]
+  new24_s1-1_p67108763.npy vector 0: 9 lines, 8 nodes, beta = 0 tested; failures: none   [1638s]
+total 1638s
+# matches

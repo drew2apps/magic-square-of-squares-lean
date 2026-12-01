@@ -1,0 +1,24 @@
+Written by an AI model, not read by a person.
+Traceback (most recent call last):
+  File "/tmp/w17_g1x/repo/experiments/research-pairing/round17_tensor_scan/ts_new20_compute.py", line 45, in <module>
+    res, st, K, Nreg = ts.analyse(m, (), p, ('klein', sig, nu))
+                       ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/w17_g1x/repo/experiments/research-pairing/round17_tensor_scan/ts_core.py", line 574, in analyse
+    d0, K = st.solve_H(verbose=verbose)
+            ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/tmp/w17_g1x/repo/experiments/research-pairing/round17_tensor_scan/ts_core.py", line 424, in solve_H
+    flush()
+    ~~~~~^^
+  File "/tmp/w17_g1x/repo/experiments/research-pairing/round17_tensor_scan/ts_core.py", line 401, in flush
+    rk = _lib().sd_rref(Bd.ctypes.data_as(ctypes.POINTER(ctypes.c_double)), Bd.shape[0], Bd.shape[1],
+         ~~~~^^
+  File "/tmp/w17_g1x/repo/experiments/research-pairing/round17_tensor_scan/ts_core.py", line 52, in _lib
+    _LIB = ctypes.CDLL(str(so))
+  File "/usr/local/lib/python3.13/ctypes/__init__.py", line 361, in __init__
+    self._handle = self._load_library(name, mode, handle, winmode)
+                   ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/ctypes/__init__.py", line 403, in _load_library
+    return _dlopen(name, mode)
+OSError: /tmp/w17_g1x/repo/experiments/research-pairing/round17_tensor_scan/_ts_rref.so: file too short
+{'m': 24, 'p': 67108739, 'sym': ('klein', 1, 1), 'unknowns': 7387, 'dimH': 343, 'node_conds': 5490, 'rank': 334, 'dreg': 9, 'sec': 385.5}
+saved (9, 28897)

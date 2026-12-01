@@ -1,0 +1,15 @@
+Written by an AI model, not read by a person.  Output of check_web.py (referee g3check, round 17).
+leading coefficient of Q(a,b;1,p) in p: a**2*(a - 1)*(a + 1) ; degree 4
+[ok]   (1) numerator of dC/da is divisible by Q(a,b;1,p) in Q(a,b,p')[p]  (all four branches at once)
+       quotient: -pp ; denominator: (a*p - b - 1)**2*(a*p - b + 1)**2
+[ok]   (1') C_p + a C_u = -Q/(u^2-1)^2 exactly
+[ok]   (2) with p' = -(Q_a + p Q_b)/Q_p: numerator of dC/da = 0 mod Q, i.e. on each of the four branches
+       branches integrated: 12 ; max |C - C(start)| and |Q| along them: 2.4496e-38
+[ok]   (3) numerical: C constant along 12 branches (3 base points x 4 slopes), error < 1e-25
+[ok]   (4) alpha=0: Q(0,b;0,1)=0 ; beta=0: Q(a,0;1,0)=0
+[ok]   (4) a+-b=+-sqrt3 are leaves
+[ok]   (4) Gamma_+: on the conic True, Q(gamma;gamma') = 0, C = 1
+[ok]   (4) Gamma_-: on the conic True, Q(gamma;gamma') = 0, C = -1
+[ok]   (5) (4.7): F_c(p,u,1) = p(p^2-u^2) - c(u^2-1)
+[ok]   disc_p Q = -432 a^2 b^2 D T
+# matches

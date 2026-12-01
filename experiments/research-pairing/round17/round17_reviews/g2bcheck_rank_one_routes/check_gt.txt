@@ -1,0 +1,16 @@
+Written by an AI model, not read by a person.
+(a) V   at T0 = 7/4: 5 irreducible factors; criterion holds: True
+(a) W   at T0 = 6/1: 5 irreducible factors; criterion holds: True
+(a) E+  at T0 = 6/1: 8 irreducible factors; criterion holds: True
+(a) E-  at T0 = 7/4: 8 irreducible factors; criterion holds: True
+(a) D   at T0 = 7/6: 7 irreducible factors; criterion holds: True
+(a) Mix at T0 = 7/6: 7 irreducible factors; criterion holds: True
+(a) Mix at T0 = 12/1: 7 irreducible factors; criterion holds: True
+(b) E+ at (61,54): ellrank(E, 1) [lo, hi] over 6 random seeds: [(0, 2), (2, 2)]  (lower bound reproducible: False)
+(c) E_mix at (7,6): ellrank upper bound [3], lower bounds over 3 seeds [3], torsion [2, 2], root number -1
+(c) E_mix at (12,1): ellrank upper bound [3], lower bounds over 3 seeds [3], torsion [2, 2], root number -1
+(c) F0 L at t = 1 is a square in Q(T): True
+(c) F0 L at t = -1 is a square in Q(T): True
+(c) F0 L at t = m/n is a square in Q(T): True
+(c) F0 L at t = (m+n)/(m-n) is a square in Q(T): True
+# matches

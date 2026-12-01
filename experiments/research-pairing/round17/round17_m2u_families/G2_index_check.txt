@@ -1,0 +1,28 @@
+Written by an AI model, not read by a person.
+curves: 5860 (pairs 2930), r <= 120
+torsion E[2] (gcd of point counts = 4): 5860 of 5860
+## ALL curves
+sq: 2930 curves; section indivisible modulo torsion (index 1 if rank 1) certified at 2930; section divisible (some prime) at 0 []; undecided primes at 0
+    2-saturated at 2930; bound N: min 2, max 13; histogram of N: [(2, 2469), (3, 5), (4, 390), (5, 20), (6, 28), (7, 4), (8, 4), (9, 4), (11, 1), (13, 5)]
+    largest prime that had to be tested: histogram [(2, 2469), (3, 395), (5, 48), (7, 12), (11, 1), (13, 5)]
+    exponent e: histogram [(4, 2475), (8, 410), (12, 32), (16, 7), (20, 1), (24, 5)]; method: closed 2930, search 0; smallest margin 0.0028; largest auxiliary prime 233
+    growth: M 2-10: n=22, max N=7, max sqrt(hhat/lam)/e=1.843, mean N=2.55; M 11-30: n=164, max N=9, max sqrt(hhat/lam)/e=0.765, mean N=2.36; M 31-60: n=551, max N=13, max sqrt(hhat/lam)/e=0.749, mean N=2.40; M 61-90: n=919, max N=13, max sqrt(hhat/lam)/e=0.681, mean N=2.33; M 91-120: n=1274, max N=13, max sqrt(hhat/lam)/e=0.721, mean N=2.39
+tw: 2930 curves; section indivisible modulo torsion (index 1 if rank 1) certified at 2930; section divisible (some prime) at 0 []; undecided primes at 0
+    2-saturated at 2930; bound N: min 1, max 15; histogram of N: [(1, 2557), (2, 44), (3, 287), (4, 21), (5, 16), (6, 3), (8, 1), (15, 1)]
+    largest prime that had to be tested: histogram [(1, 2557), (2, 44), (3, 308), (5, 19), (7, 1), (13, 1)]
+    exponent e: histogram [(4, 2602), (8, 292), (12, 31), (16, 3), (20, 1), (40, 1)]; method: closed 2929, search 1; smallest margin 0.0012; largest auxiliary prime 89
+    growth: M 2-10: n=22, max N=4, max sqrt(hhat/lam)/e=1.000, mean N=1.95; M 11-30: n=164, max N=5, max sqrt(hhat/lam)/e=0.605, mean N=1.35; M 31-60: n=551, max N=6, max sqrt(hhat/lam)/e=0.538, mean N=1.27; M 61-90: n=919, max N=6, max sqrt(hhat/lam)/e=0.553, mean N=1.27; M 91-120: n=1274, max N=15, max sqrt(hhat/lam)/e=0.528, mean N=1.24
+## rank bound 1 (PARI hi = 1)
+sq: 849 curves; section indivisible modulo torsion (index 1 if rank 1) certified at 849; section divisible (some prime) at 0 []; undecided primes at 0
+    2-saturated at 849; bound N: min 2, max 13; histogram of N: [(2, 697), (3, 5), (4, 122), (5, 10), (6, 9), (7, 1), (9, 1), (11, 1), (13, 3)]
+    largest prime that had to be tested: histogram [(2, 697), (3, 127), (5, 19), (7, 2), (11, 1), (13, 3)]
+    exponent e: histogram [(4, 703), (8, 132), (12, 9), (16, 1), (20, 1), (24, 3)]; method: closed 849, search 0; smallest margin 0.0593; largest auxiliary prime 233
+    growth: M 2-10: n=13, max N=7, max sqrt(hhat/lam)/e=1.843, mean N=2.69; M 11-30: n=57, max N=9, max sqrt(hhat/lam)/e=0.765, mean N=2.35; M 31-60: n=156, max N=11, max sqrt(hhat/lam)/e=0.673, mean N=2.44; M 61-90: n=268, max N=13, max sqrt(hhat/lam)/e=0.681, mean N=2.37; M 91-120: n=355, max N=13, max sqrt(hhat/lam)/e=0.647, mean N=2.48
+tw: 986 curves; section indivisible modulo torsion (index 1 if rank 1) certified at 986; section divisible (some prime) at 0 []; undecided primes at 0
+    2-saturated at 986; bound N: min 1, max 8; histogram of N: [(1, 847), (2, 17), (3, 100), (4, 12), (5, 8), (6, 1), (8, 1)]
+    largest prime that had to be tested: histogram [(1, 847), (2, 17), (3, 112), (5, 9), (7, 1)]
+    exponent e: histogram [(4, 865), (8, 101), (12, 18), (16, 1), (20, 1)]; method: closed 985, search 1; smallest margin 0.0025; largest auxiliary prime 89
+    growth: M 2-10: n=10, max N=4, max sqrt(hhat/lam)/e=1.000, mean N=2.30; M 11-30: n=62, max N=5, max sqrt(hhat/lam)/e=0.556, mean N=1.24; M 31-60: n=174, max N=6, max sqrt(hhat/lam)/e=0.524, mean N=1.33; M 61-90: n=304, max N=5, max sqrt(hhat/lam)/e=0.553, mean N=1.32; M 91-120: n=436, max N=8, max sqrt(hhat/lam)/e=0.503, mean N=1.27
+pairs with rank bound 1 at one of the two ratios: 1559; of these with the section certified a generator modulo torsion (given rank 1) at such a ratio: 1559
+compared with G2_index.jsonl: 0 records differ
+# matches

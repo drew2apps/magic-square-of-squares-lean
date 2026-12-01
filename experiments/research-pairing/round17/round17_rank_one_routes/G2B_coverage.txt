@@ -1,0 +1,81 @@
+Written by an AI model, not read by a person.
+## A. The 25 pairs with r <= 120 left by the 17 rank-0 routes (M2-9.6): rank-one routes applicable
+  (23, 20)   E_a: Ea(tw)             new: -                      
+  (25, 24)   E_a: -                  new: V,W                    
+  (56, 5)    E_a: Ea(sq),Ea(tw)      new: V,W                    
+  (56, 39)   E_a: -                  new: D                      
+  (57, 16)   E_a: Ea(tw)             new: W,B-                   
+  (61, 54)   E_a: -                  new: -                      NO ROUTE
+  (61, 58)   E_a: Ea(sq),Ea(tw)      new: -                      
+  (64, 57)   E_a: Ea(tw)             new: B+                     
+  (69, 68)   E_a: Ea(sq)             new: W                      
+  (70, 17)   E_a: Ea(tw)             new: D                      
+  (73, 40)   E_a: -                  new: V,B-                   
+  (84, 53)   E_a: Ea(sq),Ea(tw)      new: V                      
+  (85, 22)   E_a: Ea(sq)             new: W,D                    
+  (90, 17)   E_a: -                  new: -                      NO ROUTE
+  (93, 4)    E_a: Ea(tw)             new: W                      
+  (100, 39)  E_a: Ea(sq)             new: -                      
+  (104, 25)  E_a: -                  new: B-                     
+  (104, 33)  E_a: -                  new: V,D                    
+  (104, 61)  E_a: -                  new: V,B-                   
+  (108, 41)  E_a: Ea(sq)             new: W,B+                   
+  (108, 67)  E_a: Ea(tw)             new: B-                     
+  (113, 48)  E_a: -                  new: V,W,B+,D               
+  (116, 21)  E_a: Ea(tw)             new: V,W                    
+  (119, 8)   E_a: -                  new: V,W                    
+  (120, 71)  E_a: -                  new: V,D                    
+  M2-U on E_a applicable at 14 of 25; a new route (V, W, B+, B-, D) at 20 of 25; some rank-one route at 23 of 25; none at 2: [(61, 54), (90, 17)]
+  the 11 pairs without a route after round 16: [(25, 24), (56, 39), (61, 54), (73, 40), (90, 17), (104, 25), (104, 33), (104, 61), (113, 48), (119, 8), (120, 71)]
+  of these a new route applies at 9: [(25, 24), (56, 39), (73, 40), (104, 25), (104, 33), (104, 61), (113, 48), (119, 8), (120, 71)]; without a candidate route: [(61, 54), (90, 17)]
+## B. The twelve pairs with r <= 500 at which all 17 root numbers are -1 (M2-9.4)
+  (56, 5)     E_a (M2-20): yes  new: V,W                    
+  (236, 55)   E_a (M2-20): yes  new: W,B+                   
+  (236, 95)   E_a (M2-20): yes  new: W,B+                   
+  (269, 100)  E_a (M2-20): yes  new: B-                     
+  (297, 32)   E_a (M2-20): yes  new: V                      
+  (321, 64)   E_a (M2-20): -    new: V                      
+  (329, 16)   E_a (M2-20): -    new: V                      
+  (349, 116)  E_a (M2-20): -    new: -                      NO ROUTE
+  (379, 108)  E_a (M2-20): yes  new: V                      
+  (407, 126)  E_a (M2-20): -    new: B+,B-,D                
+  (484, 105)  E_a (M2-20): yes  new: V,W,D                  
+  (496, 79)   E_a (M2-20): yes  new: W                      
+  the 4 pairs without a route after round 16: [(321, 64), (329, 16), (349, 116), (407, 126)]; a new route applies at [(321, 64), (329, 16), (407, 126)]; without a candidate route: [(349, 116)]
+## C. The pairs still without a rank-one route: root number w and PARI's proved upper bound hi for the rank of every elliptic class (names of G2B_ranks.py; mu_Q in brackets)
+   (PARI's lower bounds are not used: they depend on its random state.  "parity minimum" = the least rank compatible with the root number and the generic rank rho, where the sections are independent)
+  (61, 54)    Mix[4]: w=-1 hi=5  V[2]: w=+1 hi=2  W[2]: w=+1 hi=2  EaS[2]: w=-1 hi=3  EaT[2]: w=+1 hi=2  BpT[2]: w=+1 hi=2  BmT[2]: w=-1 hi=3  BpS[2]: w=-1 hi=3  BmS[2]: w=+1 hi=2  D2S[2]: w=+1 hi=2  D2T[2]: w=+1 hi=4  E08[1]: w=-1 hi=1  ELU[1]: w=-1 hi=1  D1a[1]: w=-1 hi=1  D1b[1]: w=-1 hi=3  D1c[1]: w=+1 hi=6
+      rank < mu proved by the upper bound: none;  rank < mu not excluded by parity (needs the rank to be at its parity minimum): ['Mix (parity minimum 3, hi = 5, mu = 4)', 'EaS (parity minimum 1, hi = 3, mu = 2)', 'BmT (parity minimum 1, hi = 3, mu = 2)'];  excluded by parity: 7 of 10 classes with a known generic rank
+  (90, 17)    Mix[4]: w=+1 hi=4  V[2]: w=+1 hi=2  W[2]: w=+1 hi=4  EaS[2]: w=+1 hi=2  EaT[2]: w=+1 hi=2  BpT[2]: w=+1 hi=4  BmT[2]: w=+1 hi=2  BpS[2]: w=+1 hi=2  BmS[2]: w=+1 hi=2  D2S[2]: w=+1 hi=2  D2T[2]: w=-1 hi=3  E08[1]: w=-1 hi=1  ELU[1]: w=-1 hi=3  D1a[1]: w=-1 hi=3  D1b[1]: w=-1 hi=3  D1c[1]: w=-1 hi=7
+      rank < mu proved by the upper bound: none;  rank < mu not excluded by parity (needs the rank to be at its parity minimum): none;  excluded by parity: 10 of 10 classes with a known generic rank
+  (349, 116)  Mix[4]: w=-1 hi=5  V[2]: w=-1 hi=3  W[2]: w=+1 hi=4  EaS[2]: w=+1 hi=4  EaT[2]: w=-1 hi=3  BpT[2]: w=+1 hi=2  BmT[2]: w=+1 hi=2  BpS[2]: w=-1 hi=3  BmS[2]: w=-1 hi=3  D2S[2]: w=+1 hi=4  D2T[2]: w=+1 hi=4  E08[1]: w=-1 hi=3  ELU[1]: w=-1 hi=3
+      rank < mu proved by the upper bound: none;  rank < mu not excluded by parity (needs the rank to be at its parity minimum): ['Mix (parity minimum 3, hi = 5, mu = 4)', 'V (parity minimum 1, hi = 3, mu = 2)', 'EaT (parity minimum 1, hi = 3, mu = 2)'];  excluded by parity: 7 of 10 classes with a known generic rank
+## C2. Rank-0 curves outside the chain at the pairs of A and B that had no route after round 16 (upper bound 0)
+  (119, 8)    rank 0: ['E08']
+  (407, 126)  rank 0: ['E08']
+## D. Frequencies on a sample: every 12th pair with r <= 120 (245 pairs done)
+  route V : rank bound 1 at 98 of 245; applicable at 98 (40.0 %); K in [11.27, 12.61] (threshold 16)
+  route W : rank bound 1 at 78 of 245; applicable at 78 (31.8 %); K in [2.94, 4.60] (threshold 5)
+  route B+: rank bound 1 at 69 of 245; applicable at 69 (28.2 %); K in [13.41, 14.76] (threshold 20)
+  route B-: rank bound 1 at 69 of 245; applicable at 69 (28.2 %); K in [14.58, 15.18] (threshold 20)
+  route D : rank bound 1 at 57 of 245; applicable at 57 (23.3 %); K in [15.28, 16.63] (threshold 20)
+  E_a (M2-U) applicable at 129 (52.7 %); some new route at 204 (83.3 %); both at 111 (independent: 107.4 expected); some rank-one route at 222 (90.6 %); none at 23 (9.4 %)
+  heuristic residual: (25/2930) * 0.094 = 8.01e-04 of all pairs if "no rank-0 route" and "no rank-one route" were independent; observed among the 25: 2 (0.08), among the twelve: 1 (0.08)
+## F. All pairs with r <= 120: 2930 of 2930 scanned (in the order of r; the scan is cut by the time box if below 2930)
+  complete for r <= 120.  Applicable: V 1014 (34.6 %), W 1021 (34.8 %), B+ 747 (25.5 %), B- 753 (25.7 %), D 699 (23.9 %)
+  E_a (M2-U): 1559 (53.2 %); some new route: 2380 (81.2 %); some rank-one route (no class step needed): 2645 (90.3 %); none: 285 (9.7 %)
+  pairs scanned with no rank-one route AND no rank-0 route among the 17 (i.e. in the list of 25): [(61, 54), (90, 17)]
+  all five root numbers w(V), w(W), w(B+), w(B-), w(D) equal to +1 (rank >= 2 on each by parity, the generic rank being 1): 66 of 2930 (2.3 %; 2^-5 = 3.1 %)
+    V : w = -1 at 1441 (49.2 %); rank bound 1 at 1014 (70.4 % of those with w = -1)
+    W : w = -1 at 1477 (50.4 %); rank bound 1 at 1021 (69.1 % of those with w = -1)
+    B+: w = -1 at 1444 (49.3 %); rank bound 1 at 747 (51.7 % of those with w = -1)
+    B-: w = -1 at 1472 (50.2 %); rank bound 1 at 753 (51.2 % of those with w = -1)
+    D : w = -1 at 1448 (49.4 %); rank bound 1 at 699 (48.3 % of those with w = -1)
+## G. The pair curves E_08 = Jac(F0 F8), E_LU = Jac(L U) at the square-type ratio: 2930 of 2930 pairs with r <= 120 scanned
+  rank bound 0: E_08 at 623, E_LU at 885; torsion of order other than 8 among these: 0; pairs at which the pair-curve argument applies (rank bound 0, torsion of order 8): 1286 (43.9 %)
+  pairs with a candidate route that needs no class step (a rank-one route applicable, or a pair curve of rank bound 0): 2761 of 2930 (94.2 %); without: 169
+  of the pairs with no rank-one route, a pair curve has rank bound 0 (torsion of order 8) at 116
+  pairs of the list of 25 with a pair curve of rank 0: [(64, 57), (70, 17), (108, 67), (116, 21), (119, 8)]
+  pairs with no route at all (none of the 17, no rank-one route, no pair curve of rank 0): [(61, 54), (90, 17)]
+## E. K over all rank-bound-1 cases computed (sample, full scan and the pairs of A, B; cases counted with repetition): {'V': (1127, 11.26, 12.61), 'W': (1113, 2.93, 4.6), 'B+': (822, 13.25, 14.76), 'B-': (829, 14.3, 15.53), 'D': (764, 15.25, 17.08)}
+# matches

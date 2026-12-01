@@ -1,0 +1,1262 @@
+% Written by an AI model, not read by a person.
+% M3_PROOFS.tex -- round 17, Goal 3: written proofs of the steps of Theorem M3-12 that the referee packet
+% marks "computer".  No new claims.  Compile:  pdflatex M3_PROOFS.tex  (twice, for the references).
+% Which tags proofs_check.py (same folder) checks, and how far, is said in section 0 ("Tags").
+% One hostile read by another AI model (REVIEW_M3_PROOFS_by_g3check.md); its 21 corrections are applied here.
+\documentclass[11pt]{amsart}
+\usepackage{amssymb,amsmath,amsthm}
+\usepackage{booktabs,array}
+\usepackage[margin=1.15in]{geometry}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\CC}{\mathbb{C}}
+\newcommand{\ZZ}{\mathbb{Z}}
+\newcommand{\FF}{\mathbb{F}}
+\newcommand{\QQ}{\mathbb{Q}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\Vt}{\widetilde{V}}
+\newcommand{\Wt}{\widetilde{W}}
+\newcommand{\om}{\omega_4}
+\newcommand{\Cells}{I}
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\nb}{\mathsf{b}}
+\newcommand{\sw}{\mathrm{sw}}
+\newcommand{\ngt}{\mathrm{ng}}
+\newcommand{\EW}{E_W}
+
+\begin{document}
+
+\title[Written proofs for Theorem M3-12]{Written proofs for the computer steps of Theorem M3-12\\
+(rational curves on the surface of $3\times 3$ magic squares of squares)}
+\author{Written by an AI model, not read by a person}
+\date{30 November 2026 (research round 17, Goal 3)}
+
+\begin{abstract}
+\textbf{Written by an AI model, not read by a person.}
+Theorem M3-12 of this project states that the curves of geometric genus $0$ on the resolved surface $\Vt$ of
+$3\times3$ magic squares of squares are exactly the $256$ exceptional curves and $128$ conics. The referee
+packet marks several steps of its proof as verified by computer. This document writes those steps out so that
+each can be checked with pencil and paper: the local structure of the cover, the regularity criterion (the
+``if'' direction only, with the counterexample to the converse), the regularity of the symmetric differential
+$\om$ on $\Vt$, the vanishing principle, the first integral of the web of $\om$, and the genera of the preimages
+of the rational leaves. It contains no new claim. The tagged identities are also checked by the script
+\texttt{proofs\_check.py} delivered with this file; \S0 says which tags are checked, and how far. Status: written
+out by an AI model; one hostile read by another AI model; not read by a person.
+\end{abstract}
+
+\maketitle
+
+\section*{0. Purpose, status, conventions}
+
+\textbf{Sources.} The referee packet \texttt{M3\_12\_referee\_packet.md} (``the packet'') and the erratum
+\texttt{ERRATUM\_M3.md} (in the repository beside \texttt{MOONSHOT\_M3.md}; the copy given with the round, which
+also has its \S5, is \texttt{ERRATUM\_M3\_with\_s5.md}). In the repository, where \texttt{R16} stands for the folder
+
+\noindent\hspace*{2em}\texttt{experiments/research-pairing/round16\_moonshot/}\,:
+\begin{itemize}
+\item \texttt{R16/moonshot\_m3\_bombieri\_lang/MOONSHOT\_M3.md}, \S10 (the original write-up);
+\item \texttt{R16/moonshot\_m3\_check/REVIEW\_M3.md} (an independent derivation; its item CK3-4 is the form of
+the web argument used in \S\ref{sec:web});
+\item \texttt{R16/m3\_verification/} and \texttt{reviews/review\_m3v.md} (a second verification, PARI and
+Magma).
+\end{itemize}
+
+\textbf{Status.} ``Proved'' in this file means: an argument written out here step by step by an AI model.
+One other AI model has read it line by line as a hostile referee; its report is the file
+\texttt{REVIEW\_M3\_PROOFS\_by\_g3check.md} in this folder, and its corrections are applied in this version. No person has read it.
+What is used without proof (standard theorems) is listed in \S\ref{sec:assembly}.
+
+\textbf{Tags.} Tags $(s.n)$ are not consecutive; \texttt{proofs\_check.py} (sympy) prints the same tags.
+\begin{itemize}
+\item (1.1), (V-loc), (2.1), (2.2), (2.8), (3.1), (4.1) label definitions or conditions: there is nothing to check.
+\item (1.2)--(1.9), (2.5), (2.6), (2.12)--(2.21), (2.26), (4.2)--(4.12), (5.1), (5.4)--(5.7): each is checked
+exactly as stated ((1.5) by enumerating all projective symmetries; (5.5) is the content of Tables 1--3).
+\item (2.10), (2.11) are identities for all $m$ and $\nu$; they are proved in the text and \emph{tested} by the
+script in $12$ cases with generic coefficients ($m\le5$, both charts, including the value
+$\widetilde G_0(0,h)$).
+\item (2.7) is an inequality proved in the text; the script \emph{tests} it on $\om$ at three triple points
+(where equality holds) and on one control.
+\item (2.22)--(2.25), (4.13), (4.14) are ``computed'' statements: outputs of the script, not used in any proof.
+\end{itemize}
+
+\textbf{Notation used twice.} The letters of the sources are kept, so several are reused; the context always
+separates them. $b$: the coordinate $\beta/E$ (the number of branch points is written $\nb$). $c$: a cell, the
+coordinate $\beta/\alpha$ of the chart $\alpha=1$ (\S\ref{sec:reg}, Step 4 only), the parameter of the pencil
+(\S\ref{sec:web} only); $c_k,c_l$ are coefficients of tensors. $C$: a curve on $\Vt$ and, in \S\ref{sec:web} only,
+the first integral $C(p,u)$. $E$: the coordinate; exceptional curves are $E_p$ on $\Vt$ and $\EW$ on the local
+model. $m$: the degree of a tensor; in (5.6), (5.7) the parameter $(m:n)$; as an index, ``mean''. $p$: a node
+($E_p$) and, in \S\ref{sec:web}, the slope. $w$: a square root of a local equation (\S\ref{sec:reg}) and the third
+dual coordinate (\S\ref{sec:web}). $T$: a set of cells, $T_l$ in (2.10), the quartic in (4.14). $S$: a surface
+(\S0, \S\ref{sec:reg}) and a set of cells (\S\ref{sec:genera}). $v$: a tangent vector, a unit, a parity vector
+$v(t)$. $\nu$ is only the order of Definition~\ref{def:nu}; $\sigma,\tau$ are only tensors.
+
+\textbf{Conventions.} The ground field is $\CC$. On a smooth complex surface $S$, a \emph{symmetric
+$m$-differential} is a section of $S^m\Omega_S$; in local coordinates $(x,y)$ it is $\sum_{k=0}^m c_k\,dx^k\,dy^{m-k}$,
+and the monomials $dx^k dy^{m-k}$ are a basis, so it is holomorphic (``regular'') if and only if every $c_k$ is.
+It is \emph{rational} if the $c_k$ are meromorphic. A meromorphic function on a complex manifold with no pole
+along any curve is holomorphic. For a holomorphic function $g$ near $0\in\CC^2$, $\ord_0 g$ is the largest $n$ with
+$g\in\mathfrak m_0^n$ (the degree of the lowest homogeneous part of the Taylor series); $\ord_0(gh)=\ord_0 g+\ord_0 h$.
+For a curve $L=\{l=0\}$ ($l$ a local equation) $\ord_L$ is the order of zero along $L$ (negative for poles).
+
+\section{Set-up and notation}\label{sec:setup}
+
+\subsection{Cells, lines, special points}
+Let $\Cells=\{-1,0,1\}^2$ be the set of nine \emph{cells}. For $c=(i,j)\in\Cells$ put
+\begin{equation}\tag{1.1}
+\ell_c=\ell_{ij}=E+i\alpha+j\beta ,
+\end{equation}
+a linear form on $\CC^3$ with coordinates $x=(E,\alpha,\beta)$, and let $L_c=\{\ell_c=0\}\subset\PP^2$ be the
+\emph{cell line}. As in the packet, $(0,0)$ is the \emph{centre}, $(\pm1,0),(0,\pm1)$ are the \emph{corner cells}
+and $(\pm1,\pm1)$ the \emph{edge cells} (these names refer to the positions in Lucas' form of the magic square, not
+to the index grid). Every $3\times3$ magic square is $(\ell_c(x))_{c\in\Cells}$ for a unique $x$ (Lucas' form; taken
+from the packet).
+
+\begin{lemma}[the $20$ special points]\label{lem:special}
+\textup{(1.2)} Three distinct cell lines $L_c,L_{c'},L_{c''}$ pass through one point if and only if the cells
+$c,c',c''$ are collinear in $\ZZ^2$. There are exactly $8$ such triples (the three rows, three columns and two
+diagonals of the index grid), no four cell lines are concurrent, and in each triple $\{c_1,c_m,c_2\}$ the middle
+cell is the mean of the outer two, so that
+\[ \ell_{c_m}=\tfrac12\left(\ell_{c_1}+\ell_{c_2}\right). \]
+Consequently the nine lines have exactly $20$ points lying on two or more of them: $8$ \emph{triple points} (on
+exactly three lines) and $12$ \emph{double points} (on exactly two).
+
+\textup{(1.3)} The triple points are $(E:\alpha:\beta)=(0:1:0)$, $(0:0:1)$, $(0:1:1)$, $(0:1:-1)$ and, in the
+chart $E=1$ with $a=\alpha/E$, $b=\beta/E$, the points $(a,b)=(\pm1,0),(0,\pm1)$. The double points are
+$(a,b)=(\pm1,\pm1)$, $(\pm1,\pm2)$, $(\pm2,\pm1)$ (all sign combinations).
+
+\textup{(1.4)} The centre line carries $4$ triple points and no double point; a corner line $2$ triple and $4$
+double points; an edge line $3$ triple and $2$ double points.
+\end{lemma}
+\begin{proof}
+The forms $\ell_c,\ell_{c'},\ell_{c''}$ have a common zero in $\PP^2$ iff the vectors $(1,i,j)$, $(1,i',j')$,
+$(1,i'',j'')$ are linearly dependent, i.e.\ iff the three points of $\ZZ^2$ are collinear. A line of the plane
+meeting $\{-1,0,1\}^2$ in three points is a row, a column or a diagonal (if it is neither horizontal nor vertical
+it has one point in each column, with second coordinates in arithmetic progression of non-zero difference: $-1,0,1$
+or $1,0,-1$); none contains four points. The middle point is the mean of the outer two, and $c\mapsto\ell_c$ is
+affine. There are $\binom92=36$ pairs of lines; each of the $8$ triples contains $3$ pairs and two triples share at
+most one cell, so $24$ pairs lie in a triple and $12$ do not. If two different pairs not in a triple gave the same
+point, three lines not in a common triple would be concurrent. Hence $8$ triple and $12$ double points.
+For (1.3) one solves the linear equations. Triple points: the row $\{(i_0,j):j\}$ gives $\beta=0$,
+$E=-i_0\alpha$, i.e.\ $(0:1:0)$ for $i_0=0$ and $(a,b)=(-i_0,0)$ for $i_0=\pm1$; the column $\{(i,j_0):i\}$ gives
+$\alpha=0$, $E=-j_0\beta$, i.e.\ $(0:0:1)$ and $(a,b)=(0,-j_0)$; the diagonal $\{(i,i)\}$ gives $E=0$,
+$\alpha=-\beta$, i.e.\ $(0:1:-1)$; the diagonal $\{(i,-i)\}$ gives $E=0$, $\alpha=\beta$, i.e.\ $(0:1:1)$. Double
+points, with $\varepsilon,\varepsilon'\in\{\pm1\}$: the pair $(\varepsilon,0),(0,\varepsilon')$ gives
+$(a,b)=(-\varepsilon,-\varepsilon')$; the pair $(\varepsilon,0),(-\varepsilon,\varepsilon')$ gives $a=-\varepsilon$
+and $1-\varepsilon a+\varepsilon'b=2+\varepsilon'b=0$, i.e.\ $(a,b)=(-\varepsilon,-2\varepsilon')$; the pair
+$(0,\varepsilon'),(\varepsilon,-\varepsilon')$ gives $(a,b)=(-2\varepsilon,-\varepsilon')$. None of these $12$
+pairs lies in a triple: the third cell of a triple containing $c,c'$ is the midpoint $\frac12(c+c')$ or one of the
+reflections $2c-c'$, $2c'-c$, and for these pairs none of the three is in the grid (they have a coordinate
+$\pm\frac12$, $\pm2$ or $\pm3$). Since $4+4+4=12$, these are all the pairs not in a triple. For (1.4): the centre lies in
+$4$ triples, a corner cell in $2$, an edge cell in $3$; each triple point on a line accounts for two of the other
+eight lines, each double point for one, so the numbers of double points are $8-8$, $8-4$, $8-6$.
+\end{proof}
+
+\subsection{The surface, the cover, the nodes}
+Let $\PP^8$ have coordinates $z=(z_c)_{c\in\Cells}$ and
+\[ V=\{[z]\in\PP^8:\ \text{there is } x\in\CC^3 \text{ with } z_c^2=\ell_c(x)\ \text{for all } c\} . \]
+The map $x\mapsto(\ell_c(x))_c$ is linear and injective, so $x$ is determined by $z$, $x\ne0$, and
+$\pi:V\to\PP^2$, $[z]\mapsto[x]$, is a morphism. $V$ is a closed algebraic subset of $\PP^8$ (the image of a closed set under a projection), and
+it is given the reduced structure throughout; this is enough for statements about curves on it. (The packet's
+description of $V$ as a complete intersection of six quadrics is not used.) The group $G=\{\pm1\}^{\Cells}/\{\pm1\}\cong(\ZZ/2)^8$ acts on $V$
+by sign changes of the coordinates, and the fibres of $\pi$ are exactly the $G$-orbits (if $\pi[z]=\pi[z']$ then
+$z_c^2=\lambda z_c'^2$ for a scalar $\lambda\neq0$; rescale $z'$ by $\sqrt\lambda$). So $\pi$ is finite and is the
+quotient by $G$; being a closed continuous surjection whose fibres are the orbits of a group, it is an open map.
+
+Fix a cell $c_0$, let $U_0=\{\ell_{c_0}\neq0\}\subset\PP^2$ and $f_c=\ell_c/\ell_{c_0}$ ($c\ne c_0$), regular on
+$U_0$. Since $z_{c_0}^2=\ell_{c_0}(x)$, $\pi^{-1}(U_0)=V\cap\{z_{c_0}\ne0\}$, and with $y_c=z_c/z_{c_0}$
+\begin{equation}\tag{V-loc}
+\pi^{-1}(U_0)\;\cong\;\bigl\{(x,(y_c)_{c\neq c_0})\in U_0\times\CC^{8}:\ y_c^2=f_c(x)\ \text{for all } c\neq c_0\bigr\}.
+\end{equation}
+
+\begin{lemma}[local structure of $V$]\label{lem:local}
+Let $x_0\in U_0$ and $T=\{c:\ell_c(x_0)=0\}$, so $|T|\in\{0,1,2,3\}$ and $c_0\notin T$. Let $U\subset U_0$ be a
+small ball around $x_0$ meeting no cell line other than the $L_c$, $c\in T$. Then $\pi^{-1}(U)$ is the disjoint
+union of $2^{8-|T|}$ open sets (``sheets''), one for each choice of the signs of $y_c=\pm\sqrt{f_c}$,
+$c\notin T\cup\{c_0\}$, and each sheet is isomorphic, compatibly with the projections to $U$, to
+\[ W_T=\{(x,(y_c)_{c\in T}):\ x\in U,\ y_c^2=f_c(x)\ (c\in T)\}. \]
+\begin{enumerate}
+\item[(i)] $|T|=0$: $W_T=U$; $\pi$ is a local isomorphism (\'etale) over $x_0$.
+\item[(ii)] $|T|=1$, $T=\{c\}$: with $s$ a function such that $(f_c,s)$ are coordinates at $x_0$, $W_T$ is smooth
+with coordinates $(w,s)$, $w=y_c$, and $\pi(w,s)=(w^2,s)$.
+\item[(iii)] $|T|=2$, $T=\{c_1,c_2\}$: $(f_{c_1},f_{c_2})$ are coordinates at $x_0$, $W_T$ is smooth with
+coordinates $(w_1,w_2)=(y_{c_1},y_{c_2})$, and $\pi(w_1,w_2)=(w_1^2,w_2^2)$.
+\item[(iv)] $|T|=3$, $T=\{c_1,c_m,c_2\}$ with $c_m$ the mean: put $A=f_{c_1}$, $B=f_{c_2}$; then $(A,B)$ are affine
+coordinates on $U_0\cong\CC^2$ centred at $x_0$, $f_{c_m}=\frac12(A+B)$, and
+\[ W_T\cong\{(y_1,y_2,y_m)\in\CC^3:\ y_m^2=\tfrac12(y_1^2+y_2^2)\}\quad(\text{near }0),\qquad
+\pi(y_1,y_2,y_m)=(y_1^2,y_2^2), \]
+a quadric cone: exactly one point of each sheet lies over $x_0$, and it is an ordinary double point.
+\end{enumerate}
+Hence $V$ is a surface, smooth except at $8\cdot2^{5}=256$ ordinary double points (``nodes''), which are the
+points over the triple points; $\pi$ is \'etale exactly off the nine curves $R_c=V\cap\{z_c=0\}$
+(the \emph{ramification curves}; $R_c=\pi^{-1}(L_c)$ as a set).
+\end{lemma}
+\begin{proof}
+On the simply connected $U$ the functions $f_c$, $c\notin T\cup\{c_0\}$, have no zero, hence holomorphic square
+roots; by (V-loc), fixing the signs of these $y_c$ identifies each sheet with $W_T$. In (ii)--(iv) the forms
+$\ell_c$ ($c\in T$) vanish at $x_0$ and $\ell_{c_0}$ does not; two distinct ones are linearly independent and
+$\ell_{c_0}$ is not in their span, so their quotients by $\ell_{c_0}$ are (part of) an affine coordinate system on
+$U_0$ centred at $x_0$. Substituting these coordinates into $y_c^2=f_c$ gives the descriptions; in (iv) the
+relation is Lemma~\ref{lem:special}. Over a triple point there are $9-1-3=5$ free signs.
+\end{proof}
+
+Let $\rho:\Vt\to V$ be the blow-up of the $256$ nodes; $\Vt$ is a smooth projective surface (\S\ref{ss:node}),
+and $E_p=\rho^{-1}(p)\cong\PP^1$ is the \emph{exceptional curve} over the node $p$. (According to the packet $V$ is
+the surface of Auel--Singer and of Bruin--Thomas--V\'arilly-Alvarado, and $\Vt$ is its minimal resolution, with
+$q=0$, $p_g=111$, $K^2=576$, $c_2=768$. None of this is used below.)
+
+\subsection{The symmetries of the arrangement}
+Let $G_8$ be the group of order $8$ generated by $\sw:(E,\alpha,\beta)\mapsto(E,\beta,\alpha)$ and
+$\ngt:(E,\alpha,\beta)\mapsto(E,-\alpha,\beta)$ (``swap'' and ``negate''; $G_8$ consists of the signed permutations of $(\alpha,\beta)$). Then
+$\ell_{(i,j)}\circ\sw=\ell_{(j,i)}$ and $\ell_{(i,j)}\circ\ngt=\ell_{(-i,j)}$, so $G_8$ permutes the nine cell
+lines and the special points.
+
+\begin{lemma}\label{lem:G8}
+\textup{(1.5)} The orbits of $G_8$ are: on lines, $\{$centre$\}$, the $4$ corner lines, the $4$ edge lines; on
+triple points, $\{(0:1:0),(0:0:1)\}$, $\{(0:1:1),(0:1:-1)\}$, $\{(\pm1,0),(0,\pm1)\}$; on double points,
+$\{(\pm1,\pm1)\}$ and $\{(\pm1,\pm2),(\pm2,\pm1)\}$. Every projective transformation of $\PP^2$ that permutes the
+nine cell lines lies in $G_8$. In particular every such transformation fixes the centre line $E=0$: no symmetry
+moves it to another cell line.
+\end{lemma}
+\begin{proof}
+$G_8$ acts on cells by $(i,j)\mapsto(\pm i,\pm j),(\pm j,\pm i)$: this fixes $(0,0)$ and is transitive on
+$\{(\pm1,0),(0,\pm1)\}$ and on $\{(\pm1,\pm1)\}$. On points it acts by the same signed permutations of $(a,b)$,
+resp.\ of $(\alpha:\beta)$ on $E=0$; applied to the lists of (1.3) this gives the stated orbits (e.g.\
+$(0:1:0)\leftrightarrow(0:0:1)$ under $\sw$, $(0:1:1)\leftrightarrow(0:1:-1)$ under $\ngt$; $(1,2)$ has the eight
+images $(\pm1,\pm2),(\pm2,\pm1)$). A symmetry preserves the number of
+triple points on a line, so by (1.4) it fixes the centre line, hence is an affine map of the chart $E=1$; it
+permutes the four triple points $(\pm1,0),(0,\pm1)$ of the chart, hence fixes their centroid $(0,0)$ and is linear.
+A linear map permuting $\{\pm e_1,\pm e_2\}$ sends $e_1$ to one of four points and $e_2$ to one of the two that are
+not $\pm$ the image of $e_1$: $8$ maps, the signed permutations.
+\end{proof}
+\begin{remark}
+In the sources the order $8$ of the symmetry group is a computed statement (\texttt{REVIEW\_M3.md}, CK3-1); the
+proof above is written here. \texttt{proofs\_check.py} checks (1.5) independently of this proof, by trying all
+$9\cdot8\cdot7\cdot6$ ways of sending four cell lines in general position to four cell lines.
+\end{remark}
+
+\subsection{The affine chart and the differential $\om$}
+In the chart $E=1$, $a=\alpha/E$, $b=\beta/E$, let
+\begin{equation}\tag{1.6}
+D=(1-a^2)(1-b^2)\bigl(1-(a-b)^2\bigr)\bigl(1-(a+b)^2\bigr)=\prod_{c\neq(0,0)}\ell_c(1,a,b),
+\end{equation}
+and, with $u_0=a\,db-b\,da$,
+\begin{align}\tag{1.7}
+Q&=u_0^4-a^2\,db^4-b^2\,da^4-3(a^2+b^2)\,da^2db^2+4ab\,da\,db\,(da^2+db^2)+3\,da^2db^2\\
+&=a^2(a^2-1)\,db^4-4ab(a^2-1)\,da\,db^3+3\bigl(a^2b^2+(a^2-1)(b^2-1)\bigr)\,da^2db^2\notag\\
+&\qquad-4ab(b^2-1)\,da^3db+b^2(b^2-1)\,da^4 .\notag
+\end{align}
+(The second line is the expansion of $u_0^4=a^4db^4-4a^3b\,da\,db^3+6a^2b^2da^2db^2-4ab^3da^3db+b^4da^4$ collected
+with the other terms.) We write $Q(a,b;da,db)$, and $Q(x;v)$ for its value on a tangent vector $v$ at $x$; it is
+homogeneous of degree $4$ in $v$. Define
+\[ \om=\frac{Q}{D}, \]
+a rational symmetric $4$-differential on $\PP^2$, regular on the chart $E=1$ off the eight non-central cell lines.
+Homogeneously (packet \S2.3), with $w_0=\alpha\,d\beta-\beta\,d\alpha$, $w_1=\beta\,dE-E\,d\beta$,
+$w_2=E\,d\alpha-\alpha\,dE$,
+\begin{equation}\tag{1.8}
+\om=\frac{E^2w_0^4-\alpha^2w_1^4-\beta^2w_2^4-3(\alpha^2+\beta^2)w_1^2w_2^2-4\alpha\beta\,w_1w_2(w_1^2+w_2^2)
++3E^2w_1^2w_2^2}{E^2\prod_{c\ne(0,0)}\ell_c}
+\end{equation}
+(at $E=1$, $dE=0$: $w_0=u_0$, $w_1=-db$, $w_2=da$, which gives (1.7)). Finally
+\begin{equation}\tag{1.9}
+\sw^*\om=\om,\qquad\ngt^*\om=\om ,
+\end{equation}
+for the following reasons. Under $(a,da)\leftrightarrow(b,db)$: $u_0\mapsto-u_0$, the pairs of terms
+$a^2db^4\leftrightarrow b^2da^4$ are exchanged, and $(a^2+b^2)da^2db^2$, $ab\,da\,db\,(da^2+db^2)$, $da^2db^2$ are
+unchanged. Under $(a,da)\mapsto(-a,-da)$: $u_0\mapsto-u_0$, and every other term of (1.7) contains $a$ and $da$
+with even total exponent ($a^2$; $da^4$; $a^2da^2$ and $da^2$; $a\,da$ and $a\,da^3$; $da^2$). In (1.6) the first
+substitution exchanges the first two factors and fixes the other two; the second fixes the first two and exchanges
+the last two. So $\om$ is $G_8$-invariant.
+
+\section{The regularity criterion (``if'' direction) and the regularity of $\om$ on $\Vt$}\label{sec:reg}
+
+\subsection{(a) Along a branch curve}
+
+\begin{lemma}\label{lem:A}
+Let $(l,s)$ be coordinates near a point $x_0$ of a smooth surface, $L=\{l=0\}$, and $\varphi(w,s)=(w^2,s)$. Let
+$\eta=\sum_{k=0}^m c_k\,dl^k\,ds^{m-k}$ with $c_k$ meromorphic near $x_0$, holomorphic off $L$. Then
+$\varphi^*\eta$ is holomorphic near $(0,s(x_0))$ if and only if
+\begin{equation}\tag{2.1}
+\ord_L c_k\ \ge\ -\lfloor k/2\rfloor\qquad\text{for all } k=0,\dots,m .
+\end{equation}
+\end{lemma}
+\begin{proof}
+$\varphi^*dl=2w\,dw$, so $\varphi^*\eta=\sum_k 2^k\,c_k(w^2,s)\,w^k\,dw^k\,ds^{m-k}$. The coefficient of
+$dw^kds^{m-k}$ has order $2\ord_Lc_k+k$ along $w=0$ and no other pole; it is holomorphic iff
+$2\ord_Lc_k+k\ge0$, i.e.\ iff $\ord_L c_k\ge-k/2$, i.e.\ (the order is an integer) iff (2.1).
+\end{proof}
+
+\begin{definition}\label{def:adm}
+$\eta$ is \emph{admissible along $L$ at $x_0$} if \textup{(2.1)} holds in some coordinates $(l,s)$ at $x_0$ with
+$L=\{l=0\}$.
+\end{definition}
+
+\begin{lemma}\label{lem:Aindep}
+Admissibility does not depend on the coordinates: if \textup{(2.1)} holds for $(l,s)$ it holds for any other
+coordinates $(l',s')$ at $x_0$ with $L=\{l'=0\}$. It is preserved by automorphisms: if $g$ is a local isomorphism
+with $g(L')=L$, then $g^*\eta$ is admissible along $L'$ at $g^{-1}(x_0)$.
+\end{lemma}
+\begin{proof}
+Write $l'=v\,l$ with $v$ holomorphic, $v(x_0)\neq0$, and let $\varphi'(w',s')=(w'^2,s')$ in the coordinates
+$(l',s')$. Put $\psi(w,s)=\bigl(w\sqrt{v(w^2,s)},\ s'(w^2,s)\bigr)$. Then $\varphi'\circ\psi=\varphi$, and the
+Jacobian matrix of $\psi$ at $w=0$ is diagonal with entries $\sqrt{v}\ne0$ and $\partial s'/\partial s\neq0$ (the
+latter because $(l',s')$ are coordinates and $\partial l'/\partial s=0$ on $L$). So $\psi$ is a local
+isomorphism and $\varphi^*\eta=\psi^*(\varphi'^*\eta)$ is holomorphic iff $\varphi'^*\eta$ is; apply
+Lemma~\ref{lem:A} twice. The second statement follows by transporting coordinates with $g$.
+\end{proof}
+
+\begin{corollary}\label{cor:A}
+Let $\eta$ be a rational symmetric $m$-differential on $\PP^2$ and $x_0$ a point lying on exactly one cell line
+$L_c$. If $\eta$ is holomorphic off $L_c$ near $x_0$ and admissible along $L_c$ at $x_0$, then $\pi^*\eta$ is
+regular at the points of $V$ over $x_0$.
+\end{corollary}
+\begin{proof}
+By Lemma~\ref{lem:local}(ii), near such a point $V$ has coordinates $(w,s)$ with $\pi=\varphi$ for $l=f_c$; apply
+Lemmas~\ref{lem:A} and~\ref{lem:Aindep}. (The converse also holds, by Lemma~\ref{lem:A}; it is not used.)
+\end{proof}
+
+\subsection{(b) At a double point}
+
+\begin{lemma}\label{lem:B}
+Let $(l_1,l_2)$ be coordinates near $x_0$, $L_i=\{l_i=0\}$, $\varphi(w_1,w_2)=(w_1^2,w_2^2)$, and
+$\eta=\sum_{k=0}^mc_k\,dl_1^k\,dl_2^{m-k}$ with $c_k$ meromorphic, holomorphic off $L_1\cup L_2$. Then
+$\varphi^*\eta$ is holomorphic near $0$ if and only if the \emph{product condition}
+\begin{equation}\tag{2.2}
+\ord_{L_1}c_k\ge-\lfloor k/2\rfloor\quad\text{and}\quad\ord_{L_2}c_k\ge-\lfloor (m-k)/2\rfloor\qquad(k=0,\dots,m)
+\end{equation}
+holds, and \textup{(2.2)} holds if and only if $\eta$ is admissible along $L_1$ and along $L_2$ at the points of
+$L_1\cup L_2$ near $x_0$ other than $x_0$.
+\end{lemma}
+\begin{proof}
+For $c_k\neq0$ put $A_k=-\ord_{L_1}c_k$, $B_k=-\ord_{L_2}c_k$ and $g_k=c_k\,l_1^{A_k}l_2^{B_k}$; then $g_k$ is
+meromorphic, holomorphic off $L_1\cup L_2$, of order $0$ along $L_1$ and $L_2$, hence holomorphic, and divisible
+neither by $l_1$ nor by $l_2$. Now
+\[ \varphi^*\bigl(c_k\,dl_1^kdl_2^{m-k}\bigr)=2^m\,g_k(w_1^2,w_2^2)\;w_1^{\,k-2A_k}\,w_2^{\,m-k-2B_k}\;dw_1^k\,dw_2^{m-k}, \]
+which is holomorphic iff $k-2A_k\ge0$ and $m-k-2B_k\ge0$, i.e.\ iff (2.2). At a point $x_1\in L_1$, $x_1\ne x_0$,
+the functions $(l_1,\,l_2-l_2(x_1))$ are coordinates, $d(l_2-l_2(x_1))=dl_2$, and $l_2$ is a unit; so
+admissibility along $L_1$ at $x_1$ is the first half of (2.2) (Lemma~\ref{lem:Aindep}), and symmetrically for
+$L_2$.
+\end{proof}
+
+\begin{corollary}\label{cor:B}
+Let $x_0$ be a double point of the arrangement, on $L_{c_1},L_{c_2}$, and let $\eta$ be a rational symmetric
+$m$-differential on $\PP^2$, holomorphic off the cell lines and admissible along $L_{c_1}$ and $L_{c_2}$ at the
+points near $x_0$. Then $\pi^*\eta$ is regular at the points of $V$ over $x_0$.
+\end{corollary}
+\begin{proof}
+Lemma~\ref{lem:local}(iii) and Lemma~\ref{lem:B} with $l_i=f_{c_i}$. (No appeal to Hartogs' theorem is needed
+here; the packet uses it, which is also correct.)
+\end{proof}
+
+\subsection{(c) At a triple point: the node and its resolution}\label{ss:node}
+
+\subsubsection*{The cone as $\CC^2/\pm1$}
+Let $W=\{y_m^2=\frac12(y_1^2+y_2^2)\}\subset\CC^3$ be the cone of Lemma~\ref{lem:local}(iv). Put
+\begin{equation}\tag{2.5}
+y_1=\xi_1^2-\xi_2^2-2\xi_1\xi_2,\qquad y_2=\xi_1^2-\xi_2^2+2\xi_1\xi_2,\qquad y_m=\xi_1^2+\xi_2^2 ;
+\end{equation}
+then $y_1^2+y_2^2=2(\xi_1^2-\xi_2^2)^2+8\xi_1^2\xi_2^2=2y_m^2$. The three quadratic forms (2.5) are a basis of the
+quadratic forms in $(\xi_1,\xi_2)$, so $(y_1,y_2,y_m)=M(X,Y,Z)$ with $X=\xi_1^2$, $Y=\xi_1\xi_2$, $Z=\xi_2^2$ and
+$M$ an invertible matrix; $M$ maps the cone $\{XZ=Y^2\}$ into $W$, hence onto $W$ (both are irreducible quadric
+cones). The map $\xi\mapsto(X,Y,Z)$ is the quotient of $\CC^2$ by $\iota:\xi\mapsto-\xi$ (the invariant ring of
+$\iota$ is $\CC[\xi_1^2,\xi_1\xi_2,\xi_2^2]\cong\CC[X,Y,Z]/(XZ-Y^2)$). So
+\[ q:\CC^2\to W,\quad\xi\mapsto(y_1,y_2,y_m)\ \text{of (2.5)},\]
+is the quotient by $\pm1$; it is an unramified double cover over $W\setminus\{0\}$, and $(\xi_1,\xi_2)$, defined
+up to a common sign, are the ``invariant coordinates'' of the node. (The local group: $W\to U$,
+$(y_1,y_2,y_m)\mapsto(y_1^2,y_2^2)$, is the quotient by the group $(\ZZ/2)^3$ of sign changes of $y_1,y_2,y_m$,
+which is the stabiliser in $G$ of the node; so $\Phi=\pi\circ q:\CC^2_\xi\to U$ has degree $16$. For example
+$(\xi_1,\xi_2)\mapsto(\xi_2,-\xi_1)$ induces $(y_1,y_2,y_m)\mapsto(-y_1,-y_2,y_m)$.) The functions $A=y_1^2$, $B=y_2^2$ and
+$\frac12(A+B)=y_m^2$ on $\CC^2_\xi$ are \emph{quartic forms} in $\xi$.
+
+\subsubsection*{The blow-up}
+The blow-up $\Wt$ of the cone $\{XZ=Y^2\}$ at $0$ is its strict transform in the blow-up of $\CC^3$. In the chart
+$(X,Y,Z)=(X,Xh,Xk)$ the strict transform is $k=h^2$, a smooth surface with coordinates
+\[ (z,h),\qquad (X,Y,Z)=(z,\,zh,\,zh^2),\qquad\text{exceptional curve } \{z=0\}; \]
+in the chart $(X,Y,Z)=(Zk',Zh',Z)$ it is $k'=h'^2$, with coordinates
+\[ (z',h'),\qquad (X,Y,Z)=(z'h'^2,\,z'h',\,z'),\qquad\text{exceptional curve } \{z'=0\}; \]
+the third chart $(Yk_1,Y,Yk_2)$ gives $k_1k_2=1$, contained in the first two. So $\Wt$ is smooth, covered by the
+two charts, with $z'=zh^2$, $h'=1/h$; the exceptional curve $\EW$ is the conic $\{[1:h:h^2]\}\cong\PP^1$. In terms
+of $\xi$:
+\begin{equation}\tag{2.6}
+z=\xi_1^2,\quad h=\xi_2/\xi_1\qquad\text{and}\qquad z'=\xi_2^2,\quad h'=\xi_1/\xi_2 .
+\end{equation}
+Equivalently $\Wt$ is the quotient by $\pm1$ of the blow-up of $\CC^2_\xi$ at $0$: in the chart $\xi=(\zeta,\zeta h)$
+of the latter, $\iota$ is $(\zeta,h)\mapsto(-\zeta,h)$ and the quotient map is $\tilde q(\zeta,h)=(\zeta^2,h)=(z,h)$.
+By Lemma~\ref{lem:local}(iv) a neighbourhood of each $E_p$ in $\Vt$ is isomorphic to a neighbourhood of $\EW$ in
+$\Wt$; in particular $\Vt$ is smooth.
+
+\subsubsection*{The criterion}
+\begin{definition}\label{def:nu}
+Let $\tau=\sum_{j=0}^m g_j(\xi)\,d\xi_1^{m-j}d\xi_2^{j}$ be a holomorphic symmetric $m$-differential near
+$0\in\CC^2$. Put
+\[ \nu(\tau)=\min_{0\le j\le m}\ \ord_0 g_j . \]
+(Only the coefficients are counted; $d\xi_1,d\xi_2$ have weight $0$. $\nu$ is unchanged by linear changes of
+$\xi$.) The \emph{leading form} is $\tau^{(\nu)}=\sum_jg_j^{(\nu)}d\xi_1^{m-j}d\xi_2^j$, $g_j^{(\nu)}$ the
+homogeneous part of degree $\nu$ of $g_j$, and its \emph{radial contraction} is the polynomial
+$R_\tau(\xi)=\sum_jg_j^{(\nu)}(\xi)\,\xi_1^{m-j}\xi_2^{j}$ (the value of $\tau^{(\nu)}$ on the vector field
+$\xi_1\partial_{\xi_1}+\xi_2\partial_{\xi_2}$), homogeneous of degree $\nu+m$.
+\end{definition}
+
+$\tau$ is $\iota$-invariant iff $g_j(-\xi)=(-1)^mg_j(\xi)$ for all $j$; then all homogeneous parts of the $g_j$
+have degree $\equiv m\pmod 2$, so $\nu(\tau)\equiv m\pmod2$ (if $\tau\ne0$).
+
+\begin{lemma}[node criterion]\label{lem:C}
+Let $\tau$ be a holomorphic, $\iota$-invariant symmetric $m$-differential near $0\in\CC^2_\xi$, $\tau\neq0$,
+$\nu=\nu(\tau)$.
+\begin{enumerate}
+\item[(i)] There is a unique holomorphic symmetric $m$-differential $\sigma$ on (a neighbourhood of $0$ in)
+$W\setminus\{0\}=\Wt\setminus\EW$ with $q^*\sigma=\tau$.
+\item[(ii)] In the chart $(z,h)$, $\sigma=\sum_{l=0}^m c_l(z,h)\,dz^{m-l}dh^{l}$ with
+\begin{equation}\tag{2.10}
+c_l(\zeta^2,h)=\frac{T_l(\zeta,h)}{(2\zeta)^{m-l}},\qquad
+T_l(\zeta,h)=\zeta^{\,l}\sum_{j=l}^m\binom jl\,h^{\,j-l}\,g_j(\zeta,\zeta h).
+\end{equation}
+\item[(iii)] There are functions $\widetilde G_l(z,h)$, holomorphic on a neighbourhood of the whole line
+$\{z=0\}$ of the chart, with
+\begin{equation}\tag{2.11}
+c_l(z,h)=2^{\,l-m}\;z^{\,l+(\nu-m)/2}\;\widetilde G_l(z,h),\qquad \widetilde G_0(0,h)=R_\tau(1,h).
+\end{equation}
+In the chart $(z',h')$, $\sigma=\sum_lc'_l(z',h')\,dz'^{\,m-l}dh'^{\,l}$ with
+\[ c'_l(\zeta'^2,h')=\frac{T'_l(\zeta',h')}{(2\zeta')^{m-l}},\qquad
+T'_l=\zeta'^{\,l}\sum_{j=0}^{m-l}\binom{m-j}{l}\,h'^{\,m-j-l}\,g_j(\zeta'h',\zeta'), \]
+\[ c'_l(z',h')=2^{\,l-m}\;z'^{\,l+(\nu-m)/2}\;\widetilde G'_l(z',h'),\qquad\widetilde G'_0(0,h')=R_\tau(h',1), \]
+with $\widetilde G'_l$ holomorphic on a neighbourhood of the line $\{z'=0\}$.
+\item[(iv)] \emph{(``If''.)} If $\nu\ge m$, then $\sigma$ extends to a holomorphic symmetric $m$-differential on
+a neighbourhood of $\EW$ in $\Wt$. In general $\sigma$ has a pole of order at most $(m-\nu)/2$ along $\EW$.
+\item[(v)] \emph{(Partial converse.)} If $\nu<m$ and $R_\tau\not\equiv0$, then $\sigma$ has a pole of order exactly
+$(m-\nu)/2$ along $\EW$. If $R_\tau\equiv0$, nothing follows from $\nu<m$ (\S\ref{ss:counter}).
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(i) $q:\CC^2\setminus0\to W\setminus0$ is an unramified double cover with deck transformation $\iota$, so
+$\iota$-invariant holomorphic tensors upstairs are exactly the pull-backs of holomorphic tensors downstairs.
+
+(ii) Let $\beta(\zeta,h)=(\zeta,\zeta h)$. By (2.6), $q\circ\beta$ is the composite of
+$\tilde q(\zeta,h)=(\zeta^2,h)$ with the chart $(z,h)$ of $\Wt$. Hence $\tilde q^*\sigma=\beta^*\tau$ for
+$\zeta\ne0$. On one side $\beta^*d\xi_1=d\zeta$, $\beta^*d\xi_2=h\,d\zeta+\zeta\,dh$, so
+\begin{align*}
+\beta^*\tau&=\sum_{j}g_j(\zeta,\zeta h)\,d\zeta^{m-j}\,(h\,d\zeta+\zeta\,dh)^j\\
+&=\sum_{l=0}^m\Bigl(\zeta^l\sum_{j\ge l}\tbinom jl h^{j-l}g_j(\zeta,\zeta h)\Bigr)d\zeta^{m-l}dh^l
+=\sum_lT_l\,d\zeta^{m-l}dh^l .
+\end{align*}
+On the other side $\tilde q^*dz=2\zeta\,d\zeta$, so
+$\tilde q^*\sigma=\sum_lc_l(\zeta^2,h)(2\zeta)^{m-l}d\zeta^{m-l}dh^l$. Compare coefficients.
+
+(iii) Since $\ord_0g_j\ge\nu$, the Taylor series $g_j=\sum_{n\ge\nu}g_j^{(n)}$ gives
+$g_j(\zeta,\zeta h)=\zeta^\nu\hat g_j(\zeta,h)$ with $\hat g_j(\zeta,h)=\sum_{n\ge\nu}\zeta^{n-\nu}g_j^{(n)}(1,h)$
+holomorphic on a neighbourhood of $\{\zeta=0\}$ (namely where $(\zeta,\zeta h)$ lies in a polydisc of
+convergence of $g_j$), and $\hat g_j(0,h)=g_j^{(\nu)}(1,h)$. Put
+$G_l=\sum_{j\ge l}\binom jlh^{j-l}\hat g_j$. Then (2.10) reads $c_l(\zeta^2,h)=2^{l-m}\zeta^{\nu-m+2l}G_l(\zeta,h)$.
+Only $n\equiv m\equiv\nu\pmod2$ occur, so $G_l(-\zeta,h)=G_l(\zeta,h)$; an even holomorphic function of $\zeta$
+is a holomorphic function $\widetilde G_l$ of $z=\zeta^2$. This is (2.11), and
+$\widetilde G_0(0,h)=\sum_jh^jg_j^{(\nu)}(1,h)=R_\tau(1,h)$. In the second chart $\xi=(\zeta'h',\zeta')$, $d\xi_2=d\zeta'$,
+$d\xi_1=h'd\zeta'+\zeta'dh'$, so the term $g_j\,d\xi_1^{m-j}d\xi_2^j$ contributes
+$g_j(\zeta'h',\zeta')\binom{m-j}{l}h'^{\,m-j-l}\zeta'^{\,l}$ to the coefficient of $d\zeta'^{\,m-l}dh'^{\,l}$; this is
+$T'_l$, and the rest of the argument is the same with $g_j(\zeta'h',\zeta')=\zeta'^{\,\nu}\hat g'_j$,
+$\hat g'_j(0,h')=g_j^{(\nu)}(h',1)$, so that $\widetilde G'_0(0,h')=\sum_jh'^{\,m-j}g_j^{(\nu)}(h',1)=R_\tau(h',1)$.
+
+(iv) If $\nu\ge m$ the exponents $l+(\nu-m)/2$ in (2.11) are $\ge0$, so every $c_l$ is holomorphic on the whole
+chart near $z=0$, and likewise in the second chart; the two charts cover $\EW$. In general $z^{(m-\nu)/2}c_l$ is
+holomorphic.
+
+(v) By (2.11), $c_0=2^{-m}z^{-(m-\nu)/2}\widetilde G_0$ and $\widetilde G_0(0,h)=R_\tau(1,h)$, which is not
+identically $0$ iff the homogeneous polynomial $R_\tau$ is not $0$.
+\end{proof}
+
+\begin{proposition}[the criterion at a triple point]\label{prop:D}
+Let $x_0$ be a triple point, $(A,B)$ and $W$ as in Lemma~\ref{lem:local}\textup{(iv)}, and
+$\Phi=\pi\circ q:\CC^2_\xi\to U$, $\Phi(\xi)=(A,B)=(y_1(\xi)^2,y_2(\xi)^2)$. Let $\eta$ be a rational symmetric
+$m$-differential on $\PP^2$, holomorphic off the cell lines near $x_0$ and admissible along each of the three
+cell lines through $x_0$ at the points near $x_0$ other than $x_0$.
+\begin{enumerate}
+\item[(i)] $\tau=\Phi^*\eta$ extends to a holomorphic $\iota$-invariant symmetric $m$-differential near $0\in\CC^2_\xi$.
+\item[(ii)] If $\nu(\tau)\ge m$, then $\pi^*\eta$ extends to a regular symmetric $m$-differential on a
+neighbourhood of $E_p$ in $\Vt$, for each of the $32$ nodes $p$ over $x_0$.
+\item[(iii)] Suppose that near $x_0$, in some local coordinates $(x_1,x_2)$ centred at $x_0$,
+\[ \eta=\frac1\Delta\sum_kn_k\,dx_1^k\,dx_2^{m-k},\qquad
+\Delta=(\text{unit})\cdot\lambda_1\cdots\lambda_d , \]
+with $n_k$ holomorphic, $\ord_{x_0}n_k\ge\kappa$ for all $k$, and each $\lambda_i$ a local equation of one of the
+three cell lines through $x_0$ (repetitions allowed). Then
+\begin{equation}\tag{2.7}
+\nu(\tau)\ \ge\ 4(\kappa-d)+3m .
+\end{equation}
+In particular $\kappa\ge d-\tfrac m2$ implies the conclusion of \textup{(ii)}.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(i) A point of $W\setminus\{0\}$ lies over a point $x_1\neq x_0$ of $U$, which is on at most one of the three
+lines; by Lemma~\ref{lem:local}(i),(ii) and Corollary~\ref{cor:A}, $\pi^*\eta$ is holomorphic on $W\setminus\{0\}$.
+Its pull-back by the unramified cover $q$ is holomorphic on a punctured neighbourhood of $0\in\CC^2$ and
+$\iota$-invariant; its coefficients extend holomorphically over $0$ by Hartogs' theorem.
+
+(ii) Lemma~\ref{lem:C}(i),(iv): the tensor $\sigma$ there is $\pi^*\eta$ on the sheet $W$. Each of the $32$
+sheets over $U$ is isomorphic to $W$ compatibly with the projection to $U$ (Lemma~\ref{lem:local}), so the same
+holds on each.
+
+(iii) $A,B$ are quartic forms in $\xi$, and each $x_i$ is a holomorphic function of $(A,B)$ vanishing at $0$, so
+$x_i\circ\Phi\in\mathfrak m_0^4$; hence $n_k\circ\Phi\in\mathfrak m_0^{4\kappa}$, and
+$\Phi^*dx_i=\sum_j\partial_{\xi_j}(x_i\circ\Phi)\,d\xi_j$ has coefficients in $\mathfrak m_0^3$. So
+$\Phi^*\bigl(\sum_kn_kdx_1^kdx_2^{m-k}\bigr)=\sum_jG_j\,d\xi_1^{m-j}d\xi_2^j$ with $\ord_0G_j\ge4\kappa+3m$.
+Each $\lambda_i$ is a unit times $A$, $B$ or $\frac12(A+B)$, whose pull-backs are $y_1^2$, $y_2^2$, $y_m^2$,
+quartic forms; so $\ord_0\Phi^*\Delta=4d$. The coefficients of $\tau$ satisfy $g_j\cdot\Phi^*\Delta=G_j$ and are
+holomorphic by (i), so $\ord_0g_j=\ord_0G_j-4d\ge4(\kappa-d)+3m$.
+\end{proof}
+
+\begin{remark}
+The packet states $\nu=4\delta+3m$ with $\delta$ the homogeneous degree in which the expansion of $\eta$ in
+$(A,B)$ starts; (2.7) is the inequality ``$\ge$'' of this, with $\delta\ge\kappa-d$, and only the inequality is
+needed.
+\end{remark}
+
+\subsection{(d) The erratum: the converse of the node criterion fails}\label{ss:counter}
+Let $m=3$ and $\tau=(\xi_1d\xi_2-\xi_2d\xi_1)\,d\xi_1^2$. It is $\iota$-invariant, its coefficients are linear, so
+$\nu=1<m=3$. In the first chart, $\xi=(\zeta,\zeta h)$, $z=\zeta^2$:
+$\xi_1d\xi_2-\xi_2d\xi_1=\zeta(h\,d\zeta+\zeta\,dh)-\zeta h\,d\zeta=\zeta^2dh$ and
+$d\xi_1^2=d\zeta^2=dz^2/(4\zeta^2)$, so
+\begin{equation}\tag{2.12}
+\tau=\tfrac14\,dz^2\,dh .
+\end{equation}
+In the second chart, $\xi=(\zeta'h',\zeta')$, $z'=\zeta'^2$: $\xi_1d\xi_2-\xi_2d\xi_1=-\zeta'^2dh'$,
+$d\xi_1=h'd\zeta'+\zeta'dh'$, $d\zeta'=dz'/(2\zeta')$, so
+\begin{equation}\tag{2.13}
+\tau=-\zeta'^2dh'\Bigl(\frac{h'^2dz'^2}{4\zeta'^2}+h'\,dz'dh'+\zeta'^2dh'^2\Bigr)
+=-\tfrac14h'^2\,dz'^2dh'-z'h'\,dz'dh'^2-z'^2\,dh'^3 .
+\end{equation}
+Both are holomorphic: the tensor induced by $\tau$ on $\Wt$ is regular along $\EW$ although $\nu<m$. Its radial
+contraction is $R_\tau=(\xi_1\xi_2-\xi_2\xi_1)\xi_1^2=0$, in accordance with Lemma~\ref{lem:C}(v). By contrast,
+$\tau=\xi_1d\xi_1^3$ (also $m=3$, $\nu=1$, $R_\tau=\xi_1^4\neq0$) gives
+\begin{equation}\tag{2.14}
+\xi_1\,d\xi_1^3=\zeta\,\frac{dz^3}{8\zeta^3}=\frac{dz^3}{8z},
+\end{equation}
+a pole of order $1=(m-\nu)/2$. Finally $\tau=(\xi_1d\xi_2-\xi_2d\xi_1)\,d\xi_1^4$ ($m=5$, $\nu=1$,
+$R_\tau=0$) gives in the first chart
+\begin{equation}\tag{2.26}
+(\xi_1d\xi_2-\xi_2d\xi_1)\,d\xi_1^4=\zeta^2dh\cdot\frac{dz^4}{16\zeta^4}=\frac{dz^4\,dh}{16\,z},
+\end{equation}
+a pole of order $1$: not regular, and not of order $(m-\nu)/2=2$ either. (This example is the reviewer's.)
+
+\emph{What the criterion says and does not say.} For an $\iota$-invariant holomorphic $\tau$: (1) $\nu\ge m$
+implies regularity along $\EW$; (2) the pole order along $\EW$ is at most $(m-\nu)/2$; (3) if the radial contraction of
+the leading form is not zero, the pole order is exactly $\max(0,(m-\nu)/2)$; (4) if it is zero, $\tau$ may or may
+not be regular when $\nu<m$ (regular in (2.12)--(2.13), not regular in (2.26)), so ``$\nu<m$'' alone does \emph{not} exclude regularity. The statement ``regular if
+and only if $\nu\ge m$'' of \texttt{MOONSHOT\_M3.md} \S10.1\,(4) is false in the ``only if'' direction
+(\texttt{ERRATUM\_M3.md}). Theorem M3-12 uses only (1).
+
+\subsection{(e) Verification that $\om$ satisfies the criteria}
+
+\begin{lemma}\label{lem:reduce}
+Let $(l,s)$ be affine coordinates on an affine chart of $\PP^2$, $L=\{l=0\}$, and
+$\eta=N/(l^{\,\epsilon}v)$ with $N=\sum_kn_k\,dl^kds^{m-k}$, $n_k$ polynomials, $v$ a polynomial not divisible by
+$l$. Then $\eta$ is admissible along $L$ at every point of $L$ with $v\neq0$ provided
+$l^{\,\epsilon-\lfloor k/2\rfloor}$ divides $n_k$ for every $k$ with $\lfloor k/2\rfloor<\epsilon$. For
+$\epsilon=1$ this says: $l\mid n_0$ and $l\mid n_1$, i.e.
+\begin{equation}\tag{2.8}
+N|_{l=0}\ \text{is divisible by}\ dl^2 .
+\end{equation}
+For $\epsilon=2$, $m=4$ it says: $l^2\mid n_0$, $l^2\mid n_1$, $l\mid n_2$, $l\mid n_3$.
+\end{lemma}
+\begin{proof}
+$c_k=n_k/(l^\epsilon v)$ has $\ord_Lc_k=\ord_Ln_k-\epsilon$; compare with (2.1).
+\end{proof}
+
+\begin{theorem}[regularity of $\om$; packet \S2.3]\label{thm:reg}
+$\pi^*\om$ extends to a regular section $\widetilde\omega_4$ of $S^4\Omega_{\Vt}$.
+\end{theorem}
+\begin{proof}
+Every point of $\Vt$ lies over a point of $\PP^2$ on no cell line (Step 0), on exactly one (Steps 1--4), over a
+double point (Step 5), or on an exceptional curve (Step 6).
+
+\emph{Step 0.} The complement of the nine lines lies in the chart $E=1$ (its complement is the centre line), where
+$\om=Q/D$ is regular off $D=0$; $\pi$ is \'etale there.
+
+\emph{Step 1: the corner line $a=1$ ($L_{(-1,0)}$).} Take $l=1-a$, $s=b$; $D=l\cdot v$ with
+$v=(1+a)(1-b^2)(1-(a-b)^2)(1-(a+b)^2)$, and $v\ne0$ exactly at the points of the line on no other cell line. At
+$a=1$: $u_0=db-b\,da$, $u_0^4=db^4-4b\,da\,db^3+6b^2da^2db^2-4b^3da^3db+b^4da^4$, and (1.7) gives
+\begin{align}
+Q|_{a=1}&=\bigl[1-1\bigr]db^4+\bigl[-4b+4b\bigr]da\,db^3+\bigl[6b^2-3(1+b^2)+3\bigr]da^2db^2\notag\\
+&\qquad+\bigl[-4b^3+4b\bigr]da^3db+\bigl[b^4-b^2\bigr]da^4\notag\\
+&=da^2\,\Bigl(3b^2\,db^2+4b(1-b^2)\,da\,db+b^2(b^2-1)\,da^2\Bigr).\tag{2.15}
+\end{align}
+Since $dl=-da$, (2.8) holds: $\om$ is admissible along $a=1$.
+
+\emph{Step 2: the edge line $a+b=1$ ($L_{(-1,-1)}$).} Take $l=1-a-b$, $s=a$, so $b=1-a-l$, $db=-da-dl$, and
+$D=l\cdot v$ with $v$ a unit at the points of the line on no other cell line. At $l=0$:
+$u_0=a\,db-b\,da=-(da+a\,dl)$, and with
+$(da+dl)\bigl(da^2+(da+dl)^2\bigr)=2da^3+4da^2dl+3da\,dl^2+dl^3$,
+\begin{align*}
+Q|_{l=0}={}&(da+a\,dl)^4-a^2(da+dl)^4-(1-a)^2da^4-3\bigl(a^2+(1-a)^2\bigr)da^2(da+dl)^2\\
+&-4a(1-a)\,da\,\bigl(2da^3+4da^2dl+3da\,dl^2+dl^3\bigr)+3da^2(da+dl)^2 .
+\end{align*}
+Coefficient of $da^4$: $1-a^2-(1-a)^2-3(2a^2-2a+1)-8a(1-a)+3=0$. Coefficient of $da^3dl$:
+$4a-4a^2-6(2a^2-2a+1)-16a(1-a)+6=0$. Coefficient of $da^2dl^2$: $6a^2-6a^2-3(2a^2-2a+1)-12a(1-a)+3=6a(a-1)$.
+Coefficient of $da\,dl^3$: $4a^3-4a^2-4a(1-a)=4a(a^2-1)$. Coefficient of $dl^4$: $a^4-a^2$. Hence
+\begin{equation}\tag{2.16}
+Q|_{l=0}=dl^2\,\Bigl(6a(a-1)\,da^2+4a(a^2-1)\,da\,dl+a^2(a^2-1)\,dl^2\Bigr),
+\end{equation}
+and (2.8) holds: $\om$ is admissible along $a+b=1$.
+
+\emph{Step 3: the eight non-central lines.} By (1.9) and Lemma~\ref{lem:Aindep}, admissibility along one line of
+a $G_8$-orbit gives it along all; by Lemma~\ref{lem:G8} the corner lines and the edge lines are two orbits. So
+$\om$ is admissible along each of the eight non-central lines at each of its points on no other cell line.
+
+\emph{Step 4: the centre line $E=0$.} No symmetry moves it (Lemma~\ref{lem:G8}), so we change chart: $\alpha=1$,
+$e=E/\alpha$, $c=\beta/\alpha$, i.e.\ $a=1/e$, $b=c/e$. Then $da=-de/e^2$, $db=\theta/e^2$ with
+$\theta=e\,dc-c\,de$, and $u_0=a\,db-b\,da=dc/e^2$. Substituting into (1.7) and (1.6):
+\begin{gather}
+\om=\frac{Q'}{e^2D'},\qquad D'=(e^2-1)(e^2-c^2)\bigl(e^2-(1-c)^2\bigr)\bigl(e^2-(1+c)^2\bigr),\tag{2.17}\\
+Q'=e^2dc^4-\theta^4-c^2de^4-3(1+c^2)\,de^2\theta^2-4c\,de\,\theta\,(de^2+\theta^2)+3e^2de^2\theta^2\notag
+\end{gather}
+(each term of $Q$ acquires the factor $e^{-10}$, $D=D'/e^8$; this is also (1.8) at $(E,\alpha,\beta)=(e,1,c)$,
+where $w_0=dc$, $w_1=-\theta$, $w_2=-de$). Expanding $\theta^2=e^2dc^2-2ec\,de\,dc+c^2de^2$,
+$\theta^3=e^3dc^3-3e^2c\,de\,dc^2+3ec^2de^2dc-c^3de^3$,
+$\theta^4=e^4dc^4-4e^3c\,de\,dc^3+6e^2c^2de^2dc^2-4ec^3de^3dc+c^4de^4$ and collecting:
+$dc^4$: $e^2-e^4$; $de\,dc^3$: $4e^3c-4e^3c=0$; $de^2dc^2$: $-6e^2c^2-3(1+c^2)e^2+12e^2c^2+3e^4$;
+$de^3dc$: $4ec^3+6(1+c^2)ec-4ec-12ec^3-6e^3c$; $de^4$: $-c^4-c^2-3(1+c^2)c^2+4c^2+4c^4+3e^2c^2$. So
+\begin{equation}\tag{2.18}
+Q'=e^2(1-e^2)\,dc^4+3e^2(c^2+e^2-1)\,de^2dc^2+2ec(1-c^2-3e^2)\,de^3dc+3e^2c^2\,de^4 .
+\end{equation}
+With $l=e$, $s=c$, $\epsilon=2$, $v=D'$ (and $D'(0,c)=c^2(1-c^2)^2\neq0$ off the triple points $c=0,\pm1$),
+Lemma~\ref{lem:reduce} asks $e^2\mid n_0=e^2(1-e^2)$, $e^2\mid n_1=0$, $e\mid n_2=3e^2(c^2+e^2-1)$,
+$e\mid n_3=2ec(1-c^2-3e^2)$: true. So $\om$ is admissible along $E=0$ at all its points in the chart $\alpha=1$
+other than the triple points; the remaining point $(0:0:1)$ is a triple point.
+
+\emph{Step 5: the $12$ double points.} Corollary~\ref{cor:B} and Steps 0--3 (all double points are in the chart
+$E=1$ and on non-central lines).
+
+\emph{Step 6: the $8$ triple points.} By Steps 0--4 the hypotheses of Proposition~\ref{prop:D} hold at every
+triple point (admissibility is a coordinate-free notion, Lemma~\ref{lem:Aindep}). We apply
+Proposition~\ref{prop:D}(iii) with $m=4$, so we need $\kappa\ge d-2$.
+
+\textbf{(2.20)} At $x_0=(a,b)=(1,0)$ (lines $1-a$, $1-a\mp b$): $D=(1-a)(1-a-b)(1-a+b)\cdot v$ with
+$v(1,0)=2\cdot1\cdot2\cdot2\ne0$, so $d=3$; and all five coefficients of $Q$ in (1.7) vanish at $(1,0)$ (they are
+$a^2(a^2-1)$, $-4ab(a^2-1)$, $3(a^2b^2+(a^2-1)(b^2-1))$, $-4ab(b^2-1)$, $b^2(b^2-1)$), so $\kappa\ge1=d-2$.
+
+\textbf{(2.21)} At $x_0=(0:1:0)$, i.e.\ $(e,c)=(0,0)$ (lines $e$, $e\pm c$): $e^2D'=e\cdot e\cdot(e-c)(e+c)\cdot v$,
+$v(0,0)\ne0$, so $d=4$; the coefficients in (2.18) are $e^2(\dots)$, $0$, $e^2(\dots)$, $ec(\dots)$, $e^2c^2$, all
+of order $\ge2$, so $\kappa\ge2=d-2$. At $x_0=(0:1:1)$, i.e.\ $(e,c)=(0,1)$ (lines $e$, $e\pm(1-c)$):
+$e^2D'=e\cdot e\cdot(e-1+c)(e+1-c)\cdot v$, $v(0,1)\neq0$, $d=4$; with $c_1=c-1$ the coefficients are
+$e^2(\dots)$, $0$, $e^2(\dots)$, $2ec\,(-c_1(2+c_1)-3e^2)$, $e^2c^2$, all of order $\ge2$: $\kappa\ge2=d-2$.
+
+By Lemma~\ref{lem:G8} these three points represent the three orbits of triple points, and by (1.9) the numbers
+$\kappa,d$ are the same along an orbit. So $\nu\ge4=m$ at all eight triple points and Proposition~\ref{prop:D}(ii)
+applies.
+\end{proof}
+
+\begin{remark}[consistency; packet \S2.3]
+\textbf{(2.19)} On the ramification curve over $E=0$ (put $e=w^2$, then $w=0$, $dw=0$) only the first term of
+(2.18) survives: $\widetilde\omega_4$ restricts to $dc^4/(c^2(c^2-1)^2)$, the square of
+$dc^2/(c(c^2-1))$.
+\end{remark}
+
+\begin{remark}[computed cross-checks, not used]
+\texttt{proofs\_check.py} also pulls $\om$ back directly: \textbf{(2.22)} by $l=w^2$ along a corner line, an edge
+line and the centre line the orders in $w$ of the coefficients of $dw^{4-k}ds^k$ are $[2,1,0,1,0]$,
+$[2,1,0,1,0]$ and $[4,1,2,\infty,0]$ in the coordinates of Steps 1, 2, 4 (the packet quotes $[2,1,2,1,0]$ for the
+centre line from another choice of coordinates; these lists depend on the transversal coordinate, their
+non-negativity does not); \textbf{(2.23)} at the double points $(1,1)$ and $(1,2)$ the pull-back by
+$(w_1^2,w_2^2)$ is regular; \textbf{(2.24)} at $(1,0)$, $(0:1:0)$, $(0:1:1)$, in both charts $(z,h)$, $(z',h')$ of
+\S\ref{ss:node}, the reduced denominator of the pulled-back tensor is a non-zero constant on the whole line $z=0$
+(so the tensor is regular at every point of it) and the coefficient of $dz^{4-l}dh^l$ has order exactly $l$ in $z$
+($l=0,\dots,4$), as the packet states for its chart $(t,s)$; in particular $\widetilde\omega_4$ is not identically
+zero along $E_p$; \textbf{(2.25)} the five coefficients of $Q$ vanish simultaneously only at
+$(\pm1,0),(0,\pm1)$, in particular at no double point.
+\end{remark}
+
+\section{The vanishing principle}\label{sec:vanish}
+
+\begin{proposition}\label{prop:vanish}
+Let $X$ be a smooth projective surface, $\omega\in H^0(X,S^m\Omega_X)$ with $m\ge1$, $C\subset X$ an irreducible
+curve and $n:\widetilde C\to C\subset X$ its normalisation. Then $n^*\omega\in H^0(\widetilde C,\omega_{\widetilde C}^{\otimes m})$,
+and if $\widetilde C$ has genus $0$ then $n^*\omega=0$.
+\end{proposition}
+\begin{proof}
+The differential of $n$ is a map $n^*\Omega_X\to\Omega_{\widetilde C}=\omega_{\widetilde C}$; its $m$-th symmetric
+power maps $n^*S^m\Omega_X$ to $S^m\omega_{\widetilde C}=\omega_{\widetilde C}^{\otimes m}$, a line bundle of
+degree $m(2g-2)$. For $g=0$ the degree is $-2m<0$ and there is no non-zero section.
+\end{proof}
+
+\begin{proposition}[what it means on $\Vt$]\label{prop:trichotomy}
+Let $C\subset\Vt$ be an irreducible curve. Exactly one of the following holds.
+\begin{enumerate}
+\item[(a)] $C$ is one of the $256$ exceptional curves $E_p$.
+\item[(b)] $\rho(C)$ is an irreducible component of a ramification curve $R_c$, and $\pi\rho(C)=L_c$.
+\item[(c)] $\Gamma:=\pi\rho(C)$ is an irreducible plane curve that is not a cell line, and $\rho(C)$ is an
+irreducible component of $\pi^{-1}(\Gamma)$.
+\end{enumerate}
+In case \textup{(c)}, if $C$ has geometric genus $0$, then $\Gamma$ is a rational curve and
+\begin{equation}\tag{3.1}
+Q(x;v)=0\qquad\text{for every smooth point } x \text{ of } \Gamma \text{ with } E\ne0 \text{ and every } v\in T_x\Gamma .
+\end{equation}
+\end{proposition}
+\begin{proof}
+$\rho$ contracts exactly the curves $E_p$; if $C$ is not one of them, $\rho(C)$ is a curve and so is
+$\Gamma=\pi\rho(C)$, since $\pi$ is finite. If $\Gamma=L_c$ then $\rho(C)\subset\pi^{-1}(L_c)=R_c$. In all cases
+$\rho(C)$ is an irreducible curve in the curve $\pi^{-1}(\Gamma)$, hence a component of it.
+
+In case (c) let $C$ be rational. Then $\Gamma$, dominated by $\PP^1$, is rational. For all but finitely many
+points $y\in C$: $y$ is a smooth point of $C$ on no exceptional curve, $x=\pi\rho(y)$ is a smooth point of
+$\Gamma$ on no cell line, and $C\to\Gamma$ is unramified at $y$ (characteristic $0$). At such $y$ the map
+$\pi\rho$ is a local isomorphism $\Vt\to\PP^2$ (Lemma~\ref{lem:local}(i)) carrying the germ of $C$ at $y$ onto the
+germ of $\Gamma$ at $x$, and $\widetilde\omega_4=(\pi\rho)^*\om$ near $y$. If $\gamma(t)$ is a local
+parametrisation of $\Gamma$ at $x$, then $(\pi\rho)^{-1}\circ\gamma$ parametrises $C$ at $y$ and the restriction
+of $\widetilde\omega_4$ to $C$ is $Q(\gamma(t);\gamma'(t))/D(\gamma(t))\,dt^4$. By
+Theorem~\ref{thm:reg} and Proposition~\ref{prop:vanish} it vanishes, so $Q(x;v)=0$ for $v\in T_x\Gamma$ at
+all but finitely many points $x$ of $\Gamma$. The condition ``$Q(x;\cdot)$ vanishes on $T_x\Gamma$'' is closed on
+the smooth affine part of $\Gamma$, which gives (3.1).
+\end{proof}
+
+\begin{remark}[curves inside the exceptional and ramification loci]
+For $C=E_p$ the principle only says that $\widetilde\omega_4$ restricts to $0$ on $E_p\cong\PP^1$ (no
+information; these curves are in the list of the theorem). For $C$ in a ramification curve, case (b), the
+relation between $\widetilde\omega_4|_C$ and $Q$ on $L_c$ is not (3.1), because $\pi$ is not \'etale along $C$;
+the theorem treats these curves by computing their genus directly (\S\ref{sec:genera}, Table~\ref{tab:cell}).
+\end{remark}
+
+\section{The first integral of the web of $\om$}\label{sec:web}
+
+A \emph{leaf} is an irreducible curve $\Gamma\subset\PP^2$, not the line $E=0$, satisfying \textup{(3.1)}. We work
+in the chart $E=1$; for an irreducible curve $\Gamma$ meeting the chart, $K(\Gamma)=\CC(a,b)$ is its function
+field.
+
+\subsection{The identity for $Q$ in tangential coordinates}
+The non-vertical line $b=pa-u$ has slope $p$; a tangent vector is $(da,db)=(1,p)$.
+\begin{lemma}\label{lem:Qpu}
+\begin{equation}\tag{4.2}
+Q(a,\,ap-u;\,1,\,p)=2apu(p^2-1)+(u^2-1)(u^2-3p^2).
+\end{equation}
+\end{lemma}
+\begin{proof}
+With $da=1$, $db=p$, $b=ap-u$ we have $u_0=ap-b=u$, and (1.7) is
+\[ u^4+3p^2-a^2p^4-3a^2p^2-b^2(1+3p^2)+4abp(1+p^2). \]
+Now $b^2(1+3p^2)=(a^2p^2-2apu+u^2)(1+3p^2)=a^2p^2+3a^2p^4-2apu-6ap^3u+u^2+3p^2u^2$ and
+$4abp(1+p^2)=4a^2p^2+4a^2p^4-4apu-4ap^3u$. The terms in $a^2$:
+$-a^2p^4-3a^2p^2-a^2p^2-3a^2p^4+4a^2p^2+4a^2p^4=0$. The terms in $a$:
+$2apu+6ap^3u-4apu-4ap^3u=2apu(p^2-1)$. The rest: $u^4+3p^2-u^2-3p^2u^2=(u^2-1)(u^2-3p^2)$.
+\end{proof}
+
+\subsection{Leaves that are lines}
+\begin{proposition}\label{prop:lines}
+The lines that are leaves or cell lines are exactly $15$: the nine cell lines, $\alpha=0$, $\beta=0$, and the
+four lines $\alpha\pm\beta=\pm\sqrt3\,E$ (in the chart: $a\pm b=\pm\sqrt3$).
+\end{proposition}
+\begin{proof}
+A line not in the chart is $E=0$, a cell line. On a vertical line $a=a_0$ the tangent vector is $(0,1)$ and by
+(1.7)
+\begin{equation}\tag{4.5}
+Q(a_0,b;0,1)=a_0^2(a_0^2-1),
+\end{equation}
+which vanishes iff $a_0=0$ ($\alpha=0$) or $a_0=\pm1$ (cell lines). On $b=p_1a-u_1$, (4.2) is a polynomial of
+degree $\le1$ in $a$; it vanishes identically iff
+\begin{equation}\tag{4.6}
+p_1u_1(p_1^2-1)=0\quad\text{and}\quad(u_1^2-1)(u_1^2-3p_1^2)=0 .
+\end{equation}
+If $p_1=0$: $u_1^2(u_1^2-1)=0$, the lines $b=0$ and $b=\mp1$ (cell lines). If $u_1=0$: $3p_1^2=0$, again $b=0$.
+If $p_1=\pm1$: $u_1=\pm1$, the four edge lines $b=\pm a\pm1$, or $u_1=\pm\sqrt3$, the four lines
+$b=\pm a\pm\sqrt3$. Together with the corner lines $a=\pm1$, $b=\pm1$ and the centre line: $9+2+4$ lines.
+\end{proof}
+
+\subsection{The Gauss map in the function field}
+Let $\Gamma$ be an irreducible curve in the chart, not a vertical line. Then $a$ is a non-constant element of
+$K(\Gamma)$, $K(\Gamma)$ is a finite separable extension of $\CC(a)$, and $d/da$ extends uniquely to a derivation
+$\delta$ of $K(\Gamma)$. Its field of constants is $\CC$: if $\delta(f)=0$ with $f\notin\CC$, then $f$ is
+transcendental, $K(\Gamma)$ is finite separable over $\CC(f)$, and $\delta$, which vanishes on $\CC(f)$, would
+vanish on $K(\Gamma)$, contradicting $\delta(a)=1$. Put
+\[ p=\delta(b),\qquad u=ap-b\qquad(\in K(\Gamma)). \]
+\emph{Link with tangent lines.} Let $G(a,b)=0$ be the irreducible equation of $\Gamma$. Then $G_b:=\partial G/\partial b\neq0$
+in $K(\Gamma)$: otherwise $G$ would divide $G_b$, of lower degree in $b$, so $G_b=0$, $G$ would be a polynomial in
+$a$ alone and $\Gamma$ a vertical line. Applying $\delta$ to $G(a,b)=0$ gives $G_a+G_b\,p=0$, i.e.\ $p=-G_a/G_b$.
+So at every point $x$ of $\Gamma$ with $G_b(x)\neq0$ (a smooth point with non-vertical tangent; all but finitely
+many points) the vector $(1,p(x))$ spans $T_x\Gamma=\{G_a\,da+G_b\,db=0\}$, $p(x)$ is the slope of the tangent
+line, and $b'=p(x)a'-u(x)$ is its equation: $(p,u)$ are the coordinates of the tangent line. Consequently, if
+$\Gamma$ satisfies (3.1), the element $Q(a,b;1,p)$ of $K(\Gamma)$ vanishes at all but finitely many points of
+$\Gamma$, hence
+\begin{equation}\tag{4.1}
+Q(a,b;1,p)=0\quad\text{in }K(\Gamma)\qquad\text{for every leaf }\Gamma\text{ that is not a vertical line.}
+\end{equation}
+Singular points and points with vertical tangent play no further role, because we only compute in $K(\Gamma)$.
+
+\begin{lemma}\label{lem:gauss}
+\textup{(i)} $\delta(u)=a\,\delta(p)$. \textup{(ii)} $\delta(p)=0$ if and only if $\Gamma$ is a line.
+\textup{(iii)} If $\Gamma$ is not a line, then $\CC(p,u)=K(\Gamma)$: the \emph{dual curve} $\Gamma^\vee$, the
+closure of the image of the Gauss map $x\mapsto(p(x),u(x))$, is an irreducible curve birational to $\Gamma$, and
+$\Gamma^\vee$ is not a line.
+\textup{(iv)} If $\Gamma$ is not a line, the tangent line of $\Gamma^\vee$ at a general point $(p,u)$ is
+$\{(p',u'):u'=ap'-b\}$, the set of lines through the corresponding point $(a,b)$ of $\Gamma$. So $\Gamma$ is the
+set of points dual to the tangent lines of $\Gamma^\vee$: $\Gamma=(\Gamma^\vee)^\vee$, and $\Gamma$ is determined
+by $\Gamma^\vee$.
+\end{lemma}
+\begin{proof}
+(i) $\delta(u)=p+a\delta(p)-\delta(b)=a\delta(p)$. (ii) If $\delta(p)=0$ then $p=p_1\in\CC$, $\delta(u)=0$,
+$u=u_1\in\CC$ and $b=p_1a-u_1$ on $\Gamma$; conversely on the line $b=p_1a-u_1$, $p=\delta(b)=p_1$ and
+$\delta(p)=0$. (iii) $p$ is not constant, so it is
+transcendental over $\CC$ and $K(\Gamma)\supset\CC(p,u)\supset\CC(p)$ are finite separable extensions. The
+derivation $\delta'=\delta(p)^{-1}\delta$ of $K(\Gamma)$ restricts to $d/dp$ on $\CC(p)$; a derivation of a finite
+separable extension is determined by its restriction to the base field, so $\delta'$ restricted to $\CC(p,u)$ is
+the unique extension of $d/dp$ to $\CC(p,u)$ and maps $\CC(p,u)$ into itself. By (i),
+$a=\delta'(u)\in\CC(p,u)$, and then $b=ap-u\in\CC(p,u)$. So $K(\Gamma)=\CC(a,b)=\CC(p,u)$. If $\Gamma^\vee$ were
+contained in a line $\lambda p+\mu u=\lambda_0$ with $\mu\neq0$, applying $\delta'$ gives $\lambda+\mu a=0$: $a$
+constant, impossible; if $\mu=0$, $p$ is constant, impossible. (iv) Along $\Gamma^\vee$, with $p$ as parameter,
+$du/dp=\delta'(u)=a$, so the tangent line at $(p,u)$ is $u'-u=a(p'-p)$, i.e.\ $u'=ap'-(ap-u)=ap'-b$.
+\end{proof}
+
+\subsection{The first integral}
+Let
+\[ C(p,u)=\frac{p\,(p^2-u^2)}{u^2-1}. \]
+\begin{lemma}\label{lem:CpCu}
+\begin{gather}\tag{4.3}
+C_p=\frac{3p^2-u^2}{u^2-1},\qquad C_u=\frac{-2pu(p^2-1)}{(u^2-1)^2},\\
+\tag{4.4}
+C_p+a\,C_u=-\frac{Q(a,ap-u;1,p)}{(u^2-1)^2}.
+\end{gather}
+\end{lemma}
+\begin{proof}
+Since $C=(p^3-pu^2)/(u^2-1)$, we have $C_p=(3p^2-u^2)/(u^2-1)$, and
+\[ C_u=p\,\frac{-2u(u^2-1)-2u(p^2-u^2)}{(u^2-1)^2}=\frac{-2pu(p^2-1)}{(u^2-1)^2}. \]
+Then
+$(u^2-1)^2(C_p+aC_u)=(3p^2-u^2)(u^2-1)-2apu(p^2-1)$, which is the negative of (4.2).
+\end{proof}
+
+\begin{proposition}[first integral; packet \S2.5, REVIEW CK3-4]\label{prop:integral}
+Let $\Gamma$ be a leaf that is not a line. Then $u^2\ne1$ in $K(\Gamma)$, and there is a constant $c\in\CC$ with
+\[ p\,(p^2-u^2)=c\,(u^2-1)\quad\text{in } K(\Gamma). \]
+Equivalently, in homogeneous coordinates $[p:u:w]$ of the dual plane (the point $[p:u:w]$ is the line
+$p\alpha-w\beta-uE=0$), $\Gamma^\vee$ is an irreducible component of the cubic
+\begin{equation}\tag{4.7}
+K_c:\qquad F_c:=p^3+c\,w^3-u^2(p+c\,w)=0 .
+\end{equation}
+\end{proposition}
+\begin{proof}
+$\Gamma$ is not vertical, so $\delta,p,u$ are defined, and by (4.1) $Q(a,b;1,p)=0$ in $K(\Gamma)$, i.e.\
+$Q(a,ap-u;1,p)=0$. If $u^2=1$ in $K(\Gamma)$, then $u$ is constant, $a\delta(p)=\delta(u)=0$, $\delta(p)=0$ and
+$\Gamma$ is a line (Lemma~\ref{lem:gauss}); so $u^2\neq1$ and $C(p,u)\in K(\Gamma)$ is defined. By the chain rule,
+Lemma~\ref{lem:gauss}(i) and (4.4),
+\[ \delta\bigl(C(p,u)\bigr)=C_p\,\delta(p)+C_u\,\delta(u)=\delta(p)\,(C_p+aC_u)
+=-\delta(p)\,\frac{Q(a,ap-u;1,p)}{(u^2-1)^2}=0 . \]
+So $C(p,u)$ is a constant $c$. The image of the Gauss map then lies in $K_c$, and $\Gamma^\vee$ is irreducible.
+\end{proof}
+
+\begin{remark}
+The argument uses only ``$Q=0$ on tangent vectors of $\Gamma$''; no uniqueness of solutions of a differential
+equation and no genericity. Envelopes, singular solutions and curves inside the discriminant of $Q$ are covered.
+The member ``$c=\infty$'' of the pencil is $w(w^2-u^2)=0$; it is the case $u^2=1$ excluded in the proof (the lines
+$u=\pm w$ of the dual plane are the pencils of lines through $(a,b)=(0,\mp1)$).
+\end{remark}
+
+\subsection{The pencil of cubics and its singular members}
+\begin{proposition}\label{prop:pencil}
+The cubic $K_c$ ($c\in\CC$) is singular if and only if $c\in\{0,1,-1\}$. Moreover
+\begin{align}
+F_0&=p\,(p-u)(p+u),\qquad F_\infty:=w^3-u^2w=w\,(w-u)(w+u),\tag{4.9}\\
+F_{1}&=(p+w)\,(p^2-pw+w^2-u^2),\qquad F_{-1}=(p-w)\,(p^2+pw+w^2-u^2),\tag{4.10}
+\end{align}
+the two conics in \textup{(4.10)} are smooth, and for $c\notin\{0,\pm1\}$ the cubic $K_c$ is smooth, hence
+irreducible of genus $1$.
+\end{proposition}
+\begin{proof}
+The partial derivatives are
+\begin{equation}\tag{4.8}
+\partial_uF_c=-2u\,(p+cw),\qquad\partial_pF_c=3p^2-u^2,\qquad\partial_wF_c=c\,(3w^2-u^2).
+\end{equation}
+At a singular point $[p:u:w]$ all three vanish (and then $F_c=0$ by Euler's relation). \emph{Case $u=0$:} then
+$p=0$, so $w\neq0$ and $3cw^2=0$: $c=0$. \emph{Case $u\neq0$:} $p=-cw$; if $w=0$ then $p=0$ and $u^2=3p^2=0$, a
+contradiction, so $w\neq0$; $u^2=3p^2=3c^2w^2$ and $c(3w^2-u^2)=0$; $c=0$ would give $u=0$, so $u^2=3w^2$ and
+$c^2=1$. Conversely for $c=0$ the point $[0:0:1]$ and for $c=\pm1$ the points $[-c:\pm\sqrt3:1]$ are singular.
+The factorisations are checked by expanding: $(p+w)(p^2-pw+w^2-u^2)=p^3+w^3-u^2(p+w)=F_1$ and
+$(p-w)(p^2+pw+w^2-u^2)=p^3-w^3-u^2(p-w)=F_{-1}$; $F_0=p^3-u^2p$ and $F_\infty$ (the coefficient of $c$ in $F_c$)
+are differences of squares times a linear form. The conic
+$u^2=p^2\mp pw+w^2$ is smooth because the binary form $p^2\mp pw+w^2$ has discriminant $-3\neq0$. A smooth plane
+cubic is irreducible (two components would meet in a singular point) and has genus $1$.
+\end{proof}
+
+\begin{remark}
+\textbf{(4.11)} $F_0$ and $F_\infty$ vanish at the nine points $[-i:1:j]$, $(i,j)\in\Cells$, which are the points
+dual to the cell lines ($\ell_{ij}=0$ is the line $p\alpha-w\beta-uE=0$ with $[p:u:w]=[-i:1:j]$): every member of the
+pencil passes through these nine points, and they are all its base points ($F_0=F_\infty=0$ is the intersection of
+the three lines $p=0,\pm u$ with the three lines $w=0,\pm u$). The packet adds an Euler-number count ($4+4+2+2=12$) as an independent
+check that there is no further singular member; the direct computation above makes it unnecessary, and it is not
+re-derived here.
+\end{remark}
+
+\subsection{The duals of the two conics}
+\begin{lemma}\label{lem:dualconic}
+Let $c=\pm1$. The points $(E:\alpha:\beta)$ of the plane whose dual line $\{[p:u:w]:\alpha p-Eu-\beta w=0\}$ is
+tangent to the conic $u^2=p^2-c\,pw+w^2$ are exactly the points of the conic
+\begin{equation}\tag{4.12}
+\Gamma_c:\quad 3E^2=4(\alpha^2-c\,\alpha\beta+\beta^2),\qquad\text{i.e.}\quad
+\Gamma_\pm:\ 4(a^2\mp ab+b^2)=3 ,
+\end{equation}
+and $\Gamma_c$ is smooth, hence irreducible.
+\end{lemma}
+\begin{proof}
+The conic is $xMx^{\mathsf T}=0$ with $x=(p,u,w)$ and the symmetric invertible matrix
+$M=\left(\begin{smallmatrix}-1&0&c/2\\0&1&0\\c/2&0&-1\end{smallmatrix}\right)$. \emph{Tangency criterion:} the
+tangent line at a point $x$ of the conic is $\{y:xMy^{\mathsf T}=0\}$, with coefficient vector $\lambda=xM$; so a
+line with coefficient vector $\lambda$ is a tangent line iff $x=\lambda M^{-1}$ lies on the conic, i.e.\ iff
+$\lambda M^{-1}MM^{-1}\lambda^{\mathsf T}=\lambda M^{-1}\lambda^{\mathsf T}=0$. $\Gamma_c$ is smooth because the binary form
+$\alpha^2-c\,\alpha\beta+\beta^2$ has discriminant $c^2-4=-3\neq0$. The $(p,w)$-block of $M$ has
+determinant $1-c^2/4=3/4$ and inverse
+$\frac43\left(\begin{smallmatrix}-1&-c/2\\-c/2&-1\end{smallmatrix}\right)$. With $\lambda=(\alpha,-E,-\beta)$:
+$\lambda M^{-1}\lambda^{\mathsf T}=E^2+\frac43(-\alpha^2+c\,\alpha\beta-\beta^2)$.
+\end{proof}
+
+\subsection{The list of leaves}
+\begin{theorem}[packet \S2.5]\label{thm:leaves}
+Let $\Gamma\subset\PP^2$ be an irreducible curve, not a cell line, satisfying \textup{(3.1)}. Then $\Gamma$ is
+\begin{enumerate}
+\item[(1)] one of the lines $\alpha=0$, $\beta=0$; or
+\item[(2)] one of the four lines $\alpha\pm\beta=\pm\sqrt3\,E$; or
+\item[(3)] one of the two conics $\Gamma_\pm:\ 3E^2=4(\alpha^2\mp\alpha\beta+\beta^2)$; or
+\item[(4)] a curve birational to a smooth plane cubic $K_c$, $c\notin\{0,\pm1\}$, hence of geometric genus $1$.
+\end{enumerate}
+In particular, if $\Gamma$ is rational it is one of the eight curves of \textup{(1)--(3)}.
+\end{theorem}
+\begin{proof}
+If $\Gamma$ is a line, Proposition~\ref{prop:lines}. Otherwise Proposition~\ref{prop:integral} gives $c\in\CC$
+with $\Gamma^\vee$ a component of $K_c$, and $\Gamma^\vee$ is not a line (Lemma~\ref{lem:gauss}(iii)). By
+Proposition~\ref{prop:pencil}: if $c=0$ all components of $K_c$ are lines, impossible; if $c=\pm1$, $\Gamma^\vee$
+is the conic of (4.10); by Lemma~\ref{lem:gauss}(iv) a general point of $\Gamma$ is dual to a tangent line of this
+conic, so by Lemma~\ref{lem:dualconic} $\Gamma$ lies in the irreducible conic $\Gamma_c$ of (4.12), hence
+$\Gamma=\Gamma_c$; if
+$c\notin\{0,\pm1\}$, $\Gamma^\vee=K_c$ is a smooth cubic and $\Gamma$ is birational to it
+(Lemma~\ref{lem:gauss}(iii)).
+\end{proof}
+
+\begin{remark}[the dual of a smooth cubic]
+Case (4) is the statement that the dual of a smooth plane cubic has geometric genus $1$. Lemma~\ref{lem:gauss}
+proves the birationality needed; in general it is the biduality theorem in characteristic $0$ (the Gauss map of a
+plane curve other than a line is birational onto the dual curve, and $(\Gamma^\vee)^\vee=\Gamma$), see
+\cite[Ch.~5]{Fischer} or \cite[Ch.~2, \S4]{GH}; the dual of a smooth cubic is a sextic with nine cusps.
+\end{remark}
+
+\begin{remark}[computed cross-checks, not used]
+\textbf{(4.13)} $Q$ vanishes on the tangent vectors of $\Gamma_\pm$ and of the four lines of (2), so the eight
+curves of (1)--(3) are leaves. \textbf{(4.14)} The discriminant of $Q(a,b;1,p)$ in $p$ is $-432\,a^2b^2\,D\,T$
+with $T=(a^2-b^2)^2+2(a^2+b^2)-3$, as the packet states. Whether the curves of (2), (3) are leaves is irrelevant
+for Theorem~\ref{thm:M312}: only the fact that every rational leaf is in the list is used.
+\end{remark}
+
+\section{The genera of the preimages}\label{sec:genera}
+
+\subsection{Riemann--Hurwitz for $(\ZZ/2)^r$-covers}
+\begin{lemma}\label{lem:RH}
+Let $X$ be a smooth connected projective curve with a faithful action of $H\cong(\ZZ/2)^r$ such that
+$X/H\cong\PP^1$, and let $\nb$ be the number of branch points of $X\to\PP^1$. Then every non-trivial inertia group
+has order $2$ and
+\begin{equation}\tag{5.1}
+g(X)=1+2^{\,r-2}(\nb-4).
+\end{equation}
+\end{lemma}
+\begin{proof}
+In characteristic $0$ inertia groups are cyclic; a cyclic subgroup of $(\ZZ/2)^r$ has order $\le2$. Over a branch
+point there are therefore $2^{r-1}$ points, each of ramification index $2$. Riemann--Hurwitz:
+$2g(X)-2=2^r\cdot(-2)+\nb\cdot2^{r-1}\cdot(2-1)$, i.e.\ $g(X)=1-2^r+\nb\,2^{r-2}$.
+\end{proof}
+
+\subsection{The cover over a rational plane curve}
+\begin{proposition}\label{prop:cover}
+Let $\Gamma\subset\PP^2$ be an irreducible rational curve with normalisation $n_\Gamma:\PP^1\to\Gamma$. Let
+$S\subset\Cells$ be the set of cells $c$ with $\ell_c\circ n_\Gamma\not\equiv0$ ($S=\Cells$ unless $\Gamma=L_{c_1}$ is a
+cell line, in which case $S=\Cells\setminus\{c_1\}$). For $t\in\PP^1$ let
+\[ v(t)=\bigl(\ord_t(\ell_c\circ n_\Gamma)\bmod2\bigr)_{c\in S}\in\FF_2^{S} \]
+(writing $n_\Gamma=[N_0:N_1:N_2]$ with binary forms of one degree and no common zero, $\ell_c\circ n_\Gamma$ is a binary
+form), the \emph{parity vector}; let $\nb$ be the number of $t$ with $v(t)\ne0$, and
+$r$ the dimension of the span of the $v(t)$ in $\FF_2^S/\langle\one\rangle$, $\one=(1,\dots,1)$. Then the reduced
+preimage $\pi^{-1}(\Gamma)$ has exactly $2^{\,|S|-1-r}$ irreducible components; the normalisation of each is a
+$(\ZZ/2)^r$-cover of $\PP^1$ with exactly $\nb$ branch points, and has genus $1+2^{\,r-2}(\nb-4)$.
+\end{proposition}
+\begin{proof}
+\emph{The components.} Fix $c_0\in S$. Let $\Gamma^\circ$ be the set of smooth points of $\Gamma$ lying on no
+$L_c$, $c\in S$; $n_\Gamma$ identifies it with a dense open $P^\circ\subset\PP^1$. By (V-loc), with the reduced
+structure,
+\[ \pi^{-1}(\Gamma^\circ)\cong\{(x,(y_c)_{c\in S\setminus c_0}):x\in\Gamma^\circ,\ y_c^2=f_c(x)\} \]
+(for $c\notin S$, $y_c=0$), and the $f_c$ are units on $\Gamma^\circ$: a finite \'etale cover of $\Gamma^\circ$ of
+degree $2^{|S|-1}$, a smooth curve $Y^\circ$. Since $\pi$ is an open map (\S\ref{sec:setup}), $\pi^{-1}(\Gamma)$ has
+no isolated points; as $\pi$ is finite every irreducible component of $\pi^{-1}(\Gamma)$ is therefore a curve
+mapping onto $\Gamma$, and is the closure of a connected component of $Y^\circ$. These correspond to the factors of
+the algebra $\mathcal A=\CC(t)[y_c:c\in S\setminus c_0]/(y_c^2-g_c)$, $g_c=f_c\circ n_\Gamma\in\CC(t)^*$.
+
+\emph{Kummer theory.} Let $\overline H\subset\CC(t)^*/\CC(t)^{*2}$ be the subgroup generated by the classes of the
+$g_c$, of order $2^{r'}$, and $\mathcal L=\CC(t)(\sqrt{g_c}:c)$; then $\mathcal L/\CC(t)$ is Galois with group
+$\mathrm{Hom}(\overline H,\pm1)\cong(\ZZ/2)^{r'}$ \cite[VI \S8]{Lang}. $\mathcal A$ is a product of fields, each
+generated over $\CC(t)$ by square roots of all the $g_c$, hence isomorphic to $\mathcal L$; comparing dimensions,
+there are $2^{|S|-1-r'}$ factors. So every component of $\pi^{-1}(\Gamma)$ has function field $\mathcal L$, and
+its normalisation $X$ is a $(\ZZ/2)^{r'}$-cover of $\PP^1$.
+
+\emph{$r'=r$.} The map $\CC(t)^*/\CC(t)^{*2}\to\bigoplus_{t\in\PP^1}\FF_2$, $g\mapsto(\ord_tg\bmod2)_t$, is
+injective (a rational function all of whose zeros and poles have even order is a constant times a square, and
+constants are squares). So $r'$ is the rank of the matrix $(\ord_tg_c\bmod2)_{c,t}$, i.e.\ the dimension of the
+span of the vectors $v'(t)=(v_c(t)-v_{c_0}(t))_{c\in S\setminus c_0}$ (note
+$\ord_tg_c=\ord_t(\ell_c\circ n_\Gamma)-\ord_t(\ell_{c_0}\circ n_\Gamma)$). The linear map $\FF_2^S\to\FF_2^{S\setminus c_0}$,
+$v\mapsto(v_c-v_{c_0})_c$, is surjective with kernel $\langle\one\rangle$, so $r'=r$.
+
+\emph{Branch points.} $\mathcal L$ is the compositum of the quadratic extensions $\CC(t)(\sqrt g)$, $g\in\overline H$,
+and $\CC(t)(\sqrt g)$ is unramified over $t$ iff $\ord_tg$ is even \cite[Prop.~3.7.3]{Stichtenoth}. Moreover
+$\mathcal L$ is unramified over $t$ iff every $\CC(t)(\sqrt g)$, $g\in\overline H$, is: a subextension of an
+unramified extension is unramified; conversely, if the inertia group $I\subset\mathrm{Hom}(\overline H,\pm1)$ of a
+point over $t$ contains $\chi\neq1$, choose $g\in\overline H$ with $\chi(g)=-1$; then $\chi$ acts non-trivially on
+$\CC(t)(\sqrt g)$, whose inertia group at $t$ is the image of $I$, so $\CC(t)(\sqrt g)$ is ramified over $t$. So
+$X\to\PP^1$ is unramified over $t$ iff all $\ord_tg_c$ are even iff $v(t)\in\langle\one\rangle$. Now $v(t)=\one$
+is impossible: it would put $n_\Gamma(t)$ on $|S|\ge8$ cell lines. So the branch points are the $t$ with $v(t)\neq0$.
+The genus is Lemma~\ref{lem:RH}.
+\end{proof}
+
+If $n_\Gamma(t)$ is a smooth point of $\Gamma$, then $\ord_t(\ell_c\circ n_\Gamma)$ is the intersection multiplicity of
+$\Gamma$ and $L_c$ at $n_\Gamma(t)$: $1$ if they cross transversally, $2$ if $\Gamma$ is a conic tangent to $L_c$
+there.
+
+\begin{corollary}[lines]\label{cor:lines}
+Let $\Gamma$ be a line and $\nb$ the number of points of $\Gamma$ lying on some $L_c$, $c\in S$. Then $\nb\ge3$,
+$r=\nb-1$,
+$\pi^{-1}(\Gamma)$ has $2^{\,|S|-\nb}$ components, each of geometric genus $1+2^{\,\nb-3}(\nb-4)$.
+\end{corollary}
+\begin{proof}
+$v(t)$ is the indicator vector of $\{c\in S:n_\Gamma(t)\in L_c\}$. Each $L_c$, $c\in S$, meets $\Gamma$ in exactly one
+point, so the supports of the $\nb$ non-zero parity vectors form a partition of $S$: they are linearly independent
+and their sum is $\one$. Hence their span has dimension $\nb$ and contains $\one$: $r=\nb-1$. Each support has
+at most $3$ elements and $|S|\ge8$, so $\nb\ge3$ (and $2^{\nb-3}$ is an integer).
+\end{proof}
+\begin{remark}
+Corollary~\ref{cor:lines} is a reformulation of Proposition~\ref{prop:cover} for lines, written here; it is not
+stated in this form in the sources and agrees with their computed values ($\nb=3,5,6,7,9$: genus $0,5,17,49,321$).
+\end{remark}
+
+\subsection{The tables}
+\begin{proposition}[packet \S2.6]\label{prop:tables}
+\textup{(5.5)} The data of Proposition~\ref{prop:cover} for the nine cell lines and the eight rational leaves of
+Theorem~\ref{thm:leaves} are those of Tables~\ref{tab:lines}, \ref{tab:cell} and~\ref{tab:conic}. In particular
+the components have geometric genus $0$ exactly over $\alpha=0$ and $\beta=0$ ($64$ components each).
+\end{proposition}
+
+\begin{table}[ht]
+\caption{Lines that are not cell lines ($S=\Cells$, $|S|=9$; Corollary~\ref{cor:lines}).}\label{tab:lines}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{6.9cm}cccc@{}}
+\toprule
+$\Gamma$ & points of $\Gamma$ on cell lines, with the cells through them & $\nb$ & $r$ & comp. & genus\\
+\midrule
+$\alpha=0$ & $(0{:}0{:}1)$: $(-1,0),(0,0),(1,0)$;\quad $(a,b)=(0,1)$: $(i,-1)$, $i=-1,0,1$;\quad
+$(0,-1)$: $(i,1)$, $i=-1,0,1$ & $3$ & $2$ & $64$ & $\mathbf 0$\\[2pt]
+$\beta=0$ & $(0{:}1{:}0)$: $(0,j)$;\quad $(1,0)$: $(-1,j)$;\quad $(-1,0)$: $(1,j)$\quad($j=-1,0,1$) & $3$ & $2$ & $64$ & $\mathbf 0$\\[2pt]
+$a+b=\sqrt3$ & $(0{:}1{:}{-1})$: $(-1,-1),(0,0),(1,1)$;\quad six points with one cell each, see (5.4) & $7$ & $6$ & $4$ & $49$\\[2pt]
+$a\pm b=\pm\sqrt3$ & the images of the previous line under $G_8$ & $7$ & $6$ & $4$ & $49$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\caption{Cell lines ($S=\Cells\setminus\{c_1\}$, $|S|=8$; Corollary~\ref{cor:lines}; $\nb$ is the number of special
+points on the line, Lemma~\ref{lem:special}\,(1.4)).}\label{tab:cell}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{6.9cm}cccc@{}}
+\toprule
+$\Gamma=L_{c_1}$ & special points on it (other cells through each) & $\nb$ & $r$ & comp. & genus\\
+\midrule
+centre $E=0$ & $4$ triple points $(0{:}1{:}0),(0{:}0{:}1),(0{:}1{:}{\pm1})$ ($2$ cells each) & $4$ & $3$ & $16$ & $1$\\[2pt]
+corner, e.g.\ $E+\alpha=0$ & $2$ triple points $\alpha=0$; $\beta=0$ ($2$ cells each), $4$ double points
+$\beta=\pm\alpha,\pm2\alpha$ ($1$ cell each) & $6$ & $5$ & $4$ & $17$\\[2pt]
+edge, e.g.\ $E+\alpha+\beta=0$ & $3$ triple points $\alpha=0$; $\beta=0$; $\alpha+\beta=0$ ($2$ cells each), $2$
+double points $\alpha=-2\beta$; $\beta=-2\alpha$ ($1$ cell each) & $5$ & $4$ & $8$ & $5$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[ht]
+\caption{The two conics ($S=\Cells$; parametrisation (5.6), forms (5.7)).}\label{tab:conic}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{6.9cm}cccc@{}}
+\toprule
+$\Gamma$ & branch data & $\nb$ & $r$ & comp. & genus\\
+\midrule
+$\Gamma_+$ & tangent to the six lines $L_{(\pm1,0)},L_{(0,\pm1)},L_{(1,-1)},L_{(-1,1)}$ (even order: no
+branching); two simple points on each of $L_{(0,0)},L_{(1,1)},L_{(-1,-1)}$: six distinct points; the parity
+vectors are the unit vectors $e_{(0,0)}$, $e_{(1,1)}$, $e_{(-1,-1)}$, each at two points & $6$ & $3$ & $32$ & $5$\\[2pt]
+$\Gamma_-$ & the image of $\Gamma_+$ under $\beta\mapsto-\beta$ & $6$ & $3$ & $32$ & $5$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}
+\emph{Table~\ref{tab:lines}.} On $\alpha=0$ the forms are $\ell_{ij}=E+j\beta$: they vanish at $E=0$ ($j=0$), at
+$E=-\beta$ ($j=1$) and at $E=\beta$ ($j=-1$), three points, each on three lines. $\beta=0$ is its image under
+$\sw$. So $\nb=3$, $r=2$, $2^{9-3}=64$ components of genus $1+2^0(3-4)=0$.
+
+On $a+b=\sqrt3$ parametrised by $a=t$, $b=\sqrt3-t$:
+\begin{equation}\tag{5.4}
+\ell_{ij}=1+j\sqrt3+(i-j)\,t .
+\end{equation}
+For $i=j$ this is a non-zero constant: as a form it vanishes only at the point at infinity $(0:1:-1)$ of the line,
+which therefore lies on $L_{(-1,-1)},L_{(0,0)},L_{(1,1)}$. For $i\neq j$ it vanishes at $t=-(1+j\sqrt3)/(i-j)$:
+\begin{gather*}
+(0,1):\ t=1+\sqrt3;\qquad(1,0):\ t=-1;\qquad(0,-1):\ t=\sqrt3-1;\\
+(-1,0):\ t=1;\qquad(1,-1):\ t=\tfrac{\sqrt3-1}2;\qquad(-1,1):\ t=\tfrac{1+\sqrt3}2 ,
+\end{gather*}
+six distinct numbers. So $\nb=7$, $r=6$, $2^{9-7}=4$ components of genus $1+2^4\cdot3=49$. The four lines
+$a\pm b=\pm\sqrt3$ form one $G_8$-orbit ($\sw\,\ngt\,\sw:(a,b)\mapsto(a,-b)$ and
+$\ngt\,\sw\,\ngt\,\sw:(a,b)\mapsto(-a,-b)$), and
+$\nb,r,|S|$ are invariant under symmetries of the arrangement.
+
+\emph{Table~\ref{tab:cell}.} For $\Gamma=L_{c_1}$ the points of $\Gamma$ on other cell lines are the special
+points on $\Gamma$: by (1.4), $\nb=4,6,5$ for the centre, a corner, an edge line; then
+$r=\nb-1$, $2^{8-\nb}$ components, genus $1+2^{\nb-3}(\nb-4)=1,\ 1+8\cdot2=17,\ 1+4\cdot1=5$. (Explicitly, on $E=-\alpha$
+the other forms are $(i-1)\alpha+j\beta$, vanishing at $\alpha=0$ [cells $(-1,0),(0,0)$], $\beta=0$ [cells
+$(1,\pm1)$], $\beta=\alpha$ [$(0,1)$], $\beta=-\alpha$ [$(0,-1)$], $\beta=2\alpha$ [$(-1,1)$], $\beta=-2\alpha$
+[$(-1,-1)$]; on $E=-\alpha-\beta$ they are $(i-1)\alpha+(j-1)\beta$, vanishing at $\alpha+\beta=0$ [cells
+$(0,0),(-1,-1)$], $\beta=0$ [$(1,0),(1,-1)$], $\alpha=0$ [$(0,1),(-1,1)$], $\alpha=-2\beta$ [$(0,-1)$],
+$\beta=-2\alpha$ [$(-1,0)$].)
+
+\emph{Table~\ref{tab:conic}.} The point $(a,b)=(1,\frac12)$ is on $\Gamma_+$, and projecting from it gives the
+parametrisation
+\begin{equation}\tag{5.6}
+(E:\alpha:\beta)=\bigl(2(m^2-mn+n^2)\ :\ 2m^2-2mn-n^2\ :\ m^2-4mn+n^2\bigr),\qquad(m:n)\in\PP^1
+\end{equation}
+Check: $\alpha+\beta=3m(m-2n)$, $\alpha-\beta=m^2+2mn-2n^2$, and
+$4(\alpha^2-\alpha\beta+\beta^2)=(\alpha+\beta)^2+3(\alpha-\beta)^2$, so
+\begin{align*}
+4(\alpha^2-\alpha\beta+\beta^2)&=9m^2(m^2-4mn+4n^2)+3(m^4+4m^3n-8mn^3+4n^4)\\
+&=12(m^4-2m^3n+3m^2n^2-2mn^3+n^4)=12(m^2-mn+n^2)^2=3E^2 .
+\end{align*}
+The three forms have no common zero, since $E=0$ forces $n\neq0$ and $\alpha=E-3n^2=-3n^2\ne0$. So (5.6) is a
+non-constant morphism $\PP^1\to\Gamma_+$ given by forms of degree $2$; its degree times $\deg\Gamma_+=2$ is $2$,
+so it has degree $1$, and being a birational morphism onto the smooth conic $\Gamma_+$ it is an isomorphism: it is
+the normalisation $n_{\Gamma_+}$ of Proposition~\ref{prop:cover}. The nine cell forms $E+i\alpha+j\beta$ (sums of
+the three quadratics of (5.6) with coefficients $1,i,j$; e.g.\ for $(1,1)$:
+$(2+2+1)m^2+(-2-2-4)mn+(2-1+1)n^2$) become
+\begin{equation}\tag{5.7}
+\begin{aligned}
+&(1,0):\ (2m-n)^2,&&(-1,0):\ 3n^2,&&(0,1):\ 3(m-n)^2,\\
+&(0,-1):\ (m+n)^2,&&(1,-1):\ 3m^2,&&(-1,1):\ (m-2n)^2,\\
+&(0,0):\ 2(m^2-mn+n^2),&&(1,1):\ 5m^2-8mn+2n^2,&&(-1,-1):\ -m^2+4mn+2n^2 .
+\end{aligned}
+\end{equation}
+The first six are squares (even order everywhere: no contribution to the parity vectors). The last three have
+discriminants $-3\cdot4$, $24$, $24$ (non-zero: two simple zeros each) and no common zeros pairwise: a common zero
+would be a point of $\Gamma_+$ on two of the lines $L_{(0,0)},L_{(1,1)},L_{(-1,-1)}$, which meet only in
+$(0:1:-1)$, and $4(1+1+1)\neq0$. So there are $\nb=6$ branch points, with parity vectors $e_{(0,0)}$, $e_{(1,1)}$,
+$e_{(-1,-1)}$, each twice; their span has dimension $3$ and does not contain $\one$ (its elements have at most
+three non-zero coordinates), so $r=3$: $2^{8-3}=32$ components of genus $1+2\cdot(6-4)=5$. $\Gamma_-$ is the image
+of $\Gamma_+$ under $\sw\,\ngt\,\sw\in G_8$.
+\end{proof}
+
+\begin{remark}
+The $64$ components over $\alpha=0$ are conics in $\PP^8$: there $z_{ij}^2=E+j\beta$ depends only on $j$, so a
+component is $\{z_{ij}=\varepsilon_{ij}x_j\}$ with fixed signs $\varepsilon_{ij}$ and
+$x_{-1}^2+x_1^2=2x_0^2$, a smooth conic in a plane of $\PP^8$; the $2^9$ sign patterns give $2^9/2^3=64$ conics.
+\end{remark}
+
+\section{Assembly: the proof of M3-12; what remains; prior art}\label{sec:assembly}
+
+\begin{theorem}[M3-12, as stated in the packet, over $\CC$]\label{thm:M312}
+Over $\CC$, the irreducible curves of geometric genus $0$ on $\Vt$ are exactly
+\begin{enumerate}
+\item[(1)] the $256$ exceptional curves of $\rho:\Vt\to V$, and
+\item[(2)] the strict transforms of the $128$ conics of $V$ lying over the lines $\alpha=0$ and $\beta=0$
+($64$ over each).
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+The curves of (1) are isomorphic to $\PP^1$ (\S\ref{ss:node}); those of (2) have genus $0$
+(Table~\ref{tab:lines}). Conversely let $C\subset\Vt$ be irreducible of geometric genus $0$ and apply
+Proposition~\ref{prop:trichotomy}. If $C$ is not exceptional, $C$ and $\rho(C)$ are birational, because $\rho$ is
+an isomorphism off the curves $E_p$; so $\rho(C)$ has geometric genus $0$ as well. In case (a), $C$ is in (1). In case (b), $\rho(C)$ is a component of the
+reduced preimage of a cell line, of geometric genus $1$, $17$ or $5$ (Table~\ref{tab:cell}): impossible. In case
+(c), $\Gamma=\pi\rho(C)$ is a rational curve, not a cell line, satisfying (3.1) (this uses
+Theorem~\ref{thm:reg} and Proposition~\ref{prop:vanish}); by Theorem~\ref{thm:leaves} it is $\alpha=0$, $\beta=0$,
+one of the four lines $\alpha\pm\beta=\pm\sqrt3E$, or $\Gamma_\pm$; $\rho(C)$ is a component of
+$\pi^{-1}(\Gamma)$, of geometric genus $0$, $0$, $49$, $5$ respectively (Tables~\ref{tab:lines},
+\ref{tab:conic}). So $\Gamma$ is $\alpha=0$ or $\beta=0$ and $C$ is in (2).
+\end{proof}
+
+\subsection*{What remains ``computer'' after this document}
+\begin{itemize}
+\item \emph{In the chain of proof of Theorem~\ref{thm:M312}: nothing.} Every polynomial identity used is displayed:
+(1.6), (1.7), (2.15), (2.16), (2.17)--(2.18), (4.2), (4.3)--(4.4), (4.8)--(4.10), (4.12), (5.4), (5.6)--(5.7).
+Its expansion is written out, except for (1.6) (a product of four differences of squares) and (5.7) (nine sums of
+three quadratics, of which one is written out). They were expanded by an AI model and re-verified by \texttt{proofs\_check.py}; no person has
+checked either.
+\item \emph{Standard theorems used without proof:} Hartogs' extension theorem in $\CC^2$
+(Proposition~\ref{prop:D}(i)); that a meromorphic function on a complex manifold without polar curve is
+holomorphic (unique factorisation in the local rings; \S0, Lemmas~\ref{lem:A}, \ref{lem:B}); the invariant ring
+of $\pm1$ on $\CC^2$; Riemann--Hurwitz, cyclicity of inertia in characteristic $0$, and that the inertia group of
+a subextension is the image of the inertia group; Kummer theory of $\CC(t)$ and the ramification of
+$\CC(t)(\sqrt g)$; that the connected components of a finite \'etale cover of a smooth curve correspond to the
+factors of its algebra of rational functions (Proposition~\ref{prop:cover}); L\"uroth's theorem (a curve dominated
+by $\PP^1$ is rational; Proposition~\ref{prop:trichotomy}); that a non-constant map between curves in
+characteristic $0$ is unramified at all but finitely many points; uniqueness of the extension of a derivation to a
+finite separable extension; the genus of a smooth plane cubic; the degree of the image of $\PP^1$ under forms of
+degree $d$ without common zero ($\deg(\text{map})\cdot\deg(\text{image})=d$); a quotient map by a finite group
+action is open; Lucas' form of a $3\times3$ magic square. (The blow-up of the node is computed in charts in
+\S\ref{ss:node}; that it is the minimal resolution is not used. The tangency criterion for conics is proved in
+Lemma~\ref{lem:dualconic}.)
+\item \emph{Statements of the packet not treated here} (none is used by the proof above): the numerical
+invariants of $\Vt$ and the identification with the surfaces of Auel--Singer and Bruin--Thomas--V\'arilly-Alvarado;
+minimality of $\Vt$; that $\om$ spans the regular part of the six-dimensional space $H_4$ and the scans for
+$m\le9$; the Euler-number count for the pencil; the discriminant (4.14) and the vanishing locus (2.25) (computed
+only); the finite-field and small-height searches; the Magma runs; the packet's corollaries (a), (b) and its \S4
+(genus $1$).
+\item \emph{Field of definition.} The proof is over $\CC$. The packet's ``any algebraically closed field of
+characteristic $0$'' needs the usual reduction (a curve is defined over a finitely generated field, which embeds
+in $\CC$; \texttt{REVIEW\_M3.md}, fix F4); not written out here.
+\end{itemize}
+
+\subsection*{Statements written here as lemmas that the sources have only in words or as computations}
+Lemma~\ref{lem:G8} (the symmetry group has order $8$; computed in \texttt{REVIEW\_M3.md}, CK3-1);
+Lemma~\ref{lem:C}(v) (the partial converse; in words in \texttt{REVIEW\_M3.md}, fix F1, and in
+\texttt{review\_m3v.md}); Corollary~\ref{cor:lines} ($r=\nb-1$ for a line). They are flagged so that nobody reads
+them as additions. Of these, only Corollary~\ref{cor:lines} is used in the proof of Theorem~\ref{thm:M312} (it
+shortens Tables~\ref{tab:lines} and~\ref{tab:cell}, whose values are the packet's); the statement of
+Lemma~\ref{lem:G8} that there is no further symmetry, and Lemma~\ref{lem:C}(v), are not used.
+
+\subsection*{Differences from the sources found while writing (none affects the theorem)}
+\begin{enumerate}
+\item No projective symmetry of the arrangement moves the centre line (Lemma~\ref{lem:G8}); the centre line was
+therefore treated directly in the chart $\alpha=1$ (Step 4), not by symmetry.
+\item The lists of orders $[2,1,0,1,0]$, $[2,1,2,1,0]$ quoted in the packet \S2.3\,(i) depend on the transversal
+coordinate; in the coordinates used here the centre line gives $[4,1,2,\infty,0]$. Only non-negativity matters.
+\item The packet's formula $\nu=4\delta+3m$ is used here only as the inequality (2.7).
+\item \texttt{MOONSHOT\_M3.md} \S10.1\,(4) ``if and only if'' is false in one direction (already recorded in
+\texttt{ERRATUM\_M3.md}); \S\ref{ss:counter} gives the exact statement.
+\item For the case $u^2\equiv1$ the packet \S2.5 names the points ``$(0,\pm1)$'' through which all tangent
+lines pass; the point belonging to $u=\pm1$ is $(0,\mp1)$ (remark after Proposition~\ref{prop:integral}), as
+\texttt{REVIEW\_M3.md} has it. Immaterial.
+\end{enumerate}
+
+\subsection*{Prior art, as the packet states it (not re-read for this document; no novelty claim)}
+\begin{itemize}
+\item \emph{MagicNumbers} (labs.ofertiber.com, 12 September 2026; AI-written, unrefereed; read by the project
+through summaries): $V$ has no lines and exactly $128$ conics over an algebraically closed field of
+characteristic $0$, by an elementary argument. So the packet's corollary (b) is that earlier theorem, proved
+there by another route.
+\item \emph{Bruin--Thomas--V\'arilly-Alvarado} \cite{BTV}: $V$ has finitely many curves of geometric genus $0$ or
+$1$ (their Theorem 1.5, as read by the project), without a list.
+\item \emph{Auel--Singer} \cite{AS}: the $128$ conics and the $16$ curves of genus $1$ over the centre line;
+whether the $128$ conics are all the conics on $V$ is left open in their Remark A.2 (as read by the project).
+\item The method (an explicit symmetric differential whose web is integrated, on a cover of $\PP^2$ branched
+along lines) has the precedents named in the packet (Vojta; Garc\'ia-Fritz--Urz\'ua; \cite{BTV} for Barth's
+sextic).
+\end{itemize}
+No literature search was made for this document; it makes no claim beyond those of the packet.
+
+\begin{thebibliography}{9}
+\bibitem{AS} Auel and Singer, arXiv:2609.09351 (as cited in the referee packet; not opened for this
+document).
+\bibitem{BTV} N.~Bruin, J.~Thomas, A.~V\'arilly-Alvarado, \emph{Explicit computation of symmetric differentials
+and its application to quasi-hyperbolicity}, Algebra Number Theory \textbf{16} (2022), from p.~1377,
+DOI 10.2140/ant.2022.16.1377; arXiv:1912.08908. (Title, DOI and first page as read by the reviewer g3check on the
+arXiv abstract page; journal and theorem number as cited in the packet; the paper was not opened for this
+document.)
+\bibitem{Fischer} G.~Fischer, \emph{Plane algebraic curves}, Student Math.\ Library 15, Amer.\ Math.\ Soc., 2001,
+Chapter 5 (dual curves). (Location quoted from memory.)
+\bibitem{GH} P.~Griffiths, J.~Harris, \emph{Principles of algebraic geometry}, Wiley, 1978, Chapter 2, \S4
+(Pl\"ucker formulas; the dual of the dual). (Location quoted from memory.)
+\bibitem{Lang} S.~Lang, \emph{Algebra}, revised 3rd ed., Springer, 2002, Chapter VI, \S8 (Kummer theory);
+Chapter VIII, \S5 (derivations). (Locations quoted from memory.)
+\bibitem{Stichtenoth} H.~Stichtenoth, \emph{Algebraic function fields and codes}, 2nd ed., Springer, 2009,
+Proposition 3.7.3 (Kummer extensions). (Location quoted from memory.)
+\end{thebibliography}
+
+\end{document}

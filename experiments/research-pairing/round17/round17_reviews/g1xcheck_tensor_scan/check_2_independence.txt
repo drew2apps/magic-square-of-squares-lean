@@ -1,0 +1,18 @@
+Written by an AI model, not read by a person.
+(1) F(x=2, y=3, dx/dy=1/2) = -301642998724228721873088817/30625
+(1) F(x=5, y=-8, dx/dy=3) = 43592355055847859407416569885107508906498678383294869/12563357698275236816666937003
+(1) F(x=1/3, y=4, dx/dy=-2) = 1146841067596640300898210294457754620720807317018924907237/43502408520634062902550375
+(1) F takes 3 distinct values at 3 points: eta_20 is not a constant multiple of omega_4^5: True
+(2) order in f = x + y of the numerators restricted to the tangent direction of the centre line: eta_20: 10, omega_4^5: 10
+(2) ratio of the leading coefficients (a rational function of x): -70108146911061867127
+(2) constant, equal to -70108146911061867127: True
+(2) leading coefficient of omega_4^5 there, divided by (x^3 - x)^10 * const: True (so omega_4^5 restricts to const * (dx^2/(x^3-x))^10 up to the other factors of Den)
+(2b) restriction of the numerators to the tangent lift of the line x = y (alpha = 0): eta_20 identically 0: True, omega_4^5 identically 0: True; control, the line y = 2x + 3: eta_20 identically 0: False
+(3) eta_20(sigma p)/eta_20(p) (numerators) = 1 ; eta_20(nu p)/eta_20(p) (numerators; Den has even degree) = 1
+(4) eta' = omega_3 / sqrt(xy(x+y-2)(x+y+2)): denominator [('2*x', 1), ('2*y', 1), ('x + (y - 2)', 1), ('x + (y + 2)', 1), ('2*x + 2', 1), ('(2*y - 2)', 1), ('2*x - 2', 1), ('(2*y + 2)', 1), ('x + y', 2)]
+(4) node over (0, 0, 1): n_p = 2; pole orders of c_K (K=0..3; None = the coefficient is 0) of eta' in the plane blow-up: [-1, None, 1, 2]; allowed by G1X-1: [1, 1, 2, 2] -> pass; allowed by the parity rule: [0, 0, 1, 1] -> fail; first principles (omega_3^2 in the chart (z,h)): min order 2 -> omega_3 regular
+(4) node over (1, 0, 1): n_p = 1; pole orders of c_K (K=0..3; None = the coefficient is 0) of eta' in the plane blow-up: [-1, 0, 1, 2]; allowed by G1X-1: [0, 1, 1, 2] -> pass; allowed by the parity rule: [0, 1, 1, 2] -> pass; first principles (omega_3^2 in the chart (z,h)): min order 0 -> omega_3 regular
+(4) node over (1, 0, -1): n_p = 1; pole orders of c_K (K=0..3; None = the coefficient is 0) of eta' in the plane blow-up: [-1, 0, 1, 2]; allowed by G1X-1: [0, 1, 1, 2] -> pass; allowed by the parity rule: [0, 1, 1, 2] -> pass; first principles (omega_3^2 in the chart (z,h)): min order 0 -> omega_3 regular
+(4) node over (0, 1, 1): n_p = 0; pole orders of c_K (K=0..3; None = the coefficient is 0) of eta' in the plane blow-up: [-1, 0, 1, 2]; allowed by G1X-1: [0, 0, 1, 1] -> fail; allowed by the parity rule: [0, 0, 1, 1] -> fail; first principles (omega_3^2 in the chart (z,h)): min order -2 -> omega_3 has a pole
+(4) node over (0, 1, -1): n_p = 0; pole orders of c_K (K=0..3; None = the coefficient is 0) of eta' in the plane blow-up: [-1, 0, 1, 2]; allowed by G1X-1: [0, 0, 1, 1] -> fail; allowed by the parity rule: [0, 0, 1, 1] -> fail; first principles (omega_3^2 in the chart (z,h)): min order -2 -> omega_3 has a pole
+# matches

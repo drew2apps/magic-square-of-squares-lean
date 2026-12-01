@@ -1,0 +1,102 @@
+Written by an AI model, not read by a person.  Output of proofs_check.py (round17_m3_proofs).
+== Section 1: set-up ==
+[ok]   (1.2) exactly 8 concurrent triples of cell lines
+[ok]   (1.2) in each triple the middle cell is the mean of the other two
+[ok]   (1.2) no four cell lines concurrent
+[ok]   (1.2) 24 pairs of lines lie in a triple, 12 pairs do not
+[ok]   (1.2) 8 triple points, 12 double points, 20 in all
+[ok]   (1.3) the triple points are (0:1:0),(0:0:1),(0:1:+-1) and (a,b)=(+-1,0),(0,+-1)
+[ok]   (1.3) the double points are (a,b)=(+-1,+-1),(+-1,+-2),(+-2,+-1)
+[ok]   (1.4) special points on a line: centre 4+0, corner 2+4, edge 3+2 (triple+double)
+[ok]   (1.5) orbits of the group of order 8: lines 1+4+4, triple points 2+2+4, double points 4+8
+[ok]   (1.5) last step of the proof of Lemma 1.3: exactly 8 linear maps permute {(+-1,0),(0,+-1)}
+[ok]   (1.5) enumeration: the projective symmetries of the nine lines are exactly the 8 elements of G_8
+== Section 1: omega_4 ==
+[ok]   (1.7) expanded form of Q
+[ok]   (1.6) D is the product of the eight non-central cell forms at E=1
+[ok]   (1.8) homogeneous numerator restricted to E=1 equals Q
+[ok]   (1.8) N~/(E^2 prod l) is invariant under x -> lambda(x) x (a rational tensor on P^2)
+[ok]   (1.9) Q and D are invariant under (a,b)->(b,a) and (a,b)->(-a,b)
+== Section 2: regularity criterion (general lemmas, tested on examples) ==
+[ok]   (2.12) counterexample, first chart: (xi1 dxi2 - xi2 dxi1) dxi1^2 = (1/4) dz^2 dh
+[ok]   (2.13) counterexample, second chart: = -(1/4)h'^2 dz'^2 dh' - z' h' dz' dh'^2 - z'^2 dh'^3
+[ok]   (2.6) (X,Y,Z) = (z, zh, zh^2) = (z'h'^2, z'h', z') with z=xi1^2, h=xi2/xi1, z'=xi2^2, h'=xi1/xi2; z'=zh^2, h'=1/h
+[ok]   (2.10) chart formulas c_l = T_l/(2 zeta)^(m-l), both charts, generic coefficients, 12 cases (m,degrees) = [(2, (2,)), (3, (3,)), (4, (4,)), (5, (5,)), (3, (1,)), (4, (2,)), (5, (1,)), (2, (4,)), (3, (5,)), (3, (3, 5)), (3, (1, 3)), (4, (2, 4))]
+[ok]   (2.11) c_l = 2^(l-m) z^(l+(nu-m)/2) G~_l with G~_l polynomial in (z,h), both charts, same cases
+[ok]   (2.11) G~_0(0,h) = R_tau(1,h) (first chart) and R_tau(h',1) (second chart), same cases
+[ok]   (2.26) (xi1 dxi2 - xi2 dxi1) dxi1^4 (m=5, nu=1, R=0) = dz^4 dh/(16 z): pole of order 1
+[ok]   (2.10) again with the square-root routine: m = 3, generic coefficients of degree 3
+[ok]   (2.11) again: for nu = m = 3 the coefficient of dz^(m-l) dh^l is a polynomial divisible by z^l
+[ok]   (2.14) xi1 dxi1^3 (nu = 1, m = 3, radial contraction xi1^4 != 0) = dz^3/(8 z): a pole
+== Section 2: omega_4 along the lines ==
+[ok]   (2.15) Q at a=1 equals da^2 [3 b^2 db^2 + 4 b (1-b^2) da db + b^2 (b^2-1) da^2]
+[ok]   (2.16) Q at b=1-a, db=-da-dl equals dl^2 [6a(a-1) da^2 + 4a(a^2-1) da dl + a^2(a^2-1) dl^2]
+[ok]   (2.16) the five unsimplified coefficients displayed in Step 2
+[ok]   (2.17) chart alpha=1: Q = Q'/e^10 and D = D'/e^8, so omega_4 = Q'/(e^2 D')
+[ok]   (2.17) Q' is the homogeneous numerator at (E,alpha,beta)=(e,1,c)
+[ok]   (2.18) Q' = e^2(1-e^2)dc^4 + 3e^2(c^2+e^2-1)de^2dc^2 + 2ec(1-c^2-3e^2)de^3dc + 3e^2c^2 de^4
+[ok]   (2.18) the five unsimplified coefficients displayed in Step 4
+[ok]   (2.19) pull back by e = w^2 (de = 2w dw), then w = 0, dw = 0: dc^4/(c^2 (c^2-1)^2)
+[ok]   (2.20) kappa: Q vanishes to order exactly 1 at (a,b)=(1,0) (and 0 at a general point)
+[ok]   (2.20) d: D vanishes to order 3 at (1,0)
+[ok]   (2.21) kappa: Q' vanishes to order exactly 2 at (e,c)=(0,0) and at (0,1)
+[ok]   (2.21) d: e^2 D' vanishes to order 4 at (0,0) and at (0,1)
+[ok]   (2.25) the tensor Q vanishes at all four affine triple points and at no double point
+== Section 2: direct pull-backs of omega_4 (cross-checks of the criterion, not used by the proof) ==
+       orders in w of the coefficients of dw^(4-k) ds^k, k=0..4: corner [2, 1, 0, 1, 0] edge [2, 1, 0, 1, 0] centre [4, 1, 2, None, 0]
+[ok]   (2.22) pull-back by l = w^2 has no pole along a corner line, an edge line, the centre line
+[ok]   (2.23) pull-back at the double points (1,1) and (1,2) (w1^2, w2^2 = the two lines) is regular
+[ok]   (2.5) y_1^2 + y_2^2 = 2 y_m^2 for the three quadratic forms
+       triple point (1,0), chart 1: regular along z=0: True; orders in z of the coefficients of dz^(4-l) dh^l: [0, 1, 2, 3, 4]
+       triple point (1,0), chart 2: regular along z=0: True; orders in z of the coefficients of dz^(4-l) dh^l: [0, 1, 2, 3, 4]
+       triple point (0:1:0), chart 1: regular along z=0: True; orders in z of the coefficients of dz^(4-l) dh^l: [0, 1, 2, 3, 4]
+       triple point (0:1:0), chart 2: regular along z=0: True; orders in z of the coefficients of dz^(4-l) dh^l: [0, 1, 2, 3, 4]
+       triple point (0:1:1), chart 1: regular along z=0: True; orders in z of the coefficients of dz^(4-l) dh^l: [0, 1, 2, 3, 4]
+       triple point (0:1:1), chart 2: regular along z=0: True; orders in z of the coefficients of dz^(4-l) dh^l: [0, 1, 2, 3, 4]
+[ok]   (2.24) omega_4 at one triple point of each orbit, both charts: the reduced denominator is a non-zero constant on the whole line z=0 (regular at every point of it), orders exactly 0,1,2,3,4
+       (holomorphic at xi=0, nu) of Phi^* omega_4 at (1,0), (0:1:0), (0:1:1): [(True, 4), (True, 4), (True, 4)] ; control omega_4*(1-a) at (1,0): (True, 8)
+[ok]   (2.7) instances: Phi^* omega_4 is holomorphic at 0 with nu = 4 >= 4(kappa-d)+3m = 4 at the three points ((kappa,d) = (1,3),(2,4),(2,4)); control omega_4*(1-a): nu = 8 >= 8
+== Section 4: the web ==
+[ok]   (4.2) Q(a, ap-u; 1, p) = 2apu(p^2-1) + (u^2-1)(u^2-3p^2)
+[ok]   (4.3) C_p = (3p^2-u^2)/(u^2-1), C_u = -2pu(p^2-1)/(u^2-1)^2
+[ok]   (4.4) C_p + a C_u = -Q(a, ap-u; 1, p)/(u^2-1)^2
+[ok]   (4.5) on a vertical line a = a0: Q(a0, b; 0, 1) = a0^2 (a0^2 - 1)
+[ok]   (4.6) non-vertical linear leaves (p0,u0): b=0, b=+-1, b=+-a+-1, b=+-a+-sqrt3 (11 lines)
+[ok]   (4.7) F_c(p,u,1) = p(p^2-u^2) - c(u^2-1), i.e. F_c = 0 <=> C(p,u) = c where u^2 != 1
+[ok]   (4.8) partial derivatives of F_c = p^3 + c w^3 - u^2 (p + c w)
+[ok]   (4.9) the members with a singular point, c finite: exactly c in {0, 1, -1}
+[ok]   (4.9) the member c = infinity is w(w-u)(w+u); c = 0 is p(p-u)(p+u)
+[ok]   (4.10) c = 1: F = (p+w)(p^2 - pw + w^2 - u^2);  c = -1: F = (p-w)(p^2 + pw + w^2 - u^2)
+[ok]   (4.9) control: the member c = 2 has no singular point off p+u+2w=0
+[ok]   (4.9) control: the member c = 1/3 has no singular point off p+u+2w=0
+[ok]   (4.9) control: the member c = I has no singular point off p+u+2w=0
+[ok]   (4.9) control: the member c = -5 has no singular point off p+u+2w=0
+[ok]   (4.11) the nine points [-i:1:j] dual to the cell lines lie on every member
+[ok]   (4.12) dual of the conic u^2 = p^2 - (1) p w + w^2 is 3E^2 = 4(alpha^2 - (1) alpha beta + beta^2)
+[ok]   (4.12) dual of the conic u^2 = p^2 - (-1) p w + w^2 is 3E^2 = 4(alpha^2 - (-1) alpha beta + beta^2)
+[ok]   (5.6) parametrisation of Gamma_+ : 4(a^2 - ab + b^2) = 3
+[ok]   (5.6) hand expansion: alpha+beta = 3m(m-2n), alpha-beta = m^2+2mn-2n^2, 9m^2(m-2n)^2 + 3(m^2+2mn-2n^2)^2 = 12(m^2-mn+n^2)^2 = 3E^2 = 4(alpha^2-alpha beta+beta^2)
+[ok]   (5.6) the three quadratics have no common zero on P^1 (alpha = E - 3n^2; gcd = 1, also at n = 0)
+[ok]   (5.6) the map has degree 1: m/n = (b - 1/2)/(a - 1) on its image (projection from (1,1/2))
+[ok]   (4.13) cross-check: Q(gamma; gamma') = 0 on Gamma_+ and on Gamma_- (they are leaves)
+[ok]   (4.13) cross-check: Q = 0 on the four lines a +- b = +- sqrt 3
+[ok]   (2.25) computed: the five coefficients of Q vanish together exactly at (a,b)=(+-1,0),(0,+-1)
+[ok]   (4.14) computed: disc_p Q(a,b;1,p) = -432 a^2 b^2 D T, T = (a^2-b^2)^2 + 2(a^2+b^2) - 3
+== Section 5: genera ==
+       alpha=0                b = 3, r = 2, genus = 0, components = 64
+       beta=0                 b = 3, r = 2, genus = 0, components = 64
+       a+(1)b=(1)sqrt3        b = 7, r = 6, genus = 49, components = 4
+       a+(1)b=(-1)sqrt3       b = 7, r = 6, genus = 49, components = 4
+       a+(-1)b=(1)sqrt3       b = 7, r = 6, genus = 49, components = 4
+       a+(-1)b=(-1)sqrt3      b = 7, r = 6, genus = 49, components = 4
+       Gamma_+                b = 6, r = 3, genus = 5, components = 32
+       Gamma_-                b = 6, r = 3, genus = 5, components = 32
+       centre                 b = 4, r = 3, genus = 1, components = 16
+       corner                 b = 6, r = 5, genus = 17, components = 4
+       edge                   b = 5, r = 4, genus = 5, components = 8
+[ok]   (5.5) Tables 1-3: (b, r, genus, components) for the nine cell lines (one per orbit), the six other lines and the 2 conics
+[ok]   (5.7) the nine cell forms on Gamma_+ : six squares and three forms with two simple roots
+[ok]   (5.7) the three non-square forms have non-zero discriminant and pairwise non-zero resultant
+[ok]   (5.4) on a+b=sqrt3 (a=t): the forms with i=j are constants, the six others vanish at six distinct t
+[ok]   (5.1) 2g-2 = 2^r(-2) + b 2^(r-1)  <=>  g = 1 + 2^(r-2)(b-4), for r = 1..8, b = 0..12
+# matches

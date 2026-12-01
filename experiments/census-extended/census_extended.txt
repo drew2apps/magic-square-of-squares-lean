@@ -1,0 +1,44 @@
+Extended census table (experiment, not counted; written by an AI model (x9k), not read by a person)
+rows: 21598; transcript problems: 0
+1000<m<=9000: 14146
+  Demjanenko-Manin   conditional          138
+  L-value            conditional          11
+  L-value            conditions removed   12
+  class              conditions removed   11712
+  rank 0             conditions removed   173
+  repository route   conditional          9
+  second descent     conditional          9
+  second descent     conditions removed   2059
+  special            conditional          21
+  special            conditions removed   2
+11000<m<=14000 (degenerate types): 916
+  Demjanenko-Manin   conditional          39
+  open               open (closure elsewhere) 6
+  rank 0             conditions removed   62
+  second descent     conditional          3
+  second descent     conditions removed   800
+  special            conditional          6
+9000<m<=11000: 6536
+  Demjanenko-Manin   conditional          37
+  class              conditions removed   5924
+  rank 0             conditions removed   58
+  second descent     conditional          3
+  second descent     conditions removed   511
+  special            conditional          3
+curves (range, claim, verdict):
+  9000_11000 rank0 open: 3
+  9000_11000 rank0 rank0: 495
+  9000_11000 rank1gen open: 1
+  9000_11000 rank1gen rank1: 27
+  9000_11000 rank1gen retired: 9
+  g3 rank0 open: 3
+  g3 rank0 rank0: 750
+  g3 rank1gen rank1: 30
+  g3 rank1gen retired: 10
+  le9000 rank0 open: 16
+  le9000 rank0 rank0: 1967
+  le9000 rank1gen open: 5
+  le9000 rank1gen rank1: 119
+  le9000 rank1gen retired: 42
+ratios with a condition left: 285
+case-split route curves: 22 of 22 rank 0 by Magma (routes/route_curves.json); (18713,3617) Cassels-Tate curves: [0, 1, 5, 6] rank 0 (routes/ct_curves_18713.json); model problems: 0

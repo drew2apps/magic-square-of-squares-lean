@@ -1,0 +1,20 @@
+model of curve 0 changed (in process)                                                                caught
+results of curve 0 removed (in process)                                                              caught
+#Sel2 of curve 0 doubled (in process)                                                                caught
+a result moved to an id that was not sent (in process)                                               caught
+F1  I record of id 45 removed [refused by the check]                                                 caught
+F1b I record of id 45 removed, outputs rewritten (--write) [no rank-0 claim for curve 45 after --write] caught
+F2  the isogenous model sent for id 45 changed [refused by the check]                                caught
+F3  program text changed (x9k_3 prints #E[2] twice) [refused by the check]                           caught
+F4  saturation bound 200 in the program, 2000 printed [refused by the check]                         caught
+F5  a truncated TPID record (P 6 0) [refused by the check]                                           caught
+F6  M/I records of id 45 moved into the block of id 60 [refused by the check]                        caught
+F7  verbose bound of id 45 says <= 2, M line says 0 [refused by the check]                           caught
+F8  curves.jsonl: curve 0 assigned to another row [refused by the check]                             caught
+F9  F8, outputs rewritten (--write) [refused (row check)]                                            caught
+F10 other_closures.json text falsified [refused by the check]                                        caught
+F10b F10, outputs rewritten (--write) [the falsified text is not in the outputs after --write]       caught
+F11 route record RT 7: bound 1 [refused by the check]                                                caught
+F12 I record with another k than its MI block [refused by the check]                                 caught
+F13 CTR 0 of (18713,3617) changed to [0, 2] [refused by the check]                                   caught
+# 19 of 19 caught

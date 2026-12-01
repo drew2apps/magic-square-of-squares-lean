@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Written by an AI model (d18, run 18), not read by a person.
+"""Written by an AI model (d18, run 18; the column "closing curve" and the second programs of run 18 added by h18),
+not read by a person.
 
 The census table: docs/CENSUS_TABLE.md, one row for each of the 425 pairs of the census of edge ratios m <= 1000, so
 that a reader can check the census without trusting the prose.  Every cell is read from the repository's own files
@@ -18,7 +19,10 @@ that a reader can check the census without trusting the prose.  Every cell is re
   * the programs: dm_evidence.txt (the run pair, the curve, `upper=magma`), magma_check.txt (Magma's bound for every
     line), magma_raw.txt (which of those answers are kept verbatim), eclib_check.txt (the E04 lines eclib did not
     reach), census_lvalue_identify.txt (the 19 rank-0 closures by L(E,1)), rank_indep_heights.txt (where the rank 1 of
-    each curve of F0*F8*GL comes from), rank_fisher_theta4*.txt (Fisher's Theta_4, tier C), dm4_log.jsonl.
+    each curve of F0*F8*GL comes from), rank_fisher_theta4*.txt (Fisher's Theta_4, tier C), dm4_log.jsonl;
+  * (h18) the closing curve of each computation-only closure: the row numbers of scripts/g1_full/closing_curves_192.tsv;
+    the second programs of run 18: experiments/census_second_program/second_program.tsv (written by
+    check_second_program.py from the verbatim Magma transcript, the own 2-descent and the exact L-values).
 
 It checks its totals against scripts/check_counts_data.json and against the census sentence of README.md (268 / 122 +
 18 / 6 / 2 / 9; 233 with Lean, 192 on computations only), and stops with an error if one differs.
@@ -262,6 +266,38 @@ def lvalue_pairs(root):
     return out
 
 
+def closing_rows(root):
+    """(h18) pair -> the row numbers of scripts/g1_full/closing_curves_192.tsv"""
+    out = {}
+    for line in read(root, f'{G1}/closing_curves_192.tsv').split('\n'):
+        f = line.split('\t')
+        if line.startswith('#') or len(f) < 6 or f[0] == 'row':
+            continue
+        out.setdefault((int(f[1]), int(f[2])), []).append(int(f[0]))
+    return out
+
+
+def second_h18(root):
+    """(h18) pair -> (method, the second programs of run 18), from experiments/census_second_program/second_program.tsv"""
+    out = {}
+    for line in read(root, 'experiments/census_second_program/second_program.tsv').split('\n'):
+        f = line.split('\t')
+        if line.startswith('#') or len(f) != 3:
+            continue
+        m, n = map(int, f[0].split(','))
+        out[(m, n)] = (f[1], f[2])
+    return out
+
+
+def rows_text(rs):
+    rs = sorted(rs)
+    if len(rs) == 1:
+        return f'row {rs[0]}'
+    if rs == list(range(rs[0], rs[-1] + 1)):
+        return f'rows {rs[0]}–{rs[-1]}'
+    return 'rows ' + ', '.join(map(str, rs))
+
+
 # --------------------------------------------------------------------------------------------------- the table
 NINE = {
     (195, 28): ('NoMSS195Census', ['no_mss_195_28_census'], 'lean_rank/LeanRank/NoMSS195Census.lean'),
@@ -293,6 +329,8 @@ def build(root):
     dm4x = {tuple(json.loads(l)['pair']) for l in read(root, f'{G1}/dm4_cross.jsonl').split('\n') if l.strip()}
     if len(dm4x) != 43:
         die('dm4_cross.jsonl: not 43 pairs')
+    ccrows = closing_rows(root)
+    sec = second_h18(root)
     for p in lval:
         if method.get(p) != 'rank0':
             die(f'{p}: an L(E,1) closure that is not in the row of rank 0')
@@ -364,6 +402,10 @@ def build(root):
                 files = '`global.py` (not in `open_pairs_1000.txt`)'
                 prog = 'PARI `ellrank`'
                 second = 'none recorded'
+                if p in sec:
+                    if sec[p][0] != 'rank 0 (ellrank)':
+                        die(f'second_program.tsv: {p} is not a rank-0 closure by ellrank')
+                    second = sec[p][1]
             if p in cc or p in rows:
                 second += '; rank 0 also in Lean'
         elif k == 'dm_three_curves':
@@ -373,7 +415,9 @@ def build(root):
             meth = f'Demjanenko–Manin, `{curve}` of ({pq(run)})'
             files = f'`{script}`; `dm_evidence.txt`'
             prog = 'Sage, PARI, eclib'
+            h18 = sec.get(p, ('', ''))[1]
             mg = ('verbatim in `magma_raw.txt`' if verbatim.get((curve,) + run)
+                  else 'verbatim in `magma_h18_raw.txt`' if h18.startswith('Magma (h18, verbatim): rank ≤ 1')
                   else 'parsed answer only, `magma_check.txt`')
             parts = []
             if e['upper_magma']:
@@ -390,6 +434,8 @@ def build(root):
                 parts.append('eclib: no bound' if p in eclib_none else 'eclib rank ≤ 1')
             if p in dm4x:
                 parts.append('closed again by four points (`dm4_cross.jsonl`)')
+            if h18.startswith('Magma (h18, verbatim): rank ≤ 1, '):
+                parts.append('Magma (run 18): ' + h18[len('Magma (h18, verbatim): rank ≤ 1, '):])
             second = '; '.join(parts)
         elif k == 'sigma18':
             run = p if p in sigp else partner(*p)
@@ -411,7 +457,7 @@ def build(root):
             meth = f'four points on `E0L` of rank {rk}'
             files = '`dm4.py`; `dm4_log.jsonl`; `docs/FOUR_POINTS.md`'
             prog = 'PARI, Sage'
-            second = 'none recorded'
+            second = sec[p][1] if p in sec and sec[p][1].startswith('Magma (h18') else 'none recorded'
         elif k == 'two_cover':
             meth = 'two-cover descent, genus 2'
             files = '`scripts/gauss_descent/magma_twocover_raw.txt`'
@@ -429,7 +475,10 @@ def build(root):
         else:
             die(f'{p}: open')
         tally[(k, tier)] = tally.get((k, tier), 0) + 1
-        out_rows.append(f'| {idx} | {m} | {n} | {typ} | {meth} | {files} | {"; ".join(lean) if lean else "—"} | {tier} '
+        if (tier == 'computation only') != (p in ccrows):
+            die(f'{p}: closing_curves_192.tsv does not list exactly the computation-only pairs')
+        ccol = rows_text(ccrows[p]) if p in ccrows else '—'
+        out_rows.append(f'| {idx} | {m} | {n} | {typ} | {meth} | {files} | {ccol} | {"; ".join(lean) if lean else "—"} | {tier} '
                         f'| {prog} | {second} |')
     return D, census, tally, out_rows
 
@@ -495,8 +544,12 @@ def render(root):
     L.append('- **method**: how the census closes the pair (tier B, `LEDGER.md`), with the run pair (the pair or its partner '
              '`(m + n) : (m − n)`, halved when both are even) where the curve was computed. The 268 of rank 0 are the pairs '
              'that `scripts/g1_full/open_pairs_1000.txt` does not list; the curve that closes each is reproduced by '
-             '`global.py` and is not recorded per pair in a file, except for the 19 closed by `L(E,1) ≠ 0`.')
+             '`global.py` (by `census_lvalue_identify.py` for the 19 closed by `L(E,1) ≠ 0`).')
     L.append('- **files**: the program and its committed output (paths under `scripts/g1_full/` unless given in full).')
+    L.append('- **closing curve** (computation-only rows): the rows of `scripts/g1_full/closing_curves_192.tsv` (run 18) '
+             'that give the curve or curves on which the tier-B step was computed: Weierstrass coefficients, the run pair, the '
+             'map from the census pair, the method; written by `closing_curves_192.py --write` and checked by it without '
+             'arguments (pure Python: every model rebuilt from `(m, n)`).')
     L.append('- **Lean**: the kernel-checked theorems that exclude the ratio for a magic square of squares. '
              '`IsMSS.ratio_ne_of_coverDescent` (main library, `MagicSquareOfSquares/CoverDescentTable.lean`) assumes '
              '`b ≠ d`, `h + f ≠ 0` and states `(b + d)·n ≠ (h + f)·m`; `CensusClosureMSS.no_mss_*` and the batch theorems '
@@ -507,13 +560,20 @@ def render(root):
              'split of `LEDGER.md` ("What the 425 closures rest on").')
     L.append('- **computed by**, **second program**: the software of the tier-B step and what else computed the same bound '
              '(the rank bound or the `L`-value): Magma\'s `TwoPowerIsogenyDescentRankBound` through the public calculator '
-             '(answers in `magma_check.txt`; kept verbatim in `magma_raw.txt` for 42 of the 88 curves), eclib for the `E04` '
+             '(answers in `magma_check.txt`; kept verbatim in `magma_raw.txt` for 42 of the 88 curves and, since run 18, in '
+             '`experiments/census_second_program/magma_h18_raw.txt` for others), eclib for the `E04` '
              'lines (`eclib_check.txt`), the exact scripts `rank_indep.py`, `census_lvalue_exact.py`, Fisher\'s `Θ₄` '
-             '(`rank_fisher_theta4*.py`, tier C). "none recorded" means that no second program\'s output is committed for '
+             '(`rank_fisher_theta4*.py`, tier C); since run 18 (`experiments/census_second_program/`, its README): for the '
+             'rank-0 closures by `ellrank`, Magma\'s rank 0 by a descent (verbatim), the torsion step and `L(E,1) > 0` '
+             'without PARI (given modularity and Kolyvagin), and an own exact 2-descent finding `dim Sel² ≥ 4` on every curve '
+             'with full rational 2-torsion of the class; '
+             'for the curves of Demjanenko–Manin, Magma\'s saturation of the census generator at the primes ≤ 50 and its '
+             '`MordellWeilGroup` where it finished; for four points, Magma\'s rank bound, height pairing matrix and '
+             'saturation. "none recorded" means that no second program\'s output is committed for '
              'that step. For the nine, the routes the census does not count.')
     L.append('')
-    L.append('| # | m | n | type | method | files | Lean | tier | computed by | second program |')
-    L.append('|---|---|---|---|---|---|---|---|---|---|')
+    L.append('| # | m | n | type | method | files | closing curve | Lean | tier | computed by | second program |')
+    L.append('|---|---|---|---|---|---|---|---|---|---|---|')
     L += rows
     L.append('')
     return '\n'.join(L)

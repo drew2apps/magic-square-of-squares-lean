@@ -1,0 +1,5 @@
+Written by an AI model, not read by a person.
+m = 4: dim H_m (reviewed solver) = 6; first-principles polar conditions at 8 nodes: 128 polynomials in h, rank 5; regular dimension = 1; expected (dim H, regular) = (6, 1)   [1s]
+m = 6: dim H_m (reviewed solver) = 10; first-principles polar conditions at 8 nodes: 264 polynomials in h, rank 10; regular dimension = 0; expected (dim H, regular) = (10, 0)   [8s]
+m = 8: dim H_m (reviewed solver) = 33; first-principles polar conditions at 8 nodes: 448 polynomials in h, rank 32; regular dimension = 1; expected (dim H, regular) = (33, 1)   [70s]
+# matches

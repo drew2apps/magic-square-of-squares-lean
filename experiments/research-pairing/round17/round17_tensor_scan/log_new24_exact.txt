@@ -1,0 +1,22 @@
+Written by an AI model, not read by a person.
+PARI stack size set to 1800000000 bytes, maximum size set to 1800003584
+pp_1: 650 exact conditions in 26 charts, violated: 0; centre line: coefficient of ds^24 at t = 0 is a constant times (s^3-s)^12/(s^3-s)^24: True; zero on the lift of x = y: True; zero on the lift of the line at infinity: True
+pp_2: 650 exact conditions in 26 charts, violated: 0; centre line: coefficient of ds^24 at t = 0 is a constant times (s^3-s)^12/(s^3-s)^24: True; zero on the lift of x = y: True; zero on the lift of the line at infinity: True
+pp_3: 650 exact conditions in 26 charts, violated: 0; centre line: coefficient of ds^24 at t = 0 is a constant times (s^3-s)^12/(s^3-s)^24: True; zero on the lift of x = y: True; zero on the lift of the line at infinity: True
+pp_4: 650 exact conditions in 26 charts, violated: 0; centre line: coefficient of ds^24 at t = 0 is a constant times (s^3-s)^12/(s^3-s)^24: True; zero on the lift of x = y: True; zero on the lift of the line at infinity: True
+pp_5: 650 exact conditions in 26 charts, violated: 0; centre line: coefficient of ds^24 at t = 0 is a constant times (s^3-s)^12/(s^3-s)^24: True; zero on the lift of x = y: True; zero on the lift of the line at infinity: True
+pp_6: 650 exact conditions in 26 charts, violated: 0; centre line: coefficient of ds^24 at t = 0 is a constant times (s^3-s)^12/(s^3-s)^24: True; zero on the lift of x = y: True; zero on the lift of the line at infinity: True
+pp_7: 650 exact conditions in 26 charts, violated: 0; centre line: coefficient of ds^24 at t = 0 is a constant times (s^3-s)^12/(s^3-s)^24: True; zero on the lift of x = y: True; zero on the lift of the line at infinity: True
+pp_8: 650 exact conditions in 26 charts, violated: 0; centre line: coefficient of ds^24 at t = 0 is a constant times (s^3-s)^12/(s^3-s)^24: True; zero on the lift of x = y: True; zero on the lift of the line at infinity: True
+pp_9: 650 exact conditions in 26 charts, violated: 0; centre line: coefficient of ds^24 at t = 0 is a constant times (s^3-s)^12/(s^3-s)^24: True; zero on the lift of x = y: True; zero on the lift of the line at infinity: True
+mm_1: 650 exact conditions in 26 charts, violated: 0; centre line: coefficient of ds^24 at t = 0 is a constant times (s^3-s)^12/(s^3-s)^24: True; zero on the lift of x = y: True; zero on the lift of the line at infinity: True
+mm_2: 650 exact conditions in 26 charts, violated: 0; centre line: coefficient of ds^24 at t = 0 is a constant times (s^3-s)^12/(s^3-s)^24: True; zero on the lift of x = y: True; zero on the lift of the line at infinity: True
+mm_3: 650 exact conditions in 26 charts, violated: 0; centre line: coefficient of ds^24 at t = 0 is a constant times (s^3-s)^12/(s^3-s)^24: True; zero on the lift of x = y: True; zero on the lift of the line at infinity: True
+negative control (pp_1 with x^5 y^6 added to the numerator A_12): violated: yes
+pp_1..pp_9 are linearly independent (determinant of their values at 9 points of the tangent bundle is not zero): True
+omega_4^6 = sum_j c_j pp_j exactly (identity of polynomials in x, y, dx, dy): True; c = ['1', '0', '0', '0', '0', '0', '0', '0', '0']
+omega_4*eta_20 = sum_j c_j pp_j exactly (identity of polynomials in x, y, dx, dy): True; c = ['31098620572515490284', '-3477480364301', '4308350179882', '364960703437', '-2798517710192', '1310395851098', '-6730499336086', '5177827610257', '-1588351128318']
+a basis of the eigenspace (+,+): omega_4^6, omega_4*eta_20 and the complement ['pp_2', 'pp_3', 'pp_4', 'pp_5', 'pp_6', 'pp_7', 'pp_8']
+centre line, constants relative to omega_4^6 (value of tensor/omega_4^6 on the lifts of the curves over x + y = 0): omega_4*eta_20: -70108146911061867127; pp_1: 1; pp_2: 12911057; pp_3: -8738837; pp_4: 13456105; pp_5: 21209882; pp_6: 1666863; pp_7: -19816725; pp_8: -15092479; pp_9: 13616649; mm_1: 0; mm_2: 0; mm_3: 0
+tensors of the 12-dimensional space vanishing on the lift of the centre line: dimension 11, basis: omega_4*eta_20 - (-70108146911061867127)*omega_4^6; pp_2 - (12911057)*omega_4^6; pp_3 - (-8738837)*omega_4^6; pp_4 - (13456105)*omega_4^6; pp_5 - (21209882)*omega_4^6; pp_6 - (1666863)*omega_4^6; pp_7 - (-19816725)*omega_4^6; pp_8 - (-15092479)*omega_4^6; mm_1; mm_2; mm_3
+# matches

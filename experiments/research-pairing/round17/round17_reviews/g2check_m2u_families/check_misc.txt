@@ -1,0 +1,22 @@
+Written by an AI model, not read by a person.
+A. auxiliary curves
+   Y^2 = X(X^2-6X+1)      conductor 32; ellrank bounds [0, 0]; analytic rank 0, L(E,1) = 0.655514; torsion [2]
+   Y^2 = W(W^2+6W+1)      conductor 32; ellrank bounds [0, 0]; analytic rank 0, L(E,1) = 0.655514; torsion [4]
+   Y^2 = X^3+2X^2-X       conductor 128; ellrank bounds [0, 0]; analytic rank 0, L(E,1) = 1.427105; torsion [2]
+   Y^2 = X(X-1)(X-4)      conductor 48; ellrank bounds [0, 0]; analytic rank 0, L(E,1) = 0.842875; torsion [2, 2]
+B. class of R = (mn, mA, nA) and not a torsion class: 8156 twice-square ratios (r <= 200), exact
+C. elltors = (Z/2)^2 at 5224 curves (every 7th pair, r <= 300), failures 0; order-3 lemma (converse direction) on 1919 (c,t)
+D. K at the small curves
+   sq (2,1): B = 23.5046, U = 22.1546, 2 log c = 17.7637, hhat = 1.718793, K = 36.900 (< 48: True)
+   tw (2,1): B = 30.0124, U = 27.9087, 2 log c = 16.9940, hhat = 3.887648, K = 19.270 (< 24: True)
+   tw (3,2): B = 41.9355, U = 38.9045, 2 log c = 32.1489, hhat = 5.649794, K = 19.999 (< 24: True)
+   tw (4,1): B = 45.6698, U = 42.3576, 2 log c = 34.4311, hhat = 6.258719, K = 19.566 (< 24: True)
+E. sq: alpha in [0.000000, 0.231049] (max at (38, 5)) on 761 curves; claimed range [0, 0.23105]: inside
+E. tw: alpha in [0.000609, 0.693147] (max at (5741, 2378)) on 761 curves; claimed range [0, 0.69315]: inside
+F. reduction at 2 of E^(D), all pairs r <= 400 (64990 curves): (Kodaira code, c_2) counts
+   sq, rs = 2 mod 4: [((-12, 4), 16246)]
+   sq, 4 | rs: [((-40, 4), 200), ((-36, 4), 333), ((-32, 4), 493), ((-28, 4), 979), ((-24, 4), 2112), ((-20, 4), 4071), ((-16, 4), 8061)]
+   tw: [((-6, 4), 10866), ((3, 2), 21629)]
+   multiplicative at 2: 0; 3 | c_2: 0; scaling u at 2 (from elllocalred): [(('sq', '1'), 32495), (('tw', '1'), 32495)]
+   P(mu) on 10,001 exact grid points of [1/2, 1]: minimum 1/256 (claimed >= 1/256)
+# matches

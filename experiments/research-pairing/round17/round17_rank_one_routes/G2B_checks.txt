@@ -1,0 +1,39 @@
+Written by an AI model, not read by a person.
+C1 V : -U <= h(X(jG)) - j^2 hhat(G) <= B at 96 of 96 (pairs x j); max (h - hhat)/B = 0.17, max (hhat - h)/U = 0.39
+C1 W : -U <= h(X(jG)) - j^2 hhat(G) <= B at 96 of 96 (pairs x j); max (h - hhat)/B = 0.18, max (hhat - h)/U = 0.33
+C1 B+: -U <= h(X(jG)) - j^2 hhat(G) <= B at 96 of 96 (pairs x j); max (h - hhat)/B = 0.20, max (hhat - h)/U = 0.22
+C1 B-: -U <= h(X(jG)) - j^2 hhat(G) <= B at 96 of 96 (pairs x j); max (h - hhat)/B = 0.22, max (hhat - h)/U = 0.22
+C1 D : -U <= h(X(jG)) - j^2 hhat(G) <= B at 96 of 96 (pairs x j); max (h - hhat)/B = 0.27, max (hhat - h)/U = 0.07
+C2 V : the two abscissas and the relation at 12 of 12 (ratio, t)
+C2 W : the two abscissas and the relation at 12 of 12 (ratio, t)
+C2 B+: the two abscissas and the relation at 12 of 12 (ratio, t)
+C2 B-: the two abscissas and the relation at 12 of 12 (ratio, t)
+C2 D : the two abscissas and the relation at 12 of 12 (ratio, t)
+C3 trend: route, pair, hhat(section)/log M, (B + U + rel)/log M, K
+C3 V  (   12,    7): 2.250  26.33  K = 11.704
+C3 V  (  120,   71): 2.131  24.28  K = 11.393
+C3 V  ( 1001,  500): 2.082  23.35  K = 11.219
+C3 V  ( 5001, 2000): 2.058  22.95  K = 11.151
+C3 V  (30001,    4): 2.008  22.86  K = 11.383
+C3 W  (   12,    7): 2.090  27.12  K = 3.245
+C3 W  (  120,   71): 2.049  24.67  K = 3.010
+C3 W  ( 1001,  500): 2.015  23.77  K = 2.948
+C3 W  ( 5001, 2000): 1.995  23.35  K = 2.926
+C3 W  (30001,    4): 2.000  22.72  K = 2.840
+C3 B+ (   12,    7): 6.027  84.46  K = 14.014
+C3 B+ (  120,   71): 5.695  81.44  K = 14.300
+C3 B+ ( 1001,  500): 5.567  79.59  K = 14.296
+C3 B+ ( 5001, 2000): 5.501  78.14  K = 14.203
+C3 B+ (30001,    4): 5.349  78.72  K = 14.717
+C3 B- (   12,    7): 5.739  86.92  K = 15.145
+C3 B- (  120,   71): 5.548  82.66  K = 14.899
+C3 B- ( 1001,  500): 5.452  80.56  K = 14.776
+C3 B- ( 5001, 2000): 5.407  80.03  K = 14.802
+C3 B- (30001,    4): 5.349  78.72  K = 14.717
+C3 D  (   12,    7): 4.348  72.12  K = 16.586
+C3 D  (  120,   71): 4.182  68.26  K = 16.320
+C3 D  ( 1001,  500): 4.112  66.39  K = 16.146
+C3 D  ( 5001, 2000): 4.075  65.89  K = 16.168
+C3 D  (30001,    4): 4.000  59.85  K = 14.962
+C4 V: classes (2, 2 F0, F4) and (2, F4, 2 F8) at 9 of 9 (ratio, t)
+# matches

@@ -1,0 +1,8 @@
+Written by an AI model, not read by a person.
+(a) Jacobian of y^2 = F0 L over Q(T): Y^2 = X^3 - 27 I X - 27 J; number of roots in Q(T): 3
+    Jacobian isomorphic over Q(T) to the E_mix model: True
+    a 2-isogenous curve of the Jacobian is isomorphic over Q(T) to the E_mix model: False
+(b) root numbers at (90,17): {'V': 1, 'W': 1, 'E+': 1, 'E-': 1, 'D': 1, 'EaS': 1, 'EaT': 1, 'Mix': 1}  all +1: True
+(c) 864 points tested; violations of -U <= h(X) - hhat <= B: 0; largest (h - hhat)/B per route: {'V': 0.555, 'W': 0.38, 'E+': 0.48, 'E-': 0.486, 'D': 0.442}; largest (hhat - h)/U: {'V': 0.39, 'W': 0.207, 'E+': 0.223, 'E-': 0.219, 'D': 0.048}
+(d) torsion of V over the pairs with r <= 60: {(2, 2): 737}; of W: {(4, 2): 737}
+# matches

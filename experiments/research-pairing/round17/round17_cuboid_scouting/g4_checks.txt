@@ -1,0 +1,58 @@
+Written by an AI model, not read by a person.
+seven lines: 3 points on exactly two lines, 6 on exactly three, 0 on four or more
+ok      3 double points and 6 triple points
+special points on each line: [3, 3, 3, 4, 4, 4, 3]
+orbifold pair (P^2, half the seven lines): c_1^2 = 1/4, c_2 = e_orb = 1/8
+ok      c_1^2 = 1/4 and e_orb = 1/8
+ok      nodes: 6 triple points x 64/8 = 48
+ok      64 c_1^2 = K^2 = 16
+ok      64 e_orb = c_2 - (3/2) nodes = 80 - 72
+ok      orbifold c_1^2 = 2 c_2 (the proportionality of a quotient of a product of curves)
+leading coefficients of m^3: orbifold 4/3; resolution, lower bound chi+chi_1: -32/9; orbifold minus 11/108 per node: -32/9
+ok      resolution count is negative: -32/9
+ok      a^2+b^2+c^2 = g^2
+ok      a^2+b^2 = t t'
+ok      a^2+c^2 = (t^2+1)(t'^2+1)/4
+ok      b^2+c^2 = (t^2-1)(t'^2-1)/4
+ok      the curve t' = t is b = 0
+ok      the curve t' = -t is a = 0
+ok      the curve t' = 1/t is c = 0
+ok      the curve t' = -1/t is g = 0
+ok      sum_S h_1(S) = 5 = genus of X(8)
+ok      sum_S h_j(S) = 4(2j-1) for j = 2..12
+ m | D_orb(m) all 8 characters | of which mixed types | trivial character, mixed | orbifold chi
+ 1 |     0 |     0 |    0 |    -16
+ 2 |    13 |     7 |    0 |      8
+ 3 |     8 |     6 |    0 |    -32
+ 4 |    68 |    58 |    9 |     40
+ 5 |    80 |    74 |    6 |     16
+ 6 |   220 |   206 |   31 |    168
+ 7 |   280 |   270 |   28 |    192
+ 8 |   532 |   514 |   73 |    456
+ 9 |   672 |   658 |   74 |    560
+10 |  1068 |  1046 |  143 |    968
+ok      D_orb(2) = 13 (the dimension found by Bruin-Thomas-Varilly-Alvarado, as read)
+ok      D_orb(1) = 0, D_orb(3) = 8, D_orb(4) = 68
+ok      chi_orb(0) = 8 = chi(O)
+ok      D_orb(m) >= chi_orb(m) for m = 3..40
+ok      leading term of D_orb is (4/3) m^3 (checked as D(300)/300^3 within 2 per cent)
+m = 2, d = 0: regular homogeneous tensors: dim 0; u^1 * P' : dim 0; contained: True
+m = 3, d = 1: regular homogeneous tensors: dim 3; u^1 * P' : dim 3; contained: True
+m = 4, d = 0: regular homogeneous tensors: dim 0; u^2 * P' : dim 0; contained: True
+m = 4, d = 2: regular homogeneous tensors: dim 8; u^1 * P' : dim 8; contained: True
+m = 5, d = 1: regular homogeneous tensors: dim 0; u^2 * P' : dim 0; contained: True
+m = 5, d = 3: regular homogeneous tensors: dim 15; u^1 * P' : dim 15; contained: True
+m = 6, d = 0: regular homogeneous tensors: dim 0; u^3 * P' : dim 0; contained: True
+m = 6, d = 2: regular homogeneous tensors: dim 5; u^2 * P' : dim 5; contained: True
+m = 6, d = 4: regular homogeneous tensors: dim 24; u^1 * P' : dim 24; contained: True
+m = 7, d = 1: regular homogeneous tensors: dim 0; u^3 * P' : dim 0; contained: True
+m = 7, d = 3: regular homogeneous tensors: dim 12; u^2 * P' : dim 12; contained: True
+m = 7, d = 5: regular homogeneous tensors: dim 35; u^1 * P' : dim 35; contained: True
+ok      node criterion G4-N on 12 cases (m, d), m <= 7
+conditions per node at m = 600 divided by m^3: 0.102362 (11/108 = 0.101852)
+ok      conditions per node ~ (11/108) m^3 (within 1 per cent at m = 600)
+ok      12 special points of P^1 x P^1
+rank of the 48 x 9 matrix of singularity conditions: 9
+ok      no non-zero (2,2)-form is singular at the 12 special points
+ok      each special point lies on exactly 2 of the 4 curves t' = t, -t, 1/t, -1/t
+# matches

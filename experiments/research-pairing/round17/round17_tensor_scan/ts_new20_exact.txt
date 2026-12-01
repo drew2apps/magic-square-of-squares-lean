@@ -1,0 +1,9 @@
+Written by an AI model, not read by a person.
+row1: 483 exact conditions in 23 charts, violated: 0
+eta20: 483 exact conditions in 23 charts, violated: 0
+negative control (eta20 with x^5 y^6 added to the numerator A_10): violated: yes
+restrictions to the centre line x + y = 0: the coefficients of ds^20 at t = 0 are constants times (s^3 - s)^10 / (s^3 - s)^20 for row1 and for eta20: True, True; their ratio eta20/row1 is a constant: True; value -70108146911061867127
+restriction to the tangent lift of the line x = y (alpha = 0): identically zero for row1: True, for eta20: True; control, the general line y = 2x + 3: identically zero: False, False
+omega_4 pulled back to the chart is N4/[(x^3-x)(y^3-y)((x+y)^3-4(x+y))]^2 with a polynomial N4: True; row1 and eta20 are linearly independent (their values at two points of the tangent bundle have a non-zero determinant): True; (omega_4)^5 = c1*row1 + c2*eta20 exactly (identity of polynomials in x, y, dx, dy), with c1 = 1, c2 = 0: True; c1 != 0, so eta20 is not a multiple of (omega_4)^5: True
+the function eta20/row1 on the tangent bundle takes the same value at a point and at its images under alpha <-> beta, alpha -> -alpha, beta -> -beta, at 4 points (tested, exact arithmetic): True
+# matches

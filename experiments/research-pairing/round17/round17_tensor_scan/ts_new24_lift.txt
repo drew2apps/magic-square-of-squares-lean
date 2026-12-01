@@ -1,0 +1,7 @@
+Written by an AI model, not read by a person.
+pp: dimension 9 modulo each of the 5 primes ['67108763', '67108757', '67108739', '67108753r', '67108859'], same pivots; lift from the first 4 (product of 104 bits), LLL on 59 coordinates; entries of the 9 integer vectors: at most [44, 66, 66, 66, 66, 66, 66, 66, 67] bits; non-zero coordinates: [6059, 9215, 9215, 9215, 9215, 9215, 9215, 9215, 9215]; reduction modulo the unused prime 67108859 (a full computation) lies in the space computed for it: True
+pm: not treated in this run
+mp: not treated in this run
+mm: dimension 3 modulo each of the 6 primes ['67108859', '67108757', '67108753r', '67108747r', '67108729r', '67108763'], same pivots; lift from the first 5 (product of 130 bits), LLL on 53 coordinates; entries of the 3 integer vectors: at most [102, 102, 102] bits; non-zero coordinates: [9174, 9174, 9174]; reduction modulo the unused prime 67108763 (a full computation) lies in the space computed for it: True
+status: {'pp': 'lifted', 'pm': 'not lifted', 'mp': 'not lifted', 'mm': 'lifted'}; new24_exact.json written with 12 tensors; SHA-256 5f7b4a7c29d571491b01251af45932cadddef6e846efffbf7fbd4de9ff0639f5
+# matches

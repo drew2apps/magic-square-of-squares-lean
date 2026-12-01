@@ -1,0 +1,41 @@
+Written by an AI model, not read by a person.
+A. the exact criterion at a node, by linear algebra
+   (m, nu) with 1 <= m <= 9, nu < m, nu = m mod 2: 20 cases; regular space = theta^k * (tensors of degree m-k with coefficients of degree nu-k) in 20 of 20
+   [ok] criterion confirmed in all cases
+   in particular: no regular tensor at all in weight nu < m/3; the erratum's example (m, nu) = (3, 1) is theta * dxi1^2
+B. the number c(m) of conditions per node
+   m: c(m) = 1: 0, 2: 3, 3: 5, 4: 12, 5: 21, 6: 34, 7: 49, 8: 75, 9: 98, 10: 134, 11: 174, 12: 222
+   c(m) + chi^1_BTV(m) = (m+1)(2m^2+4m-1)/8 + (-1)^m (m+1)/8 for 298 of 298 values 3 <= m <= 300
+   [ok] agreement with the formula of Bruin-Thomas-Varilly-Alvarado for every 3 <= m <= 300
+   c(m)/m^3 at m = 3000: 0.101954; 11/108 = 0.101852
+C. forced sections on V~ (K^2 = 576, c_2 = 768, 256 nodes; H^2 = 256, K.H = 384)
+   [ok] chi_orb(m) = 32 m^3 - 192 m^2 - 144 m + 80 + 32 (-1)^m (m+1) for m <= 100
+   [ok] chi_orb(0) = 1 + p_g = 112
+   [ok] L0(m) = chi(V~, S^m Omega) + 256 chi^1_BTV(m) for 3 <= m <= 300
+   known h^0 of the tensors regular on the smooth locus, all characters (retest p18): m = 2..9: 0, 1, 16, 12, 226, 1076, 3626, 6880
+   chi_orb(m), m = 2..9: [-624, -1344, -1360, -1632, -560, 384, 3312, 6240]  256 c(m): [768, 1280, 3072, 5376, 8704, 12544, 19200, 25088]
+   L0(m) > 0 first at m = 47: L0 = 8448; L0(46) = -1968; positive for all 47 <= m < 2000: True
+   [ok] first m with a forced section of S^m Omega is 47, with h^0 >= 8448 (the numbers in Bruin-Thomas-Varilly-Alvarado, section 1.4.2, as read)
+   L1(m) >= 1 first at m = 79: L1 = 35328; L1(78) = -1648; positive for all 79 <= m < 2000: True; L1 >= 2 first at m = 79
+      m = 79: L0 = 1223168, L1 = 35328, chi_orb = 14565120, chi_orb/256 = 56895 per character on average; bound H.C <= 128 m (3m - 4) = 2356096 from two sections of S^m Omega(-H) without common component
+      m = 80: L0 = 1287792, L1 = 69552, chi_orb = 15146352, chi_orb/256 = 59165 per character on average; bound H.C <= 128 m (3m - 4) = 2416640 from two sections of S^m Omega(-H) without common component
+      m = 81: L0 = 1363936, L1 = 114912, chi_orb = 15732192, chi_orb/256 = 61454 per character on average; bound H.C <= 128 m (3m - 4) = 2477952 from two sections of S^m Omega(-H) without common component
+      m = 60: L0 = 298032, L1 = -385168, chi_orb = 6214192, chi_orb/256 = 24274 per character on average; bound H.C <= 128 m (3m - 4) = 1351680 from two sections of S^m Omega(-H) without common component
+   leading coefficients: L0, L1 ~ (160/27) m^3; the m^2 coefficient of L1 is -4160/9 (= -c_2/2 + 256*4/9 - 192)
+D. Miyaoka's inequality 1.3 (ii) with the Hodge index theorem, genus 1: 2 k^2 <= a (k^2/K^2 + 3k), a = 3 c_2 - K^2
+   V~ (smooth model): K^2 = 576, c_2 = 768, a = 1728 >= 2 K^2 = 1152: no bound (the inequality holds for every k)
+   resolution of X_exc: K^2 = 1152, c_2 = 1344, a = 2880 >= 2 K^2 = 2304: no bound (the inequality holds for every k)
+   resolution of X_max: K^2 = 18432, c_2 = 15360, a = 27648 < 2 K^2: K.C <= 3 a K^2/(2 K^2 - a) = 165888
+   V as an orbifold (256 nodes of weight 2; NOT covered by the theorem as read): K^2 = 576, c_2 = 384, a = 576 < 2 K^2: K.C <= 3 a K^2/(2 K^2 - a) = 1728
+   orbifold form with n passages through nodes (gamma = g_orb - 1 = n/4; an EXPECTED form, not a quoted theorem):
+   2 (k - 3 gamma)^2 <= 576 (k^2/576 + 3k - 6 gamma)  <=>  k <= 6 gamma + 864 + sqrt(18 gamma^2 + 6912 gamma + 864^2)
+      n = 0: K.C <= 1728.0
+      n = 4: K.C <= 1738.0
+      n = 16: K.C <= 1768.0
+      n = 64: K.C <= 1888.3
+      n = 256: K.C <= 2371.7
+      n = 1024: K.C <= 4322.4
+      n = 1000000: K.C <= 2562338.8
+   slope for large n: (6 + 3 sqrt 2)/4 = 2.5607 per passage; a curve over a plane curve of degree d with cover degree 2^r has K.C = (3/2) 2^r d
+   and n <= 2^r (n1/2 + n2), n2 <= 3d/2 unramified passages: the inequality bounds d only if n2 < 0.5858 d - const; 3/2 is not below that
+# matches

@@ -1,0 +1,27 @@
+Written by an AI model, not read by a person.
+curves: 2392 (pairs 1196), r <= 500
+torsion E[2] (gcd of point counts = 4): 2392 of 2392
+## ALL curves
+sq: 1196 curves; section indivisible modulo torsion (index 1 if rank 1) certified at 1196; section divisible (some prime) at 0 []; undecided primes at 0
+    2-saturated at 1196; bound N: min 2, max 13; histogram of N: [(2, 962), (4, 181), (6, 45), (7, 2), (8, 3), (9, 1), (12, 1), (13, 1)]
+    largest prime that had to be tested: histogram [(2, 962), (3, 181), (5, 45), (7, 6), (11, 1), (13, 1)]
+    exponent e: histogram [(4, 962), (8, 181), (12, 47), (16, 4), (24, 2)]; method: closed 1196, search 0; smallest margin 0.1032; largest auxiliary prime 173
+    growth: M 121-250: n=245, max N=9, max sqrt(hhat/lam)/e=0.672, mean N=2.45; M 251-500: n=951, max N=13, max sqrt(hhat/lam)/e=0.677, mean N=2.51
+tw: 1196 curves; section indivisible modulo torsion (index 1 if rank 1) certified at 1196; section divisible (some prime) at 0 []; undecided primes at 0
+    2-saturated at 1196; bound N: min 1, max 9; histogram of N: [(1, 1057), (3, 123), (4, 10), (5, 4), (9, 2)]
+    largest prime that had to be tested: histogram [(1, 1057), (3, 133), (5, 4), (7, 2)]
+    exponent e: histogram [(4, 1057), (8, 123), (12, 14), (24, 2)]; method: closed 1196, search 0; smallest margin 0.0125; largest auxiliary prime 61
+    growth: M 121-250: n=245, max N=5, max sqrt(hhat/lam)/e=0.473, mean N=1.22; M 251-500: n=951, max N=9, max sqrt(hhat/lam)/e=0.496, mean N=1.27
+## rank bound 1 (PARI hi = 1)
+sq: 352 curves; section indivisible modulo torsion (index 1 if rank 1) certified at 352; section divisible (some prime) at 0 []; undecided primes at 0
+    2-saturated at 352; bound N: min 2, max 13; histogram of N: [(2, 281), (4, 51), (6, 16), (7, 1), (8, 1), (9, 1), (13, 1)]
+    largest prime that had to be tested: histogram [(2, 281), (3, 51), (5, 16), (7, 3), (13, 1)]
+    exponent e: histogram [(4, 281), (8, 51), (12, 17), (16, 2), (24, 1)]; method: closed 352, search 0; smallest margin 0.2587; largest auxiliary prime 173
+    growth: M 121-250: n=71, max N=9, max sqrt(hhat/lam)/e=0.672, mean N=2.52; M 251-500: n=281, max N=13, max sqrt(hhat/lam)/e=0.677, mean N=2.56
+tw: 406 curves; section indivisible modulo torsion (index 1 if rank 1) certified at 406; section divisible (some prime) at 0 []; undecided primes at 0
+    2-saturated at 406; bound N: min 1, max 9; histogram of N: [(1, 359), (3, 41), (4, 4), (5, 1), (9, 1)]
+    largest prime that had to be tested: histogram [(1, 359), (3, 45), (5, 1), (7, 1)]
+    exponent e: histogram [(4, 359), (8, 41), (12, 5), (24, 1)]; method: closed 406, search 0; smallest margin 0.1303; largest auxiliary prime 53
+    growth: M 121-250: n=89, max N=3, max sqrt(hhat/lam)/e=0.467, mean N=1.13; M 251-500: n=317, max N=9, max sqrt(hhat/lam)/e=0.467, mean N=1.30
+pairs with rank bound 1 at one of the two ratios: 632; of these with the section certified a generator modulo torsion (given rank 1) at such a ratio: 632
+# matches
