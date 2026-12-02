@@ -76,6 +76,12 @@ jobs:
           # run 17 (K5, i17e): the five-class certificates of CensusLocalStep5At719/At991, searched and checked by the exact
           # twin of entryCls5, against the committed output (3 s)
           python3 -I -B scripts/census_local_step5/gen_cert5.py | cmp - scripts/census_local_step5/gen_cert5.txt
+          # run 20 (K14): the M3-12 second-pass modules M3K14Up (Computation 4.1(1) upstairs) and M3K14R1 (Computation
+          # 4.1(2) in the chart (R1), Appendix B) against their generator (pure Python, exact, under a second), and the
+          # generator's own controls (Appendix B reproduced; the centre's exponent 1 and eta_4*E/l_(1,0) refused)
+          python3 -I -B lean_rank/scripts/gen_m3k14.py up | cmp - lean_rank/LeanRank/M3K14Up.lean
+          python3 -I -B lean_rank/scripts/gen_m3k14.py r1 | cmp - lean_rank/LeanRank/M3K14R1.lean
+          python3 -I -B lean_rank/scripts/gen_m3k14.py check
           git diff --exit-code
       - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
         timeout-minutes: 120
@@ -194,6 +200,15 @@ jobs:
           lake env lean scripts/QuadCertChecks.lean
           # run 19 (K13, REFK13): the non-vacuity controls of the M3-12 modules (C1-C7, P1-P2)
           lake env lean scripts/M3IdentitiesChecks.lean
+          # run 20 (K14): the non-vacuity controls of the M3-12 second-pass modules M3K14* (C1-C12)
+          lake env lean scripts/M3K14Checks.lean
+          # run 20 (review REFK14): its controls for its forges (CT1-CT5), the field control of web_derivation on Q(X) in two
+          # constructions of d/dX (RefK14FieldA, RefK14FieldB) and D1 (K14's forge F25 refuses by falsity: its mechanism proves
+          # the true value): every example must compile
+          lake env lean scripts/RefK14Checks.lean
+          lake env lean scripts/RefK14FieldA.lean
+          lake env lean scripts/RefK14FieldB.lean
+          lake env lean scripts/RefK14Diag.lean
           # each forged claim fails, at its own line, and nothing else fails (run 16, K2: SecondDescent195Forge, F1-F8; run 17,
           # i17d: NoMSS195CensusForge, F1-F8, the census forms of NoMSS195Census; i17e: NoMSS719Forge, F1-F10, K5's chain at
           # 719:161 and 440:279; NoMSS991Forge, F1-F11, K6's chain at 991:263 and 627:364; i17g: SecondDescent861Forge, F1-F12,
@@ -203,7 +218,9 @@ jobs:
           # HeadlineForge, H1-H12, the census capstone with a pair removed from its list, and the list's checks; review r18h:
           # R18hForge, G1-G14, a pair moved between the list and the Lean-closed lists, a wrong ratio, order, pairing or count, Nodup dropped; run 18, k12:
           # QuadCertForge, F1-F17, forged certificates against the general checker QuadCert;
-          # run 19, K13: M3IdentitiesForge, F1-F26 and review REFK13's R1-R12, the identities and finite facts of M3-12)
+          # run 19, K13: M3IdentitiesForge, F1-F26 and review REFK13's R1-R12, the identities and finite facts of M3-12;
+          # run 20, K14: M3K14Forge, F1-F29, false variants of the second pass on M3-12; review REFK14: RefK14Forge, G1-G16,
+          # the reviewer's own false variants of it, other lines, cells and mechanisms)
           for spec in 'RankForge:19 23 27 33' 'FamilyForge:20 24 29 34 42 46 64 71' 'LemmaDForge:25 31 52 57 64' 'LemmaDBridgeForge:25 28' \
               'E1DescentForge:20 25 30 30 35' 'TorsionE1Forge:26 32 35 40 46 50 54' \
               'CensusClosureForge:27 30 35 39 42 45 58 64 72 76 83 91 100' 'CensusClosureAxiomsForge:15' \
@@ -219,7 +236,9 @@ jobs:
               'HeadlineForge:18 25 32 35 38 41 44 48 52 56 62 65' \
               'R18hForge:16 19 22 25 30 33 36 42 48 54 60 64 67 69' \
               'QuadCertForge:18 21 26 31 34 37 40 43 46 50 56 62 67 70 77 80 85' \
-              'M3IdentitiesForge:26 29 32 35 38 41 44 47 50 53 56 59 62 65 68 71 74 77 80 83 86 89 92 95 98 101 106 109 112 115 118 121 124 127 130 133 136 139'; do
+              'M3IdentitiesForge:26 29 32 35 38 41 44 47 50 53 56 59 62 65 68 71 74 77 80 83 86 89 92 95 98 101 106 109 112 115 118 121 124 127 130 133 136 139' \
+              'M3K14Forge:26 29 32 35 38 41 44 47 50 53 56 59 62 65 68 71 74 77 80 83 86 89 92 95 98 101 104 107 110' \
+              'RefK14Forge:25 28 31 34 37 40 43 46 49 52 55 58 61 64 67 70'; do
             f=${spec%%:*}; want=${spec#*:}
             if lake env lean scripts/$f.lean > $f.txt 2>&1; then echo "forged claims accepted in $f"; exit 1; fi
             got=$(sed -n "s/^scripts\/$f.lean:\([0-9]*\):[0-9]*: error.*/\1/p" $f.txt | tr '\n' ' ')
@@ -267,6 +286,8 @@ jobs:
           set -e -o pipefail
           pip install -q -r scripts/g1_full/requirements.txt
           pip install -q sympy==1.14.0
+          # run 20 (K14): the SymPy checks of the certificates written by hand into the M3K14 modules (a second)
+          python3 -I -B lean_rank/scripts/m3k14_certs.py | diff - lean_rank/scripts/m3k14_certs.txt
           # run 10 (tier D): the exchange symmetry at the nine open ratios (exact, a second)
           python3 -I experiments/exchange/open_pairs.py | diff - experiments/exchange/open_pairs.txt
           python3 scripts/g1_full/check_sigma.py | diff - scripts/g1_full/check_sigma.txt

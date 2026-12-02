@@ -163,3 +163,27 @@ that state the corollary without the proviso and are not rewritten (records): th
 and the first part of `reviews/review_m3p.md` (a review record); the run-18 addendum of `review_m3p.md` carries the
 proviso in brackets, and `reviews/review_m3v.md` (item 5) already defines a family as a rational map `ℙ¹ ⇢ V`, "up to a
 common factor".
+
+## 8. Prior art for M3-1 / §11.6 and for M3-10 (i20, run 20, 2 December 2026, UTC)
+
+Written by an AI model (i20), not read by a person. `MOONSHOT_M3.md` is kept as delivered; these are credits it lacks,
+found in run 20 by agent g1p (`experiments/genus1_bound/g1p/G1P.md` §1), confirmed by the separate review REF20A
+(`reviews/review_ref20a.md`) and read again by i20 (Kepler71 in a clone; Auel–Singer's and Stoll–Testa's PDFs through a
+fetch tool). (1) *M3-1 and §11.6, the conditional finiteness.* The statement "if the curves of genus 1 other than the 16
+centre curves are none, Bombieri–Lang gives only finitely many 3×3 magic squares of nine distinct rational squares up to
+scaling" (§11.6; `XEXC_CURVES.md` §5, DES-27, for the earlier form with hypothesis (H)) is, in substance, in two earlier
+sources: Stoll–Testa, *Curves on the surface of cuboids*, arXiv:1009.0388, §7 (Question 7.5 and the remark later in §7
+that a positive answer and Bombieri–Lang would leave only finitely many rational cuboids up to scaling: the cuboid
+analogue; §8 of `MOONSHOT_M3.md` already cites it), and Kepler71's Codex note
+`THEOREM_INFINITY_CONSTRAINTS_2026-09-14_FROM_CODEX.md` §6 (github.com/Kepler71/magic-square-of-squares, git 14
+September 2026; AI-written, unrefereed): if `U(ℚ)` is not Zariski dense, infinitely many points can come only from a
+curve of geometric genus 0 or 1 with infinitely many rational points in `U` (Faltings; Galois-conjugate components), the
+non-density being what Bombieri–Lang predicts, and the route (7): non-density plus control of the curves of genus 0 and
+1 gives finiteness. What is specific to this repository is the list (M3-12 for genus 0, the 16 curves for genus 1); the
+written-out form is C1 (`G1P.md` §2; `LEDGER.md`, section "Genus 1 (run 20)"). (2) *M3-10, the ℚ(i)-points of the 16
+centre curves.* Auel–Singer, arXiv:2609.09351 (September 2026), Remark 3.5: `y² = x³ − x` has Mordell–Weil group
+`ℤ/2 ⊕ ℤ/4` over ℚ(i) (their reference [41], the LMFDB), so there is no magic square of squares with centre 0 over
+`ℤ[i]`, "previously proved by Sallows" (their [8], Boyer's website); their Prop. 3.3 has the 16 curves `≅ y² = x³ − x`
+over ℚ(i). This is earlier than M3-10 (§5), which does not cite it; §2 (M3-3, item 2) cites Auel–Singer's Propositions 3.3–3.5
+for another point, and §8 lists "the `Q(i)`-points of the centre-zero curves (M3-10)" among what the lane added: read
+that item as an independent re-derivation.

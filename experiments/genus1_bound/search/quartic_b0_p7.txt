@@ -1,0 +1,17 @@
+Written by an AI model (g1c), not read by a person. Output of the script of the same name (or as stated in G1C.md).
+p=7: |S| = 342, tuples 89019, quartics with all nine restrictions square 19146, of which double-conic-like 19131, other 15; time 136.5s
+  F = 2*E**4 + 6*E**2*al**2 + 6*E**2*be**2 + al**2*be**2 | F_p-lines contained: [] | F_p-singular points: [(0, 0, 1), (0, 1, 0)]
+  F = E**4 + 2*E**3*al + 6*E**2*al**2 + 5*E*al**3 + 2*al**4 + al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: []
+  F = E**4 + 5*E**3*al + 6*E**2*al**2 + 2*E*al**3 + 2*al**4 + al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: []
+  F = 5*E**4 + 5*E**2*al**2 + 5*E**2*be**2 + al**4 + 5*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: [(0, 1, 1), (0, 1, 6)]
+  F = 5*E**4 + 3*E**3*al + 5*E**2*al**2 + 5*E**2*be**2 + 4*E*al**3 + 3*E*al*be**2 + al**4 + 2*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: []
+  F = 5*E**4 + 4*E**3*al + 5*E**2*al**2 + 5*E**2*be**2 + 3*E*al**3 + 4*E*al*be**2 + al**4 + 2*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: []
+  F = 4*E**4 + 6*E**2*al**2 + 6*E**2*be**2 + al**4 + 5*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: [(0, 1, 1), (0, 1, 6)]
+  F = 4*E**4 + E**3*be + 3*E**2*be**2 + 6*E*be**3 + 4*al**4 + 4*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: []
+  F = 5*E**4 + 4*E**3*al + 3*E**3*be + 4*E**2*al**2 + 6*E**2*al*be + 4*E**2*be**2 + 2*E*al**3 + 6*E*al**2*be + E*al*be**2 + 5*E*be**3 + al**4 + 2*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: []
+  F = 5*E**4 + 3*E**3*al + 3*E**3*be + 4*E**2*al**2 + E**2*al*be + 4*E**2*be**2 + 5*E*al**3 + 6*E*al**2*be + 6*E*al*be**2 + 5*E*be**3 + al**4 + 2*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: []
+  F = 5*E**4 + 3*E**3*be + 5*E**2*al**2 + 5*E**2*be**2 + 3*E*al**2*be + 4*E*be**3 + al**4 + 2*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: []
+  F = 5*E**4 + 4*E**3*be + 5*E**2*al**2 + 5*E**2*be**2 + 4*E*al**2*be + 3*E*be**3 + al**4 + 2*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: []
+  F = 5*E**4 + 4*E**3*al + 4*E**3*be + 4*E**2*al**2 + E**2*al*be + 4*E**2*be**2 + 2*E*al**3 + E*al**2*be + E*al*be**2 + 2*E*be**3 + al**4 + 2*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: []
+  F = 5*E**4 + 3*E**3*al + 4*E**3*be + 4*E**2*al**2 + 6*E**2*al*be + 4*E**2*be**2 + 5*E*al**3 + E*al**2*be + 6*E*al*be**2 + 2*E*be**3 + al**4 + 2*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: []
+  F = 4*E**4 + 6*E**3*be + 3*E**2*be**2 + E*be**3 + 4*al**4 + 4*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: []

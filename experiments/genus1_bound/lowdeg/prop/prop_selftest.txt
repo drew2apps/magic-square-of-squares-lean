@@ -1,0 +1,5 @@
+Written by an AI model (g1f), not read by a person. Output of prop_selftest.py.
+soundness (actual >= derived on 209936 sampled local maps with the declared parities): True
+tightness (derived orders attained at each of 212 odd points): True
+negative control (wrong rule: odd orders forced to 3): tightness False (expected False)
+PASS

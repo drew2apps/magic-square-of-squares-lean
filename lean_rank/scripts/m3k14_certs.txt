@@ -1,0 +1,75 @@
+ok   D: kappa = 1  <=>  (p + 1)(u^2 - p^2 + p - 1) = (u^2 - 1) - p(p^2 - u^2)
+ok   D: kappa = -1 <=>  (p - 1)(u^2 - p^2 - p - 1) = -(u^2 - 1) - p(p^2 - u^2)
+ok   D: kappa = 0  <=>  p (p - u)(p + u) = p(p^2 - u^2)
+ok   D: sigma=1: D(h1) = h2 * Dp
+ok   D: sigma=1: u^2 gam(a, ap - u) - c1 h1 is divisible by h2 (in a)
+       c1 = -4*p**2 + 4*p + 4*u**2 - 1 
+       c2 = 2*a*p**2*u - 2*a*p*u + 2*a*u + 2*p**3 - 3*p**2 - 4*p*u**2 + 3*p + 2*u**2 - 1
+ok   D: sigma=1: u^2 gam(1,a,b) = c1 h1 + c2 h2 + c3 (u - (ap - b))
+ok   D: sigma=1: 3 = -4 h1 + (2 p - sig) h2 at u = 0
+ok   D: sigma=1: negative control, u^2 gam_(-sigma) not in (h1, h2)
+ok   D: sigma=-1: D(h1) = h2 * Dp
+ok   D: sigma=-1: u^2 gam(a, ap - u) - c1 h1 is divisible by h2 (in a)
+       c1 = -4*p**2 - 4*p + 4*u**2 - 1 
+       c2 = 2*a*p**2*u + 2*a*p*u + 2*a*u + 2*p**3 + 3*p**2 - 4*p*u**2 + 3*p - 2*u**2 + 1
+ok   D: sigma=-1: u^2 gam(1,a,b) = c1 h1 + c2 h2 + c3 (u - (ap - b))
+ok   D: sigma=-1: 3 = -4 h1 + (2 p - sig) h2 at u = 0
+ok   D: sigma=-1: negative control, u^2 gam_(-sigma) not in (h1, h2)
+ok   D: Kc l u (-p) 1 = -(P - l S)
+ok   G: c x (x x dx) = (c.dx) x - (c.x) dx
+ok   H: Kc l 0 c1 c2 - Kc m 0 c1 c2 = (m - l) c2^3
+ok   H: K_1: (r : 1 : 1) on line and conic when r^2 = 3
+ok   H: K_1: conic on the line c2 = 1 c1 is 3c1^2 - c0^2
+ok   H: K_1: Kc = (c1 - 1 c2) conK
+ok   H: K_-1: (r : 1 : -1) on line and conic when r^2 = 3
+ok   H: K_-1: conic on the line c2 = -1 c1 is 3c1^2 - c0^2
+ok   H: K_-1: Kc = (c1 - -1 c2) conK
+     cross((r,1,1), (-r,1,1)) = (0, -2*r, 2*r)  cross((r,1,-1),(-r,1,-1)) = (0, 2*r, 2*r)
+     Gamma_1: phi(s, t) = [8*s**2 - 8*s*t + 8*t**2, -4*s**2 - 8*s*t + 8*t**2, 4*s**2 - 16*s*t + 4*t**2]
+ok   E: Gamma_1: gam(phi) = 0
+       cell (-1, -1): 4*(2*s**2 + 4*s*t - t**2)   disc 384
+       cell (-1, 0): 12*s**2   disc 0
+       cell (-1, 1): 4*(2*s - t)**2   disc 0
+       cell (0, -1): 4*(s + t)**2   disc 0
+       cell (0, 0): 8*(s**2 - s*t + t**2)   disc -192
+       cell (0, 1): 12*(s - t)**2   disc 0
+       cell (1, -1): 12*t**2   disc 0
+       cell (1, 0): 4*(s - 2*t)**2   disc 0
+       cell (1, 1): 4*(2*s**2 - 8*s*t + 5*t**2)   disc 384
+       inverse (2 al - 2 E, 2 be - 1 E) at phi = [-24*s**2, -24*s*t]
+ok   E: Gamma_1: phi(inverse(x)) x x = 0 modulo gam (components 0,1)
+ok   E: Gamma_1: phi(inverse(x)) x x = 0 modulo gam (components 0,2)
+ok   E: Gamma_1: phi(inverse(x)) x x = 0 modulo gam (components 1,2)
+     Gamma_-1: phi(s, t) = [8*s**2 + 8*s*t + 8*t**2, -4*s**2 + 8*s*t + 8*t**2, -4*s**2 - 16*s*t - 4*t**2]
+ok   E: Gamma_-1: gam(phi) = 0
+       cell (-1, -1): 4*(2*s + t)**2   disc 0
+       cell (-1, 0): 12*s**2   disc 0
+       cell (-1, 1): 4*(2*s**2 - 4*s*t - t**2)   disc 384
+       cell (0, -1): 12*(s + t)**2   disc 0
+       cell (0, 0): 8*(s**2 + s*t + t**2)   disc -192
+       cell (0, 1): 4*(s - t)**2   disc 0
+       cell (1, -1): 4*(2*s**2 + 8*s*t + 5*t**2)   disc 384
+       cell (1, 0): 4*(s + 2*t)**2   disc 0
+       cell (1, 1): 12*t**2   disc 0
+       inverse (2 al - 2 E, 2 be - -1 E) at phi = [-24*s**2, -24*s*t]
+ok   E: Gamma_-1: phi(inverse(x)) x x = 0 modulo gam (components 0,1)
+ok   E: Gamma_-1: phi(inverse(x)) x x = 0 modulo gam (components 0,2)
+ok   E: Gamma_-1: phi(inverse(x)) x x = 0 modulo gam (components 1,2)
+ok   A: S - 3 m11 = r0 + r2 - c1 - d1 - d2
+ok   A: entry (0,0): m - lucas = 
+ok   A: entry (0,1): m - lucas = (2)*r0 + (1)*r2 + (-1)*c1 + (-1)*d1 + (-1)*d2
+ok   A: entry (0,2): m - lucas = 
+ok   A: entry (1,0): m - lucas = (1)*c0 + (-1)*d2
+ok   A: entry (1,1): m - lucas = 
+ok   A: entry (1,2): m - lucas = (1)*r0 + (1)*r1 + (1)*r2 + (-1)*c0 + (-1)*c1 + (-1)*d1
+ok   A: entry (2,0): m - lucas = (1)*r0 + (1)*r2 + (-1)*c1 + (-1)*d1
+ok   A: entry (2,1): m - lucas = (-1)*r0 + (1)*c1
+ok   A: entry (2,2): m - lucas = (1)*r0 + (1)*r2 + (-1)*c1 + (-1)*d2
+ok   F: row alpha0: kernel 64 = 2^(8 - 2)
+ok   F: row beta0: kernel 64 = 2^(8 - 2)
+ok   F: row sqrt3_pp: kernel 4 = 2^(8 - 6)
+ok   F: row sqrt3_pm: kernel 4 = 2^(8 - 6)
+ok   F: row gamma+: kernel 32 = 2^(8 - 3)
+ok   F: row gamma-: kernel 32 = 2^(8 - 3)
+ok   F: negative control, Gamma+ without the cell (1,1): kernel 64, not 32
+all controls as expected

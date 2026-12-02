@@ -1,0 +1,41 @@
+Written by an AI model (g1c), not read by a person. Output of the script of the same name (or as stated in G1C.md).
+Part 1: e(P2 - lines) = 13, sum e(line minus special pts) = -30, e(V) = 512, e(V~) = 768, e_orb(V) = 384, K_V^2 = 576, c2(V~) = 768
+         triple points per cell line: (-1, -1):3, (-1, 0):2, (-1, 1):3, (0, -1):2, (0, 0):4, (0, 1):2, (1, -1):3, (1, 0):2, (1, 1):3
+Part 2: (3 e_orb - (K+alpha D)^2)/256 >= F, with
+   F_V  = 3*S1x*alpha/2 - 3*S2x*alpha**2/8 + 3*alpha**2*chi/2 + alpha**2*d**2/2 + 9*alpha**2*d/4 - 3*alpha*chi - 3*alpha*d + 9/4
+   F_V~ = -S2x*alpha**2/4 + 3*alpha**2*chi/2 + alpha**2*d**2/2 + 9*alpha**2*d/4 - 3*alpha*chi - 3*alpha*d + 27/4
+   (chi = e(D~)/256; S1x, S2x = sum over nodes of n_x, n_x^2, divided by 256); equal to the hand forms: True
+Part 3: positive controls (min over alpha in [0,1] must be >= 0):
+   alpha=0 (64 conics, genus 0; three (1,1,1) passages, n=4 at 3x32 nodes)          min F_V = 99/80 at alpha=9/10; min F_V~ = 17/4 at alpha=1
+   a=b (32 curves of genus 5; one triple point, n=4)                                min F_V = 9/4 at alpha=0; min F_V~ = 27/4 at alpha=0
+   a+b=sqrt3 (4 curves of genus 49; no triple point)                                min F_V = 9/4 at alpha=0; min F_V~ = 27/4 at alpha=0
+   Gamma_+ conic (32 curves of genus 5; no triple point)                            min F_V = 9/5 at alpha=3/10; min F_V~ = 63/10 at alpha=3/10
+   general leaf (1 curve of genus 2305; dual of a smooth cubic, no triple point)    min F_V = 9/4 at alpha=0; min F_V~ = 27/4 at alpha=0
+   mutation (node term dropped), conic control: min = -1 at alpha = 1 (negative = the term is needed)
+Part 4: genus 1 (chi = 0), C disjoint from the exceptional curves (S1x = S2x = 0):
+   d= 1: F_V(alpha) = 11*alpha**2/4 - 3*alpha + 9/4; negative for alpha in none; F_V(3/(2d)) = 63/16
+   d= 2: F_V(alpha) = 13*alpha**2/2 - 6*alpha + 9/4; negative for alpha in none; F_V(3/(2d)) = 45/32
+   d= 3: F_V(alpha) = 45*alpha**2/4 - 9*alpha + 9/4; negative for alpha in none; F_V(3/(2d)) = 9/16
+   d= 4: F_V(alpha) = 17*alpha**2 - 12*alpha + 9/4; negative for alpha in none; F_V(3/(2d)) = 9/64
+   d= 5: F_V(alpha) = 95*alpha**2/4 - 15*alpha + 9/4; negative for alpha in (0.2452, 0.3864); F_V(3/(2d)) = -9/80
+   d= 6: F_V(alpha) = 63*alpha**2/2 - 18*alpha + 9/4; negative for alpha in (0.1847, 0.3867); F_V(3/(2d)) = -9/32
+   d= 7: F_V(alpha) = 161*alpha**2/4 - 21*alpha + 9/4; negative for alpha in (0.1506, 0.3711); F_V(3/(2d)) = -45/112
+   d= 8: F_V(alpha) = 50*alpha**2 - 24*alpha + 9/4; negative for alpha in (0.1278, 0.3522); F_V(3/(2d)) = -63/128
+   d= 9: F_V(alpha) = 243*alpha**2/4 - 27*alpha + 9/4; negative for alpha in (0.1111, 0.3333); F_V(3/(2d)) = -9/16
+   d=10: F_V(alpha) = 145*alpha**2/2 - 30*alpha + 9/4; negative for alpha in (0.0984, 0.3154); F_V(3/(2d)) = -99/160
+   d=11: F_V(alpha) = 341*alpha**2/4 - 33*alpha + 9/4; negative for alpha in (0.0883, 0.2988); F_V(3/(2d)) = -117/176
+   d=12: F_V(alpha) = 99*alpha**2 - 36*alpha + 9/4; negative for alpha in (0.0802, 0.2835); F_V(3/(2d)) = -45/64
+Part 5: bookkeeping on a smooth surface, one nodal curve, equals Miyaoka Thm 1.3 (i): True
+Part 6: genus 1 with node passages; nu_P = n_P/4; S1 = sum nu_P, S2 = sum nu_P^2 (8 triple points);
+        in F: S1x = S1/2, S2x = 2 S2.  For each d: the largest S1 for which, with the adversarial S2 = S1^2/8,
+        no alpha in (0,1] makes F_V or F_V~ negative (so the inequalities alone give no contradiction).
+   d=  5: survivors up to S1 = 15 (S1/d = 3.0)
+   d=  6: survivors up to S1 = 351/20 (S1/d = 2.925)
+   d=  8: survivors up to S1 = 107/5 (S1/d = 2.675)
+   d= 10: survivors up to S1 = 99/4 (S1/d = 2.475)
+   d= 15: survivors up to S1 = 129/4 (S1/d = 2.15)
+   d= 20: survivors up to S1 = 75/2 (S1/d = 1.875)
+   d= 30: survivors up to S1 = None (S1/d = None)
+   d= 50: survivors up to S1 = None (S1/d = None)
+   d=100: survivors up to S1 = None (S1/d = None)
+OK

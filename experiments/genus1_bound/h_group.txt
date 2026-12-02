@@ -1,0 +1,18 @@
+Written by an AI model (g1c), not read by a person. Output of the script of the same name (or as stated in G1C.md).
+1. g_l^2 = 1 for all nine lines: True
+2. at all 20 multiple points, each g_l (l in S) commutes with every ordered product over S: True
+   product over the nine lines (affine order, then centre) = (0, 0)
+3. local images: triple points [(16, True)]; double points [(4, False)]
+4. |H| = 512; centre element (0,1) in H: True
+5. omega (affine lines in order [(-1, -1), (-1, 0), (-1, 1), (0, -1), (0, 1), (1, -1), (1, 0), (1, 1)]):
+      01110101
+      10100010
+      11001101
+      10001100
+      00110001
+      10110011
+      01000101
+      10101110
+   rank of omega over F_2: 8
+6. Z: degree 512 over P^2; Z -> V double cover branched at the 256 nodes; K_Z^2 = 2*576 = 1152, e(Z) = 2*e(V) - 256 = 768, chi(O_Z) = 160.
+OK

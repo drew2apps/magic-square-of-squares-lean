@@ -412,11 +412,12 @@ jobs:
           hard() { echo "$1" >> $L/hard.txt; echo "::error title=rank checks::$1"; }
           # run 16 (K1): forged rank-0 certificates of 223:167, 719:161, 991:263 refused (`= false` by `decide +kernel`) and the
           # non-vacuity controls: every example must compile (run 17, i17g: the controls of K8's Descent861, Descent809 and K7's rank-0 rows;
-          # run 18, k12: QuadCertChecks, C1-C6; run 19, K13: M3IdentitiesChecks, C1-C7 and REFK13's P1-P2)
+          # run 18, k12: QuadCertChecks, C1-C6; run 19, K13: M3IdentitiesChecks, C1-C7 and REFK13's P1-P2; run 20, K14:
+          # M3K14Checks, C1-C12; review REFK14: RefK14Checks, CT1-CT5, the field controls RefK14FieldA/B, D1 in RefK14Diag)
           for c in RankChecks RankZeroForge RankZeroCensusForge E1RankChecks CensusClosureChecks CensusClosureAxioms \
               RankZero223Forge RankZero719Forge RankZero991Forge \
               Descent861Checks Descent809Checks CensusRowsChecks CensusTorsionChecks CensusIsogChecks \
-              QuadCertChecks M3IdentitiesChecks; do
+              QuadCertChecks M3IdentitiesChecks M3K14Checks RefK14Checks RefK14FieldA RefK14FieldB RefK14Diag; do
             lake env lean scripts/$c.lean > $L/$c.txt 2>&1 || hard "scripts/$c.lean refused ($c.txt)"
           done
           # each forged claim fails, at its own line, and nothing else fails (run 16, K2: SecondDescent195Forge, F1-F8; run 17,
@@ -428,7 +429,9 @@ jobs:
           # HeadlineForge, H1-H12, the census capstone with a pair removed from its list, and the list's checks; review r18h:
           # R18hForge, G1-G14, a pair moved between the list and the Lean-closed lists, a wrong ratio, order, pairing or count, Nodup dropped; run 18, k12:
           # QuadCertForge, F1-F17, forged certificates against the general checker QuadCert;
-          # run 19, K13: M3IdentitiesForge, F1-F26 and review REFK13's R1-R12, the identities and finite facts of M3-12)
+          # run 19, K13: M3IdentitiesForge, F1-F26 and review REFK13's R1-R12, the identities and finite facts of M3-12;
+          # run 20, K14: M3K14Forge, F1-F29, false variants of the second pass on M3-12; review REFK14: RefK14Forge, G1-G16,
+          # the reviewer's own false variants of it, other lines, cells and mechanisms)
           for spec in 'RankForge:19 23 27 33' 'FamilyForge:20 24 29 34 42 46 64 71' 'LemmaDForge:25 31 52 57 64' 'LemmaDBridgeForge:25 28' \
               'E1DescentForge:20 25 30 30 35' 'TorsionE1Forge:26 32 35 40 46 50 54' \
               'CensusClosureForge:27 30 35 39 42 45 58 64 72 76 83 91 100' 'CensusClosureAxiomsForge:15' \
@@ -444,7 +447,9 @@ jobs:
               'HeadlineForge:18 25 32 35 38 41 44 48 52 56 62 65' \
               'R18hForge:16 19 22 25 30 33 36 42 48 54 60 64 67 69' \
               'QuadCertForge:18 21 26 31 34 37 40 43 46 50 56 62 67 70 77 80 85' \
-              'M3IdentitiesForge:26 29 32 35 38 41 44 47 50 53 56 59 62 65 68 71 74 77 80 83 86 89 92 95 98 101 106 109 112 115 118 121 124 127 130 133 136 139'; do
+              'M3IdentitiesForge:26 29 32 35 38 41 44 47 50 53 56 59 62 65 68 71 74 77 80 83 86 89 92 95 98 101 106 109 112 115 118 121 124 127 130 133 136 139' \
+              'M3K14Forge:26 29 32 35 38 41 44 47 50 53 56 59 62 65 68 71 74 77 80 83 86 89 92 95 98 101 104 107 110' \
+              'RefK14Forge:25 28 31 34 37 40 43 46 49 52 55 58 61 64 67 70'; do
             f=${spec%%:*}; want=${spec#*:}
             if lake env lean scripts/$f.lean > $L/$f.txt 2>&1; then hard "forged claims accepted in $f"; continue; fi
             got=$(sed -n "s/^scripts\/$f.lean:\([0-9]*\):[0-9]*: error.*/\1/p" $L/$f.txt | tr '\n' ' ')

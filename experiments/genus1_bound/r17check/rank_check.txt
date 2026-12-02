@@ -1,0 +1,58 @@
+Written by an AI model (agent G1C), not read by a person.
+rank_check.py: round-17 rank condition on candidate curves, modulo p = 1000000007, own code.
+Degree-24 tensors used: ['mm_1', 'mm_2', 'mm_3', 'pp_1', 'pp_2', 'pp_3', 'pp_4', 'pp_5', 'pp_6', 'pp_7', 'pp_8', 'pp_9']
+
+Curve F1: 4 points
+  point (x,y,u)=(969336166,216127394,426722846): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 460857158
+  point (x,y,u)=(267571934,249597965,307251002): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 566501606
+  point (x,y,u)=(177267660,520388863,183484994): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 714173762
+  point (x,y,u)=(956955935,113022042,570617471): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 433521568
+
+Curve F2: 4 points
+  point (x,y,u)=(91526354,251412901,160733601): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 993609627
+  point (x,y,u)=(246510027,119466197,726763994): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 720653855
+  point (x,y,u)=(150658139,383538432,699869398): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 367730493
+  point (x,y,u)=(346030979,55379418,627774390): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 199719585
+
+Curve F3: 4 points
+  point (x,y,u)=(951995972,531895949,123947311): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 780989970
+  point (x,y,u)=(41054408,13472326,391010516): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 669886907
+  point (x,y,u)=(888699679,614905562,656749211): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 206405654
+  point (x,y,u)=(487594394,775102454,120556348): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 756676587
+
+Curve alpha=0 [N must vanish]: 4 points
+  point (x,y,u)=(903607902,903607902,1): N24 nonzero: False; rank(N;a;b) with 12 tensors = 0, with the 9 pp tensors = 0; row1/eta20 = None
+  point (x,y,u)=(187856087,187856087,1): N24 nonzero: False; rank(N;a;b) with 12 tensors = 0, with the 9 pp tensors = 0; row1/eta20 = None
+  point (x,y,u)=(670881454,670881454,1): N24 nonzero: False; rank(N;a;b) with 12 tensors = 0, with the 9 pp tensors = 0; row1/eta20 = None
+  point (x,y,u)=(709994517,709994517,1): N24 nonzero: False; rank(N;a;b) with 12 tensors = 0, with the 9 pp tensors = 0; row1/eta20 = None
+
+Curve alpha=beta: 4 points
+  point (x,y,u)=(103837708,103837710,1): N24 nonzero: True; rank(N;a;b) with 12 tensors = 2, with the 9 pp tensors = 2; row1/eta20 = 199262971
+  point (x,y,u)=(327094032,327094034,1): N24 nonzero: True; rank(N;a;b) with 12 tensors = 2, with the 9 pp tensors = 2; row1/eta20 = 384428577
+  point (x,y,u)=(839735909,839735911,1): N24 nonzero: True; rank(N;a;b) with 12 tensors = 2, with the 9 pp tensors = 2; row1/eta20 = 395925502
+  point (x,y,u)=(176524005,176524007,1): N24 nonzero: True; rank(N;a;b) with 12 tensors = 2, with the 9 pp tensors = 2; row1/eta20 = 252336730
+
+Curve alpha=-beta: 4 points
+  point (x,y,u)=(923793571,923793569,1): N24 nonzero: True; rank(N;a;b) with 12 tensors = 2, with the 9 pp tensors = 2; row1/eta20 = 773609439
+  point (x,y,u)=(578733571,578733569,1): N24 nonzero: True; rank(N;a;b) with 12 tensors = 2, with the 9 pp tensors = 2; row1/eta20 = 317683362
+  point (x,y,u)=(650186321,650186319,1): N24 nonzero: True; rank(N;a;b) with 12 tensors = 2, with the 9 pp tensors = 2; row1/eta20 = 443932445
+  point (x,y,u)=(597724136,597724134,1): N24 nonzero: True; rank(N;a;b) with 12 tensors = 2, with the 9 pp tensors = 2; row1/eta20 = 706982684
+
+Curve random conic 1 [negative control]: 4 points
+  point (x,y,u)=(353729232,934442445,336914648): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 403785023
+  point (x,y,u)=(593647658,330367924,447401341): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 484263839
+  point (x,y,u)=(771797281,670830273,140730281): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 325426334
+  point (x,y,u)=(424415912,566817099,341261053): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 683170597
+
+Curve random conic 2 [negative control]: 4 points
+  point (x,y,u)=(989173220,803346928,944773205): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 88556345
+  point (x,y,u)=(501520099,77864931,56472402): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 27066726
+  point (x,y,u)=(658455094,54066075,580776602): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 624585850
+  point (x,y,u)=(622702813,127715291,604761267): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 78491568
+
+Curve random cubic [negative control]: 4 points
+  point (x,y,u)=(629380469,130407025,503195456): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 588894465
+  point (x,y,u)=(113699183,154918578,477553918): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 602204110
+  point (x,y,u)=(548842576,333804878,799528240): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 798921848
+  point (x,y,u)=(391449134,163140317,352022820): N24 nonzero: True; rank(N;a;b) with 12 tensors = 3, with the 9 pp tensors = 3; row1/eta20 = 380645115
+

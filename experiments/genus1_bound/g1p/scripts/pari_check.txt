@@ -1,0 +1,9 @@
+Written by an AI model (g1p), not read by a person.
+1  Jacobian of Z^2 = t^4-6t^2+1 (ellfromeqn): [0, -6, 0, -4, 24]; isomorphic over Q to y^2 = x^3 - x: True
+2  E: y^2 = x^3 - x: conductor 32, ellrank bounds [0, 0]; twist by -1 (elltwist(E,-4), discriminant of Q(i)): [0, 0, 0, -16, 0], isomorphic to E over Q: True, ellrank bounds [0, 0]; ellanalyticrank = 0, L(E,1) = 0.655514388573030
+3  E over Q(i): torsion order 8, structure [4, 2], generators [[Mod(-w, w^2 + 1), Mod(-w - 1, w^2 + 1)], [-1, 0]]
+3b ellrank over a number field not available in this PARI: ellrank: incorrect type in checkell over Q (t_VEC)
+4  y^2 = x^3 + 4x (ranks.py model) isomorphic to E over Q(i): True (over Q: False; 2-isogenous there)
+5  control y^2 = x^3 - 25 x: ellrank bounds [1, 1] (expected rank 1 over Q, so 2 over Q(i))
+5  control y^2 = x^3 - 4 x: ellrank bounds [0, 0] (expected rank 0 over Q, so 0 over Q(i))
+# matches

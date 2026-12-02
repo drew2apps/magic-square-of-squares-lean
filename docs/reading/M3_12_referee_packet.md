@@ -15,6 +15,12 @@ on aiXiv as aiXiv:2612.00004v1, <https://aixiv.online/abs/2612.00004> (not peer 
 and finite computations are kernel-checked in Lean (`LEDGER.md`, section "Round 16", the row on M3-12's Lean check, in
 the wording of the review REFK13); the geometry is not, and the theorem stays tier C.
 
+*Added in release 0.8.3 (run 20, i20, an AI model; not read by a person):* a second Lean pass (build agent K14, review
+REFK14) checks more of that algebra: `LEDGER.md`, section "Round 16", the row "The second Lean check of M3-12's algebra",
+in the wording of the review REFK14; the charts, uniformisers, Kummer theory, Riemann–Hurwitz and the deductions are not
+formalised, and the theorem stays tier C. For curves of genus 1 on the same surface see `experiments/genus1_bound/`
+(tier D).
+
 ## 1. The statement
 
 **Surface.** Index the cells of a 3×3 square by `(i, j) ∈ {−1, 0, 1}²` and write every 3×3 magic square (rows,

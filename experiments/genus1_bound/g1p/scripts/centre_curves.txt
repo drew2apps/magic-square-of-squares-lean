@@ -1,0 +1,29 @@
+0a the Lucas layout is a magic square (8 line sums = 3E): True
+0b the six quadrics vanish identically on z[i,j]^2 = E + i a + j b: True
+0c trivial point (all z = 1) lies on V: True
+0d Bremner 1999 p.296 centre-zero family (over Q(i, sqrt(mu^3-mu))) lies on V: True
+0e negative control: Sallows near-miss is NOT on V: True
+0f negative control: a random integer point is NOT on V: True
+1  (six quadrics, z00) = J: both spans have rank 6 and their sum has rank 6: True
+2a each of the 16 images of C0 under (u,v,w,zz) -> C_eps lies on V (quadrics reduce to 0 mod C0): True
+2b z[-a]^2 + z[a]^2 = (z[-a] - I z[a]) (z[-a] + I z[a]): True
+2c C0 is smooth (Jacobian criterion, four charts, Groebner basis = [1]): True
+2d the 16 components are pairwise distinct (their linear equations differ): True
+3a complex conjugation maps C_eps to C_{-eps} (8 orbits of size 2; no component is defined over Q): True
+3b C_eps n C_{-eps} = empty (ideal = (all nine coordinates)); hence C_eps(Q) = C_eps(R) = empty: True
+4a (u:v:w) = (1-t^2 : 2t : 1+t^2) parametrises w^2 = u^2 + v^2, and u^2 - v^2 = t^4 - 6t^2 + 1: True
+4b (t, Zq) -> ((Zq+t^2-1)/2, t(Zq+t^2-3)/2) maps Zq^2 = t^4-6t^2+1 into y^2 = x^3 - x: True
+4c inverse (x, y) -> (t, Zq) = (y/(x-1), 2x+1-t^2) composes to the identity both ways: True
+4d invariants of t^4 - 6t^2 + 1: I = 48, J = 0; Jacobian X^3 - 1296X = (6^6)(x^3 - x) under X = 36x: True
+#E(F_5) = 8, #E(F_13) = 8, #E(F_9) = 16
+5a #E(F_5) = 8 (bound on E(Q(i))_tors: 5 = (2+i)(2-i) splits, residue field F_5, e = 1 < 4): True
+5b seven affine points (0,0), (+-1,0), (i, +-(1-i)), (-i, +-(1+i)) lie on E, plus O: 8 points over Q(i): True
+5c 2*(i, 1-i) is a point of order 2 (so (i, 1-i) has order 4 and E(Q(i))_tors = Z/2 x Z/4): True
+   2*(i,1-i) = (0, 0)
+6a eight points (1:0:+-1:+-1), (0:1:+-1:+-i) lie on C0: True
+6b the 16 x 8 points give 64 distinct points of V over Q(i), all on V: True
+6c each has exactly 3 zero entries (centre and two opposite corner cells) and at most 3 distinct entries: True
+6d all 64 lie over (E:alpha:beta) = (0:1:0) or (0:0:1) (32 + 32: the nodes over these two triple points): True
+7  search u, v in Z[i] with |Re|,|Im| <= 8 (all square roots w, z found): 8 projective points, all among the 8: True
+7c positive control: the same search on C5 (w^2 = u^2+5v^2, z^2 = u^2-5v^2; Jacobian y^2 = x^3-25x, rank 1) finds (u,v) = (41,12): True; on C0 with the same real box it finds none with uv != 0: True: True
+# matches

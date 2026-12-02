@@ -49,8 +49,9 @@ the round recorded without applying, were reviewed in run 19 by **REF17**, a sep
 ([reviews/review_ref17.md](../../../reviews/review_ref17.md)): nothing fatal; all of it integrates as tier D with the
 corrections below (M1–M5 must, S1–S4 should). The statements REF17 calls safe for the LEDGER at tier D are T1–T5;
 [LEDGER.md](../../../LEDGER.md), section "Round 17", lists those and nothing else. REF17 refers to two results of other
-agents of run 18 that are **not in this release**: G1C's G1-B (a bound on the plane degree of curves of genus 1, under
-review) and CUB-1 (on the cuboid surface; it belongs to the cuboid repository). Prior art: no literature search was
+agents of run 18: G1C's G1-B (a bound on the plane degree of curves of genus 1, given Miyaoka's Remark G; in this
+repository since release 0.8.3, `../../genus1_bound/`, tier D, reviews REFG1B and REF20A) and CUB-1 (on the cuboid
+surface; it belongs to the cuboid repository and is **not in this release**). Prior art: no literature search was
 made for the new tensors (the round's notes §7); [NOVELTY.md](../../../NOVELTY.md) §2.13 lists the round's items as
 "not searched" where no search was made.
 
@@ -76,7 +77,7 @@ Corrections: **M2** — the erratum to G1-7 (2) recorded in `NOTES.md` is right 
 `⌊(K + n_p)/2⌋`), but the note that the trivial character is the only case used is inaccurate: G1-7 (3) (the
 average over characters) and G1-10 (i) use `S^m_T` for every `T` and hold only with the corrected sheaf
 `S^m_T ⊗ O_Y(Σ_p ⌊n_p/2⌋ E_p)`; no computed number of the folder depends on it. **M3** — G1-9's "none of the tools
-excludes it" is superseded by G1C's G1-B (not in this release); only "Miyaoka's 1.3 for one irreducible curve on `Ṽ`
+excludes it" is superseded by G1C's G1-B (given Miyaoka's Remark G; since 0.8.3 in `../../genus1_bound/`, tier D); only "Miyaoka's 1.3 for one irreducible curve on `Ṽ`
 gives no bound" survives. **S3** — G1-3's "the same local conditions" is too strong: the `E₀ × E₀` model has no triple
 points or nodes; it covers only arguments that use the single-line and double-point rows. **S4** — G1-7 (3)–(4)'s
 "unknown for 10 ≤ m ≤ 46" is outdated by the tensors of degree 20 and 24 found by the tensor scan.
@@ -103,7 +104,7 @@ is wrong: one line, over ℚ or modulo `p`, cannot see a curve that meets it onl
 general line over `F_p` with one rational line over ℚ does not close it either. What a proof needs (REF17's P1–P7):
 regular tensors over ℚ (the 9 exact (+,+) tensors suffice); G1Z-1; per line, a characteristic-0 certificate that the
 locus over the line lies over the special points; visibility (a generic line over `ℚ(c₀)`, or a degree bound such as
-G1-B, `d ≤ 152`, plus at least 1977 rational lines of a pencil, each certified); the 13 special lines classified; an
+G1-B, `d ≤ 152` (given Miyaoka's Remark G), plus at least 1977 rational lines of a pencil, each certified); the 13 special lines classified; an
 independent implementation; a person. **S1** — the primary result is G1Z-5/G1Z-6 with the 9 exact (+,+) tensors; the 2
 unlifted tensors only remove the tangent lifts of `α = ±β`. **S2** — G1Z-6's probability bound is per curve; the union
 over all candidate curves gives the same bound (their degrees sum to at most 33086); seeded pseudo-random lines remain

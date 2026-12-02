@@ -1,0 +1,20 @@
+Written by an AI model (g1c), not read by a person. Output of the script of the same name (or as stated in G1C.md).
+elimination ideal in (a,b,c,e):
+   2*a**2*c - a*b**2 + 5*a*b*c - 10*a*b*e - 2*a*c*e + 4*b**2*c - 7*b**2*e - 5*b*c*e + 10*b*e**2
+   4*a**2*e - a*b**2 - 2*a*b*c + 8*a*b*e + 4*a*c*e - b**3 - 3*b**2*c + 4*b**2*e + 4*b*c*e - 8*b*e**2
+   b*(2*a*b*c - 12*a*c*e - b**3 + 4*b**2*c - 2*b**2*e + b*c**2 - 22*b*c*e + 40*b*e**2 - 12*c*e**2 + 24*e**3)
+   b**2*(4*a*e - b**2 - 2*b*c + 4*b*e - c**2 + 4*e**2)
+   a*c**2 + 4*a*c*e - b**2*c - b**2*e + b*c**2 + 2*b*c*e - 8*b*e**2
+   e*(4*a*e - b**2 - 2*b*c + 4*b*e)
+   b*(c - 2*e)*(b**3 + 2*b**2*c + 2*b**2*e + b*c**2 + 2*b*c*e - 20*b*e**2 - 24*e**3)
+   e*(c - 2*e)*(c + 2*e)
+
+components (projective solutions in (a:b:c:e)), case split on e(c-2e)(c+2e) = 0:
+  (a,b,c,e) = (0, 0, 0, 1)   F = al**4 + be**4
+  (a,b,c,e) = (0, 0, 1, 0)   F = al**2*be**2
+  (a,b,c,e) = (0, 0, 1, e)   F = al**4*e + al**2*be**2 + be**4*e
+  (a,b,c,e) = (1, -1/2, 1/2, 0)   F = (2*E**4 - E**2*al**2 - E**2*be**2 + al**2*be**2)/2
+  (a,b,c,e) = (1, -2, 2/3, -1/3)   F = (3*E**4 - 6*E**2*al**2 - 6*E**2*be**2 - al**4 + 2*al**2*be**2 - be**4)/3
+  (a,b,c,e) = (1, -2/5, -2/5, 1/5)   F = (5*E**4 - 2*E**2*al**2 - 2*E**2*be**2 + al**4 - 2*al**2*be**2 + be**4)/5
+  (a,b,c,e) = (1, 0, 0, 0)   F = E**4
+  (a,b,c,e) = (1, b, b**2/2, b**2/4)   F = (2*E**2 + al**2*b + b*be**2)**2/4

@@ -41,18 +41,22 @@ finitely many curves of genus 1, never none; written proofs, not reviewed), the 
 (a curve of genus 1 other than the 16 known centre curves has plane degree at least 4; tier D, reviewed only in its
 first statement), M3-4, M3-6, M3-7.
 
-**Corrections after delivery (run 18; the integrator i18, an AI model, not read by a person).** The delivered files
-stay byte-identical; these notes say how to read them. (1) *Families up to a common factor.* `MOONSHOT_M3.md` §10.5
+**Corrections after delivery (run 18; the integrator i18, an AI model, not read by a person).** The delivered files stay
+byte-identical; these notes say how to read them. (1) *Families up to a common factor.* `MOONSHOT_M3.md` §10.5
 (Consequence 1), `ROUND16_NOTES_2026-11-30.md` (the corollary under M3) and `moonshot_m3_check/REVIEW_M3.md` (the
 corollary in its list of checks) say that there is no non-constant rational (or polynomial) family of magic squares of
-nine distinct squares. Read: no non-constant rational family (that is, no non-constant rational map `ℙ¹ → V`;
-families are taken up to a common factor). Without that proviso the statement is false, as a hostile referee of the
-M3-12 note found in run 18: over `K = ℚ(√2, √3, √5, √7)`, `z_c = s·a_c` with `a_c²` the Lo Shu square (the entries
-1, …, 9) is a family of magic squares of nine distinct squares in `K(s)` that is not constant as a vector and is a
-constant point of `V`. M3-12 itself (rational curves on `Ṽ`) is not affected. (2) *Prior art.*
-`moonshot_m3_check/REVIEW_M3.md` says "M3-12 answers the question of Remark A.2": MagicNumbers had answered it earlier,
-by an elementary proof (12 September 2026; `reviews/review_m3p.md`, addendum; `moonshot_m3_bombieri_lang/ERRATUM_M3.md`
-§6).
+nine distinct squares. Read: no non-constant rational family (that is, no non-constant rational map `ℙ¹ → V`; families
+are taken up to a common factor). Without that proviso the statement is false, as a hostile referee of the M3-12 note
+found in run 18: over `K = ℚ(√2, √3, √5, √7)`, `z_c = s·a_c` with `a_c²` the Lo Shu square (the entries 1, …, 9) is a
+family of magic squares of nine distinct squares in `K(s)` that is not constant as a vector and is a constant point of
+`V`. M3-12 itself (rational curves on `Ṽ`) is not affected. (2) *Prior art.* `moonshot_m3_check/REVIEW_M3.md` says
+"M3-12 answers the question of Remark A.2": MagicNumbers had answered it earlier, by an elementary proof (12 September
+2026; `reviews/review_m3p.md`, addendum; `moonshot_m3_bombieri_lang/ERRATUM_M3.md` §6). (3) *Prior art, run 20* (the
+integrator i20, an AI model, not read by a person). `MOONSHOT_M3.md`'s conditional finiteness (M3-1, §11.6) is, in
+substance, in Stoll–Testa §7 (the cuboid analogue) and in Kepler71's Codex note
+`THEOREM_INFINITY_CONSTRAINTS_2026-09-14_FROM_CODEX.md` §6 (14 September 2026, the skeleton for this surface); its M3-10
+(the ℚ(i)-points of the 16 centre curves, `ℤ/2 ⊕ ℤ/4`) is in Auel–Singer's Remark 3.5, earlier; details in
+`moonshot_m3_bombieri_lang/ERRATUM_M3.md` §8 and `../../genus1_bound/g1p/G1P.md` §1.
 
 **M2: the locus as elliptic surfaces (folders `moonshot_m2_surfaces/`, `moonshot_m2_check/`). Tier D; verdict on
 Theorem M2-U: holds as stated (review `REVIEW_M2U.md`), conditional.** The inventory of the chain's genus-one curves

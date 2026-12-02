@@ -1,0 +1,13 @@
+Written by an AI model (g1c), not read by a person. Output of the script of the same name (or as stated in G1C.md).
+(1) l_i + l_k = 2 l_m for all 8 progressions: True
+(2) pairs violating the local condition: []
+    max number of cells shared by two progressions: 1
+(3) node over ((-1, -1), (-1, 0), (-1, 1)): |F/xi1^2| on a small loop in [32, 32]
+(3) node over ((-1, -1), (0, -1), (1, -1)): |F/xi1^2| on a small loop in [37.9, 37.9]
+(3) node over ((-1, -1), (0, 0), (1, 1)): |F/xi1^2| on a small loop in [5.11e-14, 5.11e-14]
+(3) node over ((-1, 0), (0, 0), (1, 0)): |F/xi1^2| on a small loop in [1.7e-06, 1.7e-06]
+(3) node over ((-1, 1), (0, 0), (1, -1)): |F/xi1^2| on a small loop in [11.6, 11.6]
+(3) node over ((-1, 1), (0, 1), (1, 1)): |F/xi1^2| on a small loop in [28.6, 28.6]
+(3) node over ((0, -1), (0, 0), (0, 1)): |F/xi1^2| on a small loop in [446, 446]
+(3) node over ((1, -1), (1, 0), (1, 1)): |F/xi1^2| on a small loop in [20.2, 20.2]
+OK

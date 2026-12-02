@@ -1,0 +1,7 @@
+Written by an AI model (g1f), not read by a person. Output of the script of the same name (or as stated in G1C.md).
+quintic configurations up to D4: 48
+  by number of S-type points: Counter({0: 44, 1: 4})
+written configs_d5all_v3.json (all classes, fixed key).  History: the Magma runs of g1c (requests g1c_v0..v38)
+used configs_d5all_v2.json (39 classes, old key); configs_d5all.json (35 classes, no T1) only for the first
+quintic requests (configurations 0-2, the same classes with the same indices in both lists).  Cross-reference:
+d5_crossref.py.

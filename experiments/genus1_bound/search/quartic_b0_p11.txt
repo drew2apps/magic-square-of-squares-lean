@@ -1,0 +1,13 @@
+Written by an AI model (g1c), not read by a person. Output of the script of the same name (or as stated in G1C.md).
+p=11: |S| = 1330, tuples 709359, quartics with all nine restrictions square 176006, of which double-conic-like 175995, other 11; time 1102.7s
+  F = 2*E**4 + 10*E**2*al**2 + 10*E**2*be**2 + al**2*be**2 | F_p-lines contained: [] | F_p-singular points: [(0, 0, 1), (0, 1, 0)]
+  F = 8*E**4 + 6*E**2*al**2 + 6*E**2*be**2 + al**4 + 9*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: [(0, 1, 1), (0, 1, 10)]
+  F = 5*E**4 + 4*E**3*al + 9*E**2*al**2 + 9*E**2*be**2 + 7*E*al**3 + 4*E*al*be**2 + al**4 + 2*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: []
+  F = 5*E**4 + 7*E**3*al + 9*E**2*al**2 + 9*E**2*be**2 + 4*E*al**3 + 7*E*al*be**2 + al**4 + 2*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: []
+  F = 5*E**4 + 9*E**2*al**2 + 9*E**2*be**2 + al**4 + 9*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: [(0, 1, 1), (0, 1, 10)]
+  F = E**4 + 4*E**3*al + 7*E**3*be + 8*E**2*al**2 + 6*E**2*al*be + 8*E**2*be**2 + 2*E*al**3 + 6*E*al**2*be + 5*E*al*be**2 + 9*E*be**3 + al**4 + 2*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: []
+  F = E**4 + 7*E**3*al + 7*E**3*be + 8*E**2*al**2 + 5*E**2*al*be + 8*E**2*be**2 + 9*E*al**3 + 6*E*al**2*be + 6*E*al*be**2 + 9*E*be**3 + al**4 + 2*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: []
+  F = 5*E**4 + 4*E**3*be + 9*E**2*al**2 + 9*E**2*be**2 + 4*E*al**2*be + 7*E*be**3 + al**4 + 2*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: []
+  F = 5*E**4 + 7*E**3*be + 9*E**2*al**2 + 9*E**2*be**2 + 7*E*al**2*be + 4*E*be**3 + al**4 + 2*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: []
+  F = E**4 + 4*E**3*al + 4*E**3*be + 8*E**2*al**2 + 5*E**2*al*be + 8*E**2*be**2 + 2*E*al**3 + 5*E*al**2*be + 5*E*al*be**2 + 2*E*be**3 + al**4 + 2*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: []
+  F = E**4 + 7*E**3*al + 4*E**3*be + 8*E**2*al**2 + 6*E**2*al*be + 8*E**2*be**2 + 9*E*al**3 + 5*E*al**2*be + 6*E*al*be**2 + 2*E*be**3 + al**4 + 2*al**2*be**2 + be**4 | F_p-lines contained: [] | F_p-singular points: []

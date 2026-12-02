@@ -1,0 +1,12 @@
+Written by an AI model (g1c), not read by a person. Output of the script of the same name (or as stated in G1C.md).
+(1) double covers X_T (T even subset of the nine lines): by |T|: {2: 36, 4: 126, 6: 84, 8: 9}  -> |T| = 2, 4 rational; |T| = 6: K3 (84 of them); |T| = 8: general type (K = pi*O(1))
+(2) general line through each special point P (k = number of cell lines through P):
+   P on 3 cell lines: b = 7, r = 6, genus of the components over a general line through P = 49
+   P on 2 cell lines: b = 8, r = 7, genus of the components over a general line through P = 129
+(3) lines through two special points, not cell lines:
+   2 special points on the line, b = 6, r = 5, genus 17: 20 lines
+   2 special points on the line, b = 7, r = 6, genus 49: 28 lines
+   3 special points on the line, b = 3, r = 2, genus 0: 2 lines
+   3 special points on the line, b = 5, r = 4, genus 5: 10 lines
+   lines carrying genus <= 1: [((0, 0, 1), 0), ((0, 1, 0), 0)]
+   total lines through two special points (not cell lines): 60

@@ -1,0 +1,29 @@
+Written by an AI model (g1c), not read by a person. Output of the script of the same name (or as stated in G1C.md).
+A. 8 triple points, 12 double points; e_orb(P2, 1/2 sum lines) = 3/2; times 256 = 384 (e_orb V), times 512 = 768 (e(Z))
+   Z: K^2 = 1152, c2 = 768, chi(O_Z) = (K^2+c2)/12 = 160 (integer: True), K^2 > c2: True
+B. dMZ/dr = -3*a**2/2 + 3*a  (>= 0 on [0,1], so r = N1 is the worst case)
+B. dMZ1/dr = -3*a**2/2 + 3*a  (>= 0 on [0,1], so r = N1 is the worst case)
+   FT  = M_V~/256 = -S2*a**2/2 + a**2*d**2/2 + 9*a**2*d/4 - 3*a*d + 27/4
+   FZ  = M_Z/512  = -3*S1*a**2/8 + 3*S1*a/4 + a**2*d**2/2 + 9*a**2*d/4 - 3*a*d + 9/4
+   FZ1 = M_Z'/512 = S1*a/4 - S2*a**2/2 + a**2*d**2/2 + 9*a**2*d/4 - 3*a*d + 17/4
+C. alpha = 0: 64 conics                                           min over a of M_V~, M_Z, M_Z' = ['1088', '16704/19', '1276']
+C. a = b: 32 curves of genus 5                                    min over a of M_V~, M_Z, M_Z' = ['1728', '1152', '2176']
+C. Gamma_+: 32 curves of genus 5 (no triple point)                min over a of M_V~, M_Z, M_Z' = ['8064/5', '4608/5', '9728/5']
+C. a+b = sqrt3: 4 curves of genus 49                              min over a of M_V~, M_Z, M_Z' = ['1728', '1152', '2176']
+C. general leaf: one curve of genus 2305                          min over a of M_V~, M_Z, M_Z' = ['1728', '1152', '2176']
+C. the 16 centre curves (genus 1, over a branch line; a sanity check): min over a in [0,1] (step 1/100) of M_V~, M_Z, M_Z' = 1536, 1152, 1253336/625
+D. survivors (S1 in Z/4, S2 = S1^2/8): largest d = 152
+   largest surviving d for small S1: S1=0: d<=4, S1=1: d<=5, S1=2: d<=6, S1=3: d<=7, S1=4: d<=7, S1=5: d<=8, S1=6: d<=9, S1=7: d<=10, S1=8: d<=11, S1=9: d<=12, S1=10: d<=12, S1=11: d<=13, S1=12: d<=14
+   S1 = 0 (C misses the exceptional curves): d <= 4
+E. normalised forms (a = c/d, S1 = sigma d, S2 = sigma^2 d^2/8):
+   GT = -(c**2*dd*sigma**2 - 8*c**2*dd - 36*c**2 + 48*c*dd - 108*dd)/(16*dd) ;  d/dd = -9*c**2/(4*dd**2)
+   GZ = (4*c**2*dd - 3*c**2*sigma + 18*c**2 + 6*c*dd*sigma - 24*c*dd + 18*dd)/(8*dd) ;  d/dd = 3*c**2*(sigma - 6)/(8*dd**2)
+   GZ1 = -(c**2*dd*sigma**2 - 8*c**2*dd - 36*c**2 - 4*c*dd*sigma + 48*c*dd - 68*dd)/(16*dd) ;  d/dd = -9*c**2/(4*dd**2)
+   certificate at d0 = 154: [0,3] covered by 3 pieces (function, c, sigma-interval):
+      GZ   c = 5113/2000 sigma in [0, 21627/20000]  (a = c/d <= 1 for d >= 154)
+      GZ   c = 21017/10000 sigma in [21627/20000, 4553/4000]  (a = c/d <= 1 for d >= 154)
+      GZ1  c = 3131/1000 sigma in [4553/4000, 3]  (a = c/d <= 1 for d >= 154)
+   => for every d >= 154, every S1 in [0,3d] and every S2 >= S1^2/8 one of M_V~, M_Z, M_Z' is negative at some
+      a in (0,1]: no curve of geometric genus 1 with plane degree >= 154 other than the centre curves.
+H. see h_group.py for the group H (order 512) and the cover Z.
+OK

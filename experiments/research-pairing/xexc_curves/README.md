@@ -10,3 +10,10 @@ the 128 conics are all the conics of `V` is open (Auel–Singer, Remark A.2). Si
 by two written proofs, neither read by a person: MagicNumbers' elementary proof (12 September 2026; found in run 18 by
 p18, `reviews/review_m3p.md`, addendum) and Theorem M3-12 of research round 16 (tier C, `LEDGER.md`, section "Round
 16"): they are all the conics. The file itself is kept unchanged.
+
+**Note of run 20 (i20, an AI model, not read by a person).** The conditional statement of `XEXC_CURVES.md` §5 (DES-27)
+has, besides Stoll–Testa's cuboid remark (§7 of their paper), an earlier statement of its skeleton for this surface:
+Kepler71's Codex note `THEOREM_INFINITY_CONSTRAINTS_2026-09-14_FROM_CODEX.md` §6 (14 September 2026; AI-written,
+unrefereed), found by agent g1p and confirmed by the review REF20A (`reviews/review_ref20a.md`). C1 (tier D,
+conditional; `../../genus1_bound/g1p/G1P.md` §2) is the form with the 16 curves of genus 1 and M3-12. The file itself is
+kept unchanged.

@@ -1,0 +1,43 @@
+Written by an AI model (agent G1C; corrected by g1f, REFG1B M2), not read by a person.
+single_vs_orbit.py: single irreducible curve on Z (no Remark G) + Hodge index; split preimages allowed for S1 != 1.
+
+Largest surviving plane degree d for given S1 (search d <= 4000):
+  S1 =  0 : d <= 2304
+  S1 =  1 : d <= 1152
+  S1 =  2 : d <= 2304
+  S1 =  3 : d <= 2304
+  S1 =  4 : d <= 2304
+  S1 =  5 : d <= 2304
+  S1 =  6 : d <= 2304
+  S1 =  7 : d <= 2304
+  S1 =  8 : d <= 2304
+  S1 =  9 : d <= 2304
+  S1 = 10 : d <= 2304
+  S1 = 11 : d <= 2304
+  S1 = 12 : d <= 2304
+
+Asymptotic threshold: for d -> infinity the non-split inequality is violated iff sigma = S1/d < 4 - 2 sqrt 2 = 1.171573
+  (round 17 G1-9 item 3: at least (2 - sqrt 2) d = 0.5858 d cuspidal passages, each m_P = 2: sigma >= 1.171573; the same number)
+  check of the limit: 256 (3 - 3 sigma/4)^2 at sigma* = 1152.000000 (must equal 1152)
+
+Explicit bound for T = 1 (the worst case), d <= B(sigma) = 1152 (9 - 1.5 sigma) / (2 (3 - 0.75 sigma)^2 - 9):
+  sigma = 0.00 : B = 1152
+  sigma = 0.25 : B = 1457
+  sigma = 0.50 : B = 1988
+  sigma = 0.75 : B = 3147
+  sigma = 1.00 : B = 7680
+  sigma = 1.10 : B = 18357
+  sigma = 1.15 : B = 60813
+  sigma = 1.17 : B = 833582
+
+For comparison, G1-B with Remark G (orbit version, g1_degree_bound.py): D(S1) = 4,5,6,7,7,8,9,10,11,12,12,13,14 for S1 = 0..12, and d <= 152 overall.
+Corrected G1-B0 (REFG1B M2): d <= 2304 if S1 = 0, d <= 1152 if S1 = 1, and d <= max(2304, B(sigma)) for every
+sigma = S1/d < 4 - 2 sqrt 2; the old entries 1153..1162 for S1 = 2..12 were not justified (they ignored split
+preimages) and are replaced by 2304.
+
+Exact check (sampled: d = 2200, 2237, ..., S1 = 0, 23, 46, ...) of the corrected statement G1-B0: every survivor has
+d <= max(2304, B(S1/d)) when S1/d < 4 - 2 sqrt 2 (B rational in sigma; exact Fractions); and the split case
+alone is excluded exactly for d > 2304 (T = 1), the non-split case for d > B(sigma) when d > 2304.
+  sampled survivors checked: 39568; violations: 0 (must be 0)
+  survivors with sigma >= 4 - 2 sqrt 2 exist up to the end of the scan (d = 5974): no bound there without Remark G
+  control: d = 2000, S1 = 2 survives with the corrected rule: True; with the old rule: False (expected True, False)

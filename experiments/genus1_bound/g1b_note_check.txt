@@ -1,0 +1,55 @@
+Written by an AI model (g1f), not read by a person. Output of g1b_note_check.py.
+1. Arrangement and invariants
+  [ok] special points: 8 triple, 12 double, no point on 4 or more lines
+  [ok] the 8 triple points are exactly the 8 three-term progressions of the 3x3 grid
+  [ok] incidences: centre line 4 triple + 0 double, corner lines 3 + 2, edge lines 2 + 4 (total 48)
+   e(union of lines) = -10, e(P2 - lines) = 13, sum e(line - special points) = -30
+  [ok] e(V) = 256*13 + 128*(-30) + 64*12 + 32*8 = 512
+   V~  K^2 = 576, c2 = 768, chi(O) = (K^2 + c2)/12 = 112, 3c2 - K^2 = 1728
+   Z   K^2 = 1152, c2 = 768, chi(O) = (K^2 + c2)/12 = 160, 3c2 - K^2 = 1152
+   Z'  K^2 = 896, c2 = 1024, chi(O) = (K^2 + c2)/12 = 160, 3c2 - K^2 = 2176
+  [ok] K_V^2 = 576; V~: (576, 768), Z: (1152, 768), Z': (896, 1024); chi = 112, 160, 160 (integers)
+  [ok] orbifold Euler number e_orb(P2, 1/2 sum l) = 3/2 and 512 * 3/2 = e(Z) = 768 (Z -> P2 is an orbifold cover)
+  [ok] 3c2 - K^2 per unit of orbit size: V~ 1728/256 = 27/4, Z 1152/512 = 9/4, Z' 2176/512 = 17/4
+2. Lemma G1-Z (explicit equation)
+  [ok] l_i + l_k = 2 l_m for each progression (i, m, k), m the middle cell
+  [ok] chart: z_i = xi1^2 + xi2^2, z_k = -I(xi1^2 - xi2^2), z_m = sqrt2 xi1 xi2 satisfy z_i^2 + z_k^2 = 2 z_m^2, z_i + I z_k = 2 xi1^2, z_i - I z_k = 2 xi2^2; all three even in xi
+  [ok] for all 56 ordered pairs (P, Q): middle cell of Q not in P, or neither outer cell of Q in P
+  [ok] two progressions share at most one cell
+  [ok] the centre cell is the middle cell of 4 progressions and an outer cell of none (z_00 vanishes at nodes only over those 4, as z_m)
+  [ok] F = prod_P (z_iP + I z_kP) / z_00^8 is homogeneous of degree 8 - 8 = 0
+3. Lemma G1-n: n_x = 4 mult_P(Gamma)
+  [ok] the leading form h_m(u, v) of a germ of multiplicity m pulls back to a nonzero form of degree 4m in xi (m <= 6, random and tangent h_m): u, v algebraically independent quartics
+  [ok] consistency of psi^*F_P = 2 sum_{x/P} E_x: (2 sum E_x)^2 = 4*32*(-2) = -256 = 256 * F_P^2
+4. Intersection numbers and the three inequalities
+  [ok] dM/d(g-1) = 3 alpha (2 - alpha) >= 0 on [0,1], so g - 1 = r/2 <= N1/2 is the worst case
+   FV  = -S2*alpha**2/2 + alpha**2*d**2/2 + 9*alpha**2*d/4 - 3*alpha*d + 27/4
+   FZ  = -3*S1*alpha**2/8 + 3*S1*alpha/4 + alpha**2*d**2/2 + 9*alpha**2*d/4 - 3*alpha*d + 9/4
+   FZ1 = S1*alpha/4 - S2*alpha**2/2 + alpha**2*d**2/2 + 9*alpha**2*d/4 - 3*alpha*d + 17/4
+  [ok] normalised forms: F_V~ = 27/4 - 3ad + a^2(d^2/2 + 9d/4) - a^2 S2/2, F_Z = 9/4 - 3ad + (3/4)aS1 + a^2(d^2/2 + 9d/4 - 3S1/8), F_Z' = 17/4 - 3ad + aS1/4 + a^2(d^2/2 + 9d/4 - S2/2)
+  [ok] F_V~ and F_Z' are non-increasing in S2 (coefficient -a^2/2); F_Z does not involve S2
+  [ok] exact Fraction coefficients agree with the symbolic forms (three test points)
+5. Certificate at d0 = 154 and the lattice scan
+   d/dD G_V = -9*c**2/(4*D**2)
+   d/dD G_Z = 3*c**2*(sigma - 6)/(8*D**2)
+   d/dD G_Z1 = -9*c**2/(4*D**2)
+  [ok] dG_V/dD = -9c^2/(4D^2), dG_Z/dD = 3c^2(sigma - 6)/(8D^2), dG_Z'/dD = -9c^2/(4D^2): all <= 0 for sigma <= 3
+   G_Z  c = 5113/2000   sigma in [0, 21627/20000]: max = -2.0915e-05 (exact negative)
+   G_Z  c = 21017/10000 sigma in [21627/20000, 4553/4000]: max = -4.0409e-05 (exact negative)
+   G_Z1 c = 3131/1000   sigma in [4553/4000, 3]: max = -1.0453e-03 (exact negative)
+  [ok] the three pieces cover [0,3] and each G is negative on its whole interval at D = 154, with 0 < alpha = c/D <= 1
+   survivors with d >= 150 (S1 in Z/4): [(150, '683/4'), (150, '171'), (150, '685/4'), (151, '172'), (151, '689/4'), (152, '173')]
+  [ok] lattice scan d <= 153, S1 in Z/4 cap [0,3d] (a superset of the integers), S2 = S1^2/8: largest surviving d = 152, only at S1 = 173; nothing at d = 153; integer survivors with d >= 150: (150, 171), (151, 172), (152, 173)
+   D(S1) for S1 = 0..12: [4, 5, 6, 7, 7, 8, 9, 10, 11, 12, 12, 13, 14]
+  [ok] D(S1) = 4,5,6,7,7,8,9,10,11,12,12,13,14 for S1 = 0..12
+  [ok] max over integer S1 of D(S1) = 152 and S1 = 173 is the only integer survivor at d = 152
+  [ok] edge: S1 = 0, d = 5 fails already in F_Z at alpha = 3/10 (F_Z = -9/80)
+6. Controls
+   alpha = 0: 64 conics (genus 0), 3 triple points      min_alpha M on V~, Z, Z' = ['1088', '16704/19', '1276']
+   alpha = beta: 32 curves of genus 5, 1 triple point   min_alpha M on V~, Z, Z' = ['1728', '1152', '2176']
+   a + b = sqrt 3: 4 curves of genus 49, no triple point min_alpha M on V~, Z, Z' = ['1728', '1152', '2176']
+  [ok] positive controls: the three inequalities hold for known curves (genus 0, 5, 49)
+  [ok] negative control: (d, S1) = (153, 174) and (154, 175) do not survive; (152, 173) survives
+   mutations (scan d < 400, integer S1): without F_Z' last survivor 399; without F_Z 399; with r = 0 in F_Z 4
+  [ok] mutations: dropping F_Z' or F_Z leaves survivors beyond 152 (both are needed); r = 0 does not raise the bound
+ALL CHECKS PASS

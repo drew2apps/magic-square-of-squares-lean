@@ -1,0 +1,16 @@
+Written by an AI model (g1c), not read by a person. Output of the script of the same name (or as stated in G1C.md).
+== F1 = 2*E**4 - E**2*al**2 - E**2*be**2 + al**2*be**2
+   irreducible over Q: True
+   singular points: [(0, 1, 0), (0, 0, 1)]
+   at (0, 1, 0) : multiplicity 2 , tangent cone -(X - Y)*(X + Y) , cell lines through it: [(0, -1), (0, 0), (0, 1)]
+   at (0, 0, 1) : multiplicity 2 , tangent cone -(X - Y)*(X + Y) , cell lines through it: [(-1, 0), (0, 0), (1, 0)]
+== F2 = 3*E**4 - 6*E**2*al**2 - 6*E**2*be**2 - al**4 + 2*al**2*be**2 - be**4
+   irreducible over Q: True
+   singular points: [(0, 1, -1), (0, 1, 1)]
+   at (0, 1, -1) : multiplicity 2 , tangent cone -4*(3*X**2 + Y**2) , cell lines through it: [(-1, -1), (0, 0), (1, 1)]
+   at (0, 1, 1) : multiplicity 2 , tangent cone -4*(3*X**2 + Y**2) , cell lines through it: [(-1, 1), (0, 0), (1, -1)]
+== F3 = 5*E**4 - 2*E**2*al**2 - 2*E**2*be**2 + al**4 - 2*al**2*be**2 + be**4
+   irreducible over Q: True
+   singular points: [(0, 1, -1), (0, 1, 1)]
+   at (0, 1, -1) : multiplicity 2 , tangent cone -4*(X - Y)*(X + Y) , cell lines through it: [(-1, -1), (0, 0), (1, 1)]
+   at (0, 1, 1) : multiplicity 2 , tangent cone -4*(X - Y)*(X + Y) , cell lines through it: [(-1, 1), (0, 0), (1, -1)]

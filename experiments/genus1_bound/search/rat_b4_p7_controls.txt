@@ -1,0 +1,21 @@
+Written by an AI model (g1c), not read by a person. Output of the script of the same name (or as stated in G1C.md).
+p=7 d=1 mode=b3: 3 B classes (deg 3 squarefree), raw hits 64, time 0.0s
+   ('rank1', '-', '-') 52  (image a point or a line: degenerate)
+   ('rank2', '-', '-') 12  (image a point or a line: degenerate)
+   genuine curves (rank 3): 0 hits; with gcd 0 and b = 4: 0
+p=7 d=1 mode=E0: 17 B classes (deg 4 squarefree), raw hits 528, time 0.4s
+   ('rank1', '-', '-') 480  (image a point or a line: degenerate)
+   ('rank2', '-', '-') 48  (image a point or a line: degenerate)
+   genuine curves (rank 3): 0 hits; with gcd 0 and b = 4: 0
+p=7 d=2 mode=main: 17 B classes (deg 4 squarefree), raw hits 3666, time 3.2s
+   ('rank1', '-', '-') 2106  (image a point or a line: degenerate)
+   ('rank2', '-', '-') 1560  (image a point or a line: degenerate)
+   genuine curves (rank 3): 0 hits; with gcd 0 and b = 4: 0
+p=7 d=3 mode=main: 17 B classes (deg 4 squarefree), raw hits 6852, time 7.8s
+   ('rank1', '-', '-') 2340  (image a point or a line: degenerate)
+   ('rank2', '-', '-') 4512  (image a point or a line: degenerate)
+   genuine curves (rank 3): 0 hits; with gcd 0 and b = 4: 0
+p=7 d=4 mode=main: 17 B classes (deg 4 squarefree), raw hits 53958, time 67.1s
+   ('rank1', '-', '-') 15522  (image a point or a line: degenerate)
+   ('rank2', '-', '-') 38436  (image a point or a line: degenerate)
+   genuine curves (rank 3): 0 hits; with gcd 0 and b = 4: 0
