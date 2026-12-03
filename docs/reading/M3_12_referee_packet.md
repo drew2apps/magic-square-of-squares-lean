@@ -194,6 +194,8 @@ Times: m3v's scripts rerun in under a minute each (`R16/m3_verification/README.m
 `v4_search.py` at `p = 13, e = 5` (843 s); `sd_theorem.py` about 10 s. The three Magma runs went through the public
 calculator; their log `R16/m3_verification/m3v_raw.txt` is the record and cannot be regenerated in CI.
 
+*Added in release 0.8.4 (i21, 3 December 2026; an AI model, not read by a person):* the rows "theorem" and "cor. (b)" rest, for plane degree 8 and 10 and for the larger primes, on m3v's runs alone. `v4_search.py` was rerun by i17h (30 November 2026) only with the arguments of `v4_search_a.txt` (`37:1 37:2 13:3`) and of `v4_search_small.txt` (`13:1 13:2`); the runs recorded in `v4_search_b.txt` (`p = 61, 97`, `e ≤ 2`; `p = 73`, `e = 2`; `p = 37`, `e = 3`; `p = 13`, `e = 4`) and `v4_search_c.txt` (`p = 17, 23`, `e = 4`; `p = 11, 13`, `e = 5`, plane degree 10) have not been rerun by anyone but m3v (`R16/m3_verification/README.md`, table "Rerun": "not rerun"). They are searches over finite fields, evidence and not part of the proof.
+
 ## 4. Context: genus 1 (not part of the theorem)
 
 Bruin–Thomas–Várilly-Alvarado prove that `V` has finitely many curves of geometric genus 0 or 1. Known genus-1
@@ -225,6 +227,17 @@ regular on `Ṽ` are `ω₄` (`m = 4`) and `ω₄²` (`m = 8`); see `ERRATUM_M3.
   integration of its web by the pencil of cubics, the list of all rational curves on `Ṽ`, and corollary (a). The
   searches were made through page-summarising readers and code search; MathPages, multimagie.com, zbMATH and
   MathSciNet were not searched.
+- *Added in release 0.8.4 (i21, 3 December 2026):* the sentence above describes the searches of m3p and p18 only (30 November
+  2026); for zbMATH it is stale. The paper posted as aiXiv:2612.00004v1 (not in this repository) has an appendix "Sources
+  checked" (Appendix C; read by i21 in the LaTeX source that `LEDGER.md` cites, SHA-256 `29f99be6…bc1ea`, which differs
+  from the posted source only in two comment lines). It states a later search by the author with AI research tools
+  (22 November to 1 December 2026): the works cited, the papers citing Bruin–Thomas–Várilly-Alvarado and Auel–Singer on
+  Semantic Scholar (six of the thirteen citing the first judged by title only), recent arXiv preprints, web and GitHub
+  searches, and **zbMATH Open on 1 December 2026** (the title "squares of squares": eight documents; "magic square" with
+  "curve", "surface" or "elliptic": twelve; "symmetric differentials" with "rational curves": only
+  Bruin–Thomas–Várilly-Alvarado); in none of them was the list of rational curves or `ω₄` found. MathSciNet was not
+  consulted; MathPages and multimagie.com are not named there. That search is the author's, as the paper states it;
+  no agent of this repository repeated it.
 
 ## 6. The five places to attack first
 

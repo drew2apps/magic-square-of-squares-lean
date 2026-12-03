@@ -1,0 +1,12 @@
+odd-point types: 101 (8 triple x 7 + 12 double x 3 + 9 simple = 101 )
+quintic configurations up to D4: 48
+v3: 48 configs, 48 distinct D4-classes, all parity-ok: True, all in my list: True
+v2: 39 configs, 39 distinct D4-classes, all parity-ok: True, all in my list: True
+m9: 9 configs, 9 distinct D4-classes, all parity-ok: True, all in my list: True
+my list == v3: True | v2 subset v3: True | v3 - v2 == m9: True | |v3 - v2| = 9
+minimal S1 distribution (my 48): [(1, 1), (2, 8), (3, 16), (4, 13), (5, 10)]
+minimal S1 of the 9 new: [3, 3, 3, 5, 5, 5, 5, 5, 5]
+old key (label, odd lines) classes among my 48: 39
+quartic configurations (even parity, sum t >= 10), up to D4, before N-filters: 73
+quartic configurations after N-filters, up to D4: 21
+g1f configs_d4_v2.json: 21 classes 21 == mine: True

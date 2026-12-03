@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Written by an AI model (d18, run 18; the column "closing curve" and the second programs of run 18 added by h18),
+"""Written by an AI model (d18, run 18; the column "closing curve" and the second programs of run 18 added by h18; tier labels i21),
 not read by a person.
 
 The census table: docs/CENSUS_TABLE.md, one row for each of the 425 pairs of the census of edge ratios m <= 1000, so
@@ -516,7 +516,7 @@ def render(root):
         kinds[kind(p)] = kinds.get(kind(p), 0) + 1
     names = [('rank0', 'An elliptic curve of rank 0'), ('dm_three_curves', 'Demjanenko–Manin on three curves of rank 1'),
              ('sigma18', 'Demjanenko–Manin on the curves of `F0·F8·GL`'), ('four_point', 'Four points on `E0L` (rank 2 or 3)'),
-             ('two_cover', 'Magma\'s two-cover descent (genus 2)'), ('lean9', 'In Lean end to end (owner\'s decisions, runs 16, 17)')]
+             ('two_cover', 'Magma\'s two-cover descent (genus 2)'), ('lean9', 'In Lean end to end (owner\'s decisions, runs 16, 17; tier A, not B)')]
     L = []
     L.append('Written by an AI model (d18, run 18), not read by a person. **Generated** by `scripts/census_table.py` from the')
     L.append('repository\'s own files; do not edit by hand. CI (job `quick`) regenerates it and compares it byte for byte.')
@@ -529,7 +529,7 @@ def render(root):
              f'{kinds.get("twice a square", 0)} twice a square. The script stops if any of these numbers differs from '
              '`scripts/check_counts_data.json` or from the census paragraph of `README.md`.')
     L.append('')
-    L.append('| Tier-B method | Pairs | With a Lean proof | Computation only |')
+    L.append('| Method (tier B; the last row: tier A) | Pairs | With a Lean proof | Computation only |')
     L.append('|---|---|---|---|')
     for k, name in names:
         L.append(f'| {name} | {tot(k)} | {tally.get((k, "Lean"), 0)} | {tally.get((k, "computation only"), 0)} |')
@@ -541,7 +541,7 @@ def render(root):
              'the census\'s ratio is `|b + d| : |h + f|` of the edge roots (`README.md`).')
     L.append('- **type**: whether `m² + n²` is a square, twice a square, or neither ("no square"; then the pair has no '
              'degenerate solution).')
-    L.append('- **method**: how the census closes the pair (tier B, `LEDGER.md`), with the run pair (the pair or its partner '
+    L.append('- **method**: how the census closes the pair (tier B, `LEDGER.md`; the nine pairs counted by the owner\'s decisions: tier A, Lean end to end), with the run pair (the pair or its partner '
              '`(m + n) : (m − n)`, halved when both are even) where the curve was computed. The 268 of rank 0 are the pairs '
              'that `scripts/g1_full/open_pairs_1000.txt` does not list; the curve that closes each is reproduced by '
              '`global.py` (by `census_lvalue_identify.py` for the 19 closed by `L(E,1) ≠ 0`).')

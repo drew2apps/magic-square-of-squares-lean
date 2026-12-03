@@ -41,8 +41,8 @@ lowest terms with `n < m ≤ 1000`, the pair `(m, n)` is one of those 192 (`cens
 ratio computed from the square). So, in Lean, the ratios up to 1000 are reduced to the 192 pairs that only
 computation closes; the census closes those by computations outside Lean (tier B), not here. Nothing is claimed for
 ratios with `m > 1000`. The ratio `1 : 1` (`|b + d| = |h + f|`, not a census pair) cannot occur with nine distinct
-squares (`edge_sums_ne`: since `b² + h² = d² + f²`, it forces `b = ±f`), so every magic square of nine distinct squares
-whose census ratio has `m ≤ 1000` is covered (`census_capstone_ratio`).
+squares (`edge_sums_ne`: with `b² + h² = d² + f²` and `b + d ≠ 0`, `|b + d| = |h + f|` forces `b = ±f`, so `b² = f²`), so
+every magic square of nine distinct squares whose census ratio has `m ≤ 1000` is covered (`census_capstone_ratio`).
 
 All the theorems of this file and of `HeadlineCensus.lean` use the standard axioms only (`propext`,
 `Classical.choice`, `Quot.sound`; the `#print axioms` lines at the end). What must be trusted: the Lean v4.36.0

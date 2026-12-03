@@ -209,6 +209,15 @@ jobs:
           lake env lean scripts/RefK14FieldA.lean
           lake env lean scripts/RefK14FieldB.lean
           lake env lean scripts/RefK14Diag.lean
+          # run 21 (review REF21H): seven controls of the capstone (Sallows' square has nine distinct squares and seven of the
+          # eight lines; with either diagonal dropped the capstone is false; edge_sums_ne needs more than b^2 != d^2, h^2 != f^2;
+          # (1, 1) is not a census pair): every theorem must compile
+          lake env lean scripts/Ref21hChecks.lean
+          # run 21 (vb): the census closures and the capstone, each statement restated and its axioms printed
+          # (scripts/VerifiedTargets.lean); the output must equal the committed scripts/axioms_targets.txt byte for byte,
+          # so that file cannot go stale (docs/VERIFIED_BUILD.md)
+          lake env lean scripts/VerifiedTargets.lean > verified_targets.txt 2>&1 || { cat verified_targets.txt; exit 1; }
+          diff -u scripts/axioms_targets.txt verified_targets.txt
           # each forged claim fails, at its own line, and nothing else fails (run 16, K2: SecondDescent195Forge, F1-F8; run 17,
           # i17d: NoMSS195CensusForge, F1-F8, the census forms of NoMSS195Census; i17e: NoMSS719Forge, F1-F10, K5's chain at
           # 719:161 and 440:279; NoMSS991Forge, F1-F11, K6's chain at 991:263 and 627:364; i17g: SecondDescent861Forge, F1-F12,
@@ -220,7 +229,9 @@ jobs:
           # QuadCertForge, F1-F17, forged certificates against the general checker QuadCert;
           # run 19, K13: M3IdentitiesForge, F1-F26 and review REFK13's R1-R12, the identities and finite facts of M3-12;
           # run 20, K14: M3K14Forge, F1-F29, false variants of the second pass on M3-12; review REFK14: RefK14Forge, G1-G16,
-          # the reviewer's own false variants of it, other lines, cells and mechanisms)
+          # the reviewer's own false variants of it, other lines, cells and mechanisms; run 21, vb: VerifiedTargetsForge, V1-V6,
+          # forged statement pins of VerifiedTargets.lean; review REF21H: Ref21hForge, F1-F6, Sallows' square taken for IsMSS
+          # (either diagonal), edge_sums_ne without Nodup, the ratio 1:1, (1,1) a census pair, (11,3) in the list)
           for spec in 'RankForge:19 23 27 33' 'FamilyForge:20 24 29 34 42 46 64 71' 'LemmaDForge:25 31 52 57 64' 'LemmaDBridgeForge:25 28' \
               'E1DescentForge:20 25 30 30 35' 'TorsionE1Forge:26 32 35 40 46 50 54' \
               'CensusClosureForge:27 30 35 39 42 45 58 64 72 76 83 91 100' 'CensusClosureAxiomsForge:15' \
@@ -238,7 +249,9 @@ jobs:
               'QuadCertForge:18 21 26 31 34 37 40 43 46 50 56 62 67 70 77 80 85' \
               'M3IdentitiesForge:26 29 32 35 38 41 44 47 50 53 56 59 62 65 68 71 74 77 80 83 86 89 92 95 98 101 106 109 112 115 118 121 124 127 130 133 136 139' \
               'M3K14Forge:26 29 32 35 38 41 44 47 50 53 56 59 62 65 68 71 74 77 80 83 86 89 92 95 98 101 104 107 110' \
-              'RefK14Forge:25 28 31 34 37 40 43 46 49 52 55 58 61 64 67 70'; do
+              'RefK14Forge:25 28 31 34 37 40 43 46 49 52 55 58 61 64 67 70' \
+              'VerifiedTargetsForge:20 22 26 31 36 39' \
+              'Ref21hForge:13 15 20 22 24 26'; do
             f=${spec%%:*}; want=${spec#*:}
             if lake env lean scripts/$f.lean > $f.txt 2>&1; then echo "forged claims accepted in $f"; exit 1; fi
             got=$(sed -n "s/^scripts\/$f.lean:\([0-9]*\):[0-9]*: error.*/\1/p" $f.txt | tr '\n' ' ')

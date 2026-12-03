@@ -5,21 +5,21 @@ repository's own files; do not edit by hand. CI (job `quick`) regenerates it and
 
 **425 listed, 425 closed, 0 open.** 233 closures have a Lean proof, 192 rest on computations only (PARI, Sage with eclib, Magma, and derivations read by no person). By the type of `m² + n²`: 119 no square, 179 a square, 127 twice a square. The script stops if any of these numbers differs from `scripts/check_counts_data.json` or from the census paragraph of `README.md`.
 
-| Tier-B method | Pairs | With a Lean proof | Computation only |
+| Method (tier B; the last row: tier A) | Pairs | With a Lean proof | Computation only |
 |---|---|---|---|
 | An elliptic curve of rank 0 | 268 | 190 | 78 |
 | Demjanenko–Manin on three curves of rank 1 | 122 | 28 | 94 |
 | Demjanenko–Manin on the curves of `F0·F8·GL` | 18 | 0 | 18 |
 | Four points on `E0L` (rank 2 or 3) | 6 | 4 | 2 |
 | Magma's two-cover descent (genus 2) | 2 | 2 | 0 |
-| In Lean end to end (owner's decisions, runs 16, 17) | 9 | 9 | 0 |
+| In Lean end to end (owner's decisions, runs 16, 17; tier A, not B) | 9 | 9 | 0 |
 | **All** | **425** | **233** | **192** |
 
 ## How to read a row
 
 - **m, n**: the pair, coprime, `1 ≤ n < m ≤ 1000`, from `exceptions1000` of `MagicSquareOfSquares/G1Census1000.lean`; the census's ratio is `|b + d| : |h + f|` of the edge roots (`README.md`).
 - **type**: whether `m² + n²` is a square, twice a square, or neither ("no square"; then the pair has no degenerate solution).
-- **method**: how the census closes the pair (tier B, `LEDGER.md`), with the run pair (the pair or its partner `(m + n) : (m − n)`, halved when both are even) where the curve was computed. The 268 of rank 0 are the pairs that `scripts/g1_full/open_pairs_1000.txt` does not list; the curve that closes each is reproduced by `global.py` (by `census_lvalue_identify.py` for the 19 closed by `L(E,1) ≠ 0`).
+- **method**: how the census closes the pair (tier B, `LEDGER.md`; the nine pairs counted by the owner's decisions: tier A, Lean end to end), with the run pair (the pair or its partner `(m + n) : (m − n)`, halved when both are even) where the curve was computed. The 268 of rank 0 are the pairs that `scripts/g1_full/open_pairs_1000.txt` does not list; the curve that closes each is reproduced by `global.py` (by `census_lvalue_identify.py` for the 19 closed by `L(E,1) ≠ 0`).
 - **files**: the program and its committed output (paths under `scripts/g1_full/` unless given in full).
 - **closing curve** (computation-only rows): the rows of `scripts/g1_full/closing_curves_192.tsv` (run 18) that give the curve or curves on which the tier-B step was computed: Weierstrass coefficients, the run pair, the map from the census pair, the method; written by `closing_curves_192.py --write` and checked by it without arguments (pure Python: every model rebuilt from `(m, n)`).
 - **Lean**: the kernel-checked theorems that exclude the ratio for a magic square of squares. `IsMSS.ratio_ne_of_coverDescent` (main library, `MagicSquareOfSquares/CoverDescentTable.lean`) assumes `b ≠ d`, `h + f ≠ 0` and states `(b + d)·n ≠ (h + f)·m`; `CensusClosureMSS.no_mss_*` and the batch theorems `CensusRowsB*.no_mss_*` (`lean_rank/`) assume nine distinct squares and state the signed ratio, `CensusRowsCensus.no_mss_rows_census` the census's `|b + d| : |h + f|` in both orders; the nine of the last row are stated for `|b + d| : |h + f|`, both orders, nine distinct squares, and each has a one-page packet.

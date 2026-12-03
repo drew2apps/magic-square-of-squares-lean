@@ -6,7 +6,7 @@ import LeanRank.RankZero195
 
 Written by an AI model (k2, run 16), not read by a person. Since run 16 the census counts `(195,28)` and
 `(223,167)` as closed on `no_mss_195_28`, `no_mss_223_167` below, by the repository owner's decision
-(`docs/DECISIONS.md`; `LEDGER.md`, tier B).
+(`docs/DECISIONS.md`; `LEDGER.md`: tier A, counted in the census).
 
 The theorems of `NoMSS195.lean` with their hypothesis `hrank` (rank `0` of `y² = x(x − 77618)(x − 49729)`)
 discharged by L4's `LeanRank.RankZero195.finrank_195_28` (a 2-descent through the `x − T` map, certificate checked by

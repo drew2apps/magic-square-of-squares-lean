@@ -1,12 +1,12 @@
 # Descent over the Gaussian integers: an experiment
 
-23 November 2026, after release 0.4.0. Written with Claude (an AI model made by Anthropic). **An experiment: nobody has read it, only its starting identities and (since 28 November 2026, run 13, not released) the Lemma of §1 are in Lean (`GaussDescent.lean`, `GaussValuation.lean`; for `γ4` prime by prime, and the unit class by hand), and it is not counted in the census.** If it is right, it does three things:
+23 November 2026, after release 0.4.0. Written with Claude (an AI model made by Anthropic). **An experiment: nobody has read it, only its starting identities and (since 28 November 2026, run 13, first released in 0.8.0) the Lemma of §1 are in Lean (`GaussDescent.lean`, `GaussValuation.lean`; for `γ4` prime by prime, and the unit class by hand), and it is not counted in the census.** If it is right, it does three things:
 
 - it closes the two open ratios without a trivial point, (820,799) and (889,320), by congruences alone (since confirmed by Magma's two-cover descent on a curve of genus 2 for each; section 4);
-- it gives a second proof, with no elliptic curve, rank or height in it, for the other 32 ratios without a trivial point that the census closes with ranks (among them (724,665), which rests on Magma's rank bound, and (740,539), a four-point closure);
+- it gives a second proof, with no elliptic curve, rank or height in it, for the other 32 ratios without a trivial point that the census closes with ranks (among them (724,665), whose Demjanenko–Manin closure rests on Magma's rank bound and which the census counts on its Lean proof, `IsMSS.ratio_ne_of_coverDescent`, and (740,539), a four-point closure);
 - for the 123 ratios with a trivial point it shows that a solution would have to look, in a precise sense, like the degenerate one.
 
-The census counts the first of these since 23 November 2026, but on the strength of Magma's two-cover descent, not of the programs here: (820,799) and (889,320) are closed in a tier of their own, and 24 ratios are open, all with a trivial point. Nothing else in this file is counted.
+The census counts the first of these since 23 November 2026, on the strength of Magma's two-cover descent and, since `9d59c67`, of the Lean exclusion `IsMSS.ratio_ne_of_coverDescent` (tier A), not of the programs here: (820,799) and (889,320) are closed in a tier of their own, and 24 ratios were then open (release 0.5.0), all with a trivial point; none is open since run 17 (`docs/DECISIONS.md`). Nothing else in this file is counted.
 
 Programs: `scripts/gauss_descent/`. Everything is elementary: unique factorisation in `ℤ[i]` and congruences.
 

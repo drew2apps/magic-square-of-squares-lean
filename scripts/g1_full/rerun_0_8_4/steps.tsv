@@ -1,0 +1,36 @@
+# Written by an AI model (ft, run 21), not read by a person. The rerun of 3 December 2026 (UTC) in a 2-core container, nice 10, ulimit -v 5.5 GB, pinned venv (pip_freeze.txt); ci_diff = output after CI's filter against the committed file; raw_cmp = raw stdout against it (differs only by cypari2's stack line).
+step	start_utc	seconds	exit	ci_filter	ci_diff	raw_cmp	committed
+rank_fisher_theta4	2026-12-03T01:07:19Z	9.2	0	ci	SAME	DIFF	rank_fisher_theta4.txt
+rank_fisher_theta4_k4	2026-12-03T01:07:28Z	11.6	0	ci	SAME	DIFF	rank_fisher_theta4_k4.txt
+rank_fisher_theta4_k6	2026-12-03T01:07:39Z	7.7	0	ci	SAME	DIFF	rank_fisher_theta4_k6.txt
+rank_fisher_theta4_recheck	2026-12-03T01:07:47Z	6.2	0	ci	SAME	DIFF	rank_fisher_theta4_recheck.txt
+rank_fisher_theta4_control	2026-12-03T01:07:53Z	16.4	0	ci	SAME	DIFF	rank_fisher_theta4_control.txt
+rank_fisher_theta4_negative	2026-12-03T01:08:10Z	3.0	0	ci	SAME	DIFF	rank_fisher_theta4_negative.txt
+rank_fisher_theta4_order	2026-12-03T01:08:13Z	0.5	0	plain	SAME	SAME	rank_fisher_theta4_order.txt
+rank_fisher_theta4_order_negative	2026-12-03T01:08:13Z	0.7	0	plain	SAME	SAME	rank_fisher_theta4_order_negative.txt
+rank_fisher	2026-12-03T01:08:14Z	42.8	0	ci	SAME	SAME	rank_fisher.txt
+rank_fisher_negative	2026-12-03T01:08:57Z	0.6	0	ci	SAME	SAME	rank_fisher_negative.txt
+rank_fisher5	2026-12-03T01:08:58Z	2.5	0	ci	SAME	SAME	rank_fisher5.txt
+rank_fisher5_negative	2026-12-03T01:09:00Z	1.2	0	ci	SAME	SAME	rank_fisher5_negative.txt
+rank_second	2026-12-03T01:09:01Z	49.6	0	ci	SAME	SAME	rank_second.txt
+rank_second_negative	2026-12-03T01:09:51Z	0.5	0	ci	SAME	SAME	rank_second_negative.txt
+rank_fisher5_local	2026-12-03T01:09:51Z	1.1	0	ci	SAME	SAME	rank_fisher5_local.txt
+rank_fisher5_local_negative	2026-12-03T01:09:53Z	1.3	0	local	SAME	DIFF	rank_fisher5_local_negative.txt
+gen_72_65	2026-12-03T01:09:54Z	9.9	0	ci	SAME	DIFF	rank_fisher_theta4_gen_72_65.txt
+gen_72_65_negative	2026-12-03T01:10:04Z	3.7	0	ci	SAME	DIFF	rank_fisher_theta4_gen_72_65_negative.txt
+gen_920_129	2026-12-03T01:10:07Z	13.8	0	ci	SAME	DIFF	rank_fisher_theta4_gen_920_129.txt
+gen_920_129_negative	2026-12-03T01:10:21Z	4.6	0	ci	SAME	DIFF	rank_fisher_theta4_gen_920_129_negative.txt
+gen_760_39	2026-12-03T01:10:26Z	14.7	0	ci	SAME	DIFF	rank_fisher_theta4_gen_760_39.txt
+gen_760_39_negative	2026-12-03T01:10:41Z	5.8	0	ci	SAME	DIFF	rank_fisher_theta4_gen_760_39_negative.txt
+gen_631_71_Eprime	2026-12-03T01:10:46Z	15.0	0	ci	SAME	DIFF	rank_fisher_theta4_gen_631_71_Eprime.txt
+gen_631_71_Eprime_negative	2026-12-03T01:11:01Z	10.5	0	ci	SAME	DIFF	rank_fisher_theta4_gen_631_71_Eprime_negative.txt
+rank_fisher_theta4_gen_control	2026-12-03T01:11:12Z	18.0	0	ci	SAME	DIFF	rank_fisher_theta4_gen_control.txt
+rank_fisher_theta4_gen_recheck	2026-12-03T01:11:30Z	52.7	0	ci	SAME	DIFF	rank_fisher_theta4_gen_recheck.txt
+rank_fisher_theta4_gen_order	2026-12-03T01:12:23Z	0.5	0	ci	SAME	SAME	rank_fisher_theta4_gen_order.txt
+rank_fisher_theta4_gen_weil	2026-12-03T01:12:23Z	44.2	0	ci	SAME	DIFF	rank_fisher_theta4_gen_weil.txt
+rank_fisher_theta4_gen_order_negative	2026-12-03T01:13:07Z	0.7	0	plain	SAME	SAME	rank_fisher_theta4_gen_order_negative.txt
+gen_945_248_Eprime	2026-12-03T01:13:08Z	39.5	0	ci	SAME	DIFF	rank_fisher_theta4_gen_945_248_Eprime.txt
+gen_945_248_Eprime_negative	2026-12-03T01:13:48Z	35.0	0	ci	SAME	DIFF	rank_fisher_theta4_gen_945_248_Eprime_negative.txt
+rank_fisher_theta4_norm	2026-12-03T01:14:23Z	1.7	0	ci	SAME	DIFF	rank_fisher_theta4_norm.txt
+rank_fisher_theta4_norm_find	2026-12-03T01:14:24Z	28.2	0	plain	SAME (CI test: 2 lines equal to the committed hint: True)	-	(CI greps a count)
+rank_fisher_theta4_norm_obstruction	2026-12-03T01:14:53Z	110.2	0	ci	SAME	DIFF	rank_fisher_theta4_norm_obstruction.txt

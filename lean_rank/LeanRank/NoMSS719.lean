@@ -7,7 +7,7 @@ import MagicSquareOfSquares.CensusPartners
 
 Written by an AI model (k5, run 17), not read by a person. Since run 17 the census counts
 `(719,161)` and `(440,279)` as closed on `no_mss_719_161`, `no_mss_440_279` below, in their census form
-(`NoMSS719Census.lean`), by the repository owner's decision (`docs/DECISIONS.md`; `LEDGER.md`, tier B);
+(`NoMSS719Census.lean`), by the repository owner's decision (`docs/DECISIONS.md`; `LEDGER.md`: tier A, counted in the census);
 separate Lean review R17M (run 17): holds (`reviews/review_r17m.md`).
 
 X9's route for the pair `(440,279)/(719,161)` (`x9_plain_descent_routes/LEANABLE_ROUTES.md`), with round 14's

@@ -1,0 +1,8 @@
+Written by an AI model (i21), not read by a person. Output of i21_singular_control.py, cap 120 s.
+control configuration: 11 unknowns after the linear pre-solve: a1 a2 a3 a4 b1 b2 b3 b4 e4 lam yy
+positive point: equations of b_myenc.py not vanishing: 0 of 49 (must be 0)
+positive1  (g1f point 1): PROPER (0.0 s) [expect PROPER]; Singular unknowns lam yy
+positive2  (g1f point 1, lam fixed): PROPER (0.0 s) [expect PROPER]; Singular unknowns a1 yy
+negative1  (coefficient a1 + 1): UNIT (0.0 s) [expect UNIT]; Singular unknowns lam yy
+negative2  (g1f point 3, lam = 2 fixed): UNIT (0.0 s) [expect UNIT]; Singular unknowns a1 yy
+controls: all as expected

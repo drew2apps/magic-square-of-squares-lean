@@ -5,7 +5,7 @@ import LeanRank.NoMSS719
 
 Written by an AI model (k5, run 17), not read by a person. Since run 17 the census counts
 `(719,161)` and `(440,279)` as closed on the `…_abs`, `…_abs_rev` theorems below, by the repository owner's
-decision (`docs/DECISIONS.md`; `LEDGER.md`, tier B); separate Lean review R17M (run 17): holds (`reviews/review_r17m.md`).
+decision (`docs/DECISIONS.md`; `LEDGER.md`: tier A, counted in the census); separate Lean review R17M (run 17): holds (`reviews/review_r17m.md`).
 
 Review R17L (run 17) found that the counted theorems state the signed ratio `(b + d)·n ≠ (h + f)·m`, while the
 census means `|b + d| : |h + f|`, in either orientation. Following R17L's `R17lControls.lean` (its helper lemmas

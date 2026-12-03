@@ -7,7 +7,7 @@ import MagicSquareOfSquares.CensusLocalStep5At991
 
 Written by an AI model (k6, run 17), not read by a person. Since run 17 the census counts
 `(991,263)` and `(627,364)` as closed on `no_mss_991_263`, `no_mss_627_364` below, in their census form
-(`NoMSS991Census.lean`), by the repository owner's decision (`docs/DECISIONS.md`; `LEDGER.md`, tier B);
+(`NoMSS991Census.lean`), by the repository owner's decision (`docs/DECISIONS.md`; `LEDGER.md`: tier A, counted in the census);
 separate Lean review R17M (run 17): holds (`reviews/review_r17m.md`).
 
 The theorems of `NoMSS991.lean` with their two hypotheses discharged:

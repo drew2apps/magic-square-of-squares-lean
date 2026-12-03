@@ -1,4 +1,4 @@
-Written by an AI model (i17a; §2 by i17f; §3 by i17i), not read by a person.
+Written by an AI model (i17a; §2 by i17f; §3 by i17i; release and tier wording updated by i21, 3 December 2026), not read by a person.
 
 # The census's counting rule, and the owner's decisions that introduced it
 
@@ -8,7 +8,7 @@ decisions concern is excluded by a theorem checked by the Lean kernel, with no h
 separate AI agent. Until run 16 the census counted only its original methods (computer algebra, tier B); the decisions
 record the owner's choice to count such a Lean theorem as a closure too, and what a reader must accept to follow that
 choice (the trusted base below). The **counting rule** is therefore: a ratio is closed if a census method of tier B
-closes it, or if a kernel-checked theorem with no hypotheses excludes it and a separate review has passed that theorem.
+closes it, or if a kernel-checked theorem with no hypotheses (tier A) excludes it and a separate review has passed that theorem. The nine closures counted by the second clause are tier A, not tier B (`LEDGER.md`, "Tiers"; i21, 3 December 2026).
 A reader who counts only the tier-B methods gets 416 closed and 9 open, the count of release 0.7.0.
 
 This file records the decisions of the repository owner (Drew, `drew2apps`) that change what the repository counts,
@@ -23,10 +23,11 @@ open, the count of release 0.7.0.
 ## 1. (195,28) and (223,167) counted as closed (29 November 2026, run 16)
 
 **The decision.** On 29 November 2026 the owner decided that the census of edge ratios `m ≤ 1000` counts (195,28)
-and (223,167) as closed, in a tier of their own, "Lean, end to end" (`LEDGER.md`, tier B, the row "2 closed in tier A
-since run 16"). With it, until run 17 (§2), the census was 425 listed, 418 closed and 7 open; the
+and (223,167) as closed, in a tier of their own, "Lean, end to end" (`LEDGER.md`, the census table of section "Tier B", the row "2 closed in
+tier A since run 16"; tier A, not B). With it, until run 17 (§2), the census was 425 listed, 418 closed and 7 open; the
 seven were (440,279), (609,200), (627,364), (719,161), (809,409), (861,620), (991,263). The decision was applied in
-commit `9426f34` (run 16) and published on `main` in `1389045`; it is not in a release. Until run 17 it was the only
+commit `9426f34` (run 16) and published on `main` in `1389045`; first released in 0.8.0 (30 November 2026; when this
+was written it was not in a release). Until run 17 it was the only
 change of a census count after release 0.7.0; the other is §2.
 
 **What is counted.** Two theorems of `lean_rank/LeanRank/NoMSS195Final.lean`:
@@ -94,8 +95,9 @@ law over `ℤ_p` (`LocalLaw*.lean`, `ClassPadic.lean`): none of those modules is
 Magma or of a script of this repository is an input of the proof.
 
 **The count without this decision.** 416 closed and 9 open is the count of release 0.7.0. It is the count for a reader
-who counts a closure only once it is in a release, or only once a person has read it: the two closures of run 16 are
-neither released nor read by a person (nor is any closure of the census read by a person; `LEDGER.md` says what each
+who counted a closure only once it was in a release (until 0.8.0, 30 November 2026, when the two closures of run 16
+were first released), or who counts it only once a person has read it: the two closures of run 16 are not read by a
+person (nor is any closure of the census read by a person; `LEDGER.md` says what each
 of the 416 rests on). To get it from `LEDGER.md`: in the table of tier B, add the rows 268, 122, 18, 6 and 2 (416), and
 leave out the rows "2 closed in tier A since run 16", "4 closed in tier A since run 17" and "3 closed in tier A since run
 17"; the open ratios are the nine ratios of those three rows.
@@ -130,8 +132,9 @@ as closed by the rule used for (195,28) and (223,167) in §1 (kernel-checked end
 hostile Lean review), and (440,279) and (719,161) under the same rule if that review passed them. The review R17M
 passed both pairs (below). With the decision the census was **425 listed, 422 closed, 3 open** until the third
 decision (§3); the three were (609,200), (809,409), (861,620). The four are counted in the tier of §1, "Lean, end to
-end" (`LEDGER.md`, tier B, the row "4 closed in tier A since run 17"). The decision was applied in run 17 by agent i17f
-on the branch `run17`; when this was written it was neither on `main` nor in a release. When it was applied, (609,200),
+end" (`LEDGER.md`, the census table of section "Tier B", the row "4 closed in tier A since run 17"; tier A, not B). The
+decision was applied in run 17 by agent i17f on the branch `run17`; when this was written it was neither on `main` nor
+in a release; it is first released in 0.8.0 (30 November 2026). When it was applied, (609,200),
 (809,409) and (861,620) were left open, because their Lean proofs of run 17, then on branches not merged here, still
 had one hypothesis each, the rank 0 of one elliptic curve; §3 counts them, since that hypothesis is discharged.
 
@@ -209,9 +212,10 @@ Sage, Magma or of a script of this repository is an input of the proof: the cert
 **The count without this decision.** 418 closed and 7 open, the count of §1 (run 16): in the table of tier B of
 `LEDGER.md` leave out the rows "4 closed in tier A since run 17" and "3 closed in tier A since run 17" (§3, which
 came after this decision); the open ratios are the seven of those two rows. Without this decision and that of §1:
-416 closed and 9 open, release 0.7.0 (§1, "The count without this decision"). These are the counts for a reader who
-counts a closure only once it is in a release, or only once a person has read it: none of the nine closures of runs
-16 and 17 is released or read by a person.
+416 closed and 9 open, release 0.7.0 (§1, "The count without this decision"). These were the counts for a reader who
+counted a closure only once it was in a release, until 0.8.0 (30 November 2026), which first released the nine closures
+of runs 16 and 17; they are the counts for a reader who counts a closure only once a person has read it: none of the
+nine is read by a person.
 
 **Separate Lean review (run 17).** R17M, an AI agent that took no part in the build and wrote its verdicts before
 reading the builders' reports, reviewed K5's and K6's Lean on 30 November 2026 (`reviews/review_r17m.md`, as it stood
@@ -225,11 +229,12 @@ R17L's wording of tier A's trusted base. It had each import closure compiled fro
 run 46338423851 (`NoMSS991Final`, 51 modules, all compiled, none replayed from a cache; 268 of 268 `#print axioms`
 lines standard) and run 46340632848 (`NoMSS719Census`, 48 modules; 294 of 294); its own 34 controls and 21 forged
 claims (each refused by Lean at its own line) ran in the full `rank` job in runs 46339123607, 46340588356 and
-46340588061, and K5 and K6 merged, both jobs, in run 46342837522 (main AUDIT OK, 2827 theorems; rank 510 of 510 lines
-standard). No person has read the statements or the proofs.
+46340588061, and K5 and K6 merged, both jobs, in run 46342837522 (30 November 2026, the tree of run 17 at that point: main AUDIT OK, 2827 theorems; rank 510 of
+510 lines standard). No person has read the statements or the proofs.
 
-**CI.** The merged tree of run 17 (K5 and K6 in `run17`), both jobs, with strict audit diffs: run 46341721127 (main
-AUDIT OK, 2827 theorems; rank 501 of 501 `#print axioms` lines standard; the forged-claim files `NoMSS719Forge` and
+**CI.** The merged tree of run 17 (K5 and K6 in `run17`), both jobs, with strict audit diffs: run 46341721127 (30
+November 2026; main AUDIT OK, 2827 theorems; rank 501 of 501 `#print axioms` lines standard, the counts of that tree;
+the current build: `LEDGER.md`, "The current build"; the forged-claim files `NoMSS719Forge` and
 `NoMSS991Forge` refused at exactly their lines). The run-17 edits after it are comments in Lean files and documents.
 
 ## 3. (861,620), (609,200) and (809,409) counted as closed (30 November 2026, run 17)
@@ -240,8 +245,9 @@ passed build agent K8's full 2-descent for the curve of its chain, and (609,200)
 end to end, no hypotheses, after a separate hostile Lean review). Both conditions were met the same day: R17N passed
 both descents (below), and K9's chain was closed with K8's theorem in its commit `6fe75ba` (GitHub run 46351529430).
 With the decision the census is **425 listed, 425 closed, 0 open**. The three are counted in the tier of §1, "Lean, end
-to end" (`LEDGER.md`, tier B, the row "3 closed in tier A since run 17"). The decision was applied in run 17 by agent
-i17i on the branch `run17`; when this was written it was neither on `main` nor in a release.
+to end" (`LEDGER.md`, the census table of section "Tier B", the row "3 closed in tier A since run 17"; tier A, not
+B). The decision was applied in run 17 by agent i17i on the branch `run17`; when this was written it was neither on
+`main` nor in a release; it is first released in 0.8.0 (30 November 2026).
 
 **What is counted.** The census's form of the three exclusions, in `lean_rank/LeanRank/NoMSS861Final.lean` and
 `lean_rank/LeanRank/NoMSS809Closed.lean`, each with the hypotheses `hs : IsMSS a b c d e f g h i T` and
@@ -325,8 +331,9 @@ second route of run 13 for (609,200), (809,409) (Demjanenko–Manin on `E_a`, ti
 **The count without this decision.** 422 closed and 3 open, the count of §2: in the table of tier B of `LEDGER.md`
 leave out the row "3 closed in tier A since run 17"; the open ratios are its three, (609,200), (809,409), (861,620).
 Without this decision and that of §2: 418 closed and 7 open (§1); without any of the three decisions: 416 closed and 9
-open, release 0.7.0. These are the counts for a reader who counts a closure only once it is in a release, or only once
-a person has read it: none of the nine closures of runs 16 and 17 is released or read by a person.
+open, release 0.7.0. These were the counts for a reader who counted a closure only once it was in a release, until
+0.8.0 (30 November 2026), which first released the nine closures of runs 16 and 17; they are the counts for a reader
+who counts a closure only once a person has read it: none of the nine is read by a person.
 
 **Separate Lean reviews (run 17).** Two AI agents that took no part in the build and wrote their verdicts before
 reading the builders' reports.
@@ -349,6 +356,7 @@ reading the builders' reports.
 No person has read the statements or the proofs.
 
 **CI.** The merged tree of run 17 (K7–K10 and K8 in `run17`, by the Lean integrator I17g), both jobs, with strict
-audit diffs: run 46353241848 (main AUDIT OK, 2835 theorems; rank 1558 of 1558 `#print axioms` lines standard; the
+audit diffs: run 46353241848 (30 November 2026; main AUDIT OK, 2835 theorems; rank 1558 of 1558 `#print axioms` lines
+standard, the counts of that tree; the current build: `LEDGER.md`, "The current build"; the
 forged-claim files `SecondDescent861Forge`, `Descent861Forge`, `NoMSS809Forge`, `Descent809Forge` refused at exactly
 their lines). The edits of the third decision are documents and comments in Lean files.

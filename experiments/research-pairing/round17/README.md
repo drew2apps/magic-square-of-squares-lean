@@ -10,7 +10,7 @@ models and read by no person; the reviews named are by separate AI agents.
 
 **Provenance.** `ROUND17_NOTES_2026-11-30.md` and the eight folders below are `round17/` of the delivered
 `round17.tgz` (sha256 `f23f099d5647f170084651716eccc62337bbc5dd19d46ea1d83374bc470e9de3`; 266 regular files, no links,
-no hidden files), byte-identical: no file of the delivery was edited, so where a correction below contradicts a
+no hidden files), byte-identical (the two files added here are this `README.md` and, since 0.8.4, `run_ts_summary.sh`): no file of the delivery was edited, so where a correction below contradicts a
 delivered file, the correction holds. Every file carries the line "Written by an AI model, not read by a person." in
 its first three lines except 53 data files read by scripts (42 `.npy` arrays: tensors modulo primes; 10 `.jsonl`
 records; `M3_PROOFS.pdf`, compiled from `M3_PROOFS.tex`, which carries it). The round's base was release 0.8.0
@@ -38,7 +38,11 @@ repository root):
     python3 -I "$T/experiments/research-pairing/round17_tensor_scan/ts_summary.py" | tail -n 1
 
 i19b ran these lines on a copy of the release tree (Python 3.13, no package needed): `# matches`, section E with 130
-of 130 orbits equal, and the whole output equal to the committed `ts_summary.txt`; the copy is not changed. The review
+of 130 orbits equal, and the whole output equal to the committed `ts_summary.txt`; the copy is not changed. **Since release 0.8.4** the wrapper [run_ts_summary.sh](run_ts_summary.sh) (beside this README; added by i21, not
+part of the delivery) does the same from the repository's own files in a temporary directory that it deletes, and exits 0
+only on `# matches`: `bash experiments/research-pairing/round17/run_ts_summary.sh` (under a second; i21, 3 December
+2026: `# matches`, section E 130 of 130 orbits); with `--negative` it runs two controls that must print `# DIFFERS` (the
+round-16 scans left out, as in this layout; one regular dimension of round 16's `m = 8` scan changed): both do. The review
 scripts of `round17_reviews/g1xcheck_tensor_scan/` default to a folder `tensor_scan_copy/` beside them that is not
 delivered: pass `round17_tensor_scan/new20_exact.json` to `check_1_*`, `check_2_*` and `check_6_*`, and the folder
 `round17_tensor_scan/` to `check_3_*`, `check_3b_*` and `check_4_*`, as their run lines say (not rerun by i19b).

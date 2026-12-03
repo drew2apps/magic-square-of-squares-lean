@@ -22,6 +22,7 @@ nodes); the set-up is in `G1B_NOTE.md` §0–§1. Nothing here is formalised in 
 | `search/` | searches over `F_p`: rational images with four odd points (`rat_b4.py`), plane quartics with square restrictions (`quartic_b0.py`), the three binodal quartics (`d4_quartics.py`, `analyse_quartics.py`, `p7_hits.py`) | g1c |
 | `structure/quotients.py` | the double covers `X_T` and the quotients of `V` by subgroups (§4 of `G1C.md`) | g1c |
 | `r17check/` | an independent check of research round 17's tensors (G1-R17) and G1-B0 without Remark G (`single_vs_orbit.py`) | g1c, corrected by g1f and i20 |
+| [ref20a_singular/](ref20a_singular/README.md) | REF20A's programs that settle 7 of g1c's 39 quintic classes without Magma (Singular in its own encoding and in g1f's; the order count), its enumeration of the 48 classes, i21's controls and reruns (since release 0.8.4) | REF20A, i21 |
 | `g1p/scripts/` | the 16 curves: components, fields, conjugation, the model `y² = x³ − x`, the 8 points over ℚ(i) (`centre_curves.py`, SymPy); an own exact 2-descent (`descent_qq.py`); PARI cross-checks (`pari_check.py`) | g1p |
 
 Left out of g1f's folder (scratch, nothing of it is cited as evidence): a byte copy of `lowdeg/configs_d5all_v3.json` at
@@ -54,7 +55,9 @@ These are the statements of the separate review REF20A ([reviews/review_ref20a.m
    g1f) and 6 of them by Singular. So no curve of geometric genus 1 on `Ṽ` lies over a plane quintic — **Magma
    externally trusted; in this repository g1c's 39 classes rest on Magma alone** (REF20A, after its list of safe
    statements, settled 7 of the 39 without Magma, 5 by Singular in its own encoding and 2 by the order count, with
-   programs that are not in this repository; 32 rest on Magma alone in any case).
+   programs that were not in this repository until release 0.8.4; since then they are in
+   [ref20a_singular/](ref20a_singular/README.md), rerun by i21 on 3 December 2026 with the same verdicts; 32 rest on
+   Magma alone in any case).
 5. **The 16 centre curves:** `V ∩ {z₀₀ = 0}` is the union of 16 smooth curves of genus 1, each defined over ℚ(i) and
    not over ℚ, forming 8 pairs of complex conjugates; none has a real point; each is isomorphic over ℚ(i) to
    `C0: w² = u² + v², z² = u² − v²`, which is isomorphic over ℚ to `E: y² = x³ − x`; `E(ℚ(i)) ≅ ℤ/2 × ℤ/4` (rank 0:
@@ -92,7 +95,8 @@ of genus 1 of degree `6 ≤ d ≤ 152` (not classified), or that the 16 are the 
 - **REF20A** ([reviews/review_ref20a.md](../../reviews/review_ref20a.md); of g1f's fixes and `G1B_NOTE.md`, and of
   g1p's `G1P.md`): no error in G1-B (given Remark G), G1-Z, G1-n, the inequalities, the certificate or the scan; C1
   holds as a formal implication; every computed fact about the 16 curves recomputed with its own code; one MUST, three
-  SHOULD, nits. Its programs (`ref20a/…` in its text) are not in this repository.
+  SHOULD, nits. Its programs (`ref20a/…` in its text) are not in this repository, except, since release 0.8.4, those
+  that settle 7 of g1c's 39 quintic classes without Magma ([ref20a_singular/](ref20a_singular/README.md)).
 
 ## Corrections after review (applied by the integrator i20, run 20)
 

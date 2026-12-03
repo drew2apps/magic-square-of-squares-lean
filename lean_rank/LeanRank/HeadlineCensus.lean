@@ -110,8 +110,9 @@ theorem census_form_of_signed {m n : ℤ}
   exact ⟨key a b c d e f g h i T hs hd,
     key i h g f e d c b a T (CensusRowsCensus.isMSS_rot180 hs) (CensusRowsCensus.nodup_rot180 hd)⟩
 
-/-- **The main library's cover descent in the census form**: for coprime `1 ≤ n < m ≤ 1000` outside the 306 pairs
-of `CoverDescent.exceptions`. -/
+/-- **The main library's census, in the census form**: for coprime `1 ≤ n < m ≤ 1000` outside the 306 pairs of
+`CoverDescent.exceptions` (congruences outside the 425 census pairs, the cover descent for 119 of them:
+`IsMSS.ratio_ne_of_le_1000_descent`, which assumes only `b ≠ d`, `h + f ≠ 0` and states the signed ratio). -/
 theorem no_mss_coverDescent {m n : ℕ} (hn0 : 0 < n) (hnm : n < m) (hm : m ≤ 1000) (hcop : Nat.Coprime m n)
     (hex : (m, n) ∉ CoverDescent.exceptions) :
     ∀ a b c d e f g h i T : ℤ, IsMSS a b c d e f g h i T →
@@ -143,7 +144,7 @@ theorem no_mss_nine : ∀ p ∈ nineRatios, ∀ a b c d e f g h i T : ℤ, IsMSS
   · exact ⟨NoMSS809Closed.no_mss_609_200_abs hs hd, NoMSS809Closed.no_mss_609_200_abs_rev hs hd⟩
   · exact ⟨NoMSS809Closed.no_mss_809_409_abs hs hd, NoMSS809Closed.no_mss_809_409_abs_rev hs hd⟩
 
-/-- Every pair excluded by a Lean theorem of `lean_rank/`: the nine, the six of `CensusClosureMSS`, the 144 of
+/-- The pairs excluded by the Lean theorems of `lean_rank/` named here: the nine, the six of `CensusClosureMSS`, the 144 of
 `CensusRows` (125 of them census pairs, 26 of these also in `CoverDescent.ratios`). -/
 def leanClosed : List (ℤ × ℤ) := nineRatios ++ CensusClosureMSS.censusClosureRatios ++ CensusRows.ratiosAll
 
@@ -161,7 +162,9 @@ theorem no_mss_leanClosed : ∀ p ∈ leanClosed, ∀ a b c d e f g h i T : ℤ,
 /-! ### The 192 census pairs closed by computation only, and the checks -/
 
 /-- **The 192 census pairs without a Lean exclusion**: `CoverDescent.exceptions` without `leanClosed` (no other Lean
-theorem of the repository names one of them: a search of the declarations, run 18, R18H). They are closed in the census
+theorem of the repository names one of them: a search of the declarations, run 18 (R18H), rerun on 0.8.3 by REF21H
+(run 21); the only declaration named with one of them is the forged certificate `c_15_8_forged` of
+`lean_rank/scripts/RankZeroCensusForge.lean`, which must be refused). They are closed in the census
 by computations outside Lean (`LEDGER.md`, tier B; one row each in `docs/CENSUS_TABLE.md`). -/
 def computationOnly192 : List (ℕ × ℕ) := [
   (15, 8), (21, 20), (23, 7), (40, 9), (41, 1), (49, 31), (55, 48), (72, 65), (80, 39), (91, 60), (99, 20), (103, 7),

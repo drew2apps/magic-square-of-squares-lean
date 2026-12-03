@@ -1,0 +1,6 @@
+Written by an AI model (ref20a), not read by a person. Output of b_myenc.py, cap 600 s.
+control positive              : linear+nonlinear equations 47, nonzero 0 (scaling value at p1 = -1)
+control negative alpha + t^5  : linear+nonlinear equations 47, nonzero 26 (scaling value at p1 = -1)
+control negative lam = 2      : linear+nonlinear equations 47, nonzero 10 (scaling value at p1 = -1)
+v3 #1: 11 unknowns (a2 a3 a4 b0 b1 b2 b3 b4 e4 lam yy), 35 equations: TIMEOUT (600.1 s)
+v3 #2: 11 unknowns (a2 a3 a4 b0 b1 b2 b3 b4 e4 lam yy), 32 equations: TIMEOUT (600.1 s)

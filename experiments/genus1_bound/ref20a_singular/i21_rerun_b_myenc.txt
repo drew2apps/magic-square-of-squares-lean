@@ -1,0 +1,17 @@
+Written by an AI model (ref20a), not read by a person. Output of b_myenc.py, cap 120 s.
+control positive              : linear+nonlinear equations 47, nonzero 0 (scaling value at p1 = -1)
+control negative alpha + t^5  : linear+nonlinear equations 47, nonzero 26 (scaling value at p1 = -1)
+control negative lam = 2      : linear+nonlinear equations 47, nonzero 10 (scaling value at p1 = -1)
+v3 #4: 9 unknowns (a2 a3 a4 b1 b2 b3 b4 lam yy), 30 equations: UNIT (16.0 s)
+v3 #5: 10 unknowns (a2 a3 a4 b1 b2 b3 b4 e4 lam yy), 31 equations: UNIT (3.0 s)
+v3 #8: 9 unknowns (a2 a3 a4 b1 b2 b3 b4 lam yy), 30 equations: UNIT (0.3 s)
+v3 #16: 10 unknowns (a2 a3 a4 b1 b2 b3 b4 e4 lam yy), 31 equations: UNIT (0.2 s)
+v3 #30: 11 unknowns (a2 a3 a4 b0 b1 b2 b3 b4 e3 lam yy), 35 equations: UNIT (11.6 s)
+v3 #44: derived orders > 5: impossible
+v3 #47: derived orders > 5: impossible
+v3 #9: 10 unknowns (a2 a3 a4 b1 b2 b3 b4 e4 lam yy), 31 equations: UNIT (3.7 s)
+v3 #15: 9 unknowns (a2 a3 a4 b1 b2 b3 b4 lam yy), 30 equations: UNIT (0.1 s)
+v3 #20: 12 unknowns (a0 a1 a2 a3 a4 b2 b3 b4 e3 e4 lam yy), 34 equations: UNIT (16.9 s)
+v3 #22: 12 unknowns (a0 a1 a2 a3 a4 b2 b3 b4 e3 e4 lam yy), 34 equations: UNIT (0.4 s)
+v3 #24: 9 unknowns (a0 a1 a2 a3 a4 b3 b4 lam yy), 30 equations: UNIT (0.1 s)
+v3 #28: 9 unknowns (a0 a1 a2 a3 a4 b3 b4 lam yy), 30 equations: UNIT (0.0 s)
