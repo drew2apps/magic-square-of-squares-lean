@@ -1,0 +1,13 @@
+Written by an AI model (REV25-A), not read by a person. Output of REV25-A's programs (see the report).
+pp_1: x=0:0 x=1:0 x=-1:0 y=0:0 y=1:0 y=-1:0 x+y=0:0 x+y=2:0 x+y=-2:0 E(0,0):0 E(1,1):0 E(-1,-1):0 E(1,-1):0 E(-1,1):0 beta=0:0 E_P1:0 E_P3:0 E_P2:0  regular=True  (1 s)
+pp_2: x=0:0 x=1:0 x=-1:0 y=0:0 y=1:0 y=-1:0 x+y=0:0 x+y=2:0 x+y=-2:0 E(0,0):0 E(1,1):0 E(-1,-1):0 E(1,-1):0 E(-1,1):0 beta=0:0 E_P1:0 E_P3:0 E_P2:0  regular=True  (3 s)
+pp_3: x=0:0 x=1:0 x=-1:0 y=0:0 y=1:0 y=-1:0 x+y=0:0 x+y=2:0 x+y=-2:0 E(0,0):0 E(1,1):0 E(-1,-1):0 E(1,-1):0 E(-1,1):0 beta=0:0 E_P1:0 E_P3:0 E_P2:0  regular=True  (3 s)
+pp_4: x=0:0 x=1:0 x=-1:0 y=0:0 y=1:0 y=-1:0 x+y=0:0 x+y=2:0 x+y=-2:0 E(0,0):0 E(1,1):0 E(-1,-1):0 E(1,-1):0 E(-1,1):0 beta=0:0 E_P1:0 E_P3:0 E_P2:0  regular=True  (3 s)
+pp_5: x=0:0 x=1:0 x=-1:0 y=0:0 y=1:0 y=-1:0 x+y=0:0 x+y=2:0 x+y=-2:0 E(0,0):0 E(1,1):0 E(-1,-1):0 E(1,-1):0 E(-1,1):0 beta=0:0 E_P1:0 E_P3:0 E_P2:0  regular=True  (3 s)
+pp_6: x=0:0 x=1:0 x=-1:0 y=0:0 y=1:0 y=-1:0 x+y=0:0 x+y=2:0 x+y=-2:0 E(0,0):0 E(1,1):0 E(-1,-1):0 E(1,-1):0 E(-1,1):0 beta=0:0 E_P1:0 E_P3:0 E_P2:0  regular=True  (3 s)
+pp_7: x=0:0 x=1:0 x=-1:0 y=0:0 y=1:0 y=-1:0 x+y=0:0 x+y=2:0 x+y=-2:0 E(0,0):0 E(1,1):0 E(-1,-1):0 E(1,-1):0 E(-1,1):0 beta=0:0 E_P1:0 E_P3:0 E_P2:0  regular=True  (3 s)
+pp_8: x=0:0 x=1:0 x=-1:0 y=0:0 y=1:0 y=-1:0 x+y=0:0 x+y=2:0 x+y=-2:0 E(0,0):0 E(1,1):0 E(-1,-1):0 E(1,-1):0 E(-1,1):0 beta=0:0 E_P1:0 E_P3:0 E_P2:0  regular=True  (3 s)
+pp_9: x=0:0 x=1:0 x=-1:0 y=0:0 y=1:0 y=-1:0 x+y=0:0 x+y=2:0 x+y=-2:0 E(0,0):0 E(1,1):0 E(-1,-1):0 E(1,-1):0 E(-1,1):0 beta=0:0 E_P1:0 E_P3:0 E_P2:0  regular=True  (3 s)
+pp_2 [control eta/(x^3-x)]: x=0:-2 x=1:-2 x=-1:-2 y=0:0 y=1:0 y=-1:0 x+y=0:0 x+y=2:0 x+y=-2:0 E(0,0):-2 E(1,1):-2 E(-1,-1):-2 E(1,-1):-2 E(-1,1):-2 beta=0:3 E_P1:0 E_P3:6 E_P2:6  regular=False  (3 s)
+pp_9 [control eta/(x^3-x)]: x=0:-2 x=1:-2 x=-1:-2 y=0:0 y=1:0 y=-1:0 x+y=0:0 x+y=2:0 x+y=-2:0 E(0,0):-2 E(1,1):-2 E(-1,-1):-2 E(1,-1):-2 E(-1,1):-2 beta=0:3 E_P1:0 E_P3:6 E_P2:6  regular=False  (3 s)
+pp_2 [perturbed]: x=0:0 x=1:0 x=-1:0 y=0:0 y=1:0 y=-1:0 x+y=0:-24 x+y=2:-24 x+y=-2:-24 E(0,0):0 E(1,1):-24 E(-1,-1):-24 E(1,-1):-24 E(-1,1):-24 beta=0:0 E_P1:0 E_P3:-24 E_P2:0  regular=False  (3 s)

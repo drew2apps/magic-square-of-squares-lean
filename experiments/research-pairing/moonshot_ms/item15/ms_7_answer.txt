@@ -1,0 +1,6 @@
+Verbatim answer to ms_7.m (Magma 2.29-10, 3.759 s), inside the lease:
+12201 7360 2-power isogeny rank bound 1 torsion 2 time 0.110
+12201 7360 saturation at primes <= 2000: index 1 (G unchanged)? false height 9.87656807397311606418568248379 time 0.420
+13348 3795 2-power isogeny rank bound 1 torsion 2 time 2.740
+13348 3795 saturation at primes <= 2000: index 1 (G unchanged)? false height 9.73968762974951938366225248160 time 0.470
+(Note: the printed height is Height(G), not Height(S[1]); the comparison 'S[1] eq +-G' fails also when S[1] = G + T, T torsion; rechecked in ms_9.m.)

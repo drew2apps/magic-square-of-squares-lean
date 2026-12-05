@@ -1,0 +1,19 @@
+line y = 440 x + 67107888, 9 tensors (pp), prime 67108763; 33752 points; u-degree patterns seen [(-1, -1, -1), (71, 71, 71)]; points with a degree drop 2; 37 s
+degrees of the interpolated resultants: 30164, 30164 (bound 33086); 37 s
+interpolation agrees with direct resultants at 4 further points: True
+degree of gcd: 24262
+  root x0 = 0, multiplicity 2809: ['x=0']
+  root x0 = 30130467, multiplicity 2809: ['x+y=-2']
+  root x0 = 14489394, multiplicity 2809: ['y=0']
+  root x0 = 9282620, multiplicity 2809: ['x+y=2']
+  root x0 = 53260925, multiplicity 2565: ['x+y=0']
+  root x0 = 67108762, multiplicity 2539: ['x=-1']
+  root x0 = 65278526, multiplicity 2539: ['y=1']
+  root x0 = 30809025, multiplicity 2539: ['y=-1']
+  root x0 = 1, multiplicity 2539: ['x=1']
+  root x0 = 55032245, multiplicity 295: ['alpha=0']
+  root x0 = 24611644, multiplicity 5: ['alpha=-beta']
+  root x0 = 18344083, multiplicity 5: ['alpha=beta']
+accounted 24262 of 24262; non-special factors: none
+special points that are not roots of g: none
+total time 38 s

@@ -1,0 +1,12 @@
+pattern (6,): 0 systems, {'unit': 0, 'nonunit': 0} (0 s)
+pattern (5, 1): 0 systems, {'unit': 0, 'nonunit': 0} (0 s)
+pattern (4, 2): 0 systems, {'unit': 0, 'nonunit': 0} (0 s)
+pattern (4, 1, 1): 0 systems, {'unit': 0, 'nonunit': 0} (0 s)
+pattern (3, 3): 0 systems, {'unit': 0, 'nonunit': 0} (0 s)
+pattern (3, 2, 1): 6 systems, {'unit': 6, 'nonunit': 0} (0 s)
+pattern (3, 1, 1, 1): 4 systems, {'unit': 4, 'nonunit': 0} (0 s)
+pattern (2, 2, 2): 1 systems, {'unit': 1, 'nonunit': 0} (0 s)
+pattern (2, 2, 1, 1): 18 systems, {'unit': 18, 'nonunit': 0} (0 s)
+pattern (2, 1, 1, 1, 1): 11 systems, {'unit': 11, 'nonunit': 0} (0 s)
+pattern (1, 1, 1, 1, 1, 1): 2 systems, {'unit': 2, 'nonunit': 0} (5 s)
+RESULT: 42 systems, 0 non-unit

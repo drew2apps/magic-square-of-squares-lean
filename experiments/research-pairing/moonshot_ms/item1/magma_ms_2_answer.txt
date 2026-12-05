@@ -1,0 +1,3 @@
+Verbatim answer of the Magma calculator (2.29-10) to ms_2.m, 3 Dec 2026 ~03:05 UTC (inside the lease):
+<calculator><headers><max_time>60</max_time><max_input>50000</max_input><seed>1762839592</seed><version>2.29-10</version><warning>The computation exceeded the time limit and so was terminated prematurely.</warning></headers><results><line>C9: max 2-quotient order 2 ^ 15</line><line>index of K2 = 32768</line><line>H_1(K2) = H_1(Y_max^o): []</line><line>time 14.330</line></results></calculator>
+(The time limit was hit inside L2Quotients; the ToddCoxeter line was not reached.)

@@ -1,0 +1,6 @@
+K0 = [(-1, -1), (-1, 0), (-1, 1), (0, -1), (0, 0), (1, -1)] line lemma cell None ab point None pairs [((-1, 1), (1, -1))] lones [(-1, -1), (-1, 0), (0, -1)] generic lone (-1, -1) triangular [(-1, 0), (0, -1)] basis ((0, 0), (-1, 1), (-1, -1)) extra relations from [(1, -1)] field Finite Field of size 32003 time limit per case 60
+   1111|0|((0, 0, 1, 1),)|(0, 0)|None: TIMEOUT 
+   1111|0|((0, 0, 1, 1),)|(0, 1)|None: NON-UNIT, dim 4; primes (dim, #gens): [(4, 12), (4, 12), (4, 12), (4, 12), (4, 12), (4, 12), (4, 12), (4, 12)]
+   1111|0|((0, 0, 1, 1),)|(1, 0)|None: TIMEOUT 
+   1111|0|((0, 0, 1, 2),)|(0, 0)|None: TIMEOUT 
+   1111|0|((0, 0, 1, 2),)|(1, 1)|None: TIMEOUT 

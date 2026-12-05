@@ -1,0 +1,9 @@
+case 0 0 dim 2 (168 s)
+   after removing the composite locus a1 = a4 = 0: dim 0 (310 s)
+   so far: points {'composite': 0, 'other': 1280} genera {(20, 3, 33): 2816, (24, 3, 41): 4096, (16, 2, 13): 256, (16, 3, 25): 512} (494 s)
+case 0 1 dim 1 (494 s)
+   after removing the composite locus a1 = a4 = 0: UNIT (494 s)
+case 1 0 dim 1 (494 s)
+   after removing the composite locus a1 = a4 = 0: UNIT (495 s)
+case 1 1 UNIT
+RESULT case (2,2): points {'composite': 0, 'other': 1280} ; (b, r, genus) of the non-composite ones over all row assignments: {(20, 3, 33): 2816, (24, 3, 41): 4096, (16, 2, 13): 256, (16, 3, 25): 512}

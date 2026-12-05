@@ -1,0 +1,6 @@
+K0 = [(-1, -1), (-1, 0), (-1, 1), (0, 0), (1, -1), (1, 0)] line lemma cell (0, -1) pairs [((-1, 0), (1, 0)), ((-1, 1), (1, -1))] lones [(-1, -1)] generic lone None triangular [(-1, -1)] basis ((0, 0), (-1, 0), (-1, 1)) extra relations from [(1, 0), (1, -1)] field Rational Field time limit per case 600
+  pattern 1111 rcase 0: {'composite (repeated root set)': 9, 'unit': 360} (10 s)
+  pattern 211 rcase 0: {'composite (repeated root set)': 4, 'unit': 180} (15 s)
+  pattern 22 rcase 0: {'composite (repeated root set)': 2, 'unit': 20} (15 s)
+  pattern 31 rcase 0: {'composite (repeated root set)': 1} (15 s)
+RESULT: K0 [(-1, -1), (-1, 0), (-1, 1), (0, 0), (1, -1), (1, 0)]: 0 non-unit cases []; 0 TIMEOUT/ERROR cases []

@@ -1,0 +1,18 @@
+Written by an AI model (ms), not read by a person. Output of the script named in MS.md section 16.
+{"pair": [12201, 7360], "minimal_shift": ["10187434034176", "2898992134231222116393592"], "D_shift": 56.32640536852678, "rank": 1, "rank_note": "E.rank(proof=True)", "gens": ["(66957049165693760616816008 : 722764503001784541801308912720833116736 : 1)"], "saturation_index": 1, "ntors": 2, "hG": 9.876568073973116, "hx_minus_hhat_G": 49.58952551448145, "B_cps": 105.16110931230055, "B_sil": 98.20905359854923, "C": 118.93218717690914, "amax": 31, "ncand": 63, "t_from_candidates": ["-1", "1"], "C_LU4_finite_t": ["-1", "1"], "all_five_square_t": ["-1", "1"]}
+Unable to compute the rank with certainty (lower bound=1).
+This could be because Sha(E/Q)[2] is nontrivial.
+Try calling something like two_descent(second_limit=13) on the
+curve then trying this command again.  You could also try rank
+with only_use_mwrank=False.
+Unable to compute the rank with certainty (lower bound=1).
+This could be because Sha(E/Q)[2] is nontrivial.
+Try calling something like two_descent(second_limit=13) on the
+curve then trying this command again.  You could also try rank
+with only_use_mwrank=False.
+Unable to compute the rank with certainty (lower bound=1).
+This could be because Sha(E/Q)[2] is nontrivial.
+Try calling something like two_descent(second_limit=13) on the
+curve then trying this command again.  You could also try rank
+with only_use_mwrank=False.
+{"pair": [13348, 3795], "minimal_shift": ["12324552256", "-36046739996204976795895112"], "D_shift": 58.84685866143535, "rank": -1, "rank_note": "not proved by mwrank", "gens": ["(-25505156517729982829123912 : -287481094405724079443319161626226995200 : 1)"], "saturation_index": 1, "ntors": 2, "hG": 9.73968762974952, "hx_minus_hhat_G": 48.76123525021055, "B_cps": 116.06151426644537, "B_sil": 108.64168090973746, "C": 118.6147399518118, "amax": 34, "ncand": 69, "t_from_candidates": ["-1", "1"], "C_LU4_finite_t": ["-1", "1"], "all_five_square_t": ["-1", "1"]}

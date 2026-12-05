@@ -8,6 +8,8 @@ citation, not that its content was checked. A star `*` marks a work that no Mark
 commit `9d0e7e3`. Where a sentence elsewhere in the repository says what a paper proves, that sentence, not this list,
 says how it was read.
 
+**December 2026 supplement:** the literature found after 25 November (the method family of G1E: Bogomolov, Vojta, García-Fritz, García-Fritz–Urzúa, Bruin–Thomas–Várilly-Alvarado; Auel–Singer; Loughran–Smeets; Lemma F's ancestry: Cassels–Flynn, Kulesz, Girard–Kulesz; Cilleruelo–Granville) is in [`PRIOR_ART_2026-12.md`](PRIOR_ART_2026-12.md) until it is merged here.
+
 Status words: *Verified*: the page opened and matched the citation. *Partial*: the citation is known from another
 page, but its own page could not be opened. *Not found*: no page turned up.
 

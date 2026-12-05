@@ -1,0 +1,37 @@
+Written by an AI model (h1), not read by a person.
+[    0s] Part A: G1E stored local data (gen_spec), sample of specialisations
+[    0s]   544 files
+[    0s]   sample: 68 slopes, |c| up to 277; extremes [-277, -276, -275, -125, 161, 242, 275, 276, 277]
+[    0s]   per point: stored e = my 2 covol, chains convex, inside the c* = -2 region, bounds = table: True
+[    0s]   slopes of the sample with all 13 points: 31, sums: [27184]
+[    0s]   chain [(0, 1), (1, 0)]: 2 covol 1; second differences of l(k[e,t]/J^n) at n = 38, 39: [1, 1]: equal
+[    0s]   chain [(0, 2), (2, 0)]: 2 covol 4; second differences of l(k[e,t]/J^n) at n = 38, 39: [4, 4]: equal
+[    0s]   chain [(0, 19), (1, 16), (17, 0)]: 2 covol 291; second differences of l(k[e,t]/J^n) at n = 38, 39: [291, 291]: equal
+[    0s]   chain [(0, 47), (23, 1), (24, 0)]: 2 covol 1105; second differences of l(k[e,t]/J^n) at n = 38, 39: [1105, 1105]: equal
+[    0s]   chain [(0, 65), (32, 1), (33, 0)]: 2 covol 2113; second differences of l(k[e,t]/J^n) at n = 38, 39: [2113, 2113]: equal
+[    0s]   chain [(0, 66), (1, 63), (29, 7), (36, 0)]: 2 covol 2138; second differences of l(k[e,t]/J^n) at n = 28, 29: [2138, 2138]: equal
+[    0s]   chain [(0, 55), (2, 52), (52, 2), (56, 0)]: 2 covol 2922; second differences of l(k[e,t]/J^n) at n = 28, 29: [2922, 2922]: equal
+[    0s]   kill tests: vertex moved below the reference chain detected: True; smaller content detected: True; 2 covol of (x^2, y^2), (e^2, et, t^2), (t^3, e t^2, e^3): 4, 4, 9: True; e((e^2, t^2)) = 4 by the Hilbert-Samuel count: True
+[    0s] Part A verdict: True; multiplicities: True
+[    0s] Part D: arithmetic of Lemma D
+[    1s]   total degree of the A_k: 78, y-degree: 64; minor coefficients have c-degree <= 3*78 = 234 (sharper: 3*64 = 192)
+[    1s]   const point, const centre                  234
+[    1s]   moving point (+ DEGX)                      467
+[    1s]   moving point and moving centre (+ DEGU)    538
+[    1s]   infinity (+ DEGU)                          305
+[    1s]   alpha=-beta  specialisations 544 > 538: True
+[    1s]   alpha=0      specialisations 473 > 467: True
+[    1s]   alpha=beta   specialisations 544 > 538: True
+[    1s]   inf          specialisations 311 > 305: True
+[    1s]   x+y=-2       specialisations 473 > 467: True
+[    1s]   x+y=0        specialisations 473 > 467: True
+[    1s]   x+y=2        specialisations 473 > 467: True
+[    1s]   x=-1         specialisations 240 > 234: True
+[    1s]   x=0          specialisations 240 > 234: True
+[    1s]   x=1          specialisations 240 > 234: True
+[    1s]   y=-1         specialisations 473 > 467: True
+[    1s]   y=0          specialisations 473 > 467: True
+[    1s]   y=1          specialisations 473 > 467: True
+[    1s]   544 slopes: distinct, in general position, denominators Q(c*)S(c*) != 0, centre/point formulas of Lemma D: True []
+[    1s] Part D verdict: True
+[    1s] verdicts: {'A': True, 'D': True}

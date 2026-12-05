@@ -1,0 +1,6 @@
+G restricted to each of the 8 non-centre cell lines and to a=0, b=0: non-zero (G shares no factor with them)
+G squarefree? disc wrt a non-zero: True
+G over Q factors as: (1, [(a**4 - 2*a**2*b**2 + 2*a**2 + b**4 + 2*b**2 - 3, 1)])
+control D4: resolvent of x^4 - t factors: (1, [(z, 1), (4*t + z**2, 1)])
+control S4: resolvent of x^4 + x + t: (1, [(-4*t*z + z**3 - 1, 1)])  disc: 256*t**3 - 27
+300 random rational points: (irreducible, order of Galois group) or (reducible, degrees): {('irr', 24): 276, ('red', (1, 2)): 12, ('irr', 8): 2}

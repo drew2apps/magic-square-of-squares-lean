@@ -1,0 +1,26 @@
+# Output of tors*.gp. Written by an AI model (Claude); not read by a person.
+t0 1 ["t1", "t1b", "t2", "t3"]  tors [2, 2]  pt on curve: 1  rootno 1
+t0 1 ["t1", "t1b", "t2", "t3b"]  tors [2, 2]  pt on curve: 1  rootno 1
+t0 1 ["t1", "t1b", "t2b", "t3"]  tors [2, 2]  pt on curve: 1  rootno 1
+t0 1 ["t1", "t1b", "t2b", "t3b"]  tors [2, 2]  pt on curve: 1  rootno 1
+t0 1 ["t1", "t2", "t2b", "t3"]  tors [2, 2]  pt on curve: 1  rootno -1
+t0 1 ["t1", "t2", "t2b", "t3b"]  tors [2, 2]  pt on curve: 1  rootno 1
+t0 1 ["t1", "t2", "t3", "t3b"]  tors [2, 2]  pt on curve: 1  rootno 1
+t0 1 ["t1", "t2b", "t3", "t3b"]  tors [2, 2]  pt on curve: 1  rootno 1
+t0 1 ["t1b", "t2", "t2b", "t3"]  tors [2, 2]  pt on curve: 1  rootno 1
+t0 1 ["t1b", "t2", "t2b", "t3b"]  tors [2, 2]  pt on curve: 1  rootno -1
+t0 1 ["t1b", "t2", "t3", "t3b"]  tors [2, 2]  pt on curve: 1  rootno 1
+t0 1 ["t1b", "t2b", "t3", "t3b"]  tors [2, 2]  pt on curve: 1  rootno 1
+t0 -1 ["t1", "t1b", "t2", "t3"]  tors [2, 2]  pt on curve: 1  rootno 1
+t0 -1 ["t1", "t1b", "t2", "t3b"]  tors [2, 2]  pt on curve: 1  rootno 1
+t0 -1 ["t1", "t1b", "t2b", "t3"]  tors [2, 2]  pt on curve: 1  rootno 1
+t0 -1 ["t1", "t1b", "t2b", "t3b"]  tors [2, 2]  pt on curve: 1  rootno 1
+t0 -1 ["t1", "t2", "t2b", "t3"]  tors [2, 2]  pt on curve: 1  rootno -1
+t0 -1 ["t1", "t2", "t2b", "t3b"]  tors [2, 2]  pt on curve: 1  rootno 1
+t0 -1 ["t1", "t2", "t3", "t3b"]  tors [2, 2]  pt on curve: 1  rootno 1
+t0 -1 ["t1", "t2b", "t3", "t3b"]  tors [2, 2]  pt on curve: 1  rootno 1
+t0 -1 ["t1b", "t2", "t2b", "t3"]  tors [2, 2]  pt on curve: 1  rootno 1
+t0 -1 ["t1b", "t2", "t2b", "t3b"]  tors [2, 2]  pt on curve: 1  rootno -1
+t0 -1 ["t1b", "t2", "t3", "t3b"]  tors [2, 2]  pt on curve: 1  rootno 1
+t0 -1 ["t1b", "t2b", "t3", "t3b"]  tors [2, 2]  pt on curve: 1  rootno 1
+

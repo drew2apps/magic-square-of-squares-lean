@@ -1,0 +1,5 @@
+Written by an AI model (g2), not read by a person.
+Class 9 (K0 = rows -1, 0; configs 6, 16, 17, 24, 30, 31, 41, 48): star_k.py too slow (one antipodal pair, three
+generic cells). Dedicated solver q6/k8par.py (modulo 32003): case (deg tau_a, deg tau_b) = (1, 2) with h_a
+normalised: h_a first coefficient index 0 -> eight components, all of dimension 1 (composite by rigidity); index 1, 2
+-> unit ideal. Cases (2, 1), (2, 2): minimal primes not finished within 20 min (run stopped). Not settled.

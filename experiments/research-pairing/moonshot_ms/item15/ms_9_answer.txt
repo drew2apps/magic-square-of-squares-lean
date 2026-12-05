@@ -1,0 +1,4 @@
+Verbatim answer to ms_9.m (Magma 2.29-10, 0.920 s):
+12201 7360 saturation at primes <= 2000: index 1 (G unchanged)? 0.000000000000000000000000000000 vs Height(G) 9.87656807397311606418568248379 S[1]-G torsion? false time 0.430
+13348 3795 saturation at primes <= 2000: index 1 (G unchanged)? 0.000000000000000000000000000000 vs Height(G) 9.73968762974951938366225248160 S[1]-G torsion? false time 0.470
+(S[1] has height 0: Saturation's output begins with a torsion point; rechecked in ms_10.m with all elements.)

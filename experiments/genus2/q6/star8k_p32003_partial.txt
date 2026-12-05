@@ -1,0 +1,9 @@
+K0 = [(-1, -1), (-1, 0), (-1, 1), (0, -1), (0, 0), (0, 1), (1, -1), (1, 0)] pairs [((-1, 0), (1, 0)), ((-1, 1), (1, -1)), ((0, -1), (0, 1))] lone [(-1, -1)] extra relations 2 field Finite Field of size 32003
+INSPECTION: 0 survivors, 0 without a repeated sub-multiset: []
+  configs [0]
+K0 = [(-1, -1), (-1, 0), (-1, 1), (0, -1), (0, 0), (0, 1), (1, -1), (1, 1)] pairs [((-1, -1), (1, 1)), ((-1, 1), (1, -1)), ((0, -1), (0, 1))] lone [(-1, 0)] extra relations 2 field Finite Field of size 32003
+INSPECTION: 13 survivors, 0 without a repeated sub-multiset: []
+  configs [20]
+K0 = [(-1, -1), (-1, 0), (-1, 1), (0, -1), (0, 0), (0, 1), (1, -1)] pairs [((-1, 1), (1, -1)), ((0, -1), (0, 1))] lone [(-1, -1), (-1, 0)] extra relations 2 field Finite Field of size 32003
+INSPECTION: 16 survivors, 0 without a repeated sub-multiset: []
+  configs [1, 8, 9]

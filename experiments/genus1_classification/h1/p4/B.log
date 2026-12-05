@@ -1,0 +1,20 @@
+Written by an AI model (h1), not read by a person.
+[    0s] Part B: full recomputation on the line y = -2 (x - 2) + 5 from the tensor file
+[    1s]   tensors loaded (A_k = W_k Q_k): max total degree 78, max y-degree 64
+[    1s]   rows on the line done
+[   27s]   minors done: x-degrees [233, 233, 233], u-degrees [71, 71, 71]
+[   41s]   x=0          content [12, 12, 12] centres ["('uinf',)"] chains(M_0) [[(0, 47), (23, 1), (24, 0)]]  lambda [2809, 2809]  expected 2809: ok
+[   41s]   y=0          content [12, 12, 12] centres ["('u', Fraction(0, 1))"] chains(M_0) [[(0, 47), (23, 1), (24, 0)]]  lambda [2809, 2809]  expected 2809: ok
+[   41s]   x=1          content [3, 3, 3] centres ["('uinf',)"] chains(M_0) [[(0, 65), (32, 1), (33, 0)]]  lambda [2539, 2539]  expected 2539: ok
+[   41s]   y=1          content [3, 3, 3] centres ["('u', Fraction(0, 1))"] chains(M_0) [[(0, 65), (32, 1), (33, 0)]]  lambda [2539, 2539]  expected 2539: ok
+[   41s]   x=-1         content [3, 3, 3] centres ["('uinf',)"] chains(M_0) [[(0, 65), (32, 1), (33, 0)]]  lambda [2539, 2539]  expected 2539: ok
+[   41s]   y=-1         content [3, 3, 3] centres ["('u', Fraction(0, 1))"] chains(M_0) [[(0, 65), (32, 1), (33, 0)]]  lambda [2539, 2539]  expected 2539: ok
+[   41s]   x+y=0        content [3, 3, 3] centres ["('u', Fraction(-1, 1))", "('u', Fraction(1, 1))"] chains(M_0) [[(0, 66), (1, 63), (29, 7), (36, 0)], [(0, 1), (1, 0)]]  lambda [2565, 2565]  expected 2565: ok
+[   41s]   x+y=2        content [12, 12, 12] centres ["('u', Fraction(-1, 1))"] chains(M_0) [[(0, 47), (23, 1), (24, 0)]]  lambda [2809, 2809]  expected 2809: ok
+[   41s]   x+y=-2       content [12, 12, 12] centres ["('u', Fraction(-1, 1))"] chains(M_0) [[(0, 47), (23, 1), (24, 0)]]  lambda [2809, 2809]  expected 2809: ok
+[   41s]   alpha=0      content [0, 0, 0] centres ["('u', Fraction(1, 1))", "('u', Fraction(-1, 1))"] chains(M_0) [[(0, 19), (1, 16), (17, 0)], [(0, 2), (2, 0)]]  lambda [295, 295]  expected 295: ok
+[   41s]   alpha=beta   content [0, 0, 0] centres ["('u', Fraction(1, 1))", "('u', Fraction(4, 1))"] chains(M_0) [[(0, 1), (1, 0)], [(0, 2), (2, 0)]]  lambda [5, 5]  expected 5: ok
+[   41s]   alpha=-beta  content [0, 0, 0] centres ["('u', Fraction(1, 1))", "('u', Fraction(1, 7))"] chains(M_0) [[(0, 1), (1, 0)], [(0, 2), (2, 0)]]  lambda [5, 5]  expected 5: ok
+[   41s]   inf          content [0, 0, 0] centres ["('curve', -2, 9)"] chains(M_0) [[(0, 55), (2, 52), (52, 2), (56, 0)]]  lambda [2922, 2922]  expected 2922: ok
+[   41s] Part B: sum of the lower bounds = 27184 (expected 27184): True
+[   41s] verdicts: {'B': True}

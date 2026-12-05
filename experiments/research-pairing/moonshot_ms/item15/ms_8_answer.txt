@@ -1,0 +1,17 @@
+Verbatim answer to ms_8.m (Magma 2.29-10; time limit exceeded at the end):
+Using model [ 1, 0, 0, -19961431226762039310129726532910, -31806697912680145184511970342946488097881269900 ]
+Torsion Subgroup = Z/2 x Z/4
+The 2-Selmer group has rank 6
+After 2-descent:
+    0 <= Rank(E) <= 4
+    Sha(E)[2] <= (Z/2)^4
+(Searched up to height 10000 on the 2-coverings.)
+The Cassels-Tate pairing on Sel(2,E)/E[2] is
+    [0 0 0 0]
+    [0 0 1 1]
+    [0 1 0 0]
+    [0 1 0 0]
+After using Cassels-Tate:
+    0 <= Rank(E) <= 2
+    (Z/2)^2 <= Sha(E)[4] <= (Z/4)^2 + (Z/2)^2
+(computation then exceeded the 60 s limit)

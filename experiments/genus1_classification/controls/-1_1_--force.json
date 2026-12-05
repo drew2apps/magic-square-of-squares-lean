@@ -1,0 +1,433 @@
+{
+ "note": "Written by an AI model (g1e), not read by a person.",
+ "line": [
+  -1,
+  1
+ ],
+ "p": 67108763,
+ "general_position_problems": [
+  "slope -1 is the slope of special lines",
+  "L is parallel to (or is) a special line",
+  "two special points coincide (L passes through a point of two special lines)"
+ ],
+ "minor_degrees": [
+  [
+   "185",
+   "71"
+  ],
+  [
+   "185",
+   "71"
+  ],
+  [
+   "185",
+   "71"
+  ]
+ ],
+ "time_exact": 5.2,
+ "lower_bounds": {
+  "x=0": [
+   5125,
+   5125
+  ],
+  "y=0": [
+   5125,
+   5125
+  ],
+  "x=1": [
+   5377,
+   5377
+  ],
+  "y=1": [
+   5377,
+   5377
+  ],
+  "x=-1": [
+   2539,
+   2539
+  ],
+  "y=-1": [
+   2539,
+   2539
+  ],
+  "alpha=0": [
+   295,
+   295
+  ],
+  "alpha=beta": [
+   5,
+   5
+  ],
+  "alpha=-beta": [
+   5,
+   5
+  ],
+  "inf": [
+   "11869",
+   "11869"
+  ]
+ },
+ "bound_details": {
+  "x=0": {
+   "content": [
+    36,
+    36,
+    36
+   ],
+   "centres": [
+    {
+     "centre": "('uinf',)",
+     "e01": 13,
+     "chain01": [
+      [
+       0,
+       5
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "e02": 13
+    }
+   ]
+  },
+  "y=0": {
+   "content": [
+    36,
+    36,
+    36
+   ],
+   "centres": [
+    {
+     "centre": "('u', '0')",
+     "e01": 13,
+     "chain01": [
+      [
+       0,
+       5
+      ],
+      [
+       2,
+       1
+      ],
+      [
+       3,
+       0
+      ]
+     ],
+     "e02": 13
+    }
+   ]
+  },
+  "x=1": {
+   "content": [
+    36,
+    36,
+    36
+   ],
+   "centres": [
+    {
+     "centre": "('uinf',)",
+     "e01": 265,
+     "chain01": [
+      [
+       0,
+       23
+      ],
+      [
+       11,
+       1
+      ],
+      [
+       12,
+       0
+      ]
+     ],
+     "e02": 265
+    }
+   ]
+  },
+  "y=1": {
+   "content": [
+    36,
+    36,
+    36
+   ],
+   "centres": [
+    {
+     "centre": "('u', '0')",
+     "e01": 265,
+     "chain01": [
+      [
+       0,
+       23
+      ],
+      [
+       11,
+       1
+      ],
+      [
+       12,
+       0
+      ]
+     ],
+     "e02": 265
+    }
+   ]
+  },
+  "x=-1": {
+   "content": [
+    3,
+    3,
+    3
+   ],
+   "centres": [
+    {
+     "centre": "('uinf',)",
+     "e01": 2113,
+     "chain01": [
+      [
+       0,
+       65
+      ],
+      [
+       32,
+       1
+      ],
+      [
+       33,
+       0
+      ]
+     ],
+     "e02": 2113
+    }
+   ]
+  },
+  "y=-1": {
+   "content": [
+    3,
+    3,
+    3
+   ],
+   "centres": [
+    {
+     "centre": "('u', '0')",
+     "e01": 2113,
+     "chain01": [
+      [
+       0,
+       65
+      ],
+      [
+       32,
+       1
+      ],
+      [
+       33,
+       0
+      ]
+     ],
+     "e02": 2113
+    }
+   ]
+  },
+  "alpha=0": {
+   "content": [
+    0,
+    0,
+    0
+   ],
+   "centres": [
+    {
+     "centre": "('u', '1')",
+     "e01": 291,
+     "chain01": [
+      [
+       0,
+       19
+      ],
+      [
+       1,
+       16
+      ],
+      [
+       17,
+       0
+      ]
+     ],
+     "e02": 291
+    },
+    {
+     "centre": "('u', '-1')",
+     "e01": 4,
+     "chain01": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "e02": 4
+    }
+   ]
+  },
+  "alpha=beta": {
+   "content": [
+    0,
+    0,
+    0
+   ],
+   "centres": [
+    {
+     "centre": "('u', '1')",
+     "e01": 1,
+     "chain01": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "e02": 1
+    },
+    {
+     "centre": "('u', '-5/3')",
+     "e01": 4,
+     "chain01": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "e02": 4
+    }
+   ]
+  },
+  "alpha=-beta": {
+   "content": [
+    0,
+    0,
+    0
+   ],
+   "centres": [
+    {
+     "centre": "('u', '1')",
+     "e01": 1,
+     "chain01": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "e02": 1
+    },
+    {
+     "centre": "('u', '-3/5')",
+     "e01": 4,
+     "chain01": [
+      [
+       0,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ],
+     "e02": 4
+    }
+   ]
+  },
+  "inf": {
+   "content": [
+    48,
+    48,
+    48
+   ],
+   "centres": [
+    {
+     "centre": "('curve', -1, 1)",
+     "e01": "5053",
+     "chain01": [
+      [
+       "0",
+       "71"
+      ],
+      [
+       "67",
+       "4"
+      ],
+      [
+       "72",
+       "1"
+      ],
+      [
+       "75",
+       "0"
+      ]
+     ],
+     "e02": "5053"
+    }
+   ]
+  }
+ },
+ "sum_lower_bounds": "28006",
+ "modp": {
+  "deg_R01": 21139,
+  "deg_R02": 21139,
+  "time_resultants": 18.1,
+  "deg_gcd_affine": 16163,
+  "ord_inf": 11947,
+  "D_p": 28110,
+  "ord_gcd_modp": {
+   "x=0": 5390,
+   "y=0": 5390,
+   "x=1": 0,
+   "y=1": 0,
+   "x=-1": 2539,
+   "y=-1": 2539,
+   "alpha=0": 295,
+   "alpha=beta": 5,
+   "alpha=-beta": 5
+  },
+  "nonspecial_degree_modp": 0
+ },
+ "verdict": "FAIL (lower bounds 28006 < mod-p gcd degree 28110)",
+ "time_total": 25.4,
+ "tensors": [
+  "pp_1",
+  "pp_2",
+  "pp_3",
+  "pp_4",
+  "pp_5",
+  "pp_6",
+  "pp_7",
+  "pp_8",
+  "pp_9"
+ ],
+ "seed": 20261202,
+ "perturbed": false,
+ "dropped": [],
+ "sha256_tensors": "5f7b4a7c29d571491b01251af45932cadddef6e846efffbf7fbd4de9ff0639f5",
+ "sha256_line_cert": "9f970e9e5af01e78e80427da55150d2cdc938977ae6c6164d8414aa388383028",
+ "sha256_g1e_lib": "97c0fe727556ec6bae918e8099a4d144b5e829957e496d228be04487265d816c"
+}

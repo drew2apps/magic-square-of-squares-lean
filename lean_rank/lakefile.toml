@@ -1,8 +1,8 @@
-# Sub-project: "rank E(Q) >= 2" for the twice-square curves, on top of Michael Stoll's
-# EllipticCurves library (Mordell-Weil over number fields).  Own toolchain (v4.36.0) and Mathlib
-# (the rev pinned by EllipticCurves 2164fb5); the main library stays on v4.33.1.
-# The five main-library modules it needs are compiled from the main tree (srcDir = ".."),
-# so there is one copy of each source file.
+# Sub-project: every theorem that needs Mordell-Weil (ranks of elliptic curves, the nine second-descent
+# chains, the 144 rank-0 census rows, the capstone), on top of Michael Stoll's EllipticCurves library.
+# Own toolchain (v4.36.0) and Mathlib (v4.36.0, as pinned by EllipticCurves 2164fb5); the main library
+# stays on v4.33.1. The main-library modules it needs (the roots listed below and their imports) are
+# compiled from the main tree (srcDir = ".."), so there is one copy of each source file.
 name = "lean_rank"
 defaultTargets = ["MagicSquareOfSquares", "LeanRank"]
 

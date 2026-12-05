@@ -1,0 +1,28 @@
+K0 [(-1, 1), (0, -1), (0, 1), (1, -1), (1, 0), (1, 1)] pairs (c-, c+): [((-1, 1), (1, -1)), ((0, -1), (0, 1))] extra: [(1, 0), (1, 1)]
+pattern (7, 1): 0 systems, {} (0 s)
+pattern (6, 1, 1): 2 systems, {'unit': 2} (0 s)
+pattern (5, 3): 2 systems, {'unit': 2} (0 s)
+pattern (5, 2, 1): 6 systems, {'unit': 6} (0 s)
+   pattern (5, 1, 1, 1) pair ((2, 0, 1, 1), (2, 1, 0, 1)):  NON-UNIT, dim 0; primes (dim, #gens): [(0, 16), (0, 16), (0, 16), (0, 16), (0, 16)]
+pattern (5, 1, 1, 1): 3 systems, {'unit': 2, 'nonunit': 1} (5 s)
+pattern (4, 3, 1): 12 systems, {'unit': 12} (5 s)
+pattern (4, 2, 1, 1): 21 systems, {'unit': 21} (21 s)
+   pattern (4, 1, 1, 1, 1) pair ((2, 0, 0, 1, 1), (2, 0, 1, 0, 1)):  TIMEOUT (120 s)
+pattern (4, 1, 1, 1, 1): 8 systems, {'unit': 7, 'timeout': 1} (175 s)
+pattern (3, 3, 2): 13 systems, {'unit': 13} (175 s)
+   pattern (3, 3, 1, 1) pair ((1, 1, 1, 1), (1, 2, 0, 1)):  NON-UNIT, dim 0; primes (dim, #gens): [(0, 16), (0, 16), (0, 16), (0, 16), (0, 16)]
+   pattern (3, 3, 1, 1) pair ((1, 2, 0, 1), (1, 1, 1, 1)):  NON-UNIT, dim 0; primes (dim, #gens): [(0, 16), (0, 16), (0, 16), (0, 16), (0, 16), (0, 16), (0, 16), (0, 16)]
+   pattern (3, 3, 1, 1) pair ((1, 2, 0, 1), (1, 2, 1, 0)):  NON-UNIT, dim 0; primes (dim, #gens): [(0, 16), (0, 16), (0, 16), (0, 16), (0, 16)]
+pattern (3, 3, 1, 1): 17 systems, {'unit': 14, 'nonunit': 3} (182 s)
+pattern (3, 2, 2, 1): 29 systems, {'unit': 29} (194 s)
+   pattern (3, 2, 1, 1, 1) pair ((1, 0, 1, 1, 1), (1, 1, 0, 1, 1)):  TIMEOUT (120 s)
+   pattern (3, 2, 1, 1, 1) pair ((1, 0, 1, 1, 1), (1, 2, 0, 0, 1)):  TIMEOUT (120 s)
+   pattern (3, 2, 1, 1, 1) pair ((1, 1, 0, 1, 1), (1, 0, 1, 1, 1)):  TIMEOUT (120 s)
+   pattern (3, 2, 1, 1, 1) pair ((1, 1, 0, 1, 1), (1, 1, 1, 0, 1)):  TIMEOUT (120 s)
+   pattern (3, 2, 1, 1, 1) pair ((1, 1, 0, 1, 1), (1, 2, 1, 0, 0)):  TIMEOUT (120 s)
+   pattern (3, 2, 1, 1, 1) pair ((1, 2, 0, 0, 1), (1, 0, 1, 1, 1)):  TIMEOUT (120 s)
+   pattern (3, 2, 1, 1, 1) pair ((1, 2, 0, 0, 1), (1, 1, 1, 1, 0)):  TIMEOUT (120 s)
+pattern (3, 2, 1, 1, 1): 29 systems, {'unit': 22, 'timeout': 7} (1316 s)
+   pattern (2, 2, 2, 1, 1) pair ((0, 0, 2, 1, 1), (0, 1, 2, 0, 1)):  TIMEOUT (120 s)
+   pattern (2, 2, 2, 1, 1) pair ((0, 0, 2, 1, 1), (0, 2, 0, 1, 1)):  TIMEOUT (120 s)
+   pattern (2, 2, 2, 1, 1) pair ((0, 1, 1, 1, 1), (0, 1, 2, 0, 1)):  TIMEOUT (120 s)

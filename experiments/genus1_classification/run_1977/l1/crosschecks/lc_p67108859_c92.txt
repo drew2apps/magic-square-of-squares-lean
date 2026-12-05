@@ -1,0 +1,17 @@
+line y = 92 x + -179, p = 67108859, tensors pp
+  x=0          exact lower bounds (R01, R02):   2809   2809   mod-p gcd order: 2809
+  y=0          exact lower bounds (R01, R02):   2809   2809   mod-p gcd order: 2809
+  x=1          exact lower bounds (R01, R02):   2539   2539   mod-p gcd order: 2539
+  y=1          exact lower bounds (R01, R02):   2539   2539   mod-p gcd order: 2539
+  x=-1         exact lower bounds (R01, R02):   2539   2539   mod-p gcd order: 2539
+  y=-1         exact lower bounds (R01, R02):   2539   2539   mod-p gcd order: 2539
+  x+y=0        exact lower bounds (R01, R02):   2565   2565   mod-p gcd order: 2565
+  x+y=2        exact lower bounds (R01, R02):   2809   2809   mod-p gcd order: 2809
+  x+y=-2       exact lower bounds (R01, R02):   2809   2809   mod-p gcd order: 2809
+  alpha=0      exact lower bounds (R01, R02):    295    295   mod-p gcd order: 295
+  alpha=beta   exact lower bounds (R01, R02):      5      5   mod-p gcd order: 5
+  alpha=-beta  exact lower bounds (R01, R02):      5      5   mod-p gcd order: 5
+  inf          exact lower bounds (R01, R02):   2922   2922   mod-p gcd order: 2922
+  sum of lower bounds 27184; mod-p homogeneous gcd degree D_p = 27184; non-special part of the mod-p gcd: degree 0 
+  times: exact 7.7 s, mod-p resultants 10.0 s, total 20.6 s
+VERDICT: CERTIFIED

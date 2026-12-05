@@ -1,0 +1,6 @@
+# Output of selrun2*.gp. Written by an AI model (Claude); not read by a person.
+t0 -1 ["t1", "t2", "t2b", "t3"]  rank bound 7   (#S places 29, 23s)
+t0 -1 ["t1", "t1b", "t2", "t3"]  rank bound 6   (#S places 27, 0s)
+t0 1 ["t1", "t2", "t2b", "t3b"]  rank bound 10   (#S places 29, 18s)
+t0 -1 ["t1b", "t2", "t2b", "t3b"]  rank bound 7   (#S places 29, 26s)
+t0 1 ["t1b", "t2", "t2b", "t3b"]  rank bound 9   (#S places 29, 32s)

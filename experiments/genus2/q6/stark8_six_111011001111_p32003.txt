@@ -1,0 +1,38 @@
+K0 = [(-1, -1), (-1, 0), (-1, 1), (0, 0), (1, -1), (1, 1)] pairs [((-1, -1), (1, 1)), ((-1, 1), (1, -1))] lone [(-1, 0)] extra relations 1 field Finite Field of size 32003
+  root pattern 1111 case 0: 9^2 systems, unit 48, survivors 33 [(((0, 0, 1, 1), (0, 0, 1, 1)), 2), (((0, 0, 1, 1), (0, 0, 2, 2)), 0), (((0, 0, 1, 1), (0, 0, 2, 3)), 0)]  (39 s)
+  root pattern 211 case 0: 4^2 systems, unit 12, survivors 4 [(((0, 0, 0, 0), (0, 0, 0, 0)), 1), (((0, 0, 0, 1), (0, 0, 0, 1)), 1), (((0, 0, 0, 2), (0, 0, 0, 2)), 1)]  (39 s)
+  root pattern 22 case 0: 2^2 systems, unit 3, survivors 1 [(((0, 0, 0, 0), (0, 0, 0, 0)), 0)]  (39 s)
+  root pattern 22 case 1: 2^2 systems, unit 3, survivors 1 [(((0, 0, 0, 1), (0, 0, 0, 1)), 0)]  (39 s)
+  root pattern 22 case 3: 2^2 systems, unit 4, survivors 0 []  (39 s)
+  root pattern 22 case 4: 2^2 systems, unit 4, survivors 0 []  (39 s)
+  root pattern 31 case 0: 1^2 systems, unit 0, survivors 1 [(((0, 0, 0, 0), (0, 0, 0, 0)), 0)]  (39 s)
+  root pattern 31 case 2: 1^2 systems, unit 1, survivors 0 []  (39 s)
+  root pattern 31 case 3: 1^2 systems, unit 1, survivors 0 []  (39 s)
+  root pattern 31 case 4: 1^2 systems, unit 1, survivors 0 []  (39 s)
+  root pattern 4 case 0: 0^2 systems, unit 0, survivors 0 []  (39 s)
+INSPECTION: 40 survivors, 24 without a repeated sub-multiset
+   survivor 1111 0 ((0, 0, 1, 1), (0, 0, 2, 2)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite']
+   survivor 1111 0 ((0, 0, 1, 1), (0, 0, 2, 3)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'c
+   survivor 1111 0 ((0, 0, 1, 1), (0, 0, 3, 3)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite']
+   survivor 1111 0 ((0, 0, 1, 1), (0, 1, 2, 2)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'c
+   survivor 1111 0 ((0, 0, 1, 2), (0, 0, 3, 3)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'c
+   survivor 1111 0 ((0, 0, 1, 2), (0, 1, 1, 3)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'c
+   survivor 1111 0 ((0, 0, 1, 3), (0, 0, 2, 2)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'c
+   survivor 1111 0 ((0, 0, 1, 3), (0, 1, 1, 2)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'c
+   survivor 1111 0 ((0, 0, 2, 2), (0, 0, 1, 1)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite']
+   survivor 1111 0 ((0, 0, 2, 2), (0, 0, 1, 3)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'c
+   survivor 1111 0 ((0, 0, 2, 2), (0, 0, 3, 3)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite']
+   survivor 1111 0 ((0, 0, 2, 2), (0, 1, 1, 2)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'c
+   survivor 1111 0 ((0, 0, 2, 3), (0, 0, 1, 1)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'c
+   survivor 1111 0 ((0, 0, 2, 3), (0, 1, 2, 2)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'c
+   survivor 1111 0 ((0, 0, 3, 3), (0, 0, 1, 1)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite']
+   survivor 1111 0 ((0, 0, 3, 3), (0, 0, 1, 2)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'c
+   survivor 1111 0 ((0, 0, 3, 3), (0, 0, 2, 2)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite']
+   survivor 1111 0 ((0, 0, 3, 3), (0, 1, 1, 3)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'c
+   survivor 1111 0 ((0, 1, 1, 2), (0, 0, 1, 3)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'c
+   survivor 1111 0 ((0, 1, 1, 2), (0, 0, 2, 2)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'c
+   survivor 1111 0 ((0, 1, 1, 3), (0, 0, 1, 2)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'c
+   survivor 1111 0 ((0, 1, 1, 3), (0, 0, 3, 3)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'c
+   survivor 1111 0 ((0, 1, 2, 2), (0, 0, 1, 1)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'c
+   survivor 1111 0 ((0, 1, 2, 2), (0, 0, 2, 3)) : ['composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'composite', 'c
+RESULT: 0 candidate genuine solutions []

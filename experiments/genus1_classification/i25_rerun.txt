@@ -1,0 +1,62 @@
+Written by an AI model (I25, the integrator of release 0.8.5), not read by a person.
+
+Reruns of G1E's cheap steps from this repository (4 December 2026, about 13:50-13:56 UTC), through g1e_run.py (G1E's
+scripts unchanged; the tensor file read from experiments/research-pairing/round17/round17_tensor_scan/), with
+PY = python 3.13 + python-flint 0.9 + numpy, `ulimit -v 3000000`, `nice -n 10`, in a clone of the release branch.
+Every output was compared with the file stored here; times are wall clock on a shared machine.
+
+1. python3 -I -B g1e_run.py --check
+   tensor file OK (sha256 5f7b4a7c...ff0639f5)
+2. G1E's MANIFEST.txt: the 14 scripts and outputs it lists by name: sha256sum -c OK; the 544 files of gen_spec/,
+   concatenated in name order: b1edc400...6cb53a5b43, as listed. (special_lines.py/.txt are N3's versions.)
+3. python3 -I -B g1e_run.py special_lines.py                    -> identical to special_lines.txt (1 s)
+4. $PY -I -B g1e_run.py generic_cert.py check 600 gen_spec     -> identical to gen_check.txt (2 s):
+   sum of generic lower bounds 27184; enough specialisations at every point: True
+5. $PY -I -B g1e_run.py generic_cert.py modp -2 OUT              -> identical to gen_modp.txt (about 25 s):
+   c* = -2, p = 67108763: deg R01 = deg R02 = 30164, homogeneous gcd degree D_p = 27184;
+   OUT/modp_c-2.json equal to gen_modp/modp_c-2.json in every field but time_resultants
+6. $PY -I -B g1e_run.py collect_pencil.py 10 certs_pencil_test --expect-sha
+   -> certificates made with the files on disk now: True; 10 lines, one pattern (sum 27184);
+      VERDICT: ALL 10 LINES CERTIFIED
+7. $PY -I -B g1e_run.py line_cert.py 7 3 --json OUT/test_7_3.json -> VERDICT: CERTIFIED (20 s); lower bounds
+   2809 x4, 2539 x4, 2565, 295, 5, 5; 2922, sum 27184 = D_p, non-special part of the mod-p gcd: degree 0.
+   certs/test_7_3.json was written on 1 Dec by the first version of line_cert.py / g1e_lib.py (sha256 bcefcd46...,
+   e2a37a4f...; g1e's commit aa1cae2), before the final code (607f80df..., 81eedbe2...); the rerun with the final
+   code gives the same lower bounds, D_p and verdict (the old file stores the bound at infinity as the string
+   "2922"; the final code casts it to an integer).
+8. Kill tests with the final code (the stored controls/7_3_*.json were also written by the first version):
+   line_cert.py 7 3 --drop alpha=0  -> FAIL (lower bounds 26889 < mod-p gcd degree 27184)
+   line_cert.py 7 3 --drop x+y=0    -> FAIL (lower bounds 24619 < mod-p gcd degree 27184)
+   line_cert.py 7 3 --perturb       -> FAIL (lower bounds 22957 < mod-p gcd degree 23244)
+   (the same numbers as controls/controls_run*.txt and G1E.md sec. 4.4)
+
+Not rerun here: generic_cert.py spec (the 544 specialisations, about 75 CPU-minutes; REFG1E reproduced them with
+its own code, H1 recomputed 66 of them in plain Python), controls_planted.py, p6_sage.py (Sage, 9-12 min per line),
+symbolic_check.py (hours), run_pencil.py (the 1977 lines: run_1977/).
+
+H1 (h1/), from a scratch directory with the tree's scripts (paths changed by I25 as h1/README.md says), 4 December
+2026, about 13:57-14:01 UTC:
+9.  python3 -I -B h1/p5/p5_genera.py      -> output identical to h1/p5/p5_genera.txt, p5_genera.json byte-identical
+10. python3 -I -B h1/p4/simple_check.py A D all -> identical to h1/p4/AD_all.log but the time stamps (1 s);
+    verdicts {'A': True, 'D': True}
+11. python3 -I -B h1/p4/simple_check.py B -> identical to h1/p4/B.log but the time stamps; B_ref_c-2.json
+    byte-identical (41 s); Part B: sum of the lower bounds = 27184 (expected 27184): True
+12. $PY -I -B h1/p1/p1_run.py with p1_results.jsonl minus the entry (pp_5, chart seed 2) -> that entry recomputed
+    (123 s): equal to the stored one in every field but the time; regular, minimum order 0 over the 18 classes
+
+The 1977-line run (run_1977/), 4 December 2026, about 14:02-14:09 UTC, in a scratch directory:
+13. python3 -I -B run_1977/check_certs_1977.py -> 1977 files, one pattern (5, 5, 295, 2539 x4, 2565, 2809 x4, 2922),
+    one sha256 triple (5f7b4a7c, 607f80df, 81eedbe2) = the repository's files: ALL CHECKS PASS; --negative: 5 of 5
+    controls caught. (The archive was made deterministically: tar --sort=name --mtime='2026-12-03 16:00:00Z'
+    --owner=0 --group=0 --numeric-owner -cJf; unpacked, `diff -r` with the session's folder: no difference.)
+14. sha256sum -c of l1/certs_1977.sha256 inside the unpacked archive: OK (1977 files)
+15. $PY -I -B g1e_run.py collect_pencil.py 1977 <unpacked>/certs_1977 --expect-sha -> identical to
+    run_1977/l1/collect_1977.txt but its last four lines (the shell's `time` output, kept in the committed file) (VERDICT: ALL 1977 LINES CERTIFIED; one triple, equal to the files on disk)
+16. python3 -I -B run_1977/l3/l3_compare.py run_1977/l3/out <unpacked>/certs_1977 -> identical to L3_COMPARISON.txt
+17. $PY -I -B run_1977/l3/l3_cert.py <tensor file> OUT 89 -> CERTIFIED 27184 27184 (186 s); l3_c89.json equal to
+    run_1977/l3/out/l3_c89.json in every field but the times
+18. $PY -I -B g1e_run.py line_cert.py 92 -179 --p 67108859 --seed 7 -> VERDICT: CERTIFIED (23 s); the JSON equal to
+    run_1977/l1/crosschecks/lc_p67108859_c92.json in every field but the times
+Also: the conductor's own tally script (next/audit_lr23/tally.py, not in the repository) on the unpacked archive
+reports 1977 files, 1977 distinct slopes, one pattern; its "bad" list is an artefact of that script (it reads D_p at
+the top level of the JSON, where line_cert.py stores it under "modp").

@@ -1,0 +1,16 @@
+# Output of selrun*.gp. Written by an AI model (Claude); not read by a person.
+  WARNING local image 3 of 4 at 2
+t0 -1 ["t1", "t2", "t2b", "t3"]  rank bound 6   (#S places 29, 19s)
+t0 1 ["t1", "t2", "t2b", "t3"]  rank bound 9   (#S places 29, 9s)
+t0 -1 ["t1", "t2", "t3", "t3b"]  rank bound 4   (#S places 29, 15s)
+t0 1 ["t1", "t2", "t3", "t3b"]  rank bound 4   (#S places 29, 18s)
+t0 -1 ["t1", "t2b", "t3", "t3b"]  rank bound 4   (#S places 29, 16s)
+t0 1 ["t1", "t2b", "t3", "t3b"]  rank bound 4   (#S places 29, 10s)
+  WARNING local image 1 of 2 at 13
+  WARNING local image 1 of 2 at 29
+  WARNING local image 1 of 2 at 37
+t0 -1 ["t1", "t1b", "t2", "t3"]  rank bound 4   (#S places 27, 9s)
+t0 1 ["t1", "t1b", "t2", "t3"]  rank bound 6   (#S places 27, 0s)
+t0 -1 ["t1", "t2", "t2b", "t3b"]  rank bound 8   (#S places 29, 5s)
+  WARNING local image 3 of 4 at 2
+t0 1 ["t1", "t2", "t2b", "t3b"]  rank bound 9   (#S places 29, 7s)

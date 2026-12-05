@@ -1,0 +1,59 @@
+PARI stack size set to 512000000 bytes, maximum size set to 512000000
+C -30 points so far 146 time 0 {'(1, True)': 146, 'zero cell': 6}
+C -25/2 points so far 1954 time 2 {'(1, True)': 1930, 'zero cell': 126, '(2, True)': 24}
+C -20/3 points so far 3554 time 4 {'(1, True)': 3512, 'zero cell': 246, '(2, True)': 40, '(4, True)': 2}
+C -9/2 points so far 5032 time 5 {'(1, True)': 4974, 'zero cell': 366, '(2, True)': 56, '(4, True)': 2}
+C -17/5 points so far 6780 time 7 {'(1, True)': 6710, 'zero cell': 486, '(2, True)': 68, '(4, True)': 2}
+C -30/11 points so far 8630 time 8 {'(1, True)': 8546, 'zero cell': 606, '(2, True)': 80, '(4, True)': 2, '(3, True)': 2}
+C -23/10 points so far 10776 time 10 {'(1, True)': 10676, 'zero cell': 726, '(2, True)': 96, '(4, True)': 2, '(3, True)': 2}
+C -27/14 points so far 12788 time 12 {'(1, True)': 12678, 'zero cell': 846, '(2, True)': 106, '(4, True)': 2, '(3, True)': 2}
+C -19/11 points so far 15002 time 14 {'(1, True)': 14882, 'zero cell': 966, '(2, True)': 116, '(4, True)': 2, '(3, True)': 2}
+C -17/11 points so far 16912 time 16 {'(1, True)': 16776, 'zero cell': 1086, '(2, True)': 130, '(4, True)': 2, '(3, True)': 4}
+C -18/13 points so far 18844 time 18 {'(1, True)': 18696, 'zero cell': 1206, '(2, True)': 140, '(4, True)': 2, '(3, True)': 6}
+C -24/19 points so far 21262 time 20 {'(1, True)': 21110, 'zero cell': 1326, '(2, True)': 144, '(4, True)': 2, '(3, True)': 6}
+C -22/19 points so far 23466 time 22 {'(1, True)': 23302, 'zero cell': 1448, '(2, True)': 156, '(4, True)': 2, '(3, True)': 6}
+C -29/27 points so far 25238 time 23 {'(1, True)': 25054, 'zero cell': 1568, '(2, True)': 176, '(4, True)': 2, '(3, True)': 6}
+C -26/27 points so far 27190 time 25 {'(1, True)': 26988, 'zero cell': 1692, '(2, True)': 194, '(4, True)': 2, '(3, True)': 6}
+C -10/11 points so far 28890 time 27 {'(1, True)': 28670, 'zero cell': 1812, '(2, True)': 212, '(4, True)': 2, '(3, True)': 6}
+C -21/25 points so far 30770 time 29 {'(1, True)': 30530, 'zero cell': 1932, '(2, True)': 232, '(4, True)': 2, '(3, True)': 6}
+C -23/30 points so far 33188 time 31 {'(1, True)': 32942, 'zero cell': 2054, '(2, True)': 238, '(4, True)': 2, '(3, True)': 6}
+C -16/23 points so far 35410 time 33 {'(1, True)': 35160, 'zero cell': 2174, '(2, True)': 240, '(4, True)': 2, '(3, True)': 8}
+C -5/8 points so far 37484 time 35 {'(1, True)': 37216, 'zero cell': 2294, '(2, True)': 256, '(4, True)': 2, '(3, True)': 10}
+C -5/9 points so far 39452 time 37 {'(1, True)': 39172, 'zero cell': 2414, '(2, True)': 268, '(4, True)': 2, '(3, True)': 10}
+C -10/21 points so far 41564 time 39 {'(1, True)': 41274, 'zero cell': 2534, '(2, True)': 278, '(4, True)': 2, '(3, True)': 10}
+C -7/17 points so far 43774 time 41 {'(1, True)': 43476, 'zero cell': 2654, '(2, True)': 286, '(4, True)': 2, '(3, True)': 10}
+C -9/26 points so far 45916 time 43 {'(1, True)': 45602, 'zero cell': 2774, '(2, True)': 300, '(4, True)': 2, '(3, True)': 12}
+C -7/26 points so far 47326 time 44 {'(1, True)': 46994, 'zero cell': 2894, '(2, True)': 318, '(4, True)': 2, '(3, True)': 12}
+C -5/26 points so far 49072 time 46 {'(1, True)': 48726, 'zero cell': 3014, '(2, True)': 332, '(4, True)': 2, '(3, True)': 12}
+C -1/8 points so far 50574 time 48 {'(1, True)': 50214, 'zero cell': 3134, '(2, True)': 346, '(4, True)': 2, '(3, True)': 12}
+C -1/17 points so far 52342 time 50 {'(1, True)': 51956, 'zero cell': 3254, '(2, True)': 370, '(4, True)': 4, '(3, True)': 12}
+C 1/24 points so far 54050 time 51 {'(1, True)': 53644, 'zero cell': 3374, '(2, True)': 390, '(4, True)': 4, '(3, True)': 12}
+C 3/29 points so far 56040 time 53 {'(1, True)': 55608, 'zero cell': 3494, '(2, True)': 414, '(4, True)': 6, '(3, True)': 12}
+C 4/23 points so far 57600 time 55 {'(1, True)': 57158, 'zero cell': 3614, '(2, True)': 424, '(4, True)': 6, '(3, True)': 12}
+C 6/25 points so far 59352 time 57 {'(1, True)': 58892, 'zero cell': 3734, '(2, True)': 442, '(4, True)': 6, '(3, True)': 12}
+C 5/16 points so far 60796 time 59 {'(1, True)': 60320, 'zero cell': 3854, '(2, True)': 458, '(4, True)': 6, '(3, True)': 12}
+C 5/13 points so far 62736 time 61 {'(1, True)': 62248, 'zero cell': 3974, '(2, True)': 468, '(4, True)': 6, '(3, True)': 14}
+C 5/11 points so far 64818 time 62 {'(1, True)': 64318, 'zero cell': 4094, '(2, True)': 480, '(4, True)': 6, '(3, True)': 14}
+C 8/15 points so far 66866 time 64 {'(1, True)': 66356, 'zero cell': 4214, '(2, True)': 490, '(4, True)': 6, '(3, True)': 14}
+C 3/5 points so far 69238 time 66 {'(1, True)': 68716, 'zero cell': 4334, '(2, True)': 502, '(4, True)': 6, '(3, True)': 14}
+C 19/28 points so far 71314 time 68 {'(1, True)': 70776, 'zero cell': 4454, '(2, True)': 516, '(4, True)': 6, '(3, True)': 16}
+C 17/23 points so far 73440 time 70 {'(1, True)': 72896, 'zero cell': 4574, '(2, True)': 520, '(4, True)': 6, '(3, True)': 18}
+C 22/27 points so far 75200 time 72 {'(1, True)': 74648, 'zero cell': 4696, '(2, True)': 528, '(4, True)': 6, '(3, True)': 18}
+C 23/26 points so far 77602 time 74 {'(1, True)': 77032, 'zero cell': 4816, '(2, True)': 546, '(4, True)': 6, '(3, True)': 18}
+C 19/20 points so far 79330 time 76 {'(1, True)': 78742, 'zero cell': 4936, '(2, True)': 564, '(4, True)': 6, '(3, True)': 18}
+C 21/20 points so far 81326 time 78 {'(1, True)': 80726, 'zero cell': 5060, '(2, True)': 576, '(4, True)': 6, '(3, True)': 18}
+C 9/8 points so far 83054 time 80 {'(1, True)': 82436, 'zero cell': 5180, '(2, True)': 594, '(4, True)': 6, '(3, True)': 18}
+C 11/9 points so far 85456 time 82 {'(1, True)': 84820, 'zero cell': 5300, '(2, True)': 612, '(4, True)': 6, '(3, True)': 18}
+C 27/20 points so far 87216 time 83 {'(1, True)': 86572, 'zero cell': 5422, '(2, True)': 620, '(4, True)': 6, '(3, True)': 18}
+C 25/17 points so far 89342 time 86 {'(1, True)': 88692, 'zero cell': 5542, '(2, True)': 624, '(4, True)': 6, '(3, True)': 20}
+C 28/17 points so far 91418 time 87 {'(1, True)': 90752, 'zero cell': 5662, '(2, True)': 638, '(4, True)': 6, '(3, True)': 22}
+C 28/15 points so far 93790 time 89 {'(1, True)': 93112, 'zero cell': 5782, '(2, True)': 650, '(4, True)': 6, '(3, True)': 22}
+C 24/11 points so far 95838 time 91 {'(1, True)': 95150, 'zero cell': 5902, '(2, True)': 660, '(4, True)': 6, '(3, True)': 22}
+C 18/7 points so far 97920 time 93 {'(1, True)': 97220, 'zero cell': 6022, '(2, True)': 672, '(4, True)': 6, '(3, True)': 22}
+C 19/6 points so far 99860 time 95 {'(1, True)': 99148, 'zero cell': 6142, '(2, True)': 682, '(4, True)': 6, '(3, True)': 24}
+C 29/7 points so far 101304 time 97 {'(1, True)': 100576, 'zero cell': 6262, '(2, True)': 698, '(4, True)': 6, '(3, True)': 24}
+C 17/3 points so far 103056 time 99 {'(1, True)': 102310, 'zero cell': 6382, '(2, True)': 716, '(4, True)': 6, '(3, True)': 24}
+C 19/2 points so far 104616 time 100 {'(1, True)': 103860, 'zero cell': 6502, '(2, True)': 726, '(4, True)': 6, '(3, True)': 24}
+C 23 points so far 106606 time 102 {'(1, True)': 105824, 'zero cell': 6622, '(2, True)': 750, '(4, True)': 8, '(3, True)': 24}
+DONE C values 1108 points 107104 time 103
+STATS (max class size, distinct): {'zero cell': 6664, '(1, True)': 106312, '(2, True)': 760, '(3, True)': 24, '(4, True)': 8}

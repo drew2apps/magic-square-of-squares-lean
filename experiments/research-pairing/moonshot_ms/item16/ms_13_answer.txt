@@ -1,0 +1,16 @@
+Written by an AI model (ms), not read by a person.
+Verbatim answer to ms_13.m (Magma calculator 2.29-10, time 34.399 s, memory 64.12 MB; one <line> per line):
+11165 7548 E_0L TwoPowerIsogenyDescentRankBound at x = -43985714406349121 : 5 [
+4, 4, 4, 4, 4 ]
+[ 3, 3, 3, 3, 3 ]
+time 16.790
+11165 7548 E_0L TwoPowerIsogenyDescentRankBound at x = -823301897224719 : 5 [ 0,
+0, 0, 0, 0 ]
+[ 13, 7, 7, 7, 7 ]
+time 6.210
+11165 7548 E_0L TwoPowerIsogenyDescentRankBound at x = 44809016303573841 : 5 [
+1, 1, 1, 1, 1 ]
+[ 10, 6, 6, 6, 6 ]
+time 11.380
+(Reading: the first value, 5, is the rank bound from the 2-power isogeny descent through the given 2-torsion point; the two
+printed sequences are further return values of the intrinsic, not interpreted here. No improvement on 3 <= rank <= 5.)

@@ -1,0 +1,24 @@
+Written by an AI model (REV25-A), not read by a person. Output of REV25-A's programs (see the report).
+minors mod p: 7.1 s
+R_01: degree 30164 (74.2 s)
+R_02: degree 30164 (133.7 s)
+affine gcd degree 24262, z-power 2922, homogeneous gcd degree D_p = 27184
+  x=0          s = 0            multiplicity 2809
+  x=1          s = 1            multiplicity 2539
+  x=-1         s = -1           multiplicity 2539
+  y=0          s = 9/2          multiplicity 2809
+  y=1          s = 4            multiplicity 2539
+  y=-1         s = 5            multiplicity 2539
+  x+y=0        s = 9            multiplicity 2565
+  x+y=2        s = 7            multiplicity 2809
+  x+y=-2       s = 11           multiplicity 2809
+  alpha=0      s = 3            multiplicity 295
+  alpha=beta   s = 7/3          multiplicity 5
+  alpha=-beta  s = 11/3         multiplicity 5
+  inf          multiplicity 2922
+sum of special multiplicities 27184; non-special part of the gcd: degree 0
+VERDICT_UPPER: D_p = 27184, non-special degree 0, time 135.9 s
+
+real	2m16.157s
+user	2m3.825s
+sys	0m0.132s

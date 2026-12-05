@@ -1,0 +1,5 @@
+source, ratios, closed (some bound 0), undecided (a run failed, no bound 0 known), not closed, share range
+all admissible m<60 198 114 0 84 0.58-0.58
+random m in [1e3,2e3) 120 56 0 64 0.47-0.47
+random m in [1e4,2e4) 120 50 32 38 0.42-0.68
+random m in [1e5,2e5) 120 50 52 18 0.42-0.85

@@ -11,8 +11,8 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24435351
     description: "Zenodo concept DOI; resolves to the latest archived version"
-version: 0.8.4
-date-released: 2026-12-03
+version: 0.8.5
+date-released: 2026-12-04
 abstract: >-
   Lean 4 proofs, computations and experiments on the 3x3 magic square of squares (an open problem; it is
   not solved here). Kernel-checked in Lean: the known necessary conditions and reformulations, and
@@ -37,9 +37,18 @@ abstract: >-
   The repository also contains experiments and written proofs that are not counted in the census and that
   no person has reviewed (an extended census table beyond m = 1000; a degree bound for curves of genus 1
   on that surface, given a quoted theorem of Miyaoka); their tiers are in LEDGER.md, and reports of AI
-  reviews are in reviews/. Release 0.8.4 adds no mathematics: a verified build of the census closures
-  and the capstone (docs/VERIFIED_BUILD.md, with a script that repeats it from source), reruns of
-  computations the census rests on, and corrected labels. No novelty is claimed. The Lean code and the text were written with Claude, an
+  reviews are in reviews/. Release 0.8.4 added no mathematics: a verified build of the census closures
+  and the capstone (docs/VERIFIED_BUILD.md). Release 0.8.5 adds, not counted and reviewed only by AI agents: at tier C (a written proof
+  with exact computations, checked by separate AI reviews; no person has read it), a classification of the curves of geometric
+  genus at most 1 on the resolved surface, with no degree bound (the 16 known curves of genus 1, found by Auel and Singer, are the
+  only ones; finitely many such curves were known from Bruin, Thomas and Varilly-Alvarado; the rational curves are the 256 exceptional curves and 128 conics), by symmetric
+  differentials and an exact certificate over the generic line of a pencil, with an independent
+  hardening and checks; its consequences that no curve on the surface carries infinitely many magic
+  squares of nine distinct rational squares up to scaling and that the Bombieri-Lang conjecture for the surface would
+  give finitely many up to scaling; at tier D, the research notes of 1-4 December 2026 (moonshots, Selmer
+  computations, a parity observation on root numbers, genus 2 in progress), each result labelled as
+  already in the repository, extending it, new or withdrawn; and a results index with a search script.
+  No census count changes. No novelty is claimed beyond "not found in the sources searched". The Lean code and the text were written with Claude, an
   AI model made by Anthropic.
 keywords:
   - Lean 4

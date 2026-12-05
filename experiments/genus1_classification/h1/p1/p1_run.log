@@ -1,0 +1,130 @@
+[     0s] tensor file sha256 5f7b4a7c29d571491b01251af45932cadddef6e846efffbf7fbd4de9ff0639f5
+[     0s] mm_1 total degree 77 y-degree 64 vanishes on lift of x=y: True
+[     0s] mm_2 total degree 77 y-degree 64 vanishes on lift of x=y: True
+[     0s] mm_3 total degree 77 y-degree 64 vanishes on lift of x=y: True
+[     0s] pp_1 total degree 72 y-degree 54 vanishes on lift of x=y: True
+[     0s] pp_2 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     0s] pp_3 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     0s] pp_4 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     0s] pp_5 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     0s] pp_6 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     0s] pp_7 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     0s] pp_8 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     0s] pp_9 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     0s] identity pp_1 = 1/1 * omega_4^6 (as polynomial tensors): True
+[     0s] ctl dx^2/x seed 1 regular: False {'line x=0': 0, 'line x=1': 2, 'line x=-1': 2, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': -3, 'E(0,0)': 0, 'E(1,1)': 2, 'E(-1,-1)': 2, 'E(1,-1)': 2, 'E(-1,1)': 2, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': -4, 'E_P3 (1:-1:0)': -4} True
+[     0s] ctl dx/x seed 1 regular: False {'line x=0': -1, 'line x=1': 1, 'line x=-1': 1, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': -1, 'E(0,0)': -1, 'E(1,1)': 1, 'E(-1,-1)': 1, 'E(1,-1)': 1, 'E(-1,1)': 1, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': -1, 'E_P3 (1:-1:0)': -1} True
+[     0s] ctl dy^2/x seed 1 regular: False {'line x=0': -2, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 2, 'line y=1': 2, 'line y=-1': 2, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': -3, 'E(0,0)': 0, 'E(1,1)': 2, 'E(-1,-1)': 2, 'E(1,-1)': 2, 'E(-1,1)': 2, 'E_P1 (0:1:0)': -6, 'E_P2 (1:0:0)': 2, 'E_P3 (1:-1:0)': -4} True
+[     0s] omega_4 seed 1 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[     0s] omega_4 seed 2 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[     1s] omega_3^2 seed 1 regular: False {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 2, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': -2, 'E(-1,1)': -2, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 2} 
+[     1s] omega_3^2 seed 2 regular: False {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 2, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': -2, 'E(-1,1)': -2, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 2} 
+[     3s] omega_3^2*omega_4^2 seed 1 regular: False {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 2, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': -2, 'E(-1,1)': -2, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 2} 
+[   107s] pp_1 seed 1 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[   236s] pp_2 seed 1 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[   345s] pp_3 seed 1 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[   456s] pp_4 seed 1 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[   601s] pp_5 seed 1 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[   755s] pp_6 seed 1 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[   900s] pp_7 seed 1 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[  1011s] pp_8 seed 1 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[  1150s] pp_9 seed 1 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[  1290s] mm_1 seed 1 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[     1s] tensor file sha256 5f7b4a7c29d571491b01251af45932cadddef6e846efffbf7fbd4de9ff0639f5
+[     1s] mm_1 total degree 77 y-degree 64 vanishes on lift of x=y: True
+[     1s] mm_2 total degree 77 y-degree 64 vanishes on lift of x=y: True
+[     1s] mm_3 total degree 77 y-degree 64 vanishes on lift of x=y: True
+[     1s] pp_1 total degree 72 y-degree 54 vanishes on lift of x=y: True
+[     1s] pp_2 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     1s] pp_3 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     1s] pp_4 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     1s] pp_5 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     1s] pp_6 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     1s] pp_7 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     1s] pp_8 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     1s] pp_9 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     1s] identity pp_1 = 1/1 * omega_4^6 (as polynomial tensors): True
+[     1s] skip ('ctl dx^2/x', 1)
+[     1s] skip ('ctl dx/x', 1)
+[     1s] skip ('ctl dy^2/x', 1)
+[     1s] skip ('omega_4', 1)
+[     1s] skip ('omega_4', 2)
+[     1s] skip ('omega_3^2', 1)
+[     1s] skip ('omega_3^2', 2)
+[     1s] skip ('omega_3^2*omega_4^2', 1)
+[     1s] skip ('pp_1', 1)
+[     1s] skip ('pp_2', 1)
+[     1s] skip ('pp_3', 1)
+[     1s] skip ('pp_4', 1)
+[     1s] skip ('pp_5', 1)
+[     1s] skip ('pp_6', 1)
+[     1s] skip ('pp_7', 1)
+[     1s] skip ('pp_8', 1)
+[     1s] skip ('pp_9', 1)
+[     1s] skip ('mm_1', 1)
+[   181s] mm_2 seed 1 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[   292s] mm_3 seed 1 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[   388s] pp_1 seed 2 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[   504s] pp_2 seed 2 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[   604s] pp_3 seed 2 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[   706s] pp_4 seed 2 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[   839s] pp_5 seed 2 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[   990s] pp_6 seed 2 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[  1135s] pp_7 seed 2 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[  1264s] pp_8 seed 2 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[  1370s] pp_9 seed 2 regular: True {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[  1498s] ctl pp_2/x seed 1 regular: False {'line x=0': -2, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 1, 'E(0,0)': -2, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 2, 'E_P3 (1:-1:0)': 2} 
+[  1648s] ctl pp_2*(x+y)(y-1)/((x-1)(x+1)) seed 1 regular: False {'line x=0': 0, 'line x=1': -2, 'line x=-1': -2, 'line y=0': 0, 'line y=1': 2, 'line y=-1': 0, 'line x+y=0': 2, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': 2, 'E(1,1)': 0, 'E(-1,-1)': -2, 'E(1,-1)': 0, 'E(-1,1)': 2, 'E_P1 (0:1:0)': -4, 'E_P2 (1:0:0)': 2, 'E_P3 (1:-1:0)': 2} 
+[  1772s] ctl pp_2*x*y seed 1 regular: False {'line x=0': 2, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 2, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': 0, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': -2, 'E(0,0)': 4, 'E(1,1)': 0, 'E(-1,-1)': 0, 'E(1,-1)': 0, 'E(-1,1)': 0, 'E_P1 (0:1:0)': -2, 'E_P2 (1:0:0)': -2, 'E_P3 (1:-1:0)': -4} 
+GNU MP: Cannot allocate memory (size=67600)
+[     0s] tensor file sha256 5f7b4a7c29d571491b01251af45932cadddef6e846efffbf7fbd4de9ff0639f5
+[     0s] mm_1 total degree 77 y-degree 64 vanishes on lift of x=y: True
+[     0s] mm_2 total degree 77 y-degree 64 vanishes on lift of x=y: True
+[     0s] mm_3 total degree 77 y-degree 64 vanishes on lift of x=y: True
+[     0s] pp_1 total degree 72 y-degree 54 vanishes on lift of x=y: True
+[     0s] pp_2 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     0s] pp_3 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     0s] pp_4 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     0s] pp_5 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     0s] pp_6 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     0s] pp_7 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     0s] pp_8 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     0s] pp_9 total degree 78 y-degree 64 vanishes on lift of x=y: True
+[     0s] identity pp_1 = 1/1 * omega_4^6 (as polynomial tensors): True
+[     0s] skip ('ctl dx^2/x', 1)
+[     0s] skip ('ctl dx/x', 1)
+[     0s] skip ('ctl dy^2/x', 1)
+[     0s] skip ('omega_4', 1)
+[     0s] skip ('omega_4', 2)
+[     0s] skip ('omega_3^2', 1)
+[     0s] skip ('omega_3^2', 2)
+[     0s] skip ('omega_3^2*omega_4^2', 1)
+[     0s] skip ('pp_1', 1)
+[     0s] skip ('pp_2', 1)
+[     0s] skip ('pp_3', 1)
+[     0s] skip ('pp_4', 1)
+[     0s] skip ('pp_5', 1)
+[     0s] skip ('pp_6', 1)
+[     0s] skip ('pp_7', 1)
+[     0s] skip ('pp_8', 1)
+[     0s] skip ('pp_9', 1)
+[     0s] skip ('mm_1', 1)
+[     0s] skip ('mm_2', 1)
+[     0s] skip ('mm_3', 1)
+[     0s] skip ('pp_1', 2)
+[     0s] skip ('pp_2', 2)
+[     0s] skip ('pp_3', 2)
+[     0s] skip ('pp_4', 2)
+[     0s] skip ('pp_5', 2)
+[     0s] skip ('pp_6', 2)
+[     0s] skip ('pp_7', 2)
+[     0s] skip ('pp_8', 2)
+[     0s] skip ('pp_9', 2)
+[     0s] skip ('ctl pp_2/x', 1)
+[     0s] skip ('ctl pp_2*(x+y)(y-1)/((x-1)(x+1))', 1)
+[     1s] skip ('ctl pp_2*x*y', 1)
+[   129s] ctl pp_2*(x+2y+3)/(x+y) seed 1 regular: False {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': -2, 'line x+y=2': 0, 'line x+y=-2': 0, 'line at infinity': 0, 'E(0,0)': -2, 'E(1,1)': 0, 'E(-1,-1)': 2, 'E(1,-1)': -2, 'E(-1,1)': -2, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': -2} 
+[   252s] ctl pp_2 with Q_12 coefficient of y^12 + 1 seed 1 regular: False {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': -24, 'line x+y=2': -24, 'line x+y=-2': -24, 'line at infinity': 0, 'E(0,0)': 0, 'E(1,1)': -24, 'E(-1,-1)': -24, 'E(1,-1)': -24, 'E(-1,1)': -24, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': -24} 
+[   374s] ctl pp_2 with x^5 y^6 added to A_12 seed 1 regular: False {'line x=0': -2, 'line x=1': -12, 'line x=-1': -12, 'line y=0': 0, 'line y=1': -12, 'line y=-1': -12, 'line x+y=0': -24, 'line x+y=2': -24, 'line x+y=-2': -24, 'line at infinity': 0, 'E(0,0)': -26, 'E(1,1)': -48, 'E(-1,-1)': -48, 'E(1,-1)': -48, 'E(-1,1)': -48, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': 0} 
+[   497s] ctl pp_9 with Q_3 coefficient of x y + 1 seed 1 regular: False {'line x=0': 0, 'line x=1': 0, 'line x=-1': 0, 'line y=0': 0, 'line y=1': 0, 'line y=-1': 0, 'line x+y=0': -24, 'line x+y=2': -24, 'line x+y=-2': -24, 'line at infinity': 0, 'E(0,0)': -18, 'E(1,1)': -22, 'E(-1,-1)': -22, 'E(1,-1)': -22, 'E(-1,1)': -22, 'E_P1 (0:1:0)': 0, 'E_P2 (1:0:0)': 0, 'E_P3 (1:-1:0)': -10} 
+[   497s] done

@@ -1,0 +1,8 @@
+PLANTED: line y = 7 x + 3; planted conic meets L at the roots of x^2 - 7 x + 2
+  mod-p gcd: affine degree 18, non-special part degree 18, factors [(1, 9), (1, 9)], roots [8902270, 58206500]
+  conic polynomial factors mod p: [(1, 1), (1, 1)], roots [8902270, 58206500]
+  VERDICT: FAIL (lower bounds 31099 < mod-p gcd degree 31162)
+NULL: line y = 7 x + 3; planted conic meets L at the roots of x^2 - 7 x + 2
+  mod-p gcd: affine degree 0, non-special part degree 0, factors None, roots None
+  conic polynomial factors mod p: [(1, 1), (1, 1)], roots [8902270, 58206500]
+  VERDICT: CERTIFIED

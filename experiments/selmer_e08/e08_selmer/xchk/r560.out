@@ -1,0 +1,561 @@
+# Written by an AI model (Claude), 4 Dec 2026. Cross-check output (one run of xchk.py).
+320 131 | 2 2 2 | 4 2 | equal
+355 334 | skipped (prime > 200000)
+129 14 | 2 2 2 | 4 2 | equal
+192 121 | 2 3 3 | 5 3 | equal
+280 53 | 1 3 2 | 4 2 | equal
+112 53 | 1 2 1 | 3 1 | equal
+66 17 | 1 3 2 | 4 2 | equal
+109 100 | 1 4 3 | 5 3 | equal
+278 105 | 1 3 2 | 4 2 | equal
+86 19 | 1 2 1 | 3 1 | equal
+3 2 | 1 1 0 | 2 0 | equal
+163 48 | 1 2 1 | 3 1 | equal
+362 91 | 1 3 2 | 4 2 | equal
+185 104 | 1 3 2 | 4 2 | equal
+238 89 | 2 1 1 | 3 1 | equal
+223 24 | 1 2 1 | 3 1 | equal
+49 20 | 1 3 2 | 4 2 | equal
+275 208 | 1 4 3 | 5 3 | equal
+217 38 | 1 2 1 | 3 1 | equal
+56 11 | 1 3 2 | 4 2 | equal
+74 59 | 1 1 0 | 2 0 | equal
+47 32 | 1 1 0 | 2 0 | equal
+398 183 | 2 2 2 | 4 2 | equal
+390 157 | 2 3 3 | 5 3 | equal
+137 76 | 1 2 1 | 3 1 | equal
+7 4 | 1 2 1 | 3 1 | equal
+239 74 | 1 1 0 | 2 0 | equal
+379 210 | 1 3 2 | 4 2 | equal
+246 73 | 2 1 1 | 3 1 | equal
+375 214 | 1 3 2 | 4 2 | equal
+5860 1887 | skipped (prime > 200000)
+17651 2944 | 3 2 3 | 3 1 | other>mine
+13818 11833 | skipped (prime > 200000)
+12256 6359 | 4 1 3 | 5 3 | equal
+2650 1893 | skipped (prime > 200000)
+19512 5821 | skipped (prime > 200000)
+765 176 | 1 4 3 | 5 3 | equal
+10153 10116 | 1 3 2 | 4 2 | equal
+10805 2226 | 2 2 2 | 4 2 | equal
+6930 3629 | skipped (prime > 200000)
+19651 4930 | skipped (prime > 200000)
+5823 3358 | skipped (prime > 200000)
+8442 1921 | skipped (prime > 200000)
+12354 6539 | skipped (prime > 200000)
+3038 743 | skipped (prime > 200000)
+8184 3143 | skipped (prime > 200000)
+9604 5253 | skipped (prime > 200000)
+3682 2055 | 1 4 3 | 5 3 | equal
+6729 2162 | skipped (prime > 200000)
+18364 17401 | 2 3 3 | 5 3 | equal
+10078 1239 | skipped (prime > 200000)
+12934 6529 | skipped (prime > 200000)
+12749 6852 | 1 2 1 | 3 1 | equal
+15178 9383 | skipped (prime > 200000)
+15071 8572 | 1 1 0 | 2 0 | equal
+10457 6782 | skipped (prime > 200000)
+16757 7536 | skipped (prime > 200000)
+15883 2816 | skipped (prime > 200000)
+18319 5690 | 2 1 1 | 3 1 | equal
+4923 4468 | skipped (prime > 200000)
+5459 2900 | skipped (prime > 200000)
+19933 5280 | 1 4 3 | 5 3 | equal
+16273 10534 | skipped (prime > 200000)
+19312 1495 | 1 5 4 | 6 4 | equal
+669 308 | 1 3 2 | 4 2 | equal
+2371 166 | 2 2 2 | 4 2 | equal
+12344 4435 | skipped (prime > 200000)
+13094 6867 | 2 1 1 | 3 1 | equal
+6954 1981 | 1 2 1 | 3 1 | equal
+18534 941 | skipped (prime > 200000)
+1168 1031 | skipped (prime > 200000)
+2983 1514 | 2 1 1 | 3 1 | equal
+18774 15881 | skipped (prime > 200000)
+6610 6559 | 4 2 4 | 4 2 | other>mine
+17188 7431 | skipped (prime > 200000)
+971 966 | skipped (prime > 200000)
+6432 5945 | skipped (prime > 200000)
+893 364 | 1 4 3 | 5 3 | equal
+2428 89 | 2 2 2 | 4 2 | equal
+8614 5359 | skipped (prime > 200000)
+3359 1110 | skipped (prime > 200000)
+554 269 | skipped (prime > 200000)
+652 49 | 2 2 2 | 4 2 | equal
+4252 3359 | 2 2 2 | 4 2 | equal
+6676 5471 | 3 1 2 | 4 2 | equal
+9959 4100 | 1 3 2 | 4 2 | equal
+9529 7936 | skipped (prime > 200000)
+6238 2697 | 1 1 0 | 2 0 | equal
+4739 4694 | 1 1 0 | 2 0 | equal
+3496 343 | 2 2 2 | 4 2 | equal
+9790 3141 | 2 2 2 | 4 2 | equal
+5678 4547 | skipped (prime > 200000)
+9759 6628 | skipped (prime > 200000)
+1405 908 | 1 3 2 | 4 2 | equal
+7589 6970 | skipped (prime > 200000)
+18266 5789 | 1 1 0 | 2 0 | equal
+17497 10472 | skipped (prime > 200000)
+18141 10778 | 1 2 1 | 3 1 | equal
+3032 1945 | 2 4 4 | 6 4 | equal
+12366 4243 | 4 2 4 | 6 4 | equal
+2070 1073 | skipped (prime > 200000)
+4668 2023 | skipped (prime > 200000)
+8689 4970 | skipped (prime > 200000)
+15669 10670 | 1 5 4 | 6 4 | equal
+18401 4226 | skipped (prime > 200000)
+1318 133 | 1 2 1 | 3 1 | equal
+17194 15013 | skipped (prime > 200000)
+1465 1244 | skipped (prime > 200000)
+4117 3750 | skipped (prime > 200000)
+4905 262 | 1 4 3 | 5 3 | equal
+16793 8326 | skipped (prime > 200000)
+8197 3798 | 1 2 1 | 3 1 | equal
+18574 4623 | skipped (prime > 200000)
+19252 5025 | skipped (prime > 200000)
+13003 5410 | skipped (prime > 200000)
+7336 5151 | 1 5 4 | 6 4 | equal
+13357 3770 | skipped (prime > 200000)
+6049 488 | 1 2 1 | 3 1 | equal
+11118 8285 | skipped (prime > 200000)
+18226 14047 | skipped (prime > 200000)
+5527 5104 | 1 3 2 | 4 2 | equal
+18637 12268 | skipped (prime > 200000)
+16998 15965 | skipped (prime > 200000)
+15205 12764 | skipped (prime > 200000)
+11321 8026 | 2 1 1 | 3 1 | equal
+8319 332 | skipped (prime > 200000)
+1425 412 | skipped (prime > 200000)
+16945 212 | 1 1 0 | 2 0 | equal
+11364 5533 | skipped (prime > 200000)
+13107 13060 | skipped (prime > 200000)
+15430 5477 | skipped (prime > 200000)
+15387 470 | skipped (prime > 200000)
+10880 1771 | 1 2 1 | 3 1 | equal
+7564 5451 | skipped (prime > 200000)
+5503 5334 | 1 1 0 | 2 0 | equal
+18982 751 | skipped (prime > 200000)
+1081 626 | 2 1 1 | 3 1 | equal
+8484 4051 | skipped (prime > 200000)
+8303 7072 | 1 3 2 | 4 2 | equal
+18346 5767 | skipped (prime > 200000)
+10380 8023 | skipped (prime > 200000)
+6726 823 | 2 2 2 | 4 2 | equal
+8155 718 | skipped (prime > 200000)
+1539 878 | 2 1 1 | 3 1 | equal
+5706 5645 | 1 3 2 | 4 2 | equal
+6572 365 | skipped (prime > 200000)
+7715 5016 | 1 4 3 | 5 3 | equal
+1106 335 | skipped (prime > 200000)
+8878 4159 | skipped (prime > 200000)
+17607 11282 | skipped (prime > 200000)
+17307 4108 | 1 3 2 | 4 2 | equal
+6089 5498 | 4 1 3 | 5 3 | equal
+19673 6482 | 2 2 2 | 4 2 | equal
+9117 4556 | 2 2 2 | 4 2 | equal
+18755 4102 | 1 1 0 | 2 0 | equal
+5671 1762 | 3 2 3 | 5 3 | equal
+17099 15050 | skipped (prime > 200000)
+18401 2954 | skipped (prime > 200000)
+16815 5954 | skipped (prime > 200000)
+14219 4998 | skipped (prime > 200000)
+15938 49 | skipped (prime > 200000)
+18953 12082 | 2 1 1 | 3 1 | equal
+9322 9221 | skipped (prime > 200000)
+1456 633 | 1 3 2 | 4 2 | equal
+8369 936 | skipped (prime > 200000)
+6035 4366 | skipped (prime > 200000)
+4728 1901 | skipped (prime > 200000)
+4646 3343 | 2 2 2 | 4 2 | equal
+1511 438 | 3 1 2 | 4 2 | equal
+1873 1382 | 2 1 1 | 3 1 | equal
+13448 7863 | 3 2 3 | 3 1 | other>mine
+1047 406 | skipped (prime > 200000)
+10333 8794 | 4 2 4 | 4 2 | other>mine
+4003 1010 | 2 1 1 | 3 1 | equal
+15069 6052 | 2 4 4 | 6 4 | equal
+6101 1284 | 2 2 2 | 4 2 | equal
+10767 598 | skipped (prime > 200000)
+18656 12989 | skipped (prime > 200000)
+5034 1775 | skipped (prime > 200000)
+15499 8194 | 1 1 0 | 2 0 | equal
+10177 1578 | 1 1 0 | 2 0 | equal
+1728 1381 | 1 1 0 | 2 0 | equal
+16806 277 | 3 2 3 | 5 3 | equal
+12164 3757 | skipped (prime > 200000)
+9475 4222 | skipped (prime > 200000)
+1768 587 | 1 1 0 | 2 0 | equal
+14322 8545 | skipped (prime > 200000)
+5081 1114 | skipped (prime > 200000)
+6128 2817 | 1 2 1 | 3 1 | equal
+3970 2463 | skipped (prime > 200000)
+2208 937 | 2 1 1 | 3 1 | equal
+7111 4832 | skipped (prime > 200000)
+6479 4084 | 1 4 3 | 5 3 | equal
+11119 6456 | skipped (prime > 200000)
+9834 4987 | skipped (prime > 200000)
+5953 1864 | skipped (prime > 200000)
+14125 7332 | 1 4 3 | 5 3 | equal
+19015 8976 | 1 4 3 | 5 3 | equal
+1577 1358 | skipped (prime > 200000)
+11444 7235 | 1 2 1 | 3 1 | equal
+15955 11444 | skipped (prime > 200000)
+13703 10874 | 3 2 3 | 5 3 | equal
+8526 2855 | 1 4 3 | 5 3 | equal
+19162 6343 | skipped (prime > 200000)
+899 576 | 2 2 2 | 4 2 | equal
+1131 220 | skipped (prime > 200000)
+7590 4859 | skipped (prime > 200000)
+8492 5437 | 1 2 1 | 3 1 | equal
+189 38 | 1 3 2 | 4 2 | equal
+11932 10419 | skipped (prime > 200000)
+6205 2656 | 1 2 1 | 3 1 | equal
+2835 2348 | skipped (prime > 200000)
+3094 1375 | skipped (prime > 200000)
+11624 2273 | 2 1 1 | 3 1 | equal
+15270 5707 | 1 4 3 | 5 3 | equal
+6071 3938 | 1 2 1 | 3 1 | equal
+6170 4811 | 1 2 1 | 3 1 | equal
+3950 2391 | skipped (prime > 200000)
+9655 2774 | 1 3 2 | 4 2 | equal
+6 1 | 1 1 0 | 2 0 | equal
+19526 10719 | skipped (prime > 200000)
+14822 3489 | skipped (prime > 200000)
+8532 623 | skipped (prime > 200000)
+18811 2152 | 2 3 3 | 5 3 | equal
+16899 8374 | skipped (prime > 200000)
+8825 2758 | skipped (prime > 200000)
+18687 12742 | skipped (prime > 200000)
+19570 19387 | 1 1 0 | 2 0 | equal
+8969 3266 | skipped (prime > 200000)
+13572 4963 | 1 2 1 | 3 1 | equal
+12907 9152 | skipped (prime > 200000)
+3761 548 | skipped (prime > 200000)
+3574 1189 | 3 1 2 | 4 2 | equal
+7815 4922 | skipped (prime > 200000)
+624 517 | 1 4 3 | 5 3 | equal
+14961 3544 | skipped (prime > 200000)
+3090 2911 | 1 2 1 | 3 1 | equal
+743 706 | skipped (prime > 200000)
+8383 1588 | 2 3 3 | 5 3 | equal
+13040 4033 | skipped (prime > 200000)
+15232 2365 | skipped (prime > 200000)
+17573 14426 | skipped (prime > 200000)
+14905 1838 | 2 2 2 | 4 2 | equal
+747 458 | skipped (prime > 200000)
+13637 4096 | skipped (prime > 200000)
+5043 4240 | skipped (prime > 200000)
+19656 13483 | skipped (prime > 200000)
+15422 14151 | 2 1 1 | 3 1 | equal
+14627 14244 | skipped (prime > 200000)
+9910 6127 | skipped (prime > 200000)
+15059 3438 | 2 1 1 | 3 1 | equal
+12219 10154 | 4 1 3 | 3 1 | other>mine
+15382 3049 | 3 2 3 | 3 1 | other>mine
+7842 3307 | skipped (prime > 200000)
+10232 1191 | 3 2 3 | 3 1 | other>mine
+8602 2375 | skipped (prime > 200000)
+14683 9522 | skipped (prime > 200000)
+1766 985 | 1 2 1 | 3 1 | equal
+3061 216 | skipped (prime > 200000)
+5524 1781 | 3 3 4 | 6 4 | equal
+17250 4817 | skipped (prime > 200000)
+351 152 | 1 3 2 | 4 2 | equal
+10963 2924 | skipped (prime > 200000)
+19466 185 | 1 2 1 | 3 1 | equal
+1762 1335 | 2 3 3 | 5 3 | equal
+18387 18022 | 2 1 1 | 3 1 | equal
+16549 10926 | skipped (prime > 200000)
+7337 2080 | 1 4 3 | 5 3 | equal
+15919 8360 | 1 4 3 | 5 3 | equal
+4763 4392 | skipped (prime > 200000)
+17091 5116 | skipped (prime > 200000)
+14545 4864 | 1 1 0 | 2 0 | equal
+8888 1145 | 1 3 2 | 4 2 | equal
+4736 2677 | 2 1 1 | 3 1 | equal
+4756 3375 | 2 4 4 | 6 4 | equal
+18942 11371 | 2 3 3 | 5 3 | equal
+6127 5014 | skipped (prime > 200000)
+10843 3688 | skipped (prime > 200000)
+613 302 | 3 1 2 | 4 2 | equal
+16244 9711 | 1 3 2 | 4 2 | equal
+381 184 | 1 1 0 | 2 0 | equal
+240 199 | 1 3 2 | 4 2 | equal
+82 15 | 1 3 2 | 4 2 | equal
+128 49 | 1 1 0 | 2 0 | equal
+295 128 | 1 4 3 | 5 3 | equal
+83 10 | 2 2 2 | 4 2 | equal
+2 1 | 1 1 0 | 2 0 | equal
+87 38 | 1 3 2 | 4 2 | equal
+186 107 | 1 2 1 | 3 1 | equal
+310 301 | 1 4 3 | 5 3 | equal
+248 179 | 1 1 0 | 2 0 | equal
+248 121 | 2 2 2 | 4 2 | equal
+13 12 | 1 3 2 | 4 2 | equal
+194 149 | 2 2 2 | 4 2 | equal
+153 10 | 1 3 2 | 4 2 | equal
+143 140 | 1 5 4 | 6 4 | equal
+42 41 | 1 2 1 | 3 1 | equal
+178 65 | 1 2 1 | 3 1 | equal
+173 54 | 2 2 2 | 4 2 | equal
+217 76 | 1 2 1 | 3 1 | equal
+323 256 | 2 2 2 | 4 2 | equal
+186 17 | 2 2 2 | 4 2 | equal
+341 18 | 1 2 1 | 3 1 | equal
+362 343 | 1 1 0 | 2 0 | equal
+176 167 | 1 2 1 | 3 1 | equal
+168 71 | 1 3 2 | 4 2 | equal
+180 71 | 1 4 3 | 5 3 | equal
+273 86 | 1 2 1 | 3 1 | equal
+356 41 | 2 2 2 | 4 2 | equal
+398 327 | skipped (prime > 200000)
+12554 8697 | skipped (prime > 200000)
+16034 3269 | skipped (prime > 200000)
+19282 7101 | skipped (prime > 200000)
+15371 5184 | 1 2 1 | 3 1 | equal
+19843 15162 | skipped (prime > 200000)
+1216 225 | 1 4 3 | 5 3 | equal
+13942 10355 | 2 1 1 | 3 1 | equal
+187 98 | 1 1 0 | 2 0 | equal
+1817 1312 | skipped (prime > 200000)
+4142 2899 | skipped (prime > 200000)
+3892 589 | 2 4 4 | 6 4 | equal
+16357 13074 | 2 2 2 | 4 2 | equal
+11854 3047 | 1 2 1 | 3 1 | equal
+12648 6785 | 1 4 3 | 5 3 | equal
+1233 764 | 1 2 1 | 3 1 | equal
+2627 1794 | skipped (prime > 200000)
+11644 11377 | 1 1 0 | 2 0 | equal
+16750 14553 | skipped (prime > 200000)
+13660 7669 | skipped (prime > 200000)
+677 108 | skipped (prime > 200000)
+3282 3251 | 2 2 2 | 4 2 | equal
+14634 14221 | 2 1 1 | 3 1 | equal
+6805 2242 | skipped (prime > 200000)
+15611 10896 | 2 1 1 | 3 1 | equal
+10807 8096 | 1 3 2 | 4 2 | equal
+4463 390 | skipped (prime > 200000)
+1886 1425 | skipped (prime > 200000)
+8941 4514 | skipped (prime > 200000)
+17531 2670 | 1 2 1 | 3 1 | equal
+16803 12428 | skipped (prime > 200000)
+7589 5038 | 3 1 2 | 4 2 | equal
+11221 10242 | 2 1 1 | 3 1 | equal
+8292 5135 | skipped (prime > 200000)
+19149 12994 | skipped (prime > 200000)
+16138 7005 | 1 3 2 | 4 2 | equal
+10964 10879 | skipped (prime > 200000)
+609 296 | 1 2 1 | 3 1 | equal
+13314 895 | skipped (prime > 200000)
+14246 71 | skipped (prime > 200000)
+9847 1004 | 2 1 1 | 3 1 | equal
+19277 7646 | 4 1 3 | 3 1 | other>mine
+16450 5239 | skipped (prime > 200000)
+3293 1788 | 1 2 1 | 3 1 | equal
+8407 2750 | skipped (prime > 200000)
+10620 9251 | skipped (prime > 200000)
+9598 3033 | skipped (prime > 200000)
+11947 1870 | 1 3 2 | 4 2 | equal
+17641 5028 | skipped (prime > 200000)
+13887 9148 | 1 1 0 | 2 0 | equal
+8956 8703 | skipped (prime > 200000)
+10055 3984 | 1 2 1 | 3 1 | equal
+16061 5546 | 3 1 2 | 2 0 | other>mine
+18453 2740 | skipped (prime > 200000)
+3978 3275 | 1 2 1 | 3 1 | equal
+9402 3001 | 4 1 3 | 3 1 | other>mine
+5189 2246 | 3 1 2 | 2 0 | other>mine
+6043 3764 | 1 1 0 | 2 0 | equal
+16726 4219 | 2 1 1 | 3 1 | equal
+13094 9515 | 1 3 2 | 4 2 | equal
+159 50 | 1 2 1 | 3 1 | equal
+3754 601 | 4 2 4 | 4 2 | other>mine
+825 224 | 1 3 2 | 4 2 | equal
+10972 8257 | 2 3 3 | 5 3 | equal
+17770 11451 | skipped (prime > 200000)
+15606 2681 | 2 3 3 | 5 3 | equal
+11275 2504 | skipped (prime > 200000)
+11894 2835 | 1 4 3 | 5 3 | equal
+1080 703 | skipped (prime > 200000)
+12814 7025 | 2 3 3 | 5 3 | equal
+11527 2206 | skipped (prime > 200000)
+9482 4525 | skipped (prime > 200000)
+18103 4206 | skipped (prime > 200000)
+12581 1516 | 2 2 2 | 4 2 | equal
+16630 1241 | 1 2 1 | 3 1 | equal
+11643 8776 | 1 1 0 | 2 0 | equal
+494 425 | skipped (prime > 200000)
+16275 10412 | skipped (prime > 200000)
+14138 3023 | 3 1 2 | 2 0 | other>mine
+4464 2329 | 1 2 1 | 3 1 | equal
+6584 5459 | skipped (prime > 200000)
+15711 2 | 2 2 2 | 4 2 | equal
+12274 2719 | skipped (prime > 200000)
+13074 9089 | skipped (prime > 200000)
+15307 3474 | skipped (prime > 200000)
+10364 5383 | skipped (prime > 200000)
+8012 5835 | 1 3 2 | 4 2 | equal
+11180 1323 | 1 5 4 | 6 4 | equal
+8581 7172 | 3 3 4 | 4 2 | other>mine
+228 47 | 1 3 2 | 4 2 | equal
+10456 4539 | 1 2 1 | 3 1 | equal
+4700 3943 | 1 2 1 | 3 1 | equal
+4452 3961 | 1 4 3 | 5 3 | equal
+19562 19523 | skipped (prime > 200000)
+1098 931 | 1 2 1 | 3 1 | equal
+4387 1808 | 2 4 4 | 6 4 | equal
+11337 986 | skipped (prime > 200000)
+6773 1748 | skipped (prime > 200000)
+6028 3779 | skipped (prime > 200000)
+19063 1348 | skipped (prime > 200000)
+9254 6043 | 1 1 0 | 2 0 | equal
+16198 239 | 2 4 4 | 6 4 | equal
+8357 1478 | skipped (prime > 200000)
+8835 5242 | skipped (prime > 200000)
+2674 829 | skipped (prime > 200000)
+5860 1389 | 1 3 2 | 4 2 | equal
+2027 318 | skipped (prime > 200000)
+11599 9476 | 1 1 0 | 2 0 | equal
+2046 509 | skipped (prime > 200000)
+3704 3379 | 1 2 1 | 3 1 | equal
+34 13 | 1 2 1 | 3 1 | equal
+4580 1907 | 1 3 2 | 4 2 | equal
+2318 357 | skipped (prime > 200000)
+4043 306 | skipped (prime > 200000)
+15177 5254 | skipped (prime > 200000)
+10192 5035 | 1 5 4 | 6 4 | equal
+16884 10361 | skipped (prime > 200000)
+6928 1015 | skipped (prime > 200000)
+16961 592 | 3 2 3 | 3 1 | other>mine
+4258 3807 | 2 1 1 | 3 1 | equal
+16774 3563 | 3 2 3 | 3 1 | other>mine
+9540 269 | skipped (prime > 200000)
+11839 9804 | skipped (prime > 200000)
+11839 2174 | skipped (prime > 200000)
+16619 3330 | skipped (prime > 200000)
+15592 4559 | skipped (prime > 200000)
+9970 479 | 2 3 3 | 5 3 | equal
+9190 289 | skipped (prime > 200000)
+4557 3188 | 2 3 3 | 5 3 | equal
+3430 2483 | skipped (prime > 200000)
+16572 13073 | skipped (prime > 200000)
+2749 1864 | skipped (prime > 200000)
+5287 2000 | 1 2 1 | 3 1 | equal
+6841 6532 | 2 2 2 | 4 2 | equal
+7159 3136 | 4 2 4 | 4 2 | other>mine
+5784 1691 | skipped (prime > 200000)
+4804 1715 | skipped (prime > 200000)
+16537 2560 | 1 1 0 | 2 0 | equal
+12439 5746 | skipped (prime > 200000)
+17503 704 | 2 2 2 | 4 2 | equal
+7168 765 | skipped (prime > 200000)
+4605 1838 | skipped (prime > 200000)
+13529 9106 | skipped (prime > 200000)
+10521 3194 | skipped (prime > 200000)
+15487 4846 | skipped (prime > 200000)
+2419 2386 | skipped (prime > 200000)
+9434 6171 | 1 2 1 | 3 1 | equal
+8824 7855 | 2 3 3 | 5 3 | equal
+19594 2861 | skipped (prime > 200000)
+5362 3893 | 3 1 2 | 2 0 | other>mine
+15376 13243 | skipped (prime > 200000)
+16916 16373 | 2 2 2 | 4 2 | equal
+362 1 | 2 2 2 | 4 2 | equal
+11204 8543 | 1 1 0 | 2 0 | equal
+4630 887 | 2 2 2 | 4 2 | equal
+4858 639 | skipped (prime > 200000)
+3184 2179 | 3 1 2 | 4 2 | equal
+16540 3221 | skipped (prime > 200000)
+14088 1171 | 1 2 1 | 3 1 | equal
+17771 8828 | 1 2 1 | 3 1 | equal
+19861 1304 | 4 1 3 | 3 1 | other>mine
+14669 8610 | 2 4 4 | 6 4 | equal
+14605 2882 | skipped (prime > 200000)
+19796 11037 | skipped (prime > 200000)
+8311 3934 | 2 3 3 | 5 3 | equal
+19048 1691 | skipped (prime > 200000)
+19147 1514 | skipped (prime > 200000)
+8481 6080 | skipped (prime > 200000)
+2690 309 | skipped (prime > 200000)
+18514 2873 | 3 2 3 | 5 3 | equal
+19040 13361 | skipped (prime > 200000)
+18062 4559 | 1 2 1 | 3 1 | equal
+9849 4996 | skipped (prime > 200000)
+9750 821 | skipped (prime > 200000)
+5773 3202 | 1 1 0 | 2 0 | equal
+17808 7129 | 1 2 1 | 3 1 | equal
+1921 648 | 1 2 1 | 3 1 | equal
+10073 3956 | skipped (prime > 200000)
+19058 12893 | 4 1 3 | 3 1 | other>mine
+11105 4348 | skipped (prime > 200000)
+9629 6644 | skipped (prime > 200000)
+9468 6289 | skipped (prime > 200000)
+13218 10555 | 1 2 1 | 3 1 | equal
+18294 3433 | skipped (prime > 200000)
+6053 3550 | skipped (prime > 200000)
+2156 1635 | skipped (prime > 200000)
+15490 6273 | skipped (prime > 200000)
+3863 3518 | skipped (prime > 200000)
+5071 4040 | skipped (prime > 200000)
+10133 674 | 2 1 1 | 3 1 | equal
+1713 872 | 2 2 2 | 4 2 | equal
+14409 12926 | 1 2 1 | 3 1 | equal
+15872 13 | skipped (prime > 200000)
+2449 200 | 1 1 0 | 2 0 | equal
+19246 3959 | 3 1 2 | 2 0 | other>mine
+11006 10973 | skipped (prime > 200000)
+9902 4069 | 2 2 2 | 4 2 | equal
+1871 118 | skipped (prime > 200000)
+9893 4686 | skipped (prime > 200000)
+18009 6482 | skipped (prime > 200000)
+10632 439 | skipped (prime > 200000)
+12344 6467 | 2 1 1 | 3 1 | equal
+7988 2869 | 1 2 1 | 3 1 | equal
+7468 6105 | 1 4 3 | 5 3 | equal
+16636 13735 | skipped (prime > 200000)
+5980 281 | 1 4 3 | 5 3 | equal
+1806 1583 | 1 2 1 | 3 1 | equal
+14149 5982 | 3 2 3 | 3 1 | other>mine
+9316 8021 | skipped (prime > 200000)
+19154 7905 | 1 5 4 | 6 4 | equal
+6551 4350 | 1 3 2 | 4 2 | equal
+3617 938 | skipped (prime > 200000)
+2305 1538 | 2 2 2 | 4 2 | equal
+2854 703 | skipped (prime > 200000)
+7607 5976 | 2 2 2 | 4 2 | equal
+11279 994 | skipped (prime > 200000)
+389 22 | 4 3 5 | 5 3 | other>mine
+5392 3467 | 2 1 1 | 3 1 | equal
+18711 6254 | skipped (prime > 200000)
+548 395 | skipped (prime > 200000)
+1389 880 | 1 3 2 | 4 2 | equal
+10862 241 | skipped (prime > 200000)
+15784 1045 | skipped (prime > 200000)
+1184 305 | skipped (prime > 200000)
+3619 3272 | skipped (prime > 200000)
+11524 4329 | skipped (prime > 200000)
+8797 4272 | skipped (prime > 200000)
+329 68 | 1 2 1 | 3 1 | equal
+286 265 | 1 3 2 | 4 2 | equal
+10324 9117 | skipped (prime > 200000)
+18874 1019 | 3 1 2 | 4 2 | equal
+11381 3080 | 1 5 4 | 6 4 | equal
+11426 9137 | 2 1 1 | 3 1 | equal
+9828 9493 | 1 5 4 | 6 4 | equal
+5132 1815 | 1 4 3 | 5 3 | equal
+6378 4855 | skipped (prime > 200000)
+3301 2642 | 2 2 2 | 4 2 | equal
+11132 11089 | skipped (prime > 200000)
+19991 14126 | skipped (prime > 200000)
+4511 1592 | skipped (prime > 200000)
+15318 10199 | 2 4 4 | 6 4 | equal
+14771 14240 | skipped (prime > 200000)
+2000 841 | skipped (prime > 200000)
+19427 18130 | skipped (prime > 200000)
+8320 5699 | skipped (prime > 200000)
+8069 8030 | skipped (prime > 200000)
+10478 7259 | skipped (prime > 200000)
+57 28 | 1 1 0 | 2 0 | equal
+10308 3251 | 2 1 1 | 3 1 | equal
+5817 4316 | skipped (prime > 200000)
+3883 2042 | skipped (prime > 200000)

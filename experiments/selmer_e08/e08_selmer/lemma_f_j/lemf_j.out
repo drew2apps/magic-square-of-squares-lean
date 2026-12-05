@@ -1,0 +1,70 @@
+\ Written by an AI model (Claude), 4 Dec 2026. Output of lemf_j.gp (PARI/GP 2.15.4, one program).
+pal 08L: 0  pal 08U: 0
+pal X*g(X) as sextic: 0
+E_08                 const=0  deg_num=24 deg_den=20
+E_LU                 const=0  deg_num=24 deg_den=20
+E_0L                 const=0  deg_num=24 deg_den=22
+E_04                 const=0  deg_num=12 deg_den=10
+E_L4                 const=0  deg_num=12 deg_den=8
+Ep(084)/sig          const=0  deg_num=12 deg_den=8
+Ep(084)/sig.iota     const=0  deg_num=12 deg_den=8
+Epp(LU4)/sig         const=0  deg_num=12 deg_den=12
+Epp(LU4)/sig.iota    const=0  deg_num=12 deg_den=12
+E1(LU0)/sig          const=0  deg_num=36 deg_den=30
+E2(LU0)/sig.iota     const=0  deg_num=36 deg_den=34
+E2(LU8)/sig          const=0  deg_num=36 deg_den=34
+E1(LU8)/sig.iota     const=0  deg_num=36 deg_den=30
+Et1(08L)/tau         const=0  deg_num=36 deg_den=34
+Et2(08L)/tau.iota    const=0  deg_num=36 deg_den=34
+Et2(08U)/tau         const=0  deg_num=36 deg_den=34
+Et1(08U)/tau.iota    const=0  deg_num=36 deg_den=34
+E(08LU)/sig          const=0  deg_num=48 deg_den=46
+Ea(08LU)             const=0  deg_num=48 deg_den=40
+Eb(08LU)             const=0  deg_num=48 deg_den=44
+E(LU04)/sig          const=0  deg_num=24 deg_den=24
+E(LU84)/sig          const=0  deg_num=24 deg_den=24
+E(08L4)/tau          const=0  deg_num=24 deg_den=20
+E(08U4)/tau          const=0  deg_num=24 deg_den=20
+
+j-classes (equal j(r) identically):
+1: ["E_08", "E_LU"]
+2: ["E_0L"]
+3: ["E_04"]
+4: ["E_L4"]
+5: ["Ep(084)/sig", "Ep(084)/sig.iota"]
+6: ["Epp(LU4)/sig", "Epp(LU4)/sig.iota"]
+7: ["E1(LU0)/sig", "E1(LU8)/sig.iota"]
+8: ["E2(LU0)/sig.iota", "E2(LU8)/sig"]
+9: ["Et1(08L)/tau", "Et1(08U)/tau.iota"]
+10: ["Et2(08L)/tau.iota", "Et2(08U)/tau"]
+11: ["E(08LU)/sig"]
+12: ["Ea(08LU)"]
+13: ["Eb(08LU)"]
+14: ["E(LU04)/sig", "E(LU84)/sig"]
+15: ["E(08L4)/tau", "E(08U4)/tau"]
+
+check against ellj(ellfromeqn) at r = 7/3 and r = 12201/7360:
+E_08                 agree
+E_LU                 agree
+E_0L                 agree
+E_04                 agree
+E_L4                 agree
+Ep(084)/sig          agree
+Ep(084)/sig.iota     agree
+Epp(LU4)/sig         agree
+Epp(LU4)/sig.iota    agree
+E1(LU0)/sig          agree
+E2(LU0)/sig.iota     agree
+E2(LU8)/sig          agree
+E1(LU8)/sig.iota     agree
+Et1(08L)/tau         agree
+Et2(08L)/tau.iota    agree
+Et2(08U)/tau         agree
+Et1(08U)/tau.iota    agree
+E(08LU)/sig          agree
+Ea(08LU)             agree
+Eb(08LU)             agree
+E(LU04)/sig          agree
+E(LU84)/sig          agree
+E(08L4)/tau          agree
+E(08U4)/tau          agree

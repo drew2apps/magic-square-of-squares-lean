@@ -1,0 +1,4 @@
+ratios 4582 (4|mn: 2278)  local w2 mismatches [E08 all, ELU all, Ep 4|mn, Epp all]: [0, 0, 0, 0]
+E' with v2(mn)=1: 2304 ratios, mismatches vs +1: 0
+E'' table points 36864 ; clashes with a function of (v2(r) mod 2, odd part mod 8): 0
+[[0, 1], -1; [0, 3], 1; [0, 5], 1; [0, 7], -1; [1, 1], -1; [1, 3], -1; [1, 5], -1; [1, 7], -1]

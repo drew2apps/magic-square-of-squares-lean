@@ -85,7 +85,7 @@ two of the three cell lines … with odd intersection" (false; replaced, below);
 for g1c's 39 classes; G1-S's `d ≥ 6` without "Magma"; "C1 is new", "first"; "Rome–Yamagishi is the earliest statement
 of Lang's prediction for `V`"; "the analogue over ℚ(i, √d) is false" without saying that it is the conclusion that
 fails; "the analogue over ℚ(i) holds under the same hypotheses" without Bombieri–Lang over ℚ(i); anything about curves
-of genus 1 of degree `6 ≤ d ≤ 152` (not classified), or that the 16 are the only ones (that hypothesis, H16, is open).
+of genus 1 of degree `6 ≤ d ≤ 152` (not classified), or that the 16 are the only ones (that hypothesis, H16, is open). [Since release 0.8.5 (4 December 2026) H16 is Theorem G1E, tier C (since the review REV25-A), with no degree bound: [../genus1_classification/](../genus1_classification/README.md); added by I25.]
 
 ## The reviews
 

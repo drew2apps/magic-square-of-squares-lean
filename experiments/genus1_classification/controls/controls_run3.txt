@@ -1,0 +1,8 @@
+== 3 0 --force
+  sum of lower bounds 28074; mod-p homogeneous gcd degree D_p = 28154; non-special part of the mod-p gcd: degree 0 
+  general position problems: ['two special points coincide (L passes through a point of two special lines)']
+VERDICT: FAIL (lower bounds 28074 < mod-p gcd degree 28154)
+== -1 1 --force
+  sum of lower bounds 28006; mod-p homogeneous gcd degree D_p = 28110; non-special part of the mod-p gcd: degree 0 
+  general position problems: ['slope -1 is the slope of special lines', 'L is parallel to (or is) a special line', 'two special points coincide (L passes through a point of two special lines)']
+VERDICT: FAIL (lower bounds 28006 < mod-p gcd degree 28110)

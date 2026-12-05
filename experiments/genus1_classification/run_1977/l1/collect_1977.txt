@@ -1,0 +1,10 @@
+lines in the list: 1977; certified: 1977; failures: 0
+distinct (tensor, line_cert, g1e_lib) sha256 triples: 1
+certificates made with the files on disk now: True
+   1977 lines with special-point multiplicities (5, 5, 295, 2539, 2539, 2539, 2539, 2565, 2809, 2809, 2809, 2809, 2922) (sum 27184)
+time per line: min 18 s, mean 33 s, max 48 s; total 18.3 h
+VERDICT: ALL 1977 LINES CERTIFIED
+
+real	0m0.271s
+user	0m0.248s
+sys	0m0.020s

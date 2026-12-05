@@ -1,0 +1,284 @@
+{
+ "note": "Written by an AI model (g1e), not read by a person.",
+ "line": [
+  1,
+  0
+ ],
+ "p": 67108763,
+ "general_position_problems": [
+  "slope 1 is the slope of special lines",
+  "L is parallel to (or is) a special line",
+  "two special points coincide (L passes through a point of two special lines)"
+ ],
+ "minor_degrees": [
+  [
+   "233",
+   "71"
+  ],
+  [
+   "233",
+   "71"
+  ],
+  [
+   "233",
+   "71"
+  ]
+ ],
+ "time_exact": 1.5,
+ "lower_bounds": {
+  "x=0": [
+   9230,
+   9230
+  ],
+  "y=0": [
+   9230,
+   9230
+  ],
+  "x=1": [
+   8662,
+   8662
+  ],
+  "y=1": [
+   8662,
+   8662
+  ],
+  "x=-1": [
+   8662,
+   8662
+  ],
+  "y=-1": [
+   8662,
+   8662
+  ],
+  "x+y=0": [
+   9230,
+   9230
+  ],
+  "x+y=2": [
+   8662,
+   8662
+  ],
+  "x+y=-2": [
+   8662,
+   8662
+  ],
+  "inf": [
+   0,
+   0
+  ]
+ },
+ "bound_details": {
+  "x=0": {
+   "content": [
+    65,
+    65,
+    65
+   ],
+   "centres": [
+    {
+     "centre": "('uinf',)",
+     "e01": 0,
+     "chain01": [
+      [
+       0,
+       0
+      ]
+     ],
+     "e02": 0
+    }
+   ]
+  },
+  "y=0": {
+   "content": [
+    65,
+    65,
+    65
+   ],
+   "centres": [
+    {
+     "centre": "('u', '0')",
+     "e01": 0,
+     "chain01": [
+      [
+       0,
+       0
+      ]
+     ],
+     "e02": 0
+    }
+   ]
+  },
+  "x=1": {
+   "content": [
+    61,
+    61,
+    61
+   ],
+   "centres": [
+    {
+     "centre": "('uinf',)",
+     "e01": 0,
+     "chain01": [
+      [
+       0,
+       0
+      ]
+     ],
+     "e02": 0
+    }
+   ]
+  },
+  "y=1": {
+   "content": [
+    61,
+    61,
+    61
+   ],
+   "centres": [
+    {
+     "centre": "('u', '0')",
+     "e01": 0,
+     "chain01": [
+      [
+       0,
+       0
+      ]
+     ],
+     "e02": 0
+    }
+   ]
+  },
+  "x=-1": {
+   "content": [
+    61,
+    61,
+    61
+   ],
+   "centres": [
+    {
+     "centre": "('uinf',)",
+     "e01": 0,
+     "chain01": [
+      [
+       0,
+       0
+      ]
+     ],
+     "e02": 0
+    }
+   ]
+  },
+  "y=-1": {
+   "content": [
+    61,
+    61,
+    61
+   ],
+   "centres": [
+    {
+     "centre": "('u', '0')",
+     "e01": 0,
+     "chain01": [
+      [
+       0,
+       0
+      ]
+     ],
+     "e02": 0
+    }
+   ]
+  },
+  "x+y=0": {
+   "content": [
+    65,
+    65,
+    65
+   ],
+   "centres": [
+    {
+     "centre": "('u', '-1')",
+     "e01": null,
+     "chain01": null,
+     "e02": null
+    },
+    {
+     "centre": "('u', '1')",
+     "e01": null,
+     "chain01": null,
+     "e02": null
+    }
+   ]
+  },
+  "x+y=2": {
+   "content": [
+    61,
+    61,
+    61
+   ],
+   "centres": [
+    {
+     "centre": "('u', '-1')",
+     "e01": null,
+     "chain01": null,
+     "e02": null
+    }
+   ]
+  },
+  "x+y=-2": {
+   "content": [
+    61,
+    61,
+    61
+   ],
+   "centres": [
+    {
+     "centre": "('u', '-1')",
+     "e01": null,
+     "chain01": null,
+     "e02": null
+    }
+   ]
+  },
+  "inf": {
+   "content": [
+    0,
+    0,
+    0
+   ],
+   "centres": [
+    {
+     "centre": "('curve', 1, 0)",
+     "e01": null,
+     "chain01": null,
+     "e02": null
+    }
+   ]
+  }
+ },
+ "sum_lower_bounds": 79662,
+ "modp": {
+  "deg_R01": -1,
+  "deg_R02": -1,
+  "time_resultants": 17.2,
+  "D_p": null
+ },
+ "verdict": "FAIL (a resultant vanishes identically mod p)",
+ "time_total": 19.9,
+ "tensors": [
+  "pp_1",
+  "pp_2",
+  "pp_3",
+  "pp_4",
+  "pp_5",
+  "pp_6",
+  "pp_7",
+  "pp_8",
+  "pp_9"
+ ],
+ "seed": 20261202,
+ "perturbed": false,
+ "dropped": [],
+ "sha256_tensors": "5f7b4a7c29d571491b01251af45932cadddef6e846efffbf7fbd4de9ff0639f5",
+ "sha256_line_cert": "01857a2ba6870314fde799024ef90d7317d1de927a1ee7b3ea4c6980e0e7dfa1",
+ "sha256_g1e_lib": "97c0fe727556ec6bae918e8099a4d144b5e829957e496d228be04487265d816c"
+}

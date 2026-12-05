@@ -118,7 +118,9 @@ only two. **Correction to the brief, item 4:** the pencils s, p and their conjug
 rulings: equal on X5 (49), higher on X_exc (97). No line of the P³ of (1,1)-forms contains three of the eight
 graphs (computed: 28 distinct lines). No pencil of this family has a multiple fibre after Stein factorisation (the
 only members that are branch curves are x = ±i, resp. the two graphs of the pencil, and they are absorbed by the
-constant √(x²+1), resp. √(1+s²)).
+constant √(x²+1), resp. √(1+s²)). [0.8.5, REV25-C: on X5, which has no √(x²+1), the members x = ±i are not absorbed: the
+fibre there is non-reduced, a double component plus multiplicity-one exceptional curves over the nodes (±i, ±i), hence
+still not multiple; `experiments/research-pairing/moonshot_ms/MS.md` §8.3 uses it.]
 
 **Jacobian of the fibre over x** (genus 49 = 10 + 20 + 15 + 4, 31 characters; the same curve for X5 and for X_exc
 over an exceptional ratio). Computed in `fibres.py`:

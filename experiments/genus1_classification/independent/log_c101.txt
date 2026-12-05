@@ -1,0 +1,20 @@
+Written by an AI model (REV25-A), not read by a person. Output of REV25-A's programs (see the report).
+minors: (x-degree, u-degree) = [(233, 71), (233, 71), (233, 71)] 7.1 s
+x=0          s=0              cont=[12, 12, 12] chains=[[(0, 47), (23, 1), (24, 0)]] lambda=[2809, 2809]  (7.1 s)
+x=1          s=1              cont=[3, 3, 3] chains=[[(0, 65), (32, 1), (33, 0)]] lambda=[2539, 2539]  (7.2 s)
+x=-1         s=-1             cont=[3, 3, 3] chains=[[(0, 65), (32, 1), (33, 0)]] lambda=[2539, 2539]  (7.3 s)
+y=0          s=197/101        cont=[12, 12, 12] chains=[[(0, 47), (23, 1), (24, 0)]] lambda=[2809, 2809]  (7.9 s)
+y=1          s=198/101        cont=[3, 3, 3] chains=[[(0, 65), (32, 1), (33, 0)]] lambda=[2539, 2539]  (8.5 s)
+y=-1         s=196/101        cont=[3, 3, 3] chains=[[(0, 65), (32, 1), (33, 0)]] lambda=[2539, 2539]  (9.1 s)
+x+y=0        s=197/102        cont=[3, 3, 3] chains=[[(0, 66), (1, 63), (29, 7), (36, 0)], [(0, 1), (1, 0)]] lambda=[2565, 2565]  (11.1 s)
+x+y=2        s=199/102        cont=[12, 12, 12] chains=[[(0, 47), (23, 1), (24, 0)]] lambda=[2809, 2809]  (12.5 s)
+x+y=-2       s=65/34          cont=[12, 12, 12] chains=[[(0, 47), (23, 1), (24, 0)]] lambda=[2809, 2809]  (13.6 s)
+alpha=0      s=197/100        cont=[0, 0, 0] chains=[[(0, 19), (1, 16), (17, 0)], [(0, 2), (2, 0)]] lambda=[295, 295]  (16.0 s)
+alpha=beta   s=199/100        cont=[0, 0, 0] chains=[[(0, 1), (1, 0)], [(0, 2), (2, 0)]] lambda=[5, 5]  (19.2 s)
+alpha=-beta  s=39/20          cont=[0, 0, 0] chains=[[(0, 1), (1, 0)], [(0, 2), (2, 0)]] lambda=[5, 5]  (21.1 s)
+inf          s=None           cont=[0, 0, 0] chains=[[(0, 55), (2, 52), (52, 2), (56, 0)]] lambda=[2922, 2922]  (22.9 s)
+SUM of min lower bounds: 27184   time 22.9 s
+
+real	0m23.023s
+user	0m22.675s
+sys	0m0.076s

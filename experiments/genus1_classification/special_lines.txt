@@ -1,0 +1,18 @@
+Written by an AI model (g1e), not read by a person.
+cell (-1, -1)  b = 5, r = 4, components   8, genus 5   (forms vanishing at each branch point: [1, 1, 2, 2, 2])
+cell (-1, 0)   b = 6, r = 5, components   4, genus 17   (forms vanishing at each branch point: [1, 1, 1, 1, 2, 2])
+cell (-1, 1)   b = 5, r = 4, components   8, genus 5   (forms vanishing at each branch point: [1, 1, 2, 2, 2])
+cell (0, -1)   b = 6, r = 5, components   4, genus 17   (forms vanishing at each branch point: [1, 1, 1, 1, 2, 2])
+cell (0, 0)    b = 4, r = 3, components  16, genus 1   (forms vanishing at each branch point: [2, 2, 2, 2])
+cell (0, 1)    b = 6, r = 5, components   4, genus 17   (forms vanishing at each branch point: [1, 1, 1, 1, 2, 2])
+cell (1, -1)   b = 5, r = 4, components   8, genus 5   (forms vanishing at each branch point: [1, 1, 2, 2, 2])
+cell (1, 0)    b = 6, r = 5, components   4, genus 17   (forms vanishing at each branch point: [1, 1, 1, 1, 2, 2])
+cell (1, 1)    b = 5, r = 4, components   8, genus 5   (forms vanishing at each branch point: [1, 1, 2, 2, 2])
+alpha=0        b = 3, r = 2, components  64, genus 0   (forms vanishing at each branch point: [3, 3, 3])
+beta=0         b = 3, r = 2, components  64, genus 0   (forms vanishing at each branch point: [3, 3, 3])
+alpha=beta     b = 5, r = 4, components  16, genus 5   (forms vanishing at each branch point: [1, 1, 2, 2, 3])
+alpha=-beta    b = 5, r = 4, components  16, genus 5   (forms vanishing at each branch point: [1, 1, 2, 2, 3])
+special lines carrying components of genus 1: ['cell (0, 0)'] (16 components)
+special lines carrying components of genus 0: ['alpha=0', 'beta=0']
+control, a line through one double point, E + 2 alpha + 5 beta = 0: (8, 7, 2, Fraction(129, 1), [1, 1, 1, 1, 1, 1, 1, 2])
+control, a general line, E + 2 alpha + 7 beta = 0: (9, 8, 1, Fraction(321, 1), [1, 1, 1, 1, 1, 1, 1, 1, 1])

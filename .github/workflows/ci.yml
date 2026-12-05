@@ -293,6 +293,16 @@ jobs:
       - name: the extended census table of run 18 (x9k; experiments/census-extended/README.md, not counted), rebuilt from its committed inputs (curves, the Magma transcript, routes) and compared with the committed table and files, then 19 forged inputs that must be refused (pure Python, no Magma, no PARI; seconds)
         shell: bash
         run: python3 -I -B experiments/census-extended/build_table.py && python3 -I -B experiments/census-extended/build_table.py --negative
+      - name: the results index of release 0.8.5 (INDEX; docs/RESULTS_INDEX.md), the generated Lean theorem lists compared with the Lean sources, the search's controls, and the tally of the 1977 line certificates of experiments/genus1_classification/run_1977/ with its negative controls (pure Python; seconds)
+        shell: bash
+        run: |
+          set -e -o pipefail
+          python3 -I -B scripts/lean_theorems.py --check
+          python3 -I -B scripts/lean_theorems.py --root lean_rank/LeanRank --check
+          python3 -I -B scripts/lean_theorems.py --selftest
+          python3 -I -B scripts/find_result.py --selftest
+          python3 -I -B experiments/genus1_classification/run_1977/check_certs_1977.py
+          python3 -I -B experiments/genus1_classification/run_1977/check_certs_1977.py --negative
       - name: transcript checkers, counts, and a small rerun of each descent program
         shell: bash
         run: |

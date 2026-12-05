@@ -1,0 +1,21 @@
+Written by an AI model (h1), not read by a person.
+p5_genera.py: components of pi^{-1}(l) over the 13 special lines (first principles; plain Python).
+cell (-1, -1)  forms 8  b = 5  r = 4 (rank = brute force)  components   8  genus 5   branch points: (1, 1, 0):(-1,0)(-1,1); (1, 0, 1):(0,-1)(1,-1); (0, 1, -1):(0,0)(1,1); (1, 2, -1):(0,1); (1, -1, 2):(1,0)
+cell (-1, 0)   forms 8  b = 6  r = 5 (rank = brute force)  components   4  genus 17   branch points: (1, 1, 0):(-1,-1)(-1,1); (1, 1, 1):(0,-1); (0, 0, 1):(0,0)(1,0); (1, 1, -1):(0,1); (1, 1, 2):(1,-1); (1, 1, -2):(1,1)
+cell (-1, 1)   forms 8  b = 5  r = 4 (rank = brute force)  components   8  genus 5   branch points: (1, 1, 0):(-1,-1)(-1,0); (1, 2, 1):(0,-1); (0, 1, 1):(0,0)(1,-1); (1, 0, -1):(0,1)(1,1); (1, -1, -2):(1,0)
+cell (0, -1)   forms 8  b = 6  r = 5 (rank = brute force)  components   4  genus 17   branch points: (1, 0, 1):(-1,-1)(1,-1); (1, 1, 1):(-1,0); (1, 2, 1):(-1,1); (0, 1, 0):(0,0)(0,1); (1, -1, 1):(1,0); (1, -2, 1):(1,1)
+cell (0, 0)    forms 8  b = 4  r = 3 (rank = brute force)  components  16  genus 1   branch points: (0, 1, -1):(-1,-1)(1,1); (0, 0, 1):(-1,0)(1,0); (0, 1, 1):(-1,1)(1,-1); (0, 1, 0):(0,-1)(0,1)
+cell (0, 1)    forms 8  b = 6  r = 5 (rank = brute force)  components   4  genus 17   branch points: (1, 2, -1):(-1,-1); (1, 1, -1):(-1,0); (1, 0, -1):(-1,1)(1,1); (0, 1, 0):(0,-1)(0,0); (1, -2, -1):(1,-1); (1, -1, -1):(1,0)
+cell (1, -1)   forms 8  b = 5  r = 4 (rank = brute force)  components   8  genus 5   branch points: (1, 0, 1):(-1,-1)(0,-1); (1, 1, 2):(-1,0); (0, 1, 1):(-1,1)(0,0); (1, -2, -1):(0,1); (1, -1, 0):(1,0)(1,1)
+cell (1, 0)    forms 8  b = 6  r = 5 (rank = brute force)  components   4  genus 17   branch points: (1, -1, 2):(-1,-1); (0, 0, 1):(-1,0)(0,0); (1, -1, -2):(-1,1); (1, -1, 1):(0,-1); (1, -1, -1):(0,1); (1, -1, 0):(1,-1)(1,1)
+cell (1, 1)    forms 8  b = 5  r = 4 (rank = brute force)  components   8  genus 5   branch points: (0, 1, -1):(-1,-1)(0,0); (1, 1, -2):(-1,0); (1, 0, -1):(-1,1)(0,1); (1, -2, 1):(0,-1); (1, -1, 0):(1,-1)(1,0)
+alpha=0        forms 9  b = 3  r = 2 (rank = brute force)  components  64  genus 0   branch points: (1, 0, 1):(-1,-1)(0,-1)(1,-1); (0, 0, 1):(-1,0)(0,0)(1,0); (1, 0, -1):(-1,1)(0,1)(1,1)
+beta=0         forms 9  b = 3  r = 2 (rank = brute force)  components  64  genus 0   branch points: (1, 1, 0):(-1,-1)(-1,0)(-1,1); (0, 1, 0):(0,-1)(0,0)(0,1); (1, -1, 0):(1,-1)(1,0)(1,1)
+alpha=beta     forms 9  b = 5  r = 4 (rank = brute force)  components  16  genus 5   branch points: (2, 1, 1):(-1,-1); (1, 1, 1):(-1,0)(0,-1); (0, 1, 1):(-1,1)(0,0)(1,-1); (1, -1, -1):(0,1)(1,0); (2, -1, -1):(1,1)
+alpha=-beta    forms 9  b = 5  r = 4 (rank = brute force)  components  16  genus 5   branch points: (0, 1, -1):(-1,-1)(0,0)(1,1); (1, 1, -1):(-1,0)(0,1); (2, 1, -1):(-1,1); (1, -1, 1):(0,-1)(1,0); (2, -1, 1):(1,-1)
+genus 1 only over: ['cell (0, 0)'] components: 16
+genus 0 only over: ['alpha=0', 'beta=0'] components: 128
+control: G1E control E + 2 alpha + 5 beta = 0 (through one double point): b = 8 r = 7 components 2 genus 129
+control: general line E + 2 alpha + 7 beta = 0: b = 9 r = 8 components 1 genus 321
+conics over alpha = 0, beta = 0 (64 + 64, on V, over the line, pairwise distinct): True
+identical to G1E special_lines.txt for all 13 lines: True

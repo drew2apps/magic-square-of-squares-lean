@@ -1,0 +1,22 @@
+Written by an AI model (g2), not read by a person. Output of genus_bound.py.
+control gam=0 (G1-B): last surviving d = 152  D(S1), S1=0..12: [4, 5, 6, 7, 7, 8, 9, 10, 11, 12, 12, 13, 14]
+g = 2, r = 0 (gam = 1): last surviving d (lattice scan to 400) = 292; with S1 = 0: d <= 11
+g = 2, r = 1 (gam = 1/2): last surviving d (lattice scan to 400) = 222; with S1 = 0: d <= 7
+g = 2, r = 2 (gam = 1/4): last surviving d (lattice scan to 400) = 187; with S1 = 0: d <= 6
+g = 2, r = 3 (gam = 1/8): last surviving d (lattice scan to 400) = 169; with S1 = 0: d <= 5
+g = 3, r = 0 (gam = 2): last surviving d (lattice scan to 400) = 400; with S1 = 0: d <= 18
+g = 3, r = 1 (gam = 1): last surviving d (lattice scan to 400) = 292; with S1 = 0: d <= 11
+g = 3, r = 2 (gam = 1/2): last surviving d (lattice scan to 400) = 222; with S1 = 0: d <= 7
+g = 3, r = 3 (gam = 1/4): last surviving d (lattice scan to 400) = 187; with S1 = 0: d <= 6
+g = 4, r = 0 (gam = 3): last surviving d (lattice scan to 400) = 400; with S1 = 0: d <= 24
+g = 4, r = 1 (gam = 3/2): last surviving d (lattice scan to 400) = 366; with S1 = 0: d <= 14
+g = 4, r = 2 (gam = 3/4): last surviving d (lattice scan to 400) = 257; with S1 = 0: d <= 9
+g = 4, r = 3 (gam = 3/8): last surviving d (lattice scan to 400) = 204; with S1 = 0: d <= 7
+g = 5, r = 0 (gam = 4): last surviving d (lattice scan to 400) = 400; with S1 = 0: d <= 31
+g = 5, r = 1 (gam = 2): last surviving d (lattice scan to 400) = 400; with S1 = 0: d <= 18
+g = 5, r = 2 (gam = 1): last surviving d (lattice scan to 400) = 292; with S1 = 0: d <= 11
+g = 5, r = 3 (gam = 1/2): last surviving d (lattice scan to 400) = 222; with S1 = 0: d <= 7
+g = 6, r = 0 (gam = 5): last surviving d (lattice scan to 400) = 400; with S1 = 0: d <= 38
+g = 6, r = 1 (gam = 5/2): last surviving d (lattice scan to 400) = 400; with S1 = 0: d <= 21
+g = 6, r = 2 (gam = 5/4): last surviving d (lattice scan to 400) = 328; with S1 = 0: d <= 12
+g = 6, r = 3 (gam = 5/8): last surviving d (lattice scan to 400) = 239; with S1 = 0: d <= 8

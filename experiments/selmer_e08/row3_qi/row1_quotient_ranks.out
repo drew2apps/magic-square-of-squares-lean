@@ -1,0 +1,66 @@
+# Written by an AI model (Claude); not read by a person. Output of one program.
+t0 1 ['t1', 't1b', 't2'] rank bound 4
+t0 1 ['t1', 't1b', 't2b'] rank bound 4
+t0 1 ['t1', 't1b', 't3'] rank bound 1
+t0 1 ['t1', 't1b', 't3b'] rank bound 1
+t0 1 ['t1', 't2', 't2b'] rank bound 3
+t0 1 ['t1', 't2', 't3'] rank bound 7
+t0 1 ['t1', 't2', 't3b'] rank bound 9
+t0 1 ['t1', 't2b', 't3'] rank bound 5
+t0 1 ['t1', 't2b', 't3b'] rank bound 5
+t0 1 ['t1', 't3', 't3b'] rank bound 2
+t0 1 ['t1b', 't2', 't2b'] rank bound 3
+t0 1 ['t1b', 't2', 't3'] rank bound 5
+t0 1 ['t1b', 't2', 't3b'] rank bound 5
+t0 1 ['t1b', 't2b', 't3'] rank bound 9
+t0 1 ['t1b', 't2b', 't3b'] rank bound 7
+t0 1 ['t1b', 't3', 't3b'] rank bound 2
+t0 1 ['t2', 't2b', 't3'] rank bound 6
+t0 1 ['t2', 't2b', 't3b'] rank bound 6
+t0 1 ['t2', 't3', 't3b'] rank bound 8
+t0 1 ['t2b', 't3', 't3b'] rank bound 8
+t0 1 ['t1', 't1b', 't2', 't3'] rank bound 2
+t0 1 ['t1', 't1b', 't2', 't3b'] rank bound 4
+t0 1 ['t1', 't1b', 't2b', 't3'] rank bound 4
+t0 1 ['t1', 't1b', 't2b', 't3b'] rank bound 2
+t0 1 ['t1', 't2', 't2b', 't3'] rank bound 7
+t0 1 ['t1', 't2', 't2b', 't3b'] rank bound 8
+t0 1 ['t1', 't2', 't3', 't3b'] rank bound 3
+t0 1 ['t1', 't2b', 't3', 't3b'] rank bound 3
+t0 1 ['t1b', 't2', 't2b', 't3'] rank bound 8
+t0 1 ['t1b', 't2', 't2b', 't3b'] rank bound 7
+t0 1 ['t1b', 't2', 't3', 't3b'] rank bound 3
+t0 1 ['t1b', 't2b', 't3', 't3b'] rank bound 3
+t0 -1 ['t1', 't1b', 't2'] rank bound 4
+t0 -1 ['t1', 't1b', 't2b'] rank bound 4
+t0 -1 ['t1', 't1b', 't3'] rank bound 3
+t0 -1 ['t1', 't1b', 't3b'] rank bound 3
+t0 -1 ['t1', 't2', 't2b'] rank bound 3
+t0 -1 ['t1', 't2', 't3'] rank bound 4
+t0 -1 ['t1', 't2', 't3b'] rank bound 6
+t0 -1 ['t1', 't2b', 't3'] rank bound 8
+t0 -1 ['t1', 't2b', 't3b'] rank bound 6
+t0 -1 ['t1', 't3', 't3b'] rank bound 2
+t0 -1 ['t1b', 't2', 't2b'] rank bound 3
+t0 -1 ['t1b', 't2', 't3'] rank bound 6
+t0 -1 ['t1b', 't2', 't3b'] rank bound 8
+t0 -1 ['t1b', 't2b', 't3'] rank bound 6
+t0 -1 ['t1b', 't2b', 't3b'] rank bound 4
+t0 -1 ['t1b', 't3', 't3b'] rank bound 2
+t0 -1 ['t2', 't2b', 't3'] rank bound 2
+t0 -1 ['t2', 't2b', 't3b'] rank bound 2
+t0 -1 ['t2', 't3', 't3b'] rank bound 8
+t0 -1 ['t2b', 't3', 't3b'] rank bound 8
+t0 -1 ['t1', 't1b', 't2', 't3'] rank bound 2
+t0 -1 ['t1', 't1b', 't2', 't3b'] rank bound 2
+t0 -1 ['t1', 't1b', 't2b', 't3'] rank bound 2
+t0 -1 ['t1', 't1b', 't2b', 't3b'] rank bound 2
+t0 -1 ['t1', 't2', 't2b', 't3'] rank bound 7
+t0 -1 ['t1', 't2', 't2b', 't3b'] rank bound 8
+t0 -1 ['t1', 't2', 't3', 't3b'] rank bound 3
+t0 -1 ['t1', 't2b', 't3', 't3b'] rank bound 3
+t0 -1 ['t1b', 't2', 't2b', 't3'] rank bound 8
+t0 -1 ['t1b', 't2', 't2b', 't3b'] rank bound 7
+t0 -1 ['t1b', 't2', 't3', 't3b'] rank bound 3
+t0 -1 ['t1b', 't2b', 't3', 't3b'] rank bound 3
+best: [(1, 1, ['t1', 't1b', 't3']), (1, 1, ['t1', 't1b', 't3b']), (2, 1, ['t1', 't3', 't3b']), (2, 1, ['t1b', 't3', 't3b']), (2, 1, ['t1', 't1b', 't2', 't3']), (2, 1, ['t1', 't1b', 't2b', 't3b'])]

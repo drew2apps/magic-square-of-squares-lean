@@ -1,0 +1,4 @@
+Verbatim answer to ms_5.m (Magma 2.29-10, 4.910 s), 4 Dec 2026, inside the lease:
+Hyperelliptic Curve defined by y^2 + (x^3 + x)*y = 5970985551983256*x^6 - 11673676320793308*x^5 + 21102350319383412*x^4 - 29582830681580700*x^3 + 24291743982817056*x^2 - 17909154360787392*x + 9160379215416900 over Rational Field
+#Sel2 512 time 4.820
+Runtime error in 'TwoTorsionSubgroup': TwoTorsionSubgroup requires a curve in the form y^2 = f(x).

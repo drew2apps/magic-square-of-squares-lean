@@ -1,0 +1,40 @@
+# Written by an AI model (Claude); not read by a person. Output of one program.
+j 1 affine dim 11
+j 2 affine dim 11
+j 3 affine dim 11
+p 5 local image size 54 of 4096
+p 13 local image size 58 of 4096
+p 17 local image size 56 of 4096
+p 29 local image size 56 of 4096
+p 37 local image size 56 of 4096
+p 769 local image size 64 of 4096
+p 3617 local image size 56 of 4096
+p 13477 local image size 88 of 4096
+p 18713 local image size 56 of 4096
+q 3 inert local image size 4 of 64
+q 7 inert local image size 4 of 64
+q 11 inert local image size 4 of 64
+2-adic local image size 36 of 4096
+j 1 distinct local signatures 2048
+j 2 distinct local signatures 2048
+j 3 distinct local signatures 2048
+surviving (j1,j2) signature pairs: 4
+SURVSIG [340, 260, 1285, 1105, 497, 1365, 85, 340, 3925, 1156, 0, 1028, 2072]
+SURVSIG [260, 260, 1445, 1025, 417, 1365, 85, 340, 3925, 1156, 0, 1028, 2072]
+SURVSIG [1105, 257, 1285, 340, 1268, 1365, 3925, 337, 85, 1156, 0, 1028, 2329]
+SURVSIG [1025, 257, 1445, 260, 1188, 1365, 3925, 337, 85, 1156, 0, 1028, 2329]
+class (2, 1, 2) refined candidates surviving split-prime local conditions: 4
+known point in local image at 5 : True
+known point in local image at 13 : True
+known point in local image at 17 : True
+known point in local image at 29 : True
+known point in local image at 37 : True
+known point in local image at 769 : True
+known point in local image at 3617 : True
+known point in local image at 13477 : True
+known point in local image at 18713 : True
+known point in local image at 3 : True
+known point in local image at 7 : True
+known point in local image at 11 : True
+known point in local image at 2 : True
+POINTSIG [1025, 257, 1445, 260, 1188, 1365, 3925, 337, 85, 1156, 0, 1028, 2329]

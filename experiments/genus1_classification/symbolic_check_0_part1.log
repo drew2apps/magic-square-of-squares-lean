@@ -1,0 +1,9 @@
+rows (generic line, mod q): 2 s; terms of N_1: 70302
+minor M_0 over F_q[x, c, u]: degrees (233, 189, 71), 2110049 terms, 9 s
+  x=0          generic support outside the reference region (per centre): [0]; content 12 attained: True (16 s)
+  x=1          generic support outside the reference region (per centre): [0]; content 3 attained: True (43 s)
+  x=-1         generic support outside the reference region (per centre): [0]; content 3 attained: True (70 s)
+  y=0          generic support outside the reference region (per centre): [0]; content 12 attained: True (621 s)
+  y=1          generic support outside the reference region (per centre): [0]; content 3 attained: True (1161 s)
+  y=-1         generic support outside the reference region (per centre): [0]; content 3 attained: True (1690 s)
+  x+y=0        generic support outside the reference region (per centre): [0, 0]; content 3 attained: True (2773 s)

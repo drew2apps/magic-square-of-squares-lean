@@ -1,0 +1,101 @@
+  d^3 dG_V/dd = -3*c*(3*c*d - 8*c*gam + 8*d*gam)/4
+  d^3 dG_Z/dd = 3*c*(c*d*sigma - 6*c*d + 16*c*gam - 16*d*gam)/8
+  d^3 dG_Z1/dd = -3*c*(3*c*d - 8*c*gam + 8*d*gam)/4
+  (each is -c^2 * (positive for sigma <= 3) * d - 6 gam c (d - c): <= 0 for d >= c >= 0)
+Written by an AI model (g2), not read by a person. Output of genus_cert.py.
+g = 1, r = 0, gam = 0: certificate at d0 = 164: OK
+    F_Z  c = 2907/1000 sigma in [0, 3941/4000]  max G = -6.835e-04
+    F_Z  c = 11/5      sigma in [3941/4000, 1137/1000]  max G = -1.308e-04
+    F_Z1 c = 15683/5000 sigma in [1137/1000, 11999/4000]  max G = -9.028e-03
+    F_Z1 c = 563/125   sigma in [11999/4000, 3]  max G = -6.872e+00
+    exact lattice scan d in [147, 163]: survivors [147, 148, 149, 150, 151, 152]
+  => BOUND: genus 1, deg(C->Gamma~) = 2^0: plane degree d <= 152
+g = 2, r = 0, gam = 1: certificate at d0 = 304: OK
+    F_Z  c = 366/125   sigma in [0, 3891/4000]  max G = -5.723e-04
+    F_Z  c = 1107/500  sigma in [3891/4000, 9/8]  max G = -2.396e-05
+    F_Z1 c = 3151/1000 sigma in [9/8, 11991/4000]  max G = -2.410e-03
+    F_Z1 c = 563/125   sigma in [11991/4000, 3]  max G = -6.899e+00
+    exact lattice scan d in [287, 303]: survivors [287, 288, 289, 290, 291, 292]
+  => BOUND: genus 2, deg(C->Gamma~) = 2^0: plane degree d <= 292
+g = 2, r = 1, gam = 1/2: certificate at d0 = 234: OK
+    F_Z  c = 14619/5000 sigma in [0, 3901/4000]  max G = -2.432e-03
+    F_Z  c = 2207/1000 sigma in [3901/4000, 4517/4000]  max G = -2.027e-04
+    F_Z1 c = 1573/500  sigma in [4517/4000, 5999/2000]  max G = -4.778e-03
+    F_Z1 c = 563/125   sigma in [5999/2000, 3]  max G = -6.896e+00
+    exact lattice scan d in [217, 233]: survivors [217, 218, 219, 220, 221, 222]
+  => BOUND: genus 2, deg(C->Gamma~) = 2^1: plane degree d <= 222
+g = 2, r = 2, gam = 1/4: certificate at d0 = 199: OK
+    F_Z  c = 1457/500  sigma in [0, 3921/4000]  max G = -1.839e-03
+    F_Z  c = 11041/5000 sigma in [3921/4000, 4529/4000]  max G = -6.978e-05
+    F_Z1 c = 1571/500  sigma in [4529/4000, 3]  max G = -6.420e-03
+    exact lattice scan d in [182, 198]: survivors [182, 183, 184, 185, 186, 187]
+  => BOUND: genus 2, deg(C->Gamma~) = 2^2: plane degree d <= 187
+g = 2, r = 3, gam = 1/8: certificate at d0 = 181: OK
+    F_Z  c = 729/250   sigma in [0, 3921/4000]  max G = -2.248e-03
+    F_Z  c = 11037/5000 sigma in [3921/4000, 567/500]  max G = -2.848e-04
+    F_Z1 c = 3139/1000 sigma in [567/500, 11997/4000]  max G = -6.986e-03
+    F_Z1 c = 563/125   sigma in [11997/4000, 3]  max G = -6.876e+00
+    exact lattice scan d in [164, 180]: survivors [164, 165, 166, 167, 168, 169]
+  => BOUND: genus 2, deg(C->Gamma~) = 2^3: plane degree d <= 169
+g = 3, r = 0, gam = 2: certificate at d0 = 449: OK
+    F_Z  c = 14683/5000 sigma in [0, 3871/4000]  max G = -2.098e-03
+    F_Z  c = 11107/5000 sigma in [3871/4000, 4483/4000]  max G = -3.340e-04
+    F_Z1 c = 15787/5000 sigma in [4483/4000, 5997/2000]  max G = -1.534e-03
+    F_Z1 c = 563/125   sigma in [5997/2000, 3]  max G = -6.921e+00
+    exact lattice scan d in [432, 448]: survivors [432, 433, 434, 435, 436, 437]
+  => BOUND: genus 3, deg(C->Gamma~) = 2^0: plane degree d <= 437
+g = 3, r = 1, gam = 1: certificate at d0 = 304: OK
+    F_Z  c = 366/125   sigma in [0, 3891/4000]  max G = -5.723e-04
+    F_Z  c = 1107/500  sigma in [3891/4000, 9/8]  max G = -2.396e-05
+    F_Z1 c = 3151/1000 sigma in [9/8, 11991/4000]  max G = -2.410e-03
+    F_Z1 c = 563/125   sigma in [11991/4000, 3]  max G = -6.899e+00
+    exact lattice scan d in [287, 303]: survivors [287, 288, 289, 290, 291, 292]
+  => BOUND: genus 3, deg(C->Gamma~) = 2^1: plane degree d <= 292
+g = 3, r = 2, gam = 1/2: certificate at d0 = 234: OK
+    F_Z  c = 14619/5000 sigma in [0, 3901/4000]  max G = -2.432e-03
+    F_Z  c = 2207/1000 sigma in [3901/4000, 4517/4000]  max G = -2.027e-04
+    F_Z1 c = 1573/500  sigma in [4517/4000, 5999/2000]  max G = -4.778e-03
+    F_Z1 c = 563/125   sigma in [5999/2000, 3]  max G = -6.896e+00
+    exact lattice scan d in [217, 233]: survivors [217, 218, 219, 220, 221, 222]
+  => BOUND: genus 3, deg(C->Gamma~) = 2^2: plane degree d <= 222
+g = 3, r = 3, gam = 1/4: certificate at d0 = 199: OK
+    F_Z  c = 1457/500  sigma in [0, 3921/4000]  max G = -1.839e-03
+    F_Z  c = 11041/5000 sigma in [3921/4000, 4529/4000]  max G = -6.978e-05
+    F_Z1 c = 1571/500  sigma in [4529/4000, 3]  max G = -6.420e-03
+    exact lattice scan d in [182, 198]: survivors [182, 183, 184, 185, 186, 187]
+  => BOUND: genus 3, deg(C->Gamma~) = 2^3: plane degree d <= 187
+g = 4, r = 0, gam = 3: certificate at d0 = 590: OK
+    F_Z  c = 587/200   sigma in [0, 3871/4000]  max G = -7.559e-04
+    F_Z  c = 11109/5000 sigma in [3871/4000, 179/160]  max G = -2.103e-06
+    F_Z1 c = 15801/5000 sigma in [179/160, 2999/1000]  max G = -2.828e-04
+    F_Z1 c = 563/125   sigma in [2999/1000, 3]  max G = -6.931e+00
+    exact lattice scan d in [573, 589]: survivors [573, 574, 575, 576, 577, 578]
+  => BOUND: genus 4, deg(C->Gamma~) = 2^0: plane degree d <= 578
+g = 4, r = 1, gam = 3/2: certificate at d0 = 378: OK
+    F_Z  c = 1467/500  sigma in [0, 3881/4000]  max G = -2.466e-04
+    F_Z  c = 1107/500  sigma in [3881/4000, 1123/1000]  max G = -8.426e-05
+    F_Z1 c = 7889/2500 sigma in [1123/1000, 11993/4000]  max G = -2.748e-03
+    F_Z1 c = 563/125   sigma in [11993/4000, 3]  max G = -6.913e+00
+    exact lattice scan d in [361, 377]: survivors [361, 362, 363, 364, 365, 366]
+  => BOUND: genus 4, deg(C->Gamma~) = 2^1: plane degree d <= 366
+g = 4, r = 2, gam = 3/4: certificate at d0 = 269: OK
+    F_Z  c = 2921/1000 sigma in [0, 3901/4000]  max G = -1.985e-03
+    F_Z  c = 2207/1000 sigma in [3901/4000, 1127/1000]  max G = -2.514e-04
+    F_Z1 c = 3149/1000 sigma in [1127/1000, 11999/4000]  max G = -3.535e-03
+    F_Z1 c = 563/125   sigma in [11999/4000, 3]  max G = -6.906e+00
+    exact lattice scan d in [252, 268]: survivors [252, 253, 254, 255, 256, 257]
+  => BOUND: genus 4, deg(C->Gamma~) = 2^2: plane degree d <= 257
+g = 4, r = 3, gam = 3/8: certificate at d0 = 216: OK
+    F_Z  c = 7303/2500 sigma in [0, 3911/4000]  max G = -1.150e-04
+    F_Z  c = 2207/1000 sigma in [3911/4000, 2261/2000]  max G = -2.651e-04
+    F_Z1 c = 15719/5000 sigma in [2261/2000, 11993/4000]  max G = -5.143e-03
+    F_Z1 c = 563/125   sigma in [11993/4000, 3]  max G = -6.883e+00
+    exact lattice scan d in [199, 215]: survivors [199, 200, 201, 202, 203, 204]
+  => BOUND: genus 4, deg(C->Gamma~) = 2^3: plane degree d <= 204
+g = 5, r = 0, gam = 4: certificate at d0 = 735: OK
+    F_Z  c = 1471/500  sigma in [0, 3861/4000]  max G = -3.874e-04
+    F_Z  c = 2221/1000 sigma in [3861/4000, 447/400]  max G = -4.029e-04
+    F_Z1 c = 3953/1250 sigma in [447/400, 11991/4000]  max G = -2.274e-04
+    F_Z1 c = 563/125   sigma in [11991/4000, 3]  max G = -6.929e+00
+    exact lattice scan d in [718, 734]: survivors [718, 719, 720, 721, 722, 723]
+  => BOUND: genus 5, deg(C->Gamma~) = 2^0: plane degree d <= 723

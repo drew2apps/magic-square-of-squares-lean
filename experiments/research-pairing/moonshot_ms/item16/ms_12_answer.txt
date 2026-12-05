@@ -1,0 +1,39 @@
+Written by an AI model (ms), not read by a person. Output of the script named in MS.md section 16.
+Verbatim answer to ms_12.m (Magma calculator 2.29-10, 60.61 s wall; XML entities unescaped, one <line> per line):
+<warning>An error occurred. See the output for details.</warning><warning>The computation exceeded the time limit and so was terminated prematurely.</warning>
+
+>> scentRankBound:", TwoPowerIsogenyDescentRankBound(E), "time", Cputime(t0);
+                                                    ^
+Runtime error in 'TwoPowerIsogenyDescentRankBound': Curve has more than one
+2-torsion point, so a point must be specified (as the second argument)
+
+11165 7548 E_0L MordellWeilShaInformation:
+
+Using model [ 0, -1, 0, -1971634419972414358529709730797441,
+-1622692303153554227238329636302591139687810028159 ]
+Torsion Subgroup = Z/2 x Z/2
+The 2-Selmer group has rank 7
+New point of infinite order (x = 46580017846438979)
+New point of infinite order (x = 77107486029559705853/1156)
+New point of infinite order (x = -10996428601587280)
+After 2-descent:
+    3 <= Rank(E) <= 5
+    Sha(E)[2] <= (Z/2)^2
+(Searched up to height 10000 on the 2-coverings.)
+The Cassels-Tate pairing on Sel(2,E)/E[2] is
+    [0 0 0 0 0]
+    [0 0 0 0 0]
+    [0 0 0 0 0]
+    [0 0 0 0 0]
+    [0 0 0 0 0]
+After using Cassels-Tate:
+    3 <= Rank(E) <= 5
+    Sha(E)[4] <= (Z/4)^2
+
+WARNING
+Class group unconditional proof is expensive.
+Hint: to obtain class group proven under GRH, input
+> SetClassGroupBounds("GRH");
+before starting the current calculation.
+
+(then the 60 s limit)

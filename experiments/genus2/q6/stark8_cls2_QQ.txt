@@ -1,0 +1,15 @@
+K0 = [(-1, -1), (-1, 0), (-1, 1), (0, -1), (0, 0), (0, 1), (1, -1), (1, 1)] pairs [((-1, -1), (1, 1)), ((-1, 1), (1, -1)), ((0, -1), (0, 1))] lone [(-1, 0)] extra relations 2 field Rational Field
+  root pattern 1111 case 0: 9^3 systems, unit 720, survivors 9 [(((0, 0, 1, 1), (0, 0, 1, 1), (0, 0, 1, 1)), 2), (((0, 0, 1, 2), (0, 0, 1, 2), (0, 0, 1, 2)), 2), (((0, 0, 1, 3), (0, 0, 1, 3), (0, 0, 1, 3)), 2)]  (8 s)
+  root pattern 211 case 0: 4^3 systems, unit 60, survivors 4 [(((0, 0, 0, 0), (0, 0, 0, 0), (0, 0, 0, 0)), 1), (((0, 0, 0, 1), (0, 0, 0, 1), (0, 0, 0, 1)), 1), (((0, 0, 0, 2), (0, 0, 0, 2), (0, 0, 0, 2)), 1)]  (8 s)
+  root pattern 22 case 0: 2^3 systems, unit 8, survivors 0 []  (8 s)
+  root pattern 22 case 1: 2^3 systems, unit 8, survivors 0 []  (8 s)
+  root pattern 22 case 3: 2^3 systems, unit 8, survivors 0 []  (8 s)
+  root pattern 22 case 4: 2^3 systems, unit 8, survivors 0 []  (8 s)
+  root pattern 31 case 0: 1^3 systems, unit 1, survivors 0 []  (8 s)
+  root pattern 31 case 2: 1^3 systems, unit 1, survivors 0 []  (8 s)
+  root pattern 31 case 3: 1^3 systems, unit 1, survivors 0 []  (8 s)
+  root pattern 31 case 4: 1^3 systems, unit 1, survivors 0 []  (8 s)
+  root pattern 4 case 0: 0^3 systems, unit 0, survivors 0 []  (8 s)
+INSPECTION: 13 survivors, 0 without a repeated sub-multiset
+RESULT: 0 candidate genuine solutions []
+  configs [20]

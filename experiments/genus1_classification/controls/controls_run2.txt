@@ -1,0 +1,55 @@
+== -1 0 --force
+line y = -1 x + 0, p = 67108763, tensors pp
+  general position problems: ['slope -1 is the slope of special lines', 'L is parallel to (or is) a special line', 'two special points coincide (L passes through a point of two special lines)']
+VERDICT: FAIL (a minor combination vanishes identically on the slice: Z contains the slice)
+== 1 0 --force
+line y = 1 x + 0, p = 67108763, tensors pp
+  x=0          exact lower bounds (R01, R02):   9230   9230   mod-p gcd order: None
+  y=0          exact lower bounds (R01, R02):   9230   9230   mod-p gcd order: None
+  x=1          exact lower bounds (R01, R02):   8662   8662   mod-p gcd order: None
+  y=1          exact lower bounds (R01, R02):   8662   8662   mod-p gcd order: None
+  x=-1         exact lower bounds (R01, R02):   8662   8662   mod-p gcd order: None
+  y=-1         exact lower bounds (R01, R02):   8662   8662   mod-p gcd order: None
+  x+y=0        exact lower bounds (R01, R02):   9230   9230   mod-p gcd order: None
+  x+y=2        exact lower bounds (R01, R02):   8662   8662   mod-p gcd order: None
+  x+y=-2       exact lower bounds (R01, R02):   8662   8662   mod-p gcd order: None
+  inf          exact lower bounds (R01, R02):      0      0   mod-p gcd order: None
+  sum of lower bounds 79662; mod-p homogeneous gcd degree D_p = None; non-special part of the mod-p gcd: degree None 
+  times: exact 1.5 s, mod-p resultants 17.2 s, total 19.9 s
+  general position problems: ['slope 1 is the slope of special lines', 'L is parallel to (or is) a special line', 'two special points coincide (L passes through a point of two special lines)']
+VERDICT: FAIL (a resultant vanishes identically mod p)
+== 3 0 --force
+line y = 3 x + 0, p = 67108763, tensors pp
+  x=0          exact lower bounds (R01, R02):   9230   9230   mod-p gcd order: 9320
+  y=0          exact lower bounds (R01, R02):   9230   9230   mod-p gcd order: 0
+  x=1          exact lower bounds (R01, R02):   2606   2606   mod-p gcd order: 2608
+  y=1          exact lower bounds (R01, R02):   2539   2539   mod-p gcd order: 2539
+  x=-1         exact lower bounds (R01, R02):   2606   2606   mod-p gcd order: 2608
+  y=-1         exact lower bounds (R01, R02):   2539   2539   mod-p gcd order: 2539
+  x+y=0        exact lower bounds (R01, R02):   9242   9242   mod-p gcd order: 0
+  x+y=2        exact lower bounds (R01, R02):   2809   2809   mod-p gcd order: 2809
+  x+y=-2       exact lower bounds (R01, R02):   2809   2809   mod-p gcd order: 2809
+  alpha=0      exact lower bounds (R01, R02):   9242   9242   mod-p gcd order: 0
+  alpha=beta   exact lower bounds (R01, R02):   2607   2607   mod-p gcd order: 0
+  alpha=-beta  exact lower bounds (R01, R02):   2607   2607   mod-p gcd order: 0
+  inf          exact lower bounds (R01, R02):   2922   2922   mod-p gcd order: 2922
+  sum of lower bounds 60988; mod-p homogeneous gcd degree D_p = 28154; non-special part of the mod-p gcd: degree 0 
+  times: exact 2.8 s, mod-p resultants 17.5 s, total 25.8 s
+  general position problems: ['two special points coincide (L passes through a point of two special lines)']
+VERDICT: ERROR (lower bound exceeds the mod-p upper bound: a bug)
+== -1 1 --force
+line y = -1 x + 1, p = 67108763, tensors pp
+  x=0          exact lower bounds (R01, R02):   5125   5125   mod-p gcd order: 5390
+  y=0          exact lower bounds (R01, R02):   5125   5125   mod-p gcd order: 5390
+  x=1          exact lower bounds (R01, R02):   5377   5377   mod-p gcd order: 0
+  y=1          exact lower bounds (R01, R02):   5377   5377   mod-p gcd order: 0
+  x=-1         exact lower bounds (R01, R02):   2539   2539   mod-p gcd order: 2539
+  y=-1         exact lower bounds (R01, R02):   2539   2539   mod-p gcd order: 2539
+  alpha=0      exact lower bounds (R01, R02):    295    295   mod-p gcd order: 295
+  alpha=beta   exact lower bounds (R01, R02):      5      5   mod-p gcd order: 5
+  alpha=-beta  exact lower bounds (R01, R02):      5      5   mod-p gcd order: 5
+  inf          exact lower bounds (R01, R02):  11869  11869   mod-p gcd order: 11947
+  sum of lower bounds 38256; mod-p homogeneous gcd degree D_p = 28110; non-special part of the mod-p gcd: degree 0 
+  times: exact 4.3 s, mod-p resultants 17.3 s, total 23.8 s
+  general position problems: ['slope -1 is the slope of special lines', 'L is parallel to (or is) a special line', 'two special points coincide (L passes through a point of two special lines)']
+VERDICT: ERROR (lower bound exceeds the mod-p upper bound: a bug)

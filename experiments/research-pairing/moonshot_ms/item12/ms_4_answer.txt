@@ -1,0 +1,6 @@
+Verbatim (abridged only by removing XML tags' line breaks) answer to ms_4.m, 4 Dec 2026, Magma 2.29-10, time 21.079 s:
+warnings: "The computation exceeded the memory limit and so was terminated prematurely." (twice)
+results: Current total memory usage: 296.1MB, failed memory request: 108.1MB / System Error: User memory limit has been reached /
+Runtime error: Variable 'r' has not been initialized /
+row (12204,9853) points (bound 300): {@ (1 : -309088610 : 0), (1 : 309088610 : 0), (-1 : -1383856180 : 1), (-1 : 1383856180 : 1), (0 : -382839480 : 1), (0 : 382839480 : 1), (1 : -147501740 : 1), (1 : 147501740 : 1) @}
+(same memory error) row (13899,1180) points (bound 300): {@ (1 : -32919640 : 0), (1 : 32919640 : 0), (-1 : -841347884 : 1), (-1 : 841347884 : 1), (0 : -387754302 : 1), (0 : 387754302 : 1), (1 : -709669324 : 1), (1 : 709669324 : 1) @}

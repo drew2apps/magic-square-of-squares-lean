@@ -1,0 +1,9 @@
+K0 = [(-1, -1), (-1, 0), (0, -1), (0, 0), (0, 1), (1, 0), (1, 1)] pairs [((-1, -1), (1, 1)), ((-1, 0), (1, 0)), ((0, -1), (0, 1))] lone [] extra relations 1 field Rational Field
+  root pattern 1111 case 0: 9^3 systems, unit 720, survivors 9 [(((0, 0, 1, 1), (0, 0, 1, 1), (0, 0, 1, 1)), 2), (((0, 0, 1, 2), (0, 0, 1, 2), (0, 0, 1, 2)), 2), (((0, 0, 1, 3), (0, 0, 1, 3), (0, 0, 1, 3)), 2)]  (1 s)
+  root pattern 211 case 0: 4^3 systems, unit 60, survivors 4 [(((0, 0, 0, 0), (0, 0, 0, 0), (0, 0, 0, 0)), 0), (((0, 0, 0, 1), (0, 0, 0, 1), (0, 0, 0, 1)), 0), (((0, 0, 0, 2), (0, 0, 0, 2), (0, 0, 0, 2)), 0)]  (1 s)
+  root pattern 22 case 0: 2^3 systems, unit 6, survivors 2 [(((0, 0, 0, 0), (0, 0, 0, 0), (0, 0, 0, 0)), 0), (((0, 0, 0, 1), (0, 0, 0, 1), (0, 0, 0, 1)), 0)]  (1 s)
+  root pattern 31 case 0: 1^3 systems, unit 0, survivors 1 [(((0, 0, 0, 0), (0, 0, 0, 0), (0, 0, 0, 0)), 0)]  (1 s)
+  root pattern 4 case 0: 0^3 systems, unit 0, survivors 0 []  (1 s)
+INSPECTION: 16 survivors, 0 without a repeated sub-multiset
+RESULT: 0 candidate genuine solutions []
+  configs [5, 15]

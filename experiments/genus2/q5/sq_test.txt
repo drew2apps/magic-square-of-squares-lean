@@ -1,0 +1,23 @@
+T = () : kernel dim 556  nonzero sections so far 26
+T = ((-1, -1), (0, 0)) : kernel dim 451  nonzero sections so far 30
+T = ((-1, 1), (0, 0)) : kernel dim 451  nonzero sections so far 34
+T = ((1, -1), (0, 0)) : kernel dim 451  nonzero sections so far 38
+T = ((1, 1), (0, 0)) : kernel dim 451  nonzero sections so far 42
+T = ((-1, -1), (1, 1)) : kernel dim 451  nonzero sections so far 46
+T = ((-1, 1), (1, -1)) : kernel dim 451  nonzero sections so far 50
+T = ((-1, 0), (0, 0)) : kernel dim 451  nonzero sections so far 54
+T = ((1, 0), (0, 0)) : kernel dim 451  nonzero sections so far 58
+T = ((0, -1), (0, 0)) : kernel dim 451  nonzero sections so far 62
+T = ((0, 1), (0, 0)) : kernel dim 451  nonzero sections so far 66
+independent sections: 16 Counter({2: 10, 0: 6})
+  trivial character (6 sections, 8 points): no perfect square
+  trivial + T=((-1, -1), (0, 0)) (7 sections, 10 points): no perfect square
+  trivial + T=((-1, 1), (0, 0)) (7 sections, 10 points): no perfect square
+  trivial + T=((1, -1), (0, 0)) (7 sections, 10 points): no perfect square
+  trivial + T=((1, 1), (0, 0)) (7 sections, 10 points): no perfect square
+  trivial + T=((-1, -1), (1, 1)) (7 sections, 10 points): no perfect square
+  trivial + T=((-1, 1), (1, -1)) (7 sections, 10 points): no perfect square
+  trivial + T=((-1, 0), (0, 0)) (7 sections, 10 points): no perfect square
+  trivial + T=((1, 0), (0, 0)) (7 sections, 10 points): no perfect square
+  trivial + T=((0, -1), (0, 0)) (7 sections, 10 points): no perfect square
+  trivial + T=((0, 1), (0, 0)) (7 sections, 10 points): no perfect square
