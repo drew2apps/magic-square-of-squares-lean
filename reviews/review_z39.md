@@ -1,4 +1,4 @@
-> Integrator's note (I15b, run 15): paths under `z39/` (`/home/claude/conductor/z39/`) are the reviewer's working copy; its seven scripts and their outputs are committed in `experiments/referee_z39/` (the reruns of the authors' scripts, `*_rerun.txt`, are not). Written by an AI model, not read by a person.
+> Integrator's note (I15b, run 15): paths under `z39/` (`<workspace>/z39/`) are the reviewer's working copy; its seven scripts and their outputs are committed in `experiments/referee_z39/` (the reruns of the authors' scripts, `*_rerun.txt`, are not). Written by an AI model, not read by a person.
 
 Written by an AI model (z39), not read by a person.
 
@@ -223,7 +223,7 @@ B:
 - `python3 -I experiments/research-pairing/hourglass_four_forms/a_controls.py` — 23:10 UTC, 4.7 s, `# matches`.
 - `python3 -I experiments/research-pairing/hourglass_four_forms/c_generic.py` — 23:10 UTC, 30.4 s, `# matches`.
 Not rerun: `b_table.py`, `b_search.py`, `b_mwsieve.py`, `b_mwsieve_control.py` (minutes; not in CI).
-Review scripts (in `/home/claude/conductor/z39/`, outputs beside them): `check_identities.py` (0.7 s),
+Review scripts (in `<workspace>/z39/`, outputs beside them): `check_identities.py` (0.7 s),
 `cert_cost.py` (0.04 s), `partner_check.py`, `lean_targets_check.py`, `dp_pointcount.py` (0.8 s),
 `lambda_check.py` (0.7 s, PARI), `triv_rank.py` (PARI).
 

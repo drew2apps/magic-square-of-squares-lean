@@ -1,6 +1,6 @@
 # Referee report on w4: Fisher Theta_4 certificate for E+ (72,65)
 
-Branch run4_w4, worktree /home/claude/conductor/w4, commit 2215a85 (diff vs 0a52347).
+Branch run4_w4, worktree <workspace>/w4, commit 2215a85 (diff vs 0a52347).
 Referee started 01:02 UTC. Findings written as they come; verdict at the top is provisional until marked FINAL.
 
 ## Verdict (FINAL, 01:33 UTC)

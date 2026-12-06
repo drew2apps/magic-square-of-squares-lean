@@ -1,7 +1,7 @@
 # Review z13: PAIRING_FORMULA_2.md (second note on the Cassels–Tate pairing on E_08, E_LU)
 
 Written by an AI model (reviewer z13), not read by a person. 27 November 2026 (UTC).
-Scratch: /home/claude/conductor/z13/experiments/referee_z13/ (branch run11_z13).
+Scratch: <workspace>/z13/experiments/referee_z13/ (branch run11_z13).
 
 > Committed as written apart from this note. In this repository the scratch folder is `experiments/referee_z13/`; the note reviewed is `experiments/research-pairing/note2/` (revision 2, and revision 3 in the section "Revision 3").
 

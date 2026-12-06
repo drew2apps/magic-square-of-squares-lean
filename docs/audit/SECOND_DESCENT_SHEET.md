@@ -10,7 +10,7 @@ third decision of run 17 (609,200), (809,409), (861,620) too (row "3 closed in t
 
 **(195,28), (223,167), (440,279), (609,200), (719,161), (809,409), (861,620)**: `SECOND_DESCENT_CHAIN.md` steps 1–11,
 tier D in `LEDGER.md`. Tiers as there: **Lean** (A), **written proof** (C; "by hand": prose with no row of its own),
-**exact script** (D), **quoted** (E); PARI, Magma, eclib are cross-checks. Commands run in `scripts/second_descent/`,
+**exact script** (D), **quoted** (E); PARI, Magma, eclib are cross-checks. Commands run in `scripts/census/second_descent/`,
 other paths from the repository root; NINE = `195,28 223,167 440,279 719,161 627,364 609,200 809,409 861,620 991,263`.
 Times: W1's (2 shared cores, load about 3, PARI 2.17.4; output identical to the file); "(bundle)": the authors'.
 
@@ -23,22 +23,22 @@ Times: W1's (2 shared cores, load about 3, PARI 2.17.4; output identical to the 
    specification, all by AI models (`gauss_descent.py`, `tuple_descent.py`, `indep_class.py`); that four classes fix
    the quartic's class `d`: one (`indep_fourclass.py`, 36 of 36). Trust: the shared specification; the self-tests.
    - `python3 indep_class.py NINE | diff - indep_class.txt` (92 s; `--selftest`, 329 s); `python3 indep_fourclass.py`
-     (< 1 s); in `scripts/gauss_descent/`, `python3 gauss_descent.py --pmax=200 NINE` (237 s; nine lines of
-     `gauss_descent_157.txt`); in `scripts/cover_descent/`, `python3 tuple_descent.py batch magic FILE 1`, FILE holding
+     (< 1 s); in `scripts/census/gauss_descent/`, `python3 gauss_descent.py --pmax=200 NINE` (237 s; nine lines of
+     `gauss_descent_157.txt`); in `scripts/census/cover_descent/`, `python3 tuple_descent.py batch magic FILE 1`, FILE holding
      NINE (2 s; nine lines of `tuple_123.txt`, good primes to 150).
-   - **Reviewed (z21: holds; its own fifth implementation agrees prime by prime):** `experiments/r12a/`, a brute force written from the prose: every primitive pair modulo
+   - **Reviewed (z21: holds; its own fifth implementation agrees prime by prime):** `experiments/census/local_step_exhaustion/`, a brute force written from the prose: every primitive pair modulo
      `p^N` at each such prime, `N` chosen so that each prime's set is exact (docstring of `local_bf.py`). The same two
      tuples at all nine ratios open in 0.7.0 in both systems, the same counts as `indep_class.py` at every prime where a count
      changes (`local_bf_compare.txt`). Addresses item 1; it takes `D_j` from the same Lemma, so it does not test step 2.
-     `python3 -I experiments/r12a/local_bf.py five` (124 s, bundle), `four` (100 s), `--selftest` (102 s);
-     `python3 -I experiments/r12a/local_bf_compare.py` (105 s).
+     `python3 -I experiments/census/local_step_exhaustion/local_bf.py five` (124 s, bundle), `four` (100 s), `--selftest` (102 s);
+     `python3 -I experiments/census/local_step_exhaustion/local_bf_compare.py` (105 s).
 2. **Step 2, the half of the Lemma not in Lean.** Each Gaussian form is `δ_j·β_j²` with `δ_j ∈ D_j`: an odd exponent at
    a split prime forces the conjugate (unique factorisation in ℤ[i]; units ±1, ±i). `GAUSS_DESCENT.md` §1, by hand;
    the resultant half is Lean (`support_alpha0` … `support_gammaU`, `GaussDescent.lean`); the valuation half is Lean
    since run 13 (`GaussValuation.lean`, review z25); three one-line steps remain by hand (`SECOND_DESCENT_CHAIN.md`
    step 2). Four rational classes: `LAST_PAIR.md` §11, S1–S2 by hand,
    S3 Lean (Lean has one form's class, `CoverDescent.exists_class`; the per-form support is not stated: W1's reading).
-   Tests (`scripts/gauss_descent/`): 51,434 incidences of real points (`real_points.py`), 100 planted systems
+   Tests (`scripts/census/gauss_descent/`): 51,434 incidences of real points (`real_points.py`), 100 planted systems
    (`gd_control.py 1 100`, about 7 minutes, `GAUSS_DESCENT.md` §6).
 3. **Step 7, rank 0 beyond 2-descent.**
    - (609,200), (809,409), one curve: every 2-descent of the class gives at least 4 (exact). Rank 0 by the complete
@@ -51,13 +51,13 @@ Times: W1's (2 shared cores, load about 3, PARI 2.17.4; output identical to the 
      AI review recomputed it); quoted: modularity, Carayol, Atkin–Lehner, Kolyvagin. Magma (`magma_last_raw.txt`).
      `python3 lball_exact.py --all | diff - <(cat lball_exact.txt lball_exact_negative.txt)` (63 s).
    - **Reviewed (z18: holds with gaps; tier C, beside the `L`-value route, not instead of it; one implementation run in two orientations):** two computations of Fisher's `Θ₄` on this curve, `≠ 0` on two of its three 2-isogenies,
-     so rank ≤ 0 with no `L`-function: `experiments/r12e/e_theta.py` (about 60 s, bundle; `--negative` 4 s, 7 of 7
-     refused), `experiments/research-pairing/theta4_440_279/theta4_E1.py` (17 s, bundle; controls 62 s). Addresses
+     so rank ≤ 0 with no `L`-function: `experiments/census/theta4_719_161/e_theta.py` (about 60 s, bundle; `--negative` 4 s, 7 of 7
+     refused), `experiments/census/theta4_440_279/theta4_E1.py` (17 s, bundle; controls 62 s). Addresses
      item 3 for (440,279)/(719,161). Tier C (review z18); conditional on Fisher 2017 (r12e: Thm 2.1, Thm 3.1, Lemma 2.2, Lemma 7.1;
      theta4: §§2–4, Lemma 7.1, Thms 7.2–7.4), read through summaries, and on the written steps of tier C's `Θ₄` rows
      (evenness of `div g0`, good reduction); theta4 drives them with three changes (two bodies re-done without an
      assertion, the one-field check of `rank_fisher5` step (4) bypassed, more twist places) and a new written argument
-     for the cone pair of Lemma 7.1. Two AI sessions on the same modules (`scripts/g1_full/rank_indep.py`,
+     for the cone pair of Lemma 7.1. Two AI sessions on the same modules (`scripts/census/g1_full/rank_indep.py`,
      `rank_fisher5.py`, `rank_fisher_theta4*.py`).
 4. **Step 8, the special points** (`P = O`, `x = 0`, `2rx + A = 0`, `x(P) = x(T)`; `T = O` or of order 2): finitely
    many more candidates. One sentence of chain step 8, and code (`second_exact.py` lines 229–251); `SECOND_DESCENT.md`

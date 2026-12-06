@@ -407,7 +407,7 @@ python3 -I experiments/referee_z20/drive_indep.py /dev/stdout 2>/dev/null | tail
 ```
 (the last needs a writable output path; with `/dev/stdout` the JSON lines and the summary share stdout, so use a
 scratch file in CI, e.g. `drive_indep.py "$RUNNER_TEMP/indep.jsonl"`, then `diff` it with the committed `indep.jsonl`.)
-The z20 scripts to commit are in `/home/claude/conductor/z20/`: `z20_pairing.py`, `drive_indep.py`, `indep.jsonl`,
+The z20 scripts to commit are in `<workspace>/z20/`: `z20_pairing.py`, `drive_indep.py`, `indep.jsonl`,
 `z20_prior_art.py`, `z20_prior_art.txt`, `z20_h2_negative.py`, `z20_rank0_negative.py` (the negative-test scripts
 take paths relative to the repository root and must be run from it; `drive_indep.py` imports `z20_pairing` from its
 own folder). The forgery copies in `z20/forge_h2/`, `z20/forge_rank0/` have absolute paths and are not for commit.

@@ -2,9 +2,9 @@
 
 Written by an AI model (reviewer z16), not read by a person.
 
-> Committed as written apart from this note. In this repository the reviewer's folder is `experiments/referee_z16/; the note reviewed is `experiments/research-pairing/explore5/` (sections 2 and 3)`. Paths under `/home/claude/` are the reviewer's scratch folders.
+> Committed as written apart from this note. In this repository the reviewer's folder is `experiments/referee_z16/; the note reviewed is `experiments/research-pairing/explore5/` (sections 2 and 3)`. Paths under `<workspace>/` are the reviewer's scratch folders.
 
-Worktree /home/claude/conductor/z16, branch run11_z16 (from run10). Scripts under experiments/referee_z16/.
+Worktree <workspace>/z16, branch run11_z16 (from run10). Scripts under experiments/referee_z16/.
 
 ## Progress log (appended as I go)
 

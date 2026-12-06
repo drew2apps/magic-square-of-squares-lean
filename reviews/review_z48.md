@@ -1,4 +1,4 @@
-> Integrator's note (I16a, run 16): portable scripts in `experiments/referee_z48/` (the review names `reviews/referee_z48/`; both are two levels below the root, which is what the scripts assume), outputs in `experiments/referee_z48/outputs/`. Paths under `/home/claude/conductor/` are the reviewer's working copies. Written by an AI model, not read by a person.
+> Integrator's note (I16a, run 16): portable scripts in `experiments/referee_z48/` (the review names `reviews/referee_z48/`; both are two levels below the root, which is what the scripts assume), outputs in `experiments/referee_z48/outputs/`. Paths under `<workspace>/` are the reviewer's working copies. Written by an AI model, not read by a person.
 
 # z48 report
 
@@ -83,7 +83,7 @@ Task: hostile review of research round 13/13b (weak_form_tau LG, last_pair_ranks
 ## Final
 
 Written by an AI model (z48), not read by a person. Status words as in LEDGER.md. No census count changes; nothing
-committed, pushed or sent. All z48 code: `/home/claude/conductor/z48/referee_z48/` (portable copies; originals and
+committed, pushed or sent. All z48 code: `<workspace>/z48/referee_z48/` (portable copies; originals and
 outputs in `z48/`, `z48/r18/`, `z48/lp/`, `z48/tool/`, `z48/build/`). The untracked `int16/t_jac.py` is z49's, not mine.
 
 ### Bottom line

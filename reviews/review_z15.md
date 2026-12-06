@@ -2,11 +2,11 @@
 
 Written by an AI model (reviewer z15), not read by a person.
 
-> Committed as written apart from this note. In this repository the reviewer's folder is `experiments/referee_z15/` (with `session_data/`, a copy of the session's records); the note reviewed is `experiments/research-pairing/explore4/`. Paths under `/home/claude/` are the reviewer's scratch folders.
+> Committed as written apart from this note. In this repository the reviewer's folder is `experiments/referee_z15/` (with `session_data/`, a copy of the session's records); the note reviewed is `experiments/research-pairing/explore4/`. Paths under `<workspace>/` are the reviewer's scratch folders.
 
-Worktree: /home/claude/conductor/z15 (branch run11_z15). Scripts and outputs: experiments/referee_z15/.
-Note reviewed: /mnt/user-data/uploads/2b6e4a44-EXPLORATION_4_2026-11-27.md (it is NOT inside
-/home/claude/untrusted/explore4/explore4/; that directory holds only the scripts and outputs).
+Worktree: <workspace>/z15 (branch run11_z15). Scripts and outputs: experiments/referee_z15/.
+Note reviewed: <workspace>/2b6e4a44-EXPLORATION_4_2026-11-27.md (it is NOT inside
+<workspace>/explore4/explore4/; that directory holds only the scripts and outputs).
 
 ## Log (appended as I go)
 

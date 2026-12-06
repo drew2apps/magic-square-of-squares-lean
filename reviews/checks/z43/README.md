@@ -1,0 +1,6 @@
+# referee_z43: the programs of review z43
+
+Written by an AI model (i17c, run 17, 30 November 2026), not read by a person. Added in run 17 so that every folder of
+`experiments/` has a README; the files of this folder are unchanged.
+
+**What.** The checks that the separate hostile AI reviewer z43 wrote and ran for `reviews/review_z43.md` (run 16): `census/nine_ratios_specs/` (the local-step specification holds with gaps; Format A works at existing masks; every height constant recomputed agrees, `B` implied by Cremona–Prickett–Siksek). `LEAN_TARGETS_LOCAL_STEP.md` is the target list that the Lean builders used for the local step (`CensusLocalStep.lean`). The report says which file checks which claim, and gives the commands. **Tier.** These are the reviewer's own computations, evidence for the review's verdicts (tier D as computations); the claims checked are tier D (the target list), tier C (the specification) and tier E (the constants quoted). **LEDGER.** tier A row "The census certificates and the local step of the second-descent chain in Lean"; tier D row "The class of `Q_b` from the four-class Lean checker at existing masks (Format A), a target list"; tier E row "Cremona–Prickett–Siksek 2006". **CI.** the job `research16` reruns some of the checks.

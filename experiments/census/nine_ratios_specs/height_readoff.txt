@@ -1,0 +1,32 @@
+Written by an AI model, not read by a person.
+height_readoff.py: the height constants of experiments/census/ea_dm/ea_dm.py, term by term. Read-off only; upper enclosures, rounded for printing.
+
+(809,409): S = 821762, c = 2 S m^2 n^2 = 179936682704271364; E_a: Y^2 = X^3 + a2 X^2 + a4 X + a6 with a2 = 929923215884974092, a4 = 167327298636030223437019914877501488, a6 = 5825847723504499210016564995666283430101719891476544
+  model of the listing (integral, a1 = a3 = 0): b2 = 4 a2 = 3719692863539896368; Delta has 107 digits; j = c4^3/Delta has numerator of 38 digits, denominator of 34 digits
+  terms: log|Delta|/6 = 40.883626; log+|j|/6 = 1.442214; log+|b2/12| = 40.275266; log 2* = 0.693147; h(j)/12 = 7.111955
+  B = log|Delta|/6 + log+|j|/6 + log+|b2/12| + log 2* + h(j)/12 + 1.946 = 92.352208   (h(x(P)) - hhat(P) <= B)
+  U = log|Delta|/6 + log+|j|/6 + log+|b2/12| + log 2* + 2.14            = 85.434254   (hhat(P) - h(x(P)) <= U)
+  2 log c = 79.462763;  B + U + 2 log c = 257.249225
+  hhat(G): k = 8 doublings, h(x(2^k G)) = 219109.926870; lo = (h - B)/4^k = 3.341943, hi = (h + U)/4^k = 3.344656; hi - lo = (B + U)/4^k = 0.002713
+  listing: (B + U + 2 log c)/lo = 76.975947; amax = floor((that + 1)/2) = 38
+  minimal model [0, 0, 0, -279797842709231364, 47605639684442184571564800] (x = 657409600 x' + -309974405294991364): b2 = 0; Delta_min has 54 digits
+  bad primes with v_p(c4) = 0 (multiplicative; (p, v_p(Delta_min))): [(409, 4), (641, 4), (809, 4)]; with v_p(c4) > 0 (additive): [(2, 12), (3, 6), (7, 6), (29, 6)]
+  m = lcm(12, v_p(Delta_min) at the multiplicative primes) = 12
+  terms: log+|j|/4 = 2.163321; log+|b2/12| = 0.000000; log 2* = 0.000000;  Binf = their sum + 1.946 = 4.109321
+  need = hi/100^2 = 0.000334466; hb = m^2 need + Binf = 4.157484; exp(hb) < 64, so the search is over x = a/e^2 with |a|, e^2 <= X0 = 63 (no point found there by lam_exact: it returned)
+  index: hhat(G)/hhat(G1) <= hi/need = 100^2, so G = k G1 + T with k <= 100; every k in 2..100 has a prime factor <= 97 (101 is the next prime)
+
+(609,200): S = 410881, c = 2 S m^2 n^2 = 12191036492880000; E_a: Y^2 = X^3 + a2 X^2 + a4 X + a6 with a2 = 126541450830775682, a4 = 1542671444939966532659270144160000, a6 = 1811848554687841446360239981875855872000000000000
+  model of the listing (integral, a1 = a3 = 0): b2 = 4 a2 = 506165803323102728; Delta has 102 digits; j = c4^3/Delta has numerator of 34 digits, denominator of 30 digits
+  terms: log|Delta|/6 = 38.906262; log+|j|/6 = 1.688823; log+|b2/12| = 38.280734; log 2* = 0.693147; h(j)/12 = 6.440035
+  B = log|Delta|/6 + log+|j|/6 + log+|b2/12| + log 2* + h(j)/12 + 1.946 = 87.955001   (h(x(P)) - hhat(P) <= B)
+  U = log|Delta|/6 + log+|j|/6 + log+|b2/12| + log 2* + 2.14            = 81.708966   (hhat(P) - h(x(P)) <= U)
+  2 log c = 74.078955;  B + U + 2 log c = 243.742922
+  hhat(G): k = 7 doublings, h(x(2^k G)) = 109629.235425; lo = (h - B)/4^k = 6.685869, hi = (h + U)/4^k = 6.696225; hi - lo = (B + U)/4^k = 0.010355
+  listing: (B + U + 2 log c)/lo = 36.456430; amax = floor((that + 1)/2) = 18
+  minimal model [0, -1, 0, -22478594376491089250561, 1251843481687511393024292171925761] (x = 410881 x' + -42180483610395521): b2 = -4; Delta_min has 68 digits
+  bad primes with v_p(c4) = 0 (multiplicative; (p, v_p(Delta_min))): [(3, 4), (5, 8), (7, 4), (29, 4), (641, 4)]; with v_p(c4) > 0 (additive): [(2, 22), (409, 6), (809, 6)]
+  m = lcm(12, v_p(Delta_min) at the multiplicative primes) = 24
+  terms: log+|j|/4 = 2.533234; log+|b2/12| = 0.000000; log 2* = 0.693147;  Binf = their sum + 1.946 = 5.172382
+  need = hi/100^2 = 0.000669622; hb = m^2 need + Binf = 5.558084; exp(hb) < 260, so the search is over x = a/e^2 with |a|, e^2 <= X0 = 259 (no point found there by lam_exact: it returned)
+  index: hhat(G)/hhat(G1) <= hi/need = 100^2, so G = k G1 + T with k <= 100; every k in 2..100 has a prime factor <= 97 (101 is the next prime)

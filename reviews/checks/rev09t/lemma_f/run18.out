@@ -1,0 +1,217 @@
+Written by an AI model (REV09-T), not read by a person. (Program output; the program's own lines follow.)
+=== ratio 11165,7548
+ratio 11165:7548, primes used 69 (largest 397)
+multiplicities [4, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 4, 1, 1, 1, 2, 2, 2, 2, 2] sum 39
+first prime at which all 16 elliptic class traces are pairwise distinct: None
+elliptic class pairs proved distinct at some prime: 120 of 120; missing: []
+largest prime needed for a pair: 61
+genus-2 classes: first prime with irreducible quartic: {'A2': 31, 'B08L4': 47, 'BLU04': 23, 'Ball': 43}
+genus-2 pairs: first prime where charpolys differ: {'A2/B08L4': 47, 'A2/BLU04': 23, 'A2/Ball': 19, 'B08L4/BLU04': 47, 'B08L4/Ball': 47, 'BLU04/Ball': 23}
+consistency failures: [] 0
+negative control (duplicated class never looks distinct): PASS
+negative control (08L charpoly is not a square at some prime): PASS
+RESULT PASS
+=== ratio 12201,7360
+ratio 12201:7360, primes used 66 (largest 397)
+multiplicities [4, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 4, 1, 1, 1, 2, 2, 2, 2, 2] sum 39
+first prime at which all 16 elliptic class traces are pairwise distinct: None
+elliptic class pairs proved distinct at some prime: 120 of 120; missing: []
+largest prime needed for a pair: 67
+genus-2 classes: first prime with irreducible quartic: {'A2': 11, 'B08L4': 19, 'BLU04': 29, 'Ball': 11}
+genus-2 pairs: first prime where charpolys differ: {'A2/B08L4': 19, 'A2/BLU04': 41, 'A2/Ball': 17, 'B08L4/BLU04': 61, 'B08L4/Ball': 19, 'BLU04/Ball': 29}
+consistency failures: [] 0
+negative control (duplicated class never looks distinct): PASS
+negative control (08L charpoly is not a square at some prime): PASS
+RESULT PASS
+=== ratio 12204,9853
+ratio 12204:9853, primes used 68 (largest 397)
+multiplicities [4, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 4, 1, 1, 1, 2, 2, 2, 2, 2] sum 39
+first prime at which all 16 elliptic class traces are pairwise distinct: None
+elliptic class pairs proved distinct at some prime: 120 of 120; missing: []
+largest prime needed for a pair: 61
+genus-2 classes: first prime with irreducible quartic: {'A2': 11, 'B08L4': 19, 'BLU04': 43, 'Ball': 11}
+genus-2 pairs: first prime where charpolys differ: {'A2/B08L4': 19, 'A2/BLU04': 43, 'A2/Ball': 17, 'B08L4/BLU04': 61, 'B08L4/Ball': 19, 'BLU04/Ball': 43}
+consistency failures: [] 0
+negative control (duplicated class never looks distinct): PASS
+negative control (08L charpoly is not a square at some prime): PASS
+RESULT PASS
+=== ratio 13348,3795
+ratio 13348:3795, primes used 64 (largest 397)
+multiplicities [4, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 4, 1, 1, 1, 2, 2, 2, 2, 2] sum 39
+first prime at which all 16 elliptic class traces are pairwise distinct: None
+elliptic class pairs proved distinct at some prime: 120 of 120; missing: []
+largest prime needed for a pair: 59
+genus-2 classes: first prime with irreducible quartic: {'A2': 29, 'B08L4': 29, 'BLU04': 37, 'Ball': 17}
+genus-2 pairs: first prime where charpolys differ: {'A2/B08L4': 29, 'A2/BLU04': 37, 'A2/Ball': 17, 'B08L4/BLU04': 59, 'B08L4/Ball': 29, 'BLU04/Ball': 37}
+consistency failures: [] 0
+negative control (duplicated class never looks distinct): PASS
+negative control (08L charpoly is not a square at some prime): PASS
+RESULT PASS
+=== ratio 13899,1180
+ratio 13899:1180, primes used 64 (largest 397)
+multiplicities [4, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 4, 1, 1, 1, 2, 2, 2, 2, 2] sum 39
+first prime at which all 16 elliptic class traces are pairwise distinct: None
+elliptic class pairs proved distinct at some prime: 120 of 120; missing: []
+largest prime needed for a pair: 67
+genus-2 classes: first prime with irreducible quartic: {'A2': 11, 'B08L4': 19, 'BLU04': 43, 'Ball': 11}
+genus-2 pairs: first prime where charpolys differ: {'A2/B08L4': 19, 'A2/BLU04': 43, 'A2/Ball': 19, 'B08L4/BLU04': 43, 'B08L4/Ball': 19, 'BLU04/Ball': 43}
+consistency failures: [] 0
+negative control (duplicated class never looks distinct): PASS
+negative control (08L charpoly is not a square at some prime): PASS
+RESULT PASS
+=== ratio 12703,2767
+ratio 12703:2767, primes used 69 (largest 397)
+multiplicities [4, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 4, 1, 1, 1, 2, 2, 2, 2, 2] sum 39
+first prime at which all 16 elliptic class traces are pairwise distinct: None
+elliptic class pairs proved distinct at some prime: 120 of 120; missing: []
+largest prime needed for a pair: 67
+genus-2 classes: first prime with irreducible quartic: {'A2': 11, 'B08L4': 43, 'BLU04': 19, 'Ball': 11}
+genus-2 pairs: first prime where charpolys differ: {'A2/B08L4': 43, 'A2/BLU04': 19, 'A2/Ball': 19, 'B08L4/BLU04': 43, 'B08L4/Ball': 43, 'BLU04/Ball': 19}
+consistency failures: [] 0
+negative control (duplicated class never looks distinct): PASS
+negative control (08L charpoly is not a square at some prime): PASS
+RESULT PASS
+=== ratio 11792,3255
+ratio 11792:3255, primes used 67 (largest 397)
+multiplicities [4, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 4, 1, 1, 1, 2, 2, 2, 2, 2] sum 39
+first prime at which all 16 elliptic class traces are pairwise distinct: None
+elliptic class pairs proved distinct at some prime: 120 of 120; missing: []
+largest prime needed for a pair: 71
+genus-2 classes: first prime with irreducible quartic: {'A2': 29, 'B08L4': 29, 'BLU04': 23, 'Ball': 17}
+genus-2 pairs: first prime where charpolys differ: {'A2/B08L4': 29, 'A2/BLU04': 23, 'A2/Ball': 17, 'B08L4/BLU04': 47, 'B08L4/Ball': 29, 'BLU04/Ball': 23}
+consistency failures: [] 0
+negative control (duplicated class never looks distinct): PASS
+negative control (08L charpoly is not a square at some prime): PASS
+RESULT PASS
+=== ratio 13000,12921
+ratio 13000:12921, primes used 66 (largest 397)
+multiplicities [4, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 4, 1, 1, 1, 2, 2, 2, 2, 2] sum 39
+first prime at which all 16 elliptic class traces are pairwise distinct: None
+elliptic class pairs proved distinct at some prime: 120 of 120; missing: []
+largest prime needed for a pair: 71
+genus-2 classes: first prime with irreducible quartic: {'A2': 11, 'B08L4': 19, 'BLU04': 47, 'Ball': 11}
+genus-2 pairs: first prime where charpolys differ: {'A2/B08L4': 19, 'A2/BLU04': 47, 'A2/Ball': 17, 'B08L4/BLU04': 47, 'B08L4/Ball': 19, 'BLU04/Ball': 47}
+consistency failures: [] 0
+negative control (duplicated class never looks distinct): PASS
+negative control (08L charpoly is not a square at some prime): PASS
+RESULT PASS
+=== ratio 12833,7177
+ratio 12833:7177, primes used 65 (largest 397)
+multiplicities [4, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 4, 1, 1, 1, 2, 2, 2, 2, 2] sum 39
+first prime at which all 16 elliptic class traces are pairwise distinct: None
+elliptic class pairs proved distinct at some prime: 120 of 120; missing: []
+largest prime needed for a pair: 59
+genus-2 classes: first prime with irreducible quartic: {'A2': 11, 'B08L4': 43, 'BLU04': 47, 'Ball': 11}
+genus-2 pairs: first prime where charpolys differ: {'A2/B08L4': 43, 'A2/BLU04': 47, 'A2/Ball': 17, 'B08L4/BLU04': 47, 'B08L4/Ball': 43, 'BLU04/Ball': 47}
+consistency failures: [] 0
+negative control (duplicated class never looks distinct): PASS
+negative control (08L charpoly is not a square at some prime): PASS
+RESULT PASS
+=== ratio 11423,713
+ratio 11423:713, primes used 68 (largest 397)
+multiplicities [4, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 4, 1, 1, 1, 2, 2, 2, 2, 2] sum 39
+first prime at which all 16 elliptic class traces are pairwise distinct: None
+elliptic class pairs proved distinct at some prime: 120 of 120; missing: []
+largest prime needed for a pair: 61
+genus-2 classes: first prime with irreducible quartic: {'A2': 11, 'B08L4': 29, 'BLU04': 19, 'Ball': 11}
+genus-2 pairs: first prime where charpolys differ: {'A2/B08L4': 43, 'A2/BLU04': 19, 'A2/Ball': 19, 'B08L4/BLU04': 43, 'B08L4/Ball': 29, 'BLU04/Ball': 19}
+consistency failures: [] 0
+negative control (duplicated class never looks distinct): PASS
+negative control (08L charpoly is not a square at some prime): PASS
+RESULT PASS
+=== ratio 12255,3808
+ratio 12255:3808, primes used 67 (largest 397)
+multiplicities [4, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 4, 1, 1, 1, 2, 2, 2, 2, 2] sum 39
+first prime at which all 16 elliptic class traces are pairwise distinct: None
+elliptic class pairs proved distinct at some prime: 120 of 120; missing: []
+largest prime needed for a pair: 83
+genus-2 classes: first prime with irreducible quartic: {'A2': 11, 'B08L4': 47, 'BLU04': 23, 'Ball': 11}
+genus-2 pairs: first prime where charpolys differ: {'A2/B08L4': 47, 'A2/BLU04': 23, 'A2/Ball': 29, 'B08L4/BLU04': 83, 'B08L4/Ball': 47, 'BLU04/Ball': 23}
+consistency failures: [] 0
+negative control (duplicated class never looks distinct): PASS
+negative control (08L charpoly is not a square at some prime): PASS
+RESULT PASS
+=== ratio 13041,9680
+ratio 13041:9680, primes used 67 (largest 397)
+multiplicities [4, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 4, 1, 1, 1, 2, 2, 2, 2, 2] sum 39
+first prime at which all 16 elliptic class traces are pairwise distinct: None
+elliptic class pairs proved distinct at some prime: 120 of 120; missing: []
+largest prime needed for a pair: 61
+genus-2 classes: first prime with irreducible quartic: {'A2': 19, 'B08L4': 19, 'BLU04': 43, 'Ball': 17}
+genus-2 pairs: first prime where charpolys differ: {'A2/B08L4': 19, 'A2/BLU04': 43, 'A2/Ball': 17, 'B08L4/BLU04': 43, 'B08L4/Ball': 19, 'BLU04/Ball': 43}
+consistency failures: [] 0
+negative control (duplicated class never looks distinct): PASS
+negative control (08L charpoly is not a square at some prime): PASS
+RESULT PASS
+=== ratio 12600,6031
+ratio 12600:6031, primes used 67 (largest 397)
+multiplicities [4, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 4, 1, 1, 1, 2, 2, 2, 2, 2] sum 39
+first prime at which all 16 elliptic class traces are pairwise distinct: None
+elliptic class pairs proved distinct at some prime: 120 of 120; missing: []
+largest prime needed for a pair: 67
+genus-2 classes: first prime with irreducible quartic: {'A2': 11, 'B08L4': 23, 'BLU04': 41, 'Ball': 11}
+genus-2 pairs: first prime where charpolys differ: {'A2/B08L4': 23, 'A2/BLU04': 41, 'A2/Ball': 17, 'B08L4/BLU04': 43, 'B08L4/Ball': 23, 'BLU04/Ball': 41}
+consistency failures: [] 0
+negative control (duplicated class never looks distinct): PASS
+negative control (08L charpoly is not a square at some prime): PASS
+RESULT PASS
+=== ratio 13111,2369
+ratio 13111:2369, primes used 67 (largest 397)
+multiplicities [4, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 4, 1, 1, 1, 2, 2, 2, 2, 2] sum 39
+first prime at which all 16 elliptic class traces are pairwise distinct: None
+elliptic class pairs proved distinct at some prime: 120 of 120; missing: []
+largest prime needed for a pair: 71
+genus-2 classes: first prime with irreducible quartic: {'A2': 11, 'B08L4': 59, 'BLU04': 29, 'Ball': 11}
+genus-2 pairs: first prime where charpolys differ: {'A2/B08L4': 59, 'A2/BLU04': 29, 'A2/Ball': 17, 'B08L4/BLU04': 59, 'B08L4/Ball': 59, 'BLU04/Ball': 29}
+consistency failures: [] 0
+negative control (duplicated class never looks distinct): PASS
+negative control (08L charpoly is not a square at some prime): PASS
+RESULT PASS
+=== ratio 12959,2287
+ratio 12959:2287, primes used 67 (largest 397)
+multiplicities [4, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 4, 1, 1, 1, 2, 2, 2, 2, 2] sum 39
+first prime at which all 16 elliptic class traces are pairwise distinct: None
+elliptic class pairs proved distinct at some prime: 120 of 120; missing: []
+largest prime needed for a pair: 71
+genus-2 classes: first prime with irreducible quartic: {'A2': 19, 'B08L4': 43, 'BLU04': 19, 'Ball': 17}
+genus-2 pairs: first prime where charpolys differ: {'A2/B08L4': 43, 'A2/BLU04': 19, 'A2/Ball': 17, 'B08L4/BLU04': 71, 'B08L4/Ball': 43, 'BLU04/Ball': 19}
+consistency failures: [] 0
+negative control (duplicated class never looks distinct): PASS
+negative control (08L charpoly is not a square at some prime): PASS
+RESULT PASS
+=== ratio 11220,9499
+ratio 11220:9499, primes used 66 (largest 397)
+multiplicities [4, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 4, 1, 1, 1, 2, 2, 2, 2, 2] sum 39
+first prime at which all 16 elliptic class traces are pairwise distinct: None
+elliptic class pairs proved distinct at some prime: 120 of 120; missing: []
+largest prime needed for a pair: 67
+genus-2 classes: first prime with irreducible quartic: {'A2': 29, 'B08L4': 29, 'BLU04': 43, 'Ball': 29}
+genus-2 pairs: first prime where charpolys differ: {'A2/B08L4': 29, 'A2/BLU04': 43, 'A2/Ball': 19, 'B08L4/BLU04': 67, 'B08L4/Ball': 29, 'BLU04/Ball': 43}
+consistency failures: [] 0
+negative control (duplicated class never looks distinct): PASS
+negative control (08L charpoly is not a square at some prime): PASS
+RESULT PASS
+=== ratio 13063,9247
+ratio 13063:9247, primes used 69 (largest 397)
+multiplicities [4, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 4, 1, 1, 1, 2, 2, 2, 2, 2] sum 39
+first prime at which all 16 elliptic class traces are pairwise distinct: None
+elliptic class pairs proved distinct at some prime: 120 of 120; missing: []
+largest prime needed for a pair: 61
+genus-2 classes: first prime with irreducible quartic: {'A2': 11, 'B08L4': 29, 'BLU04': 19, 'Ball': 11}
+genus-2 pairs: first prime where charpolys differ: {'A2/B08L4': 47, 'A2/BLU04': 19, 'A2/Ball': 17, 'B08L4/BLU04': 61, 'B08L4/Ball': 29, 'BLU04/Ball': 19}
+consistency failures: [] 0
+negative control (duplicated class never looks distinct): PASS
+negative control (08L charpoly is not a square at some prime): PASS
+RESULT PASS
+=== ratio 11039,5400
+ratio 11039:5400, primes used 68 (largest 397)
+multiplicities [4, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 4, 1, 1, 1, 2, 2, 2, 2, 2] sum 39
+first prime at which all 16 elliptic class traces are pairwise distinct: None
+elliptic class pairs proved distinct at some prime: 120 of 120; missing: []
+largest prime needed for a pair: 73
+genus-2 classes: first prime with irreducible quartic: {'A2': 11, 'B08L4': 47, 'BLU04': 23, 'Ball': 11}
+genus-2 pairs: first prime where charpolys differ: {'A2/B08L4': 47, 'A2/BLU04': 23, 'A2/Ball': 29, 'B08L4/BLU04': 47, 'B08L4/Ball': 47, 'BLU04/Ball': 23}
+consistency failures: [] 0
+negative control (duplicated class never looks distinct): PASS
+negative control (08L charpoly is not a square at some prime): PASS
+RESULT PASS

@@ -1,11 +1,11 @@
-> Integrator's note (k12, run 18): the report of REFK12, the separate hostile review of build agent K12's general checker `LeanRank.QuadCert` (full 2-descent over ℚ × ℚ(√D), `finrank_eq_zero_of_cert`) and of K12's triage of the 78 rank-0 computation-only closures and K7's 118 Sha-blocked rows, copied unedited from the conductor's reports folder (`reports/refk12.md`, as of 01:32 UTC 1 December 2026, sha256 49956fe4…a05c) by K12 itself, the builder it reviews, at the conductor's request (no separate integrator has read it). Verdicts: A (`finrank_eq_zero_of_cert`, the controls, the demonstrations) holds; B (none of the 136 rows reachable by a 2-descent) holds with gaps in wording only; no count changes. Applied on `run18_k12` after a2d6f06: finding 1 (the PARI-path values of `k12/selpari.py` are a lower bound for `dim Sel²` only if PARI's generators are independent modulo squares, which it does not check; REFK12's own exact bounds give `dim Sel² > dim E(ℚ)[2]` on all 772 curves) and findings 2–5 in K12's report (`reports/k12.md`, outside the repository); nit 6 (`gen_quad_cert.py` prints plain integers and the options given; `QuadCert809`, `QuadCert861` regenerated, docstring lines only); nit 7 (`hab_of` no longer takes the unused `hP`); nit 8 (`QuadCertChecks` C4 says "definitionally equal statements"); nit 9: `QuadCertChecks` and `QuadCertForge` (17 errors at their own lines) added to the rank job of `ci_new.yml` (not of `ci.yml` or `lean-ci.yml`); REFK12's `RefK12Forge.lean` is not in the repository. REFK12's scripts (`refk12/`) are outside the repository. Line numbers in it are of a2d6f06; paths under `/home/claude/conductor/`, `lean_ci/` and `reports/` are outside the repository. Written by an AI model (k12), not read by a person.
+> Integrator's note (k12, run 18): the report of REFK12, the separate hostile review of build agent K12's general checker `LeanRank.QuadCert` (full 2-descent over ℚ × ℚ(√D), `finrank_eq_zero_of_cert`) and of K12's triage of the 78 rank-0 computation-only closures and K7's 118 Sha-blocked rows, copied unedited from the conductor's reports folder (`reports/refk12.md`, as of 01:32 UTC 1 December 2026, sha256 49956fe4…a05c) by K12 itself, the builder it reviews, at the conductor's request (no separate integrator has read it). Verdicts: A (`finrank_eq_zero_of_cert`, the controls, the demonstrations) holds; B (none of the 136 rows reachable by a 2-descent) holds with gaps in wording only; no count changes. Applied on `run18_k12` after a2d6f06: finding 1 (the PARI-path values of `k12/selpari.py` are a lower bound for `dim Sel²` only if PARI's generators are independent modulo squares, which it does not check; REFK12's own exact bounds give `dim Sel² > dim E(ℚ)[2]` on all 772 curves) and findings 2–5 in K12's report (`reports/k12.md`, outside the repository); nit 6 (`gen_quad_cert.py` prints plain integers and the options given; `QuadCert809`, `QuadCert861` regenerated, docstring lines only); nit 7 (`hab_of` no longer takes the unused `hP`); nit 8 (`QuadCertChecks` C4 says "definitionally equal statements"); nit 9: `QuadCertChecks` and `QuadCertForge` (17 errors at their own lines) added to the rank job of `ci_new.yml` (not of `ci.yml` or `lean-ci.yml`); REFK12's `RefK12Forge.lean` is not in the repository. REFK12's scripts (`refk12/`) are outside the repository. Line numbers in it are of a2d6f06; paths under `<workspace>/`, `lean_ci/` and `reports/` are outside the repository. Written by an AI model (k12), not read by a person.
 
 # REFK12: hostile review of K12 (run 18)
 
 Written by an AI model (refk12), not read by a person.
 
-Started Tue Dec  1 00:25 UTC 2026. Scratch worktree `/home/claude/conductor/refk12_wt` (detached at a2d6f06), my scripts
-`/home/claude/conductor/refk12/`. Nothing committed or pushed. Hard stop 18:00 UTC 1 Dec 2026.
+Started Tue Dec  1 00:25 UTC 2026. Scratch worktree `<workspace>/refk12_wt` (detached at a2d6f06), my scripts
+`<workspace>/refk12/`. Nothing committed or pushed. Hard stop 18:00 UTC 1 Dec 2026.
 Tools here: Python 3.13 + cypari2 (PARI 2.17.4). `sage` exists in PATH but is broken (`sage-eval: not found`); no
 mwrank, no Magma, no Lean toolchain locally.
 
@@ -18,7 +18,7 @@ mwrank, no Magma, no Lean toolchain locally.
   QuadCert*/QuadDescent module built with `[propext, Classical.choice, Quot.sound]`; the forge log shows the
   17 errors. The tarball `lean_ci/in/k12-13/k12_13.tgz`: sha256 of all 15 K12 files equals a2d6f06's (I hashed
   both). `changes.txt`: 18 files new/changed against main e3c8fb6, all K12's (plus a stray `.pyc`), 0 deleted.
-- 00:35 Stoll's library at the pinned rev 2164fb5 (`/home/claude/ext/EllipticCurves`): `fg_point_of_numberField`
+- 00:35 Stoll's library at the pinned rev 2164fb5 (`<workspace>/EllipticCurves`): `fg_point_of_numberField`
   (MordellWeil.lean:116), `card_range_μ` (SelmerGroup.lean:967), `card_ker_nsmul_two` (SelmerGroup.lean:184) are
   theorems; the only `sorry` in that tree is in `comparator/Challenge.lean` (a statement file, not imported).
 - 00:40 own programs: `refk12/isog_sel.py` (exact lower bound for dim Sel^2 through the 2-isogeny, no PARI in the
@@ -242,7 +242,7 @@ rejected); recomputed `dim Sel²` on all 772 curves with my own exact code (all 
 curves (none reachable). Not done: no person read anything; my programs were reviewed by no one; the partner screen
 rests on PARI; I did not re-verify K12's coverage claim (31 of 32) or the eight demonstration curves' class numbers;
 `#E(ℚ)_tors` points came from PARI (checked on the curve, which suffices for a lower bound).
-Files: `/home/claude/conductor/refk12/` (isog_sel.py, full2.py, lift_witness.py, triage_check.py, closure_check.py,
+Files: `<workspace>/refk12/` (isog_sel.py, full2.py, lift_witness.py, triage_check.py, closure_check.py,
 census_spot.py, partner_check.py, forge_posrank.py, forge_alltests.py, gen_forge_lean.py, lean/RefK12Forge.lean, and
-their outputs); scratch worktree `/home/claude/conductor/refk12_wt` (detached a2d6f06, with my uncommitted forge
+their outputs); scratch worktree `<workspace>/refk12_wt` (detached a2d6f06, with my uncommitted forge
 file and `.lean-ci/`). Nothing committed or pushed except the helper's `lean-ci/refk12-1` branch (deleted by it).

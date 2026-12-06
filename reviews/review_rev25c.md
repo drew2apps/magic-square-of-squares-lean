@@ -4,9 +4,9 @@ Written by an AI model (REV25-C), not read by a person.
 
 # REV25-C report: hostile review of the labelled research notes in 0.8.5
 
-Started: Fri Dec  4 14:34:44 UTC 2026. Object: /home/claude/conductor/int25 at 87e5eedb3bd75ad09dc3ce01eddca03362856011
-(branch run25), compared with public d477b59 (v0.8.4). Own clone: /home/claude/conductor/rev25c/tree (read-only use).
-Scratch: /home/claude/conductor/rev25c/ (git). Hard stop 22:00 UTC. Magma not reachable.
+Started: Fri Dec  4 14:34:44 UTC 2026. Object: <workspace>/int25 at 87e5eedb3bd75ad09dc3ce01eddca03362856011
+(branch run25), compared with public d477b59 (v0.8.4). Own clone: <workspace>/rev25c/tree (read-only use).
+Scratch: <workspace>/rev25c/ (git). Hard stop 22:00 UTC. Magma not reachable.
 
 ## Log
 - 14:34 started; cloned int25 at 87e5eed into rev25c/tree.
@@ -82,7 +82,7 @@ Scratch: /home/claude/conductor/rev25c/ (git). Hard stop 22:00 UTC. Magma not re
   the last pair (root number −1; needs dim Sha[2] ≥ 6), and ten curves have rank ≥ 2 only if Sha is finite. Accurate:
   "cannot be run with ranks that 2-descent proves".
 - ~15:05 Rizzo's Table III: read exactly from the TeX source of arXiv:2303.07883, App. A (downloaded to
-  /home/claude/untrusted/rev25c/as2303/, data only). Transcribed as work/parity/rizzo2.py (80 rows). Validation against
+  <workspace>/rev25c/as2303/, data only). Transcribed as work/parity/rizzo2.py (80 rows). Validation against
   PARI's ellrootno(E,2) on 20,000 random integral models incl. non-minimal ones (rizzo2_validate.py): all 80 rows hit,
   survey's three worked examples right, 11 mismatches, ALL in the two rows (C_Δ,C_6,C_4) = (0,5,2) with c4' ≡ 1 (4):
   as printed their signs are inverted against PARI (diagnosis rizzo2_052.py: PARI's sign depends on c4' mod 16 only,
@@ -167,7 +167,7 @@ curves", "multiple fibre", "double fibre", "Stein", "R-XG-STEIN", "RC-37", "pari
 
 Counts: holds 12 (V2–V8, V14–V17, V19); holds with gaps 3 (V1, V13, V18); fails 4 (V9–V12).
 
-## Recomputations (scripts and outputs in /home/claude/conductor/rev25c/work/, git; all `python3 -I`, nice 10)
+## Recomputations (scripts and outputs in <workspace>/rev25c/work/, git; all `python3 -I`, nice 10)
 
 1. **(i) DM interval height bound, row (12201, 7360), E″** (`dm/dm_height.py`, `dm/dm_enum.py`). Model rebuilt from
    F_L·F_U·F_4 = g(t²), g palindromic: equal to item17's a-invariants. x(G) = c₃ = ∛a₆. Own b₂, Δ, j (equal to PARI's),
@@ -222,7 +222,7 @@ E_L4 ≅ (E_04/C₂)^(−8) and review z30's E_c1 ~ E_c2^(−2). This is what XE
 
 ## Optional item (conductor, 15:19): PRIME2_NOTE.md, Steps 2 and 5
 
-File: `/home/claude/conductor/next/intake_4dec/parity_prime2/PRIME2_NOTE.md` (SHA256SUMS verified; scripts read, none
+File: `<workspace>/next/intake_4dec/parity_prime2/PRIME2_NOTE.md` (SHA256SUMS verified; scripts read, none
 run). Script and output: `work/prime2/prime2_check.py`, `.out`.
 - **Step 2, (F1): holds.** Re-derived: x = 4X, y = 8Y + 4X gives the stated integral model (α ≡ −1 mod 4, 16 | β);
   Δ′ = Δ/2¹² = α²β²(α+β)²/2⁸, a unit iff β ≡ 16 (32); for 32 | β, b₂ = 1 + 4a₂ is odd so c₄ is a unit
@@ -247,7 +247,7 @@ run). Script and output: `work/prime2/prime2_check.py`, `.out`.
 
 ## Fixes (exact text; file:line at 87e5eed; old → new)
 
-All 44 replacements are also in `/home/claude/conductor/rev25c/fixes/fixes.py` as data; `fixes/check.py` verified that
+All 44 replacements are also in `<workspace>/rev25c/fixes/fixes.py` as data; `fixes/check.py` verified that
 every old string occurs exactly once at 87e5eed and applied them all to a scratch clone (`rev25c/applied`, 16 files,
 +62/−41). After applying: regenerate MANIFEST.sha256; the integrator headers of PARITY_NOTE.md, NOTE_4DEC_PART3.md and
 MS.md should mention the REV25-C brackets (N3 does it for MS.md); the selmer README's "byte-identical … before the

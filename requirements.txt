@@ -1,0 +1,17 @@
+# Written with Claude (an AI model) for this project (DOCS, release 0.9.0).
+# Every Python package that CI installs (.github/workflows/ci.yml and research.yml), at the version CI uses (Python 3.13).
+# The workflows install from this file as constraints, only what each job needs:
+#     pip install -c requirements.txt sympy numpy
+# Everything at once (Linux or macOS; the passagemath wheels are large):
+#     pip install -r requirements.txt
+# With python-flint installed, set SYMPY_GROUND_TYPES=gmpy (REPRODUCE.md, section "Pinned versions").
+# scripts/census/g1_full/requirements.txt (the four packages of the job four-points) must agree with this file;
+# scripts/checks/check_pins.py checks both files and every `pip install` line of the workflows.
+sympy==1.14.0
+numpy==2.5.5
+cypari2==2.2.9
+python-flint==0.9.0
+passagemath-schemes==10.8.14
+passagemath-singular==10.8.14
+passagemath-symbolics==10.8.14
+passagemath-eclib==10.8.14

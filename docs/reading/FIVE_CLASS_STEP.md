@@ -1,4 +1,4 @@
-Written by an AI model (i17f), not read by a person. A draft cover page, a stub (run 17, 30 November 2026); nothing
+Written with Claude (an AI model) for this project. A draft cover page, a stub (run 17, 30 November 2026); nothing
 has been sent to anyone. No new mathematics: it points to the existing proofs.
 
 # Reader packet (e): the five-class local step, and the exclusions at 991:263, 627:364, 719:161, 440:279
@@ -27,7 +27,7 @@ K9's certificate `CensusLocalStep5At809.class5_809_409`, is the local step at 80
 ## What the kernel did, and what is left to the reader
 
 As in packet (a): the kernel checked the whole argument in one environment (`lean_rank/`), standard axioms only; the
-certificates were found by programs (`scripts/census_local_step5/gen_cert5.py`, K1's generators of run 16) and checked
+certificates were found by programs (`scripts/census/census_local_step5/gen_cert5.py`, K1's generators of run 16) and checked
 by the kernel. Left to the reader: that the statements say what the census means; the trusted base (`docs/DECISIONS.md`
 §2, "What must be trusted"); that the build is the one checked (CI's job `rank`, `REPRODUCE.md`).
 
@@ -36,9 +36,9 @@ by the kernel. Left to the reader: that the statements say what the census means
 | # | File | What |
 |---|---|---|
 | 1 | `docs/DECISIONS.md` §2 | What is counted, the grounds, the three parts that carry most weight |
-| 2 | `experiments/research-pairing/nine_ratios_routes/NR_LEMMA.md` (finding F1); `experiments/research-pairing/x9_plain_descent_routes/LEANABLE_ROUTES.md` | Why a fifth class is needed; X9's case split `t = 0` / `t = ∞` |
+| 2 | `experiments/census/nine_ratios_routes/NR_LEMMA.md` (finding F1); `experiments/census/plain_descent_routes/LEANABLE_ROUTES.md` | Why a fifth class is needed; X9's case split `t = 0` / `t = ∞` |
 | 3 | `MagicSquareOfSquares/CensusLocalStep5.lean` (`class4_cases`, `exists_rec5`, `rules_of_boxesCls5`, `cls_of_entryCls5`) | The checker and its soundness |
-| 4 | `MagicSquareOfSquares/CensusLocalStep5At991.lean`, `CensusLocalStep5At719.lean`; `scripts/census_local_step5/gen_cert5.txt` | The two certificates; the generator's record of the boxes left and of the forged variants |
+| 4 | `MagicSquareOfSquares/CensusLocalStep5At991.lean`, `CensusLocalStep5At719.lean`; `scripts/census/census_local_step5/gen_cert5.txt` | The two certificates; the generator's record of the boxes left and of the forged variants |
 | 5 | `lean_rank/LeanRank/NoMSS991.lean` (the swap `five_swap`, `not_both_odd`), `SecondDescent991.lean` (`points_991`, `core_991`), `NoMSS991Final.lean` | 991:263 and its partner 627:364 |
 | 6 | `lean_rank/LeanRank/SecondDescent719.lean` (`zero_of_VQ0`, `zero_of_VQinf`), `NoMSS719.lean` | 719:161 and its partner 440:279 |
 | 7 | `lean_rank/LeanRank/RankZero991.lean` (`finrank_C991`), `RankZero719.lean` (`Einv719_finite`, `Einf719_finite`) | Rank 0 (K1, run 16) |
@@ -46,5 +46,5 @@ by the kernel. Left to the reader: that the statements say what the census means
 
 ## Known gaps
 
-From `LEDGER.md` and review R17M: no person has read anything here; no separate review has read K1's rank-0
+From `LEDGER.md` and review R17M: nothing here has been peer-reviewed; no separate review has read K1's rank-0
 certificate checkers line by line; the stub has no reading-time estimates and was not tested on a reader.

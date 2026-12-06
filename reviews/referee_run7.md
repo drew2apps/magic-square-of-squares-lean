@@ -1,6 +1,6 @@
 # Referee report, run 7 (hostile claims editor)
 
-Start: Fri Nov 27 15:00:58 UTC 2026. Reviewer of `git diff run6..run7` in /home/claude/conductor/int7 (branch run7, HEAD 060b1f1).
+Start: Fri Nov 27 15:00:58 UTC 2026. Reviewer of `git diff run6..run7` in <workspace>/int7 (branch run7, HEAD 060b1f1).
 Written by an AI model; not read by a person. I edit no repository file; scratch work in /tmp/referee7/.
 
 ## Log
@@ -67,7 +67,7 @@ H3 tables and the corrections hold; H1's "one open pair" is withdrawn rightly.
   tuples (1109503,597671,6,1), (3,1,2,1) and one for (204724,97893) are cut (at 41, 29, 101); the vectorised test
   reproduces (5,1), (17,1) at 1181. So "locally soluble everywhere" for the 7 pairs holds; but the committed record
   for 1200 < p < 20000 is exact_local only, so "explicit points to 67,583" overstates what is committed.
-15:30 Bundle provenance: unpacked /mnt/user-data/uploads/40b9ad47-roadmap-h.tar.bin in /tmp/referee7/bundle and compared
+15:30 Bundle provenance: unpacked <workspace>/40b9ad47-roadmap-h.tar.bin in /tmp/referee7/bundle and compared
   with int7: the only changed bundle files are the banners of HANDOFF and REPORT_H1/H2/H3/H4/H6/H7, h2_control.py's
   fallback, and the docstrings of h3_weil.py, h3_sizes.py; the G3 block records (sd/dm/r0/stage 13000, times.txt) are
   byte-identical to the bundle's; CENSUS_TABLE_G3.tsv differs from the bundle's only in the (12007,1799) row.

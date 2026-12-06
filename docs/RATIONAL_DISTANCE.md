@@ -44,7 +44,7 @@ have square norms. A nonzero element of `ℚ(i)` of square norm is a positive sq
 
 *Step 4, back to `C`.* `X = (β/2)(1 − x)`, so the `x`-coordinates `∞, 0, 1, −1, i, −i` give `X = ∞, β/2, 0, β, −i, 1`. But `X = (w₁/w₂)²` is a square of `K`, and `β/2`, `β`, `−i` are not squares of `K` (the norms of the first two are `1/2` and `2`, and `−i = u²` has no solution in `K`). `X = 0` means `w₁ = 0` and `w₃² = i·w₂²`, and `w₂ = 0` (the case left out in step 1, `X = ∞`) means `w₃² = (1 − i)·w₁²`: impossible, since `i` and `1 − i` are not squares of `K`. So `X = 1`: `w₁² = w₂²`, which contradicts `w₁² − w₂² = 1/D`. ∎
 
-Every computation of this proof is checked in exact arithmetic by `scripts/rational_distance/rd_prop1.py` (output `rd_prop1.txt`); no Jacobian and no elliptic-curve package is used (sympy expands the two polynomial identities; the rest is arithmetic with fractions). What the proof takes from the literature: the rank of `y² = x³ − x` over `ℚ` is 0; the rank over a quadratic field is the sum of the ranks of the curve and of its twist; reduction at a prime of good reduction is injective on torsion of order prime to the residue characteristic (Silverman, *The Arithmetic of Elliptic Curves*, VII.3.1). The first version of this note identified the Jacobian of `C` with Sage and compared point counts, which was evidence and not a proof; the proof above replaces it. (`rd.py curve` still compares the numbers of points of `C` and `E` modulo 11 primes; the proof no longer uses it.)
+Every computation of this proof is checked in exact arithmetic by `experiments/cuboid_and_related/rational_distance/rd_prop1.py` (output `rd_prop1.txt`); no Jacobian and no elliptic-curve package is used (sympy expands the two polynomial identities; the rest is arithmetic with fractions). What the proof takes from the literature: the rank of `y² = x³ − x` over `ℚ` is 0; the rank over a quadratic field is the sum of the ranks of the curve and of its twist; reduction at a prime of good reduction is injective on torsion of order prime to the residue characteristic (Silverman, *The Arithmetic of Elliptic Curves*, VII.3.1). The first version of this note identified the Jacobian of `C` with Sage and compared point counts, which was evidence and not a proof; the proof above replaces it. (`rd.py curve` still compares the numbers of points of `C` and `E` modulo 11 primes; the proof no longer uses it.)
 
 **The general case, as a remark.** For classes `D₁, …, D₄` that are not equal the same computation gives a curve `C_D` whose Jacobian is the twist of `E` by `δ = D₁D₂D₃D₄`; for a point with four rational distances the twist is the congruent number curve `y² = x³ − d²x` of the squarefree part `d` of `δ` (`d = n` in Si's notation). We did not work this out further. Si's corollary quoted above does: it needs rank at least 2 over `ℚ`.
 
@@ -54,13 +54,13 @@ Fix `y = r/s` in lowest terms and write `x = u/v`. Up to the common factor `sv`,
 
     su + i·rv,    s(u − v) + i·rv,    su + i·(r − s)v,    s(u − v) + i·(r − s)v
 
-over `ℤ[i]`, whose classes are supported on the primes of `2rs` (first two) and of `2s(r − s)` (last two), by Lemmas S1 to S3 of `LAST_PAIR.md` applied to each form. This is a system of the kind that `scripts/cover_descent/tuple_descent.py` treats: it computes the tuples of four classes that pass every local test, at the primes of the supports and all primes up to 150. The tuple of the point at infinity of the line always remains.
+over `ℤ[i]`, whose classes are supported on the primes of `2rs` (first two) and of `2s(r − s)` (last two), by Lemmas S1 to S3 of `LAST_PAIR.md` applied to each form. This is a system of the kind that `scripts/census/cover_descent/tuple_descent.py` treats: it computes the tuples of four classes that pass every local test, at the primes of the supports and all primes up to 150. The tuple of the point at infinity of the line always remains.
 
 **A line is closed** when every tuple that remains has four equal classes: by Proposition 1 there is then no point with four rational distances on it.
 
 ## 3. Results
 
-`scripts/rational_distance/rd.py`, outputs in the same directory.
+`experiments/cuboid_and_related/rational_distance/rd.py`, outputs in the same directory.
 
 - **Lines `y = r/s` with `0 < r/s < 1/2` and `s ≤ 300`: 13,698 lines; 13,697 are closed** (`rd_scan_2_300.txt`, one line of output per line `y = r/s`). The exception is `y = 26/225`: the twelve tuples left are `(g, g, g, g)`, `(g, g, g, 199g)` and `(g, g, 199g, g)` for `g = 1, 3, 5, 15` (`225 − 26 = 199`, a prime `≡ 7 mod 8`).
 - The midline `y = 1/2` is closed too (one tuple, four equal classes); this is a known case.
@@ -85,7 +85,7 @@ over `ℤ[i]`, whose classes are supported on the primes of `2rs` (first two) an
 ## 6. Reproduce
 
 ```
-cd scripts/rational_distance
+cd experiments/cuboid_and_related/rational_distance
 python3 rd_prop1.py                                  # Proposition 1, exact arithmetic; ends with PROP1 OK
 python3 rd.py line 1,3
 python3 rd.py scan 2 300 > rd_scan_2_300.txt        # about 9 minutes

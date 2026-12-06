@@ -1,0 +1,10 @@
+Written by an AI model (REV09-T), not read by a person. (Program output; the program's own lines follow.)
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+atoms 39 genus 1: 29 genus 2: 10 sum of genera 49
+S4b: binary discriminants of all 39 atoms are constants times powers of r, r+-1, r^2+1, Q1, Q2: True []
+distinct j-functions among the 16 elliptic classes: 15 (non-constant: 16 )
+part 5(a): j(E_08) = j(E_LU): True ; twist parameter d = -1/16 ; -d a square in Q(r): True
+part 5(b): e on E_04 Jacobian: True ; j(2-isogenous) = j(E_L4): True ; twist parameter / (-2) a square: True -2
+part 5(c): j(E') = 256(r^2-r+1)^3(r^2+r+1)^3/(r^4(r^2+1)^2): True
+negative control (E_LU is not E_08 itself: d not a square): PASS
+RESULT PASS

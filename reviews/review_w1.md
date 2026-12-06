@@ -37,7 +37,7 @@ FIX items concern how well the supporting scripts are described and how well the
 3. **Escape hatches.** None of `sorry`, `admit`, `native_decide`, `implemented_by`, `unsafe`, `axiom`, `opaque` or
    `set_option` appears in the 6 new Lean files. None appears in Stoll's `EllipticCurves/` at 2164fb5 either (only
    in comments).
-4. **Independent Selmer computation.** `/home/claude/referee_w1/selmer.py` is my own script and does not use
+4. **Independent Selmer computation.** `<workspace>/selmer.py` is my own script and does not use
    theirs. It tests whether each of the 8 classes (E1) and 16 classes (E1′) is locally solvable at √2 (a 2-adic
    search with a unit-square test mod 4√2), at 3 (over F₉) and at both real places. Result: **Sel^φ(E1) = {±1}**
    and **Sel^ψ(E1′) = {1, 3}**, so 2^r ≤ 2·2/4 and r = 0. This matches the Lean case split class for class:
@@ -119,7 +119,7 @@ None.
    It would not catch a wrong class list. The Lean proof would catch one, because DescentW/DescentW′ quantify over
    all points; the right structural design is in the Lean, not the script. Fix: do not call the script an
    independent check; call it a "consistency check". Better, add a local-solvability Selmer computation. My
-   `/home/claude/referee_w1/selmer.py` is one (about 150 lines, under 1 min) and gives {±1} and {1, 3}.
+   `<workspace>/selmer.py` is one (about 150 lines, under 1 min) and gives {±1} and {1, 3}.
 3. **The forge file tests that side conditions are used, not that the classes are correct.**
    (`lean_rank/scripts/E1DescentForge.lean`)
    - Forged claims 1 to 3 apply V1, M1 or real_excl with a side condition that is false, such as `3 < 0`, `¬√2 ∣ √2`

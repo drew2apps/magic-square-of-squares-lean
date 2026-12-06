@@ -1,6 +1,6 @@
 # Referee report: integrate branch (claims editor / reproducibility)
 
-Repo /home/claude/review/repo2, main d2fe4c6 vs integrate 060ece0. Findings appended as found.
+Repo <workspace>/repo2, main d2fe4c6 vs integrate 060ece0. Findings appended as found.
 
 ## Progress notes (appended as found)
 

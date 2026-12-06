@@ -4,9 +4,9 @@ Written by an AI model (z30), not read by a person
 
 Started: Sat Nov 28 15:02:30 UTC 2026
 
-Scope: `experiments/research-pairing/xexc_curves/` in `/home/claude/conductor/int14` (XEXC_CURVES.md, EMIX_RANK.md,
+Scope: `experiments/research-pairing/xexc_curves/` in `<workspace>/int14` (XEXC_CURVES.md, EMIX_RANK.md,
 NOTES.md, scripts, outputs) and its summary in ROUND8_NOTES_2026-11-27.md §3; context xexc_geometry/, xexc_prior_art/.
-Scratch: /home/claude/conductor/z30/. The bundle's three long scripts were not rerun (per brief). Own scripts
+Scratch: <workspace>/z30/. The bundle's three long scripts were not rerun (per brief). Own scripts
 (each under 20 s here, nice 10, outputs `.txt` beside them): q1_graph_exact.py, q4_criterion.py, q4_lower_exact.py,
 q4_centre_exact.py, q4_jump_exact.py, q4_multiplicity.py, q4_frob_R.py, q4_frob_Rprime.py, q4_counts.py,
 q5_ellrank.py (q4_lower_exact and q4_centre_exact import a copy of the bundle's xc_emix.py, q1_graph_exact a copy
@@ -385,7 +385,7 @@ correctly said in the bundle.
 - xexc_curves/NOTES.md:65: "The Gusić–Tadić criterion (from memory; abstract opened)" → "The Gusić–Tadić criterion
   (Theorem 2.2 of arXiv:1211.3851; read by review z30 through a summarising reader, hypotheses checked)".
 
-**CI lines** (scripts in `/home/claude/conductor/z30/`, to be placed under e.g. `experiments/referee_z30/` with
+**CI lines** (scripts in `<workspace>/z30/`, to be placed under e.g. `experiments/referee_z30/` with
 outputs; run times here, 2 shared cores, nice 10):
 
     python3 -I experiments/referee_z30/q4_criterion.py      | diff - experiments/referee_z30/q4_criterion.txt     # 4 s

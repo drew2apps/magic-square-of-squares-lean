@@ -1,24 +1,24 @@
-Written by an AI model (p18), not read by a person. A draft referee packet (run 18, 30 November 2026); nothing has
+Written with Claude (an AI model) for this project. A draft referee packet (run 18, 30 November 2026); nothing has
 been sent to anyone. Every argument and computation below was produced and checked by AI models only.
 
 # Referee packet: the rational curves on the resolved surface of 3×3 magic squares of squares (M3-12)
 
-Repository paths are relative to the root. `R16/` abbreviates `experiments/research-pairing/round16_moonshot/`.
+Repository paths are relative to the root. `R16/` abbreviates `experiments/curves_on_the_surface/round16_moonshot/`.
 The source write-up is `R16/moonshot_m3_bombieri_lang/MOONSHOT_M3.md` §10 (kept as delivered) with its erratum
 `R16/moonshot_m3_bombieri_lang/ERRATUM_M3.md`; the reviews are `R16/moonshot_m3_check/REVIEW_M3.md` ("m3check"),
 `reviews/review_m3v.md` ("m3v"), `reviews/review_m3p.md` (prior art, with p18's addendum). Status: tier C in
 `LEDGER.md` (a written proof whose computational steps were recomputed exactly by two AI agents other than its
-author); no person has read it.
+author); not yet peer-reviewed.
 
-*Added in release 0.8.2 (run 19, i19, an AI model; not read by a person):* the paper written from this proof is posted
+*Added in release 0.8.2 (run 19, i19, an AI model):* the paper written from this proof is posted
 on aiXiv as aiXiv:2612.00004v1, <https://aixiv.online/abs/2612.00004> (not peer reviewed; not in this release; its numbering differs from this packet's). Some of its algebra
 and finite computations are kernel-checked in Lean (`LEDGER.md`, section "Round 16", the row on M3-12's Lean check, in
 the wording of the review REFK13); the geometry is not, and the theorem stays tier C.
 
-*Added in release 0.8.3 (run 20, i20, an AI model; not read by a person):* a second Lean pass (build agent K14, review
+*Added in release 0.8.3 (run 20, i20, an AI model):* a second Lean pass (build agent K14, review
 REFK14) checks more of that algebra: `LEDGER.md`, section "Round 16", the row "The second Lean check of M3-12's algebra",
 in the wording of the review REFK14; the charts, uniformisers, Kummer theory, Riemann–Hurwitz and the deductions are not
-formalised, and the theorem stays tier C. For curves of genus 1 on the same surface see `experiments/genus1_bound/`
+formalised, and the theorem stays tier C. For curves of genus 1 on the same surface see `experiments/curves_on_the_surface/genus1_bound/`
 (tier D).
 
 ## 1. The statement
@@ -194,7 +194,7 @@ Times: m3v's scripts rerun in under a minute each (`R16/m3_verification/README.m
 `v4_search.py` at `p = 13, e = 5` (843 s); `sd_theorem.py` about 10 s. The three Magma runs went through the public
 calculator; their log `R16/m3_verification/m3v_raw.txt` is the record and cannot be regenerated in CI.
 
-*Added in release 0.8.4 (i21, 3 December 2026; an AI model, not read by a person):* the rows "theorem" and "cor. (b)" rest, for plane degree 8 and 10 and for the larger primes, on m3v's runs alone. `v4_search.py` was rerun by i17h (30 November 2026) only with the arguments of `v4_search_a.txt` (`37:1 37:2 13:3`) and of `v4_search_small.txt` (`13:1 13:2`); the runs recorded in `v4_search_b.txt` (`p = 61, 97`, `e ≤ 2`; `p = 73`, `e = 2`; `p = 37`, `e = 3`; `p = 13`, `e = 4`) and `v4_search_c.txt` (`p = 17, 23`, `e = 4`; `p = 11, 13`, `e = 5`, plane degree 10) have not been rerun by anyone but m3v (`R16/m3_verification/README.md`, table "Rerun": "not rerun"). They are searches over finite fields, evidence and not part of the proof.
+*Added in release 0.8.4 (i21, 3 December 2026; an AI model):* the rows "theorem" and "cor. (b)" rest, for plane degree 8 and 10 and for the larger primes, on m3v's runs alone. `v4_search.py` was rerun by i17h (30 November 2026) only with the arguments of `v4_search_a.txt` (`37:1 37:2 13:3`) and of `v4_search_small.txt` (`13:1 13:2`); the runs recorded in `v4_search_b.txt` (`p = 61, 97`, `e ≤ 2`; `p = 73`, `e = 2`; `p = 37`, `e = 3`; `p = 13`, `e = 4`) and `v4_search_c.txt` (`p = 17, 23`, `e = 4`; `p = 11, 13`, `e = 5`, plane degree 10) have not been rerun by anyone but m3v (`R16/m3_verification/README.md`, table "Rerun": "not rerun"). They are searches over finite fields, evidence and not part of the proof.
 
 ## 4. Context: genus 1 (not part of the theorem)
 

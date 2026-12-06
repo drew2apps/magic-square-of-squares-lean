@@ -2,14 +2,14 @@
 
 Written by an AI model (reviewer z14), not read by a person. Scratch and scripts: experiments/referee_z14/ in
 
-> Committed as written apart from this note. In this repository the reviewer's folder is `experiments/referee_z14/; the notes reviewed are `experiments/research-pairing/explore3/`, `explore4/` (section 5) and `explore5/` (section 1)`. Paths under `/home/claude/` are the reviewer's scratch folders.
-worktree /home/claude/conductor/z14 (branch run11_z14). Findings are appended as they are made.
+> Committed as written apart from this note. In this repository the reviewer's folder is `experiments/referee_z14/; the notes reviewed are `experiments/research-pairing/explore3/`, `explore4/` (section 5) and `explore5/` (section 1)`. Paths under `<workspace>/` are the reviewer's scratch folders.
+worktree <workspace>/z14 (branch run11_z14). Findings are appended as they are made.
 
 ## Log
 - Copied explore3's cassels.py, sel.py to experiments/referee_z14/e3_cassels.py, e3_sel.py; the only edits are the
   sys.path lines (/tmp/t10 removed, /tmp/mix replaced by the script's folder). Read before running: no file writes,
   no network; PARI qfsolve, factor, hilbert, p-adic sqrt; random local-point search.
-- EXPLORATION_4_2026-11-27.md is NOT in /home/claude/untrusted/explore4/explore4/ (nor anywhere on this machine:
+- EXPLORATION_4_2026-11-27.md is NOT in <workspace>/explore4/explore4/ (nor anywhere on this machine:
   `find / -name 'EXPLORATION_4*'` finds nothing). For its §5 I review only the scripts and outputs that are there
   (kappa.py, kappa.txt, tangent_norm.py, tangent_norm.txt) and the claims as quoted in my brief.
 - Early structural observations (from the pilot files and t10_pairct.Pair on new ratios):
@@ -45,7 +45,7 @@ worktree /home/claude/conductor/z14 (branch run11_z14). Findings are appended as
   Also: R+ and R- are irreducible over Q with root field Q(zeta_12), so every odd prime of W is = 1 mod 12, and
   W = R+^2 = 1 mod 8 (R+ - R- = 4mn(m^2-n^2)). Hence the "controls" S*J(-1), S*J(2) of task23.py (14,160/14,160,
   "J factor = -1 on 0") are identically true and test nothing.
-- Scope extension received: EXPLORATION_5 §1 "Theorem B" (/home/claude/untrusted/explore5/explore5/). Read
+- Scope extension received: EXPLORATION_5 §1 "Theorem B" (<workspace>/explore5/explore5/). Read
   EXPLORATION_5 §1, redei_k.py, redei_k.txt, redei_dbg2.py (tangent_norm.py is byte-identical to explore4's).
   redei_k.py compares its right side with pipeline.cassels (explore4's copy of cassels.py, the same engine), not with
   rank_second; it needs /tmp/rn, /tmp/mix (not created here).

@@ -30,7 +30,7 @@ isogeny step is valid. What needs fixing: one false sentence in the new doc text
    warning. G1:417 --maxN 2e11 prints 13 series lines, 3 of which appear in the file as isogeny lines. CHANGES.md:9 has a
    stray space in "it does .".
 
-### What the referee checked (all in /home/claude/rv_w7, python3 -I)
+### What the referee checked (all in <workspace>, python3 -I)
 - (1) global.analyse re-run on all 268 closed census pairs: 249 closed by ellrank (165 + 84), and the 19 it leaves open
   are exactly OLD2 + NEW17. The git history (4ad9ae6 \ d185af6 = NEW17; OLD2 named in the doc at 4ad9ae6) and the tables
   agree.
@@ -65,7 +65,7 @@ target model is recomputed from (m,n) (merge asserts JSON model == rows[i][3]); 
 NIT: c46/isomorphic/two_isogenous/isogeny_chain are defined twice verbatim (lines ~84-117 and ~119-148).
 NIT: torsion_step/torsion_all (--torsion) exist but are not wired into __main__ (dead code; output file never produced).
 
-(5) Re-runs in /home/claude/rv_w7 (python3 -I): `--pairs '112,15'` -> line identical to census_lvalue_exact.txt:1 (stripped
+(5) Re-runs in <workspace> (python3 -I): `--pairs '112,15'` -> line identical to census_lvalue_exact.txt:1 (stripped
 of the PARI suffix), 15.7 s. `--negative` -> identical to census_lvalue_exact_negative.txt, 11/11 refused (78 s, 2 cores busy).
 NIT: the forged "a_7 one more" is at a BAD prime (7 | N = 2^4*3*5*7*97*113*127; q5 picks 7 because 5 is bad, assuming 7 is
 good). So no good small prime is forged; the test still refuses, but its label/intent is off (census_lvalue_exact.py negative(), q5).

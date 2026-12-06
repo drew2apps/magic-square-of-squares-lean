@@ -1,6 +1,6 @@
 # x4 (run 6) — hostile review, then packaging, of Fable run 5 part 2 (F0 census table + 9000–11000, F5 L-values)
 
-Written by an AI model; not read by a person. Worktree /home/claude/conductor/x4 (branch run6_x4, base 419c91a).
+Written by an AI model; not read by a person. Worktree <workspace>/x4 (branch run6_x4, base 419c91a).
 Started 22:00 UTC; hard stop 00:30 UTC. Environment: python3, sympy 1.14, cypari2/PARI 2.17.4, numpy.
 
 ## 22:00 UTC — start
@@ -84,7 +84,7 @@ Scratch clone of 419c91a at /tmp/x4/s with both trees copied in (no file collide
 
 # REVIEW (x4, run 6) — Fable run 5 part 2: F0 census table and 9000 < m ≤ 11000; F5 L-values
 
-Written by an AI model; not read by a person. Inputs: /home/claude/untrusted/run5b (F0, F5) and the three reports.
+Written by an AI model; not read by a person. Inputs: <workspace>/run5b (F0, F5) and the three reports.
 Checks run on a clean copy of 419c91a with the bundle copied in, Python 3.13, sympy 1.14, PARI 2.17.4 (cypari2),
 numpy 2.5, 2 cores (shared). My scripts: /tmp/x4/mine/ (committed as experiments/referee_x4/).
 
@@ -160,7 +160,7 @@ numpy 2.5, 2 cores (shared). My scripts: /tmp/x4/mine/ (committed as experiments
 
 ## 22:24 UTC — incident (fixed)
 A `cd X && (job) & mkdir -p samples_11k` line ran the cd only inside the background job, so `samples_11k/` (my item-2
-rerun copies, 13 files) was created in the shell's start folder /home/claude/conductor/int5/scripts/g1_full (another
+rerun copies, 13 files) was created in the shell's start folder <workspace>/int5/scripts/g1_full (another
 worktree). It was untracked there and only mine (timestamps 22:22:44 UTC); I moved it into my worktree
 (experiments/referee_x4/samples_11k/) at once. Nothing else in int5 was touched. From here on: absolute paths only.
 - rank_hard.py effort 8 rerun for (10512,145), both signs: bounds 1 3 on both curves of each class (identical).

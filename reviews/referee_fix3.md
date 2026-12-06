@@ -2,7 +2,7 @@
 
 Status: complete
 
-## Checks done (all from /home/claude/review/repo2 at 8784fbc, read-only)
+## Checks done (all from <workspace>/repo2 at 8784fbc, read-only)
 
 - `python3 scripts/degenerate_squares.py 1000 | diff - scripts/degenerate_squares.txt`: passes (0.2 s).
 - `python3 scripts/verify_manifest.py`: MANIFEST OK, 433 listed, 433 tracked.

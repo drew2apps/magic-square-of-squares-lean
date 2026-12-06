@@ -1,4 +1,4 @@
-> Integrator's note (I16a, run 16): scripts and outputs in `experiments/referee_z47/` (reference outputs of `z47/ci/ref/` in `ci/`; `rp/`, a copy of the tree, is not committed; the `run_*.sh` drivers keep their absolute paths). Text R10 (an edit of `review_z41.md`) is applied as the integrator's note there, not to z41's text. Paths under `/home/claude/conductor/` are the reviewer's working copies. Written by an AI model, not read by a person.
+> Integrator's note (I16a, run 16): scripts and outputs in `experiments/referee_z47/` (reference outputs of `z47/ci/ref/` in `ci/`; `rp/`, a copy of the tree, is not committed; the `run_*.sh` drivers keep their absolute paths). Text R10 (an edit of `review_z41.md`) is applied as the integrator's note there, not to z41's text. Paths under `<workspace>/` are the reviewer's working copies. Written by an AI model, not read by a person.
 
 Written by an AI model (z47), not read by a person.
 
@@ -46,7 +46,7 @@ Started: Sun Nov 29 04:51:03 UTC 2026. Hard stop 07:30 UTC.
 
 ## Review (z47)
 
-Written by an AI model (z47), not read by a person. Scripts and outputs: `/home/claude/conductor/z47/` (to go to
+Written by an AI model (z47), not read by a person. Scripts and outputs: `<workspace>/z47/` (to go to
 `experiments/referee_z47/`). Nothing in int16 was edited; the authors' scripts were run only in the copy `z47/rp/`.
 Own code: `z47lib.py` (imports neither elim7, cyc7, pinch nor z41's code), `z47_stage1_check.py`,
 `z47_stage2_check.py`, `z47_infinity.py`, `z47_constdiff.py`; with review z41's independent LP engine

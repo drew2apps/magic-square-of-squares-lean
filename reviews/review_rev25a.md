@@ -29,7 +29,7 @@ in-tree-candidate algorithm for Lemma GL's upper bound; a full replication of th
 Nothing here is labelled new.
 
 ## Log
-- 14:34 Read BRIEF_COMMON25.md and brief_rev25.md (REV25-A section). Scratch /home/claude/conductor/rev25a (git init). int25 HEAD = 87e5eed, clean.
+- 14:34 Read BRIEF_COMMON25.md and brief_rev25.md (REV25-A section). Scratch <workspace>/rev25a (git init). int25 HEAD = 87e5eed, clean.
 - 14:38 Read G1E.md (565 lines), h1/H1.md, reviews/review_refg1e.md, RUN_1977.md, G1E_EVIDENCE.md, the package README and run_1977/README, h1/README; LEDGER section "Genus 1, the classification", the Tiers table, README/CHANGES/CITATION/NOVELTY diffs. P1's three programs are in the tree (round17_tensor_scan/ts_new24_exact.py, genus1_bound/r17check/check_more.py, h1/p1/).
 - 14:42 Wrote my own implementation of the lower-bound side, `rev25a/rv_lower.py` (python-flint fmpq_poly, from G1E.md's prose only; not read: g1e's, H1's, REFG1E's, L3's code). Convention check: my M_0, M_1, M_2 at (x, u) = (3/7, 11/13) on y = 7x + 3 are byte-identical to p6_sage's log (3 numbers of ~450 digits). Lemma D's degree data from the tensor file (own parser): A_k total degree <= 78, x-degree <= 64, y-degree <= 64.
 - 14:43 Reference line c* = -2 (y = -2x + 9): the 13 bounds 2809^4, 2539^4, 2565, 295, 5, 5; 2922, sum 27184 (9 s); identical to gen_spec/spec_c-2.json at all 13 points, all three minors, all centres (contents, chains, e).

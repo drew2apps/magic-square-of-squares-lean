@@ -7,7 +7,7 @@ person.)
 Written by an AI model (W1), not read by a person; 28 November 2026 (UTC). It changes nothing: both ratios were open
 when it was written (`LEDGER.md` tier B, row "9 open"); since run 17 they are counted closed on their Lean proofs, not on
 Theorem A (`LEDGER.md` tier B, row "4 closed in tier A since run 17"; `docs/DECISIONS.md` §2). Conventions, tiers and timing
-as in `SECOND_DESCENT_SHEET.md`; commands run in `scripts/second_descent/`.
+as in `SECOND_DESCENT_SHEET.md`; commands run in `scripts/census/second_descent/`.
 
 **Theorem A** (`LAST_PAIR.md` §1; tier C): for `m = 627`, `n = 364`, `d = 521266`, the rational `t` with `d·Q₁(−it)`
 and `d·Q₂(−it)` both squares in `ℚ(i)` are `t = ±1`. With the class `d` and the partner map it would exclude both
@@ -42,7 +42,7 @@ older route of §8 (Sage and PARI) is a second program for most steps.
 4. **Lemma 4, the height of `C`.** `(P)` at the points above roots of unity, then `(Z)`: `μ ≤ 3651.3`,
    `h₂(C) ≤ 2·deg C·μ`. The chain of inequalities: by hand (§3); every number: exact script (logarithms enclosed).
 5. **Lemma 1, `E₁(ℚ) = ℤG ⊕ {O, T}`.** Rank ≤ 1: exact 2-isogeny descent (`|Sel(φ)| = 2`, `|Sel(φ̂)| = 64`) and a
-   second descent removing 15 cosets (`scripts/g1_full/rank_indep.py`); quoted: Silverman–Tate III.4–6. Generator:
+   second descent removing 15 cosets (`scripts/census/g1_full/rank_indep.py`); quoted: Silverman–Tate III.4–6. Generator:
    saturation at every prime ℓ ≤ 199, and every point of infinite order has `ĥ ≥ ĥ(G)/210²`, from `h − ĥ ≤ 4.444` on
    `E⁰` (quoted: Cremona–Prickett–Siksek Theorems 2 and 15, Silverman 1990 Theorem 1; Kodaira–Néron for `24P ∈ E⁰`)
    and a search with `|a|, e² ≤ 110`. `ĥ(G) ∈ [20.002899, 20.009091]`. Programs: PARI and Magma (bounds 1 and 1;
@@ -52,8 +52,8 @@ older route of §8 (Sage and PARI) is a second program for most steps.
 7. **For the Corollary only: the class `d = 521266`.** Lean (`class_of_mem_structTable`, `CoverDescentTable.lean`;
    tier A, from the laws on the class and the primes 5, 29, 37), up to the identification of its eight products with
    `Q₁`, `Q₂`, by hand (§11, the identity for `A·B`). Also Theorem D (§11; S2 by hand) with `cover_descent.py`,
-   `cover_bruteforce.py`, and the four-class descent (§12; in `scripts/cover_descent/`, `python3 tuple_descent.py
-   magic 627,364 | diff - tuple_627_364.txt`, 1 s). Reviewed (z21: holds): `experiments/r12a/` leaves the two
+   `cover_bruteforce.py`, and the four-class descent (§12; in `scripts/census/cover_descent/`, `python3 tuple_descent.py
+   magic 627,364 | diff - tuple_627_364.txt`, 1 s). Reviewed (z21: holds): `experiments/census/local_step_exhaustion/` leaves the two
    degenerate tuples here too; not needed, as the class is in Lean.
 8. **The partner and the degenerate points.** (991,263) is the partner: a solution `t ≠ 1` of it gives the solution
    `(t + 1)/(t − 1)` of (627,364) (Lean, `partner_forms_half`), so `t ∈ {0, ∞}`. `t = ±1` is no solution of

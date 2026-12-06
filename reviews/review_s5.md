@@ -1,6 +1,6 @@
 # Referee report, slice 5 (SIGMA_TRANSFER.md, scripts/sigma_*), branch slice5, commits ff3f815..393bbdf
 
-Hostile referee; scratch in /home/claude/conductor/review5/. Files under review not edited. Notes appended as I go.
+Hostile referee; scratch in <workspace>/review5/. Files under review not edited. Notes appended as I go.
 
 ## 0. Started 05:45 UTC
 Read: SIGMA_TRANSFER.md, README.md, base_census.py, sigma_lvalues.py, sigma_lcert.py, outputs.

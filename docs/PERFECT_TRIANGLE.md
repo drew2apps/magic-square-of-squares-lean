@@ -24,7 +24,7 @@ Here the rank 0 is PARI's (two curves of conductor 24 and 48, which are in every
 
 ## 2. The first step on a line, and the result
 
-On the line `y = r/s`, with `x = u/v`, the five numbers are, up to the factor `sv`, linear forms in `(u, v)` over `ℤ[i]` whose classes are supported on the primes of `2rs`; `scripts/perfect_triangle/pt.py` gives them to `tuple_descent.py`. The point at infinity of the line always leaves the tuples `g·(1, 1, 1, 1, 2)`. `y = r/s` is twice the area divided by the square of the side taken as base, and with the longest side as base `y ≤ √3/2`.
+On the line `y = r/s`, with `x = u/v`, the five numbers are, up to the factor `sv`, linear forms in `(u, v)` over `ℤ[i]` whose classes are supported on the primes of `2rs`; `experiments/cuboid_and_related/perfect_triangle/pt.py` gives them to `tuple_descent.py`. The point at infinity of the line always leaves the tuples `g·(1, 1, 1, 1, 2)`. `y = r/s` is twice the area divided by the square of the side taken as base, and with the longest side as base `y ≤ √3/2`.
 
 - **Every line `y = r/s` with `0 < r/s ≤ 0.867` and `s ≤ 200`: 10,604 lines, and on every one of them the only tuples left are of the shape `g·(1, 1, 1, 1, 2)`** (`pt_scan_200.txt`). By Proposition T there is then no perfect triangle on the line. Unlike the unit square, where one line in 13,698 stayed open, no line is left here. The same run to `s ≤ 300`: 23,754 lines, no exception (about 16 minutes; the output is not committed, only its last line and its SHA-256, `pt_scan_300_summary.txt`; CI reruns the part to 200).
 - **So, if the experiment is right: in a perfect triangle, for the longest side `c`, the number `2·Area/c²` in lowest terms has denominator above 300.** This is a census of lines, of the same kind as the census of ratios for the magic square, and not a step towards a proof: nothing says that the next line behaves in the same way.
@@ -44,7 +44,7 @@ On the line `y = r/s`, with `x = u/v`, the five numbers are, up to the factor `s
 ## 4. Reproduce
 
 ```
-cd scripts/perfect_triangle
+cd experiments/cuboid_and_related/perfect_triangle
 python3 pt.py line 1,3
 python3 pt.py scan 1 200 0.867 > pt_scan_200.txt      # about 15 minutes
 python3 pt_second.py 2>/dev/null | grep -v "PARI stack" > pt_second.txt     # needs cypari2

@@ -5,15 +5,15 @@ name: lean-ci
 # computer to a branch lean-ci/NAME of this repository (never main, never a tag; the branch is deleted after the build)
 # by scratch/lean_ci/lean_ci_build.sh (REPRODUCE.md, "Lean builds of candidate trees"). ci.yml does not run on these
 # branches (it runs on pushes to main, tags, pull requests and by hand); this workflow runs on nothing else.
-# Two jobs, copied from ci.yml: `main` is the Lean part of ci.yml's `build` (lake build, scripts/Audit.lean,
-# scripts/AuditInternal.lean, the checks and the forges; not the Python and C steps before lean-action), `rank` is
+# Two jobs, copied from ci.yml: `main` is the Lean part of ci.yml's `build` (lake build, scripts/checks/Audit.lean,
+# scripts/checks/AuditInternal.lean, the checks and the forges; not the Python and C steps before lean-action), `rank` is
 # ci.yml's `rank` (lean_rank/ on Lean v4.36.0), all of it. The same pinned actions as ci.yml, and two more:
 # actions/cache/restore at the commit that lean-action itself pins (restore only: these branches never save a cache, so
 # they cannot evict main's caches, which already fill most of the 10 GB of the repository), and actions/upload-artifact
 # v7.0.2 (the logs). lean-action runs with build, test, lint and its own cache off; the job runs `lake build` itself, so
 # that the log is a file.
 # Control files in the candidate tree (all optional):
-#   .lean-ci/strict    the diffs against the committed scripts/audit_line.txt, audit_output.txt, audit_internal.txt and
+#   .lean-ci/strict    the diffs against the committed scripts/checks/audit_line.txt, audit_output.txt, audit_internal.txt and
 #                      declared_theorems.txt fail the job; without it they are reported (summary, *.diff) and do not
 #                      fail it (builders add theorems before the integrator regenerates those files)
 #   .lean-ci/only      `main` or `rank`: only that job runs (the other shows as skipped)
@@ -32,13 +32,13 @@ name: lean-ci
 #                      reported; never fails the job (for a new forge file, whose lines ci.yml does not know yet)
 #   Blank lines and lines starting with # are ignored; any other line that does not have this form fails the job
 #   `config`.
-# What fails a job whatever the control files say: lake build failing; `sorry` in the build log; scripts/Audit.lean failing
+# What fails a job whatever the control files say: lake build failing; `sorry` in the build log; scripts/checks/Audit.lean failing
 # or printing no AUDIT OK line (it fails on any axiom other than propext, Classical.choice, Quot.sound); in `rank`, a
 # #print axioms line answered with another axiom; the checks and the forges of ci.yml (a check refused, a forged claim
 # accepted, or refused at a line other than the one ci.yml expects).
 # Logs: every job uploads ci-logs/ as the artifact logs-<job> (build.txt, audit.txt, internal.txt, the diffs, every
 # check and forge output, timing.txt, summary.md), also when it fails or is cancelled; summary.md is the job summary.
-# Since run 18 also mem.txt (scripts/ci_memlog.sh, every 15 s, printed to the step log as well), mem_peak.txt,
+# Since run 18 also mem.txt (scripts/checks/ci_memlog.sh, every 15 s, printed to the step log as well), mem_peak.txt,
 # time_v.txt (/usr/bin/time -v of each lake build) and build_serial.txt; the build steps have a timeout of 90 minutes.
 on:
   push:
@@ -145,11 +145,11 @@ jobs:
         run: |
           L=$GITHUB_WORKSPACE/ci-logs
           echo "cache: $([ -n "$MATCHED" ] && echo "restored $MATCHED" || echo 'none restored')" >> $L/timing.txt
-          # run 18 (i18): the memory log of scripts/ci_memlog.sh (every 15 s; also printed to the step log, which survives a
+          # run 18 (i18): the memory log of scripts/checks/ci_memlog.sh (every 15 s; also printed to the step log, which survives a
           # runner that dies before the artifact is uploaded) and LEAN_NUM_THREADS (default 2: with Lean's default of four
           # parallel processes a full build of lean_rank/ used 13.2 of 16 GB and all of the swap, run 46524910618)
           echo "runner: $(nproc) cores, $(awk '/^MemTotal:/{printf "%d MB", $2/1024}' /proc/meminfo) memory, $(awk '/^SwapTotal:/{printf "%d MB", $2/1024}' /proc/meminfo) swap; LEAN_NUM_THREADS=${THREADS:-unset}; one at a time first: ${SERIAL_N} module(s)" >> $L/timing.txt
-          ECHO=1 bash "$GITHUB_WORKSPACE/scripts/ci_memlog.sh" loop $L/mem.txt & MEM=$!
+          ECHO=1 bash "$GITHUB_WORKSPACE/scripts/checks/ci_memlog.sh" loop $L/mem.txt & MEM=$!
           [ -z "$THREADS" ] || export LEAN_NUM_THREADS=$THREADS
           TV=(); if [ -x /usr/bin/time ]; then TV=(/usr/bin/time -v -a -o "$L/time_v.txt"); fi
           mapfile -t T < $L/targets.txt
@@ -174,7 +174,7 @@ jobs:
             [ $rc = 0 ] || echo "lake build failed: exit $rc (build.txt)" >> $L/hard.txt
           fi
           kill $MEM 2>/dev/null || true
-          bash "$GITHUB_WORKSPACE/scripts/ci_memlog.sh" summary $L/mem.txt > $L/mem_peak.txt || true
+          bash "$GITHUB_WORKSPACE/scripts/checks/ci_memlog.sh" summary $L/mem.txt > $L/mem_peak.txt || true
           cat $L/mem_peak.txt >> $L/timing.txt
           if [ -f $L/time_v.txt ]; then grep -E '^== |Maximum resident|Elapsed|Exit status' $L/time_v.txt >> $L/timing.txt || true; fi
           touch $L/build_serial.txt $L/build.txt
@@ -194,16 +194,16 @@ jobs:
         run: |
           s=$(date +%s); f0=$(wc -l < ci-logs/hard.txt); hard() { echo "$1" >> ci-logs/hard.txt; echo "::error title=Axiom audit::$1"; }
           soft() { echo "$1" >> ci-logs/soft.txt; echo "::warning title=Committed audit files::$1"; }
-          lake env lean scripts/Audit.lean > ci-logs/audit.txt 2> ci-logs/audit_stderr.txt || hard "scripts/Audit.lean failed (audit.txt)"
+          lake env lean scripts/checks/Audit.lean > ci-logs/audit.txt 2> ci-logs/audit_stderr.txt || hard "scripts/checks/Audit.lean failed (audit.txt)"
           grep -q '^AUDIT OK:' ci-logs/audit.txt || hard "no AUDIT OK line in audit.txt"
           echo "::notice title=Axiom audit::$(grep '^AUDIT OK:' ci-logs/audit.txt || echo 'no AUDIT OK line')"
-          diff <(grep '^AUDIT OK:' ci-logs/audit.txt) scripts/audit_line.txt > ci-logs/audit_line.diff || soft "AUDIT OK line differs from scripts/audit_line.txt (audit_line.diff)"
-          diff <(sort ci-logs/audit.txt) <(sort scripts/audit_output.txt) > ci-logs/audit_output.diff || soft "audit.txt differs from scripts/audit_output.txt: $(grep -c '^<' ci-logs/audit_output.diff || true) line(s) new, $(grep -c '^>' ci-logs/audit_output.diff || true) gone (audit_output.diff)"
-          lake env lean scripts/AuditInternal.lean > ci-logs/internal.txt 2> ci-logs/internal_stderr.txt || hard "scripts/AuditInternal.lean failed (internal.txt)"
-          diff <(sort ci-logs/internal.txt) <(sort scripts/audit_internal.txt) > ci-logs/audit_internal.diff || soft "internal.txt differs from scripts/audit_internal.txt: $(grep -c '^<' ci-logs/audit_internal.diff || true) line(s) new, $(grep -c '^>' ci-logs/audit_internal.diff || true) gone (audit_internal.diff)"
+          diff <(grep '^AUDIT OK:' ci-logs/audit.txt) scripts/checks/audit_line.txt > ci-logs/audit_line.diff || soft "AUDIT OK line differs from scripts/checks/audit_line.txt (audit_line.diff)"
+          diff <(sort ci-logs/audit.txt) <(sort scripts/checks/audit_output.txt) > ci-logs/audit_output.diff || soft "audit.txt differs from scripts/checks/audit_output.txt: $(grep -c '^<' ci-logs/audit_output.diff || true) line(s) new, $(grep -c '^>' ci-logs/audit_output.diff || true) gone (audit_output.diff)"
+          lake env lean scripts/checks/AuditInternal.lean > ci-logs/internal.txt 2> ci-logs/internal_stderr.txt || hard "scripts/checks/AuditInternal.lean failed (internal.txt)"
+          diff <(sort ci-logs/internal.txt) <(sort scripts/checks/audit_internal.txt) > ci-logs/audit_internal.diff || soft "internal.txt differs from scripts/checks/audit_internal.txt: $(grep -c '^<' ci-logs/audit_internal.diff || true) line(s) new, $(grep -c '^>' ci-logs/audit_internal.diff || true) gone (audit_internal.diff)"
           n=$(cat MagicSquareOfSquares/*.lean | grep -c '^theorem \|^private theorem ' || true)
-          echo "theorem and private theorem lines in MagicSquareOfSquares/*.lean: $n; scripts/declared_theorems.txt: $(cat scripts/declared_theorems.txt)" > ci-logs/declared.txt
-          [ "$n" = "$(cat scripts/declared_theorems.txt)" ] || soft "$(cat ci-logs/declared.txt)"
+          echo "theorem and private theorem lines in MagicSquareOfSquares/*.lean: $n; scripts/checks/declared_theorems.txt: $(cat scripts/checks/declared_theorems.txt)" > ci-logs/declared.txt
+          [ "$n" = "$(cat scripts/checks/declared_theorems.txt)" ] || soft "$(cat ci-logs/declared.txt)"
           echo "audit: $(( $(date +%s) - s )) s" >> ci-logs/timing.txt
           if [ -s ci-logs/soft.txt ] && [ "$STRICT" = true ]; then echo "strict: $(wc -l < ci-logs/soft.txt) diff(s) against the committed files" >> ci-logs/hard.txt; fi
           [ "$(wc -l < ci-logs/hard.txt)" = "$f0" ]
@@ -217,10 +217,10 @@ jobs:
           s=$(date +%s); f0=$(wc -l < ci-logs/hard.txt)
           hard() { echo "$1" >> ci-logs/hard.txt; echo "::error title=Checks::$1"; }
           for c in CoverDescentChecks TwoDescentChecks; do
-            lake env lean scripts/$c.lean > ci-logs/$c.txt 2>&1 || hard "scripts/$c.lean refused ($c.txt)"
+            lake env lean scripts/checks/$c.lean > ci-logs/$c.txt 2>&1 || hard "scripts/checks/$c.lean refused ($c.txt)"
           done
-          if lake env lean scripts/LocalLawForge.lean > ci-logs/LocalLawForge.txt 2>&1; then hard "forged claims accepted in LocalLawForge"; fi
-          got=$(sed -n 's/^scripts\/LocalLawForge.lean:\([0-9]*\):[0-9]*: error.*/\1/p' ci-logs/LocalLawForge.txt | tr '\n' ' ')
+          if lake env lean scripts/checks/LocalLawForge.lean > ci-logs/LocalLawForge.txt 2>&1; then hard "forged claims accepted in LocalLawForge"; fi
+          got=$(sed -n 's/^scripts\/checks\/LocalLawForge.lean:\([0-9]*\):[0-9]*: error.*/\1/p' ci-logs/LocalLawForge.txt | tr '\n' ' ')
           [ "$got" = "26 29 32 40 43 46 49 53 " ] || hard "LocalLawForge: errors at lines '$got', expected '26 29 32 40 43 46 49 53 '"
           # run 18 (REF18, F15): a forged claim must be refused, not broken: no unknown name, recursion limit, timeout or parse error;
           # run 19 (REFK13, H1): nor an ambiguous name, a failed instance synthesis or a non-function applied ("(kernel) application
@@ -324,11 +324,11 @@ jobs:
           echo "cache: $([ -n "$MATCHED" ] && echo "restored $MATCHED" || echo 'none restored')" >> $L/timing.txt
           lake --version > $L/lakever.txt
           grep -q 'Lean version 4.36.0' $L/lakever.txt || { echo "not Lean 4.36.0: $(cat $L/lakever.txt)" >> $L/hard.txt; exit 1; }
-          # run 18 (i18): the memory log of scripts/ci_memlog.sh (every 15 s; also printed to the step log, which survives a
+          # run 18 (i18): the memory log of scripts/checks/ci_memlog.sh (every 15 s; also printed to the step log, which survives a
           # runner that dies before the artifact is uploaded) and LEAN_NUM_THREADS (default 2: with Lean's default of four
           # parallel processes a full build of lean_rank/ used 13.2 of 16 GB and all of the swap, run 46524910618)
           echo "runner: $(nproc) cores, $(awk '/^MemTotal:/{printf "%d MB", $2/1024}' /proc/meminfo) memory, $(awk '/^SwapTotal:/{printf "%d MB", $2/1024}' /proc/meminfo) swap; LEAN_NUM_THREADS=${THREADS:-unset}; one at a time first: ${SERIAL_N} module(s)" >> $L/timing.txt
-          ECHO=1 bash "$GITHUB_WORKSPACE/scripts/ci_memlog.sh" loop $L/mem.txt & MEM=$!
+          ECHO=1 bash "$GITHUB_WORKSPACE/scripts/checks/ci_memlog.sh" loop $L/mem.txt & MEM=$!
           [ -z "$THREADS" ] || export LEAN_NUM_THREADS=$THREADS
           TV=(); if [ -x /usr/bin/time ]; then TV=(/usr/bin/time -v -a -o "$L/time_v.txt"); fi
           mapfile -t T < $L/targets.txt
@@ -353,7 +353,7 @@ jobs:
             [ $rc = 0 ] || echo "lake build failed: exit $rc (build.txt)" >> $L/hard.txt
           fi
           kill $MEM 2>/dev/null || true
-          bash "$GITHUB_WORKSPACE/scripts/ci_memlog.sh" summary $L/mem.txt > $L/mem_peak.txt || true
+          bash "$GITHUB_WORKSPACE/scripts/checks/ci_memlog.sh" summary $L/mem.txt > $L/mem_peak.txt || true
           cat $L/mem_peak.txt >> $L/timing.txt
           if [ -f $L/time_v.txt ]; then grep -E '^== |Maximum resident|Elapsed|Exit status' $L/time_v.txt >> $L/timing.txt || true; fi
           touch $L/build_serial.txt $L/build.txt

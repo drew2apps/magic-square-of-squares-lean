@@ -1,4 +1,4 @@
-> Integrator's note (I15b, run 15): the new names proposed in §5 are used in the notes and in LEDGER.md (old names in parentheses once per file; the scripts and their outputs keep the old names). Paths under `/home/claude/conductor/z38/` are the reviewer's working copy; `resid.py`, `cmp.py`, `search.py`, `thmC.py`, `p4q_direct.py` and their outputs are committed in `experiments/referee_z38/` (`z38/run/`, the reruns of the authors' scripts, is not). Written by an AI model, not read by a person.
+> Integrator's note (I15b, run 15): the new names proposed in §5 are used in the notes and in LEDGER.md (old names in parentheses once per file; the scripts and their outputs keep the old names). Paths under `<workspace>/z38/` are the reviewer's working copy; `resid.py`, `cmp.py`, `search.py`, `thmC.py`, `p4q_direct.py` and their outputs are committed in `experiments/referee_z38/` (`z38/run/`, the reruns of the authors' scripts, is not). Written by an AI model, not read by a person.
 
 Written by an AI model (z38), not read by a person.
 
@@ -38,7 +38,7 @@ Started: Sat Nov 28 22:52 UTC 2026 (date -u). Hard stop 01:00 UTC.
 - 23:10 `z38/thmC.py`: Theorem C applied with my own gcd/cofactor code, K ≤ 16: 54 families with d ≥ 1, 41 with positive
   exponent, bound < 5 in all 41, the 13 uncovered ones are exactly round 11's list. M(d) gcd criterion = sympy gcd
   for all 1 740 families K ≤ 30. P4 cofactor resultant Res(Q, Q*) = 1 for both e₃ (sympy).
-- 23:11 prior art: cloned uwe-schwarz/magic-squares-of-squares (d35c18f, 27 Aug 2026) into /home/claude/untrusted/z38/ms,
+- 23:11 prior art: cloned uwe-schwarz/magic-squares-of-squares (d35c18f, 27 Aug 2026) into <workspace>/z38/ms,
   ran nothing; read hourglass-sunit.md in full (723 lines), two-block-exponent-one.md head + §10 grep.
 
 ## Final
@@ -84,7 +84,7 @@ Edge cases checked: `α = 0`/`β = 0` (axis; rule F for `(k,0)`, `(0,l)`; Lemma 
 exception is `p = 5`); signs (four patterns modulo a global sign; `e₁ = −ε_aε_b`); `σ ↔ σ̄` (π ↔ π̄ is the same as
 σ ↔ σ̄ with a global sign, so two orientations per box suffice).
 
-### 2. Independent recomputation (scripts in `/home/claude/conductor/z38/`)
+### 2. Independent recomputation (scripts in `<workspace>/z38/`)
 - `resid.py`: my own enumeration, exact rationals, log bounds by mpmath interval arithmetic, exact vertex and
   recession-cone test, exact finite check of every box in both orientations. `6 6`: 1654 / 1300 / 44 / 310, 155
   up to σ↔σ̄ (53, 24, 24, 54), the same set as `residual_k6_l6.txt` (`cmp.py`); `6 6 --C`: 131; `4 4`: the 16 rows
@@ -167,7 +167,7 @@ four of its notes found no cyclotomic-factor or Faltings argument. As z34 found,
     python3 -I -B $H/cyclo_sizes.py | diff - $H/cyclo_sizes.txt                   # 0.7 s
     python3 -I -B $H/curves_pari.py | diff - $H/curves_pari.txt                   # 2.6 s (PARI)
     python3 -I -B $H/side_search.py | diff - $H/side_search.txt                   # 14.3 s
-    # review z38 (copy /home/claude/conductor/z38/{resid,cmp,search,thmC,p4q_direct}.py and outputs to experiments/referee_z38/):
+    # review z38 (copy <workspace>/z38/{resid,cmp,search,thmC,p4q_direct}.py and outputs to experiments/referee_z38/):
     Z=experiments/referee_z38
     python3 -I -B $Z/resid.py 6 6 | diff - $Z/r66.txt                            # 14.8 s (sympy, mpmath)
     python3 -I -B $Z/resid.py 6 6 --C | diff - $Z/r66C.txt                        # 15.1 s

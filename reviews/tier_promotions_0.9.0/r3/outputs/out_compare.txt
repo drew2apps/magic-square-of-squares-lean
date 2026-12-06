@@ -1,0 +1,4 @@
+out_m2_exact.txt vs count_m2_exact.txt : characters 256 256 ; identical per character: True
+out_m3_exact.txt vs count_m3_modp.txt : characters 256 256 ; identical per character: True
+out_m4_exact.txt vs count_m4_modp.txt : characters 256 256 ; identical per character: True
+out_m4_exact.txt vs count_m4_modp_p2.txt : characters 256 256 ; identical per character: True

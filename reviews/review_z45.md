@@ -1,4 +1,4 @@
-> Integrator's note (I16a, run 16): scripts and outputs in `experiments/referee_z45/` (hard-coded `sys.path` lines changed by the integrator to paths relative to the file); X8's folder is `experiments/research-pairing/x8_exceptional_rank/`. Paths under `/home/claude/conductor/` are the reviewer's working copies. `ci_times.sh` keeps its absolute paths (a record; not run by CI). Written by an AI model, not read by a person.
+> Integrator's note (I16a, run 16): scripts and outputs in `experiments/referee_z45/` (hard-coded `sys.path` lines changed by the integrator to paths relative to the file); X8's folder is `experiments/research-pairing/x8_exceptional_rank/`. Paths under `<workspace>/` are the reviewer's working copies. `ci_times.sh` keeps its absolute paths (a record; not run by CI). Written by an AI model, not read by a person.
 
 Written by an AI model (z45), not read by a person.
 
@@ -78,7 +78,7 @@ All of X8's claims hold as stated, except two points of wording, one claim that 
 4. *Small:* step C's four equations on top of `sigma_equation`, `add_sum`, `add_prod` (`field_simp; ring`), and t₀ ∈ {0, ±1, ∞}.
 5. *Large, after Theorem E is in Lean:* Theorem U for PF_E-type ratios, composing 1–4 with `quartic_b`, `quartic_b_frey`, `partner_forms`. Theorem P and Theorem U′ (Cassels–Tate pairing, Θ) are not Lean-friendly; leave them in tier C.
 
-### CI lines (wall times on this machine, 2 shared cores, `nice -n 10`; scripts in `/home/claude/conductor/z45/`; on import into the repository fix the three hard-coded `sys.path` lines)
+### CI lines (wall times on this machine, 2 shared cores, `nice -n 10`; scripts in `<workspace>/z45/`; on import into the repository fix the three hard-coded `sys.path` lines)
 
 ```
 python3 descent.py                              #  0.1 s  self-test: congruent n = 1,5,6,7,34,41,65 -> 2,3,3,3,4,4,4
@@ -104,8 +104,8 @@ python3 wz_examples.py ; python3 tors_reduction.py     #  0.1 s each
 - No own Cassels–Tate implementation; the second pairing program is the repository's.
 - Hard-stop note: the common brief says 05:00 UTC, the task brief and prompt 07:00 UTC; this review finished at 03:47.
 
-### Files (all in `/home/claude/conductor/z45/`; every script begins "Written by an AI model (z45)")
-`descent.py`, `test_B.py` (+ `test_B_*.jsonl`, `test_B_*_summary.txt`), `test_P.py` (+ `test_P_420_3000.jsonl`), `test_P_ct.py` (+ `test_P_ct_out.txt`), `test_P_closed.py`, `test_P_an.py`, `test_P_sha.py`, `test_P_an2.py` (+ `.txt`), `step_c_mine.py` (+ `.txt`), `symbol_check.py`, `recount.py` (+ `recount_3000.txt`, `recount_30000.txt`), `hyp_h.py` (+ `hyp_h_2e7_full.txt`), `member_check.py`, `wz_examples.py`, `tors_reduction.py`, `ci_times.sh` (+ `ci_times.txt`). Third-party: `/home/claude/untrusted/z45/uwe/` (clone, read only, nothing run). Nothing in int16 or x8 was edited.
+### Files (all in `<workspace>/z45/`; every script begins "Written by an AI model (z45)")
+`descent.py`, `test_B.py` (+ `test_B_*.jsonl`, `test_B_*_summary.txt`), `test_P.py` (+ `test_P_420_3000.jsonl`), `test_P_ct.py` (+ `test_P_ct_out.txt`), `test_P_closed.py`, `test_P_an.py`, `test_P_sha.py`, `test_P_an2.py` (+ `.txt`), `step_c_mine.py` (+ `.txt`), `symbol_check.py`, `recount.py` (+ `recount_3000.txt`, `recount_30000.txt`), `hyp_h.py` (+ `hyp_h_2e7_full.txt`), `member_check.py`, `wz_examples.py`, `tors_reduction.py`, `ci_times.sh` (+ `ci_times.txt`). Third-party: `<workspace>/z45/uwe/` (clone, read only, nothing run). Nothing in int16 or x8 was edited.
 
 ### For the main session's memory (none from memory used)
 Nothing new about the user. Project fact worth keeping: the second-descent curves of square-type ratios are Wang–Zhang's family (arXiv:2303.05058), y² = x(x − a²)(x + b²) with 2(a² + b²) a square.

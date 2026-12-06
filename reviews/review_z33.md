@@ -3,7 +3,7 @@
 Written by an AI model (z33), not read by a person.
 
 *Integrator's note (I14b, run 14, 28 November 2026; written by an AI model, not read by a person): copied unchanged
-apart from this note. Paths are the reviewer's scratch folder (`/home/claude/conductor/z33/`, `n9copy/`, `n9mut/`);
+apart from this note. Paths are the reviewer's scratch folder (`<workspace>/z33/`, `n9copy/`, `n9mut/`);
 n9's bundle is `experiments/research-pairing/nine_two_primes/`, and `z33_bb.py`, `z33_elim.py`, `z33_table.py` are in
 `experiments/referee_z33/` (not `reviews/z33/` as §5 suggests); `z33_ctrl.py`'s identity is now inside `direct90.py`.
 Every [fix] and replacement text of §5 is applied (`CHANGES.md`, Fourteenth run). One slip, left in the review's text below: §4 ("Others found") and the verdict table of §5 cite arXiv:1809.03067 as
@@ -109,7 +109,7 @@ Checked by hand first, then compared with the note.
 
 ## 2. Independent re-implementation (my code from the prose; z33_bb.py written before reading any n9 script, z33_elim.py before reading nine2.py; the odd-d restriction in z33_table.py was added after reading fs2_primes.py, with its justification in the comment; no n9 code imported)
 
-All in `/home/claude/conductor/z33/`, exact arithmetic, run with `nice -n 10 python3 -I`.
+All in `<workspace>/z33/`, exact arithmetic, run with `nice -n 10 python3 -I`.
 
 - **`z33_bb.py 124 124 --plant`** (output `z33_bb_124.txt`, 79 s wall / 39 s CPU): pattern BB with g = h = 1 for
   every k, l ≤ 124, all 4 role assignments {X1,X2} = {a,b}, {S1,S2} = {c,d}, all 8 signs, both S1 = (k, ±(l−1)),
@@ -163,7 +163,7 @@ All in `/home/claude/conductor/z33/`, exact arithmetic, run with `nice -n 10 pyt
   P1(z0,w0) = z0^k w0^l·(2i/e²)·(s_c x_c − x_a − s_b x_b), x_v = Im(G_v²), holds exactly in every case. This is the
   positive control I propose for direct90.py (§3).
 
-## 3. n9's scripts, run in a copy (`/home/claude/conductor/z33/n9copy/`, `python3 -I -B`, read first)
+## 3. n9's scripts, run in a copy (`<workspace>/z33/n9copy/`, `python3 -I -B`, read first)
 
 Read: fs2_primes.py, direct90.py, uniform.py in full; nine2.py and nine2fast.py core and every file write (only with
 `--write`/`--details`; they insert their own folder in sys.path, hence the copy). Results (wall time here, shared

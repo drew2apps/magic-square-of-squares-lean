@@ -48,7 +48,7 @@ Theorem 7 is a finite statement. Its proof: congruences leave 425 ratios (`G1.ex
 
 ## 3. What the criterion decides (in Lean: Theorems 6 and 6b; the rest computed)
 
-`scripts/cover_descent/structure/class_struct.py`, with the primes of the octic below 10⁵:
+`scripts/census/cover_descent/structure/class_struct.py`, with the primes of the octic below 10⁵:
 
 - Of the 119 ratios of Theorem 7, **67 are excluded by the criterion alone** (Theorem 6b; 54 without the law at 5). For the other 52 the certificate needs a small prime outside the criterion, which we do not explain.
 - Of the 306 ratios with a degenerate solution, the system is solvable for all (as it must be), and **for 185 it has exactly one solution**: the class of any solution is that of the degenerate one (these 185 are Theorem 6, in Lean; 150 without the law at 5).

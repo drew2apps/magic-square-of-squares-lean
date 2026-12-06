@@ -1,4 +1,4 @@
-> Integrator's note (I15c, run 15): the [fix] and [nit] docstring texts of §5 are applied in `MagicSquareOfSquares/NineTwoPrimes*.lean` (docstrings only; no statement, proof or name changed; the module docstring of `NineTwoPrimesFinal.lean` also says that the statements were audited here), the four count files of §4 are updated from the conductor's container build of the L3 tree (`2c2f978`, merged into `run15` unchanged), and the LEDGER and README rows of §6 are in `LEDGER.md` (tier A) and `README.md`. Paths under `/home/claude/conductor/` are the reviewer's and the conductor's working copies; z40's scripts (`tokens.py`, `thmcheck.py`, `docnames.py`, `nonvac.py`) are not committed, and L3's build report (`l3.md`) is not in the repository (the docstring that cited it was replaced). Line numbers in this review are those of `2c2f978`, before the docstring edits. Written by an AI model, not read by a person.
+> Integrator's note (I15c, run 15): the [fix] and [nit] docstring texts of §5 are applied in `MagicSquareOfSquares/NineTwoPrimes*.lean` (docstrings only; no statement, proof or name changed; the module docstring of `NineTwoPrimesFinal.lean` also says that the statements were audited here), the four count files of §4 are updated from the conductor's container build of the L3 tree (`2c2f978`, merged into `run15` unchanged), and the LEDGER and README rows of §6 are in `LEDGER.md` (tier A) and `README.md`. Paths under `<workspace>/` are the reviewer's and the conductor's working copies; z40's scripts (`tokens.py`, `thmcheck.py`, `docnames.py`, `nonvac.py`) are not committed, and L3's build report (`l3.md`) is not in the repository (the docstring that cited it was replaced). Line numbers in this review are those of `2c2f978`, before the docstring edits. Written by an AI model, not read by a person.
 
 Written by an AI model (z40), not read by a person
 
@@ -8,9 +8,9 @@ Started: Sat Nov 28 23:30 UTC 2026 (date -u)
 ## Progress
 - 23:31 read brief, l3.md. Starting with Statement.lean, FewSplitPrimes.centre_of_magic_square, z32 review.
 - 23:39 No Lean toolchain in this container (no ~/.elan toolchains, no Mathlib oleans): nothing compiled by me; kernel
-  facts are the builder's (l3.md) and the conductor's rebuild output in /home/claude/conductor/l3out (build exit 0,
+  facts are the builder's (l3.md) and the conductor's rebuild output in <workspace>/l3out (build exit 0,
   0 warnings; audit 2236 / internal 1219+1017, exit 0; its 122 NineTwoPrimes names = my list of the 122 `^theorem` lines).
-- Scripts (mine, read files only, /home/claude/conductor/z40/): tokens.py (statement tokens), thmcheck.py (theorem
+- Scripts (mine, read files only, <workspace>/z40/): tokens.py (statement tokens), thmcheck.py (theorem
   lines outside comments), docnames.py (backticked names in docstrings), nonvac.py (exact near misses). All run.
 - Item 1 (statements): tokens.py: ThreeSplitStatement's six hypotheses = OpenStatement's six conjuncts token for
   token, in order; centre_of_magic_square_three's seven hypotheses and binders = FewSplitPrimes.centre_of_magic_square's;

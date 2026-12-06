@@ -1,0 +1,89 @@
+Written by an AI model (REV09-T), not read by a person. (Program output; the program's own lines follow.)
+== D1: expansions, discriminants, resultants, factorisation of W
+PASS FL = 2S t^2 - 8mn t + 2S and FU = 2S t^2 + 8mn t + 2S (polynomial identity, checked on a grid larger than the degrees)
+PASS W = x^8 + 14x^4 + 1 = Q1 * Q2, Q1 = x^4+2x^3+2x^2-2x+1, Q2 = Q1(-x)
+PASS disc_t(F0) = -4*{'x': 2}; leading coefficient = 1*{}
+PASS disc_t(F8) = -4*{'x': 2}; leading coefficient = 1*{'x': 2}
+PASS disc_t(FL) = -16*{'x-1': 2, 'x+1': 2}; leading coefficient = 2*{'x^2+1': 1}
+PASS disc_t(FU) = -16*{'x-1': 2, 'x+1': 2}; leading coefficient = 2*{'x^2+1': 1}
+PASS disc_t(F4) = -16*{'x^2+1': 2}; leading coefficient = 2*{'x^2+1': 1}
+PASS Res_t(F0, F8) = 1*{'x-1': 2, 'x+1': 2, 'x^2+1': 2}
+PASS Res_t(F0, FL) = 4*{'Q1': 1, 'Q2': 1}
+PASS Res_t(F0, FU) = 4*{'Q1': 1, 'Q2': 1}
+PASS Res_t(F0, F4) = 4*{'x-1': 2, 'x+1': 2, 'x^2+1': 2}
+PASS Res_t(F8, FL) = 4*{'Q1': 1, 'Q2': 1}
+PASS Res_t(F8, FU) = 4*{'Q1': 1, 'Q2': 1}
+PASS Res_t(F8, F4) = 4*{'x-1': 2, 'x+1': 2, 'x^2+1': 2}
+PASS Res_t(FL, FU) = 1024*{'x': 2, 'x^2+1': 2}
+PASS Res_t(FL, F4) = 256*{'x': 2, 'x^2+1': 2}
+PASS Res_t(FU, F4) = 256*{'x': 2, 'x^2+1': 2}
+PASS Q1 and Q2 are irreducible over Q (Gauss's lemma; no root, no quadratic factor)
+PASS x^2+1 is irreducible over Q (no real root)
+== D2: candidate closed points other than (x^2+1)
+PASS x=0: no F_j vanishes identically (kappa(D) = Q)
+   x=0: R_D = ['0', '8', '08', 'LU', 'L4', 'U4', '0LU', '0L4', '0U4', '8LU', '8L4', '8U4', '08LU', '08L4', '08U4']; constants c_T = ['1', '1', '1', '4', '4', '4', '4', '4', '4', '4', '4', '4', '4', '4', '4']
+PASS x=0: every c_T is a square in Q  =>  delta_D = 1
+PASS x=infinity: no F_j vanishes identically (kappa(D) = Q)
+   x=infinity: R_D = ['0', '8', '08', 'LU', 'L4', 'U4', '0LU', '0L4', '0U4', '8LU', '8L4', '8U4', '08LU', '08L4', '08U4']; constants c_T = ['1', '1', '1', '4', '4', '4', '4', '4', '4', '4', '4', '4', '4', '4', '4']
+PASS x=infinity: every c_T is a square in Q  =>  delta_D = 1
+PASS x=1: no F_j vanishes identically (kappa(D) = Q)
+   x=1: R_D = ['L', 'U', '08', '04', '84', 'LU', '08L', '08U', '0L4', '0U4', '8L4', '8U4', '08LU', '0LU4', '8LU4']; constants c_T = ['4', '4', '1', '4', '4', '16', '4', '4', '16', '16', '16', '16', '16', '64', '64']
+PASS x=1: every c_T is a square in Q  =>  delta_D = 1
+PASS x=-1: no F_j vanishes identically (kappa(D) = Q)
+   x=-1: R_D = ['L', 'U', '08', '04', '84', 'LU', '08L', '08U', '0L4', '0U4', '8L4', '8U4', '08LU', '0LU4', '8LU4']; constants c_T = ['4', '4', '1', '4', '4', '16', '4', '4', '16', '16', '16', '16', '16', '64', '64']
+PASS x=-1: every c_T is a square in Q  =>  delta_D = 1
+PASS root of Q1: no F_j vanishes identically (kappa(D) = Q[a]/(Q1))
+   root of Q1: R_D = ['08LU']
+PASS root of Q1: every c_T is a square in kappa(D) (certificate: c_08LU = (2 m n S)^2)  =>  delta_D = 1
+   NOTE root of Q1: R_D = {08LU} is NOT trivial: F0 F8 FL FU(x0, t) is a square times a constant, so the closed fibre of the normal model has TWO geometric components at its generic point (y0 y8 yL yU = +-(2mnS) g(t)), each of multiplicity one and each defined over kappa(D); the fibre is reduced but NOT irreducible.
+PASS root of Q2: no F_j vanishes identically (kappa(D) = Q[b]/(Q2))
+   root of Q2: R_D = ['08LU']
+PASS root of Q2: every c_T is a square in kappa(D) (certificate: c_08LU = (2 m n S)^2)  =>  delta_D = 1
+   NOTE root of Q2: R_D = {08LU} is NOT trivial: F0 F8 FL FU(x0, t) is a square times a constant, so the closed fibre of the normal model has TWO geometric components at its generic point (y0 y8 yL yU = +-(2mnS) g(t)), each of multiplicity one and each defined over kappa(D); the fibre is reduced but NOT irreducible.
+== D2b: closed points of the fibre over a root of Q1 / Q2 (reducedness; argument supplied by review r1, computed here)
+PASS root of Q1: all five leading coefficients non-zero (no form vanishes at t = infinity)
+PASS root of Q1: all five t-discriminants non-zero (every root of every form is simple: no branch curve is tangent to the fibre)
+PASS root of Q1: the pairs 08, LU, j4 have no common root
+PASS root of Q1: F0, FL have exactly one common root t0, rational over kappa(D); the other three forms are non-zero there; d/dt F0, d/dt FL != 0 and det(grad F0, grad FL) != 0 at (x0, t0): the branch curves F0 = 0, FL = 0 meet transversally and neither is tangent to the fibre pi = 0
+PASS root of Q1: F0, FU have exactly one common root t0, rational over kappa(D); the other three forms are non-zero there; d/dt F0, d/dt FU != 0 and det(grad F0, grad FU) != 0 at (x0, t0): the branch curves F0 = 0, FU = 0 meet transversally and neither is tangent to the fibre pi = 0
+PASS root of Q1: F8, FL have exactly one common root t0, rational over kappa(D); the other three forms are non-zero there; d/dt F8, d/dt FL != 0 and det(grad F8, grad FL) != 0 at (x0, t0): the branch curves F8 = 0, FL = 0 meet transversally and neither is tangent to the fibre pi = 0
+PASS root of Q1: F8, FU have exactly one common root t0, rational over kappa(D); the other three forms are non-zero there; d/dt F8, d/dt FU != 0 and det(grad F8, grad FU) != 0 at (x0, t0): the branch curves F8 = 0, FU = 0 meet transversally and neither is tangent to the fibre pi = 0
+PASS root of Q1: the four points are distinct; over each lie 2^3 = 8 geometric points of N (signs of the three unit y's), 32 in all; at each, (y_a, y_b) is a regular system of parameters of N and pi = alpha' y_a^2 + beta' y_b^2 + (order >= 3), alpha' beta' != 0: N is regular there and the fibre has an ordinary double point (reduced)
+PASS root of Q2: all five leading coefficients non-zero (no form vanishes at t = infinity)
+PASS root of Q2: all five t-discriminants non-zero (every root of every form is simple: no branch curve is tangent to the fibre)
+PASS root of Q2: the pairs 08, LU, j4 have no common root
+PASS root of Q2: F0, FL have exactly one common root t0, rational over kappa(D); the other three forms are non-zero there; d/dt F0, d/dt FL != 0 and det(grad F0, grad FL) != 0 at (x0, t0): the branch curves F0 = 0, FL = 0 meet transversally and neither is tangent to the fibre pi = 0
+PASS root of Q2: F0, FU have exactly one common root t0, rational over kappa(D); the other three forms are non-zero there; d/dt F0, d/dt FU != 0 and det(grad F0, grad FU) != 0 at (x0, t0): the branch curves F0 = 0, FU = 0 meet transversally and neither is tangent to the fibre pi = 0
+PASS root of Q2: F8, FL have exactly one common root t0, rational over kappa(D); the other three forms are non-zero there; d/dt F8, d/dt FL != 0 and det(grad F8, grad FL) != 0 at (x0, t0): the branch curves F8 = 0, FL = 0 meet transversally and neither is tangent to the fibre pi = 0
+PASS root of Q2: F8, FU have exactly one common root t0, rational over kappa(D); the other three forms are non-zero there; d/dt F8, d/dt FU != 0 and det(grad F8, grad FU) != 0 at (x0, t0): the branch curves F8 = 0, FU = 0 meet transversally and neither is tangent to the fibre pi = 0
+PASS root of Q2: the four points are distinct; over each lie 2^3 = 8 geometric points of N (signs of the three unit y's), 32 in all; at each, (y_a, y_b) is a regular system of parameters of N and pi = alpha' y_a^2 + beta' y_b^2 + (order >= 3), alpha' beta' != 0: N is regular there and the fibre has an ordinary double point (reduced)
+   => over a root of Q1 / Q2, N is regular along the closed fibre, which is reduced; its two geometric components (D2) cross at the 32 ordinary double points (the sign change y_a -> -y_a swaps the components and the two branches)
+== D3: the closed point D = (x^2+1), kappa(D) = Q(i)
+PASS F4 = 0 identically on x = i; F0, F8, FL, FU are not
+   F0(i, t) = [('-1', '0'), ('0', '0'), ('1', '0')]  roots on P^1: ['1', '-1']
+PASS F0(i, t): its two roots on P^1 are ['1', '-1'] (both simple)
+   F8(i, t) = [('1', '0'), ('0', '0'), ('-1', '0')]  roots on P^1: ['1', '-1']
+PASS F8(i, t): its two roots on P^1 are ['1', '-1'] (both simple)
+   FL(i, t) = [('0', '0'), ('0', '-8')]  roots on P^1: ['0', 'inf']
+PASS FL(i, t): its two roots on P^1 are ['0', 'inf'] (both simple)
+   FU(i, t) = [('0', '0'), ('0', '8')]  roots on P^1: ['0', 'inf']
+PASS FU(i, t): its two roots on P^1 are ['0', 'inf'] (both simple)
+   values at (x, t) = (i, i): F0 = -2+0i, F8 = 2+0i, FL = 8+0i, FU = -8+0i
+   values at (x, t) = (i, -i): F0 = -2+0i, F8 = 2+0i, FL = -8+0i, FU = 8+0i
+PASS F0, F8, FL, FU at (i, i) = -2, 2, 8, -8 and at (i, -i) = -2, 2, -8, 8 (all non-zero)
+PASS triple point (i, t = 1): F0 and F8 vanish there
+PASS triple point (i, t = 1): l_F0 = (Fraction(1, 1), Fraction(0, 1)), (Fraction(2, 1), Fraction(0, 1)); l_F8 = (Fraction(1, 1), Fraction(0, 1)), (Fraction(-2, 1), Fraction(0, 1)) (coefficients of (pi, s)); pairwise independent with pi; pi = alpha l_a + beta l_b, alpha = (Fraction(1, 2), Fraction(0, 1)), beta = (Fraction(1, 2), Fraction(0, 1)), both non-zero; F4 = pi * unit (4); other forms units
+PASS triple point (i, t = -1): F0 and F8 vanish there
+PASS triple point (i, t = -1): l_F0 = (Fraction(1, 1), Fraction(0, 1)), (Fraction(-2, 1), Fraction(0, 1)); l_F8 = (Fraction(1, 1), Fraction(0, 1)), (Fraction(2, 1), Fraction(0, 1)) (coefficients of (pi, s)); pairwise independent with pi; pi = alpha l_a + beta l_b, alpha = (Fraction(1, 2), Fraction(0, 1)), beta = (Fraction(1, 2), Fraction(0, 1)), both non-zero; F4 = pi * unit (4); other forms units
+PASS triple point (i, t = 0): FL and FU vanish there
+PASS triple point (i, t = 0): l_FL = (Fraction(2, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(-8, 1)); l_FU = (Fraction(2, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(8, 1)) (coefficients of (pi, s)); pairwise independent with pi; pi = alpha l_a + beta l_b, alpha = (Fraction(1, 4), Fraction(0, 1)), beta = (Fraction(1, 4), Fraction(0, 1)), both non-zero; F4 = pi * unit (2); other forms units
+PASS triple point (i, t = infinity (w = 1/t = 0)): FL and FU vanish there
+PASS triple point (i, t = infinity (w = 1/t = 0)): l_FL = (Fraction(2, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(-8, 1)); l_FU = (Fraction(2, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(8, 1)) (coefficients of (pi, s)); pairwise independent with pi; pi = alpha l_a + beta l_b, alpha = (Fraction(1, 4), Fraction(0, 1)), beta = (Fraction(1, 4), Fraction(0, 1)), both non-zero; F4 = pi * unit (2); other forms units
+PASS at (i, i): pi and t^2 + 1 have independent linear parts (1, 0), (0, i*2): (pi, t^2 + 1) is a regular system of parameters (equivalently (pi, t -+ x)); F4 = 2 pi (t^2+1): y4^2 = 2 pi (t^2+1), an A1 point w^2 = uv
+PASS at (i, -i): pi and t^2 + 1 have independent linear parts (1, 0), (0, -i*2): (pi, t^2 + 1) is a regular system of parameters (equivalently (pi, t -+ x)); F4 = 2 pi (t^2+1): y4^2 = 2 pi (t^2+1), an A1 point w^2 = uv
+== D4: Galois action on the 32 points over (i, +-i)
+PASS each of F0, F8, FL, FU at (i, +-i) is 2 times a square of Q(i); 2 is not a square in Q(i); so each of the 2 x 16 points is defined over Q(i, sqrt 2) = Q(zeta_8), and the generator of Gal(Q(zeta_8)/Q(i)) (sqrt 2 -> -sqrt 2) changes the sign of every one of y0, y8, yL, yU there: it fixes no point, hence no exceptional curve
+   delta_D for D = (x^2+1): the fixed-point proportion = 1/2 (identity fixes all 32 curves; the other coset fixes none)
+
+Delta(f) = sum_D (1 - delta_D) = 1 - 1/2 = 1/2
+ALL CHECKS PASSED

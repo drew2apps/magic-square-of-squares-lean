@@ -1,11 +1,11 @@
-Written by an AI model (i17c), not read by a person. A draft cover page (run 17, 30 November 2026); nothing has been
+Written with Claude (an AI model) for this project. A draft cover page (run 17, 30 November 2026); nothing has been
 sent to anyone. No new mathematics: it points to the existing proof.
 
 # Reader packet (c): Theorem 124, nine squares with two primes in the centre
 
 ## The statement
 
-`experiments/research-pairing/nine_two_primes/NINE_TWO_PRIMES.md` §0 (research agent N9, run 14, 28 November 2026),
+`experiments/centre_primes/nine_two_primes/NINE_TWO_PRIMES.md` §0 (research agent N9, run 14, 28 November 2026),
 tier C (a written proof whose computational steps are exact scripts that were run), not in a release:
 
 > **Theorem 124.** Let `p ≠ q` be primes `≡ 1 (mod 4)` and `1 ≤ k, l ≤ 124`. There is no 3×3 magic square of nine
@@ -60,8 +60,8 @@ the support, four vectors `X1, X2, S1, S2` and `192(2k − 1)(2l − 1)` cases (
 | 6 | `reviews/review_z33.md` | The review: the proof line by line, an independent re-implementation of both computational steps (no FS2 filter: 23,522,304 evaluations, none zero), mutations of the scripts | 45 min |
 | 7 | `NOTES.md` (same folder) | Every script, its output and its time; the independent eliminations `nine2.py` (`k, l ≤ 5`) and `nine2fast.py` (`k, l ≤ 12`) | 15 min |
 
-All files of items 1–5 and 7 are in `experiments/research-pairing/nine_two_primes/`; the reviewer's programs are in
-`experiments/referee_z33/`.
+All files of items 1–5 and 7 are in `experiments/centre_primes/nine_two_primes/`; the reviewer's programs are in
+`reviews/checks/z33/`.
 
 ## What to check first
 
@@ -73,7 +73,7 @@ All files of items 1–5 and 7 are in `experiments/research-pairing/nine_two_pri
 
 ## Known gaps (from `LEDGER.md`, `NOTES.md` and review z33)
 
-- **Read by no person**; one AI review (z33). Not in Lean as stated (it is implied by the Lean theorem of packet (d)).
+- **Not yet peer-reviewed**; one AI review (z33). Not in Lean as stated (it is implied by the Lean theorem of packet (d)).
 - The factor table rests on PARI's primality proofs, with no certificate stored; review z33 recomputed it
   independently, the 171 factors above `2^64` also by APRCL alone.
 - Review z33 found that `direct90.py` had no positive control (a mutated evaluator still passed); since then it asserts

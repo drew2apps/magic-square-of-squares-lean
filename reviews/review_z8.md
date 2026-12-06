@@ -257,7 +257,7 @@ H3: the Hasse–Weil step uses the wrong curve (genus 17 instead of 129); good p
 the tables hold. H1: the scan never tested the primes of m^2+n^2 and of the octic above 20,000; at those primes 5 of the
 12 pairs, the "open" pair among them, lose every extra tuple (two independent exact methods agree). The 7 true phantom
 pairs have explicit local points everywhere (Hasse–Weil above 67,583) and are all settled (5 rank-0, 2 Cassels–Tate).
-No pair is open. Tier D for both. Scripts: /home/claude/conductor/r7/referee_z8/ (README.md), scratch in /tmp/z8/.
+No pair is open. Tier D for both. Scripts: <workspace>/r7/referee_z8/ (README.md), scratch in /tmp/z8/.
 
-End: Fri Nov 27 14:42:11 UTC 2026. Package complete in /home/claude/conductor/r7/referee_z8/ (17 scripts + z8common.py + README.md; 15 of the 17
+End: Fri Nov 27 14:42:11 UTC 2026. Package complete in <workspace>/r7/referee_z8/ (17 scripts + z8common.py + README.md; 15 of the 17
 outputs rerun and byte-identical to their .txt; scan_losses and phantom_mid, which use no randomness, were not rerun).

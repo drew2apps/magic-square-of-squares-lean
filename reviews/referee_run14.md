@@ -4,7 +4,7 @@ Written by an AI model (referee_run14), not read by a person.
 
 Started: Sat Nov 28 16:21:59 UTC 2026
 
-Scope: branch run14 in /home/claude/conductor/int14, git log 261806c..e4f04be. Scratch: /home/claude/conductor/referee14/.
+Scope: branch run14 in <workspace>/int14, git log 261806c..e4f04be. Scratch: <workspace>/referee14/.
 
 ## Lens 2 (formal), done first (16:25 UTC)
 
@@ -174,7 +174,7 @@ Reviewer scripts run by me (read first; both only print; `nice -n 10 python3 -I 
 Verdicts in the reviews look calibrated: where a review found a failing sentence it said "fails" and the text was changed;
 "holds with gaps" for z30's ranks is carried into LEDGER:158.
 
-## Own recomputations (exact; scripts in /home/claude/conductor/referee14/, written from the prose before reading the bundles' code where noted)
+## Own recomputations (exact; scripts in <workspace>/referee14/, written from the prose before reading the bundles' code where noted)
 
 - `seven_brute.py N` (from the definition: `X(e) = {x > 0 : e² ∓ x squares}`, any `x₁ ≤ x₂` with `x₁ + x₂ ∈ X(e)`):
   e ≤ 20000, 27,175 deviations, 0 relations (90 s). Agrees with `l4_brute.txt` line 2 and with Lemma R1 / Theorem S2 /

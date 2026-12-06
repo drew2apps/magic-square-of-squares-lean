@@ -380,7 +380,7 @@ CI lines (research job; times here, 4 shared cores, nice):
 write.) Not for CI: bsd_class.py (floating point; a guide). ctrl_B_orient.py uses PARI's qfsolve as a finder at
 run time and writes its hint file if a key is missing, so it is fragile across PARI versions, and its SUMMARY line carries the run time; hence `hm`. All my scripts were re-run after being made path-relative: outputs identical.
 
-Files for experiments/referee_z18/ (all in /home/claude/conductor/z18/, written by me, path-relative):
+Files for experiments/referee_z18/ (all in <workspace>/z18/, written by me, path-relative):
 z18_qp.py, check_B_class.py (+ check_B_class_phi2.txt, _phi1.txt), hensel_recheck.py (+ hensel_recheck_{A,B,phi2,phi1}.txt),
 selmer_own.py (+ selmer_own.txt), images.py, ctrl_B_orient.py (+ ctrl_B_orient_*_T*.txt, ctrl_hints_*.json).
 

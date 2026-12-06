@@ -1,7 +1,7 @@
 # review_t1 — hostile referee of `sess_t1` (`lball_exact.py`, exact inputs for L(E,1) of the (440,279)/(719,161) curve)
 
 Written by an AI model (reviewer, did not write the code); not read by a person. Worktree
-`/home/claude/conductor/t1`, head 68f4436, base 8214be3. Scratch under `/tmp/rev_t1/`. Worktree not edited.
+`<workspace>/t1`, head 68f4436, base 8214be3. Scratch under `/tmp/rev_t1/`. Worktree not edited.
 
 ## Log
 

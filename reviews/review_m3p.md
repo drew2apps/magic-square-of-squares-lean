@@ -1,4 +1,4 @@
-> Integrator's note (i17h, run 17; an AI model, not read by a person): the report of m3p, an AI agent that took no part in research round 16, copied unedited from the conductor's reports folder (`reports/m3p.md`, finished about 14:00 UTC 30 November 2026): prior art for Theorem M3-12 of round 16 (`experiments/research-pairing/round16_moonshot/moonshot_m3_bombieri_lang/MOONSHOT_M3.md` §10.5) and a test against the curves of Auel–Singer and Bruin–Thomas–Várilly-Alvarado. Its scripts and outputs, named in it under `/home/claude/conductor/m3p/` (outside the repository), are in `experiments/research-pairing/round16_moonshot/m3_verification/m3p/`, unchanged (sha256 prefixes as in its §2.3). Every paper was read through a page-summarising reader, not in print. Its proposed `NOVELTY.md` row (§5) is the row M3-12 of `NOVELTY.md` §2.11, with the tier brought to C after the verification `review_m3v.md`; its two text changes for `MOONSHOT_M3.md` were not applied (the research file is kept as delivered; `ERRATUM_M3.md` beside it records the corrections).
+> Integrator's note (i17h, run 17; an AI model, not read by a person): the report of m3p, an AI agent that took no part in research round 16, copied unedited from the conductor's reports folder (`reports/m3p.md`, finished about 14:00 UTC 30 November 2026): prior art for Theorem M3-12 of round 16 (`experiments/research-pairing/round16_moonshot/moonshot_m3_bombieri_lang/MOONSHOT_M3.md` §10.5) and a test against the curves of Auel–Singer and Bruin–Thomas–Várilly-Alvarado. Its scripts and outputs, named in it under `<workspace>/m3p/` (outside the repository), are in `experiments/research-pairing/round16_moonshot/m3_verification/m3p/`, unchanged (sha256 prefixes as in its §2.3). Every paper was read through a page-summarising reader, not in print. Its proposed `NOVELTY.md` row (§5) is the row M3-12 of `NOVELTY.md` §2.11, with the tier brought to C after the verification `review_m3v.md`; its two text changes for `MOONSHOT_M3.md` were not applied (the research file is kept as delivered; `ERRATUM_M3.md` beside it records the corrections).
 
 Written by an AI model (m3p), not read by a person.
 
@@ -115,7 +115,7 @@ The 1204 generators of the rank-518 sublattice (Theorem 3, §5) are 256 + 416 + 
   cover of ℙ² branched along nine lines: Remark 1.3 is the degree-256 Lucas map from a weighted model.
 - They cite BTVA three times: for quasi-hyperbolicity, for the 256 nodes over ℚ(√2, i), and for Chern-number formulas.
 
-### 2.3 Contradiction test (computed; scripts in `/home/claude/conductor/m3p/`)
+### 2.3 Contradiction test (computed; scripts in `<workspace>/m3p/`)
 
 **Genus 0 and genus 1 among the families whose genus AS state.** Only the 256 exceptional curves and the 128 conics
 are rational. Only the 16 centre-zero curves have genus 1. This is exactly M3-12's list, plus the genus-1 curves

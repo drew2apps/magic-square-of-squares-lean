@@ -1,4 +1,4 @@
-> Integrator's note (I16a, run 16): scripts and outputs in `experiments/referee_z49/` (paths to `z49`, `x7`, `int16` changed to paths relative to the file; `z49_bookkeeping.py` writes its list to `$Z49_OUT` when set; the scratch `t_jac.py` is not committed). The Sage scripts need passagemath 10.8 and `sagestub.py`; they are not in CI. X7's folder is `experiments/research-pairing/x7_side_chabauty/`. Paths under `/home/claude/conductor/` are the reviewer's working copies. Written by an AI model, not read by a person.
+> Integrator's note (I16a, run 16): scripts and outputs in `experiments/referee_z49/` (paths to `z49`, `x7`, `int16` changed to paths relative to the file; `z49_bookkeeping.py` writes its list to `$Z49_OUT` when set; the scratch `t_jac.py` is not committed). The Sage scripts need passagemath 10.8 and `sagestub.py`; they are not in CI. X7's folder is `experiments/research-pairing/x7_side_chabauty/`. Paths under `<workspace>/` are the reviewer's working copies. Written by an AI model, not read by a person.
 
 # z49 report
 
@@ -49,7 +49,7 @@ Task: hostile review of X7's Chabauty closures of the seven-square side supports
   at p = 3 on the (6,5) curve (`z49_sage_I0_p3.py`, 41 s; check (1/2)int_{iota Q0}^{Q0} = I0 to O(3^58)) equals X7's I0 from
   `integral2` on 512[Q0 - oo] (instrumented copy `z49_x7copy_chab65.py` reading X7's caches, 48 s; X7's own output lines
   reproduced) to O(3^58), all six coordinates (`z49_compare_I0.py`). X7's p = 3 run itself reproduces (same lines).
-- 14:58 Prior art: uwe-schwarz (fresh shallow clone into `/home/claude/untrusted/z49/uwe`, head d35c18f, nothing run): "Chabauty"
+- 14:58 Prior art: uwe-schwarz (fresh shallow clone into `<workspace>/z49/uwe`, head d35c18f, nothing run): "Chabauty"
   only as a future step for genus-78/105 curves of the p^2 qr scan (`research/coupled-p2qr-scan/coupled-curves.md`); nothing
   on these curves. One web search; Auel–Singer, arXiv:2609.09351 (Sep 2026; genus-5 hyperplane sections of the magic-square
   variety; per a page reader: no Chabauty, no Jacobian descent, not these curves). Nothing found.
@@ -156,7 +156,7 @@ round 13b, 34 supports (9 interior, 25 of shape 2b), 112 patterns, none with k +
 | **Seven squares, the side families with twist ±3: (K, m) = (5, 4) and (6, 5) with e₁ = e₃ = +1 have no configuration, for every p, q, μ and exponent L (Theorems X7-C54, X7-C65).** Every configuration gives a rational point (x_C, ·) with x_C ≠ ±2 on C₊: y² = (x + 2)D̃(x) (genus 5, resp. 6; D̃ = V_K² + V_K V_m + 1), and C₊(ℚ) = {∞, (−2, 0), (2, ±6)}: 2-descent gives rank J(ℚ) = 1, resp. 2 (class groups and units certified by bnfcertify, no GRH; lower bounds from p-adic logarithms), and Chabauty–Coleman was run at 3 by X7 and, with separate code, at 5 (resp. 11 and 19) by z49. With 7G-M-1a (round 13; X7's Lemma X7-M8 is the same statement), all 20 side supports of the round-12 list (k, l ≤ 6) are closed: residual 86 → 66 (run 16, 29 November 2026; not released; agent X7; reviewed by a separate hostile AI agent, z49: holds, tier D; gaps: PARI and Sage must be trusted; the all-l extension rests on the round-10 sign-pattern assignment) | `x7/` (note `X7_SIDE_MOD8.md`), `z49/`; `reports/z49.md` | X7: `x7_descent_run.py` (10 s), `x7_chabauty.py` (20 s), `x7_chabauty65.py` (5 min with caches); z49: `z49_descent_run.py 54|65 1|2` (40–60 s each), `z49_sage_chab54.py` (5 min), `z49_sage_chab65.py 11` (11 min), `z49_sage_chab65.py 19 invol` (21 min), `z49_sage_I0_p3.py` + `z49_x7copy_chab65.py` + `z49_compare_I0.py` (1.5 min) |
 | **Seven squares, residual after run 16 (k, l ≤ 6; if X7-C54, X7-C65 and round 13b all hold): 34 supports (9 interior, 25 of shape 2b), 112 sign patterns, none with k + l ≤ 6; for k + l = 7 only (3,4),(3,−3),(2,−4) and (4,3),(4,−2),(3,−3). No side support is left. The seven-square two-prime case stays open** (computed, tier D; z49, from `x7/residual_k6_l6_x7.txt` and round 13b's list, one-to-one) | `z49/residual_k6_l6_combined_z49.txt` | `z49_bookkeeping.py` (< 1 s) |
 
-### CI lines (from `/home/claude/conductor/z49/`, `nice -n 10`, times measured here)
+### CI lines (from `<workspace>/z49/`, `nice -n 10`, times measured here)
 
     python3 -I z49_identities.py > z49_identities.txt                   # mod-8 lemma (8448 cases), (I1), (I2); sympy; 10 s
     python3 -I z49_descent_run.py controls 1 > z49_descent_controls.txt # 7 elliptic controls vs ellrank; 1 s
@@ -201,7 +201,7 @@ combination aD2 + bP + cT has its support over Q_7, so p = 7 was replaced by 11 
 
 ### Files
 
-`/home/claude/conductor/z49/`: the scripts above with `.txt` outputs; `residual_k6_l6_combined_z49.txt`;
+`<workspace>/z49/`: the scripts above with `.txt` outputs; `residual_k6_l6_combined_z49.txt`;
 `z49_sage_chab65_p11_data.txt`, `z49_sage_chab65_p19_data.txt` (the p-adic logs and base integrals);
 `z49_sage_chab65_p19_TIMEOUT_partial.txt` (first p = 19 run, cut off by its timeout); `t_jac.py` (scratch). Untrusted clone:
-`/home/claude/untrusted/z49/uwe` (read only, nothing run).
+`<workspace>/z49/uwe` (read only, nothing run).

@@ -1,0 +1,8 @@
+(1) isomorphism over Q by c4/c6 scaling: E08~L 631/631, ELU~L^(-1) 631/631, Ep~D^(2ab) 631/631
+    control: E08 not ~ L^(-1) on 200/200 (isomorphism test discriminates)
+(2) 2+R+s == #ell2cover on 150/150; disagreements (m,n,[r,R,s],#covers): []
+    congruent-number curves y^2=x^3-N^2x, (N, PARI 2+R+s, classical value, from memory): [(1, 2, 2), (2, 2, 2), (3, 2, 2), (5, 3, 3), (6, 3, 3), (7, 3, 3), (34, 4, 4)]
+(3a) mutated Selmer rule (one unknown fewer when 4|mn): caught on 168/331
+(3b) E08 with w2 flipped: caught on 300/300
+(3c) ELU with w_p=-1 at odd p|mn (no (-1/p)): caught on 151/300
+exit 0

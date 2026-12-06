@@ -1,0 +1,4 @@
+# Written by an AI model (Claude), 4 Dec 2026. Runs of this folder's programs (Python 3.13.18), from this folder; <repo> = clone of magic-square-of-squares-lean at branch tierwork (081e699 + docs patches, HEAD 2b489fc).
+python3 -I -B identities.py > identities.out   # exit 0, 0.045 s wall
+python3 -I -B selftest_descent.py > selftest_descent.out   # exit 0, 0.056 s wall
+python3 -I -B compare_selmer.py <repo>/experiments/selmer_e08/e08_selmer 300 > compare_selmer.out   # exit 0, 129.587 s wall

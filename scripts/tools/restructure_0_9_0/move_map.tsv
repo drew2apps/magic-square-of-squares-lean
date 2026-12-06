@@ -1,0 +1,193 @@
+# Written by an AI model (LAYOUT), not read by a person. Move map of release 0.9.0 against 8aa1cfa: old path, new path, reason; a path ending in / is a folder moved whole.
+old_path	new_path	reason
+experiments/census_second_program/	experiments/census/second_programs/	census (tier B second programs, h18); name: topic
+experiments/k12_triage/	experiments/census/two_descent_triage/	census (can a 2-descent move a computation-only closure to Lean; K12, REFK12); agent id K12 to README
+experiments/research-pairing/nine_ratios_sheets/	experiments/census/nine_ratios_sheets/	census (one sheet per ratio open in 0.7.0); name kept
+experiments/research-pairing/nine_ratios_specs/	experiments/census/nine_ratios_specs/	census (local step and height constants spec, input of CensusLocalStep.lean); name kept
+experiments/research-pairing/nine_ratios_routes/	experiments/census/nine_ratios_routes/	census (routes for the nine ratios, NR-1); name kept
+experiments/research-pairing/x9_plain_descent_routes/	experiments/census/plain_descent_routes/	census (rank-0 routes by a plain 2-descent, formalised in NoMSS991Census/NoMSS719Census); agent id X9 to README
+experiments/research-pairing/last_pair_ranks/	experiments/census/last_pair_ranks/	census (ranks for (627,364), (991,263)); name kept
+experiments/research-pairing/theta4_440_279/	experiments/census/theta4_440_279/	census (Fisher Theta_4 on the curve of (440,279), (719,161)); name kept
+experiments/r12e/	experiments/census/theta4_719_161/	census (Theta_4, the other orientation of theta4_440_279); session id r12e to README
+experiments/ea_dm/	experiments/census/ea_dm/	census (Demjanenko-Manin on E_a at four ratios; build agent B2); name kept (topical)
+experiments/r12a/	experiments/census/local_step_exhaustion/	census (the local step of the second descent by exhaustion at the nine ratios); session id r12a to README
+experiments/l12-five-class-step3/	experiments/census/five_class_local_step/	census (step 3, five classes, at 719:161, 991:263, 809:409); round label L12 to README
+experiments/open-ratio/	experiments/census/ratio_627_364_over_qi/	census ((627,364) over Q(i): descents and the Cassels-Tate pairing; superseded as a route by the Lean closure, kept as D)
+experiments/conductor-t13/	experiments/census/ratio_627_364_two_coverings/	census ((627,364) over Q(i): 2-covering search; build agent t13 to README)
+experiments/exchange/	experiments/census/exchange_symmetry/	census (the exchange symmetry, with Exchange.lean; check at the nine ratios)
+experiments/census2000/	experiments/census_extended/census_1000_3000/	census extended (the pipeline for 1000 < m <= 3000, CENSUS3000.md)
+experiments/census-wide/	experiments/census_extended/census_3000_11000/	census extended (3000 < m <= 11000, CENSUS5000-11000.md, table/, lvalue/, g4k/, rank1/, route/)
+experiments/census-extended/	experiments/census_extended/extended_table/	census extended (the extended census table of x9k, CI job quick)
+experiments/conductor-t11/	experiments/census_extended/fisher_pairings_rank_one_rows/	census extended (Fisher pairings on the nine curves of the rows conditional on rank 1; build agent t11 to README)
+experiments/r12c/	experiments/census_extended/theta3_18313_120/	census extended ((18313,120) and its partner by Theta3-prime and Demjanenko-Manin; session id r12c to README)
+experiments/roadmap-g/	experiments/census_extended/stress_test_and_degenerate_types/	census extended (Roadmap G: four-class stress test to m = 10^9, kill sets, degenerate types to 14000, point search; roadmap letter to README; kept whole: parts cite ../NOTES.md)
+experiments/roadmap-h/	experiments/census_extended/phantoms_and_survivor_hunt/	census extended (Roadmap H: phantoms, survivor hunt 15000 < m <= 30000, local images, quotients; roadmap letter to README; kept whole)
+experiments/roadmap-i/	experiments/census_extended/designed_survivor_hunt/	census extended (Roadmap I: designed survivor hunt, bad primes, phantoms, G3 to 20000, conditional rows; roadmap letter to README; kept whole)
+experiments/research-pairing/NOTES.md	experiments/local_laws_and_pairings/pairing_formula/NOTES.md	local laws and pairings (run 10: the Cassels-Tate pairing on E_08, E_LU in closed form, with its scripts; was the top of research-pairing/)
+experiments/research-pairing/PAIRING_FORMULA.md	experiments/local_laws_and_pairings/pairing_formula/PAIRING_FORMULA.md	local laws and pairings (run 10: the Cassels-Tate pairing on E_08, E_LU in closed form, with its scripts; was the top of research-pairing/)
+experiments/research-pairing/assign.py	experiments/local_laws_and_pairings/pairing_formula/assign.py	local laws and pairings (run 10: the Cassels-Tate pairing on E_08, E_LU in closed form, with its scripts; was the top of research-pairing/)
+experiments/research-pairing/check_local.py	experiments/local_laws_and_pairings/pairing_formula/check_local.py	local laws and pairings (run 10: the Cassels-Tate pairing on E_08, E_LU in closed form, with its scripts; was the top of research-pairing/)
+experiments/research-pairing/check_local_08.txt	experiments/local_laws_and_pairings/pairing_formula/check_local_08.txt	local laws and pairings (run 10: the Cassels-Tate pairing on E_08, E_LU in closed form, with its scripts; was the top of research-pairing/)
+experiments/research-pairing/check_local_LU.txt	experiments/local_laws_and_pairings/pairing_formula/check_local_LU.txt	local laws and pairings (run 10: the Cassels-Tate pairing on E_08, E_LU in closed form, with its scripts; was the top of research-pairing/)
+experiments/research-pairing/controls.py	experiments/local_laws_and_pairings/pairing_formula/controls.py	local laws and pairings (run 10: the Cassels-Tate pairing on E_08, E_LU in closed form, with its scripts; was the top of research-pairing/)
+experiments/research-pairing/ct08.py	experiments/local_laws_and_pairings/pairing_formula/ct08.py	local laws and pairings (run 10: the Cassels-Tate pairing on E_08, E_LU in closed form, with its scripts; was the top of research-pairing/)
+experiments/research-pairing/natural_points_627.py	experiments/local_laws_and_pairings/pairing_formula/natural_points_627.py	local laws and pairings (run 10: the Cassels-Tate pairing on E_08, E_LU in closed form, with its scripts; was the top of research-pairing/)
+experiments/research-pairing/parse.py	experiments/local_laws_and_pairings/pairing_formula/parse.py	local laws and pairings (run 10: the Cassels-Tate pairing on E_08, E_LU in closed form, with its scripts; was the top of research-pairing/)
+experiments/research-pairing/note2/	experiments/local_laws_and_pairings/note2/	local laws and pairings; name kept (cited as is by LEDGER, NOVELTY and the reviews)
+experiments/research-pairing/note4/	experiments/local_laws_and_pairings/note4/	local laws and pairings; name kept (cited as is by LEDGER, NOVELTY and the reviews)
+experiments/research-pairing/explore3/	experiments/local_laws_and_pairings/explore3/	local laws and pairings; name kept (cited as is by LEDGER, NOVELTY and the reviews)
+experiments/research-pairing/explore4/	experiments/local_laws_and_pairings/explore4/	local laws and pairings; name kept (cited as is by LEDGER, NOVELTY and the reviews)
+experiments/research-pairing/explore5/	experiments/local_laws_and_pairings/explore5/	local laws and pairings; name kept (cited as is by LEDGER, NOVELTY and the reviews)
+experiments/research-pairing/explore_rev/	experiments/local_laws_and_pairings/explore_rev/	local laws and pairings; name kept (cited as is by LEDGER, NOVELTY and the reviews)
+experiments/research-pairing/family_theorem/	experiments/local_laws_and_pairings/family_theorem/	local laws and pairings; name kept (cited as is by LEDGER, NOVELTY and the reviews)
+experiments/research-pairing/pairing_conjecture/	experiments/local_laws_and_pairings/pairing_conjecture/	local laws and pairings; name kept (cited as is by LEDGER, NOVELTY and the reviews)
+experiments/research-pairing/five_form_pairing/	experiments/local_laws_and_pairings/five_form_pairing/	local laws and pairings; name kept (cited as is by LEDGER, NOVELTY and the reviews)
+experiments/research-pairing/fisher2017_check/	experiments/local_laws_and_pairings/fisher2017_check/	local laws and pairings; name kept (cited as is by LEDGER, NOVELTY and the reviews)
+experiments/research-pairing/good_prime_mechanism/	experiments/local_laws_and_pairings/good_prime_mechanism/	local laws and pairings; name kept (cited as is by LEDGER, NOVELTY and the reviews)
+experiments/research-pairing/local_law_2_5/	experiments/local_laws_and_pairings/local_law_2_5/	local laws and pairings; name kept (cited as is by LEDGER, NOVELTY and the reviews)
+experiments/research-pairing/weak_form_tau/	experiments/local_laws_and_pairings/weak_form_tau/	local laws and pairings; name kept (cited as is by LEDGER, NOVELTY and the reviews)
+experiments/l1-strong-form/	experiments/local_laws_and_pairings/pairing_conjecture_strong_form/	local laws and pairings (L1, stress test of the strong form of the pairing conjecture)
+experiments/l3-killing-prime/	experiments/local_laws_and_pairings/smallest_killing_prime/	local laws and pairings (L3, smallest good prime that empties the four-class set)
+experiments/l6-els-sieve/	experiments/local_laws_and_pairings/tau_els_sieve/	local laws and pairings (L6, sieve for everywhere locally soluble tau+-)
+experiments/l9-failure-atlas/	experiments/local_laws_and_pairings/tau_failure_atlas/	local laws and pairings (L9, the failure atlas of the tau+- test)
+experiments/conductor-t10/	experiments/local_laws_and_pairings/good_prime_removals_and_pairing/	local laws and pairings (are good-prime removals shadowed by the pairing; build agent t10 to README)
+experiments/research-pairing/x8_exceptional_rank/	experiments/exceptional_locus/exceptional_rank/	exceptional locus of the second descent (Theorems B, P, U); agent id X8 to README
+experiments/research-pairing/exceptional_family/	experiments/exceptional_locus/exceptional_family/	exceptional locus (the square-type ratios through E(a, b), XF-1..XF-8); name kept
+experiments/l2-exceptional/	experiments/exceptional_locus/exceptional_family_search/	exceptional locus (L2: no non-degenerate square in the exceptional family to 10^7)
+experiments/research-pairing/xexc_geometry/	experiments/exceptional_locus/xexc_geometry/	exceptional locus (the surfaces X5 and X_exc); name kept
+experiments/research-pairing/xexc_curves/	experiments/exceptional_locus/xexc_curves/	exceptional locus (the surfaces X5 and X_exc); name kept
+experiments/research-pairing/xexc_prior_art/	experiments/exceptional_locus/xexc_prior_art/	exceptional locus (the surfaces X5 and X_exc); name kept
+experiments/research-pairing/round16_moonshot/	experiments/curves_on_the_surface/round16_moonshot/	curves on the surface (research round 16: M3-12, the rational curves); a delivered round record kept whole and under its name (tarball provenance)
+experiments/research-pairing/round17/	experiments/curves_on_the_surface/round17/	curves on the surface (research round 17: symmetric differentials, the contracted locus, genus-1 routes); a delivered round record kept whole and under its name
+experiments/genus1_bound/	experiments/curves_on_the_surface/genus1_bound/	curves on the surface (G1-B, genus 1, degree bound); name kept
+experiments/genus1_classification/	experiments/curves_on_the_surface/genus1_classification/	curves on the surface (G1E, genus <= 1, tier C); name kept; pinned files moved, never edited
+experiments/genus2/	experiments/curves_on_the_surface/genus2/	curves on the surface (toward genus 2-4, stopped 4 Dec 2026); name kept
+experiments/selmer_e08/	experiments/fibre_arithmetic_and_selmer/selmer_e08/	fibre arithmetic and Selmer (E_08 2-Selmer matrix, generic ranks, parity barrier); name kept; SHA256SUMS-pinned files moved, never edited
+experiments/research-pairing/moonshot_ms/	experiments/fibre_arithmetic_and_selmer/moonshot_arithmetic/	fibre arithmetic and Selmer (agent ms: density bound, Lemma F, DM on extended rows, Brauer classes, covers); agent id ms to README
+experiments/genus3/	experiments/fibre_arithmetic_and_selmer/genus3_fibre_jacobian/	fibre arithmetic (the Jacobian of y^2 = F0 F8 L U, a curve over each ratio, not a curve on the surface: renamed so that it is not read as genus 3 on V~)
+experiments/research-pairing/sunit_theorem/	experiments/centre_primes/sunit_theorem/	centre primes of nine squares (Theorem S, S1/Lemma R1, Theorem 124, T2, three primes; MAP section 4); name kept
+experiments/research-pairing/sunit_r1/	experiments/centre_primes/sunit_r1/	centre primes of nine squares (Theorem S, S1/Lemma R1, Theorem 124, T2, three primes; MAP section 4); name kept
+experiments/research-pairing/nine_two_primes/	experiments/centre_primes/nine_two_primes/	centre primes of nine squares (Theorem S, S1/Lemma R1, Theorem 124, T2, three primes; MAP section 4); name kept
+experiments/research-pairing/nine_two_primes_all/	experiments/centre_primes/nine_two_primes_all/	centre primes of nine squares (Theorem S, S1/Lemma R1, Theorem 124, T2, three primes; MAP section 4); name kept
+experiments/research-pairing/nine_two_primes_check/	experiments/centre_primes/nine_two_primes_check/	centre primes of nine squares (Theorem S, S1/Lemma R1, Theorem 124, T2, three primes; MAP section 4); name kept
+experiments/research-pairing/nine_three_primes/	experiments/centre_primes/nine_three_primes/	centre primes of nine squares (Theorem S, S1/Lemma R1, Theorem 124, T2, three primes; MAP section 4); name kept
+experiments/research-pairing/sunit_r2/	experiments/seven_squares/sunit_r2/	seven squares (the hourglass; MAP section 5); name kept
+experiments/research-pairing/seven_two_primes/	experiments/seven_squares/seven_two_primes/	seven squares (the hourglass; MAP section 5); name kept
+experiments/research-pairing/hourglass_long_shots/	experiments/seven_squares/hourglass_long_shots/	seven squares (the hourglass; MAP section 5); name kept
+experiments/research-pairing/hourglass_fixed_cofactor/	experiments/seven_squares/hourglass_fixed_cofactor/	seven squares (the hourglass; MAP section 5); name kept
+experiments/research-pairing/hourglass_fixed_prime_power/	experiments/seven_squares/hourglass_fixed_prime_power/	seven squares (the hourglass; MAP section 5); name kept
+experiments/research-pairing/hourglass_fixed_cofactor_check/	experiments/seven_squares/hourglass_fixed_cofactor_check/	seven squares (the hourglass; MAP section 5); name kept
+experiments/research-pairing/hourglass_four_forms/	experiments/seven_squares/hourglass_four_forms/	seven squares (the hourglass; MAP section 5); name kept
+experiments/research-pairing/seven_cyclotomic/	experiments/seven_squares/seven_cyclotomic/	seven squares (the hourglass; MAP section 5); name kept
+experiments/research-pairing/seven_goal_eliminations/	experiments/seven_squares/seven_goal_eliminations/	seven squares (the hourglass; MAP section 5); name kept
+experiments/research-pairing/seven_goal_modular/	experiments/seven_squares/seven_goal_modular/	seven squares (the hourglass; MAP section 5); name kept
+experiments/research-pairing/seven_goal_cones/	experiments/seven_squares/seven_goal_cones/	seven squares (the hourglass; MAP section 5); name kept
+experiments/research-pairing/seven_goal_baker/	experiments/seven_squares/seven_goal_baker/	seven squares (the hourglass; MAP section 5); name kept
+experiments/research-pairing/seven_goal_residual/	experiments/seven_squares/seven_goal_residual/	seven squares (the hourglass; MAP section 5); name kept
+experiments/research-pairing/seven_cone_diagonal/	experiments/seven_squares/seven_cone_diagonal/	seven squares (the hourglass; MAP section 5); name kept
+experiments/research-pairing/seven_cone_symmetric/	experiments/seven_squares/seven_cone_symmetric/	seven squares (the hourglass; MAP section 5); name kept
+experiments/research-pairing/seven_cone_crosscheck/	experiments/seven_squares/seven_cone_crosscheck/	seven squares (the hourglass; MAP section 5); name kept
+experiments/research-pairing/seven_cone_curves/	experiments/seven_squares/seven_cone_curves/	seven squares (the hourglass; MAP section 5); name kept
+experiments/research-pairing/seven_cone_residual/	experiments/seven_squares/seven_cone_residual/	seven squares (the hourglass; MAP section 5); name kept
+experiments/research-pairing/x7_side_chabauty/	experiments/seven_squares/side_chabauty/	seven squares (side supports with twist +-3, 54 -> 34); agent id X7 to README
+experiments/research-pairing/review_fixes_r12_r13/	experiments/seven_squares/review_fixes_rounds_12_13/	seven squares (corrections to rounds 12, 13, 13b after reviews z41, z47)
+experiments/l4-few-primes/	experiments/seven_squares/few_centre_primes_search/	seven squares (L4: centres with one, two or three primes = 1 mod 4)
+experiments/l7-two-prime-supports/	experiments/seven_squares/two_prime_supports/	seven squares (L7: the open supports of Theorem S2)
+experiments/l8-hc-extend/	experiments/seven_squares/fixed_cofactor_sweeps_extended/	seven squares (L8: (HC1) to 10^8, (HC2) to 10^11); SHA256SUMS-pinned data moved, never edited
+scripts/perfect_triangle/	experiments/cuboid_and_related/perfect_triangle/	related problems (a Heron triangle with rational medians, docs/PERFECT_TRIANGLE.md); a neighbouring problem, not a census program
+scripts/rational_distance/	experiments/cuboid_and_related/rational_distance/	related problems (a point at rational distance from the corners of the unit square, docs/RATIONAL_DISTANCE.md)
+scripts/hill/	experiments/cuboid_and_related/hill_preprint/	related claims (the checks of docs/HILL_NOTE.md, a reading of the last step of a claimed proof, arXiv:2510.08286)
+experiments/HANDOFF_26NOV.md	experiments/archive/session_summaries/HANDOFF_26NOV.md	archive: the long-running session's summary of 26 Nov 2026, superseded by CENSUS*.md and WRITEUP.md; kept (review_bundle.md cites its lines)
+experiments/research-pairing/README.md	experiments/archive/research_session_rounds/README.md	archive: the index of the dissolved folder research-pairing/ (phase C rewrites it as the archive README)
+experiments/research-pairing/ROUND6_NOTES_2026-11-27.md	experiments/archive/research_session_rounds/ROUND6_NOTES_2026-11-27.md	archive: a research round's summary (rounds span several topics; the topic folders hold the results)
+experiments/research-pairing/ROUND7_NOTES_2026-11-27.md	experiments/archive/research_session_rounds/ROUND7_NOTES_2026-11-27.md	archive: a research round's summary (rounds span several topics; the topic folders hold the results)
+experiments/research-pairing/ROUND8_NOTES_2026-11-27.md	experiments/archive/research_session_rounds/ROUND8_NOTES_2026-11-27.md	archive: a research round's summary (rounds span several topics; the topic folders hold the results)
+experiments/research-pairing/ROUND9_NOTES_2026-11-28.md	experiments/archive/research_session_rounds/ROUND9_NOTES_2026-11-28.md	archive: a research round's summary (rounds span several topics; the topic folders hold the results)
+experiments/research-pairing/ROUND10_NOTES_2026-11-28.md	experiments/archive/research_session_rounds/ROUND10_NOTES_2026-11-28.md	archive: a research round's summary (rounds span several topics; the topic folders hold the results)
+experiments/research-pairing/ROUND11_NOTES_2026-11-28.md	experiments/archive/research_session_rounds/ROUND11_NOTES_2026-11-28.md	archive: a research round's summary (rounds span several topics; the topic folders hold the results)
+experiments/research-pairing/ROUND12_NOTES_2026-11-28.md	experiments/archive/research_session_rounds/ROUND12_NOTES_2026-11-28.md	archive: a research round's summary (rounds span several topics; the topic folders hold the results)
+experiments/research-pairing/ROUND13_NOTES_2026-11-28.md	experiments/archive/research_session_rounds/ROUND13_NOTES_2026-11-28.md	archive: a research round's summary (rounds span several topics; the topic folders hold the results)
+experiments/research-pairing/ROUND13B_NOTES_2026-11-28.md	experiments/archive/research_session_rounds/ROUND13B_NOTES_2026-11-28.md	archive: a research round's summary (rounds span several topics; the topic folders hold the results)
+experiments/research-pairing/ROUND14_NOTES_2026-11-29.md	experiments/archive/research_session_rounds/ROUND14_NOTES_2026-11-29.md	archive: a research round's summary (rounds span several topics; the topic folders hold the results)
+experiments/referee_x3/	reviews/checks/x3/	review evidence: the programs of reviews/review_x3.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_x4/	reviews/checks/x4/	review evidence: the programs of reviews/review_x4.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_x6/	reviews/checks/x6/	review evidence: the programs of reviews/review_x6.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z7/	reviews/checks/z7/	review evidence: the programs of reviews/review_z7.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z8/	reviews/checks/z8/	review evidence: the programs of reviews/review_z8.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z9/	reviews/checks/z9/	review evidence: the programs of reviews/review_z9.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z11/	reviews/checks/z11/	review evidence: the programs of reviews/review_z11.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z12/	reviews/checks/z12/	review evidence: the programs of reviews/review_z12.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z13/	reviews/checks/z13/	review evidence: the programs of reviews/review_z13.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z14/	reviews/checks/z14/	review evidence: the programs of reviews/review_z14.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z15/	reviews/checks/z15/	review evidence: the programs of reviews/review_z15.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z16/	reviews/checks/z16/	review evidence: the programs of reviews/review_z16.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z17/	reviews/checks/z17/	review evidence: the programs of reviews/review_z17.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z18/	reviews/checks/z18/	review evidence: the programs of reviews/review_z18.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z19/	reviews/checks/z19/	review evidence: the programs of reviews/review_z19.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z20/	reviews/checks/z20/	review evidence: the programs of reviews/review_z20.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z21/	reviews/checks/z21/	review evidence: the programs of reviews/review_z21.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z22/	reviews/checks/z22/	review evidence: the programs of reviews/review_z22.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z23/	reviews/checks/z23/	review evidence: the programs of reviews/review_z23.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z24/	reviews/checks/z24/	review evidence: the programs of reviews/review_z24.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z25/	reviews/checks/z25/	review evidence: the programs of reviews/review_z25.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z26/	reviews/checks/z26/	review evidence: the programs of reviews/review_z26.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z27/	reviews/checks/z27/	review evidence: the programs of reviews/review_z27.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z28/	reviews/checks/z28/	review evidence: the programs of reviews/review_z28.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z29/	reviews/checks/z29/	review evidence: the programs of reviews/review_z29.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z31/	reviews/checks/z31/	review evidence: the programs of reviews/review_z31.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z33/	reviews/checks/z33/	review evidence: the programs of reviews/review_z33.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z34/	reviews/checks/z34/	review evidence: the programs of reviews/review_z34.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z36/	reviews/checks/z36/	review evidence: the programs of reviews/review_z36.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z37/	reviews/checks/z37/	review evidence: the programs of reviews/review_z37.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z38/	reviews/checks/z38/	review evidence: the programs of reviews/review_z38.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z39/	reviews/checks/z39/	review evidence: the programs of reviews/review_z39.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z41/	reviews/checks/z41/	review evidence: the programs of reviews/review_z41.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z42/	reviews/checks/z42/	review evidence: the programs of reviews/review_z42.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z43/	reviews/checks/z43/	review evidence: the programs of reviews/review_z43.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z44/	reviews/checks/z44/	review evidence: the programs of reviews/review_z44.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z45/	reviews/checks/z45/	review evidence: the programs of reviews/review_z45.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z46/	reviews/checks/z46/	review evidence: the programs of reviews/review_z46.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z47/	reviews/checks/z47/	review evidence: the programs of reviews/review_z47.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z48/	reviews/checks/z48/	review evidence: the programs of reviews/review_z48.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z49/	reviews/checks/z49/	review evidence: the programs of reviews/review_z49.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z50/	reviews/checks/z50/	review evidence: the programs of reviews/review_z50.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z51/	reviews/checks/z51/	review evidence: the programs of reviews/review_z51.md, next to the report (independent code: never merged with the code it checks)
+experiments/referee_z52/	reviews/checks/z52/	review evidence: the programs of reviews/review_z52.md, next to the report (independent code: never merged with the code it checks)
+reviews/pushthrough_d477b59/	reviews/outside_review_v0_8_4/	review record named by what it reviewed (release 0.8.4), not by a commit hash
+scripts/Audit.lean	scripts/checks/Audit.lean	checks run by CI (Lean check and forge scripts with their expected outputs; not library modules: no module path changes)
+scripts/AuditInternal.lean	scripts/checks/AuditInternal.lean	checks run by CI (Lean check and forge scripts with their expected outputs; not library modules: no module path changes)
+scripts/CoverDescentChecks.lean	scripts/checks/CoverDescentChecks.lean	checks run by CI (Lean check and forge scripts with their expected outputs; not library modules: no module path changes)
+scripts/LocalLawForge.lean	scripts/checks/LocalLawForge.lean	checks run by CI (Lean check and forge scripts with their expected outputs; not library modules: no module path changes)
+scripts/TwoDescentChecks.lean	scripts/checks/TwoDescentChecks.lean	checks run by CI (Lean check and forge scripts with their expected outputs; not library modules: no module path changes)
+scripts/audit_internal.txt	scripts/checks/audit_internal.txt	checks run by CI (Lean check and forge scripts with their expected outputs; not library modules: no module path changes)
+scripts/audit_line.txt	scripts/checks/audit_line.txt	checks run by CI (Lean check and forge scripts with their expected outputs; not library modules: no module path changes)
+scripts/audit_output.txt	scripts/checks/audit_output.txt	checks run by CI (Lean check and forge scripts with their expected outputs; not library modules: no module path changes)
+scripts/declared_theorems.txt	scripts/checks/declared_theorems.txt	checks run by CI (Lean check and forge scripts with their expected outputs; not library modules: no module path changes)
+scripts/check_counts.py	scripts/checks/check_counts.py	checks run by CI (repository checks; root found one level higher after the move)
+scripts/check_counts_data.json	scripts/checks/check_counts_data.json	checks run by CI (repository checks; root found one level higher after the move)
+scripts/check_links.py	scripts/checks/check_links.py	checks run by CI (repository checks; root found one level higher after the move)
+scripts/verify_manifest.py	scripts/checks/verify_manifest.py	checks run by CI (repository checks; root found one level higher after the move)
+scripts/verify_targets.sh	scripts/checks/verify_targets.sh	checks run by CI (repository checks; root found one level higher after the move)
+scripts/ci_memlog.sh	scripts/checks/ci_memlog.sh	checks run by CI (repository checks; root found one level higher after the move)
+scripts/find_result.py	scripts/tools/find_result.py	tools (generators and the search; CI checks that their outputs are current)
+scripts/lean_theorems.py	scripts/tools/lean_theorems.py	tools (generators and the search; CI checks that their outputs are current)
+scripts/census_table.py	scripts/tools/census_table.py	tools (generators and the search; CI checks that their outputs are current)
+scripts/g1_full/	scripts/census/g1_full/	census programs (siblings kept together so that relative ../<sibling> paths between them still hold)
+scripts/second_descent/	scripts/census/second_descent/	census programs (siblings kept together so that relative ../<sibling> paths between them still hold)
+scripts/gauss_descent/	scripts/census/gauss_descent/	census programs (siblings kept together so that relative ../<sibling> paths between them still hold)
+scripts/cover_descent/	scripts/census/cover_descent/	census programs (siblings kept together so that relative ../<sibling> paths between them still hold)
+scripts/census_local_step5/	scripts/census/census_local_step5/	census programs (siblings kept together so that relative ../<sibling> paths between them still hold)
+scripts/local_law/	scripts/census/local_law/	census programs (siblings kept together so that relative ../<sibling> paths between them still hold)
+scripts/search/	scripts/census/search/	census programs (siblings kept together so that relative ../<sibling> paths between them still hold)
+scripts/class_hensel_witness.py	scripts/census/class_hensel_witness.py	census programs (loose helpers of the census)
+scripts/degenerate_squares.py	scripts/census/degenerate_squares.py	census programs (loose helpers of the census)
+scripts/degenerate_squares.txt	scripts/census/degenerate_squares.txt	census programs (loose helpers of the census)
+scripts/g1_audit.py	scripts/census/g1_audit.py	census programs (loose helpers of the census)
+scripts/g1_census.py	scripts/census/g1_census.py	census programs (loose helpers of the census)
+scripts/g1_good_primes.py	scripts/census/g1_good_primes.py	census programs (loose helpers of the census)
+scripts/g1_three_kinds.py	scripts/census/g1_three_kinds.py	census programs (loose helpers of the census)
+OUTPUTS.md	docs/OUTPUTS.md	short top level (an index of committed outputs)
+docs/OVERVIEW.md	docs/archive/OVERVIEW.md	archive: the README until run 17, kept whole (docs.md S15); check_counts_data.json "overview" path follows
+docs/PAPER.md	docs/archive/PAPER.md	archive: a 0.5.0 note, not updated (docs.md S14); frees docs/PAPER.md for the paper; check_counts_data.json "paper" path follows
+docs/RECONCILE_0.8.5.md	docs/archive/RECONCILE_0.8.5.md	archive: a dated reconciliation of the 0.8.5 intake (hygiene N8)
+docs/PRIOR_ART_2026-12.md	docs/archive/PRIOR_ART_2026-12.md	archive: a dated prior-art search of 3 Dec 2026 (hygiene N8); NOVELTY.md is the live prior-art record

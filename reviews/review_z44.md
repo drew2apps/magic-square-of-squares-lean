@@ -1,4 +1,4 @@
-> Integrator's note (I16a, run 16): `PRIOR_ART_TABLE.md` and its two scripts in `experiments/referee_z44/`; the clones in `/home/claude/untrusted/z44/` are not committed. Paths under `/home/claude/conductor/` are the reviewer's working copies. Written by an AI model, not read by a person.
+> Integrator's note (I16a, run 16): `PRIOR_ART_TABLE.md` and its two scripts in `experiments/referee_z44/`; the clones in `<workspace>/z44/` are not committed. Paths under `<workspace>/` are the reviewer's working copies. Written by an AI model, not read by a person.
 
 Written by an AI model (z44), not read by a person.
 
@@ -10,7 +10,7 @@ Started: Sun Nov 29 01:35:50 UTC 2026
 - 01:36 read BRIEF_COMMON16.md and brief_z44.md; read SEVEN_CYCLO.md.
 - 01:36 read LOCAL_LAW.md, NOTES_L6.md, ROUND12 notes, FIXED_COFACTOR.md (Theorem HC), review_z35.md, Lean headers
   (FewSplitPrimes, NineTwoPrimes*, NineTwoPrimesFinal).
-- 01:37 cloned github.com/uwe-schwarz/magic-squares-of-squares into /home/claude/untrusted/z44/us: HEAD = main =
+- 01:37 cloned github.com/uwe-schwarz/magic-squares-of-squares into <workspace>/z44/us: HEAD = main =
   d35c18fd28ed6606e3d0c26c833c2fc2f8c73491 (2026-08-27 11:03 UTC), 29 commits: **no commit since d35c18f**
   (`git ls-remote` 01:37 UTC: refs/heads/main = d35c18f). One other ref: refs/pull/1/head = 8da8c49 (2026-08-23,
   prime-power-rigidity package; already squash-merged as 34fbe79). Nothing run.
@@ -147,5 +147,5 @@ statement and the `p²q⁴, p⁴q², p³q³` corollary.
    squares and three-pair shapes, about 43 hours before c5a93de; R1's hypothesis and conclusion are stronger.
    No Lean source for three primes ≡ 1 (4).
 
-Files: `/home/claude/conductor/z44/PRIOR_ART_TABLE.md` (§§1–5), `z44/check_mod16.py`, `z44/check_forms.py`; clones
-in `/home/claude/untrusted/z44/`. Nothing pushed, posted or run from third-party material; no author contacted.
+Files: `<workspace>/z44/PRIOR_ART_TABLE.md` (§§1–5), `z44/check_mod16.py`, `z44/check_forms.py`; clones
+in `<workspace>/z44/`. Nothing pushed, posted or run from third-party material; no author contacted.

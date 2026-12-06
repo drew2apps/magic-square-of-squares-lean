@@ -1,6 +1,6 @@
 # The corner K-curves of (627,364): the Cassels–Tate pairing over ℚ(i) (experiment)
 
-**Status.** Experiment, 25 November 2026. Not counted in the census, and it changes no count. Written by an AI model (Claude); not read by a person, not reviewed. Script: `scripts/second_descent/kctp.py` (exact arithmetic; PARI and Sage only as search tools or as guides, as marked).
+**Status.** Experiment, 25 November 2026. Not counted in the census, and it changes no count. Written by an AI model (Claude); not read by a person, not reviewed. Script: `scripts/census/second_descent/kctp.py` (exact arithmetic; PARI and Sage only as search tools or as guides, as marked).
 
 ## The question
 
@@ -10,7 +10,7 @@
 
 - **The curves.** The four curves are rebuilt in pure Python from `m, n`. The script checks that `Q_J(±i)` are squares in `K`, so the class of `kclose.py` is 1, and that the Weierstrass model is exactly `(x − e1)(x − e2)(x − e3)`. It also checks, exactly, that `j ∉ ℚ`. Two exact isomorphisms over `K` hold: `L2L4M3M4 ≅ L1L3M1M2` and `L2L4M1M2 ≅ L1L3M3M4`. In addition, `L1L3M3M4` is isomorphic to the complex conjugate of `L1L3M1M2`. So the four curves have one rank between them. The labels are checked too: `q₊ = M1·M4` and `q₋ = M2·M3`, so `L1·L3·M1·M2` is not `q₊·L1·L3`. This supports the remark of that slice on `SECOND_DESCENT.md` §6.
 - **Sel²(E/K)**, by the complete 2-descent. It reuses the local images and class labels of `kdescent.py`, now with the Selmer elements written out explicitly. Each curve has `dim Sel² = 4`. The torsion image has dimension 2: it is spanned by `T1`, `T2` and the points of order 4 over the degenerate solutions `s = ∓i`. The points over `s = ∓i` have order 4, and twice each of them is `T3`; this is checked exactly with the group law. Sage gives `E(K)_tors = ℤ/2 × ℤ/4`, as a guide.
-- **The Cassels–Tate pairing on Sel².** It uses Cassels' conic formula `⟨b, D_a⟩ = Σ_v (b₂, l_v l_w)_v + (b₁, l_u l_w)_v`. This is the formula of `scripts/g1_full/rank_second.py`, ported from ℚ to `K`:
+- **The Cassels–Tate pairing on Sel².** It uses Cassels' conic formula `⟨b, D_a⟩ = Σ_v (b₂, l_v l_w)_v + (b₁, l_u l_w)_v`. This is the formula of `scripts/census/g1_full/rank_second.py`, ported from ℚ to `K`:
   - points on the conics over `ℤ[i]` come from a lattice search and are checked exactly;
   - the tangent lines are primitive;
   - local points on `D_a` come from Hensel lifting in `ℤ_p`, `ℤ_p[i]` or `ℤ₂[i]`, with the precision asserted;
@@ -54,7 +54,7 @@
 
 ## Reproduce
 
-    cd scripts/second_descent
+    cd scripts/census/second_descent
     python3 kctp.py                # kctp.txt, about 3 minutes
     python3 kctp.py --controls     # kctp_controls.txt (PARI for the ranks over Q, a guide)
     python3 kctp.py --negative     # kctp_negative.txt

@@ -1,0 +1,5 @@
+Written by an AI model (REV09-T), not read by a person. (Program output; the program's own lines follow.)
+PASS P1: magic-square layout, eight line sums 3E, and the five 'twice a cell' relations
+PASS P2: b,d,f,h parametrisation of b^2+h^2 = d^2+f^2 with (b+d):(h+f) = m:n, and 4a^2=F0, 4i^2=F8, 16c^2=FL, 16g^2=FU, 16e^2=F4
+PASS P3: inverse formulas on all 4216 integer points of the quadric in the box (h+f != 0)
+ALL CHECKS PASSED

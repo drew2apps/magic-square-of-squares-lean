@@ -1,6 +1,6 @@
 # Four points on one elliptic curve: ratios of rank 2 and 3
 
-A self-contained account of the argument behind `scripts/g1_full/dm4.py`, written so that a reader who knows elliptic curves over ℚ can check it without the rest of the repository. It was written with Claude (an AI model made by Anthropic). **Nobody else has read it.** The closures it produces are listed separately from the others everywhere in this repository until somebody has.
+A self-contained account of the argument behind `scripts/census/g1_full/dm4.py`, written so that a reader who knows elliptic curves over ℚ can check it without the rest of the repository. It was written with Claude (an AI model made by Anthropic). **Nobody else has read it.** The closures it produces are listed separately from the others everywhere in this repository until somebody has.
 
 What is machine-checked and what is not is stated in each section and collected in Section 9.
 
@@ -40,7 +40,7 @@ Let `y1² = F0·GL`, `y2² = F0·GU`, `y3² = F8·GL`, and `Q1 = (t, y1)`, `Q2 =
 - **(I±)** `x(Q1 + Q2 − R0) = ((y1 − y2)/(2t))²` and `x(Q1 − Q2) = ((y1 + y2)/(2t))²`;
 - **(Iinv)** `x(Q1 + Q3 − R0) = ((y1 − y3)/(t² − 1))²` and `x(Q1 − Q3) = ((y1 + y3)/(t² − 1))²`.
 
-*How checked.* `scripts/g1_full/dm4_identities.py` verifies the model and the five equalities by exact computer algebra in the fields `ℚ(m, n)(t)(y1, y2)` and `ℚ(m, n)(t)(y1, y3)`, with `m`, `n` as indeterminates (output in `dm4_identities.txt`). `dm4.py` checks them again for each pair it is run on. They are not in Lean. As a test on rational points: for a degenerate solution `t0 = 1` (possible when `S` is a square) the consequence `x(Q1 + Q2 − R0)·x(Q1 − Q2) = (4mnS)²` holds exactly (`dm4_degenerate.py`).
+*How checked.* `scripts/census/g1_full/dm4_identities.py` verifies the model and the five equalities by exact computer algebra in the fields `ℚ(m, n)(t)(y1, y2)` and `ℚ(m, n)(t)(y1, y3)`, with `m`, `n` as indeterminates (output in `dm4_identities.txt`). `dm4.py` checks them again for each pair it is run on. They are not in Lean. As a test on rational points: for a degenerate solution `t0 = 1` (possible when `S` is a square) the consequence `x(Q1 + Q2 − R0)·x(Q1 − Q2) = (4mnS)²` holds exactly (`dm4_degenerate.py`).
 
 *Remarks, not used below.* For a magic square with roots `a b c / d e f / g h i` and `t0 = u/v` the right sides are `(4a(c ∓ g)/(uv))²` and `(8c(a ∓ i)/(u² − v²))²`, up to the signs of the roots. And since `x` is a square exactly on the image of the 2-isogeny whose dual has kernel `{O, (0, 0)}`, the four points of a solution lie in one class of `E(ℚ)` modulo that image.
 
@@ -165,7 +165,7 @@ Floating point is used to choose the basis, `k`, `μ` and `H*`, and for a diagno
 | Rank upper bound | PARI; Magma agrees |
 | Basis | Points exhibited; saturated up to a bound from Hermite's constant and Sage's `λ` (lowered by 1%); saturation by PARI and, independently, by a certificate checked in pure Python in CI |
 | Torsion | Sage; completeness checked in pure Python in CI |
-| The whole argument | Read by nobody but its authors (a person who is not a number theorist, and an AI model) |
+| The whole argument | Not peer-reviewed: written with Claude (an AI model); its reviews, all by separate AI agents, are named in `LEDGER.md` |
 
 ## 10. Results
 
@@ -194,7 +194,7 @@ The method does not apply to the other 26 ratios that are left after it (two of 
 - Over quadratic and biquadratic fields, for `t0` of height 0.7 to 9.9, `N(a_1) − H` and `ĥ(Q1 ± Q2 …) − 2H` stay in a band of width 2.5 (`dm4_validate.py`). There the two points of a pair are conjugate, so this tests boundedness only.
 - Cross-check: the argument for rank at most 2 covers rank 1. Run on the other 148 pairs of the census, the program closes 43 of the 122 pairs that had been closed by the rank-1 method, with the same outcome each time (`dm4_cross.jsonl`).
 - **Proposition 1 on actual rational points** (`dm4_twist.py`, output in `dm4_twist.txt`). If `GL·GU` is a square at `t0`, then `Q1` and `Q2` are rational points of one quadratic twist of `C`, and `2Q1 − R0`, `2Q2 − R0`, `Q1 + Q2 − R0`, `Q1 − Q2` are rational points of the corresponding twist of `E`, with the abscissas given by (I0) and (I±). Such `t0` are the abscissas of the rational points of the genus-1 curve `w² = GL·GU`, which has positive rank for most of the pairs tried, so they exist with any height. The same holds for `Q1`, `Q3` and (Iinv) when `F0·F8` is a square. For 72 such configurations, on 8 of the 12 pairs tried (for the other 4 no point of infinite order was found on the two auxiliary curves), with `h(t0)` from 2.8 to 230.8 (numerators and denominators of up to 100 digits), the script (a) checks the identities against the group law, exactly: the abscissas of `(Q1 + Q2 − R0) ± (Q1 − Q2)` computed from the addition formula are those of `2Q1 − R0` and `2Q2 − R0`; (b) encloses the canonical heights by exact doubling. Result: `N(a_i) − H` lies between 2.4 and 13.5 in all 144 cases, each inside the bounds of its own pair, which range from `[−38.9, 13.0]` for (15,8) to `[−91.6, 28.6]` for (828,173); `|⟨a_1, a_2⟩|` and `|⟨a_1, a_3⟩|` are at most 10.2, where the bounds for these 8 pairs are 21.7 to 47.5. CI runs the script on all 12 pairs and compares the output with `dm4_twist.txt`. The constants do not grow with the height. (For points that are rational only on a twist the height-difference bounds have to be valid over number fields; the script uses Silverman's, in the form that Sage's documentation gives as valid over all number fields. For these curves they agree with the constants of Section 4 to one decimal.)
-- All four points are never rational on a twist in the range searched: for `m ≤ 400` and `t0 = p/q` with `1 ≤ p, q ≤ 400`, `p ≠ q`, `F0·F8` and `GL·GU` are never both squares (the two conditions do not change under `t0 ↦ −t0`; `t0 = 0`, `∞` and `±1` are the degenerate cases and are left out) (`scripts/search/twist_find.c`, `twist_search.txt`; CI repeats the whole search). So Propositions 2 and 3, which are in Lean, cannot be tested on an actual four-point configuration; an earlier search without twists found none either (`m ≤ 250`).
+- All four points are never rational on a twist in the range searched: for `m ≤ 400` and `t0 = p/q` with `1 ≤ p, q ≤ 400`, `p ≠ q`, `F0·F8` and `GL·GU` are never both squares (the two conditions do not change under `t0 ↦ −t0`; `t0 = 0`, `∞` and `±1` are the degenerate cases and are left out) (`scripts/census/search/twist_find.c`, `twist_search.txt`; CI repeats the whole search). So Propositions 2 and 3, which are in Lean, cannot be tested on an actual four-point configuration; an earlier search without twists found none either (`m ≤ 250`).
 
 ## 12. Relation to known work
 

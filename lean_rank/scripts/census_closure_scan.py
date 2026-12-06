@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Which census pairs can gen_census_closure.py reach?  For each of the 425 exceptions with m <= 1000
 (MagicSquareOfSquares/G1Census1000.lean, `exceptions1000`): PARI's rank bounds for the curve
-w·f0·f8 (Y^2 = X(X + m^4)(X + n^4), and its isogeny class, as in scripts/g1_full/global.py), and,
+w·f0·f8 (Y^2 = X(X + m^4)(X + n^4), and its isogeny class, as in scripts/census/g1_full/global.py), and,
 where the upper bound is 0, whether the run-3 local test (gen_rank_zero_certs.cert) leaves at most
 4 classes, within a time cap.  Guidance only (PARI decides nothing that Lean relies on).
 

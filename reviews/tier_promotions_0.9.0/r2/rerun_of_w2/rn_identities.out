@@ -1,0 +1,21 @@
+# Written by an AI model (Claude), 4 Dec 2026; not read by a person. Output of identities.py.
+(S0) b^2 - a^2 = (2mn)^2: identity holds
+(S1a) F0*F8 = q4 t^4 + q2 t^2 + q0: identity holds
+(S1b) c4(Jac) = 3^4 c4(L): identity holds
+(S1c) c6(Jac) = 3^6 c6(L): identity holds
+(S2a) F_L has degree 2 in t (coefficient recovery): identity holds
+(S2b) F_U has degree 2 in t (coefficient recovery): identity holds
+(S2c) (1-s)^4 F_L F_U (t=(1+s)/(1-s)) = 16 F0 F8 (m-n, m+n; s): identity holds
+(S2d) a' = -4mn: identity holds
+(S2e) b' = 2b: identity holds
+(S2f) L(m-n,m+n) -> L(m,n)^(-1): 64 (v^2 + u(u-a^2)(u-b^2)) = 0: identity holds
+(S3) k^3 g(x/k - 1) = k * x(x + 2ab m^2)(x - 2ab n^2), k = 2b m^2 n^2: identity holds
+(S4) Frey substitution x = 4X, y = 8Y + 4X: identity holds
+(S5) L shifted by a^2: identity holds
+(S6a) x(x + m^2)(x - n^2) = x(x - al)(x + be) at al=-m^2, be=-n^2: identity holds
+(S6b) D^(-1): x(x - m^2)(x + n^2) = x(x - al)(x + be) at al=-n^2, be=-m^2: identity holds
+(S7a) b2 of the Frey model = be - al: identity holds
+(S7b) Delta(Frey) = al^2 be^2 (al + be)^2 / 256: identity holds
+(control, must FAIL) (m + n)^2 = m^2 + n^2: FAILS
+negative control behaves
+ALL IDENTITIES HOLD

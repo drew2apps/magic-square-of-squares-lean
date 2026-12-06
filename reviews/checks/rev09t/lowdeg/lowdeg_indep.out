@@ -1,0 +1,10 @@
+Written by an AI model (REV09-T), not read by a person. (Program output; the program's own lines follow.)
+special points: 20 (triple: 8 )
+distinct conics tangent to >= 5 cell lines: 18
+(n_t, b, r, g) -> count: {(6, 6, 3, 5): 2, (5, 8, 4, 17): 12, (5, 7, 4, 13): 4}
+Prop 4.2 (iv): PASS
+case A: P0 = [(-1, 0), (0, 0), (1, 0)]; a combination of the six D_c equals 6*kappa**2 ; coefficients {(-1, -1): -1, (-1, 1): -1, (0, -1): 1, (0, 1): 1}
+case B: P0 = [(-1, 1), (0, 1), (1, 1)]; a combination of the six D_c equals -3*kappa**2 ; coefficients {(-1, -1): 1/2, (-1, 0): -1, (0, -1): -1/2, (0, 0): 1}
+case C: P0 = [(-1, -1), (0, 0), (1, 1)]; a combination of the six D_c equals 12*kappa**2 ; coefficients {(-1, 0): -4, (-1, 1): 2, (0, -1): 1, (0, 1): 1}
+Prop 4.3 (v): PASS
+RESULT PASS

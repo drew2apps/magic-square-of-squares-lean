@@ -1,0 +1,72 @@
+== 7 3 --drop alpha=0
+line y = 7 x + 3, p = 67108763, tensors pp, dropped alpha=0
+  inf          exact lower bounds (R01, R02):   2922   2922   mod-p gcd order: 2922
+  sum of lower bounds 26889; mod-p homogeneous gcd degree D_p = 27184; non-special part of the mod-p gcd: degree 0 
+  times: exact 9.4 s, mod-p resultants 17.7 s, total 32.3 s
+VERDICT: FAIL (lower bounds 26889 < mod-p gcd degree 27184)
+== 7 3 --drop x+y=0
+line y = 7 x + 3, p = 67108763, tensors pp, dropped x+y=0
+  inf          exact lower bounds (R01, R02):   2922   2922   mod-p gcd order: 2922
+  sum of lower bounds 24619; mod-p homogeneous gcd degree D_p = 27184; non-special part of the mod-p gcd: degree 0 
+  times: exact 9.1 s, mod-p resultants 16.8 s, total 30.9 s
+VERDICT: FAIL (lower bounds 24619 < mod-p gcd degree 27184)
+== 7 3 --perturb
+line y = 7 x + 3, p = 67108763, tensors pp, PERTURBED
+  inf          exact lower bounds (R01, R02):   2922   2922   mod-p gcd order: 2922
+  sum of lower bounds 22957; mod-p homogeneous gcd degree D_p = 23244; non-special part of the mod-p gcd: degree 0 
+  times: exact 7.8 s, mod-p resultants 18.1 s, total 29.6 s
+VERDICT: FAIL (lower bounds 22957 < mod-p gcd degree 23244)
+== -1 0 --force
+Traceback (most recent call last):
+  File "<workspace>/g1e/line_cert.py", line 272, in <module>
+    main()
+    ~~~~^^
+  File "<workspace>/g1e/line_cert.py", line 242, in main
+    out = certify_rows(rows, args.c1, args.c0, args.p, Cs, drop=set(args.drop), force=args.force)
+  File "<workspace>/g1e/line_cert.py", line 180, in certify_rows
+    gp = general_position(c1, c0)
+  File "<workspace>/g1e/line_cert.py", line 87, in general_position
+    sp = L.special_points(c1, c0)
+  File "<workspace>/g1e/g1e_lib.py", line 182, in special_points
+    sp['x+y=%d' % c] = F(c - c0, 1 + c1)
+                       ~^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/fractions.py", line 298, in __new__
+    raise ZeroDivisionError('Fraction(%s, 0)' % numerator)
+ZeroDivisionError: Fraction(0, 0)
+== 1 0 --force
+Traceback (most recent call last):
+  File "<workspace>/g1e/line_cert.py", line 272, in <module>
+    main()
+    ~~~~^^
+  File "<workspace>/g1e/line_cert.py", line 242, in main
+    out = certify_rows(rows, args.c1, args.c0, args.p, Cs, drop=set(args.drop), force=args.force)
+  File "<workspace>/g1e/line_cert.py", line 180, in certify_rows
+    gp = general_position(c1, c0)
+  File "<workspace>/g1e/line_cert.py", line 87, in general_position
+    sp = L.special_points(c1, c0)
+  File "<workspace>/g1e/g1e_lib.py", line 183, in special_points
+    sp['alpha=0'] = F(c0, 1 - c1)
+                    ~^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/fractions.py", line 298, in __new__
+    raise ZeroDivisionError('Fraction(%s, 0)' % numerator)
+ZeroDivisionError: Fraction(0, 0)
+== 3 0 --force
+Traceback (most recent call last):
+  File "<workspace>/g1e/line_cert.py", line 272, in <module>
+    main()
+    ~~~~^^
+  File "<workspace>/g1e/line_cert.py", line 242, in main
+    out = certify_rows(rows, args.c1, args.c0, args.p, Cs, drop=set(args.drop), force=args.force)
+  File "<workspace>/g1e/line_cert.py", line 180, in certify_rows
+    gp = general_position(c1, c0)
+  File "<workspace>/g1e/line_cert.py", line 91, in general_position
+    for nm, pt, cs in special_layout(c1, c0):
+                      ~~~~~~~~~~~~~~^^^^^^^^
+  File "<workspace>/g1e/line_cert.py", line 76, in special_layout
+    k = (cen[1] - ys) / (cen[0] - xs)
+        ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~
+  File "/usr/local/lib/python3.13/fractions.py", line 668, in forward
+    return monomorphic_operator(a, b)
+  File "/usr/local/lib/python3.13/fractions.py", line 816, in _div
+    raise ZeroDivisionError('Fraction(%s, 0)' % db)
+ZeroDivisionError: Fraction(1, 0)

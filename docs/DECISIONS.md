@@ -46,7 +46,7 @@ theorem no_mss_223_167 {a b c d e f g h i T : ℤ} (hs : IsMSS a b c d e f g h i
 diagonals of `a², …, i²` have the same sum `T`. The roots are integers of any sign, so every choice of signs is
 covered. In words: no 3×3 magic square of nine distinct squares has `(b + d) : (h + f) = 195 : 28`, resp.
 `223 : 167`, whatever the signs of the roots. This is the *signed* ratio of the labelled square. The census's ratio is
-`|b + d| : |h + f|` in lowest terms, in either order (`docs/OVERVIEW.md`, the README until run 17, "Conditions on the
+`|b + d| : |h + f|` in lowest terms, in either order (`docs/archive/OVERVIEW.md`, the README until run 17, "Conditions on the
 edge roots"). Applied to the square with `h, f` negated, and to the square turned through 180°, the two theorems
 exclude `|b + d| : |h + f|` equal to `195 : 28` or `28 : 195`, resp. `223 : 167` or `167 : 223`. When the decision was
 published this step was stated in words only; since run 17 it is in Lean, in
@@ -89,7 +89,7 @@ have been read by no person.
 (step 3) is the four-class step for the quartic `Q_b = L1L3L5L6`, with class 1 (`CensusLocalStep.class_195_28`, from
 review z43's certificate, decided by the kernel), and (223,167) goes through its partner (195,28)
 (`CensusPartners.fullSquares_223_167`). It needs neither the five-class form of step 3 (the local step with `γ4` as a
-fifth form, which the NR-1 routes of (719,161), (809,409), (991,263) need: `experiments/research-pairing/nine_ratios_routes/NR_LEMMA.md`, finding F1, and `NINE_RATIOS.md`) nor any local
+fifth form, which the NR-1 routes of (719,161), (809,409), (991,263) need: `experiments/census/nine_ratios_routes/NR_LEMMA.md`, finding F1, and `NINE_RATIOS.md`) nor any local
 law over `ℤ_p` (`LocalLaw*.lean`, `ClassPadic.lean`): none of those modules is in the import closure of
 `NoMSS195Final.lean`. The certificates were found by programs, but the kernel checks them; no output of PARI, Sage,
 Magma or of a script of this repository is an input of the proof.
@@ -206,7 +206,7 @@ weight and are named here because they were read by fewer eyes than the rest:
 
 **What the route does not need.** No local law over `ℤ_p` (`LocalLaw*.lean`, `ClassPadic.lean`) and no output of PARI,
 Sage, Magma or of a script of this repository is an input of the proof: the certificates were found by programs
-(`scripts/census_local_step5/gen_cert5.py`, K1's generators), and the kernel checks them. Theorem A of
+(`scripts/census/census_local_step5/gen_cert5.py`, K1's generators), and the kernel checks them. Theorem A of
 `docs/LAST_PAIR.md` (tier C, (627,364) and (991,263)) is not used and stays uncounted.
 
 **The count without this decision.** 418 closed and 7 open, the count of §1 (run 16): in the table of tier B of

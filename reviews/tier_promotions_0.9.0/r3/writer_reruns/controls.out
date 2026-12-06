@@ -1,0 +1,11 @@
+Written by an AI model (Claude, w3), not read by a person. orbi_affine.py controls (exact over Q)
+positive control omega_4 (m=4, T={}): True - 0 of 962 condition rows fail
+positive control omega_3 (m=3, T={(-1,0),(0,-1),(0,1),(1,0)}): True - 0 of 294 condition rows fail
+negative control omega_4 + da^4 (m=4, T={}): in kernel = False - 6 of 962 condition rows fail
+negative control a*omega_3 (m=3, T={(-1,0),(0,-1),(0,1),(1,0)}): in kernel = False - 3 of 294 condition rows fail
+negative control theta_3 in the character {(-1,0),(1,0)}: in kernel = False - 4 of 232 condition rows fail
+CONTROLS PASS
+
+real	0m0.356s
+user	0m0.191s
+sys	0m0.023s

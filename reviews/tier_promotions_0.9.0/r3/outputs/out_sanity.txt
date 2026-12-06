@@ -1,0 +1,13 @@
+m=0 nonzero: [('{}', 1)]
+m=2 T={} N=7 unknowns=108 h=0 (0.1s)
+m=2 T={} N=9 unknowns=165 h=0 (0.2s)
+m=2 T={(-1,0),(0,0)} N=7 unknowns=108 h=0 (0.1s)
+m=2 T={(-1,0),(0,0)} N=9 unknowns=165 h=0 (0.2s)
+m=3 T={(-1,0),(0,-1),(0,1),(1,0)} N=10 unknowns=264 h=1 (0.4s)
+m=3 T={(-1,0),(0,-1),(0,1),(1,0)} N=12 unknowns=364 h=1 (0.9s)
+m=4 T={} N=14 unknowns=600 h=6 (2.2s)
+m=4 T={} N=16 unknowns=765 h=6 (3.7s)
+
+real	0m7.851s
+user	0m7.451s
+sys	0m0.080s

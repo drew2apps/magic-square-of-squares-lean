@@ -2,10 +2,10 @@
 
 Written by an AI model (panel P3), not read by a person.
 
-> Committed as written apart from this note. It reviewed the release candidate of 0.7.0 (commit c857655 of the integration branch); its fixes are in `CHANGES.md` ("After the release panel"). Paths under `/home/claude/` are the panel's scratch folders.
+> Committed as written apart from this note. It reviewed the release candidate of 0.7.0 (commit c857655 of the integration branch); its fixes are in `CHANGES.md` ("After the release panel"). Paths under `<workspace>/` are the panel's scratch folders.
 
-Reviewed: /home/claude/conductor/int11 (branch run11_int11, HEAD c857655), against 0.6.0 = dabf7b4.
-Clone used: /home/claude/conductor/panel_p3/clone. Findings appended as they are made.
+Reviewed: <workspace>/int11 (branch run11_int11, HEAD c857655), against 0.6.0 = dabf7b4.
+Clone used: <workspace>/panel_p3/clone. Findings appended as they are made.
 
 ## 1. CI (findings as made)
 
@@ -113,7 +113,7 @@ the files they compare by the string literals next to their `# matches` test. Th
 - [ok] No credentials or tokens (regex scan for key/secret/password/token, PEM headers, ghp_/sk-/AKIA patterns: one hit,
   the word "token" in prose of reviews/referee_run10.md). Absolute home paths: 17 review reports name the reviewers'
   scratch folders (explained by reviews/README); outside reviews/: `referee_z14/claims_z14.py:81` and its README read
-  `/home/claude/untrusted/explore3/explore3/` (documented in OUTPUTS.md:289, class B), `genus3/session/NOTE_2026-11-27.md:1`
+  `<workspace>/explore3/explore3/` (documented in OUTPUTS.md:289, class B), `genus3/session/NOTE_2026-11-27.md:1`
   (provenance line), `referee_z17/ci/i1_negative.err:2` (a traceback path). None matters for a CI rerun.
 - **[fix] Two CI-run scripts put a world-writable path ahead of the repository on `sys.path`:**
   `experiments/research-pairing/note2/closed_formula.py:6` and `note2/shape.py:2`, `sys.path.insert(0,'/tmp/t10')`
@@ -121,7 +121,7 @@ the files they compare by the string literals next to their `# matches` test. Th
   reader's machine where /tmp/t10 holds the session's old modules, the research job's note2 lines would import those
   instead of `experiments/research-pairing/parse.py`. Remove the two inserts with a comment, as review z14 did for its
   copies (`referee_z14/e3_rank0.py:4`, `e3_sel.py:3`, `e3_cassels.py:10`). (Run 6's census-wide and open-ratio scripts
-  carry `/tmp/claude-0/...` and `/mnt/project-files/...` paths too; they are class B/C and only `py_compile`d.)
+  carry `<workspace>/...` paths too; they are class B/C and only `py_compile`d.)
 - [ok] **MANIFEST.sha256 verifier logic** (scripts/verify_manifest.py): walks the tree (skipping `.git`, `.lake`,
   `__pycache__`, `*.pyc`, itself), and fails on a hash mismatch, a listed file missing, a present file not listed, or a
   listed file not tracked by git; sound for its stated purpose (it cannot detect a manifest rewritten together with the
@@ -234,12 +234,12 @@ ExchangeCensus.lean:
 - [ok] Files not committed: every `research` line P3 ran from a clean clone found its inputs (section 6). Scripts
   that need uncommitted files are class B/C and say so (`referee_z14/claims_z14.py`, the explore3-5 scripts with
   `/tmp/rn`, `/tmp/mix`, `note2/h2_check.py`). `referee_x6/samples/samples.sh:9` and `referee_z9/g3_samples.sh:11`
-  hold a `/tmp/claude-0/...` path only as a `sed` pattern to rewrite the session's path to the repository's; fine.
+  hold a `<workspace>/...` path only as a `sed` pattern to rewrite the session's path to the repository's; fine.
 
 ## 6. Spot runs from the clean clone (2-core container shared with two other panels, load 1.3-1.8)
 
 Each line run through the research helpers taken verbatim from ci.yml (private /tmp), from
-`/home/claude/conductor/panel_p3/clone` at c857655, Python 3.13.18, cypari2 2.2.9 / PARI 2.17.4, sympy 1.14.0,
+`<workspace>/panel_p3/clone` at c857655, Python 3.13.18, cypari2 2.2.9 / PARI 2.17.4, sympy 1.14.0,
 passagemath 10.8.14:
 
 | CI line | Result | Wall time |

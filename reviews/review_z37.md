@@ -1,4 +1,4 @@
-> Integrator's note (I15c, run 15): the names of this review's §8 R1 are applied: Theorem FC is Theorem HC, (C1) is (HC1), (C2) is (HC2) and Step C0 is Step 0 in `experiments/research-pairing/hourglass_fixed_cofactor/`, `hourglass_fixed_prime_power/`, `hourglass_fixed_cofactor_check/` and `ROUND11_NOTES_2026-11-28.md` (`CHECK_FC.md` stays a record of revision 1, with one added line); R2–R7 are applied there (`FIXED_COFACTOR.md` revision 3). Paths under `/home/claude/conductor/z37/` are the reviewer's working copy; `fc_mine.py`, `compare_hgm.py`, `c2_spot.py`, `sharpen.py`, `lines.c`, `brute_and_control.py`, `planted.py`, `hgm_sweep_w.c`, `verify_w.py` and their outputs are committed in `experiments/referee_z37/` (only edit: the absolute paths of `compare_hgm.py` and `c2_spot.py` made relative to the file); the counter files of §9 are `hourglass_fixed_cofactor/ci_0_100000.txt` and `hourglass_fixed_prime_power/ci_sweep_0_1e6.txt`; the lines of §9 are in `.github/workflows/ci.yml` (job `research`, run-15 block). Written by an AI model, not read by a person.
+> Integrator's note (I15c, run 15): the names of this review's §8 R1 are applied: Theorem FC is Theorem HC, (C1) is (HC1), (C2) is (HC2) and Step C0 is Step 0 in `experiments/research-pairing/hourglass_fixed_cofactor/`, `hourglass_fixed_prime_power/`, `hourglass_fixed_cofactor_check/` and `ROUND11_NOTES_2026-11-28.md` (`CHECK_FC.md` stays a record of revision 1, with one added line); R2–R7 are applied there (`FIXED_COFACTOR.md` revision 3). Paths under `<workspace>/z37/` are the reviewer's working copy; `fc_mine.py`, `compare_hgm.py`, `c2_spot.py`, `sharpen.py`, `lines.c`, `brute_and_control.py`, `planted.py`, `hgm_sweep_w.c`, `verify_w.py` and their outputs are committed in `experiments/referee_z37/` (only edit: the absolute paths of `compare_hgm.py` and `c2_spot.py` made relative to the file); the counter files of §9 are `hourglass_fixed_cofactor/ci_0_100000.txt` and `hourglass_fixed_prime_power/ci_sweep_0_1e6.txt`; the lines of §9 are in `.github/workflows/ci.yml` (job `research`, run-15 block). Written by an AI model, not read by a person.
 
 Written by an AI model (z37), not read by a person.
 
@@ -35,7 +35,7 @@ Started: Sat Nov 28 22:52:30 UTC 2026
   (1.4 s), control_m.py (9 s): all `# matches`. Spot check with my own solver (z37/c2_spot.py, M = p^k): all 11 910
   primes p ≡ 1 (4) in (999 500 000, 10⁹] and all 1 133 prime powers p^k, k ≥ 2, in (10⁸, 10⁹]: 0 configurations,
   and per p^k the number of q with σ̄² | κ equals solve_fixed's candidate count (3 632 in all), 83 s.
-- 23:14 prior art (clone of uwe-schwarz/magic-squares-of-squares at d35c18f in /home/claude/untrusted/z37/repo; nothing
+- 23:14 prior art (clone of uwe-schwarz/magic-squares-of-squares at d35c18f in <workspace>/z37/repo; nothing
   run): Step A = block-balance.md §§5–7 (eqs. (3)–(9)) + dominant-identity-scan.md (their scan tests N(H) itself in
   the window M⁴ < N(H) ≤ 9M⁴, i.e. only dominant q^l > M and content 1; FC's Step A allows any content and any q^l).
   **Step B (i)–(ii) is in block-balance.md §9, eqs. (14)–(19)** ("Divisibility forced by the exceptional offset":
@@ -89,7 +89,7 @@ Started: Sat Nov 28 22:52:30 UTC 2026
 | "Equivalently" in (C1) | holds | |
 | nine squares | holds | offsets `a, b, a+b, \|a−b\|`; with `a′ = \|a\|`, `b′ = \|b\|` the seven squares `e², e² ± a′, e² ± b′, e² ± (a′+b′)` are distinct and positive (`e² − x = 0` is impossible: `2e²` is not a square) |
 
-## 3. Independent implementation and brute force (z37's own code, `/home/claude/conductor/z37/`)
+## 3. Independent implementation and brute force (z37's own code, `<workspace>/z37/`)
 
 `fc_mine.py`, written from the prose, not from `hgm.py`: `w` by brute force over `a² + b² = M²`; Step-B candidates
 `q | N(κ)` with the `σ̄`-adic valuation of `κ` computed directly (the factorisation `w₁ ± uw₂` only for a counter);
@@ -144,7 +144,7 @@ Independence: `sweep.py` is a separate code path (two-prime indices `(m, n)`, ca
 `N(w₁ ± uw₂)`) but same session, same lemmas, same `gauss_prime` code: "a separate implementation of the same
 argument", as rev. 2 says. Not rerun: the 6- and 63-CPU-minute sweeps.
 
-## 6. Prior art (clone at d35c18f in `/home/claude/untrusted/z37/repo`; nothing run)
+## 6. Prior art (clone at d35c18f in `<workspace>/z37/repo`; nothing run)
 
 - Step A: `block-balance.md` §§5–7 (eqs. (3)–(9)) and `dominant-identity-scan.md` (all eligible `M ≤ 10⁶`; it tests
   `N(H) = q⁴` for `H` itself in the window `M⁴ < N(H) ≤ 9M⁴`, i.e. content 1 and dominant `q^l > M` only; FC's Step A
@@ -240,7 +240,7 @@ stay byte-identical to the program's output; `verify_flags.py` and `compare_c.py
 
 The `M ≤ 10⁶` sweep (81 s) is too long; use `M ≤ 10⁵` against a committed one-line counter file. Name it outside the
 `sweep_*` pattern, or `verify_flags.py sweep_*.txt` reports the ranges NOT contiguous ((0,10⁵) next to (0,10⁶)).
-`ci_0_100000.txt` must contain exactly the line of `/home/claude/conductor/z37/c1e5.txt`:
+`ci_0_100000.txt` must contain exactly the line of `<workspace>/z37/c1e5.txt`:
 `COUNTERS lo=0 hi=100000 M=9622 tau=77396 maxtau=81 pairs0=119707 sol0=0 triples=21258364 fourth=131644 pairs=1160978 cand=943823 testsB=2775796 flagged=0 zero=0 vsum=548120 pure=0`
 
     D=experiments/research-pairing/hourglass_fixed_cofactor; P=experiments/research-pairing/hourglass_fixed_prime_power

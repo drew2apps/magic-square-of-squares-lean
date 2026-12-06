@@ -1,0 +1,11 @@
+Written by an AI model (z43), not read by a person.
+(195,28) S = 38809; |D_j| = [32, 32, 2, 8, 8]; tuples = 131072
+  all N = 1 (2: N = 3): 2^3:2048 3^1:512 5^1:32 7^1:24 17^1:8 37^1:2  survivors: ['(1, i, -1+i, 223+223i, -167+167i)', '(1, i, 1+i, -167+167i, 223+223i)']
+Traceback (most recent call last):
+  File "<workspace>/z43/five_local.py", line 181, in <module>
+    allb[(p, N)] = boxes_split(p, N) if p % 4 == 1 and N >= 2 else boxes_generic(p, N)
+                   ~~~~~~~~~~~^^^^^^
+  File "<workspace>/z43/five_local.py", line 112, in boxes_split
+    assert c1 % p and c2 % p
+           ^^^^^^^^^^^^^^^^^
+AssertionError

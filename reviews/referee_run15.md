@@ -2,8 +2,8 @@
 
 Written by an AI model (referee_run15), not read by a person.
 
-Started: Sun Nov 29 00:12 UTC 2026 (`date -u`). Target: /home/claude/conductor/int15 at dadebc1 (branch run15) against
-published main 2bbb935 (= docs15 1f941a1). Scratch: /home/claude/conductor/referee15/ (clean `git archive dadebc1` copy in
+Started: Sun Nov 29 00:12 UTC 2026 (`date -u`). Target: <workspace>/int15 at dadebc1 (branch run15) against
+published main 2bbb935 (= docs15 1f941a1). Scratch: <workspace>/referee15/ (clean `git archive dadebc1` copy in
 `arch/`, my scripts `counts.c`, `pa_matrix.py`, `strip.py`). Nothing in int15 was edited.
 
 ## Progress
@@ -14,7 +14,7 @@ published main 2bbb935 (= docs15 1f941a1). Scratch: /home/claude/conductor/refer
 - 00:21-00:30 Lens 1: headline table, prior-art matrix, stale-status search; F1-F9 drafted with exact texts; F3's
   replacement lines tested on the archive copy (17 s; equal outputs; nothing written into the tree).
 - 00:54 the conductor's whole `research` job dry run at dadebc1 ended: `EXIT 0 after 2586 s`, `git status` clean; its
-  copy's `seven_two_primes/residual_k6_l6.txt` has mtime 16:51 PST (rewritten in place during the run, same bytes): F3
+  copy's `seven_two_primes/residual_k6_l6.txt` has a later mtime (rewritten in place during the run, same bytes): F3
   confirmed. Final written.
 
 ## Final

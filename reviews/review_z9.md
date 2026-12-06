@@ -217,7 +217,7 @@ Nothing from memory was used.
 ## Packaging (14:00-, conductor's request)
 Conductor's note (14:00): review z8 found H3's Hasse–Weil step wrong, so every "P ≤ 1153 by H3" goes; my replacement
 texts above were edited to drop it (H2 LEDGER text, HANDOFF bottom line; REPORT_H2 edit list now says to delete those
-sentences). Checks copied to /home/claude/conductor/r7/referee_z9/ (to be committed as experiments/referee_z9/):
+sentences). Checks copied to <workspace>/r7/referee_z9/ (to be committed as experiments/referee_z9/):
 recount.py, degcount.py, sample_h2.py, sample_h2b.py, h4_one.py, h6_ident.py, c5.py (c5 and c5b merged; no ellrank),
 g3_family_z9.py, g3_samples.sh + g3_samples_compare.py (+ g3_samples_in/), _common.py, README.md, each with its .txt.
 Tested in a copy of int7 at /tmp/z9/int7/experiments/referee_z9 (paths ../.. and ../roadmap-h, ../roadmap-g).

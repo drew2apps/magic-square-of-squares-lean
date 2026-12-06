@@ -1,0 +1,24 @@
+# Written by an AI model (Claude), 4 Dec 2026; not read by a person. Output of compare_rootnum.py.
+# parameters: MMAX=300 NRANDOM=2000 point counting for p < 3000
+# committed PARI output chkf.out: ratios 18281  mismatches per class [E08,ELU,Ep,Epp] [0, 0, 0, 0]
+# committed PARI output bigchk.out: random ratios m<=10^7: 1500  mismatches [E08,ELU,Ep,Epp] [0, 0, 0, 0]
+# committed PARI output prime2/loc2.out: ratios 4582 (4|mn: 2278)  local w2 mismatches [E08 all, ELU all, Ep 4|mn, Epp all]: [0, 0, 0, 0]
+[all 1 <= n < m <= 300, gcd 1, m - n odd (chkf.gp's ratio set)] ratios 18281
+   A vs C (closed form vs PARITY_NOTE prose): {('E08', True): 18281, ('ELU', True): 18281, ('Ep', True): 9169}
+   A vs B (closed form vs generic local):   {('E08', True): 18281, ('ELU', True): 18281, ('Ep', True): 9169}
+   B undetermined: {'Ep(v2(mn)=1) none': 9112}
+   disagreements (first 10): []
+   time 57.5 s
+[w_2 from (B) vs the values PARI's local root number matched in loc2.out, m <= 150] {('E08', True): 4582, ('ELU', True): 4582, ('Ep', True): 2278}
+   time 1.0 s
+[2000 random ratios m < 10^7 (seed 20261204)] ratios 2000
+   A vs C (closed form vs PARITY_NOTE prose): {('E08', True): 2000, ('ELU', True): 2000, ('Ep', True): 1020}
+   A vs B (closed form vs generic local):   {('E08', True): 2000, ('ELU', True): 2000, ('Ep', True): 1020}
+   B undetermined: {'Ep(v2(mn)=1) none': 980}
+   disagreements (first 10): []
+   time 22.1 s
+[negative control on E08, first 2000 ratios: (B) vs deliberately wrong forms; True = agrees] {('(-1/p) at p|a dropped', False): 982, ('(-1/p) at p|a dropped', True): 1018, ('w2 flipped (4|mn)', False): 986, ('w2 flipped (4|mn)', True): 1014}
+   time 1.9 s
+local reduction types met by (B), odd p: {'mult': 397307, 'good->twist': 58672, 'mult->twist': 38759, 'good->good': 5152}
+local reduction types met by (B), p = 2 (type of the semistable twist G): {'good': 13410, 'good->ramified twist': 18667, 'mult': 13453, 'mult->ramified twist': 18663}
+split/non-split also decided by point counts mod p: 387138 times, disagreements 0

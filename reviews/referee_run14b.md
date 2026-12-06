@@ -45,7 +45,7 @@ Started: Sat Nov 28 17:54:12 UTC 2026
 - Mutation tests of my own on direct90.py (scratch copies, not the tree): T with `+` for `−` fails at once on
   "control (1, 1)" (k=5, l=34); P2 with `− s_b T(v_b)` fails on "control P2" (k=5, l=34, (17, 5)). The positive control
   catches both, as CHANGES says of the integrator's mutations.
-- I14b's dry run (`/home/claude/conductor/i14b/dry.status`: "exit 0 165 s", DRY_OK; d90_124.log: 50 s, 193 s, 82 s,
+- I14b's dry run (`<workspace>/i14b/dry.status`: "exit 0 165 s", DRY_OK; d90_124.log: 50 s, 193 s, 82 s,
   `# matches`; forge.sh: four forged outputs). After 5127b31 (the dry-run commit) no script, output or CI command line
   changed (`git diff --stat 5127b31 4e9b6d8`: text files and one ci.yml comment only), so the dry run stands for HEAD.
 - z33's counts: z33_bb_124 SUMMARY 23,522,304 = 384·247·248 (z33 also enumerates the redundant `(0, −l)`, a superset),

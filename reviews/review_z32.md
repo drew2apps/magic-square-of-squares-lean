@@ -12,7 +12,7 @@ BrunoriStatement); review_z22.md §5-7; SUNIT_R1.md; LEDGER tier A and the Lemma
 build and audit steps; l2.md.
 
 No local Lean build exists in this container (no .lake/build, no Mathlib oleans), so nothing below was compiled by
-me; kernel facts are the builder's (l2.md). Statement checks are by reading plus my scripts in /home/claude/conductor/z32/.
+me; kernel facts are the builder's (l2.md). Statement checks are by reading plus my scripts in <workspace>/z32/.
 
 - Token check (z32/tokens.py, reads files only, 0.03 s, ends `# matches`): the six hypotheses hinj, hsq, hrow, hcol,
   hdiag, hanti of centre_of_magic_square and of centre_not_prime_pow equal the six conjuncts of OpenStatement

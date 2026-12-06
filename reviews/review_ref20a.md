@@ -7,7 +7,7 @@ Written by an AI model (ref20a), not read by a person.
 Started: Wed Dec  2 02:15:33 UTC 2026
 
 ## Log
-- 02:15 UTC: read brief_ref20a.md and BRIEF_COMMON20.md; created scratch /home/claude/conductor/ref20a (git init). Not reading reports/g1f.md, reports/g1p.md until own verdicts written.
+- 02:15 UTC: read brief_ref20a.md and BRIEF_COMMON20.md; created scratch <workspace>/ref20a (git init). Not reading reports/g1f.md, reports/g1p.md until own verdicts written.
 - 02:21 UTC: read g1f/G1B_NOTE.md, the G1C.md diff g1c -> g1f (section 11, M1/M2 text), g1p/G1P.md, reports/refg1b.md (allowed). Not read: reports/g1f.md, reports/g1p.md. Plan: (1) literature checks (Miyaoka pages, Ciliberto-Roulleau, Stoll-Testa, Auel-Singer, Kepler71, Rome-Yamagishi, VA survey); (2) own code for A; (3) own enumeration + gen_prop attack + transcripts for B; (4) own code for the 16 curves (C).
 - First hand finding (to be confirmed by computation): G1F's M2 text says C_Z -> C is ramified *exactly* at branches meeting >= 2 of the 3 cell lines oddly (Pauli monodromy of order 4). REFG1B's criterion was "odd intersection of the C-branch with E_x". These differ for weight-0 branches: an ordinary cusp of Gamma at a triple point P with tangent not a cell line has intersection multiplicities (2,2,2) (weight 0) but local monodromy (abc)^2 = z^2 != 1, so the lift is ramified. Conclusion of M2 (max(2304, B(sigma)); S1 = 1 => d <= 1152) is not affected (the error is in the conservative direction).
 - 02:22 UTC: Miyaoka 2008 read through WebFetch (a page-summarising reader; not the printed page, not by a person) of the EMS Press file https://ems.press/content/serial-article-files/41034?nt=1 (two passes). Running headers 404..417 seen. Theorem 1.3 starts p. 404, display of (i) runs onto p. 405, (ii)/(iii) p. 405. Remark G p. 408 ("G. In the subsequent proof, we do not use the irreducibility of C." + reduced reducible C with g(C) - 1 = sum(g(C_i) - 1); no third sentence; remarks A-G only). Conventions p. 408. Section 3 set-up p. 411 fixes alpha in [0,1] cap Q and lists "C an irreducible curve on X"; "connected" occurs once, p. 412 (log resolution: "a disjoint union of s connected trees of P1's"). Prop. 3.2, Lemma 3.3 p. 414; Prop. 3.5 p. 415 (adjunction C^2 + CK - sum m_i(m_i - 1) = 2g - 2 is where g enters); proof of Thm 1.3 pp. 415-416. => G1B_NOTE's page numbers are right except: the proof of Thm 1.3 runs to p. 416, and the reading list omits pp. 409-413 (the 'subsequent proof' Remark G refers to starts after p. 408; the symbol list on p. 411 says "C an irreducible curve").
@@ -228,6 +228,6 @@ can be ramified). No number changes, because the bound max(2304, B(σ)) already 
 - G1-Q4, G1-E and the conics were not re-checked (outside this brief).
 - Prior art: I spot-checked only the three required sources plus the VA survey's date.
 
-Files: scratch /home/claude/conductor/ref20a/ (git, scripts with .txt outputs: a_check, z_numeric, b_enum, b_transcript,
+Files: scratch <workspace>/ref20a/ (git, scripts with .txt outputs: a_check, z_numeric, b_enum, b_transcript,
 b_diff, b_g1c_transcript, b_prop_ctrl, b_singular48, b_myenc(+_long, _test), b_v2map/v3map.json, c_check, c_map,
 m2_monodromy).

@@ -1,16 +1,16 @@
-> Integrator's note (I16c, run 16): REF16's report (the pre-publication review of run 16's non-Lean part at `bb2ffa8`), unchanged. Its 25 fixes were applied by I16c (see `CHANGES.md`, *Sixteenth run*, *REF16's fixes*; the integrator's notes of fix 10 on X7's and X9's reports are signed I16c, not I16a). Paths under `/home/claude/conductor/` are the reviewer's working copies (not committed). Written by an AI model, not read by a person.
+> Integrator's note (I16c, run 16): REF16's report (the pre-publication review of run 16's non-Lean part at `bb2ffa8`), unchanged. Its 25 fixes were applied by I16c (see `CHANGES.md`, *Sixteenth run*, *REF16's fixes*; the integrator's notes of fix 10 on X7's and X9's reports are signed I16c, not I16a). Paths under `<workspace>/` are the reviewer's working copies (not committed). Written by an AI model, not read by a person.
 
 Written by an AI model (REF16), not read by a person.
 
 # REF16 report: pre-publication referee of run 16 (non-Lean part)
 
 Sun Nov 29 17:38:23 UTC 2026
-Worktree: /home/claude/conductor/ref16 (detached at bb2ffa8). Status: started.
+Worktree: <workspace>/ref16 (detached at bb2ffa8). Status: started.
 
 ## Log
-- 17:38 read briefs, skill (six lenses), I16a report. Worktree /home/claude/conductor/ref16 at bb2ffa8.
+- 17:38 read briefs, skill (six lenses), I16a report. Worktree <workspace>/ref16 at bb2ffa8.
 - 17:40 started a dry run of the whole `research16` run block (pip lines dropped; local env: Python 3.13.18, sympy 1.14.0,
-  cypari2 2.4.0a1 with PARI 2.17.4, no passagemath) in the worktree, nice 10, log /home/claude/conductor/ref16_work/job16.log.
+  cypari2 2.4.0a1 with PARI 2.17.4, no passagemath) in the worktree, nice 10, log <workspace>/ref16_work/job16.log.
 - 17:41 residual files recounted with own parser: round 12 list 86 supports open (47 of family 2a, 39 of 2b; 236 open
   patterns; open with k+l<=6 only (1,5),(5,1), both side); round 13 list 86 (216 patterns); round 13b list 54 (29 2a =
   20 side + 9 interior, 25 2b; 132 patterns); X7 list 66 open (27 2a, 39 2b); z49 combined 34 (112 patterns).
@@ -23,7 +23,7 @@ Worktree: /home/claude/conductor/ref16 (detached at bb2ffa8). Status: started.
   ROUND12_NOTES ("2, 6, 10, 20, 21, 16, 11"; k+l=7: four side + two 2b), SEV-14/16/19, z49_bookkeeping.txt.
 - 17:44 untrusted-content scan of the 253 new/changed scripts: no network, no subprocess/os.system; absolute paths only
   in reviewers' shell drivers (`referee_z47/run_ci.sh`, `run_stage2_*.sh`, `referee_z45/ci_times.sh`, all
-  /home/claude/conductor/...; not in CI); no binaries except the gzip TSV atlas (text inside, checked). z46's
+  <workspace>/...; not in CI); no binaries except the gzip TSV atlas (text inside, checked). z46's
   classes991.py, curves.py, rank0.py, step8.py write classes991.jsonl / curves_out.json / rank0_out.json /
   step8_out.json into their own folder (committed files) when CI runs them (line 1042): rewrites in place, caught
   only by the final git diff.
@@ -59,7 +59,7 @@ Worktree: /home/claude/conductor/ref16 (detached at bb2ffa8). Status: started.
 - 17:53 `python3 -I scripts/verify_manifest.py` at bb2ffa8: **MANIFEST FAILED** (3 hashes differ: CHANGES.md,
   seven_cyclotomic/closed_round12.txt, update_residual.py: the conductor's commit bb2ffa8 came after c85f173's
   manifest). To be regenerated last, as the brief says.
-- 17:53 started my own rerun of `update_residual.py` on a scratch copy (/home/claude/conductor/ref16_work/ur; the
+- 17:53 started my own rerun of `update_residual.py` on a scratch copy (<workspace>/ref16_work/ur; the
   three folders it reads), nice 10, to check bb2ffa8's "byte-identical (86)" claim (about 75 min; the one residual
   output no CI job regenerates).
 - 17:56 FINDING (prior art wording, Kantharr): README l. 66 says Kantharr's proof has "a weaker hypothesis and
@@ -111,8 +111,8 @@ Worktree: /home/claude/conductor/ref16 (detached at bb2ffa8). Status: started.
 ## Final
 
 Written by an AI model (REF16), not read by a person. 19:17 UTC. Nothing in pub16 or int16 edited; nothing pushed,
-posted or sent; no census count touched. My working copy: /home/claude/conductor/ref16 (git worktree, detached at
-bb2ffa8; tree clean); scratch: /home/claude/conductor/ref16_work/.
+posted or sent; no census count touched. My working copy: <workspace>/ref16 (git worktree, detached at
+bb2ffa8; tree clean); scratch: <workspace>/ref16_work/.
 
 **Verdict: ready after fixes.** No mathematical error and no wrong count found. Census 425 / 416 / 9 everywhere. The
 residual story 131 → 86 → 84 (z41) → 54 (13b, z47) → 34 (X7, z49) is consistent in README, LEDGER, CHANGES, NOVELTY,

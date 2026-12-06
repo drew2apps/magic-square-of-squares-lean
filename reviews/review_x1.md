@@ -117,7 +117,7 @@ Hostile referee, written by an AI model; not read by a person. Started 21:24 UTC
 ## Scratch files left (deleted nothing)
 In the container, /work/mss/x1/lean_rank/scripts/: y1_probe.lean, y1_probe2.lean, y1_copy_EminusModel.lean,
 y1_copy_UniformRankAll.lean, y1_copy_CensusClosureMSS.lean, y1_TwoDescentCertForge.lean, y1_UniformRankAllForge.lean (the
-last two must fail by design). On the Mac: /Users/drew/rh-replay/mss/slices/x1/y1/ (probes and logs). Not in the git worktree;
+last two must fail by design). On the Mac: <workspace>/slices/x1/y1/ (probes and logs). Not in the git worktree;
 do not commit them. Cloud: /tmp/y1/recipe.py, /tmp/y1/g_check.py (sympy).
 
 ## Final (21:37 UTC)

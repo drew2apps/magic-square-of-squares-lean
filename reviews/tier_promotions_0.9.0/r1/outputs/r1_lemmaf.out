@@ -1,0 +1,41 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+PASS 39 atoms: 29 of genus 1, 10 of genus 2
+PASS sum of piece genera 49
+PASS the 20 classes partition the 39 atoms
+PASS multiplicity list 4,2,2,1,1,2,...,2
+PASS writer's 39 atom models are identical to the reviewer's (as polynomials over Q[r])
+PASS every atom's binary-form discriminant is c * r^a (r-1)^b (r+1)^c (r^2+1)^d Q1^e Q2^f, c != 0 (so smooth at every good r0)
+PASS class E_0L: Jacobians of all atoms K-isomorphic (equal j, square twist class)
+PASS class E_04: Jacobians of all atoms K-isomorphic (equal j, square twist class)
+PASS class E_L4: Jacobians of all atoms K-isomorphic (equal j, square twist class)
+PASS class E': Jacobians of all atoms K-isomorphic (equal j, square twist class)
+PASS class E'': Jacobians of all atoms K-isomorphic (equal j, square twist class)
+PASS class E_1: Jacobians of all atoms K-isomorphic (equal j, square twist class)
+PASS class E_2: Jacobians of all atoms K-isomorphic (equal j, square twist class)
+PASS class E_t1: Jacobians of all atoms K-isomorphic (equal j, square twist class)
+PASS class E_t2: Jacobians of all atoms K-isomorphic (equal j, square twist class)
+PASS class E(LU04): Jacobians of all atoms K-isomorphic (equal j, square twist class)
+PASS class E(08L4): Jacobians of all atoms K-isomorphic (equal j, square twist class)
+PASS class A_2: genus-2 atoms K-isomorphic as curves (x -> -x, 1/x or -1/x, square constant)
+PASS class B(LU04): genus-2 atoms K-isomorphic as curves (x -> -x, 1/x or -1/x, square constant)
+PASS class B(08L4): genus-2 atoms K-isomorphic as curves (x -> -x, 1/x or -1/x, square constant)
+PASS class B(all): genus-2 atoms K-isomorphic as curves (x -> -x, 1/x or -1/x, square constant)
+   pairs of elliptic classes with equal j over Q(r): [('E_08', 'E_LU')]
+PASS only E_08, E_LU share their j-invariant over Q(r)
+PASS E_LU is the twist of E_08 by -1 modulo squares (twist class -16)
+PASS j(E') = 256(r^2-r+1)^3(r^2+r+1)^3/(r^4(r^2+1)^2)
+   K-rational 2-torsion abscissae of E_04 (model y^2 = x^3 + b2/4 x^2 + b4/2 x + b6/4): 3
+   2-isogenous curves with j = j(E_L4): (root, twist class = -2 mod squares?) [('-2*r^4 - 4*r^2 - 2', True)]
+PASS E_L4 is the -2 twist of a 2-isogenous image of E_04 over Q(r) (Velu, explicit formula)
+PASS for every piece and odd prime p < 60 (p not dividing 7360, good): full charpoly(piece) = product of its atoms' charpolys (1272 comparisons, PARI hyperellcharpoly)
+PASS atoms of one class have equal charpolys at every common good prime < 60
+   pairs of elliptic classes at r0 with equal conductor: [('E_1', 'E_a'), ('E_1', 'E_b'), ('E_2', 'E(08LU)'), ('E_t1', 'E_t2'), ('E_a', 'E_b')]
+PASS the 16 elliptic classes are pairwise non-isogenous over Q at r0 (different conductors, or different a_p)
+   A_2: irreducible charpoly at p = 11: x^4 + 4*x^3 + 14*x^2 + 44*x + 121
+   B(LU04): irreducible charpoly at p = 29: x^4 - 10*x^2 + 841
+   B(08L4): irreducible charpoly at p = 19: x^4 + 6*x^3 + 30*x^2 + 114*x + 361
+   B(all): irreducible charpoly at p = 11: x^4 + 4*x^3 + 14*x^2 + 44*x + 121
+PASS each genus-2 class has an irreducible Frobenius charpoly at some p < 60 (so simple over F_p, hence over Q at r0)
+PASS the 4 genus-2 classes have pairwise different charpolys at some p
+
+ALL CHECKS PASSED

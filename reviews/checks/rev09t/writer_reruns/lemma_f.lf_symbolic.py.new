@@ -1,0 +1,310 @@
+Written by an AI model (REV09-T), not read by a person. (Program output; the program's own lines follow.)
+== S1: leading coefficients, discriminants, resultants of the five forms
+PASS F_0 has t-degree 2
+   F_0 = (r^2)*t^0 + (1)*t^2
+   lc = (Fraction(1, 1), {})   disc_t = (Fraction(-4, 1), {'r': 2})
+PASS lc and disc of F_0 are products of known factors
+PASS F_8 has t-degree 2
+   F_8 = (1)*t^0 + (r^2)*t^2
+   lc = (Fraction(1, 1), {'r': 2})   disc_t = (Fraction(-4, 1), {'r': 2})
+PASS lc and disc of F_8 are products of known factors
+PASS F_L has t-degree 2
+   F_L = (2*r^2 + 2)*t^0 + (-8*r)*t^1 + (2*r^2 + 2)*t^2
+   lc = (Fraction(2, 1), {'r^2+1': 1})   disc_t = (Fraction(-16, 1), {'r-1': 2, 'r+1': 2})
+PASS lc and disc of F_L are products of known factors
+PASS F_U has t-degree 2
+   F_U = (2*r^2 + 2)*t^0 + (8*r)*t^1 + (2*r^2 + 2)*t^2
+   lc = (Fraction(2, 1), {'r^2+1': 1})   disc_t = (Fraction(-16, 1), {'r-1': 2, 'r+1': 2})
+PASS lc and disc of F_U are products of known factors
+PASS F_4 has t-degree 2
+   F_4 = (2*r^2 + 2)*t^0 + (2*r^2 + 2)*t^2
+   lc = (Fraction(2, 1), {'r^2+1': 1})   disc_t = (Fraction(-16, 1), {'r^2+1': 2})
+PASS lc and disc of F_4 are products of known factors
+   Res(F_0, F_8) = (Fraction(1, 1), {'r-1': 2, 'r+1': 2, 'r^2+1': 2})
+PASS Res(F_0,F_8) is a non-zero product of known factors
+   Res(F_0, F_L) = (Fraction(4, 1), {'W': 1})
+PASS Res(F_0,F_L) is a non-zero product of known factors
+   Res(F_0, F_U) = (Fraction(4, 1), {'W': 1})
+PASS Res(F_0,F_U) is a non-zero product of known factors
+   Res(F_0, F_4) = (Fraction(4, 1), {'r-1': 2, 'r+1': 2, 'r^2+1': 2})
+PASS Res(F_0,F_4) is a non-zero product of known factors
+   Res(F_8, F_L) = (Fraction(4, 1), {'W': 1})
+PASS Res(F_8,F_L) is a non-zero product of known factors
+   Res(F_8, F_U) = (Fraction(4, 1), {'W': 1})
+PASS Res(F_8,F_U) is a non-zero product of known factors
+   Res(F_8, F_4) = (Fraction(4, 1), {'r-1': 2, 'r+1': 2, 'r^2+1': 2})
+PASS Res(F_8,F_4) is a non-zero product of known factors
+   Res(F_L, F_U) = (Fraction(1024, 1), {'r': 2, 'r^2+1': 2})
+PASS Res(F_L,F_U) is a non-zero product of known factors
+   Res(F_L, F_4) = (Fraction(256, 1), {'r': 2, 'r^2+1': 2})
+PASS Res(F_L,F_4) is a non-zero product of known factors
+   Res(F_U, F_4) = (Fraction(256, 1), {'r': 2, 'r^2+1': 2})
+PASS Res(F_U,F_4) is a non-zero product of known factors
+PASS W = r^8+14r^4+1 has non-negative coefficients and constant 1, so W(r) >= 1 > 0 for real r
+== S2: symmetry identities
+PASS F_L(-t) = F_U(t)
+PASS F_0(-t) = F_0(t)
+PASS F_8(-t) = F_8(t)
+PASS F_4(-t) = F_4(t)
+PASS t^2 F_0(1/t) = F_8(t)
+PASS t^2 F_L(1/t) = F_L(t)
+PASS t^2 F_U(1/t) = F_U(t)
+PASS t^2 F_4(1/t) = F_4(t)
+== S3: conjugation signs on pieces stable under sigma and tau
+PASS piece 08 (|T|=2): tau.sigma.tau = sigma.iota^0  (-1, 1, 1, 0)
+PASS piece 08: P_T even and palindromic of formal degree 4
+PASS piece LU (|T|=2): tau.sigma.tau = sigma.iota^0  (-1, 1, 1, 0)
+PASS piece LU: P_T even and palindromic of formal degree 4
+PASS piece 084 (|T|=3): tau.sigma.tau = sigma.iota^1  (-1, 1, -1, 0)
+PASS piece 084: P_T even and palindromic of formal degree 6
+PASS piece LU4 (|T|=3): tau.sigma.tau = sigma.iota^1  (-1, 1, -1, 0)
+PASS piece LU4: P_T even and palindromic of formal degree 6
+PASS piece 08LU (|T|=4): tau.sigma.tau = sigma.iota^0  (-1, 1, 1, 0)
+PASS piece 08LU: P_T even and palindromic of formal degree 8
+PASS piece 08LU4 (|T|=5): tau.sigma.tau = sigma.iota^1  (-1, 1, -1, 0)
+PASS piece 08LU4: P_T even and palindromic of formal degree 10
+PASS P_08(t) = P_08(-t)
+PASS P_08(t) = t^4 P_08(1/t)
+PASS P_0U(t) = P_0L(-t)
+PASS P_8L(t) = t^4 P_0L(1/t)
+PASS P_0L(t) = P_0U(-t)
+PASS P_8U(t) = t^4 P_0U(1/t)
+PASS P_04(t) = P_04(-t)
+PASS P_84(t) = t^4 P_04(1/t)
+PASS P_8U(t) = P_8L(-t)
+PASS P_0L(t) = t^4 P_8L(1/t)
+PASS P_8L(t) = P_8U(-t)
+PASS P_0U(t) = t^4 P_8U(1/t)
+PASS P_84(t) = P_84(-t)
+PASS P_04(t) = t^4 P_84(1/t)
+PASS P_LU(t) = P_LU(-t)
+PASS P_LU(t) = t^4 P_LU(1/t)
+PASS P_U4(t) = P_L4(-t)
+PASS P_L4(t) = t^4 P_L4(1/t)
+PASS P_L4(t) = P_U4(-t)
+PASS P_U4(t) = t^4 P_U4(1/t)
+PASS P_08U(t) = P_08L(-t)
+PASS P_08L(t) = t^6 P_08L(1/t)
+PASS P_08L(t) = P_08U(-t)
+PASS P_08U(t) = t^6 P_08U(1/t)
+PASS P_084(t) = P_084(-t)
+PASS P_084(t) = t^6 P_084(1/t)
+PASS P_0LU(t) = P_0LU(-t)
+PASS P_8LU(t) = t^6 P_0LU(1/t)
+PASS P_0U4(t) = P_0L4(-t)
+PASS P_8L4(t) = t^6 P_0L4(1/t)
+PASS P_0L4(t) = P_0U4(-t)
+PASS P_8U4(t) = t^6 P_0U4(1/t)
+PASS P_8LU(t) = P_8LU(-t)
+PASS P_0LU(t) = t^6 P_8LU(1/t)
+PASS P_8U4(t) = P_8L4(-t)
+PASS P_0L4(t) = t^6 P_8L4(1/t)
+PASS P_8L4(t) = P_8U4(-t)
+PASS P_0U4(t) = t^6 P_8U4(1/t)
+PASS P_LU4(t) = P_LU4(-t)
+PASS P_LU4(t) = t^6 P_LU4(1/t)
+PASS P_08LU(t) = P_08LU(-t)
+PASS P_08LU(t) = t^8 P_08LU(1/t)
+PASS P_08U4(t) = P_08L4(-t)
+PASS P_08L4(t) = t^8 P_08L4(1/t)
+PASS P_08L4(t) = P_08U4(-t)
+PASS P_08U4(t) = t^8 P_08U4(1/t)
+PASS P_0LU4(t) = P_0LU4(-t)
+PASS P_8LU4(t) = t^8 P_0LU4(1/t)
+PASS P_8LU4(t) = P_8LU4(-t)
+PASS P_0LU4(t) = t^8 P_8LU4(1/t)
+PASS P_08LU4(t) = P_08LU4(-t)
+PASS P_08LU4(t) = t^10 P_08LU4(1/t)
+== S4: genera and smoothness over K
+PASS sum of piece genera = 49 = 49
+PASS piece 08: atom genera [1] sum to 1
+PASS piece 0L: atom genera [1] sum to 1
+PASS piece 0U: atom genera [1] sum to 1
+PASS piece 04: atom genera [1] sum to 1
+PASS piece 8L: atom genera [1] sum to 1
+PASS piece 8U: atom genera [1] sum to 1
+PASS piece 84: atom genera [1] sum to 1
+PASS piece LU: atom genera [1] sum to 1
+PASS piece L4: atom genera [1] sum to 1
+PASS piece U4: atom genera [1] sum to 1
+PASS piece 08L: atom genera [1, 1] sum to 2
+PASS piece 08U: atom genera [1, 1] sum to 2
+PASS piece 084: atom genera [1, 1] sum to 2
+PASS piece 0LU: atom genera [1, 1] sum to 2
+PASS piece 0L4: atom genera [2] sum to 2
+PASS piece 0U4: atom genera [2] sum to 2
+PASS piece 8LU: atom genera [1, 1] sum to 2
+PASS piece 8L4: atom genera [2] sum to 2
+PASS piece 8U4: atom genera [2] sum to 2
+PASS piece LU4: atom genera [1, 1] sum to 2
+PASS piece 08LU: atom genera [1, 1, 1] sum to 3
+PASS piece 08L4: atom genera [1, 2] sum to 3
+PASS piece 08U4: atom genera [1, 2] sum to 3
+PASS piece 0LU4: atom genera [1, 2] sum to 3
+PASS piece 8LU4: atom genera [1, 2] sum to 3
+PASS piece 08LU4: atom genera [2, 2] sum to 4
+PASS 39 atoms
+   atom 08          piece 08    genus 1: y^2 = (r^2)*x^0 + (r^4 + 1)*x^2 + (r^2)*x^4
+   atom 0L          piece 0L    genus 1: y^2 = (2*r^4 + 2*r^2)*x^0 + (-8*r^3)*x^1 + (2*r^4 + 4*r^2 + 2)*x^2 + (-8*r)*x^3 + (2*r^2 + 2)*x^4
+   atom 0U          piece 0U    genus 1: y^2 = (2*r^4 + 2*r^2)*x^0 + (8*r^3)*x^1 + (2*r^4 + 4*r^2 + 2)*x^2 + (8*r)*x^3 + (2*r^2 + 2)*x^4
+   atom 04          piece 04    genus 1: y^2 = (2*r^4 + 2*r^2)*x^0 + (2*r^4 + 4*r^2 + 2)*x^2 + (2*r^2 + 2)*x^4
+   atom 8L          piece 8L    genus 1: y^2 = (2*r^2 + 2)*x^0 + (-8*r)*x^1 + (2*r^4 + 4*r^2 + 2)*x^2 + (-8*r^3)*x^3 + (2*r^4 + 2*r^2)*x^4
+   atom 8U          piece 8U    genus 1: y^2 = (2*r^2 + 2)*x^0 + (8*r)*x^1 + (2*r^4 + 4*r^2 + 2)*x^2 + (8*r^3)*x^3 + (2*r^4 + 2*r^2)*x^4
+   atom 84          piece 84    genus 1: y^2 = (2*r^2 + 2)*x^0 + (2*r^4 + 4*r^2 + 2)*x^2 + (2*r^4 + 2*r^2)*x^4
+   atom LU          piece LU    genus 1: y^2 = (4*r^4 + 8*r^2 + 4)*x^0 + (8*r^4 - 48*r^2 + 8)*x^2 + (4*r^4 + 8*r^2 + 4)*x^4
+   atom L4          piece L4    genus 1: y^2 = (4*r^4 + 8*r^2 + 4)*x^0 + (-16*r^3 - 16*r)*x^1 + (8*r^4 + 16*r^2 + 8)*x^2 + (-16*r^3 - 16*r)*x^3 + (4*r^4 + 8*r^2 + 4)*x^4
+   atom U4          piece U4    genus 1: y^2 = (4*r^4 + 8*r^2 + 4)*x^0 + (16*r^3 + 16*r)*x^1 + (8*r^4 + 16*r^2 + 8)*x^2 + (16*r^3 + 16*r)*x^3 + (4*r^4 + 8*r^2 + 4)*x^4
+   atom 08L/t       piece 08L   genus 1: y^2 = (4*r^6 - 8*r^5 + 12*r^4 - 16*r^3 + 12*r^2 - 8*r + 4)*x^0 + (-4*r^6 + 24*r^5 + 52*r^4 - 80*r^3 + 52*r^2 + 24*r - 4)*x^1 + (-4*r^6 - 24*r^5 + 52*r^4 + 80*r^3 + 52*r^2 - 24*r - 4)*x^2 + (4*r^6 + 8*r^5 + 12*r^4 + 16*r^3 + 12*r^2 + 8*r + 4)*x^3
+   atom 08L/ti      piece 08L   genus 1: y^2 = (4*r^6 - 8*r^5 + 12*r^4 - 16*r^3 + 12*r^2 - 8*r + 4)*x^1 + (-4*r^6 + 24*r^5 + 52*r^4 - 80*r^3 + 52*r^2 + 24*r - 4)*x^2 + (-4*r^6 - 24*r^5 + 52*r^4 + 80*r^3 + 52*r^2 - 24*r - 4)*x^3 + (4*r^6 + 8*r^5 + 12*r^4 + 16*r^3 + 12*r^2 + 8*r + 4)*x^4
+   atom 08U/t       piece 08U   genus 1: y^2 = (4*r^6 + 8*r^5 + 12*r^4 + 16*r^3 + 12*r^2 + 8*r + 4)*x^0 + (-4*r^6 - 24*r^5 + 52*r^4 + 80*r^3 + 52*r^2 - 24*r - 4)*x^1 + (-4*r^6 + 24*r^5 + 52*r^4 - 80*r^3 + 52*r^2 + 24*r - 4)*x^2 + (4*r^6 - 8*r^5 + 12*r^4 - 16*r^3 + 12*r^2 - 8*r + 4)*x^3
+   atom 08U/ti      piece 08U   genus 1: y^2 = (4*r^6 + 8*r^5 + 12*r^4 + 16*r^3 + 12*r^2 + 8*r + 4)*x^1 + (-4*r^6 - 24*r^5 + 52*r^4 + 80*r^3 + 52*r^2 - 24*r - 4)*x^2 + (-4*r^6 + 24*r^5 + 52*r^4 - 80*r^3 + 52*r^2 + 24*r - 4)*x^3 + (4*r^6 - 8*r^5 + 12*r^4 - 16*r^3 + 12*r^2 - 8*r + 4)*x^4
+   atom 084/s       piece 084   genus 1: y^2 = (2*r^4 + 2*r^2)*x^0 + (2*r^6 + 4*r^4 + 4*r^2 + 2)*x^1 + (2*r^6 + 4*r^4 + 4*r^2 + 2)*x^2 + (2*r^4 + 2*r^2)*x^3
+   atom 084/si      piece 084   genus 1: y^2 = (2*r^4 + 2*r^2)*x^1 + (2*r^6 + 4*r^4 + 4*r^2 + 2)*x^2 + (2*r^6 + 4*r^4 + 4*r^2 + 2)*x^3 + (2*r^4 + 2*r^2)*x^4
+   atom 0LU/s       piece 0LU   genus 1: y^2 = (4*r^6 + 8*r^4 + 4*r^2)*x^0 + (8*r^6 - 44*r^4 + 16*r^2 + 4)*x^1 + (4*r^6 + 16*r^4 - 44*r^2 + 8)*x^2 + (4*r^4 + 8*r^2 + 4)*x^3
+   atom 0LU/si      piece 0LU   genus 1: y^2 = (4*r^6 + 8*r^4 + 4*r^2)*x^1 + (8*r^6 - 44*r^4 + 16*r^2 + 4)*x^2 + (4*r^6 + 16*r^4 - 44*r^2 + 8)*x^3 + (4*r^4 + 8*r^2 + 4)*x^4
+   atom 0L4         piece 0L4   genus 2: y^2 = (4*r^6 + 8*r^4 + 4*r^2)*x^0 + (-16*r^5 - 16*r^3)*x^1 + (8*r^6 + 20*r^4 + 16*r^2 + 4)*x^2 + (-16*r^5 - 32*r^3 - 16*r)*x^3 + (4*r^6 + 16*r^4 + 20*r^2 + 8)*x^4 + (-16*r^3 - 16*r)*x^5 + (4*r^4 + 8*r^2 + 4)*x^6
+   atom 0U4         piece 0U4   genus 2: y^2 = (4*r^6 + 8*r^4 + 4*r^2)*x^0 + (16*r^5 + 16*r^3)*x^1 + (8*r^6 + 20*r^4 + 16*r^2 + 4)*x^2 + (16*r^5 + 32*r^3 + 16*r)*x^3 + (4*r^6 + 16*r^4 + 20*r^2 + 8)*x^4 + (16*r^3 + 16*r)*x^5 + (4*r^4 + 8*r^2 + 4)*x^6
+   atom 8LU/s       piece 8LU   genus 1: y^2 = (4*r^4 + 8*r^2 + 4)*x^0 + (4*r^6 + 16*r^4 - 44*r^2 + 8)*x^1 + (8*r^6 - 44*r^4 + 16*r^2 + 4)*x^2 + (4*r^6 + 8*r^4 + 4*r^2)*x^3
+   atom 8LU/si      piece 8LU   genus 1: y^2 = (4*r^4 + 8*r^2 + 4)*x^1 + (4*r^6 + 16*r^4 - 44*r^2 + 8)*x^2 + (8*r^6 - 44*r^4 + 16*r^2 + 4)*x^3 + (4*r^6 + 8*r^4 + 4*r^2)*x^4
+   atom 8L4         piece 8L4   genus 2: y^2 = (4*r^4 + 8*r^2 + 4)*x^0 + (-16*r^3 - 16*r)*x^1 + (4*r^6 + 16*r^4 + 20*r^2 + 8)*x^2 + (-16*r^5 - 32*r^3 - 16*r)*x^3 + (8*r^6 + 20*r^4 + 16*r^2 + 4)*x^4 + (-16*r^5 - 16*r^3)*x^5 + (4*r^6 + 8*r^4 + 4*r^2)*x^6
+   atom 8U4         piece 8U4   genus 2: y^2 = (4*r^4 + 8*r^2 + 4)*x^0 + (16*r^3 + 16*r)*x^1 + (4*r^6 + 16*r^4 + 20*r^2 + 8)*x^2 + (16*r^5 + 32*r^3 + 16*r)*x^3 + (8*r^6 + 20*r^4 + 16*r^2 + 4)*x^4 + (16*r^5 + 16*r^3)*x^5 + (4*r^6 + 8*r^4 + 4*r^2)*x^6
+   atom LU4/s       piece LU4   genus 1: y^2 = (8*r^6 + 24*r^4 + 24*r^2 + 8)*x^0 + (24*r^6 - 56*r^4 - 56*r^2 + 24)*x^1 + (24*r^6 - 56*r^4 - 56*r^2 + 24)*x^2 + (8*r^6 + 24*r^4 + 24*r^2 + 8)*x^3
+   atom LU4/si      piece LU4   genus 1: y^2 = (8*r^6 + 24*r^4 + 24*r^2 + 8)*x^1 + (24*r^6 - 56*r^4 - 56*r^2 + 24)*x^2 + (24*r^6 - 56*r^4 - 56*r^2 + 24)*x^3 + (8*r^6 + 24*r^4 + 24*r^2 + 8)*x^4
+   atom 08LU/s      piece 08LU  genus 1: y^2 = (4*r^6 + 8*r^4 + 4*r^2)*x^0 + (4*r^8 + 16*r^6 - 40*r^4 + 16*r^2 + 4)*x^1 + (8*r^8 - 40*r^6 + 32*r^4 - 40*r^2 + 8)*x^2 + (4*r^8 + 16*r^6 - 40*r^4 + 16*r^2 + 4)*x^3 + (4*r^6 + 8*r^4 + 4*r^2)*x^4
+   atom 08LU/si/t   piece 08LU  genus 1: y^2 = (16*r^8 - 32*r^4 + 16)*x^0 + (-32*r^8 + 128*r^6 + 64*r^4 + 128*r^2 - 32)*x^1 + (16*r^8 - 192*r^6 + 96*r^4 - 192*r^2 + 16)*x^2 + (64*r^6 - 128*r^4 + 64*r^2)*x^3
+   atom 08LU/si/ti  piece 08LU  genus 1: y^2 = (16*r^8 - 32*r^4 + 16)*x^1 + (-32*r^8 + 128*r^6 + 64*r^4 + 128*r^2 - 32)*x^2 + (16*r^8 - 192*r^6 + 96*r^4 - 192*r^2 + 16)*x^3 + (64*r^6 - 128*r^4 + 64*r^2)*x^4
+   atom 08L4/t      piece 08L4  genus 1: y^2 = (16*r^8 - 32*r^7 + 64*r^6 - 96*r^5 + 96*r^4 - 96*r^3 + 64*r^2 - 32*r + 16)*x^0 + (64*r^7 + 256*r^6 - 320*r^5 + 512*r^4 - 320*r^3 + 256*r^2 + 64*r)*x^1 + (-32*r^8 + 384*r^6 + 832*r^4 + 384*r^2 - 32)*x^2 + (-64*r^7 + 256*r^6 + 320*r^5 + 512*r^4 + 320*r^3 + 256*r^2 - 64*r)*x^3 + (16*r^8 + 32*r^7 + 64*r^6 + 96*r^5 + 96*r^4 + 96*r^3 + 64*r^2 + 32*r + 16)*x^4
+   atom 08L4/ti     piece 08L4  genus 2: y^2 = (16*r^8 - 32*r^7 + 64*r^6 - 96*r^5 + 96*r^4 - 96*r^3 + 64*r^2 - 32*r + 16)*x^1 + (64*r^7 + 256*r^6 - 320*r^5 + 512*r^4 - 320*r^3 + 256*r^2 + 64*r)*x^2 + (-32*r^8 + 384*r^6 + 832*r^4 + 384*r^2 - 32)*x^3 + (-64*r^7 + 256*r^6 + 320*r^5 + 512*r^4 + 320*r^3 + 256*r^2 - 64*r)*x^4 + (16*r^8 + 32*r^7 + 64*r^6 + 96*r^5 + 96*r^4 + 96*r^3 + 64*r^2 + 32*r + 16)*x^5
+   atom 08U4/t      piece 08U4  genus 1: y^2 = (16*r^8 + 32*r^7 + 64*r^6 + 96*r^5 + 96*r^4 + 96*r^3 + 64*r^2 + 32*r + 16)*x^0 + (-64*r^7 + 256*r^6 + 320*r^5 + 512*r^4 + 320*r^3 + 256*r^2 - 64*r)*x^1 + (-32*r^8 + 384*r^6 + 832*r^4 + 384*r^2 - 32)*x^2 + (64*r^7 + 256*r^6 - 320*r^5 + 512*r^4 - 320*r^3 + 256*r^2 + 64*r)*x^3 + (16*r^8 - 32*r^7 + 64*r^6 - 96*r^5 + 96*r^4 - 96*r^3 + 64*r^2 - 32*r + 16)*x^4
+   atom 08U4/ti     piece 08U4  genus 2: y^2 = (16*r^8 + 32*r^7 + 64*r^6 + 96*r^5 + 96*r^4 + 96*r^3 + 64*r^2 + 32*r + 16)*x^1 + (-64*r^7 + 256*r^6 + 320*r^5 + 512*r^4 + 320*r^3 + 256*r^2 - 64*r)*x^2 + (-32*r^8 + 384*r^6 + 832*r^4 + 384*r^2 - 32)*x^3 + (64*r^7 + 256*r^6 - 320*r^5 + 512*r^4 - 320*r^3 + 256*r^2 + 64*r)*x^4 + (16*r^8 - 32*r^7 + 64*r^6 - 96*r^5 + 96*r^4 - 96*r^3 + 64*r^2 - 32*r + 16)*x^5
+   atom 0LU4/s      piece 0LU4  genus 1: y^2 = (8*r^8 + 24*r^6 + 24*r^4 + 8*r^2)*x^0 + (24*r^8 - 48*r^6 - 32*r^4 + 48*r^2 + 8)*x^1 + (24*r^8 - 32*r^6 - 112*r^4 - 32*r^2 + 24)*x^2 + (8*r^8 + 48*r^6 - 32*r^4 - 48*r^2 + 24)*x^3 + (8*r^6 + 24*r^4 + 24*r^2 + 8)*x^4
+   atom 0LU4/si     piece 0LU4  genus 2: y^2 = (8*r^8 + 24*r^6 + 24*r^4 + 8*r^2)*x^1 + (24*r^8 - 48*r^6 - 32*r^4 + 48*r^2 + 8)*x^2 + (24*r^8 - 32*r^6 - 112*r^4 - 32*r^2 + 24)*x^3 + (8*r^8 + 48*r^6 - 32*r^4 - 48*r^2 + 24)*x^4 + (8*r^6 + 24*r^4 + 24*r^2 + 8)*x^5
+   atom 8LU4/s      piece 8LU4  genus 1: y^2 = (8*r^6 + 24*r^4 + 24*r^2 + 8)*x^0 + (8*r^8 + 48*r^6 - 32*r^4 - 48*r^2 + 24)*x^1 + (24*r^8 - 32*r^6 - 112*r^4 - 32*r^2 + 24)*x^2 + (24*r^8 - 48*r^6 - 32*r^4 + 48*r^2 + 8)*x^3 + (8*r^8 + 24*r^6 + 24*r^4 + 8*r^2)*x^4
+   atom 8LU4/si     piece 8LU4  genus 2: y^2 = (8*r^6 + 24*r^4 + 24*r^2 + 8)*x^1 + (8*r^8 + 48*r^6 - 32*r^4 - 48*r^2 + 24)*x^2 + (24*r^8 - 32*r^6 - 112*r^4 - 32*r^2 + 24)*x^3 + (24*r^8 - 48*r^6 - 32*r^4 + 48*r^2 + 8)*x^4 + (8*r^8 + 24*r^6 + 24*r^4 + 8*r^2)*x^5
+   atom 08LU4/s     piece 08LU4 genus 2: y^2 = (8*r^8 + 24*r^6 + 24*r^4 + 8*r^2)*x^0 + (8*r^10 + 48*r^8 - 24*r^6 - 24*r^4 + 48*r^2 + 8)*x^1 + (24*r^10 - 24*r^8 - 64*r^6 - 64*r^4 - 24*r^2 + 24)*x^2 + (24*r^10 - 24*r^8 - 64*r^6 - 64*r^4 - 24*r^2 + 24)*x^3 + (8*r^10 + 48*r^8 - 24*r^6 - 24*r^4 + 48*r^2 + 8)*x^4 + (8*r^8 + 24*r^6 + 24*r^4 + 8*r^2)*x^5
+   atom 08LU4/si    piece 08LU4 genus 2: y^2 = (8*r^8 + 24*r^6 + 24*r^4 + 8*r^2)*x^1 + (8*r^10 + 48*r^8 - 24*r^6 - 24*r^4 + 48*r^2 + 8)*x^2 + (24*r^10 - 24*r^8 - 64*r^6 - 64*r^4 - 24*r^2 + 24)*x^3 + (24*r^10 - 24*r^8 - 64*r^6 - 64*r^4 - 24*r^2 + 24)*x^4 + (8*r^10 + 48*r^8 - 24*r^6 - 24*r^4 + 48*r^2 + 8)*x^5 + (8*r^8 + 24*r^6 + 24*r^4 + 8*r^2)*x^6
+PASS atom 08: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 0L: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 0U: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 04: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 8L: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 8U: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 84: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom LU: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom L4: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom U4: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 08L/t: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 08L/ti: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 08U/t: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 08U/ti: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 084/s: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 084/si: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 0LU/s: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 0LU/si: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 0L4: y^2 = f(x), formal degree 6, genus 2; squarefree at r0 (so smooth over K)
+PASS atom 0U4: y^2 = f(x), formal degree 6, genus 2; squarefree at r0 (so smooth over K)
+PASS atom 8LU/s: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 8LU/si: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 8L4: y^2 = f(x), formal degree 6, genus 2; squarefree at r0 (so smooth over K)
+PASS atom 8U4: y^2 = f(x), formal degree 6, genus 2; squarefree at r0 (so smooth over K)
+PASS atom LU4/s: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom LU4/si: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 08LU/s: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 08LU/si/t: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 08LU/si/ti: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 08L4/t: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 08L4/ti: y^2 = f(x), formal degree 6, genus 2; squarefree at r0 (so smooth over K)
+PASS atom 08U4/t: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 08U4/ti: y^2 = f(x), formal degree 6, genus 2; squarefree at r0 (so smooth over K)
+PASS atom 0LU4/s: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 0LU4/si: y^2 = f(x), formal degree 6, genus 2; squarefree at r0 (so smooth over K)
+PASS atom 8LU4/s: y^2 = f(x), formal degree 4, genus 1; squarefree at r0 (so smooth over K)
+PASS atom 8LU4/si: y^2 = f(x), formal degree 6, genus 2; squarefree at r0 (so smooth over K)
+PASS atom 08LU4/s: y^2 = f(x), formal degree 6, genus 2; squarefree at r0 (so smooth over K)
+PASS atom 08LU4/si: y^2 = f(x), formal degree 6, genus 2; squarefree at r0 (so smooth over K)
+== S4b: discriminants of the 39 atom models (binary forms) as polynomials in r
+PASS atom 08: disc = 16 * {'r': 4, 'r-1': 4, 'r+1': 4, 'r^2+1': 4}  (interpolated from 25 points, 5 extra points agree)
+PASS atom 0L: disc = 1024 * {'r': 2, 'r-1': 2, 'r+1': 2, 'W': 2}  (interpolated from 25 points, 5 extra points agree)
+PASS atom 0U: disc = 1024 * {'r': 2, 'r-1': 2, 'r+1': 2, 'W': 2}  (interpolated from 25 points, 5 extra points agree)
+PASS atom 04: disc = 1024 * {'r': 2, 'r-1': 4, 'r+1': 4, 'r^2+1': 6}  (interpolated from 25 points, 5 extra points agree)
+PASS atom 8L: disc = 1024 * {'r': 2, 'r-1': 2, 'r+1': 2, 'W': 2}  (interpolated from 25 points, 5 extra points agree)
+PASS atom 8U: disc = 1024 * {'r': 2, 'r-1': 2, 'r+1': 2, 'W': 2}  (interpolated from 25 points, 5 extra points agree)
+PASS atom 84: disc = 1024 * {'r': 2, 'r-1': 4, 'r+1': 4, 'r^2+1': 6}  (interpolated from 25 points, 5 extra points agree)
+PASS atom LU: disc = 268435456 * {'r': 4, 'r-1': 4, 'r+1': 4, 'r^2+1': 4}  (interpolated from 25 points, 5 extra points agree)
+PASS atom L4: disc = 16777216 * {'r': 4, 'r-1': 2, 'r+1': 2, 'r^2+1': 6}  (interpolated from 25 points, 5 extra points agree)
+PASS atom U4: disc = 16777216 * {'r': 4, 'r-1': 2, 'r+1': 2, 'r^2+1': 6}  (interpolated from 25 points, 5 extra points agree)
+PASS atom 08L/t: disc = -4194304 * {'r': 2, 'r-1': 2, 'r+1': 6, 'r^2+1': 4, 'W': 2}  (interpolated from 37 points, 5 extra points agree)
+PASS atom 08L/ti: disc = -4194304 * {'r': 2, 'r-1': 6, 'r+1': 2, 'r^2+1': 4, 'W': 2}  (interpolated from 37 points, 5 extra points agree)
+PASS atom 08U/t: disc = -4194304 * {'r': 2, 'r-1': 6, 'r+1': 2, 'r^2+1': 4, 'W': 2}  (interpolated from 37 points, 5 extra points agree)
+PASS atom 08U/ti: disc = -4194304 * {'r': 2, 'r-1': 2, 'r+1': 6, 'r^2+1': 4, 'W': 2}  (interpolated from 37 points, 5 extra points agree)
+PASS atom 084/s: disc = 64 * {'r': 4, 'r-1': 6, 'r+1': 6, 'r^2+1': 8}  (interpolated from 37 points, 5 extra points agree)
+PASS atom 084/si: disc = 64 * {'r': 4, 'r-1': 6, 'r+1': 6, 'r^2+1': 8}  (interpolated from 37 points, 5 extra points agree)
+PASS atom 0LU/s: disc = -262144 * {'r': 2, 'r-1': 2, 'r+1': 2, 'r^2+1': 4, 'W': 2}  (interpolated from 37 points, 5 extra points agree)
+PASS atom 0LU/si: disc = -262144 * {'r': 6, 'r-1': 2, 'r+1': 2, 'r^2+1': 4, 'W': 2}  (interpolated from 37 points, 5 extra points agree)
+PASS atom 0L4: disc = -17179869184 * {'r': 6, 'r-1': 6, 'r+1': 6, 'r^2+1': 10, 'W': 2}  (interpolated from 61 points, 5 extra points agree)
+PASS atom 0U4: disc = -17179869184 * {'r': 6, 'r-1': 6, 'r+1': 6, 'r^2+1': 10, 'W': 2}  (interpolated from 61 points, 5 extra points agree)
+PASS atom 8LU/s: disc = -262144 * {'r': 6, 'r-1': 2, 'r+1': 2, 'r^2+1': 4, 'W': 2}  (interpolated from 37 points, 5 extra points agree)
+PASS atom 8LU/si: disc = -262144 * {'r': 2, 'r-1': 2, 'r+1': 2, 'r^2+1': 4, 'W': 2}  (interpolated from 37 points, 5 extra points agree)
+PASS atom 8L4: disc = -17179869184 * {'r': 6, 'r-1': 6, 'r+1': 6, 'r^2+1': 10, 'W': 2}  (interpolated from 61 points, 5 extra points agree)
+PASS atom 8U4: disc = -17179869184 * {'r': 6, 'r-1': 6, 'r+1': 6, 'r^2+1': 10, 'W': 2}  (interpolated from 61 points, 5 extra points agree)
+PASS atom LU4/s: disc = -4294967296 * {'r': 6, 'r-1': 2, 'r+1': 2, 'r^2+1': 10}  (interpolated from 37 points, 5 extra points agree)
+PASS atom LU4/si: disc = -4294967296 * {'r': 6, 'r-1': 2, 'r+1': 2, 'r^2+1': 10}  (interpolated from 37 points, 5 extra points agree)
+PASS atom 08LU/s: disc = -262144 * {'r': 2, 'r-1': 4, 'r+1': 4, 'r^2+1': 2, 'W': 4}  (interpolated from 49 points, 5 extra points agree)
+PASS atom 08LU/si/t: disc = 4294967296 * {'r': 8, 'r-1': 4, 'r+1': 4, 'r^2+1': 4, 'W': 2}  (interpolated from 49 points, 5 extra points agree)
+PASS atom 08LU/si/ti: disc = 268435456 * {'r': 4, 'r-1': 4, 'r+1': 4, 'r^2+1': 8, 'W': 2}  (interpolated from 49 points, 5 extra points agree)
+PASS atom 08L4/t: disc = -4398046511104 * {'r': 4, 'r-1': 6, 'r+1': 6, 'r^2+1': 6, 'W': 2}  (interpolated from 49 points, 5 extra points agree)
+PASS atom 08L4/ti: disc = -288230376151711744 * {'r': 4, 'r-1': 10, 'r+1': 10, 'r^2+1': 18, 'W': 2}  (interpolated from 81 points, 5 extra points agree)
+PASS atom 08U4/t: disc = -4398046511104 * {'r': 4, 'r-1': 6, 'r+1': 6, 'r^2+1': 6, 'W': 2}  (interpolated from 49 points, 5 extra points agree)
+PASS atom 08U4/ti: disc = -288230376151711744 * {'r': 4, 'r-1': 10, 'r+1': 10, 'r^2+1': 18, 'W': 2}  (interpolated from 81 points, 5 extra points agree)
+PASS atom 0LU4/s: disc = -4294967296 * {'r': 6, 'r-1': 4, 'r+1': 4, 'r^2+1': 6, 'W': 2}  (interpolated from 49 points, 5 extra points agree)
+PASS atom 0LU4/si: disc = -17592186044416 * {'r': 10, 'r-1': 4, 'r+1': 4, 'r^2+1': 18, 'W': 2}  (interpolated from 81 points, 5 extra points agree)
+PASS atom 8LU4/s: disc = -4294967296 * {'r': 6, 'r-1': 4, 'r+1': 4, 'r^2+1': 6, 'W': 2}  (interpolated from 49 points, 5 extra points agree)
+PASS atom 8LU4/si: disc = -17592186044416 * {'r': 10, 'r-1': 4, 'r+1': 4, 'r^2+1': 18, 'W': 2}  (interpolated from 81 points, 5 extra points agree)
+PASS atom 08LU4/s: disc = -17592186044416 * {'r': 10, 'r-1': 8, 'r+1': 8, 'r^2+1': 16, 'W': 4}  (interpolated from 101 points, 5 extra points agree)
+PASS atom 08LU4/si: disc = -17592186044416 * {'r': 10, 'r-1': 8, 'r+1': 8, 'r^2+1': 16, 'W': 4}  (interpolated from 101 points, 5 extra points agree)
+== S5: atoms of one class are isomorphic over K
+PASS class E_0L: Jac(0L) ~= Jac(0U) over K (same j; twist trivial)
+PASS class E_0L: Jac(0L) ~= Jac(8L) over K (same j; twist trivial)
+PASS class E_0L: Jac(0L) ~= Jac(8U) over K (same j; twist trivial)
+PASS class E_04: Jac(04) ~= Jac(84) over K (same j; twist trivial)
+PASS class E_L4: Jac(L4) ~= Jac(U4) over K (same j; twist trivial)
+PASS class E': Jac(084/s) ~= Jac(084/si) over K (same j; twist trivial)
+PASS class E'': Jac(LU4/s) ~= Jac(LU4/si) over K (same j; twist trivial)
+PASS class E_1: Jac(0LU/s) ~= Jac(8LU/si) over K (same j; twist trivial)
+PASS class E_2: Jac(0LU/si) ~= Jac(8LU/s) over K (same j; twist trivial)
+PASS class E_t1: Jac(08L/t) ~= Jac(08U/ti) over K (same j; twist trivial)
+PASS class E_t2: Jac(08L/ti) ~= Jac(08U/t) over K (same j; twist trivial)
+PASS class A_2: 0L4 ~= 0U4 over K via x -> -x
+PASS class A_2: 0L4 ~= 8L4 over K via x -> 1/x
+PASS class A_2: 0L4 ~= 8U4 over K via x -> -1/x
+PASS class E(LU04): Jac(0LU4/s) ~= Jac(8LU4/s) over K (same j; twist trivial)
+PASS class B(LU04): 0LU4/si ~= 8LU4/si over K via x -> 1/x
+PASS class E(08L4): Jac(08L4/t) ~= Jac(08U4/t) over K (same j; twist trivial)
+PASS class B(08L4): 08L4/ti ~= 08U4/ti over K via x -> 1/x
+PASS class B(all): 08LU4/s ~= 08LU4/si over K via x -> 1/x
+   classes partition the 39 atoms: 20 classes, 16 elliptic
+== S6: j-invariants of the elliptic classes over Q(r)
+   j(E_0L) = (16*r^24 + 768*r^22 + 11424*r^20 + 38656*r^18 - 181008*r^16 + 419328*r^14 - 512832*r^12 + 419328*r^10 - 181008*r^8 + 38656*r^6 + 11424*r^4 + 768*r^2 + 16) / (r^22 - 2*r^20 + 29*r^18 - 56*r^16 + 226*r^14 - 396*r^12 + 226*r^10 - 56*r^8 + 29*r^6 - 2*r^4 + r^2)   [degrees 24/22]
+   j(E_04) = (16*r^12 + 672*r^10 + 9456*r^8 + 45248*r^6 + 9456*r^4 + 672*r^2 + 16) / (r^10 - 4*r^8 + 6*r^6 - 4*r^4 + r^2)   [degrees 12/10]
+   j(E_L4) = (256*r^12 - 768*r^10 + 1536*r^8 - 1792*r^6 + 1536*r^4 - 768*r^2 + 256) / (r^8 - 2*r^6 + r^4)   [degrees 12/8]
+   j(E_08) = (16*r^24 + 672*r^20 + 9456*r^16 + 45248*r^12 + 9456*r^8 + 672*r^4 + 16) / (r^20 - 4*r^16 + 6*r^12 - 4*r^8 + r^4)   [degrees 24/20]
+   j(E_LU) = (16*r^24 + 672*r^20 + 9456*r^16 + 45248*r^12 + 9456*r^8 + 672*r^4 + 16) / (r^20 - 4*r^16 + 6*r^12 - 4*r^8 + r^4)   [degrees 24/20]
+   j(E') = (256*r^12 + 768*r^10 + 1536*r^8 + 1792*r^6 + 1536*r^4 + 768*r^2 + 256) / (r^8 + 2*r^6 + r^4)   [degrees 12/8]
+   j(E'') = (1728*r^12 - 17280*r^10 + 62784*r^8 - 98560*r^6 + 62784*r^4 - 17280*r^2 + 1728) / (r^12 + 2*r^10 - r^8 - 4*r^6 - r^4 + 2*r^2 + 1)   [degrees 12/12]
+   j(E_1) = (-4*r^36 - 24*r^34 - 228*r^32 - 320*r^30 - 3408*r^28 + 3168*r^26 - 58512*r^24 + 111936*r^22 - 627000*r^20 + 1822320*r^18 - 6333240*r^16 + 12905280*r^14 - 20113040*r^12 + 17020512*r^10 - 6895440*r^8 + 1166528*r^6 - 47844*r^4 + 744*r^2 - 4) / (r^30 + 2*r^28 + 27*r^26 + 52*r^24 + 169*r^22 + 286*r^20 - 197*r^18 - 680*r^16 - 197*r^14 + 286*r^12 + 169*r^10 + 52*r^8 + 27*r^6 + 2*r^4 + r^2)   [degrees 36/30]
+   j(E_2) = (-4*r^36 + 744*r^34 - 47844*r^32 + 1166528*r^30 - 6895440*r^28 + 17020512*r^26 - 20113040*r^24 + 12905280*r^22 - 6333240*r^20 + 1822320*r^18 - 627000*r^16 + 111936*r^14 - 58512*r^12 + 3168*r^10 - 3408*r^8 - 320*r^6 - 228*r^4 - 24*r^2 - 4) / (r^34 + 2*r^32 + 27*r^30 + 52*r^28 + 169*r^26 + 286*r^24 - 197*r^22 - 680*r^20 - 197*r^18 + 286*r^16 + 169*r^14 + 52*r^12 + 27*r^10 + 2*r^8 + r^6)   [degrees 36/34]
+   j(E_t1) = (-16*r^36 + 672*r^34 + 3072*r^33 - 7056*r^32 - 89088*r^31 - 227584*r^30 + 384000*r^29 + 3746496*r^28 + 9352192*r^27 + 4989312*r^26 - 27436032*r^25 - 71752256*r^24 - 48442368*r^23 + 91394304*r^22 + 225029120*r^21 + 134073120*r^20 - 158800896*r^19 - 328628288*r^18 - 158800896*r^17 + 134073120*r^16 + 225029120*r^15 + 91394304*r^14 - 48442368*r^13 - 71752256*r^12 - 27436032*r^11 + 4989312*r^10 + 9352192*r^9 + 3746496*r^8 + 384000*r^7 - 227584*r^6 - 89088*r^5 - 7056*r^4 + 3072*r^3 + 672*r^2 - 16) / (r^34 + 4*r^33 + 8*r^32 + 12*r^31 + 40*r^30 + 116*r^29 + 216*r^28 + 316*r^27 + 508*r^26 + 884*r^25 + 1352*r^24 + 1820*r^23 + 1688*r^22 + 356*r^21 - 1576*r^20 - 3508*r^19 - 4474*r^18 - 3508*r^17 - 1576*r^16 + 356*r^15 + 1688*r^14 + 1820*r^13 + 1352*r^12 + 884*r^11 + 508*r^10 + 316*r^9 + 216*r^8 + 116*r^7 + 40*r^6 + 12*r^5 + 8*r^4 + 4*r^3 + r^2)   [degrees 36/34]
+   j(E_t2) = (-16*r^36 + 672*r^34 - 3072*r^33 - 7056*r^32 + 89088*r^31 - 227584*r^30 - 384000*r^29 + 3746496*r^28 - 9352192*r^27 + 4989312*r^26 + 27436032*r^25 - 71752256*r^24 + 48442368*r^23 + 91394304*r^22 - 225029120*r^21 + 134073120*r^20 + 158800896*r^19 - 328628288*r^18 + 158800896*r^17 + 134073120*r^16 - 225029120*r^15 + 91394304*r^14 + 48442368*r^13 - 71752256*r^12 + 27436032*r^11 + 4989312*r^10 - 9352192*r^9 + 3746496*r^8 - 384000*r^7 - 227584*r^6 + 89088*r^5 - 7056*r^4 - 3072*r^3 + 672*r^2 - 16) / (r^34 - 4*r^33 + 8*r^32 - 12*r^31 + 40*r^30 - 116*r^29 + 216*r^28 - 316*r^27 + 508*r^26 - 884*r^25 + 1352*r^24 - 1820*r^23 + 1688*r^22 - 356*r^21 - 1576*r^20 + 3508*r^19 - 4474*r^18 + 3508*r^17 - 1576*r^16 - 356*r^15 + 1688*r^14 - 1820*r^13 + 1352*r^12 - 884*r^11 + 508*r^10 - 316*r^9 + 216*r^8 - 116*r^7 + 40*r^6 - 12*r^5 + 8*r^4 - 4*r^3 + r^2)   [degrees 36/34]
+   j(E(08LU)) = (-4*r^48 + 768*r^46 - 51024*r^44 + 1287424*r^42 - 7860744*r^40 + 15214848*r^38 + 3265008*r^36 - 32497920*r^34 + 10415172*r^32 + 43650560*r^30 - 69827232*r^28 - 27655680*r^26 + 61008784*r^24 - 27655680*r^22 - 69827232*r^20 + 43650560*r^18 + 10415172*r^16 - 32497920*r^14 + 3265008*r^12 + 15214848*r^10 - 7860744*r^8 + 1287424*r^6 - 51024*r^4 + 768*r^2 - 4) / (r^46 - 2*r^44 + 55*r^42 - 108*r^40 + 1123*r^38 - 2138*r^36 + 9909*r^34 - 17680*r^32 + 28506*r^30 - 39332*r^28 - 39594*r^26 + 118520*r^24 - 39594*r^22 - 39332*r^20 + 28506*r^18 - 17680*r^16 + 9909*r^14 - 2138*r^12 + 1123*r^10 - 108*r^8 + 55*r^6 - 2*r^4 + r^2)   [degrees 48/46]
+   j(E_a) = (r^48 + 36*r^44 + 1122*r^40 + 18324*r^36 + 258927*r^32 + 1926216*r^28 + 12367964*r^24 + 1926216*r^20 + 258927*r^16 + 18324*r^12 + 1122*r^8 + 36*r^4 + 1) / (r^40 + 24*r^36 + 92*r^32 - 600*r^28 + 966*r^24 - 600*r^20 + 92*r^16 + 24*r^12 + r^8)   [degrees 48/40]
+   j(E_b) = (16*r^48 + 192*r^46 + 2496*r^44 + 14656*r^42 + 97056*r^40 + 301632*r^38 + 1460928*r^36 + 2197440*r^34 + 12759792*r^32 + 4031360*r^30 + 60025728*r^28 - 6545280*r^26 + 119743424*r^24 - 6545280*r^22 + 60025728*r^20 + 4031360*r^18 + 12759792*r^16 + 2197440*r^14 + 1460928*r^12 + 301632*r^10 + 97056*r^8 + 14656*r^6 + 2496*r^4 + 192*r^2 + 16) / (r^44 + 4*r^42 + 30*r^40 + 100*r^38 + 237*r^36 + 464*r^34 - 24*r^32 - 2032*r^30 - 2542*r^28 + 1464*r^26 + 4596*r^24 + 1464*r^22 - 2542*r^20 - 2032*r^18 - 24*r^16 + 464*r^14 + 237*r^12 + 100*r^10 + 30*r^8 + 4*r^6 + r^4)   [degrees 48/44]
+   j(E(LU04)) = (1728*r^24 - 27648*r^22 + 164736*r^20 - 474112*r^18 + 849216*r^16 - 1333248*r^14 + 1376512*r^12 - 1333248*r^10 + 849216*r^8 - 474112*r^6 + 164736*r^4 - 27648*r^2 + 1728) / (r^24 - 4*r^22 + 34*r^20 - 116*r^18 + 367*r^16 - 904*r^14 + 1244*r^12 - 904*r^10 + 367*r^8 - 116*r^6 + 34*r^4 - 4*r^2 + 1)   [degrees 24/24]
+   j(E(08L4)) = (-4*r^24 + 600*r^20 - 30012*r^16 + 501200*r^12 - 30012*r^8 + 600*r^4 - 4) / (r^20 + 28*r^16 + 198*r^12 + 28*r^8 + r^4)   [degrees 24/20]
+PASS j(E') = 256(r^2-r+1)^3(r^2+r+1)^3/(r^4(r^2+1)^2) (agrees with REV25-C's recomputation)
+   equal j: E_08, E_LU
+PASS j(E_08) = j(E_LU)
+PASS E_LU is the quadratic twist of E_08 by -1 (= -4 mod squares), not isomorphic over Q(r)
+   2-torsion abscissae of Jac(E_04) found among c*r^a*(r^2+1)^b: ['-12*r^4 - 24*r^2 - 12']
+   isogenous curve via e = -12*r^4 - 24*r^2 - 12: same j as E_L4, twist class -2
+PASS E_L4 is the twist by -2 (= -8 mod squares) of a curve 2-isogenous to E_04 over Q(r)
+ALL CHECKS PASSED

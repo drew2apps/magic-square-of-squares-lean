@@ -1,6 +1,6 @@
 # Hostile review of slice s3 (branch slice3, 8c0a0a3..41b1ccd)
 
-Reviewer: AI model (Claude), started 05:50 UTC 25 Nov 2026. Files under review not edited. Scratch: /home/claude/conductor/review3/.
+Reviewer: AI model (Claude), started 05:50 UTC 25 Nov 2026. Files under review not edited. Scratch: <workspace>/review3/.
 
 ## Item 1: indep_rank.py
 

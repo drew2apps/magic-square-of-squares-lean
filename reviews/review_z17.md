@@ -2,9 +2,9 @@
 
 Written by an AI model (reviewer z17), not read by a person.
 
-> Committed as written apart from this note. In this repository the reviewer's folder is `experiments/referee_z17/; the bundle reviewed is `experiments/roadmap-i/``. Paths under `/home/claude/` are the reviewer's scratch folders.
+> Committed as written apart from this note. In this repository the reviewer's folder is `experiments/referee_z17/; the bundle reviewed is `experiments/roadmap-i/``. Paths under `<workspace>/` are the reviewer's scratch folders.
 
-Worktree: /home/claude/conductor/z17 (branch run11_z17 from run10 = 315ad1e). Bundle copied to experiments/roadmap-i; my scripts and outputs in experiments/referee_z17/. Container: cypari2 2.2.9 / PARI 2.17.4 (to be confirmed below).
+Worktree: <workspace>/z17 (branch run11_z17 from run10 = 315ad1e). Bundle copied to experiments/roadmap-i; my scripts and outputs in experiments/referee_z17/. Container: cypari2 2.2.9 / PARI 2.17.4 (to be confirmed below).
 
 Findings are appended as I go.
 
@@ -176,7 +176,7 @@ Status words
 - CI: everything with a committed output passes under 2.17.4, but the lines must go through `hm` (scripts exit 0 on DIFFERS), `i8_checkpoint.py 360 3` must go, and i1_negative.py cannot run under -I.
 
 ## 9. Commit and loose ends
-- Committed on branch run11_z17 in /home/claude/conductor/z17 as **4150673** (not pushed): experiments/roadmap-i (the bundle minus the 10 do-not-commit files and __pycache__: 117 files, 2.98 MB) and experiments/referee_z17 (scripts, outputs, ci/ logs, a short README in the referee folders' style).
+- Committed on branch run11_z17 in <workspace>/z17 as **4150673** (not pushed): experiments/roadmap-i (the bundle minus the 10 do-not-commit files and __pycache__: 117 files, 2.98 MB) and experiments/referee_z17 (scripts, outputs, ci/ logs, a short README in the referee folders' style).
 - On that tree, through CI's `hm` helper (ci/hm_clean_tree.txt, machine less loaded by then): i1_laws 1 s, i1_laws --negative 1 s, i1_negative 3 s, i2_residual --negative 4 s, i4_exchange --negative 1 s, i4_exchange 0 s, i5_rank --negative 2 s, i8_pairct --negative 21 s, i8_pairct --compare50 9 s, i3_scan --negative 27 s: **all PASS**. Control on the wiring: with a tampered expected output the bare line prints `# DIFFERS` and **exits 0**; `hm` fails, as it must.
 - [fix] `scripts/verify_manifest.py` fails on the branch (1,677 listed, 1,839 tracked): the conductor's manifest commit is needed, as in run 10.
 - [note] I4: DM on (16065,2032)'s partner (18097,14033) already ran inside chunk 16000's DM (all 8 curves "rank not 1"), so chunk 18000 can only change its second-descent and rank-0 stages; REPORT_I4's "the partner ... in chunk 18000" reads as if it were untouched.

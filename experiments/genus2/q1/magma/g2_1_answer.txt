@@ -1,3 +1,0 @@
-Verbatim answer of the Magma calculator (2.29-10) to g2_1.m, 3 Dec 2026 ~06:25 UTC, via ~/rh-replay/mss/magma_open/ask.py g2_raw.txt g2_1.m inside the lease:
-<calculator><headers><max_time>60</max_time><max_input>50000</max_input><seed>2297625857</seed><version>2.29-10</version><time>0.910</time><memory>32.09MB</memory></headers><results><line>config 28: [ false, true ]  time 0.050</line><line>config 0: [ true, true ]  time 0.470</line><line>config 2: [ true, true ]  time 0.910</line><line></line></results></calculator>
-(config 28 = configs2_d2_ctrl.json #28, the Gamma_+- configuration: positive control, non-unit in case 0 as expected; config 0, 2 = configs2_d4.json #0, #2.)

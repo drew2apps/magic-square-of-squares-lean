@@ -24,7 +24,7 @@ Scratch: /tmp/ref9/ (clean `git archive run9` in /tmp/ref9/tree). I edit no repo
   mechanism, not a proof of one" for the good-prime removals, not "for (R)". MUST-FIX (undefined, and stronger).
 
 ### (2) Cleanup
-Method: applied /home/claude/conductor/patch_r7_referee.py ONCE to a clean archive of 060b1f1 (run 7 before the fixes)
+Method: applied <workspace>/patch_r7_referee.py ONCE to a clean archive of 060b1f1 (run 7 before the fixes)
 -> I7; 3-way merged (60e01ad -> I7) into each run8 file; compared with run9. Result: g1, h1, h7, roadmap-h NOTES
 identical; LEDGER, experiments/README, CHANGES, ci.yml differ only by run 9's own additions (and, for CHANGES, by
 60e01ad's hand-written "After the pre-publication review" bullet, which my method strips and run9 rightly keeps); g3

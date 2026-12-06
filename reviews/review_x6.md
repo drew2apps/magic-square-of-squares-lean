@@ -2,16 +2,16 @@
 
 Written by an AI model (review agent x6); not read by a person. Committed as written (paths are those of the machine it ran on).
 
-Started 04:20 UTC 27 Nov 2026. Worktree /home/claude/conductor/x6, branch run6_x6 on run6_x4 (f54bfac).
+Started 04:20 UTC 27 Nov 2026. Worktree <workspace>/x6, branch run6_x6 on run6_x4 (f54bfac).
 Checkpoint 06:30 UTC, hard stop 08:30 UTC.
 
 ## Review
 
-Inputs: the bundle /home/claude/untrusted/roadmapg/experiments/roadmap-g (copied to /home/claude/x6work/roadmap-g; every
+Inputs: the bundle <workspace>/roadmapg/experiments/roadmap-g (copied to <workspace>/roadmap-g; every
 script I ran was read first: they compute, import the repository's modules through MSS_REPO, and write only into their
 own folder and only with --write). Repository = worktree x6 at f54bfac (tree of 0.6.0 + run6_x4). This container: PARI
-2.17.4, cypari2, sympy 1.14.0, numpy 2.5.5, 2 cores. My own test scripts: /home/claude/x6work/mytests/ (outputs copied
-to /home/claude/x6work/evidence/). They are committed, with relative paths, in experiments/referee_x6/ under these
+2.17.4, cypari2, sympy 1.14.0, numpy 2.5.5, 2 cores. My own test scripts: <workspace>/mytests/ (outputs copied
+to <workspace>/evidence/). They are committed, with relative paths, in experiments/referee_x6/ under these
 names: cmp30.py + cmp_more.py -> local_compare.py; weilcheck.py -> weil_check.py; recheck5.py, recheck63.py ->
 kept63_repo_only.py; g2_recheck.py -> killsets_witness.py; g2_witness_all.py -> badalone_witness_all.py; control.py ->
 control_1109503.py; fam_check.py -> g3_family.py; g3_sample.py; g4_enum.py; the stage reruns (cw/, route/) ->

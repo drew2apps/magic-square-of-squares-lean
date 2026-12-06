@@ -6,7 +6,7 @@ Started: Sat Nov 28 14:59:50 UTC 2026
 
 ## 1. Provenance of the L4 run outputs (item 3)
 
-Script: `/home/claude/conductor/z31/audit_parts.py` (my own; sieves the primes ≡ 1 mod 4 itself, recomputes
+Script: `<workspace>/z31/audit_parts.py` (my own; sieves the primes ≡ 1 mod 4 itself, recomputes
 C(np, 2), the j % K split, centres = pairs·A·B, values = pairs·Σ_{a,b}(2(2b+1) + 2(2a+1)), and requires every part
 file to end in exactly one SUMMARY line, to contain only CASE3 lines besides, and its SUMMARY to appear verbatim in
 `l4_runs.txt`).
@@ -33,7 +33,7 @@ file to end in exactly one SUMMARY line, to contain only CASE3 lines besides, an
 
 ## 2. Independent re-implementation (item 2)
 
-`/home/claude/conductor/z31/z31_indep.py` (mine, from the prose; does **not** use the Gaussian-power
+`<workspace>/z31/z31_indep.py` (mine, from the prose; does **not** use the Gaussian-power
 parametrisation): for each centre root e it takes every solution of s² + t² = 2e² from PARI's
 `qfbsolve(Qfb(1,0,1), 2e², 3)` (all solutions, primitive and not, PARI 2.17.4), forms D = {e² − s², e² − t²} ∖ {0},
 asserts e² ∓ x are squares and −D = D, then checks exactly: |D| = (2a+1)(2b+1) − 1; Lemma 3's counts
@@ -309,7 +309,7 @@ python3 -I experiments/l3-killing-prime/l3_table.py                     # 0.06 s
 - Recommended additions: commit the 10,094 distinct CASE3 centres (`l4_case3.txt`, about 300 KB) so the exact decision
   is reproducible from the repository: `python3 -I experiments/l4-few-primes/l4_check.py
   experiments/l4-few-primes/l4_case3.txt` (about 1.6 s, exits 1 on any relation). If the conductor adopts my
-  referee files (`/home/claude/conductor/z31/`): `z31_indep.py two 600 3 3` (3.2 s CPU; checksum
+  referee files (`<workspace>/z31/`): `z31_indep.py two 600 3 3` (3.2 s CPU; checksum
   1201240474975240881 = `l4_search two 600 3 3 0 1`), `z31_indep.py one 3000 12` (0.7 s; 1040222355651052937 =
   `l4_search one 3000 12`), `z31_plant.c` (`twop 60 3 3`, `two 20 3 3`, < 1 s, every line "wrong 0").
 

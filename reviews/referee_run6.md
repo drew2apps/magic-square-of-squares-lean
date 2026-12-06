@@ -1,6 +1,6 @@
 # Referee, run 6 (pre-publication; hostile claims editor)
 
-Started 05:21 UTC 27 Nov 2026. Hard stop 07:30 UTC. Repository /home/claude/conductor/int6, branch run6 = 19f58a5;
+Started 05:21 UTC 27 Nov 2026. Hard stop 07:30 UTC. Repository <workspace>/int6, branch run6 = 19f58a5;
 base dabf7b4 (= public 062c54f, release 0.6.0). I edit no repository file. Written by an AI model; not read by a person.
 
 ## Log

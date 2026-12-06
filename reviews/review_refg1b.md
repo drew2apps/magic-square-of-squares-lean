@@ -1,9 +1,9 @@
-> Integrator's note (i20, run 20; an AI model, not read by a person): the report of REFG1B, the separate hostile review of agent G1C's degree bound for curves of genus 1 (G1-B and its lemmas, the low-degree exclusions G1-Q4, G1-Q5, G1-E, G1-S, the round-17 reconciliation), copied unedited from the conductor's reports folder (`reports/refg1b.md`, Final of 16:15 UTC 1 December 2026; sha256 0fc145b998519e6b…). Verdict: G1-B holds given Miyaoka's Remark G; findings M1 (the quintic case list has 48 classes, not 39), M2 (G1-B0's split case), S1–S3 and nits, all applied by agent g1f (`experiments/genus1_bound/G1C.md` §11), whose fixes were reviewed by REF20A ([review_ref20a.md](review_ref20a.md)). Its scripts for the nine missing classes are in `experiments/genus1_bound/lowdeg/refg1b_m9/` (`orig_*`, byte for byte its files); its other scripts are not in this repository. Paths in it (`/home/claude/...`) are the conductor's machine.
+> Integrator's note (i20, run 20; an AI model, not read by a person): the report of REFG1B, the separate hostile review of agent G1C's degree bound for curves of genus 1 (G1-B and its lemmas, the low-degree exclusions G1-Q4, G1-Q5, G1-E, G1-S, the round-17 reconciliation), copied unedited from the conductor's reports folder (`reports/refg1b.md`, Final of 16:15 UTC 1 December 2026; sha256 0fc145b998519e6b…). Verdict: G1-B holds given Miyaoka's Remark G; findings M1 (the quintic case list has 48 classes, not 39), M2 (G1-B0's split case), S1–S3 and nits, all applied by agent g1f (`experiments/genus1_bound/G1C.md` §11), whose fixes were reviewed by REF20A ([review_ref20a.md](review_ref20a.md)). Its scripts for the nine missing classes are in `experiments/genus1_bound/lowdeg/refg1b_m9/` (`orig_*`, byte for byte its files); its other scripts are not in this repository. Paths in it (`<workspace>`) are the conductor's machine.
 
 # Report REFG1B (hostile review of G1C: G1-B, G1-Z, G1-n, G1-Q/E/Q5)
 
 Written by an AI model (REFG1B), not read by a person. Nothing sent anywhere. Material under review:
-/home/claude/conductor/g1c/G1C.md, its scripts (copied to /home/claude/refg1b_scratch/g1c_copy, run with python3 -I),
+<workspace>/g1c/G1C.md, its scripts (copied to <workspace>/g1c_copy, run with python3 -I),
 reports/g1c.md. Hard stop 18:00 UTC 1 Dec 2026.
 
 ## Log
@@ -32,7 +32,7 @@ reports/g1c.md. Hard stop 18:00 UTC 1 Dec 2026.
 - 06:39 UTC: own re-derivation (by hand) of the three inequalities, D² = 256d² − N2/2, D_Z² = 512d², D_Z'² = 512d² − N2,
   K·D = 384d / 768d / 768d + N1, invariants K² and c₂ of Ṽ, Z, Z' (e(V) recomputed: 256·13 − 128·30 + 64·12 + 32·8 = 512),
   r ≤ N1 and ∂M/∂(g−1) = 3α(2 − α) ≥ 0: all agree with G1C §2.4.
-  Own code /home/claude/refg1b_scratch/mine/my_bound.py (no G1C import): integer S1 ∈ [0,3d], S2 = S1²/8, d ≤ 400: last
+  Own code <workspace>/mine/my_bound.py (no G1C import): integer S1 ∈ [0,3d], S2 = S1²/8, d ≤ 400: last
   survivor d = 152 (S1 = 173); D(S1) table for S1 ≤ 12 identical to G1C §2.6. my_cert.py: monotonicity derivatives
   −9c²/(4d²), 3c²(σ − 6)/(8d²), −9c²/(4d²) re-derived; G1C's three pieces at d₀ = 154 re-checked exactly: max on each
   interval −2.09e−5, −4.04e−5, −1.05e−3 (all < 0), c ≤ d₀. Certificate holds. Margins are tiny but exact.
@@ -99,8 +99,8 @@ reports/g1c.md. Hard stop 18:00 UTC 1 Dec 2026.
   d = 153: [1.138067, 1.138071] (no integer S1); d = 154: empty. Matches G1C §2.5.
   check_more.py re-run started.
 - 07:10 UTC: the 9 missing quintic configurations written in G1C's json format:
-  /home/claude/refg1b_scratch/mine/configs_d5_missing9.json; Magma input generated locally with G1C's
-  gen_magma_compact.py (5, that json, 0..8) -> /home/claude/refg1b_scratch/mine/missing9_magma_NOT_SENT.m (13 KB;
+  <workspace>/mine/configs_d5_missing9.json; Magma input generated locally with G1C's
+  gen_magma_compact.py (5, that json, 0..8) -> <workspace>/mine/missing9_magma_NOT_SENT.m (13 KB;
   NOT sent; one configuration per request would be needed). Hand look at the first one (T1 + T2 over (1:1:0), T over
   (0:1:0) and (1:−1:0)): orders force β = κ(t−p₁)²(t−p₂)(t−p₃)(t−p₄) and two members of the pencil ⟨(t−p₁)(t−p₂),
   (t−p₃)(t−p₄)⟩ with ratio 2 to be squares — very overdetermined, so a unit ideal is expected, but nothing is proved.
@@ -145,7 +145,7 @@ reports/g1c.md. Hard stop 18:00 UTC 1 Dec 2026.
   nobody has read it). Script hashes (sha256, first 12): my_bound a1fdec392d99, my_cert 4e7b33783ccc, my_configs
   5752dff3d205, my_conics 99b4a7fb26ca, diff5 8122caca1450, s1min 48fa665a3cd7, real153 1800f73b9f6c, m9_hand
   d6e29326dfca, m9_patD 3912e7ae5b1c, cfg1_reduced 348cbaa7d67c, cfg2_reduced cb08c82f51b7,
-  configs_d5_missing9.json 432477965a10. All in /home/claude/refg1b_scratch/mine/.
+  configs_d5_missing9.json 432477965a10. All in <workspace>/mine/.
 
 ## Final (16:15 UTC, 1 Dec 2026; written by an AI model, not read by a person; tier D throughout)
 
@@ -222,6 +222,6 @@ outputs identical except timings (reproducibility, not independence; the criteri
    line for the mod-p gcd (REF17) plus exact vanishing-order bounds at ≤ 13 points: about 15–20 CPU-hours for 1977
    lines.
 
-Files: report /home/claude/conductor/reports/refg1b.md; own scripts and outputs /home/claude/refg1b_scratch/mine/;
-G1C copy /home/claude/refg1b_scratch/g1c_copy/; re-run outputs /home/claude/refg1b_scratch/rerun_eta20.txt,
+Files: report <workspace>/reports/refg1b.md; own scripts and outputs <workspace>/mine/;
+G1C copy <workspace>/g1c_copy/; re-run outputs <workspace>/rerun_eta20.txt,
 rerun_check_more.txt.

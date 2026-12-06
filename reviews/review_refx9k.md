@@ -1,4 +1,4 @@
-> Integrator's note (i19, run 19; an AI model, not read by a person): the report of REFX9K, the separate hostile review of agent x9k's extended census table (`experiments/census-extended/`, not counted), copied unedited from the conductor's reports folder (`reports/refx9k.md`, as of 07:06 UTC 1 December 2026; sha256 fdd558b133f5b395…). Verdict: fit for 0.8.2 after F-A (wording) and F-B (the strict checker, or saying what the check does not cover); no number in the table changes; the three G3 closures hold with gaps (tier D). Applied by x9k (run 18, commit ebab175): F-B (its strict-checker patch, its forgeries in `build_table.py --negative`, 19 of 19 caught; `curves_v1.jsonl` and the pinned generators committed), F-A (its replacement text in the folder's README), and the under-claim of its finding 4 ((6557,324), (6881,6233) closed without the numerical L-value, tier D). Its line numbers refer to the reviewed state 6b3183e. Paths in it (`/home/claude/...`) are the conductor's machine; its scripts are not in the repository.
+> Integrator's note (i19, run 19; an AI model, not read by a person): the report of REFX9K, the separate hostile review of agent x9k's extended census table (`experiments/census-extended/`, not counted), copied unedited from the conductor's reports folder (`reports/refx9k.md`, as of 07:06 UTC 1 December 2026; sha256 fdd558b133f5b395…). Verdict: fit for 0.8.2 after F-A (wording) and F-B (the strict checker, or saying what the check does not cover); no number in the table changes; the three G3 closures hold with gaps (tier D). Applied by x9k (run 18, commit ebab175): F-B (its strict-checker patch, its forgeries in `build_table.py --negative`, 19 of 19 caught; `curves_v1.jsonl` and the pinned generators committed), F-A (its replacement text in the folder's README), and the under-claim of its finding 4 ((6557,324), (6881,6233) closed without the numerical L-value, tier D). Its line numbers refer to the reviewed state 6b3183e. Paths in it (`<workspace>`) are the conductor's machine; its scripts are not in the repository.
 
 # Report refx9k — hostile review of x9k's experiments/census-extended/ (run 18)
 
@@ -6,7 +6,7 @@ Written by an AI model (refx9k), not read by a person.
 
 Started: Tue Dec  1 06:03:41 UTC 2026
 
-Worktree: /home/claude/conductor/refx9k_wt (detached at 6b3183e). Scratch: /home/claude/conductor/refx9k_scratch/.
+Worktree: <workspace>/refx9k_wt (detached at 6b3183e). Scratch: <workspace>/refx9k_scratch/.
 No Magma calls; only the committed transcript is reviewed.
 
 ## Log
@@ -154,7 +154,7 @@ No Magma calls; only the committed transcript is reviewed.
   file: a regenerated curves.jsonl would make build_table.py refuse the transcript. Fix: commit curves_v1.jsonl (or
   make ids a function of (pair, curve)) and say generators are pinned by it. Also: magma_batch.py has no generator for
   the 'mwsi-iso*' (RI) requests, the route/CT requests, x9k_1/2/53–55/61/62; routes/close_ct.py hard-codes
-  /home/claude/conductor/int18_x9k/...; the 'sat' docstring says "no bound" where the program uses 2000.
+  <workspace>/int18_x9k/...; the 'sat' docstring says "no bound" where the program uses 2000.
   Removed the two ignored __pycache__ dirs my imports created in the review worktree (worktree otherwise untouched).
 
 ## Final
@@ -199,7 +199,7 @@ re-derived with own code; rank 0 Magma + PARI, Cassels–Tate at (18713,3617)). 
     bound of the verdict (20000 for ids 33, 222); census_extended.txt: label the six G3 open rows "open (closure
     elsewhere)" rather than "conditional".
 
-**F-B (checker/CI).** Either apply `/home/claude/conductor/refx9k_scratch/patch/build_table_strict.diff` (identical
+**F-B (checker/CI).** Either apply `<workspace>/refx9k_scratch/patch/build_table_strict.diff` (identical
 outputs; refuses 12 of 14 forgeries; add F1b, F2–F7, F12 to --negative), or append to README's CI paragraph: "It does
 not check the program text of a request, that a result line is complete, the saturation bound actually used, that an
 `M` line lies in its own `MI`/`MS` block and is followed by that block's `I ... true` line, or the isogenous model sent

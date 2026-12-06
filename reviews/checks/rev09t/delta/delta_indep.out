@@ -1,0 +1,15 @@
+Written by an AI model (REV09-T), not read by a person. (Program output; the program's own lines follow.)
+D1: PASS
+D2 x=0: |R_D| = 16, all c_T squares: True
+D2 x=1: |R_D| = 16, all c_T squares: True
+D2 x=-1: |R_D| = 16, all c_T squares: True
+D2 x=oo: |R_D| = 16, all c_T squares: True
+D2 root of Q1: |R_D| = 2, all c_T squares: True, R_D = ['08LU']
+D2 root of Q2: |R_D| = 2, all c_T squares: True, R_D = ['08LU']
+D3 values (F0, F8, FL, FU) at (i, i), (i, -i): [['-2', '2', '8', '-8'], ['-2', '2', '-8', '8']] ; each 2*square, none a square in Q(i): True
+D3 reductions at x = i: {'0': t**2 - 1, '8': 1 - t**2, 'L': -8*I*t, 'U': 8*I*t, '4': 0}
+D3(c) t0=1: pi = 1/2*F0 + 1/2*F8 mod m^2; det = -8*I
+D3(c) t0=-1: pi = 1/2*F0 + 1/2*F8 mod m^2; det = 8*I
+D3(c) t0=0: pi = 1/4*FL + 1/4*FU mod m^2; det = -64
+Q_p-points at t = +-sqrt(-1) over x0 with p || x0^2+1 (p = 1 mod 4, 13 <= p < 400): exist exactly when p = 1 mod 8: True  (36 primes)
+RESULT PASS

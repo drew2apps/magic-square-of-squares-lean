@@ -1,4 +1,4 @@
-Written by an AI model (i17c), not read by a person. A draft cover page (run 17, 30 November 2026); nothing has been
+Written with Claude (an AI model) for this project. A draft cover page (run 17, 30 November 2026); nothing has been
 sent to anyone. No new mathematics: it points to the existing proofs.
 
 # Reader packet (d): three primes `≡ 1 (mod 4)` in the centre root (`centre_three_split`)
@@ -42,7 +42,7 @@ case is checked by the kernel.
 **Left to the reader:** that `ThreeSplitStatement` says the sentence above (review z40, an AI agent, compared it with
 `OpenStatement` token for token: holds), and that the trusted base is acceptable (the Lean kernel, Lean v4.33.1,
 Mathlib at the pins of `lake-manifest.json`; the main library's CI job `build` and its axiom audit,
-`scripts/Audit.lean`). The written proofs need not be checked for the theorem, but they say how the proof goes.
+`scripts/checks/Audit.lean`). The written proofs need not be checked for the theorem, but they say how the proof goes.
 
 ## Files to read, in order
 
@@ -50,8 +50,8 @@ Mathlib at the pins of `lake-manifest.json`; the main library's CI job `build` a
 |---|---|---|---|
 | 1 | `MagicSquareOfSquares/Statement.lean` (`OpenStatement`, lines 33–41); `NineTwoPrimesReduction.lean` (`ThreeSplitStatement`, `NormalEndgame`) | The statement against formal-conjectures' and what the reduction leaves | 20 min |
 | 2 | `MagicSquareOfSquares/FewSplitPrimes.lean` (`no_three_lines_of_le_one_split`, `centre_of_magic_square`) | Lemma R1: if `a, b, a + b ≠ 0` and `c² ± a`, `c² ± b`, `c² ± (a + b)` are squares, two distinct primes `≡ 1 (mod 4)` divide `c` | 30 min |
-| 3 | `experiments/research-pairing/nine_two_primes/NINE_TWO_PRIMES.md` §1.1–§1.4 | N9's set-up: reduction, parametrisation, Step U, the support `X1, X2, S1, S2` | 1 h |
-| 4 | `experiments/research-pairing/nine_two_primes_all/NINE_TWO_PRIMES_ALL.md` (revision 3) | Theorem T2: Lemma X (exact relations), Lemma H (the relation at `π` to precision `π^{4k−2g}`), patterns BB, mixed, AA; what it rests on (§7) | 2 h |
+| 3 | `experiments/centre_primes/nine_two_primes/NINE_TWO_PRIMES.md` §1.1–§1.4 | N9's set-up: reduction, parametrisation, Step U, the support `X1, X2, S1, S2` | 1 h |
+| 4 | `experiments/centre_primes/nine_two_primes_all/NINE_TWO_PRIMES_ALL.md` (revision 3) | Theorem T2: Lemma X (exact relations), Lemma H (the relation at `π` to precision `π^{4k−2g}`), patterns BB, mixed, AA; what it rests on (§7) | 2 h |
 | 5 | `NineTwoPrimesReduction.lean` (`threeSplit_of_endgame`), `NineTwoPrimes.lean`, `NineTwoPrimesLemmaH.lean`, `NineTwoPrimesEndgame.lean`, `NineTwoPrimesPatterns.lean`, `NineTwoPrimesFinal.lean` | The Lean proof (about 3,200 lines); read the statements | 2 h |
 | 6 | `reviews/review_z40.md`; `reviews/review_z34.md`; `reviews/review_z22.md` §5; `reviews/review_z35.md` | The audit of the Lean statements; the review of T2; Lemma R1's origin; the prior-art audit | 1 h 30 |
 
@@ -66,7 +66,7 @@ Mathlib at the pins of `lake-manifest.json`; the main library's CI job `build` a
 
 ## Known gaps (from `LEDGER.md` and the reviews)
 
-- **Read by no person.** Review z40 audited the statements; it built no Lean itself (the conductor's build), and its
+- **Not yet peer-reviewed.** Review z40 audited the statements; it built no Lean itself (the conductor's build), and its
   scripts are not committed. Review z34 found no error affecting a conclusion in T2; its gaps were of statement and
   wording (for example Lemma H stated more generally than its proof covers), fixed in revision 3 (R1–R10).
 - The Lean route differs from the written one in ways that change no conclusion (`LEDGER.md`, tier A): pattern BB

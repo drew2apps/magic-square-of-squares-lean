@@ -1,4 +1,4 @@
-> Integrator's note (I16a, run 16): scripts, outputs and `LEAN_TARGETS_LOCAL_STEP.md` in `experiments/referee_z43/`. Paths under `/home/claude/conductor/` are the reviewer's working copies. Written by an AI model, not read by a person.
+> Integrator's note (I16a, run 16): scripts, outputs and `LEAN_TARGETS_LOCAL_STEP.md` in `experiments/referee_z43/`. Paths under `<workspace>/` are the reviewer's working copies. Written by an AI model, not read by a person.
 
 # z43 report
 
@@ -10,7 +10,7 @@ Started: Sun Nov 29 01:35:50 UTC 2026
 - 01:36 read briefs; starting on LOCAL_STEP_SPEC.md.
 - 01:39 Lean names of the spec: all 33 exist (grep); `quartic_b_degenerate` is in GaussDescent.lean (spec §5 puts it in SecondDescentIdentities.lean); 64 is not in `CoverDescentTable.masks` (spec §6 lists it among the masks).
 - 01:39 own Python twin of Lean's four-class checker (`z43/fold4_twin.py`, 0.4 s): with lines at existing masks only, (195,28) needs `(2,3),(5,2)`, (440,279) `(2,3),(13,1)` for the class target R2 (2S·d0·d8 square); (223,167) class 37241 `(2,3),(17,1),(5,2)`; (719,161) class 115759 `(2,3),(5,1),(13,1),(17,1)`. Answers the spec's open question (Format A feasible, tiny). Controls fail as they should; degenerate classes in the final boxes.
-- 01:45 WROTE `/home/claude/conductor/z43/LEAN_TARGETS_LOCAL_STEP.md` (T1–T7, data, controls). L4 can start.
+- 01:45 WROTE `<workspace>/z43/LEAN_TARGETS_LOCAL_STEP.md` (T1–T7, data, controls). L4 can start.
 - 01:47 own five-class residue test (`z43/five_local.py`, all primitive pairs, no normal form; split-prime map cross-checked against generic code at 17², 29²: equal): (195,28) cumulative 2⁶:2048 3²:512 5²:16 7²:8 17:4 37²:2 = local_bf_five.txt exactly; with N = 1 (2³ at 2): 2048, 512, 32, 24, 8, 2 — so 37¹ suffices for exclusion (spec §4 "not available"). Example: (1, 15i, 1+i, −1+i, 1+i) survives 2⁶, excluded at 3² by exhaustion of the 72 primitive pairs mod 9.
 - 01:50 PARI recomputation (`z43/height_z43.py`, 112 s): every term of B, U, B_inf at (809,409), (609,200) agrees to 6 decimals; minimal models, u, r agree; Kodaira/c_p by elllocalred; m = 12, 24 agree; PARI ellheight(G) inside both enclosures; PARI normalisation = lim h(x(2^k G))/4^k.
 - 01:52 Silverman 1990: NOT obtained (AMS PDF: client error through WebFetch; the scispace scan: fractions garbled, as the spec found). CPS preprint fetched by me: Table 1, Prop. 8, Thm 1, Thm 15 as HEIGHT_CONSTANTS.md records them.
@@ -23,7 +23,7 @@ Bottom line. (1) `LOCAL_STEP_SPEC.md`: every repository claim I checked holds (t
 mathematical claim (only the exclusion half is used; reduction modulo `p^N` is sound for every `N`, so no Hensel)
 **holds, with two gaps** (below). Its main open question is answered: **Format A works with masks that already
 exist** — two lines per ratio for the class of `Q_b` at (195,28), (440,279), three or four at (223,167), (719,161)
-— so the Lean target list (`/home/claude/conductor/z43/LEAN_TARGETS_LOCAL_STEP.md`, written 01:45) needs no new
+— so the Lean target list (`<workspace>/z43/LEAN_TARGETS_LOCAL_STEP.md`, written 01:45) needs no new
 checker, mask, normal form or Hensel lemma. (2) `HEIGHT_CONSTANTS.md`: every constant recomputed with PARI agrees;
 Silverman 1990 was **not obtained** (AMS PDF refused, scan garbled), but the bound `B` that needed its unread
 fractions is **implied exactly by Cremona–Prickett–Siksek** (Theorem 15 + Proposition 8 + Table 1, preprint fetched
@@ -185,7 +185,7 @@ Lean's candidate lists: review z43)". `NOTES.md` finding 3, "whether its lines a
 ### CI lines (2 shared cores, `nice -n 10`, `PYTHONDONTWRITEBYTECODE=1`)
 - `python3 -I experiments/research-pairing/nine_ratios_specs/local_step_sizes.py` — 01:55 UTC, 0.44 s, `# matches`.
 - `python3 -I experiments/research-pairing/nine_ratios_specs/height_readoff.py` — 01:55 UTC, 1.69 s, `# matches`.
-- Review scripts in `/home/claude/conductor/z43/` (outputs `*.txt` beside them), 01:56 UTC: `fold4_twin.py` 0.5 s,
+- Review scripts in `<workspace>/z43/` (outputs `*.txt` beside them), 01:56 UTC: `fold4_twin.py` 0.5 s,
   `fold4_min.py` 0.4 s, `cert_data.py` 0.02 s, `degen_check.py` 0.02 s, `vb_check.py` 0.4 s, `five_local.py` 1.9 s,
   `five_split_check.py` 31 s, `height_z43.py` 112 s (PARI), `height_627.py` 0.06 s, `cps_exact.py` 0.06 s.
 

@@ -1,10 +1,10 @@
-> Integrator's note (i19, run 19; an AI model, not read by a person): the report of REFK13, the separate hostile audit of build agent K13's Lean modules `lean_rank/LeanRank/M3Identities.lean`, `M3Finite.lean`, `M3Rank.lean` against the M3-12 paper (posted as aiXiv:2612.00004v1; not in this release), copied unedited from the conductor's reports folder (`reports/refk13.md`, Final of 06:43 UTC 1 December 2026; sha256 0bc8cd9384bf0e16…). Verdict: every one of the 127 Lean statements is true and is about the paper's objects, kernel-checked with standard axioms only; K13's proposed public sentences overstate four things, so the paper and the aiXiv record may say "kernel-checked in Lean" only with its § "Wording, rewritten". Applied by K13 (run 19, commits b6287d7, cad9d33): L1 (`prop62` completed to every row), L2 (stale header), L3 (a non-degenerate control C7 on Γ+), W2 (`table1_ranks` on all seventeen rows), H1 in `ci_new.yml`, P1 (the paper pinned by SHA-256 and aiXiv id in the three headers), its forged claims R1–R12 (in `lean_rank/scripts/M3IdentitiesForge.lean`, 38 in all) and controls P1–P2 (in `M3IdentitiesChecks.lean`); by i19: H1 also in `.github/workflows/lean-ci.yml`, and its rewritten wording in `LEDGER.md` (the row on M3-12's Lean check). Its line numbers refer to K13's tree at 17ee1d9, before those changes. Paths in it (`/home/claude/...`) are the conductor's machine.
+> Integrator's note (i19, run 19; an AI model, not read by a person): the report of REFK13, the separate hostile audit of build agent K13's Lean modules `lean_rank/LeanRank/M3Identities.lean`, `M3Finite.lean`, `M3Rank.lean` against the M3-12 paper (posted as aiXiv:2612.00004v1; not in this release), copied unedited from the conductor's reports folder (`reports/refk13.md`, Final of 06:43 UTC 1 December 2026; sha256 0bc8cd9384bf0e16…). Verdict: every one of the 127 Lean statements is true and is about the paper's objects, kernel-checked with standard axioms only; K13's proposed public sentences overstate four things, so the paper and the aiXiv record may say "kernel-checked in Lean" only with its § "Wording, rewritten". Applied by K13 (run 19, commits b6287d7, cad9d33): L1 (`prop62` completed to every row), L2 (stale header), L3 (a non-degenerate control C7 on Γ+), W2 (`table1_ranks` on all seventeen rows), H1 in `ci_new.yml`, P1 (the paper pinned by SHA-256 and aiXiv id in the three headers), its forged claims R1–R12 (in `lean_rank/scripts/M3IdentitiesForge.lean`, 38 in all) and controls P1–P2 (in `M3IdentitiesChecks.lean`); by i19: H1 also in `.github/workflows/lean-ci.yml`, and its rewritten wording in `LEDGER.md` (the row on M3-12's Lean check). Its line numbers refer to K13's tree at 17ee1d9, before those changes. Paths in it (`<workspace>`) are the conductor's machine.
 
 # REFK13: hostile audit of K13's M3-12 Lean modules against the paper
 
 Written by an AI model (refk13), not read by a person.
 
-Started: Tue Dec  1 06:25:00 UTC 2026. Worktree /home/claude/conductor/refk13_wt (detached at 17ee1d9). Hard stop 18:00 UTC 1 Dec 2026.
+Started: Tue Dec  1 06:25:00 UTC 2026. Worktree <workspace>/refk13_wt (detached at 17ee1d9). Hard stop 18:00 UTC 1 Dec 2026.
 
 ## Log
 - 06:25 read BRIEF_COMMON17, BRIEF_LEAN17, k13.md; worktree created (detached 17ee1d9). Diff vs 272b373:
@@ -19,7 +19,7 @@ Started: Tue Dec  1 06:25:00 UTC 2026. Worktree /home/claude/conductor/refk13_wt
   76 [propext, Quot.sound], 22 [propext]. Forge log read in full: 26 errors at the 26 lines, each a refusal
   (ring/unsolved goals 15, decide-false 6, kernel-rejected decide +kernel 2, norm_num False 3). Peak RSS M3Finite
   3858 MB, M3Identities 3611 MB (near the 4 GB chunking line of BRIEF_LEAN17).
-- 06:33 independent SymPy (my own code, /home/claude/conductor/refk13_scratch/indep1.py, indep2.py):
+- 06:33 independent SymPy (my own code, <workspace>/refk13_scratch/indep1.py, indep2.py):
   (a) at the 8 triple points, o computed in the paper's own coordinates A = l_P/L0, B = l_Q/L0 (not K13's (u,v)):
   o = 2,2,2,2 on E=0 and 1,1,1,1 off it; e = 4 / 3; nu computed DIRECTLY by pulling back to the xi-cover of (R2)
   (least xi-degree of numerator minus that of the denominator form): nu = 4 at all eight. Agrees with K13 and the paper.
@@ -199,7 +199,7 @@ as in §1, and the ± of K_{±1}, C_±, Γ±.
   instance, (p,u) = (1,0)), F21, F22 (arithmetic of a plugged-in formula: 2^(7−5) = 8). None is a broken forge.
 - Gaps K13's forge leaves: Γ+/Γ− mix-ups, transposed cell indices, the ambient space of a cell-line rank, the
   (E, α, β) ordering, certificate coefficients, the centre's exponent in e, finrank of the other √3 rows.
-- Mine, `lean_rank/scripts/RefK13Forge.lean` (worktree /home/claude/conductor/refk13_wt, not committed), R1-R12, each
+- Mine, `lean_rank/scripts/RefK13Forge.lean` (worktree <workspace>/refk13_wt, not committed), R1-R12, each
   checked false in SymPy (refk13_scratch/forgecheck.py) and refused by Lean at exactly its own line (run 46591649052,
   spec `'RefK13Forge:20 23 26 29 32 35 38 41 44 47 50 53'`): R1 Γ−'s tangent at a point of Γ+ (Ñ = −163072 ≠ 0);
   R2 transposed indices in the printed row of L_(1,0); R3 edge-line rank in F₂^𝓘 instead of F₂^{𝓘∖c} (2⁶ ≠ 2⁵);
@@ -293,7 +293,7 @@ integrated, "38 forged variants" (spec `'RefK13Forge:20 23 26 29 32 35 38 41 44 
 Table numbers against the posted aiXiv:2612.00004v1.
 
 ## For the integrator (not done by me)
-- Optional: copy `lean_rank/scripts/RefK13Forge.lean` and `RefK13Checks.lean` from /home/claude/conductor/refk13_wt
+- Optional: copy `lean_rank/scripts/RefK13Forge.lean` and `RefK13Checks.lean` from <workspace>/refk13_wt
   (uncommitted, detached at 17ee1d9) into the tree; ci.yml spec above; checks must compile.
 - ci.yml forge loop: extend the breakage grep with `ambiguous|failed to synthesize|function expected` (H1).
 - M3Finite header: drop the stale "not checked: subgroup of size 2^(r+1) has dimension r+1" (L2); `prop62`: rename or
@@ -306,7 +306,7 @@ Table numbers against the posted aiXiv:2612.00004v1.
   (K13 changed no main-library file: changes.txt lists only lean_rank files and .lean-ci).
 
 ## Final
-Done at 06:43 UTC 1 Dec 2026. Verdict and ranked findings above. Worktree /home/claude/conductor/refk13_wt
+Done at 06:43 UTC 1 Dec 2026. Verdict and ranked findings above. Worktree <workspace>/refk13_wt
 (detached at 17ee1d9; my two scripts and .lean-ci edits uncommitted, nothing committed or pushed except the lean-ci
-branch lean-ci/refk13-1, deleted by the helper). Scratch: /home/claude/conductor/refk13_scratch (indep1.py, indep2.py,
+branch lean-ci/refk13-1, deleted by the helper). Scratch: <workspace>/refk13_scratch (indep1.py, indep2.py,
 forgecheck.py). Builds: lean-ci run 46591649052 (success).

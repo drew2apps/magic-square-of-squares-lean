@@ -1,0 +1,6 @@
+# census-wide: ratios with `3000 < m ≤ 11000` (not counted)
+
+Written by an AI model (i17c, run 17, 30 November 2026), not read by a person. Added in run 17 so that every folder of
+`experiments/` has a README; the files of this folder are unchanged.
+
+**What.** The same pipeline as `census_1000_3000/` for `3000 < m ≤ 9000` (`CENSUS5000.md`, `CENSUS7000.md`, `CENSUS9000.md`) and `9000 < m ≤ 11000` (`CENSUS11000.md`), by the long-running AI session (26–27 November 2026), with the stage outputs (`after_*.json`, the second-descent, rank-0 and Demjanenko–Manin files) and the subfolders `table/` (one table of all 20,682 ratios `1000 < m ≤ 11000` that pass the congruences, with the step that closes each), `lvalue/`, `route/`, `g4k/`, `rank1/`, `hard7k/`, `hard9k/`. Every ratio of the range is excluded under stated conditions (PARI's rank bounds, saturation of generators, some exclusions conditional on a rank being 1); (7735,4968) was left by this pipeline and is excluded in `phantoms_and_survivor_hunt/h7` (tier D). **Tier.** D; not counted. **LEDGER.** Tier D rows "Beyond the census, `1000 < m ≤ 9000`" and "Census table, `1000 < m ≤ 11000`". **CI.** The job `build` compiles the programs; the job `descents` reruns `g4k/`, `rank1/`, `table/` and `lvalue/` in part. The programs' reviews: `reviews/review_x3.md`, `review_x4.md` (scripts in `reviews/checks/x3/`, `x4/`).

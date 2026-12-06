@@ -4,7 +4,7 @@ Written by an AI model (z52), not read by a person.
 
 A hostile review by an AI agent that took no part in the work, then integration into the run-17 tree (branch
 `run17_z52`, from `acb9cec`). Hard stop 08:00 UTC, 30 November 2026. The programs and outputs are in
-`experiments/referee_z52/`; the scratch work was in `/home/claude/z52work/` (outside the tree).
+`experiments/referee_z52/`; the scratch work was in `<workspace>/` (outside the tree).
 
 **Input** (untrusted): `round20_checkpoint.patch` (sha256 `d42200db473808dbcfc0427091977041064c0543c4a1ceef836c57565c93f244`,
 against main `1389045`), `NOTE_FOR_CONDUCTOR_R20.md` (`19a921cb…d160`), `ci_run.txt` (`85d8f827…7dfe`). The patch touches
@@ -128,7 +128,7 @@ and every bad prime.
   are wildcards, so the surviving set can only be too large.
 - **Against `indep_class.txt`** (`z52_l12_compare.py`): the same two tuples, literally, at all three ratios, and the same
   count after every prime where it changes.
-- **Against the Lean certificates** of the run-17 builders: K5's `CensusLocalStep5At719.lean` (`/home/claude/conductor/int17_k5`)
+- **Against the Lean certificates** of the run-17 builders: K5's `CensusLocalStep5At719.lean` (`<workspace>/int17_k5`)
   and K6's `CensusLocalStep5At991.lean` (`int17_k6`) leave the boxes `(719,161,2,1,2)`, `(322,1438,1,1,2)` and
   `(991,263,2,2,1)`, `(526,1982,1,2,1)` (positive-integer classes of the Lean pairs `P0, P8, P4, PL, PU`). With
   `PL = (1+i)·conj(γL)` and `PU = (1+i)·γU` (checked by sympy) and `P0 = α0`, `P8 = α8`, `P4 = γ4`, L12's survivors map to

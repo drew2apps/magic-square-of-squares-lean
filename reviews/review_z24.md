@@ -9,7 +9,7 @@ Scope: experiments/research-pairing/xexc_geometry/ and xexc_prior_art/ (round 7,
 ## 1. Re-runs (05:50 UTC)
 
 Read each script first: they only print (no file writes; `sys.path` gets only their own folder `xexc_geometry/`).
-Ran from the worktree root with `nice python3 -I`, output to `/home/claude/conductor/z24/*.out`:
+Ran from the worktree root with `nice python3 -I`, output to `<workspace>/z24/*.out`:
 
 | script | time here | diff against committed .txt | last line |
 |---|---|---|---|
@@ -21,7 +21,7 @@ No `FAIL` line in any output. PARI 2.17.4 here (CI's version).
 
 ## 2. Independent recomputation of the branch data and invariants (06:04 UTC)
 
-`/home/claude/conductor/z24/indep.py` (1.8 s), written from the prose of `XEXC_GEOMETRY.md` before reading
+`<workspace>/z24/indep.py` (1.8 s), written from the prose of `XEXC_GEOMETRY.md` before reading
 `xg_common.py`'s point code: the twelve forms over `Z[i]` in `(m,n,u,v)`, exact resultants and discriminants over
 `Q(i)` (sympy `QQ_I`) for all 66 pairs, exact gcds for common points of three curves; points then located at 60
 digits only to attach labels, and every pair count of the numerical list is asserted equal to the exact count.
@@ -192,7 +192,7 @@ only the Pardini argument was made (no gcd test). [nit]
 
 All web reading below is through the same summarising reader the sub-agent used (WebFetch); it is a second
 reading, not a page-by-page one. The Kepler71 repository was cloned read-only into
-`/home/claude/conductor/z24/ext/kepler71` (commit `d18639c2982c981bdf66e9d1c82034b369668aef`, 26 September 2026,
+`<workspace>/z24/ext/kepler71` (commit `d18639c2982c981bdf66e9d1c82034b369668aef`, 26 September 2026,
 the same commit as `PRIOR_ART.md`) and grepped; nothing in it was executed.
 
 Confirmed:

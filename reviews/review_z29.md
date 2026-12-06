@@ -3,8 +3,8 @@ Written by an AI model (z29), not read by a person.
 # Review z29: good_prime_mechanism (Proposition N, good-prime model, Theorem E over Z)
 
 Started: Sat Nov 28 14:59:45 UTC 2026
-Scope: /home/claude/conductor/int14/experiments/research-pairing/good_prime_mechanism/ and ROUND8_NOTES_2026-11-27.md §2.
-Scratch: /home/claude/conductor/z29/
+Scope: <workspace>/int14/experiments/research-pairing/good_prime_mechanism/ and ROUND8_NOTES_2026-11-27.md §2.
+Scratch: <workspace>/z29/
 
 ## Log (entries in order; started 14:59:45 UTC, the first eleven entries written by 15:25 UTC)
 - Read BRIEF_COMMON14, ROUND8 §2, GOOD_PRIME.md, NOTES.md, THEOREM_E_LEAN_READY.md, PAIRING_CONJECTURE.md C2 (the original Theorem E), z23 §1.
@@ -164,7 +164,7 @@ python3 -I -B experiments/research-pairing/good_prime_mechanism/good_model.py   
 python3 -I -B experiments/research-pairing/good_prime_mechanism/theorem_e.py t2b  # 41.8 s
 python3 -I -B experiments/research-pairing/good_prime_mechanism/theorem_e.py t2a  # 166 s (long jobs only)
 ```
-If z29's checks are committed (as `experiments/referee_z29/`; the scripts use absolute paths `/home/claude/conductor/z29` and `/home/claude/conductor/int14`, to be replaced by paths relative to the file), each ends with `# matches`:
+If z29's checks are committed (as `experiments/referee_z29/`; the scripts use absolute paths `<workspace>/z29` and `<workspace>/int14`, to be replaced by paths relative to the file), each ends with `# matches`:
 ```
 python3 -I -B experiments/referee_z29/propN_check.py          # 4.4 s  Prop N (a) at 80 ratios, own exact test; kills above 61
 python3 -I -B experiments/referee_z29/klein_check.py          # 0.4 s  identities of §2.2, s_p and Klein invariance at 6 primes

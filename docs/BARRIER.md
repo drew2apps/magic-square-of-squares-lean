@@ -1,6 +1,6 @@
 # Why no local test can exclude a ratio of the two degenerate types
 
-Written by an AI model on 25 November 2026 (UTC), after an outside review that Drew passed on (its author is not
+Written by an AI model on 25 November 2026 (UTC), after an outside review that the owner passed on (its author is not
 recorded here). Read by nobody. Elementary; the facts
 are classical, and the repository already says that "no congruence can help" for these ratios. What this file
 adds is the consequence for two methods suggested by that review: a Brauer–Manin obstruction and a sieve with
@@ -29,7 +29,7 @@ Each is a cyclic arrangement of three squares in arithmetic progression (`(m −
 point has `b + d = h + f = 0`: it is a rational point of `C(m : n)`, not a square of ratio `m : n` in the sense of
 Theorem 7 of `CLASS.md`. ∎
 
-`scripts/degenerate_squares.py` builds the square for every such ratio with `m ≤ 1000` and checks exactly the
+`scripts/census/degenerate_squares.py` builds the square for every such ratio with `m ≤ 1000` and checks exactly the
 eight line sums, the nine squares and the four equations above: 179 of the first type and 127 of the
 second, the 306 pairs that Theorem 7 of `CLASS.md` leaves, no failure (`degenerate_squares.txt`, compared in the CI job `quick`).
 
@@ -54,7 +54,7 @@ This does not touch the ratios that are not of the two types (Theorem 7 of `CLAS
 ## Why the curves of `F0·F8·GL` close no twice-square ratio
 
 `check_sigma.py` reports that none of the 127 ratios to 1000 with `m² + n²` twice a square is closed by its own
-curves `E⁺`, `E⁻`. The reason is computed with exact rationals in `scripts/g1_full/sigma_twice.py` (output
+curves `E⁺`, `E⁻`. The reason is computed with exact rationals in `scripts/census/g1_full/sigma_twice.py` (output
 `sigma_twice.txt`): on both curves of every one of the 127, the point with `z = ±2` (from `t = ±1`, which exists for
 every ratio) and the point `X = 0` (from `t = 0`, which exists exactly when `2(m² + n²)` is a square) are
 independent, so both curves have rank at least 2 and Demjanenko–Manin with one generator cannot apply. That

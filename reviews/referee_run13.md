@@ -4,7 +4,7 @@ Written by an AI model (referee_run13), not read by a person.
 
 Started Sat Nov 28 08:38:28 UTC 2026
 
-Scope: `git -C int13 diff 90161ee run13` (run13 = 5f81f3d). Scratch: /home/claude/conductor/referee_run13/.
+Scope: `git -C int13 diff 90161ee run13` (run13 = 5f81f3d). Scratch: <workspace>/referee_run13/.
 Ignored as instructed: scripts/audit_*.txt, scripts/declared_theorems.txt, MANIFEST.sha256.
 
 ## 1. Progress log

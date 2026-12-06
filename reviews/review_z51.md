@@ -1,4 +1,4 @@
-> Integrator's note (I16c, run 16): scripts and outputs in `experiments/referee_z51/`, copied flat (the scripts find the repository from their own path when their folder sits in `experiments/`; their fallback paths under `/home/claude/conductor/` and those of `final_runs.sh`, `l8/run.sh` are the reviewer's working copies, a record); the compiled binaries `l8/hgfix_k1` and `hc1/hgm_sweep` are not committed. The `xf7/`, `r223/`, `fixes/`, `goal4/` scripts named below are `rootno.py`, `check223.py`, `check_applied_nf.py`, `reconcile.py` there. In `check223.py`, `check_applied_nf.py`, `reconcile.py` the integrator changed `_H.parents[1] / 'research-pairing'` to `_H.parent / 'research-pairing'` (the flat copy sits in `experiments/`; outputs then equal to the committed ones). Written by an AI model, not read by a person.
+> Integrator's note (I16c, run 16): scripts and outputs in `experiments/referee_z51/`, copied flat (the scripts find the repository from their own path when their folder sits in `experiments/`; their fallback paths under `<workspace>/` and those of `final_runs.sh`, `l8/run.sh` are the reviewer's working copies, a record); the compiled binaries `l8/hgfix_k1` and `hc1/hgm_sweep` are not committed. The `xf7/`, `r223/`, `fixes/`, `goal4/` scripts named below are `rootno.py`, `check223.py`, `check_applied_nf.py`, `reconcile.py` there. In `check223.py`, `check_applied_nf.py`, `reconcile.py` the integrator changed `_H.parents[1] / 'research-pairing'` to `_H.parent / 'research-pairing'` (the flat copy sits in `experiments/`; outputs then equal to the committed ones). Written by an AI model, not read by a person.
 
 Written by an AI model (z51), not read by a person.
 
@@ -10,7 +10,7 @@ Started: Sun Nov 29 18:49:17 UTC 2026. Hard stop 23:30 UTC.
 - 18:49 read briefs; starting with tree layout.
 - 18:52 task 6: cmp of the untrusted rerun outputs (`r18cp2/runs/l8/rerun1e9/`) with the committed sweeps: both identical. Read `hgfix_k1.c`, `hc2_indep.py`, `hc2_rerun.py`: a port of the same algorithm (same steps, shapes, counters), new code. Started my own full rerun to 1e9 from the source (my build, my temp dir).
 - 18:55 tasks 3/4: read NINE_RATIOS.md, NR_LEMMA.md, X9 report and LEANABLE_ROUTES.md. Goal-4 numbers reconcile (X9 counts a square-type ratio only through a partner inside the list; the research goes to members beyond m = 3000). Details below.
-- 18:57 task 6: my own rerun from the committed source (`hgfix_k1.c` built here with gcc 13.3.0, `hc2_indep.py`, `hc2_rerun.py`; `/home/claude/conductor/z51/l8/run.sh`): 0–1e8 in 26 s, 1e8–1e9 in 219 s; `cmp` with `sweep_0_1e8.txt` and `sweep_1e8_1e9.txt`: both identical; 0 primes deferred. 
+- 18:57 task 6: my own rerun from the committed source (`hgfix_k1.c` built here with gcc 13.3.0, `hc2_indep.py`, `hc2_rerun.py`; `<workspace>/z51/l8/run.sh`): 0–1e8 in 26 s, 1e8–1e9 in 219 s; `cmp` with `sweep_0_1e8.txt` and `sweep_1e8_1e9.txt`: both identical; 0 primes deferred. 
 - 18:57 task 1 started: `p_vs_xf.py 700 200` (all prime triples r < 700, both summands, PARI ellrank on all, exact pairing of rank_second.py on 200 per side at k = 5 mod 8, 50 per side at k = 1 mod 8).
 - 19:00 task 5: `fixes/check_applied_nf.py`: the normal_form applied in pub16 (R14, z41) = the round-14 patch = elim7.normal_form on 428 of 428 patterns (no 2a support has n = 0, the only place where the two codes could differ). `patch --dry-run` of `normal_form.patch` on pub16's file: hunk FAILS (superseded). Errata 3 (z41 R9, R10), 4 (z47 R7), 5 (z47 R1: 194), 7 (z48: 1.22) are already in pub16.
 - 19:03 task 3: L4's `CensusLocalStep.lean` and K2's `NoMSS195Final.lean` are in `int16_lean`/`int16_k2` (I16b merges), not in pub16 at 9686c1a. L4 gives the class of `Vb = v⁴Q_b(−iu/v)`, `Q_b = L1L3L5L6`, from four-form boxes plus the norm `u² + v²` at 195, 440, 223, 719 only.
@@ -314,7 +314,7 @@ and `N(f) ≤ 4M²` (unsigned 64 bit) hold to about `2.1·10⁹` (review z51)."
 | Row "X8, Theorem P": append "review z51: equal to research round 14's XF-4 on all 1,189 prime-triple curves `r < 700` in the pairing case (605 with `k ≡ 5 (mod 8)`), PARI 1,189/1,189, exact pairing 497/500 (3 refused at the real place); the 'possible disagreement' of round 14 at `k ≡ 5 (mod 8)` does not occur" | | z51 `p_vs_xf.py` |
 | Row "(HC2)": R9 above | | |
 
-## CI lines (if `/home/claude/conductor/z51/` is copied flat to `experiments/referee_z51/`; the scripts find the repository from their own path)
+## CI lines (if `<workspace>/z51/` is copied flat to `experiments/referee_z51/`; the scripts find the repository from their own path)
 
 ```
 python3 -I experiments/referee_z51/p_vs_xf.py 60 3            # 4.8 s; P vs XF-4 vs PARI vs rank_second.py; exits 1 on a difference
@@ -332,7 +332,7 @@ Full runs (not for CI; `final_runs.sh`, `final_runs.log`, all exit 0): `p_vs_xf.
 rerun to 10⁹ and the two `cmp`) and `hgm_sweep 52000000 53000000 | cmp` with the untrusted block (10 min). L8's own
 CI lines (NOTES_L8.md) pass as written: build 0.9 s, 0.9 s, 13.6 s, 3.3 s.
 
-## Files (all in `/home/claude/conductor/z51/`; every script and output starts "Written by an AI model (z51)")
+## Files (all in `<workspace>/z51/`; every script and output starts "Written by an AI model (z51)")
 
 `p_vs_xf.py` → `p_vs_xf_700.txt`, `p_vs_xf_rows_700.jsonl`; `p_random.py` → `p_random_1000_4000.txt`,
 `p_random_10000_30000.txt`; `xf8_union.py` → `xf8_union_30000.txt`, `xf8_union_rows_30000.jsonl`; `l_laws.py` →

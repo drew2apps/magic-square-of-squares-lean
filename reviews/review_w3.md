@@ -97,7 +97,7 @@ The wrong normalisation is in run 3, not here: RankZeroCensus.lean:10 says `Y = 
 found it and proposes the fix (w3.md:21, :106). NIT (pre-existing).
 
 **P3 torsion (:61-121, per-pair blocks).** Stoll's lemma (EllipticCurves/ReductionAtPrime.lean:365, rev 2164fb5,
-read in /home/claude/ext/EllipticCurves) needs: an integral model W₀ with `hE : W₀.map = E`, good reduction as the
+read in <workspace>/EllipticCurves) needs: an integral model W₀ with `hE : W₀.map = E`, good reduction as the
 instance `[(redCurve v W₀).IsElliptic]`, `[E.IsElliptic]`, `[CharZero K]`, p prime, `(p) ∈ v`, `(p) ∉ v^(p−1)`
 (ramification e ≤ p−2), P torsion, red P = 0 ⇒ P = 0. `red_injective` (:80-92) supplies exactly these: W₀ a b =
 [0, a+b, 0, ab, 0] with `map_W₀`; good reduction from `redCurve_isElliptic` (11 ∤ 16(ab(a−b))², by `norm_num`;
@@ -174,7 +174,7 @@ w3.md:185-186 "Hypotheses are satisfiable …, so nothing is vacuous": overstate
 
 ### 01:25 Close
 Reviewer artefacts outside the repo: /tmp/rw3/check.py, /tmp/rw3/pts.py (PARI), /tmp/rw3/gen/cc.lean (regenerated
-file), and the reviewer compile file /Users/drew/rh-replay/mss/slices/w3/lean_rank/scripts/ReviewW3.lean (Mac slice,
-not in the git worktree; can be deleted). The worktree /home/claude/conductor/w3 was not modified (git status clean).
+file), and the reviewer compile file <workspace>/slices/w3/lean_rank/scripts/ReviewW3.lean (Mac slice,
+not in the git worktree; can be deleted). The worktree <workspace>/w3 was not modified (git status clean).
 Extra worked example for NIT (b): at 12:5 the degenerate square with roots 13 17 7 / 7 13 17 / 17 −7 13
 (entries 169 289 49 / 49 169 289 / 289 49 169, sum 507) has (b+d):(h+f) = 24:10 = 12:5 with h+f ≠ 0, b ≠ d, b = f.

@@ -4,7 +4,7 @@ Written by an AI model (z27), not read by a person.
 
 Started: Sat Nov 28 14:59:49 UTC 2026
 
-## 0. Reruns of the bundle's fast scripts (copies in /home/claude/conductor/z27/bundle/, `nice -n 10 python3 -I -B`)
+## 0. Reruns of the bundle's fast scripts (copies in <workspace>/z27/bundle/, `nice -n 10 python3 -I -B`)
 
 Read each script first (all only print; s2_* insert their own folder into sys.path for `s2lib`; `-B` used so no
 `__pycache__` is written). Every output is byte-identical to the committed `.txt`, each ends `# matches`:
@@ -62,7 +62,7 @@ which R1 does not state. R1 is more elementary to formalise (integer valuations,
 coefficient is a sum of ≤ 3 signs, too small to be divisible by a split prime). So: **S1 = Lemma R1 + the rank-one
 generalisation**; SUNIT_R1.md must cite R1 (text in §7).
 
-## 2. Independent computations (own code from the prose; scratch /home/claude/conductor/z27/)
+## 2. Independent computations (own code from the prose; scratch <workspace>/z27/)
 
 - `indep_two_primes.py` → `indep_two_primes.txt` (173 s, ends `# matches`). Deviation sets `X = {x > 0 : e² ± x squares}`
   by three methods: (A) Gaussian factorisation; (B) without the Gaussian primes of `p, q`: every representation of
@@ -479,4 +479,4 @@ reduces to σ⁴ = ±(π⁸ + π̄⁸ − sπ²π̄⁶)/δ, δ ∈ {1, 3} (new h
 has a sign slip. Independent exact checks: 22,155 `pq` (q < 3000), 1,892 `p²q` (< 500), 126 `p^k`, 990 `p^kq^l`, by
 Gaussian factorisation, Cornacchia and brute force: 0 relations; consistent with L4's runs. All bundle scripts
 rerun byte-identical. Prior art: nothing beyond kmath417 (outline, nine squares, ≤ 4 representations) and R1.
-Scratch: /home/claude/conductor/z27/.
+Scratch: <workspace>/z27/.

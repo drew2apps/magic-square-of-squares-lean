@@ -7,7 +7,7 @@ Written by an AI model (REFG1E), not read by a person.
 Started: Wed Dec  2 15:35:05 UTC 2026
 
 ## Log
-- 15:35 Read brief_refg1e.md and BRIEF_COMMON20.md. Scratch /home/claude/conductor/refg1e (git init).
+- 15:35 Read brief_refg1e.md and BRIEF_COMMON20.md. Scratch <workspace>/refg1e (git init).
 - 15:35 Read G1E.md at HEAD 4a5286b (dae7f54 + symbolic-check output only; G1E.md unchanged since dae7f54: yes).
 - 15:43 Read CONTRACTED_LOCUS.md (G1Z-1..7), REF17 plan line, tensor file format (round 17 ts_new24_exact.py header: Q_k keys "i,j" = x^i y^j, A_k = W_k Q_k, N = sum A_k u^(24-k)). First pass over the logic of G1E.md sec. 3, 5, 6 done in my head; notes to follow. Writing own code rk.py (python-flint, own algorithms: per-b valuation for Newton polygons, flint bivariate resultant mod p).
 - 15:45 rk.py written from prose. Decoding checks: total degree 78, y-degree 64, N(x,x,1)=0 for all 9. My minors on y=7x+3 with my reading of G1E's C_j (Random(20261202), randint(-9,9), 3 x 9 x 3 row-major) give the same M_j(3/7,11/13) as G1E's p6 log (prefix/suffix of 3 rationals of ~450 digits): convention confirmed. Minors 5 s.
@@ -26,7 +26,7 @@ Restatements (every hypothesis), with my verdicts. Notation as G1E.md sec. 1.
   finding S1), let C be an irreducible curve of geometric genus g <= 1 on V~. Then pi(C) is a point or one of the 13
   special lines; hence g = 1 => C is one of the 16 curves over E = 0, g = 0 => exceptional or one of the 128 conics.
   Rests on P1 (cited), P2, Lemma GL (+ R, E, S, D), G1E-V, P5. Verdict: **holds with gaps** (S1, S2; P1 cited).
-- **P1.** pp_1..pp_9 of new24_exact.json (sha256 5f7b4a7c...; identical in all 18 copies under /home/claude/conductor;
+- **P1.** pp_1..pp_9 of new24_exact.json (sha256 5f7b4a7c...; identical in all 18 copies under <workspace>;
   the file G1C's check_more.py and round 17's ts_new24_exact.py read) are regular symmetric 24-differentials on V~.
   Cited, not re-checked by G1E or by me. G1C's check_more.txt: every pp_* item True, negative control fails. The
   check is complete in codimension 1 (poles can only lie over the nine cell lines, the line at infinity and the
@@ -239,6 +239,6 @@ lines).
 library access, Bremner and Clark not searched); I did not re-run G1E's own scripts or its symbolic check (I
 replaced them by my own code); Lemma E's reference not looked up.
 
-Files: /home/claude/conductor/refg1e/ (rk.py library; t1 match of minors, t2 line certificate, t3 specialisation
+Files: <workspace>/refg1e/ (rk.py library; t1 match of minors, t2 line certificate, t3 specialisation
 comparison, t4 attacks, t5 check of G1E's data, t6 rank controls, t7 route-(a) replication, p5.py; outputs in out/:
 run_lines*.log, spec_cmp.jsonl, run_attacks.log, myspec/). Report: this file.

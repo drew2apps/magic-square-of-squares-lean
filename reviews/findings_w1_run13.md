@@ -41,13 +41,13 @@ All outputs identical to the committed files (diff empty or `# matches`): indep_
 magma_second_ranks.json 4.0 s; rank0_ct.py + --negative 7.4 s; lball_exact.py --all 62.9 s; exact_last_pair.py 9.6 s;
 --negative 225 s; tuple_descent.py magic 627,364 0.9 s; gauss_descent.py --pmax=200 on the nine 237 s (the nine lines
 of gauss_descent_157.txt); tuple_descent.py batch on the nine 1.7 s (the nine lines of tuple_123.txt); indep_rank.py
---selftest 1.2 s. Log: /home/claude/conductor/w1_r13/timing.log. The __pycache__ folders these runs created in the
+--selftest 1.2 s. Log: <workspace>/w1_r13/timing.log. The __pycache__ folders these runs created in the
 worktree were removed; git status shows only audit/. Bundle scripts were not run by me (z18, z21 run them).
 
 ## Deliverables (05:30 UTC)
-- /home/claude/conductor/int13_w1/audit/SECOND_DESCENT_SHEET.md (86 lines) and audit/THEOREM_A_SHEET.md (67 lines),
+- <workspace>/int13_w1/audit/SECOND_DESCENT_SHEET.md (86 lines) and audit/THEOREM_A_SHEET.md (67 lines),
   committed on run13_w1 as 71b48f1 ([skip ci]); nothing else in the worktree changed.
-- /home/claude/conductor/reports/w1_census_proposal.md (for the conductor): the nine ratios (what closes each,
+- <workspace>/reports/w1_census_proposal.md (for the conductor): the nine ratios (what closes each,
   weakest link, pending), what a count would and would not mean, options 0, 1, 1', 2 with exact LEDGER, README and
   CITATION.cff wording, knock-on edits, and the small fixes.
 - More [nit]s found: LAST_PAIR.md:25 states the partner step for (991,263) without t != 1 (partner_forms_half needs
@@ -60,7 +60,7 @@ worktree were removed; git status shows only audit/. Bundle scripts were not run
 - Committed on run13_w1 (local only, not pushed): 72675ee "run 13 (W1): checking sheets for the nine open ratios,
   audit/ (no count changes) [skip ci]" (amended from 71b48f1 after a proofreading pass); two new files only:
   audit/SECOND_DESCENT_SHEET.md (86 lines; asked: at most ~80) and audit/THEOREM_A_SHEET.md (66 lines; asked: ~60).
-- Conductor file: /home/claude/conductor/reports/w1_census_proposal.md (not in the repository).
+- Conductor file: <workspace>/reports/w1_census_proposal.md (not in the repository).
 - The sheets mark r12a (z21), r12e and theta4_440_279 (z18) "under review"; r12a addresses item 1 of the chain's
   "What a reader has to check", the two Theta_4 computations item 3 for (440,279)/(719,161). z21's interim verdict on
   r12a is "holds"; z18 has no verdict yet (interim: deduction holds; a gap in r12e's orientation closed by a written

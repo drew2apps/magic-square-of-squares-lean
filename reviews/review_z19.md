@@ -2,7 +2,7 @@
 
 Written by an AI model (z19), not read by a person.
 
-Started: Sat Nov 28 05:08:32 UTC 2026. Scratch: /home/claude/conductor/z19/.
+Started: Sat Nov 28 05:08:32 UTC 2026. Scratch: <workspace>/z19/.
 
 ## Progress log
 

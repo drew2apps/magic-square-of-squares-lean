@@ -13,7 +13,7 @@ Started: Sat Nov 28 05:42:26 UTC 2026
   symbolic check below.
 - Theorem E proof (i)-(iv) read line by line before running anything; my own derivation of each local law agrees with
   the note (details in the section "Theorem E" below).
-- 05:55 Own code (scratch /home/claude/conductor/z23/, sympy only, no repository code): `z23lib.py` (Cand from my
+- 05:55 Own code (scratch <workspace>/z23/, sympy only, no repository code): `z23lib.py` (Cand from my
   derivation, partner, tuple of a point by Lemma S1), `z23_exc.py`, `z23_local.py` (+ self-test), `z23_g.py`
   (tier A from modp_classes.txt as data, my own Hilbert symbol, S' and Theta from note4 s4 formula (3)),
   `z23_cmp.py` (per-ratio comparison with famlib).
@@ -406,7 +406,7 @@ Bundle (from the repository root):
     python3 -I experiments/research-pairing/pairing_conjecture/leftover.py        #  28 s
     python3 -I experiments/research-pairing/pairing_conjecture/family_counts.py   #  70 s
     python3 -I experiments/research-pairing/pairing_conjecture/family_verify.py   # 212 s (job `research` or `descents`)
-Mine (to be committed as `experiments/referee_z23/` from /home/claude/conductor/z23/; paths are relative to that folder
+Mine (to be committed as `experiments/referee_z23/` from <workspace>/z23/; paths are relative to that folder
 (REPO = `../..`, or the environment variable `Z23_REPO`); `passers_5000.txt` is written by z23_g.py; do not commit the
 binaries brute3, brute4 or the *_s2.txt / brute*.txt outputs unless wanted):
     python3 -I experiments/referee_z23/z23_sym.py              #  2 s  symbolic identities (s0, Lemma C1)
@@ -493,4 +493,4 @@ trivial twist" must include the twist by 2.
 only); Theorem F's proof; Part B (Stoll, torsor, B5 beyond arithmetic); the Lean statements are not type-checked (no
 Lean in this container).
 
-Scratch: /home/claude/conductor/z23/ (z23lib.py, z23_*.py, brute3.c, brute4.c; outputs *.txt).
+Scratch: <workspace>/z23/ (z23lib.py, z23_*.py, brute3.c, brute4.c; outputs *.txt).

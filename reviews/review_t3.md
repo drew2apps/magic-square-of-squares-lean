@@ -1,7 +1,7 @@
 # review_t3 — hostile referee of `sess_t3` (TwoDescentMap / TwoDescentCertificates)
 
 Written by an AI model (reviewer, did not write the code); not read by a person. Worktree
-`/home/claude/conductor/t3`, head 684f663, base 8214be3. Scratch under `/tmp/rev_t3/`.
+`<workspace>/t3`, head 684f663, base 8214be3. Scratch under `/tmp/rev_t3/`.
 
 ## Log
 

@@ -1,3 +1,6 @@
+> **A snapshot of release 0.8.5 (4 December 2026).** Tiers have changed since (Lemma F, for example, is tier C since
+> 0.9.0): for the current tier of every result see [LEDGER.md](../LEDGER.md). (Note added in 0.9.0 after the deep review DR26.)
+
 # Magic squares of squares: past the wall
 
 Written by an AI model (the conductor of the research sessions), 4 December 2026 (UTC); not read by a person. A
@@ -12,13 +15,13 @@ rational point was determined, not only shown finite.
 repository: the closures of all six hard rows of the extended census, the law that primes ≡ 5 mod 8 divide m² + n²
 to an even power (the Lean theorem `IsMSS.edge_norm`), the quotient multiplicities with the two-map
 Demjanenko–Manin closures (Result 4 of `docs/G1_FULL_SYSTEM.md`), and the partner map (`CensusPartners`). Before
-new work, search `docs/RESULTS_INDEX.md` (`scripts/find_result.py`), `NOVELTY.md`, `LEDGER.md` and
+new work, search `docs/RESULTS_INDEX.md` (`scripts/tools/find_result.py`), `NOVELTY.md`, `LEDGER.md` and
 `docs/LEAN_THEOREMS.md`.
 
 ## Where we stand
 
-The curves of genus 0 and 1 on the surface are classified (both at tier C), and the arithmetic is settled one edge
-ratio at a time for m ≤ 1000 (counted) and, at tier D and with the conditions the extended census states, beyond. What remains is to show that the surface's rational points are not dense, which no known
+The curves of genus 0 and 1 on the surface are classified (both at tier C), and the arithmetic is closed one edge
+ratio at a time for m ≤ 1000 (counted; 192 of the 425 closures are tier B) and, at tier D and with the conditions the extended census states, beyond. What remains is to show that the surface's rational points are not dense, which no known
 method does for a surface like this one.
 
 Every 3×3 magic square of squares is a rational point on **Ṽ**, the minimal resolution of a surface V ⊂ ℙ⁸ cut out
@@ -29,18 +32,18 @@ where an entry vanishes. Ṽ is of general type and simply connected, with q = 0
 | Result | What it says | Status |
 | --- | --- | --- |
 | Census, m ≤ 1000 | All 425 edge ratios closed: 233 with a Lean proof, 192 by computation | Counted (tiers A, B) |
-| Extended census | 21,598 rows (every ratio with 1000 < m ≤ 11000 that passes the congruences, and the two degenerate types to m = 14000), each with a computed closure; a few rest on one program, a numerical L-value or an assumed rank 1 (`experiments/census-extended/README.md`). The six rows left open in the table are closed elsewhere: three by X9's second descent at twice-square partner ratios, three by H7's g4·K step or through a partner. The moonshot's route gives second closures for three of them ((12201, 7360), (13348, 3795), and (12204, 9853), the last conditional on a rank bound from one Magma command); its mirror lemma gives the fourth, (12703, 2767), only the partner closure already in the table | Tier D, not counted |
-| Genus 0 (M3-12) | The only rational curves on Ṽ are the 256 exceptional curves and the 128 conics | Tier C (since 0.8.0) |
-| Genus 1 (G1E) | The 16 centre curves are the only curves of genus 1 | New in 0.8.5 (`experiments/genus1_classification/`); tier C (`LEDGER.md`, "Genus 1, the classification"; two separate AI reviews, REFG1E and REV25-A; no person has read it). Route (a) uses no bound on curve degree; the 1,977-line route (given Miyaoka's Remark G) was run in full, every certificate audited, a separate implementation agreeing on 20 lines |
+| Extended census | 21,598 rows (every ratio with 1000 < m ≤ 11000 that passes the congruences, and the two degenerate types to m = 14000), each with a computed closure; a few rest on one program, a numerical L-value or an assumed rank 1 (`experiments/census_extended/extended_table/README.md`). The six rows left open in the table are closed elsewhere: three by X9's second descent at twice-square partner ratios, three by H7's g4·K step or through a partner. The moonshot's route gives second closures for three of them ((12201, 7360), (13348, 3795), and (12204, 9853), the last conditional on a rank bound from one Magma command); its mirror lemma gives the fourth, (12703, 2767), only the partner closure already in the table | Tier D, not counted |
+| Genus 0 (M3-12) | The only curves of geometric genus 0 on Ṽ are the 256 exceptional curves and the 128 conics | Tier C (since 0.8.0) |
+| Genus 1 (G1E) | The 16 centre curves are the only curves of genus 1 | New in 0.8.5 (`experiments/curves_on_the_surface/genus1_classification/`); tier C (`LEDGER.md`, "Genus 1, the classification"; two separate AI reviews, REFG1E and REV25-A; no person has read it). Route (a) uses no bound on curve degree; the 1,977-line route (given Miyaoka's Remark G) was run in full, every certificate audited, a separate implementation agreeing on 20 lines |
 | No families | Every curve on Ṽ carries only finitely many magic squares of nine distinct squares (the two classifications and Faltings) | Tier C (given Faltings): follows from G1E (tier C), M3-12 (tier C) or G1E-12, and Faltings |
 | Conditional finiteness (C1) | Bombieri–Lang for Ṽ implies finitely many magic squares of nine distinct squares up to scaling | Tier C as an implication (from G1E); conditional on Bombieri–Lang |
-| Genus 2 (G2, stopped 4 Dec) | A curve of genus 2 on Ṽ would lie over a plane curve of degree 8 to 292 and meet an exceptional curve | Tier D, in progress, not a theorem (`experiments/genus2/`). Degree 8: 47 of 81 configurations excluded exactly over ℚ, 22 modulo a prime only, 12 open. No curve of genus 2, 3 or 4 was found |
-| Fibre arithmetic (Lemma F, Lemma P) | Each fibre's Jacobian splits into elliptic and genus-2 pieces with forced multiplicities; the mirror map is a ℚ-automorphism | Tier D (`experiments/research-pairing/moonshot_ms/`). Extends Result 4 of `docs/G1_FULL_SYSTEM.md` (multiplicities, two-map closures) and `CensusPartners` (the partner map). New: the full 20-class decomposition and the generic ranks of eleven of the 16 elliptic classes (4 classes rank 0, 12 rank 1 in all; those of E_08, E_LU, E_0L, E_04, E_L4 were already in the repository: `XEXC_GEOMETRY.md` §3, `EMIX_RANK.md`, REV25-C); the 16 elliptic classes have non-constant j-invariants |
+| Genus 2 (G2, stopped 4 Dec) | A curve of genus 2 on Ṽ would lie over a plane curve of degree 8 to 292 and meet an exceptional curve | Tier D, partial; stopped on 4 December 2026, not a theorem (`experiments/curves_on_the_surface/genus2/`). Degree 8: 47 of 81 configurations excluded exactly over ℚ, 22 modulo a prime only, 12 open. No curve of genus 2, 3 or 4 was found |
+| Fibre arithmetic (Lemma F, Lemma P) | Each fibre's Jacobian splits into elliptic and genus-2 pieces with forced multiplicities; the mirror map is a ℚ-automorphism | Tier D (`experiments/fibre_arithmetic_and_selmer/moonshot_arithmetic/`). Extends Result 4 of `docs/G1_FULL_SYSTEM.md` (multiplicities, two-map closures) and `CensusPartners` (the partner map). The full 20-class decomposition and the generic ranks of eleven of the 16 elliptic classes (4 classes rank 0, 12 rank 1 in all; those of E_08, E_LU, E_0L, E_04, E_L4 were already in the repository: `XEXC_GEOMETRY.md` §3, `EMIX_RANK.md`, REV25-C); the 16 elliptic classes have non-constant j-invariants |
 | Density bound | Ratios with a solution of height ≤ X: O(X²/√log X) | Tier D; a special case of Loughran–Smeets 2016, Thm 1.2 (called "Theorem D" in the moonshot notes; not the repository's Theorem D). Its local law is `IsMSS.edge_norm` (Result 1b), and density zero itself was already argued in Result 1b; the rate is the addition |
 
-**The wall.** A proof that no magic square of nine distinct squares exists needs, in effect, Bombieri–Lang for Ṽ: its rational
-points are not Zariski dense. The geometric half (which curves of genus ≤ 1 lie on Ṽ) is done, at the tiers above.
-The arithmetic half is open for every surface of this kind, and the prior-art search (`docs/PRIOR_ART_2026-12.md`)
+**The wall.** A proof that no magic square of nine distinct squares exists would in particular show that the rational
+points of this surface are not Zariski dense, which is open. The geometric half (which curves of genus ≤ 1 lie on Ṽ) is done, at the tiers above.
+The arithmetic half is open for every surface of this kind, and the prior-art search (`docs/archive/PRIOR_ART_2026-12.md`)
 found no unconditional method that applies.
 
 ## What was tried to get past it
@@ -66,9 +69,9 @@ Tried on 4 December: **a uniform Selmer bound for E_08** (target A below). Two i
 2-Selmer matrix agree that, on every residue class and one-prime family tested, dim Sel² is not forced down to 2 (so
 rank 0 is not forced; evidence on samples, not a theorem); only the thin family p : 2 forces it, and
 `IsMSS.edge_norm` already excludes that family. Adding the two isogeny Selmer dimensions overcounts dim Sel² by 2 on a few
-ratios, so quote the matrix bound (`experiments/selmer_e08/`).
+ratios, so quote the matrix bound (`experiments/fibre_arithmetic_and_selmer/selmer_e08/`).
 
-Found instead (tier D, one program each, `experiments/selmer_e08/`):
+Found instead (tier D, one program each, `experiments/fibre_arithmetic_and_selmer/selmer_e08/`):
 - *Generic ranks over ℚ(r):* of the 16 elliptic Lemma F classes, only E_08, E_LU, E′ and E″ have generic rank 0; by
   Silverman's specialisation theorem each rank-1 class can close only finitely many ratios by rank 0; with two or more
   maps (multiplicity ≥ 2) Demjanenko–Manin needs only rank below the multiplicity, which rank 1 does not prevent.
@@ -84,8 +87,8 @@ Found instead (tier D, one program each, `experiments/selmer_e08/`):
 ## What would get past it
 
 Only two outcomes would solve the problem: a non-density theorem that covers Ṽ, or an actual magic square of
-squares. Ṽ has rational points (the degenerate squares), so no local or Brauer–Manin obstruction can prove there are
-none; a proof must separate genuine points from degenerate ones.
+squares. Ṽ has rational points (the degenerate squares), so no local or Brauer–Manin obstruction on Ṽ can prove there are
+none; for the open set U of squares with distinct entries this is not known; a proof must separate genuine points from degenerate ones.
 
 | Target | What would be needed | Status (4 Dec) |
 | --- | --- | --- |
@@ -103,11 +106,11 @@ root number is −1, since the 2-Selmer rank then has odd parity, and on about 1
 multiplication, so neither classical nor quadratic Chabauty applies; for C, the determinant method needs a theorem for singular
 images that is not known; for D, genus-2 curves at plane degrees 8–292 are neither ruled out nor found; for E, there is no general-rank program and no
 batch rank certificate. The public Magma calculator timed out or ran out of memory on the 4-descent, 2-power-isogeny
-descent and genus-2 rank-bound requests of the moonshot (`experiments/research-pairing/moonshot_ms/MS.md` §12, §15).
+descent and genus-2 rank-bound requests of the moonshot (`experiments/fibre_arithmetic_and_selmer/moonshot_arithmetic/MS.md` §12, §15).
 
 ## The hard rows (second proofs)
 
-All six hard rows already have tier-D closures (`experiments/census-extended/build_table.py`, `OTHER_CLOSURES`):
+All six hard rows already have tier-D closures (`experiments/census_extended/extended_table/build_table.py`, `OTHER_CLOSURES`):
 (11165, 7548), (12204, 9853) and (13899, 1180) by X9's second descent at their twice-square partner ratios (review
 REFX9K: holds with gaps), (12201, 7360) and (13348, 3795) by H7's g4·K step, and (12703, 2767) through its partner
 (7735, 4968), which that step excludes. The moonshot's route gives second closures of three of them: (12201, 7360) and (13348, 3795) by two-map Demjanenko–Manin with exact interval height bounds,
@@ -121,7 +124,7 @@ REFX9K: holds with gaps), (12201, 7360) and (13348, 3795) by H7's g4·K step, an
   rank J(ℚ) ≥ 2 and no real multiplication, so neither classical nor quadratic Chabauty applies. Over ℚ(i), every
   genus-1 quotient of the 2-covers through t = ±1 has rank ≥ 1 (ten have even rank ≥ 2 if Sha is finite); the last
   pair has 2-Selmer bounds 7 and 9. With ranks that 2-descent proves the route cannot be run (rank 1 on the last pair would need dim Sha[2] ≥ 6; REV25-C)
-  (`experiments/selmer_e08/row3_chabauty/`).
+  (`experiments/fibre_arithmetic_and_selmer/selmer_e08/row3_chabauty/`).
 - **(12204, 9853)**, for the newer route: only Magma's `TwoPowerIsogenyDescentRankBound` gives rank ≤ 1 for E_τ₁; a
   4-descent gave 3.
 
@@ -138,7 +141,7 @@ REFX9K: holds with gaps), (12201, 7360) and (13348, 3795) by H7's g4·K step, an
 
 ## Sources
 
-Read by AI agents (the prior-art agent, 3 December 2026), not by a person; `docs/PRIOR_ART_2026-12.md` gives the
+Read by AI agents (the prior-art agent, 3 December 2026), not by a person; `docs/archive/PRIOR_ART_2026-12.md` gives the
 theorem numbers.
 - Auel–Singer, arXiv:2609.09351: the 16 genus-1 curves, the 128 conics, no lines on V; no classification and no
   conditional theorem.
@@ -150,6 +153,6 @@ theorem numbers.
   mechanism behind Lemma F.
 - Green–Tao, Matthiesen, Helfgott (math/0408141): the nearest known cases of the cancellation behind the 1/16.
 
-The project's own material for this snapshot is in release 0.8.5: `experiments/genus1_classification/`,
-`experiments/genus2/`, `experiments/research-pairing/moonshot_ms/`, `experiments/selmer_e08/`,
-`docs/PRIOR_ART_2026-12.md`, and the outside push-through reviews in `reviews/pushthrough_d477b59/`.
+The project's own material for this snapshot is in release 0.8.5: `experiments/curves_on_the_surface/genus1_classification/`,
+`experiments/curves_on_the_surface/genus2/`, `experiments/fibre_arithmetic_and_selmer/moonshot_arithmetic/`, `experiments/fibre_arithmetic_and_selmer/selmer_e08/`,
+`docs/archive/PRIOR_ART_2026-12.md`, and the outside push-through reviews in `reviews/outside_review_v0_8_4/`.

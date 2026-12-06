@@ -1,0 +1,41 @@
+Written by an AI model (REV09-T), not read by a person. (Program output; the program's own lines follow.)
+K1 (sections lie on the rebuilt atom models over Q(r)): PASS
+r0=7/3 E_0L     atom 0L           ellorder 0 height 7.0814
+r0=7/3 E_04     atom 04           ellorder 0 height 3.2928
+r0=7/3 E_L4     atom L4           ellorder 0 height 3.9758
+r0=7/3 E_1      atom 0LU/s        ellorder 0 height 5.2976
+r0=7/3 E_2      atom 8LU/s        ellorder 0 height 4.7528
+r0=7/3 E_t1     atom 08L/t        ellorder 0 height 4.5118
+r0=7/3 E_t2     atom 08U/t        ellorder 0 height 4.6313
+r0=7/3 E(08LU)  atom 08LU/s       ellorder 0 height 2.4346
+r0=7/3 E_a      atom 08LU/si/t    ellorder 0 height 5.1980
+r0=7/3 E_b      atom Eb_rev       ellorder 0 height 4.8781
+r0=7/3 E(LU04)  atom 0LU4/s       ellorder 0 height 3.2467
+r0=7/3 E(08L4)  atom 08L4/t       ellorder 0 height 3.5815
+r0=11/5 E_0L     atom 0L           ellorder 0 height 8.9296
+r0=11/5 E_04     atom 04           ellorder 0 height 4.2245
+r0=11/5 E_L4     atom L4           ellorder 0 height 4.8892
+r0=11/5 E_1      atom 0LU/s        ellorder 0 height 6.5040
+r0=11/5 E_2      atom 8LU/s        ellorder 0 height 5.9936
+r0=11/5 E_t1     atom 08L/t        ellorder 0 height 5.0419
+r0=11/5 E_t2     atom 08U/t        ellorder 0 height 6.3474
+r0=11/5 E(08LU)  atom 08LU/s       ellorder 0 height 3.1351
+r0=11/5 E_a      atom 08LU/si/t    ellorder 0 height 6.5673
+r0=11/5 E_b      atom Eb_rev       ellorder 0 height 6.2658
+r0=11/5 E(LU04)  atom 0LU4/s       ellorder 0 height 4.1805
+r0=11/5 E(08L4)  atom 08L4/t       ellorder 0 height 4.4942
+r0=13/4 E_0L     atom 0L           ellorder 0 height 10.8024
+r0=13/4 E_04     atom 04           ellorder 0 height 5.7887
+r0=13/4 E_L4     atom L4           ellorder 0 height 5.1751
+r0=13/4 E_1      atom 0LU/s        ellorder 0 height 6.9998
+r0=13/4 E_2      atom 8LU/s        ellorder 0 height 6.9600
+r0=13/4 E_t1     atom 08L/t        ellorder 0 height 7.2644
+r0=13/4 E_t2     atom 08U/t        ellorder 0 height 7.6734
+r0=13/4 E(08LU)  atom 08LU/s       ellorder 0 height 3.9611
+r0=13/4 E_a      atom 08LU/si/t    ellorder 0 height 7.7093
+r0=13/4 E_b      atom Eb_rev       ellorder 0 height 7.6821
+r0=13/4 E(LU04)  atom 0LU4/s       ellorder 0 height 5.3961
+r0=13/4 E(08L4)  atom 08L4/t       ellorder 0 height 5.1396
+negative control E_08 at 7/3: ellorder 4 (must be > 0): PASS
+negative control E_08 at 11/5: ellorder 4 (must be > 0): PASS
+RESULT PASS

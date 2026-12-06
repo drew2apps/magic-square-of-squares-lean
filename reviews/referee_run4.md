@@ -1,4 +1,4 @@
-# Referee run 4 (hostile pre-publish) — diff 0a52347..HEAD in /home/claude/conductor/int4
+# Referee run 4 (hostile pre-publish) — diff 0a52347..HEAD in <workspace>/int4
 
 Started 01:49 UTC. Findings written as found; verdict at top updated at end.
 

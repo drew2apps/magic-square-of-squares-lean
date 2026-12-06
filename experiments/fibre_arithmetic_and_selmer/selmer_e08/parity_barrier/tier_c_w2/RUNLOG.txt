@@ -1,0 +1,3 @@
+# Written by an AI model (Claude), 4 Dec 2026. Runs of this folder's programs (Python 3.13.18), from this folder; <repo> = clone of magic-square-of-squares-lean at branch tierwork (081e699 + docs patches, HEAD 2b489fc).
+python3 -I -B identities.py > identities.out   # exit 0, 0.038 s wall
+python3 -I -B compare_rootnum.py <repo>/experiments/selmer_e08/parity_barrier 300 2000 3000 > compare_rootnum.out   # exit 0, 82.599 s wall

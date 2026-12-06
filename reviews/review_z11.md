@@ -189,14 +189,14 @@ question were not tried."
 (g) Answer line: after "and **4 are not**." add " (those 4 are removed by rank 0 of `E_08`, resp. `E_LU`; see below)".
 Task/LEDGER wording: say "the 101 of the 997 ratios of `tuple_selmer_997.txt`" (not "m ≤ 997"); never "first".
 
-Reports/outputs: /home/claude/conductor/reports/z11.md; scripts and outputs in /tmp/z11/ (z11_pair.py, wash_check.py,
+Reports/outputs: <workspace>/reports/z11.md; scripts and outputs in /tmp/z11/ (z11_pair.py, wash_check.py,
 recount.py, g2cmp.py, cmp.py, rank0.py, forge_t10.py, forge_mine.py, h1_mine.py, pmat.py, batch.py, run_*.txt,
 bat_*.txt, t10rerun_*.txt).
 (Side check stopped unfinished: a search for a point of infinite order on E_LU of (5623,1017) (root number -1, rank <= 1)
 with ellrank effort 4 / ellheegner, to see whether the exceptional classes are point classes there too; not needed for
 any verdict.)
 
-## Packaging (conductor's request, 20:10–20:33 UTC): /home/claude/conductor/r7/referee_z11/ (to be experiments/referee_z11/)
+## Packaging (conductor's request, 20:10–20:33 UTC): <workspace>/r7/referee_z11/ (to be experiments/referee_z11/)
 Scripts print exactly their .txt (no timings, PARI messages kept off stdout; `--write` rewrites; stderr says
 `# matches`/`# DIFFERS`); paths relative (../.., ../conductor-t10, ../referee_z7, or MSS_REPO/T10_DIR/Z7_DIR); checked
 CI-style in place and in a simulated repository layout without environment variables. rank0.py no longer uses

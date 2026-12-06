@@ -6,7 +6,7 @@ Started: Sat Nov 28 14:59:47 UTC 2026
 
 ## 1. Re-implementation from SUNIT_R2.md prose (before reading s2_patterns.py)
 
-Script: /home/claude/conductor/z28/my_patterns.py (0.7 s). Only s2lib.py (shared helper, which shows `half_plane`)
+Script: <workspace>/z28/my_patterns.py (0.7 s). Only s2lib.py (shared helper, which shows `half_plane`)
 and the .md files were read first.
 
 Decision on "support" (from §0 and §1-§3 prose): a multiset (unordered, repetition allowed — rule C needs
@@ -54,7 +54,7 @@ s2_search 36.3 s, s2_patterns 0.47 s, s2_setup_check 0.10 s, s2_rule_checks 5.0 
 
 (a) my_search.py (PARI `qfbsolve(x^2+y^2, 2e^2, 3)`: all representations, imprimitive included — no use of the
 §0 formula or s2lib): all 406 pairs p < q < 300 (29 primes = 1 mod 4), all 16 (k, l) with k, l <= 4, 6496 centre
-roots e = p^k q^l. Deviations listed in /home/claude/conductor/z28/deviations_300_k4.txt.gz (one line per (p,q,k,l)).
+roots e = p^k q^l. Deviations listed in <workspace>/z28/deviations_300_k4.txt.gz (one line per (p,q,k,l)).
 - Number of x per e equals 2kl + k + l in all 6496 (no x outside the box of §0); the sets equal the §0 formula
   sets (my own Gaussian powers) in all 6496 (cmp_search.py) — an independent check of the set-up, much larger than
   s2_setup_check part 1 (12 roots).
@@ -106,7 +106,7 @@ full line completing them would have to be a corner (2, ±1); both supports (2, 
   sign choices): conductors 1132, 1832, ellrank [2,2], analytic rank 2, torsion 1. The quartics of E21a/E21b and
   the identity c^2 + (1-c^2)(4c -+ 1)^2, (2(2c^2-1) -+ c)^2 + 1 - c^2 checked with sympy.
 
-## 5. Vacuous or forged checks; mutation tests (copies in /home/claude/conductor/z28/mut/)
+## 5. Vacuous or forged checks; mutation tests (copies in <workspace>/z28/mut/)
 
 s2_patterns.py, one mutation at a time (mutate.py):
 | mutation | last line | output = committed .txt | open count |
@@ -225,9 +225,9 @@ I re-derived each step on paper before/while implementing; no error found.
           Z=experiments/referee_z28
           for s in z28_patterns z28_search z28_ultra z28_sieve; do d $Z $s.txt -I $s.py; done   # 1, 4, 22, 27 s
 ```
-About 100 s in all. The referee_z28 scripts and outputs are in /home/claude/conductor/z28/ci/ (z28_rules.py,
+About 100 s in all. The referee_z28 scripts and outputs are in <workspace>/z28/ci/ (z28_rules.py,
 z28_patterns.py, z28_search.py, z28_ultra.py, z28_sieve.py and their .txt), tested in a mock layout
-(/home/claude/conductor/z28/fakerepo/experiments/referee_z28, with research-pairing/sunit_r2 beside it): each ends
+(<workspace>/z28/fakerepo/experiments/referee_z28, with research-pairing/sunit_r2 beside it): each ends
 "# matches", diffs clean; negative controls (rule I mutated in z28_rules, u mis-computed in z28_ultra) give
 "# DIFFERS". They import s2_patterns.py / s2_search.py functions by exec of the part before `ok = True`.
 

@@ -240,7 +240,7 @@ h7_e04_rank does not assert bound ≥ 1 when G is known; least_bound dedupes onl
 Could not check: the scratch claims listed in §11; anything needing Magma. Finished Fri Nov 27 13:50:18 UTC 2026.
 
 ## Packaging (conductor's request, done 14:36 UTC)
-/home/claude/conductor/r7/referee_z7/ (to be committed as experiments/referee_z7/): my2desc.py, ct_mine.py,
+<workspace>/r7/referee_z7/ (to be committed as experiments/referee_z7/): my2desc.py, ct_mine.py,
 velu_check.py, partner_cells.py, run_ct_g4k.py, ct_rank0.py, classes.py, run_ct_e04.py, forge_e04.py, each with its
 .txt, z7_points.json (points found by PARI ellrank in --find modes, checked on use), README.md. Each output was
 regenerated twice and is identical (deterministic); run_ct_g4k and ct_rank0 also checked from r7 with MSS_REPO/H7_DIR/

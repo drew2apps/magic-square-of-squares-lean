@@ -1,6 +1,6 @@
 # x3 — hostile review of Fable run 5 part 1 (F4, F2, F1, wording)
 
-Written by an AI model; not read by a person. Worktree /home/claude/conductor/x3 (branch run5_x3, tree a15ce41 = 24d6ef6 tree).
+Written by an AI model; not read by a person. Worktree <workspace>/x3 (branch run5_x3, tree a15ce41 = 24d6ef6 tree).
 Started 20:55 UTC.
 
 ## 21:10 UTC — safety read and first CI run (PARI 2.17.4, shim as shipped)
@@ -115,7 +115,7 @@ F4 DM step: HOLDS. Every step after "rank C(Q) = 1" re-derived and recomputed in
   a single isogenous model. This is the same tier as the census's existing "conditional on rank 1" ratios, not a proof,
   and not stronger than the numerical-L-value closure it would sit beside for (6557,324)/(6881,6233) (different
   condition, not a better one).
-- Possible upgrade for (7735,4968) only (NOT done, not checked; for the conductor/Drew): exact bound 2, a point of
+- Possible upgrade for (7735,4968) only (NOT done, not checked; for the conductor and the owner): exact bound 2, a point of
   infinite order, root number −1. If the second-descent bound of rank_indep dominates the 2^∞-Selmer corank r + δ
   (elements from the divisible part of Ш survive every second descent; on the two sides they contribute
   dim D[φ] + dim D′[φ̂] = δ), then the 2-parity theorem (Monsky 1996; Dokchitser–Dokchitser) gives r + δ odd ≤ 2, so
@@ -178,7 +178,7 @@ choice should be stated. No INCONSISTENT line in run627.out / run627b.log.
 
 ### WRITEUP_vs_24d6ef6.diff — line by line ("-" = 24d6ef6, "+" = Fable's copy)
 1. Hunk @52, "+ Validation (computed, exact) ... four/validation/val4.sh, val4.log ...": SAFE if four/validation/val4.sh
-   and val4.log are committed with it; fix val4.sh's hard-coded `cd /mnt/project-files/mss-experiments/open-ratio/four`
+   and val4.log are committed with it; fix val4.sh's hard-coded `cd <workspace>/mss-experiments/open-ratio/four`
    (author's machine) to `cd "$(dirname "$0")/.."`. val4.log matches the claim (bounds 0,1,1,2,2,3 = PARI ranks).
 2. Hunk @74, "New shortcut": DO NOT TAKE the "+" line ("mine and unreviewed"); 24d6ef6's "-" line is newer (states the
    hypotheses and the separate AI review). Keep 24d6ef6.

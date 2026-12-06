@@ -1,0 +1,8 @@
+Written by an AI model (Claude, w3), not read by a person. commutator.py
+Part 1: B alternating: True ; 1 in the radical: True ; rank over F_2: 8 ; radical = ['{}', '{(-1, -1),(-1, 0),(-1, 1),(0, -1),(0, 0),(0, 1),(1, -1),(1, 0),(1, 1)}']
+Part 2 (numerical sanity check at 20 random F_p-points of V, p = 1000000009): True
+ALL CHECKS PASS
+
+real	0m0.139s
+user	0m0.131s
+sys	0m0.004s

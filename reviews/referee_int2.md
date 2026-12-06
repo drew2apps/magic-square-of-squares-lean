@@ -1,6 +1,6 @@
 # Referee report 2: integrate branch at dc56fe9 (after FIX-FIRST on 060ece0)
 
-Repo /home/claude/review/repo2, HEAD dc56fe9, worktree clean before and after. All runs in clones (/tmp/r2c, /tmp/mut/*);
+Repo <workspace>/repo2, HEAD dc56fe9, worktree clean before and after. All runs in clones (/tmp/r2c, /tmp/mut/*);
 the repo itself was not modified.
 
 ## 1. Issues of referee_int1

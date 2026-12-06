@@ -4,7 +4,7 @@ Written by an AI model (z25), not read by a person.
 
 Started: Sat Nov 28 06:04:12 UTC 2026
 
-Scope: branch run13 worktree /home/claude/conductor/int13 (commit 67546cb claimed), files
+Scope: branch run13 worktree <workspace>/int13 (commit 67546cb claimed), files
 MagicSquareOfSquares/Brunori.lean and MagicSquareOfSquares/GaussValuation.lean by builder L1. Read-only; no toolchain here.
 
 ## Progress log
@@ -42,7 +42,7 @@ Count checks (task 3), done here:
   docstring line "theorem then …" that 1d94ea1 removed. 1d94ea1 changes two comment lines only, so the result stands, but
   the file is from the pre-fix list. Not committed; no action beyond regenerating if it is ever committed.
 
-06:20 UTC. Independent computations (all exact integer arithmetic, my own code in /home/claude/conductor/z25/code/):
+06:20 UTC. Independent computations (all exact integer arithmetic, my own code in <workspace>/z25/code/):
 - `brunori_search.py 1000000` (written from the issue's statement, before reading the conductor's search.py; Euclid's
   parametrisation times k, checked against a brute force of all legs for every c ≤ 3000): hypotenuses c ≤ 10⁶ with a
   triangle 721,372, with ≥ 2 triangles 276,569; triples with a₁b₁ + a₂b₂ = a₃b₃ (repetition allowed): **0**
@@ -211,7 +211,7 @@ i.e. iᵃ·d up to the sign of d); δL, δU ∈ units × (1 + i) × odd squarefr
 
 - Declared (CI grep): **1091** = 982 + 106 (GaussValuation 99 + 7 private) + 3 (Brunori), as L1 says. Public 943 + 102 =
   1045, private 39 + 7 = 46.
-- L1's audit (/home/claude/conductor/l1/audit_output_with_l1.txt) vs committed scripts/audit_output.txt: additions only —
+- L1's audit (<workspace>/l1/audit_output_with_l1.txt) vs committed scripts/audit_output.txt: additions only —
   the 102 public names of the two files and the AUDIT line (1697 → 1836). Nothing else differs.
 - [fix, CI would fail] before a push: `scripts/declared_theorems.txt` 982 → `1091`; `scripts/audit_line.txt` →
   `AUDIT OK: 1836 theorems (including auxiliary ones), standard axioms only`; `scripts/audit_output.txt` → L1's file

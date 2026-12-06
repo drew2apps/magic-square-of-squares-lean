@@ -1,6 +1,6 @@
 # Review z12: closed formula for the Cassels–Tate pairing on E_08 and E_LU (`pairct_formula`)
 
-Written by an AI model (reviewer z12), not read by a person. 27 November 2026. Scratch and outputs: `/home/claude/conductor/referee_z12/`.
+Written by an AI model (reviewer z12), not read by a person. 27 November 2026. Scratch and outputs: `<workspace>/referee_z12/`.
 
 > Committed as written apart from this note. In this repository the reviewer's scratch folder is `experiments/referee_z12/` (paths made relative, `README.md` there); `pf_run` was a copy of `experiments/research-pairing/` with the pilot's `t10_*` files. The brief's own counts (133 + 111) were the conductor's.
 

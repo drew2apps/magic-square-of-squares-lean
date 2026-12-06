@@ -1,6 +1,0 @@
-# open-ratio: (627,364) over `ℚ(i)` (an experiment; the ratio is counted closed since run 17, on Lean)
-
-Written by an AI model (i17c, run 17, 30 November 2026), not read by a person. Added in run 17 so that every folder of
-`experiments/` has a README; the files of this folder are unchanged.
-
-**What.** The long-running AI session's work of 26 November 2026 on the open ratio (627,364), written up in `WRITEUP.md` (each result labelled proved, computed (exact), computed (numerical) or conditional): 2-descent and φ-descents of the corner curve over `ℚ(i)` (rank `≤ 2`), the Sha ratios across the isogeny class, a cyclic 4-isogeny descent, and a PARI implementation of the Cassels–Tate pairing on Sel² (`ctp/`; its reciprocity shortcut is credited against Kepler71's notes in the write-up). The rank over `ℚ(i)` is 0 or 2 (if Sha is finite) and stays undecided. **Tier.** D; not counted. (627,364) stayed open until run 17; since run 17 it is counted closed on its Lean proof (`LEDGER.md`, tier A; `docs/DECISIONS.md` §2), not on this folder. **LEDGER.** Tier D row "(627,364): the rank over `ℚ(i)` of the corner curve `L1·L3·M1·M2` is 0 or 2". **CI.** The job `build` compiles the Python programs; review `reviews/review_x3.md` checked the `ctp/` bundle (`experiments/referee_x3/`).

@@ -1,0 +1,7 @@
+# Written by an AI model (Claude), 4 Dec 2026; not read by a person. Output of compare_selmer.py.
+[val2_pari.out (PARI ellrank)] ratios 500; undetermined 0; generic != rule: 0 []; local images compared 5904, mismatches 0 []; vs PARI 500 compared, mismatches 0 []; vs selm.py output 0 compared, mismatches 0 []; 5.9 s
+[fam_pari.out (PARI ellrank, family p:2)] ratios 60; undetermined 0; generic != rule: 0 []; local images compared 508, mismatches 0 []; vs PARI 60 compared, mismatches 0 []; vs selm.py output 0 compared, mismatches 0 []; 0.6 s
+[all560.txt minus val2 (selm.py committed output)] ratios 60; undetermined 0; generic != rule: 0 []; local images compared 559, mismatches 0 []; vs PARI 0 compared, mismatches 0 []; vs selm.py output 58 compared, mismatches 0 []; 0.3 s
+[all ratios m <= 300] ratios 18281; undetermined 0; generic != rule: 0 []; local images compared 174229, mismatches 0 []; vs PARI 0 compared, mismatches 0 []; vs selm.py output 0 compared, mismatches 0 []; 122.7 s
+histogram of dim Sel_2 on val2 ratios: {2: 48, 3: 140, 4: 141, 5: 114, 6: 48, 7: 9}
+histogram of dim Sel_2 on all ratios m <= 300: {2: 2151, 3: 6107, 4: 6271, 5: 2915, 6: 746, 7: 90, 8: 1}

@@ -123,7 +123,7 @@ prior-art agent; the three readings agree:
 
 Searches (WebSearch, 7 queries; pages fetched: MathPages kmath417 twice, Wikipedia "Magic square of squares",
 Cilleruelo–Granville arXiv:math/0608109, ESS twice), plus the Kepler71 notes read locally
-(`/home/claude/indep_review/kepler71/`).
+(`<workspace>/kepler71/`).
 - **Classical, should be cited:** step 1's fact (in a primitive square every prime of the centre's root is `≡ 1
   mod 4`): MathPages kmath417 (primes `4k − 1`), Rabern 2017 as listed on Wikipedia, Woll arXiv:1809.03067
   Theorem 3.1 (snippet), OEIS A375361 comment (snippet; also for seven squares). The parametrisation of three-term
@@ -335,4 +335,4 @@ hypotheses follow from nine distinct squares). Sharpening: the case `r ≤ 1` is
 exactly on 2,840 + 2,659 hypotenuses. `r = 2` not closed. Searches: no source for Theorem S or Lemma R1; step 1 and
 the representation count are classical (cite MathPages, Woll, Rabern). Independent search: no configuration for
 `e ≤ 10⁶`. Not checked: the paper itself (PDF download refused by the proxy), issue #8274's page (no API access),
-the G1-coordinate remark, the tuple relation. Scratch: `/home/claude/conductor/z22/`.
+the G1-coordinate remark, the tuple relation. Scratch: `<workspace>/z22/`.

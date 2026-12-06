@@ -63,17 +63,17 @@ For a table modulo a prime power `p^k`, the Lean check uses that every admissibl
 
 **Claim.** Let `m`, `n` be coprime and let `p` be a prime not dividing `2mn(m² − n²)(m² + n²)`. Then there is an obstruction at `p` exactly when `p` is 7, 23 or 47 and `(m : n)` is in one of the classes in the table.
 
-**Argument (not formalized, not refereed).** For such `p` the equations `a² = m²V² + n²U²`, `b² = 2(m² + n²)(U² + V²)`, `c² = n²V² + m²U²` define a smooth curve over `F_p`. It covers the `(U : V)` line with group `(Z/2)³`, branched over six points, so its genus is 5. By the Weil bound it has at least `p + 1 − 10√p` points over `F_p`, which is positive for `p ≥ 101`. A point modulo `p` lifts to a `p`-adic point by Hensel's lemma, so there is no obstruction modulo any power of `p`. For the odd primes below 101, `scripts/g1_good_primes.py` counts the points for every ratio: there is no point only for the classes in the table (it runs to 400, and the Weil bound holds in every case, with worst ratio 0.854).
+**Argument (not formalized, not refereed).** For such `p` the equations `a² = m²V² + n²U²`, `b² = 2(m² + n²)(U² + V²)`, `c² = n²V² + m²U²` define a smooth curve over `F_p`. It covers the `(U : V)` line with group `(Z/2)³`, branched over six points, so its genus is 5. By the Weil bound it has at least `p + 1 − 10√p` points over `F_p`, which is positive for `p ≥ 101`. A point modulo `p` lifts to a `p`-adic point by Hensel's lemma, so there is no obstruction modulo any power of `p`. For the odd primes below 101, `scripts/census/g1_good_primes.py` counts the points for every ratio: there is no point only for the classes in the table (it runs to 400, and the Weil bound holds in every case, with worst ratio 0.854).
 
 **Primes dividing `mn(m² − n²)`, odd.** No obstruction: if `p | mn` take `(U, V) = (1, 1)`, and if `p | m² − n²` take `(U, V) = (1, 0)`. The three numbers are then nonzero squares modulo `p`.
 
-**What is left unproved.** Two converse statements: that the 2-adic table is complete (lemma 1 of the Kepler71 notes says so), and that an odd prime dividing `m² + n²` obstructs only when it is `5 mod 8` with odd exponent. Both agree with every direct test in `scripts/g1_three_kinds.py` (prime powers up to 2809, no disagreement).
+**What is left unproved.** Two converse statements: that the 2-adic table is complete (lemma 1 of the Kepler71 notes says so), and that an odd prime dividing `m² + n²` obstructs only when it is `5 mod 8` with odd exponent. Both agree with every direct test in `scripts/census/g1_three_kinds.py` (prime powers up to 2809, no disagreement).
 
 If those two converses hold, a coprime pair has a local obstruction exactly when one of the three kinds applies.
 
 ## Census for `m, n ≤ 200` and `≤ 1000`
 
-`scripts/g1_census.py` applies the three kinds to all coprime pairs.
+`scripts/census/g1_census.py` applies the three kinds to all coprime pairs.
 
 | Range | Coprime pairs | Excluded by a congruence | Not excluded |
 |---|---|---|---|
@@ -94,9 +94,9 @@ For the 1,180 pairs up to 200, PARI `ellrank` gives these bounds for the rank of
 ## Reproduce
 
 ```
-python3 scripts/g1_audit.py            # scan; recomputes ranks if cypari2 is installed
-python3 scripts/g1_good_primes.py      # primes of good reduction, Weil bound
-python3 scripts/g1_three_kinds.py      # direct tests at prime powers
-python3 scripts/g1_census.py 200 rank  # census; "rank" needs cypari2
+python3 scripts/census/g1_audit.py            # scan; recomputes ranks if cypari2 is installed
+python3 scripts/census/g1_good_primes.py      # primes of good reduction, Weil bound
+python3 scripts/census/g1_three_kinds.py      # direct tests at prime powers
+python3 scripts/census/g1_census.py 200 rank  # census; "rank" needs cypari2
 lake build                             # includes the certificates and the class theorems
 ```

@@ -1,0 +1,26 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+PASS W = Q1 Q2, Q1, Q2, x^2+1 irreducible over Q
+PASS t-discriminants, leading coefficients and the 10 pairwise t-resultants are supported on x, x+-1, x^2+1, Q1, Q2
+PASS Q1 divides Res(F0,FL), Res(F8,FU) exactly once
+PASS x = 0: R_D has 16 elements, all 15 constants c_T are squares in Q
+PASS x = 1: R_D has 16 elements, all 15 constants c_T are squares in Q
+PASS x = -1: R_D has 16 elements, all 15 constants c_T are squares in Q
+PASS x = oo: forms (1, t^2, 2(t^2+1) x3); R_D has 16 elements, constants squares in Q
+PASS root of Q1: R_D = {empty, 08LU} exactly; c_08LU = -8*v^3 - 48*v^2 + 40*v - 16 is a square in kappa(D)
+PASS root of Q1: common roots exactly F0&FL, F0&FU, F8&FL, F8&FU (one each); F4 shares none; all F_j have distinct roots: {'08': 0, '0L': 1, '0U': 1, '04': 0, '8L': 1, '8U': 1, '84': 0, 'LU': 0, 'L4': 0, 'U4': 0}
+PASS root of Q1: at each common root the two branch curves meet transversally (Jacobian det != 0) and neither is tangent to the fibre (d/dt != 0): N is regular there and the fibre has an ordinary node, so N's fibre over D is reduced
+PASS root of Q2: R_D = {empty, 08LU} exactly; c_08LU = 8*v^3 - 48*v^2 - 40*v - 16 is a square in kappa(D)
+PASS root of Q2: common roots exactly F0&FL, F0&FU, F8&FL, F8&FU (one each); F4 shares none; all F_j have distinct roots: {'08': 0, '0L': 1, '0U': 1, '04': 0, '8L': 1, '8U': 1, '84': 0, 'LU': 0, 'L4': 0, 'U4': 0}
+PASS root of Q2: at each common root the two branch curves meet transversally (Jacobian det != 0) and neither is tangent to the fibre (d/dt != 0): N is regular there and the fibre has an ordinary node, so N's fibre over D is reduced
+PASS x = i: F4 vanishes identically, F0, F8, FL, FU do not
+PASS x = i: reduced fibre C' has |R_D| = 4 geometric components over the generic point, each over Q(i) ([('08', '-1'), ('LU', '64'), ('08LU', '-64')])
+   triple point (i, t=1): l_a = 1*pi + 2*s, l_b = 1*pi + -2*s; pi = 1/2 l_a + 1/2 l_b + O(m^2); other forms / t^2+1 (resp. w^2+1) at the point: [-8*I, 8*I, 2]
+   triple point (i, t=-1): l_a = 1*pi + -2*s, l_b = 1*pi + 2*s; pi = 1/2 l_a + 1/2 l_b + O(m^2); other forms / t^2+1 (resp. w^2+1) at the point: [8*I, -8*I, 2]
+   triple point (i, t=0): l_a = 2*pi + -8*I*s, l_b = 2*pi + 8*I*s; pi = 1/4 l_a + 1/4 l_b + O(m^2); other forms / t^2+1 (resp. w^2+1) at the point: [-1, 1, 1]
+   triple point (i, t=oo): l_a = 2*pi + -8*I*s, l_b = 2*pi + 8*I*s; pi = 1/4 l_a + 1/4 l_b + O(m^2); other forms / t^2+1 (resp. w^2+1) at the point: [1, -1, 1]
+PASS the four triple points: the two vanishing forms are a regular system of parameters, pi = alpha l_a + beta l_b + O(m^2) with alpha*beta != 0, the other forms and t^2+1 units -> y4^2 = pi*unit is an A1 point in (y_a, y_b, y4), exceptional conic of multiplicity ord(pi) = 2
+PASS (i, i): t^2+1 has linear part 0*pi + 2*I*s, independent of pi -> y4^2 = 2 pi (t^2+1) is an A1 point w^2 = uv; F0,F8,FL,FU = [-2, 2, 8, -8]
+PASS (i, -i): t^2+1 has linear part 0*pi + -2*I*s, independent of pi -> y4^2 = 2 pi (t^2+1) is an A1 point w^2 = uv; F0,F8,FL,FU = [-2, 2, -8, 8]
+PASS each of F0, F8, FL, FU at (i, +-i) is 2 times a square of Q(i); 2 is not a square in Q(i): gamma (sqrt2 -> -sqrt2) flips all four y_j, fixes none of the 32 points: delta = 1/2
+
+ALL CHECKS PASSED

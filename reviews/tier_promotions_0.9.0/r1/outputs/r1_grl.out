@@ -1,0 +1,62 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+   E_0L      atom 0L          P0 r      P1 (r+1)/(r-1)  on E over Q(r): True; [P0 = (x0, y0), y0 != 0: z = 1/(x - x0), Y = y z^2, U = Y + c z^2 + beta z, W = 2(2cU + d - beta^2) z + 2 beta U + e (identity and inverse verified); signs (y0, y1) relative to PARI's square roots: (-1, 1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', True, 0, 7.0814), ('11/5', True, 0, 8.9296), ('5/3', True, 0, 6.0444)]
+PASS E_0L: P1 - P0 has infinite order over Q(r) (certified at 3 values of r0 by Mazur multiples; ellorder 0, height > 0)
+   E_04      atom 04          P0 1      P1 r            on E over Q(r): True; [P0 = (x0, y0), y0 != 0: z = 1/(x - x0), Y = y z^2, U = Y + c z^2 + beta z, W = 2(2cU + d - beta^2) z + 2 beta U + e (identity and inverse verified); signs (y0, y1) relative to PARI's square roots: (1, 1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', True, 0, 3.2928), ('11/5', True, 0, 4.2245), ('5/3', True, 0, 2.8029)]
+PASS E_04: P1 - P0 has infinite order over Q(r) (certified at 3 values of r0 by Mazur multiples; ellorder 0, height > 0)
+   E_L4      atom L4          P0 0      P1 1/r          on E over Q(r): True; [P0 = (x0, y0), y0 != 0: z = 1/(x - x0), Y = y z^2, U = Y + c z^2 + beta z, W = 2(2cU + d - beta^2) z + 2 beta U + e (identity and inverse verified); signs (y0, y1) relative to PARI's square roots: (1, -1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', True, 0, 3.9758), ('11/5', True, 0, 4.8892), ('5/3', True, 0, 3.37)]
+PASS E_L4: P1 - P0 has infinite order over Q(r) (certified at 3 values of r0 by Mazur multiples; ellorder 0, height > 0)
+   E_1       atom 0LU/s       P0 inf    P1 0            on E over Q(r): True; [cubic, P0 = oo: (X, Y) = (A x, A y); signs (y0, y1) relative to PARI's square roots: (1, 1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', True, 0, 5.2976), ('11/5', True, 0, 6.504), ('5/3', True, 0, 4.4254)]
+PASS E_1: P1 - P0 has infinite order over Q(r) (certified at 3 values of r0 by Mazur multiples; ellorder 0, height > 0)
+   E_2       atom 8LU/s       P0 inf    P1 0            on E over Q(r): True; [cubic, P0 = oo: (X, Y) = (A x, A y); signs (y0, y1) relative to PARI's square roots: (1, 1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', True, 0, 4.7528), ('11/5', True, 0, 5.9936), ('5/3', True, 0, 4.1092)]
+PASS E_2: P1 - P0 has infinite order over Q(r) (certified at 3 values of r0 by Mazur multiples; ellorder 0, height > 0)
+   E_t1      atom 08L/t       P0 inf    P1 0            on E over Q(r): True; [cubic, P0 = oo: (X, Y) = (A x, A y); signs (y0, y1) relative to PARI's square roots: (1, 1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', True, 0, 4.5118), ('11/5', True, 0, 5.0419), ('5/3', True, 0, 3.1244)]
+PASS E_t1: P1 - P0 has infinite order over Q(r) (certified at 3 values of r0 by Mazur multiples; ellorder 0, height > 0)
+   E_t2      atom 08U/t       P0 inf    P1 0            on E over Q(r): True; [cubic, P0 = oo: (X, Y) = (A x, A y); signs (y0, y1) relative to PARI's square roots: (1, 1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', True, 0, 4.6313), ('11/5', True, 0, 6.3474), ('5/3', True, 0, 4.509)]
+PASS E_t2: P1 - P0 has infinite order over Q(r) (certified at 3 values of r0 by Mazur multiples; ellorder 0, height > 0)
+   E(08LU)   atom 08LU/s      P0 -r^2   P1 0            on E over Q(r): True; [P0 a root: z = 1/(x - x0), Y = y z^2, then (A z, A Y); signs (y0, y1) relative to PARI's square roots: (1, 1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', True, 0, 2.4346), ('11/5', True, 0, 3.1351), ('5/3', True, 0, 2.0825)]
+PASS E(08LU): P1 - P0 has infinite order over Q(r) (certified at 3 values of r0 by Mazur multiples; ellorder 0, height > 0)
+   E_a       atom 08LU/si/t   P0 inf    P1 0            on E over Q(r): True; [cubic, P0 = oo: (X, Y) = (A x, A y); signs (y0, y1) relative to PARI's square roots: (1, 1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', True, 0, 5.198), ('11/5', True, 0, 6.5673), ('5/3', True, 0, 4.3114)]
+PASS E_a: P1 - P0 has infinite order over Q(r) (certified at 3 values of r0 by Mazur multiples; ellorder 0, height > 0)
+   E_b       atom 08LU/si/ti  P0 0      P1 inf          on E over Q(r): True; [P0 a root: z = 1/(x - x0), Y = y z^2, then (A z, A Y); signs (y0, y1) relative to PARI's square roots: (1, 1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', True, 0, 4.8781), ('11/5', True, 0, 6.2658), ('5/3', True, 0, 4.1324)]
+PASS E_b: P1 - P0 has infinite order over Q(r) (certified at 3 values of r0 by Mazur multiples; ellorder 0, height > 0)
+   E(LU04)   atom 0LU4/s      P0 -r^2   P1 1            on E over Q(r): True; [P0 a root: z = 1/(x - x0), Y = y z^2, then (A z, A Y); signs (y0, y1) relative to PARI's square roots: (1, 1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', True, 0, 3.2467), ('11/5', True, 0, 4.1805), ('5/3', True, 0, 2.7767)]
+PASS E(LU04): P1 - P0 has infinite order over Q(r) (certified at 3 values of r0 by Mazur multiples; ellorder 0, height > 0)
+   E(08L4)   atom 08L4/t      P0 -1     P1 1            on E over Q(r): True; [P0 a root: z = 1/(x - x0), Y = y z^2, then (A z, A Y); signs (y0, y1) relative to PARI's square roots: (1, 1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', True, 0, 3.5815), ('11/5', True, 0, 4.4942), ('5/3', True, 0, 2.9847)]
+PASS E(08L4): P1 - P0 has infinite order over Q(r) (certified at 3 values of r0 by Mazur multiples; ellorder 0, height > 0)
+
+-- the other sign choices for the three classes with a non-Weierstrass base point (informative):
+   E_0L      atom 0L          P0 r      P1 (r+1)/(r-1)  on E over Q(r): True; [P0 = (x0, y0), y0 != 0: z = 1/(x - x0), Y = y z^2, U = Y + c z^2 + beta z, W = 2(2cU + d - beta^2) z + 2 beta U + e (identity and inverse verified); signs (y0, y1) relative to PARI's square roots: (1, 1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', False, 2, 0.0), ('11/5', False, 2, 0.0), ('5/3', False, 2, 0.0)]
+   E_0L      atom 0L          P0 r      P1 (r+1)/(r-1)  on E over Q(r): True; [P0 = (x0, y0), y0 != 0: z = 1/(x - x0), Y = y z^2, U = Y + c z^2 + beta z, W = 2(2cU + d - beta^2) z + 2 beta U + e (identity and inverse verified); signs (y0, y1) relative to PARI's square roots: (1, -1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', True, 0, 7.0814), ('11/5', True, 0, 8.9296), ('5/3', True, 0, 6.0444)]
+   E_0L      atom 0L          P0 r      P1 (r+1)/(r-1)  on E over Q(r): True; [P0 = (x0, y0), y0 != 0: z = 1/(x - x0), Y = y z^2, U = Y + c z^2 + beta z, W = 2(2cU + d - beta^2) z + 2 beta U + e (identity and inverse verified); signs (y0, y1) relative to PARI's square roots: (-1, -1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', False, 2, 0.0), ('11/5', False, 2, 0.0), ('5/3', False, 2, 0.0)]
+   E_04      atom 04          P0 1      P1 r            on E over Q(r): True; [P0 = (x0, y0), y0 != 0: z = 1/(x - x0), Y = y z^2, U = Y + c z^2 + beta z, W = 2(2cU + d - beta^2) z + 2 beta U + e (identity and inverse verified); signs (y0, y1) relative to PARI's square roots: (1, -1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', False, 2, 0.0), ('11/5', False, 2, 0.0), ('5/3', False, 2, 0.0)]
+   E_04      atom 04          P0 1      P1 r            on E over Q(r): True; [P0 = (x0, y0), y0 != 0: z = 1/(x - x0), Y = y z^2, U = Y + c z^2 + beta z, W = 2(2cU + d - beta^2) z + 2 beta U + e (identity and inverse verified); signs (y0, y1) relative to PARI's square roots: (-1, 1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', False, 2, 0.0), ('11/5', False, 2, 0.0), ('5/3', False, 2, 0.0)]
+   E_04      atom 04          P0 1      P1 r            on E over Q(r): True; [P0 = (x0, y0), y0 != 0: z = 1/(x - x0), Y = y z^2, U = Y + c z^2 + beta z, W = 2(2cU + d - beta^2) z + 2 beta U + e (identity and inverse verified); signs (y0, y1) relative to PARI's square roots: (-1, -1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', True, 0, 3.2928), ('11/5', True, 0, 4.2245), ('5/3', True, 0, 2.8029)]
+   E_L4      atom L4          P0 0      P1 1/r          on E over Q(r): True; [P0 = (x0, y0), y0 != 0: z = 1/(x - x0), Y = y z^2, U = Y + c z^2 + beta z, W = 2(2cU + d - beta^2) z + 2 beta U + e (identity and inverse verified); signs (y0, y1) relative to PARI's square roots: (1, 1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', False, 2, 0.0), ('11/5', False, 2, 0.0), ('5/3', False, 2, 0.0)]
+   E_L4      atom L4          P0 0      P1 1/r          on E over Q(r): True; [P0 = (x0, y0), y0 != 0: z = 1/(x - x0), Y = y z^2, U = Y + c z^2 + beta z, W = 2(2cU + d - beta^2) z + 2 beta U + e (identity and inverse verified); signs (y0, y1) relative to PARI's square roots: (-1, 1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', True, 0, 3.9758), ('11/5', True, 0, 4.8892), ('5/3', True, 0, 3.37)]
+   E_L4      atom L4          P0 0      P1 1/r          on E over Q(r): True; [P0 = (x0, y0), y0 != 0: z = 1/(x - x0), Y = y z^2, U = Y + c z^2 + beta z, W = 2(2cU + d - beta^2) z + 2 beta U + e (identity and inverse verified); signs (y0, y1) relative to PARI's square roots: (-1, -1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', False, 2, 0.0), ('11/5', False, 2, 0.0), ('5/3', False, 2, 0.0)]
+   E_08 (control) atom 08          P0 0      P1 1            on E over Q(r): True; [P0 = (x0, y0), y0 != 0: z = 1/(x - x0), Y = y z^2, U = Y + c z^2 + beta z, W = 2(2cU + d - beta^2) z + 2 beta U + e (identity and inverse verified); signs (y0, y1) relative to PARI's square roots: (1, 1)]
+             at r0 (n*P != O for n<=12, ellorder, height): [('7/3', False, 4, 0.0), ('11/5', False, 4, 0.0), ('5/3', False, 4, 0.0)]
+PASS E_08 (control): control point is torsion at every r0 (orders [4, 4, 4])
+
+ALL CHECKS PASSED

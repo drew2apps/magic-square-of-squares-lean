@@ -1,0 +1,8 @@
+Output of p18_magma_1.m on the public Magma calculator (V2.29-10), sent through the owner's computer (ask.py) on 30 November
+2026 at about 18:53 UTC; the calculator's <line> texts, copied by p18 (an AI model) without change except that the
+two lines of the second answer are joined:
+omega_4 (positive control), minimal t-order of omega_4^2 at the 8 triple points:
+[ 0, 0, 0, 0, 0, 0, 0, 0 ]
+H_4^T, T = {(-1,-1),(0,0)}: minimal t-order of theta^2 at the 8 triple points: [ -2, -2, 0, -2, -2, -4, -2, -4 ]
+(calculator headers: time 0.060 s, memory 32.09MB, version 2.29-10.) The second line equals the PARI result of
+twisted_exact_check.txt for the same character, the same charts and s = 3/7.

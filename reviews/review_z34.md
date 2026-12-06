@@ -1,4 +1,4 @@
-> Integrator's note (I15b, run 15): paths under `/home/claude/conductor/z34/` are the reviewer's working copy; its six scripts and its outputs are committed in `experiments/referee_z34/` (outputs with the shell's `time` lines removed). Replacement texts R1 to R10 are applied in `experiments/research-pairing/nine_two_primes_all/NINE_TWO_PRIMES_ALL.md` (revision 3). Written by an AI model, not read by a person.
+> Integrator's note (I15b, run 15): paths under `<workspace>/z34/` are the reviewer's working copy; its six scripts and its outputs are committed in `experiments/referee_z34/` (outputs with the shell's `time` lines removed). Replacement texts R1 to R10 are applied in `experiments/research-pairing/nine_two_primes_all/NINE_TWO_PRIMES_ALL.md` (revision 3). Written by an AI model, not read by a person.
 
 Written by an AI model (z34), not read by a person.
 
@@ -18,7 +18,7 @@ Sat Nov 28 18:55:15 UTC 2026
   |κ0| = 2 (BB), 1 (mixed) identically; max |κ0| + |κ1| = 3; M, M2 never can vanish; the "identically factored"
   M2 case never occurs; κ0 = −c3·sign(ω^m) and sign(ω^{2l}) = e1 agree with the binomial route whenever the binomial
   system mod π^{2g} is consistent (half the mixed (case, orientation) pairs are already inconsistent mod π^{2g}).
-- 19:20 prior art: cloned github.com/uwe-schwarz/magic-squares-of-squares to /home/claude/untrusted/z34/repo (read
+- 19:20 prior art: cloned github.com/uwe-schwarz/magic-squares-of-squares to <workspace>/z34/repo (read
   only, nothing run): single commit 20 Aug 2026 publishing `research/prime-support/`. Read two-block-exponent-one.md
   (1092 lines) and block-balance.md §5–§9.
 - 19:25 own identity/universal checks `z34_numeric.py 5 13 60` (no failure, 89 s), own local-solution tests
@@ -151,7 +151,7 @@ assignments (my enumeration). **Holds.**
 `k = 1` forces `g = 1`; `l = 1` forces `h = 1`, `m = 1`: covered. `ε = ±1`: both orientations enumerated.
 `S2 = (0, l)`: not duplicated by `(0, −l)` (my enumeration uses `ε = 1` only at `α = 0`). **Nothing lost.**
 
-## 3. Independent checks (my code: `/home/claude/conductor/z34/`, no import of the author's or checker's code)
+## 3. Independent checks (my code: `<workspace>/z34/`, no import of the author's or checker's code)
 
 | script | what | result | time |
 |---|---|---|---|
@@ -184,7 +184,7 @@ failures, `# DIFFERS`; with R3's `−2 → −1`: coefficient and pattern claims
 
 ## 5. Prior art: comparison with uwe-schwarz/magic-squares-of-squares
 
-Cloned to `/home/claude/untrusted/z34/repo` (nothing run); the whole `research/prime-support/` archive is one commit,
+Cloned to `<workspace>/z34/repo` (nothing run); the whole `research/prime-support/` archive is one commit,
 20 Aug 2026. Read `two-block-exponent-one.md` in full and `block-balance.md` §1–§9.
 - **Shared:** the Gaussian encoding and the "one exceptional offset per prime" structure (= N9's support: their
   `p`-exception is our `S2`, the `q`-exception our `S1`, "corner"/"edge" = role in `{a,b}`/`{c,d}`, so AA, mixed, BB

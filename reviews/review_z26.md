@@ -186,7 +186,7 @@ partner map. Status: computed (exact), resting on Mazur, reduction on torsion, t
 rank_second.py computes it (only for (223,167), (609,200)), Silverman 1990, Cremona–Prickett–Siksek 2006 Thms 2, 15,
 Kodaira–Néron (quoted, tier E); reviewed by a separate AI agent (z26): holds. Not counted. Fixes: t = 1 wording at
 (195,28); row 1 of line 224 must drop w·f0·g4·f8 too; nits on (627,364)'s rank line and "Lean, quoted". Not checked:
-the internals of DFull.pairing (relied on three programs agreeing). Scratch: /home/claude/conductor/z26/.
+the internals of DFull.pairing (relied on three programs agreeing). Scratch: <workspace>/z26/.
 
 ## Addendum A: (195,28) closed directly, exact — `z26/iso195_exact.py` (10 s)
 - B2's own routines (ea_dm.py imported read-only: torsion, enclose, lam_exact on the hint's minimal model,

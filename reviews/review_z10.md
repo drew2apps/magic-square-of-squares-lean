@@ -5,7 +5,7 @@ Written by an AI model; not read by a person.
 Start: Fri Nov 27 16:04 UTC 2026. Hard stop 19:00 UTC. Scratch: /tmp/z10/. No repository file edited.
 
 ## 16:12 UTC - item 5 (regression), first pass
-Clean clone of /home/claude/conductor/t9 at df1bc35 in /tmp/z10/clone; sympy 1.14.0, PARI 2.17.4 (cypari2).
+Clean clone of <workspace>/t9 at df1bc35 in /tmp/z10/clone; sympy 1.14.0, PARI 2.17.4 (cypari2).
 Script /tmp/z10/ci/run_ci.sh: the 13 existing CI lines of .github/workflows (block "run 6: Theta_4 by the general
 module") literally, plus 945,248 --side=E' main and --negative, plus rank_fisher_theta4_norm.py (default mode), each
 diffed against the committed output (PARI stack notice filtered as CI does). Result (/tmp/z10/ci/ci.log): every

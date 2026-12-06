@@ -1,11 +1,11 @@
-> Integrator's note (i18, run 18; an AI model, not read by a person): the report of R18H, the separate hostile Lean review of build agent K11's `lean_rank/LeanRank/Headline.lean`, `HeadlineCensus.lean` and the census capstone (an AI agent that took no part in the build and wrote its verdicts before reading the builder's report), copied unedited from the conductor's reports folder (`reports/r18h.md`, Final of 20:20 UTC 30 November 2026). Verdict: no claim of K11's Headline files fails; gaps G1–G8 (wording and completeness; no theorem fails, no count changes). All eight were applied in run 18 by i18 with the review's replacement text: G1 `bh_df` and `edge_sums_ne` (its `R18hControls`) are now in `HeadlineCensus.lean` (with a wrapper `Headline.edge_sums_ne`), and `census_capstone_ratio` no longer has the hypothesis `hne` (its control likewise); its `capstone_needs_more_than_bd` is in `HeadlineCensus.lean` as a control; G4 `Headline.computationOnly192_facts` is the review's `computationOnly192_facts'`; G5 `scripts/check_counts.py` strips comments before reading the lists (the review's decoy is among its negative tests); G2, G3, G6, G7, G8 the docstrings, `LEDGER.md` and `README.md`; its forge file is `lean_rank/scripts/R18hForge.lean` (G8 rewritten for the new signature of `census_capstone_ratio`, so the lines listed in `ci.yml` differ from the review's). Its other controls (`computationOnly192_eq_filter`, `exceptions1000_nodup`, `exceptions_nodup`, `lean_census_count`, `computationOnly192_ordered`, `antidiag_needed`) and its scripts (`lists.py`, `table_cmp.py`, `mutate_counts.py`, under `/home/claude/conductor/r18h/`, outside the repository) are not in the repository. The two GitHub runs it reports as failures (46493701634, 46498357547: exit 143 inside `lake build`, no Lean error) led to the CI changes of run 18 (`CHANGES.md`, 0.8.1).
+> Integrator's note (i18, run 18; an AI model, not read by a person): the report of R18H, the separate hostile Lean review of build agent K11's `lean_rank/LeanRank/Headline.lean`, `HeadlineCensus.lean` and the census capstone (an AI agent that took no part in the build and wrote its verdicts before reading the builder's report), copied unedited from the conductor's reports folder (`reports/r18h.md`, Final of 20:20 UTC 30 November 2026). Verdict: no claim of K11's Headline files fails; gaps G1–G8 (wording and completeness; no theorem fails, no count changes). All eight were applied in run 18 by i18 with the review's replacement text: G1 `bh_df` and `edge_sums_ne` (its `R18hControls`) are now in `HeadlineCensus.lean` (with a wrapper `Headline.edge_sums_ne`), and `census_capstone_ratio` no longer has the hypothesis `hne` (its control likewise); its `capstone_needs_more_than_bd` is in `HeadlineCensus.lean` as a control; G4 `Headline.computationOnly192_facts` is the review's `computationOnly192_facts'`; G5 `scripts/check_counts.py` strips comments before reading the lists (the review's decoy is among its negative tests); G2, G3, G6, G7, G8 the docstrings, `LEDGER.md` and `README.md`; its forge file is `lean_rank/scripts/R18hForge.lean` (G8 rewritten for the new signature of `census_capstone_ratio`, so the lines listed in `ci.yml` differ from the review's). Its other controls (`computationOnly192_eq_filter`, `exceptions1000_nodup`, `exceptions_nodup`, `lean_census_count`, `computationOnly192_ordered`, `antidiag_needed`) and its scripts (`lists.py`, `table_cmp.py`, `mutate_counts.py`, under `<workspace>/r18h/`, outside the repository) are not in the repository. The two GitHub runs it reports as failures (46493701634, 46498357547: exit 143 inside `lake build`, no Lean error) led to the CI changes of run 18 (`CHANGES.md`, 0.8.1).
 
 Written by an AI model (r18h), not read by a person.
 
 # R18H: separate hostile review of K11's `Headline.lean` and the census capstone
 
-Started: Mon Nov 30 19:08 UTC 2026. Tree under review: `/home/claude/conductor/int18_k11` (branch `run18_k11`, head aa7ddb1),
-read-only. Scratch: `/home/claude/conductor/r18h/`. `reports/k11.md` not read before the verdicts.
+Started: Mon Nov 30 19:08 UTC 2026. Tree under review: `<workspace>/int18_k11` (branch `run18_k11`, head aa7ddb1),
+read-only. Scratch: `<workspace>/r18h/`. `reports/k11.md` not read before the verdicts.
 
 ## Log
 - 19:08 UTC: read briefs (r18h, COMMON17, LEAN17), method model r17l; started report.
@@ -27,7 +27,7 @@ read-only. Scratch: `/home/claude/conductor/r18h/`. `reports/k11.md` not read be
 - 19:15 UTC: checked that the Mac's mirror of main (44bf07b) equals K11's tree on every `.lean/.toml/.json/lean-toolchain`
   file outside K11's five (aggregate sha256 4724ca1d… on both sides), so "mirror + my tarball" = K11's tree.
   Wrote `lean_rank/LeanRank/R18hControls.lean` (must compile) and `lean_rank/scripts/R18hForge.lean` (G1–G14, must fail
-  at 14 17 20 23 28 31 34 40 46 52 58 62 65 67) in my copy `/home/claude/conductor/r18h/tree` (git archive of aa7ddb1).
+  at 14 17 20 23 28 31 34 40 46 52 58 62 65 67) in my copy `<workspace>/r18h/tree` (git archive of aa7ddb1).
 - 19:17–19:20 UTC: started on GitHub **r18h-ctl** (`r18h_1.tgz`, sha256 7d4669ce…: K11's five files + my two; rank job, full mode,
   `.lean-ci/run` = HeadlineForge, R18hForge) and **r18h-fresh** (`r18h_2.tgz`, sha256 99a5b075…: all 78 `lean_rank/LeanRank`
   and 77 `MagicSquareOfSquares` modules with one comment line appended so nothing is replayed from the cache; targets
@@ -183,7 +183,7 @@ for another ratio; G13 a wrong count; G14 seven lines taken for `IsMSS`) fails a
 All are wording or completeness gaps; no theorem fails, no count changes.
 
 **G1 (the ratio 1 : 1; `Headline.lean:38-39`, `:138-146`; `HeadlineCensus.lean:238-246`).** Add to
-`HeadlineCensus.lean` the two theorems of `lean_rank/LeanRank/R18hControls.lean` (`/home/claude/conductor/r18h/tree`),
+`HeadlineCensus.lean` the two theorems of `lean_rank/LeanRank/R18hControls.lean` (`<workspace>/r18h/tree`),
 `bh_df` and `edge_sums_ne` (kernel-checked, standard axioms, run 46494062901), and either drop `hne` from
 `census_capstone_ratio` (body: `census_capstone_ratio_all`'s) or add `census_capstone_ratio_all` beside it. Then replace
 `Headline.lean:38-39`
@@ -292,7 +292,7 @@ and `Headline.lean:130` "**The census in Lean.**" by "**The census, reduced in L
 - K11's point that no single Lean theorem goes from formal-conjectures' `OpenStatement` (main library, v4.33.1) to the
   capstone (v4.36.0) stands; `isMSS_iff` makes `IsMSS` readable on its own, so the capstone does not depend on that step.
 
-## Files (all under `/home/claude/conductor/r18h/`, not in any repository; nothing committed, pushed or published)
+## Files (all under `<workspace>/r18h/`, not in any repository; nothing committed, pushed or published)
 - `lists.py` (own parse of the Lean lists and recomputation), `lists.json`, `table_cmp.py` (`docs/CENSUS_TABLE.md` of
   run18_d18 against the list), `mutate_counts.py` (mutation tests of `check_headline`).
 - `tree/` = `git archive aa7ddb1` of K11's branch plus `lean_rank/LeanRank/R18hControls.lean` (12 theorems, each with
@@ -300,7 +300,7 @@ and `Headline.lean:130` "**The census in Lean.**" by "**The census, reduced in L
   `HeadlineCensus`/`Headline`) and `lean_rank/scripts/R18hForge.lean` (G1–G14, must fail at
   14 17 20 23 28 31 34 40 46 52 58 62 65 67; can be added to the rank forge loop as
   `'R18hForge:14 17 20 23 28 31 34 40 46 52 58 62 65 67'` if the integrator wants it).
-- Tarballs `/mnt/user-data/outputs/r18h_1.tgz` … `r18h_4.tgz`. GitHub runs: 46494062901 (fresh, success),
+- Tarballs `<workspace>/r18h_1.tgz` … `r18h_4.tgz`. GitHub runs: 46494062901 (fresh, success),
   46499154668 (controls incl. `computationOnly192_facts'`, success), 46501434221 (full mode, success),
   46493701634 and 46498357547 (full mode with my controls: runner killed `lake build`, exit 143, no Lean error).
 

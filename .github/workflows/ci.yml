@@ -8,19 +8,20 @@ name: CI
 # both to what it guards. Lean builds of candidate trees run in lean-ci.yml, on branches lean-ci/** only; ci.yml does not
 # run there (it runs on pushes to main, tags, pull requests and by hand).
 # Two levels here. Every push to main runs `build` (Lean, the axiom audit, the generated files, the C searches), `rank` (the
-# sub-project lean_rank/ on Lean v4.36.0 with Stoll's EllipticCurves, with the 22 main-tree modules it compiles) and `quick`
+# sub-project lean_rank/ on Lean v4.36.0 with Stoll's EllipticCurves, with the 26 main-tree modules it compiles, the roots of
+# lean_rank/lakefile.toml (their imports add none)) and `quick`
 # (the manifest, the counts check, the transcript checkers and a few small reruns): 23, 12 and 27 minutes on GitHub's runner
 # (run 46316544746, branch lean-ci/run16c, tree = main 1389045). The long jobs, `four-points` (54 minutes there),
 # `census-support` (since run 17: the steps of the former job `descents` that a tier-B row rests on; 17 minutes on a dry run) and
 # `twist-search` (2 minutes), run on a pull request, on a tag, by hand (Actions, CI, "Run workflow"), and on a push whose
 # commit message contains [full ci]. A green mark on a push without [full ci] therefore says less than a green mark on a
-# full run: the long jobs show as skipped. They do not regenerate everything: OUTPUTS.md lists the committed outputs that no
+# full run: the long jobs show as skipped. They do not regenerate everything: docs/OUTPUTS.md lists the committed outputs that no
 # job reruns (the wide runs, the scan beyond 1100, the Magma transcripts and others).
 # Since run 18 (i18) the Lean jobs `build` and `rank` set LEAN_NUM_THREADS=2 (Lean's default is the number of cores, 4
 # here): a build of lean_rank/ that compiled every module with four parallel Lean processes used 13.2 of the runner's
 # 16 GB and all 3 GB of swap (lean-ci run 46524910618), with two 10.8 GB and 1.6 GB (run 46524912129, 7 minutes slower on
 # that full build, no slower for the main library); two lean-ci runs (exit 143 in lake build) and this file's `rank` on
-# 44bf07b (runner lost) had died in such builds. Their steps have timeouts, and scripts/ci_memlog.sh logs the memory
+# 44bf07b (runner lost) had died in such builds. Their steps have timeouts, and scripts/checks/ci_memlog.sh logs the memory
 # every 15 s (the peak is printed at the end of the job, also when it fails).
 # The three actions are pinned by commit hash (the tag is in the comment: lean-action as of 24 November 2026; checkout and
 # setup-python moved on 26 November 2026 from v4 and v5, which run on the deprecated Node 20, to v5.1.0 and v6.3.0, which
@@ -32,6 +33,16 @@ on:
   pull_request:
   workflow_dispatch:
 
+# 0.9.0: least privilege (no job writes to the repository: the token can only read it), and one run per branch or pull
+# request at a time: on a pull request a newer push cancels the older run; on main and on tags a newer run waits for the
+# running one (GitHub keeps at most one waiting run per group, so a third push replaces the waiting one).
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -39,43 +50,43 @@ jobs:
       LEAN_NUM_THREADS: '2'
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
-      - name: Memory log in the background (scripts/ci_memlog.sh, every 15 s; its peak is printed by the last step)
+      - name: Memory log in the background (scripts/checks/ci_memlog.sh, every 15 s; its peak is printed by the last step)
         shell: bash
-        run: nohup bash scripts/ci_memlog.sh loop "$RUNNER_TEMP/mem.txt" > /dev/null 2>&1 &
+        run: nohup bash scripts/checks/ci_memlog.sh loop "$RUNNER_TEMP/mem.txt" > /dev/null 2>&1 &
       - name: Generated Lean files match their generators
         shell: bash
         run: |
           set -e
-          python3 -m py_compile scripts/g1_full/*.py scripts/search/*.py scripts/gauss_descent/*.py scripts/second_descent/*.py scripts/hill/*.py
-          python3 -m py_compile experiments/census2000/*.py experiments/census-wide/*.py experiments/census-wide/*/*.py experiments/open-ratio/*.py experiments/open-ratio/four/*.py
-          python3 scripts/g1_full/check_evidence.py
-          python3 scripts/g1_full/check_evidence.py --negative > /tmp/negative.out
-          grep -q '^negative tests: 520 altered records, all rejected' /tmp/negative.out
-          test "$(cat MagicSquareOfSquares/*.lean | grep -c '^theorem \|^private theorem ')" = "$(cat scripts/declared_theorems.txt)"
-          python3 scripts/g1_full/octic_check.py > /tmp/octic.out
-          diff /tmp/octic.out <(tail -n +2 scripts/g1_full/octic_check.txt)
-          python3 scripts/g1_full/height_sides.py > /tmp/height_sides.out
-          diff /tmp/height_sides.out scripts/g1_full/height_sides.txt
-          grep -q "$(sha256sum scripts/search/seven.c | cut -d' ' -f1)" scripts/search/seven_search.txt
-          gcc -O2 -Wall -Wextra -Werror -o /tmp/seven scripts/search/seven.c -lm
-          gcc -O2 -Wall -Wextra -Werror -o /tmp/seven_brute scripts/search/seven_brute.c
-          /tmp/seven 1 100000 | tee /tmp/seven.out
-          grep -q "7 squares=235 8 squares=0 9 squares=0; multiples of Bremner's square=235 other=0" /tmp/seven.out
-          test "$(/tmp/seven_brute 430 | sort -u)" = "425 138600 41496 7"
-          gcc -O2 -Wall -Wextra -Werror -o /tmp/ratio_pairs scripts/search/ratio_pairs.c -lm
-          for H in 100 400; do grep -qxF "$(/tmp/ratio_pairs $H scripts/g1_full/modp_classes.txt)" scripts/search/ratio_pairs.txt; done
-          grep -qxF "$(python3 scripts/search/ratio_pairs_brute.py 50 scripts/g1_full/modp_classes.txt)" scripts/search/ratio_pairs.txt
-          gcc -O2 -Wall -Wextra -Werror -o /tmp/twist_find scripts/search/twist_find.c -lm
-          test -z "$(/tmp/twist_find 80 80)"
-          python3 scripts/g1_full/gen_lean.py
-          python3 scripts/g1_full/gen_census1000.py
-          python3 scripts/g1_full/gen_sizecheck.py
-          python3 scripts/cover_descent/lean_cert.py
+          python3 -m py_compile scripts/census/g1_full/*.py scripts/census/search/*.py scripts/census/gauss_descent/*.py scripts/census/second_descent/*.py experiments/cuboid_and_related/hill_preprint/*.py
+          python3 -m py_compile experiments/census_extended/census_1000_3000/*.py experiments/census_extended/census_3000_11000/*.py experiments/census_extended/census_3000_11000/*/*.py experiments/census/ratio_627_364_over_qi/*.py experiments/census/ratio_627_364_over_qi/four/*.py
+          python3 scripts/census/g1_full/check_evidence.py
+          python3 scripts/census/g1_full/check_evidence.py --negative > $RUNNER_TEMP/negative.out
+          grep -q '^negative tests: 520 altered records, all rejected' $RUNNER_TEMP/negative.out
+          test "$(cat MagicSquareOfSquares/*.lean | grep -c '^theorem \|^private theorem ')" = "$(cat scripts/checks/declared_theorems.txt)"
+          python3 scripts/census/g1_full/octic_check.py > $RUNNER_TEMP/octic.out
+          diff $RUNNER_TEMP/octic.out <(tail -n +2 scripts/census/g1_full/octic_check.txt)
+          python3 scripts/census/g1_full/height_sides.py > $RUNNER_TEMP/height_sides.out
+          diff $RUNNER_TEMP/height_sides.out scripts/census/g1_full/height_sides.txt
+          grep -q "$(sha256sum scripts/census/search/seven.c | cut -d' ' -f1)" scripts/census/search/seven_search.txt
+          gcc -O2 -Wall -Wextra -Werror -o $RUNNER_TEMP/seven scripts/census/search/seven.c -lm
+          gcc -O2 -Wall -Wextra -Werror -o $RUNNER_TEMP/seven_brute scripts/census/search/seven_brute.c
+          $RUNNER_TEMP/seven 1 100000 | tee $RUNNER_TEMP/seven.out
+          grep -q "7 squares=235 8 squares=0 9 squares=0; multiples of Bremner's square=235 other=0" $RUNNER_TEMP/seven.out
+          test "$($RUNNER_TEMP/seven_brute 430 | sort -u)" = "425 138600 41496 7"
+          gcc -O2 -Wall -Wextra -Werror -o $RUNNER_TEMP/ratio_pairs scripts/census/search/ratio_pairs.c -lm
+          for H in 100 400; do grep -qxF "$($RUNNER_TEMP/ratio_pairs $H scripts/census/g1_full/modp_classes.txt)" scripts/census/search/ratio_pairs.txt; done
+          grep -qxF "$(python3 scripts/census/search/ratio_pairs_brute.py 50 scripts/census/g1_full/modp_classes.txt)" scripts/census/search/ratio_pairs.txt
+          gcc -O2 -Wall -Wextra -Werror -o $RUNNER_TEMP/twist_find scripts/census/search/twist_find.c -lm
+          test -z "$($RUNNER_TEMP/twist_find 80 80)"
+          python3 scripts/census/g1_full/gen_lean.py
+          python3 scripts/census/g1_full/gen_census1000.py
+          python3 scripts/census/g1_full/gen_sizecheck.py
+          python3 scripts/census/cover_descent/lean_cert.py
           # run 16 (K4): the 250-entry witness table of LL-5 (LocalLawFiveTable.lean) against its generator (under a second)
-          python3 -I -B scripts/local_law/gen_ll5_table.py | cmp - MagicSquareOfSquares/LocalLawFiveTable.lean
+          python3 -I -B scripts/census/local_law/gen_ll5_table.py | cmp - MagicSquareOfSquares/LocalLawFiveTable.lean
           # run 17 (K5, i17e): the five-class certificates of CensusLocalStep5At719/At991, searched and checked by the exact
           # twin of entryCls5, against the committed output (3 s)
-          python3 -I -B scripts/census_local_step5/gen_cert5.py | cmp - scripts/census_local_step5/gen_cert5.txt
+          python3 -I -B scripts/census/census_local_step5/gen_cert5.py | cmp - scripts/census/census_local_step5/gen_cert5.txt
           # run 20 (K14): the M3-12 second-pass modules M3K14Up (Computation 4.1(1) upstairs) and M3K14R1 (Computation
           # 4.1(2) in the chart (R1), Appendix B) against their generator (pure Python, exact, under a second), and the
           # generator's own controls (Appendix B reproduced; the centre's exponent 1 and eta_4*E/l_(1,0) refused)
@@ -90,26 +101,26 @@ jobs:
         shell: bash
         run: |
           set -o pipefail
-          lake env lean scripts/Audit.lean | tee audit.txt
+          lake env lean scripts/checks/Audit.lean | tee audit.txt
           grep '^AUDIT OK:' audit.txt >> "$GITHUB_STEP_SUMMARY"
-          diff <(grep '^AUDIT OK:' audit.txt) scripts/audit_line.txt
-          diff <(sort audit.txt) <(sort scripts/audit_output.txt)
+          diff <(grep '^AUDIT OK:' audit.txt) scripts/checks/audit_line.txt
+          diff <(sort audit.txt) <(sort scripts/checks/audit_output.txt)
           echo "::notice title=Axiom audit::$(grep '^AUDIT OK:' audit.txt)"
-          lake env lean scripts/AuditInternal.lean > internal.txt
-          diff <(sort internal.txt) <(sort scripts/audit_internal.txt)
+          lake env lean scripts/checks/AuditInternal.lean > internal.txt
+          diff <(sort internal.txt) <(sort scripts/checks/audit_internal.txt)
       - name: The count 306 + 119 = 425, and forged certificates are refused
         timeout-minutes: 30
         shell: bash
         run: |
           set -e -o pipefail
-          lake env lean scripts/CoverDescentChecks.lean
-          lake env lean scripts/TwoDescentChecks.lean
+          lake env lean scripts/checks/CoverDescentChecks.lean
+          lake env lean scripts/checks/TwoDescentChecks.lean
           # run 16 (K4): LL-2, LL-5, LL-S over Z_p (LocalLaw*.lean): each of the eight forged claims fails, at its own line,
           # and nothing else fails (the honest example at the end is accepted). The forged controls of the other run-16
           # modules are inside the library, so the build checks them: CensusLocalStep (forged certificates `= false` by
           # `decide +kernel`), SevenTwoPrimesChecks* (`fail_if_success`, and false variants proved false).
-          if lake env lean scripts/LocalLawForge.lean > LocalLawForge.txt 2>&1; then echo "forged claims accepted in LocalLawForge"; exit 1; fi
-          test "$(sed -n 's/^scripts\/LocalLawForge.lean:\([0-9]*\):[0-9]*: error.*/\1/p' LocalLawForge.txt | tr '\n' ' ')" = "26 29 32 40 43 46 49 53 "
+          if lake env lean scripts/checks/LocalLawForge.lean > LocalLawForge.txt 2>&1; then echo "forged claims accepted in LocalLawForge"; exit 1; fi
+          test "$(sed -n 's/^scripts\/checks\/LocalLawForge.lean:\([0-9]*\):[0-9]*: error.*/\1/p' LocalLawForge.txt | tr '\n' ' ')" = "26 29 32 40 43 46 49 53 "
           # run 18 (REF18, F15): a forged claim must be refused, not broken: no unknown name, recursion limit, timeout or parse error;
           # run 19 (REFK13, H1): nor an ambiguous name, a failed instance synthesis or a non-function applied ("(kernel) application
           # type mismatch" stays a refusal: it is how `decide +kernel` rejects a false claim)
@@ -117,7 +128,7 @@ jobs:
       - name: Memory (the peak of the log)
         if: always()
         shell: bash
-        run: bash scripts/ci_memlog.sh summary "$RUNNER_TEMP/mem.txt" | tee -a "$GITHUB_STEP_SUMMARY"
+        run: bash scripts/checks/ci_memlog.sh summary "$RUNNER_TEMP/mem.txt" | tee -a "$GITHUB_STEP_SUMMARY"
 
   rank:
     # lean_rank/: rank E(Q) >= 2 on the 254 twice-square curves m <= 1000 (UNIFORM_RANK.md, section 7), a sub-project on
@@ -131,9 +142,9 @@ jobs:
       LEAN_NUM_THREADS: '2'
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
-      - name: Memory log in the background (scripts/ci_memlog.sh, every 15 s; its peak is printed by the last step)
+      - name: Memory log in the background (scripts/checks/ci_memlog.sh, every 15 s; its peak is printed by the last step)
         shell: bash
-        run: nohup bash scripts/ci_memlog.sh loop "$RUNNER_TEMP/mem.txt" > /dev/null 2>&1 &
+        run: nohup bash scripts/checks/ci_memlog.sh loop "$RUNNER_TEMP/mem.txt" > /dev/null 2>&1 &
       - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
         timeout-minutes: 150
         with:
@@ -263,7 +274,7 @@ jobs:
       - name: Memory (the peak of the log)
         if: always()
         shell: bash
-        run: bash scripts/ci_memlog.sh summary "$RUNNER_TEMP/mem.txt" | tee -a "$GITHUB_STEP_SUMMARY"
+        run: bash scripts/checks/ci_memlog.sh summary "$RUNNER_TEMP/mem.txt" | tee -a "$GITHUB_STEP_SUMMARY"
 
   quick:
     # On every push: what can be checked in a few minutes.  The transcripts of Magma against the committed outputs, the
@@ -277,69 +288,81 @@ jobs:
           python-version: '3.13'
       - name: every file has the hash listed in MANIFEST.sha256, and no file is unlisted
         shell: bash
-        run: python3 scripts/verify_manifest.py
-      - name: the counts check of run 17 (scripts/check_counts.py, I17a), the moving numbers against their sources and the documents
+        run: python3 scripts/checks/verify_manifest.py
+      - name: the counts check of run 17 (scripts/checks/check_counts.py, I17a), the moving numbers against their sources and the documents
         shell: bash
-        run: python3 -I -B scripts/check_counts.py
-      - name: the links check of run 17 (scripts/check_links.py, I17c), every relative Markdown link resolves and MAP.md names every Lean file, docs file and experiments folder
+        run: python3 -I -B scripts/checks/check_counts.py
+      - name: the links check of run 17 (scripts/checks/check_links.py, I17c), every relative Markdown link resolves and MAP.md names every Lean file, docs file and experiments folder
         shell: bash
-        run: python3 -I -B scripts/check_links.py
-      - name: the census table of run 18 (scripts/census_table.py, d18), regenerated from the repository's data and compared byte for byte with docs/CENSUS_TABLE.md (under a second)
+        run: python3 -I -B scripts/checks/check_links.py
+      - name: the tiers check (scripts/checks/check_tiers.py, 0.9.0), the tiers of the results in its list agree with LEDGER.md, and planted flips are caught
         shell: bash
-        run: python3 -I -B scripts/census_table.py | cmp - docs/CENSUS_TABLE.md
-      - name: the closing curves and second programs of run 18 (h18; experiments/census_second_program/README.md), every model of scripts/g1_full/closing_curves_192.tsv rebuilt from (m, n), and the committed Magma transcript, own 2-descent and exact L-value records re-checked against the curves (the records, not the series), forged transcripts refused, and the torsion step of the 60 rank-0 closures rerun without PARI (pure Python and sympy, no Magma, no PARI; about two minutes)
+        run: python3 -I -B scripts/checks/check_tiers.py && python3 -I -B scripts/checks/check_tiers.py --selftest
+      - name: the counts of README.md against their sources (scripts/checks/check_readme_numbers.py, 0.9.0), with planted changes refused
         shell: bash
-        run: pip install -q sympy==1.14.0 && python3 -I -B scripts/g1_full/closing_curves_192.py && python3 -I -B experiments/census_second_program/check_second_program.py && python3 -I -B experiments/census_second_program/check_second_program.py --negative && python3 -I -B experiments/census_second_program/rank0_torsion.py
-      - name: the extended census table of run 18 (x9k; experiments/census-extended/README.md, not counted), rebuilt from its committed inputs (curves, the Magma transcript, routes) and compared with the committed table and files, then 19 forged inputs that must be refused (pure Python, no Magma, no PARI; seconds)
+        run: python3 -I -B scripts/checks/check_readme_numbers.py && python3 -I -B scripts/checks/check_readme_numbers.py --selftest
+      - name: every Python package CI installs is pinned once, in requirements.txt (scripts/checks/check_pins.py, 0.9.0)
         shell: bash
-        run: python3 -I -B experiments/census-extended/build_table.py && python3 -I -B experiments/census-extended/build_table.py --negative
-      - name: the results index of release 0.8.5 (INDEX; docs/RESULTS_INDEX.md), the generated Lean theorem lists compared with the Lean sources, the search's controls, and the tally of the 1977 line certificates of experiments/genus1_classification/run_1977/ with its negative controls (pure Python; seconds)
+        run: python3 -I -B scripts/checks/check_pins.py && python3 -I -B scripts/checks/check_pins.py --selftest
+      - name: every folder checksum list (SHA256SUMS, *.sha256, MANIFEST.txt) holds for the files it names (scripts/checks/check_sums.py)
+        shell: bash
+        run: python3 -I -B scripts/checks/check_sums.py && python3 -I -B scripts/checks/check_sums.py --selftest
+      - name: the census table of run 18 (scripts/tools/census_table.py, d18), regenerated from the repository's data and compared byte for byte with docs/CENSUS_TABLE.md (under a second)
+        shell: bash
+        run: python3 -I -B scripts/tools/census_table.py | cmp - docs/CENSUS_TABLE.md
+      - name: the closing curves and second programs of run 18 (h18; experiments/census/second_programs/README.md), every model of scripts/census/g1_full/closing_curves_192.tsv rebuilt from (m, n), and the committed Magma transcript, own 2-descent and exact L-value records re-checked against the curves (the records, not the series), forged transcripts refused, and the torsion step of the 60 rank-0 closures rerun without PARI (pure Python and sympy, no Magma, no PARI; about two minutes)
+        shell: bash
+        run: pip install -q -c "$GITHUB_WORKSPACE/requirements.txt" sympy && python3 -I -B scripts/census/g1_full/closing_curves_192.py && python3 -I -B experiments/census/second_programs/check_second_program.py && python3 -I -B experiments/census/second_programs/check_second_program.py --negative && python3 -I -B experiments/census/second_programs/rank0_torsion.py
+      - name: the extended census table of run 18 (x9k; experiments/census_extended/extended_table/README.md, not counted), rebuilt from its committed inputs (curves, the Magma transcript, routes) and compared with the committed table and files, then 19 forged inputs that must be refused (pure Python, no Magma, no PARI; seconds)
+        shell: bash
+        run: python3 -I -B experiments/census_extended/extended_table/build_table.py && python3 -I -B experiments/census_extended/extended_table/build_table.py --negative
+      - name: the results index of release 0.8.5 (INDEX; docs/RESULTS_INDEX.md), the generated Lean theorem lists compared with the Lean sources, the search's controls, and the tally of the 1977 line certificates of experiments/curves_on_the_surface/genus1_classification/run_1977/ with its negative controls (pure Python; seconds)
         shell: bash
         run: |
           set -e -o pipefail
-          python3 -I -B scripts/lean_theorems.py --check
-          python3 -I -B scripts/lean_theorems.py --root lean_rank/LeanRank --check
-          python3 -I -B scripts/lean_theorems.py --selftest
-          python3 -I -B scripts/find_result.py --selftest
-          python3 -I -B experiments/genus1_classification/run_1977/check_certs_1977.py
-          python3 -I -B experiments/genus1_classification/run_1977/check_certs_1977.py --negative
+          python3 -I -B scripts/tools/lean_theorems.py --check
+          python3 -I -B scripts/tools/lean_theorems.py --root lean_rank/LeanRank --check
+          python3 -I -B scripts/tools/lean_theorems.py --selftest
+          python3 -I -B scripts/tools/find_result.py --selftest
+          python3 -I -B experiments/curves_on_the_surface/genus1_classification/run_1977/check_certs_1977.py
+          python3 -I -B experiments/curves_on_the_surface/genus1_classification/run_1977/check_certs_1977.py --negative
       - name: transcript checkers, counts, and a small rerun of each descent program
         shell: bash
         run: |
           set -e -o pipefail
-          pip install -q -r scripts/g1_full/requirements.txt
-          pip install -q sympy==1.14.0
+          pip install -q -c "$GITHUB_WORKSPACE/requirements.txt" -r scripts/census/g1_full/requirements.txt
+          pip install -q -c "$GITHUB_WORKSPACE/requirements.txt" sympy
           # run 20 (K14): the SymPy checks of the certificates written by hand into the M3K14 modules (a second)
           python3 -I -B lean_rank/scripts/m3k14_certs.py | diff - lean_rank/scripts/m3k14_certs.txt
           # run 10 (tier D): the exchange symmetry at the nine open ratios (exact, a second)
-          python3 -I experiments/exchange/open_pairs.py | diff - experiments/exchange/open_pairs.txt
-          python3 scripts/g1_full/check_sigma.py | diff - scripts/g1_full/check_sigma.txt
-          python3 scripts/g1_full/sigma_exact.py | diff - scripts/g1_full/sigma_exact.txt
-          (cd scripts/second_descent && python3 second_exact.py | diff - second_exact.txt)
-          python3 scripts/degenerate_squares.py 1000 | diff - scripts/degenerate_squares.txt
-          python3 scripts/g1_full/sigma_generic.py | diff - scripts/g1_full/sigma_generic.txt
-          python3 scripts/g1_full/two_descent_certs.py | diff - scripts/g1_full/two_descent_certs.txt
+          python3 -I experiments/census/exchange_symmetry/open_pairs.py | diff - experiments/census/exchange_symmetry/open_pairs.txt
+          python3 scripts/census/g1_full/check_sigma.py | diff - scripts/census/g1_full/check_sigma.txt
+          python3 scripts/census/g1_full/sigma_exact.py | diff - scripts/census/g1_full/sigma_exact.txt
+          (cd scripts/census/second_descent && python3 second_exact.py | diff - second_exact.txt)
+          python3 scripts/census/degenerate_squares.py 1000 | diff - scripts/census/degenerate_squares.txt
+          python3 scripts/census/g1_full/sigma_generic.py | diff - scripts/census/g1_full/sigma_generic.txt
+          python3 scripts/census/g1_full/two_descent_certs.py | diff - scripts/census/g1_full/two_descent_certs.txt
           # SELMER_SQUARE.md: the forged inputs, and the rule of Proposition S2 against the committed exact descent (about a minute)
-          python3 scripts/g1_full/selmer_square.py --negative | diff - scripts/g1_full/selmer_square_negative.txt
-          # SELMER_SQUARE.md, OUTPUTS.md: the exact descent rerun for m <= 300 (108 curves), against the first rows of the
+          python3 scripts/census/g1_full/selmer_square.py --negative | diff - scripts/census/g1_full/selmer_square_negative.txt
+          # SELMER_SQUARE.md, docs/OUTPUTS.md: the exact descent rerun for m <= 300 (108 curves), against the first rows of the
           # committed table and JSON (m <= 5000 takes 26 minutes), and the rank-2 check of the recorded points (about 30 s)
           T=$(mktemp -d)
-          python3 scripts/g1_full/selmer_square.py --max 300 --dump-tsv > "$T/ss300.tsv"
-          diff "$T/ss300.tsv" <(head -n 109 scripts/g1_full/selmer_square_5000.tsv)
-          python3 scripts/g1_full/selmer_square.py --max 300 --dump-json > "$T/ss300.json"
-          python3 -c "import json, sys; a = json.load(open(sys.argv[1])); b = json.load(open(sys.argv[2])); sys.exit(0 if len(a) == 108 and a == b[:108] else 1)" "$T/ss300.json" scripts/g1_full/selmer_square_5000.json
-          python3 scripts/g1_full/selmer_square_rank2.py | diff - scripts/g1_full/selmer_square_rank2.txt
-          python3 scripts/g1_full/selmer_square_rank2.py --negative > "$T/r2neg.txt"
+          python3 scripts/census/g1_full/selmer_square.py --max 300 --dump-tsv > "$T/ss300.tsv"
+          diff "$T/ss300.tsv" <(head -n 109 scripts/census/g1_full/selmer_square_5000.tsv)
+          python3 scripts/census/g1_full/selmer_square.py --max 300 --dump-json > "$T/ss300.json"
+          python3 -c "import json, sys; a = json.load(open(sys.argv[1])); b = json.load(open(sys.argv[2])); sys.exit(0 if len(a) == 108 and a == b[:108] else 1)" "$T/ss300.json" scripts/census/g1_full/selmer_square_5000.json
+          python3 scripts/census/g1_full/selmer_square_rank2.py | diff - scripts/census/g1_full/selmer_square_rank2.txt
+          python3 scripts/census/g1_full/selmer_square_rank2.py --negative > "$T/r2neg.txt"
           test "$(tail -n 1 "$T/r2neg.txt")" = 'negative tests: 2 of 2 refused'
           # SQUARE_SECTION.md: the review's independent second descent for the class 2 on all 108 curves, against the
           # committed table, and its forged inputs (about 45 s)
-          python3 scripts/g1_full/review_t8_rank1.py --class2 300 | diff - scripts/g1_full/review_t8_class2.txt
-          python3 scripts/g1_full/review_t8_rank1.py --negative | diff - scripts/g1_full/review_t8_negative.txt
+          python3 scripts/census/g1_full/review_t8_rank1.py --class2 300 | diff - scripts/census/g1_full/review_t8_class2.txt
+          python3 scripts/census/g1_full/review_t8_rank1.py --negative | diff - scripts/census/g1_full/review_t8_negative.txt
           # SELMER_SQUARE.md: Theorem S1 is not Klagsbrun's obstruction (the part without PARI); SQUARE_SECTION.md: forged inputs
-          python3 scripts/g1_full/klagsbrun_check.py | diff - <(head -n 18 scripts/g1_full/klagsbrun_check.txt; tail -n 1 scripts/g1_full/klagsbrun_check.txt)
-          python3 scripts/g1_full/square_section.py --negative | diff - scripts/g1_full/square_section_negative.txt
-          (cd scripts/second_descent && python3 review_t5_labels.py | diff - review_t5_labels.txt)
-          (cd scripts/g1_full && python3 lemmaD_reduction_check.py | diff - lemmaD_reduction_check.txt)
+          python3 scripts/census/g1_full/klagsbrun_check.py | diff - <(head -n 18 scripts/census/g1_full/klagsbrun_check.txt; tail -n 1 scripts/census/g1_full/klagsbrun_check.txt)
+          python3 scripts/census/g1_full/square_section.py --negative | diff - scripts/census/g1_full/square_section_negative.txt
+          (cd scripts/census/second_descent && python3 review_t5_labels.py | diff - review_t5_labels.txt)
+          (cd scripts/census/g1_full && python3 lemmaD_reduction_check.py | diff - lemmaD_reduction_check.txt)
           python3 lean_rank/scripts/rank_zero_check.py > rzc.txt
           test "$(tail -n 1 rzc.txt)" = 'ALL CHECKS PASSED'
           python3 -I lean_rank/scripts/gen_rank_zero_certs.py rz.lean 4,3 7,1 12,5 24,7 > rzgen.txt
@@ -347,8 +370,8 @@ jobs:
           if python3 -I lean_rank/scripts/gen_rank_zero_certs.py rzbad.lean 15,8 > rzbad.txt 2>&1; then echo 'generator accepted (15, 8)'; exit 1; fi
           rm -f rzc.txt rz.lean rzgen.txt rzbad.lean rzbad.txt
           # run 4: the exact cross-checks of E1(Q(sqrt2)) (rank 0 classes, torsion) and of the census closures in Lean
-          python3 scripts/g1_full/e1_rank0_check.py | diff - scripts/g1_full/e1_rank0_check.txt
-          python3 scripts/g1_full/torsion_e1_check.py | diff - scripts/g1_full/torsion_e1_check.txt
+          python3 scripts/census/g1_full/e1_rank0_check.py | diff - scripts/census/g1_full/e1_rank0_check.txt
+          python3 scripts/census/g1_full/torsion_e1_check.py | diff - scripts/census/g1_full/torsion_e1_check.txt
           python3 -I lean_rank/scripts/gen_census_closure.py cc.lean 4,3 7,1 12,5 24,7 > ccgen.txt
           cmp cc.lean lean_rank/LeanRank/CensusClosure.lean
           python3 -I lean_rank/scripts/census_closure_check.py lean_rank/LeanRank/CensusClosure.lean MagicSquareOfSquares/G1Census1000.lean > ccc.txt
@@ -370,18 +393,18 @@ jobs:
           # run 16 (K1): Python twins of the rank-0 certificates c223, cE, cF, c991 of lean_rank (untrusted; the kernel
           # rechecks them) with their controls, against the committed output (about 3 s)
           (cd lean_rank/scripts && python3 -I -B rank_zero_k1_twin.py | diff - rank_zero_k1_twin.txt)
-          python3 scripts/g1_full/selmer_square_rule.py --max 5000 --tsv-to "$T/rule.tsv" | diff - scripts/g1_full/selmer_square_rule_5000.txt
-          diff "$T/rule.tsv" scripts/g1_full/selmer_square_rule_5000.tsv
+          python3 scripts/census/g1_full/selmer_square_rule.py --max 5000 --tsv-to "$T/rule.tsv" | diff - scripts/census/g1_full/selmer_square_rule_5000.txt
+          diff "$T/rule.tsv" scripts/census/g1_full/selmer_square_rule_5000.tsv
           rm -rf "$T"
-          (cd scripts/second_descent && python3 exact_last_pair.py | diff - exact_last_pair.txt && python3 exact_last_pair.py --negative | diff - exact_last_pair_negative.txt)
-          (cd scripts/g1_full && python3 rank_indep.py | diff - rank_indep.txt && python3 rank_indep.py --negative | diff - rank_indep_negative.txt && python3 rank_indep.py --all | diff - rank_indep_all.txt)
-          (cd scripts/g1_full && python3 rank_indep_heights.py | diff - rank_indep_heights.txt && python3 rank_indep_heights.py --negative | diff - rank_indep_heights_negative.txt)
-          # OUTPUTS.md: committed outputs that were not regenerated anywhere, the fast ones (Sage from requirements.txt, no eclib)
-          (cd scripts/g1_full && python3 height_precision.py | diff - height_precision.txt)
-          (cd scripts/g1_full/genus2 && python3 frobenius.py | diff - <(tail -n +2 frobenius.txt))
-          python3 scripts/g1_full/sigma_exact.py --negative > /tmp/sigma_exact_neg.txt
-          grep -q 'negative tests: 96 altered records, 96 refused' /tmp/sigma_exact_neg.txt
-          cd scripts/gauss_descent
+          (cd scripts/census/second_descent && python3 exact_last_pair.py | diff - exact_last_pair.txt && python3 exact_last_pair.py --negative | diff - exact_last_pair_negative.txt)
+          (cd scripts/census/g1_full && python3 rank_indep.py | diff - rank_indep.txt && python3 rank_indep.py --negative | diff - rank_indep_negative.txt && python3 rank_indep.py --all | diff - rank_indep_all.txt)
+          (cd scripts/census/g1_full && python3 rank_indep_heights.py | diff - rank_indep_heights.txt && python3 rank_indep_heights.py --negative | diff - rank_indep_heights_negative.txt)
+          # docs/OUTPUTS.md: committed outputs that were not regenerated anywhere, the fast ones (Sage from requirements.txt, no eclib)
+          (cd scripts/census/g1_full && python3 height_precision.py | diff - height_precision.txt)
+          (cd scripts/census/g1_full/genus2 && python3 frobenius.py | diff - <(tail -n +2 frobenius.txt))
+          python3 scripts/census/g1_full/sigma_exact.py --negative > $RUNNER_TEMP/sigma_exact_neg.txt
+          grep -q 'negative tests: 96 altered records, 96 refused' $RUNNER_TEMP/sigma_exact_neg.txt
+          cd scripts/census/gauss_descent
           python3 gauss_descent.py 820,799 889,320 4,3 72,65 | sed 's/  \[[0-9.]* s\]$//' | diff - ci_expected.txt
           python3 twocover_check.py | diff - twocover_check.txt
           python3 twocover_check.py --bounded | diff - twocover_bounded.txt
@@ -401,13 +424,13 @@ jobs:
           test "$(tail -n 1 "$lp")" = "closing curves of conductor up to 1e+07: 5 of 89; L(E,1) > 0 with the error bound for all of them: True"
           # LAST_PAIR.md, the fast parts (the two sieves are in the job last-pair of the full run)
           python3 lemma2_general.py | grep -v "PARI stack" | diff - lemma2_general.txt
-          python3 degenerate_section.py /tmp/degenerate_section_polys.txt | grep -v "PARI stack" | diff - degenerate_section.txt
-          diff /tmp/degenerate_section_polys.txt degenerate_section_polys.txt
+          python3 degenerate_section.py $RUNNER_TEMP/degenerate_section_polys.txt | grep -v "PARI stack" | diff - degenerate_section.txt
+          diff $RUNNER_TEMP/degenerate_section_polys.txt degenerate_section_polys.txt
           python3 wide_open.py | diff - route_wide_summary.txt
           # LAST_PAIR.md, section 11: the class d from a short descent on the double cover (Python and sympy only)
           cd ../cover_descent
           python3 cover_descent.py 627,364 | diff - cover_627_364.txt
-          # the input of the exhaustion sample of COMPLETE.md, section 7, test 7 (b) is every 40th line of the list (OUTPUTS.md)
+          # the input of the exhaustion sample of COMPLETE.md, section 7, test 7 (b) is every 40th line of the list (docs/OUTPUTS.md)
           diff <(awk 'NR % 40 == 1' structure/class_selmer_15000_list.txt | cut -d' ' -f1) <(tail -n +2 tuple_bruteforce_15000_sample_in.txt)
           grep -q "^left: \[521266\] (exactly the classes of the known points)$" cover_627_364.txt
           python3 cover_descent.py 820,799 | diff - cover_820_799.txt
@@ -450,7 +473,7 @@ jobs:
           test "$(grep -c "exactly the known points$" tuple_trivial_5000.txt)" = 1523
           diff <(cut -d: -f1 tuple_scan_5000.txt | tr -d '()') <(cut -d' ' -f1 ../gauss_descent/scan_certificates.txt)
           # RATIONAL_DISTANCE.md: the lines with denominator up to 40, the curve, the control with three distances; counts of the whole files
-          cd ../rational_distance
+          cd "$GITHUB_WORKSPACE/experiments/cuboid_and_related/rational_distance"
           # whole output to a file first (head on a live pipe can end it early under pipefail); the summary line is checked too
           rdo=$(mktemp); python3 rd.py scan 2 40 > "$rdo"; head -n 244 "$rdo" | diff - <(head -n 244 rd_scan_2_300.txt)
           test "$(wc -l < "$rdo")" = 245
@@ -464,39 +487,39 @@ jobs:
           python3 rd.py control | diff - rd_control.txt
           python3 rd_prop1.py | diff - rd_prop1.txt
           grep -qx 'PROP1 OK' rd_prop1.txt
-          python3 si_criterion_test.py 4 2>/dev/null | tail -2 > /tmp/si.txt
-          grep -q 'with all hypotheses (would contradict the criterion): 0$' /tmp/si.txt
+          python3 si_criterion_test.py 4 2>/dev/null | tail -2 > $RUNNER_TEMP/si.txt
+          grep -q 'with all hypotheses (would contradict the criterion): 0$' $RUNNER_TEMP/si.txt
           grep -q 'with all hypotheses (would contradict the criterion): 0$' si_criterion_test.txt
-          grep -q 'lower bound 1 and upper bound 1 for the rank$' /tmp/si.txt
+          grep -q 'lower bound 1 and upper bound 1 for the rank$' $RUNNER_TEMP/si.txt
           grep -q 'lower bound 1 and upper bound 1 for the rank$' si_criterion_test.txt
           test "$(grep -c 'the descent set is inside the exhaustion set: True' rd_exhaust.txt)" = 6
-          pip install -q numpy==2.5.5
+          pip install -q -c "$GITHUB_WORKSPACE/requirements.txt" numpy
           # SECOND_DESCENT.md, section 6: the L-value of the curve of (440,279), (719,161) with conductor, root number and a_n computed exactly
-          (cd "$GITHUB_WORKSPACE/scripts/second_descent" && python3 lball_exact.py --all | diff - <(cat lball_exact.txt lball_exact_negative.txt))
-          (cd "$GITHUB_WORKSPACE/scripts/second_descent" && python3 lball_exact.py --census second_123.jsonl | diff - lball_exact_census.txt)
-          (cd "$GITHUB_WORKSPACE/scripts/second_descent" && python3 lball_exact.py --tatetest 4000 | diff - lball_exact_tatetest.txt)
-          (cd "$GITHUB_WORKSPACE/scripts/second_descent" && python3 lball_exact.py --rowtest 3000 | diff - lball_exact_rowtest.txt)
+          (cd "$GITHUB_WORKSPACE/scripts/census/second_descent" && python3 lball_exact.py --all | diff - <(cat lball_exact.txt lball_exact_negative.txt))
+          (cd "$GITHUB_WORKSPACE/scripts/census/second_descent" && python3 lball_exact.py --census second_123.jsonl | diff - lball_exact_census.txt)
+          (cd "$GITHUB_WORKSPACE/scripts/census/second_descent" && python3 lball_exact.py --tatetest 4000 | diff - lball_exact_tatetest.txt)
+          (cd "$GITHUB_WORKSPACE/scripts/census/second_descent" && python3 lball_exact.py --rowtest 3000 | diff - lball_exact_rowtest.txt)
           # run 4: L(E,1) > 0 without PARI for the 53 closing curves of lball.py: the first three, the refusals, the controls
-          (cd "$GITHUB_WORKSPACE/scripts/second_descent" && python3 lball_exact53.py --first 3 --nopari | diff - <(head -n 3 lball_exact53.txt))
-          (cd "$GITHUB_WORKSPACE/scripts/second_descent" && python3 lball_exact53.py --negative | diff - lball_exact53_negative.txt)
-          (cd "$GITHUB_WORKSPACE/scripts/second_descent" && python3 lball_exact53.py --controls | diff - lball_exact53_controls.txt)
+          (cd "$GITHUB_WORKSPACE/scripts/census/second_descent" && python3 lball_exact53.py --first 3 --nopari | diff - <(head -n 3 lball_exact53.txt))
+          (cd "$GITHUB_WORKSPACE/scripts/census/second_descent" && python3 lball_exact53.py --negative | diff - lball_exact53_negative.txt)
+          (cd "$GITHUB_WORKSPACE/scripts/census/second_descent" && python3 lball_exact53.py --controls | diff - lball_exact53_controls.txt)
           # run 4: L(E,1) > 0 without PARI for the 19 census L-value closures: two curves, the refusals, the isogeny chains (about 1 minute)
-          (cd "$GITHUB_WORKSPACE/scripts/g1_full" && python3 census_lvalue_exact.py --pairs '112,15;127,97' | diff - <(sed 's/  (PARI lfun.*//' census_lvalue_exact.txt | head -n 2))
-          (cd "$GITHUB_WORKSPACE/scripts/g1_full" && python3 census_lvalue_exact.py --negative | diff - census_lvalue_exact_negative.txt)
-          (cd "$GITHUB_WORKSPACE/scripts/g1_full" && python3 census_lvalue_exact.py --merge census_lvalue_exact.jsonl > /tmp/clm.txt)
-          (cd "$GITHUB_WORKSPACE/scripts/g1_full" && head -n 20 /tmp/clm.txt | diff - census_lvalue_exact.txt)
+          (cd "$GITHUB_WORKSPACE/scripts/census/g1_full" && python3 census_lvalue_exact.py --pairs '112,15;127,97' | diff - <(sed 's/  (PARI lfun.*//' census_lvalue_exact.txt | head -n 2))
+          (cd "$GITHUB_WORKSPACE/scripts/census/g1_full" && python3 census_lvalue_exact.py --negative | diff - census_lvalue_exact_negative.txt)
+          (cd "$GITHUB_WORKSPACE/scripts/census/g1_full" && python3 census_lvalue_exact.py --merge census_lvalue_exact.jsonl > $RUNNER_TEMP/clm.txt)
+          (cd "$GITHUB_WORKSPACE/scripts/census/g1_full" && head -n 20 $RUNNER_TEMP/clm.txt | diff - census_lvalue_exact.txt)
           # run 5: the torsion step of the 19 census L-value closures without PARI, and its refusals (a few seconds)
-          (cd "$GITHUB_WORKSPACE/scripts/g1_full" && python3 torsion_exact.py | tail -n 1 | grep -qx 'self-test: all as expected')
-          (cd "$GITHUB_WORKSPACE/scripts/g1_full" && python3 torsion_exact.py --negative | tail -n 1 | grep -qx 'negative tests: 22 forged certificates, 22 refused')
-          (cd "$GITHUB_WORKSPACE/scripts/g1_full" && python3 census_lvalue_exact.py --torsion | diff - census_lvalue_exact_torsion.txt)
-          (cd "$GITHUB_WORKSPACE/scripts/g1_full" && python3 census_lvalue_exact.py --torsion-negative | diff - census_lvalue_exact_torsion_negative.txt)
+          (cd "$GITHUB_WORKSPACE/scripts/census/g1_full" && python3 torsion_exact.py | tail -n 1 | grep -qx 'self-test: all as expected')
+          (cd "$GITHUB_WORKSPACE/scripts/census/g1_full" && python3 torsion_exact.py --negative | tail -n 1 | grep -qx 'negative tests: 22 forged certificates, 22 refused')
+          (cd "$GITHUB_WORKSPACE/scripts/census/g1_full" && python3 census_lvalue_exact.py --torsion | diff - census_lvalue_exact_torsion.txt)
+          (cd "$GITHUB_WORKSPACE/scripts/census/g1_full" && python3 census_lvalue_exact.py --torsion-negative | diff - census_lvalue_exact_torsion_negative.txt)
           # run 5: G of infinite order on E+ of (72,65), exact, no PARI (under a second)
-          (cd "$GITHUB_WORKSPACE/scripts/g1_full" && python3 rank_fisher_theta4_order.py | diff - rank_fisher_theta4_order.txt)
-          (cd "$GITHUB_WORKSPACE/scripts/g1_full" && python3 rank_fisher_theta4_order.py --negative | diff - rank_fisher_theta4_order_negative.txt)
+          (cd "$GITHUB_WORKSPACE/scripts/census/g1_full" && python3 rank_fisher_theta4_order.py | diff - rank_fisher_theta4_order.txt)
+          (cd "$GITHUB_WORKSPACE/scripts/census/g1_full" && python3 rank_fisher_theta4_order.py --negative | diff - rank_fisher_theta4_order_negative.txt)
           # run 5: the (627,364) period ratio of kctp_isog.py, exact (Sage, about 8 s)
-          (cd "$GITHUB_WORKSPACE/scripts/second_descent" && python3 kctp_isog_exact.py | diff - kctp_isog_exact.txt)
-          (cd "$GITHUB_WORKSPACE/scripts/second_descent" && python3 kctp_isog_exact.py --negative | diff - kctp_isog_exact_negative.txt)
-          cd ../cover_descent/third
+          (cd "$GITHUB_WORKSPACE/scripts/census/second_descent" && python3 kctp_isog_exact.py | diff - kctp_isog_exact.txt)
+          (cd "$GITHUB_WORKSPACE/scripts/census/second_descent" && python3 kctp_isog_exact.py --negative | diff - kctp_isog_exact_negative.txt)
+          cd "$GITHUB_WORKSPACE/scripts/census/cover_descent/third"
           python3 third_run.py @pairs_other.txt 150 | diff - third_other.txt
           python3 third_run.py "627,364 991,263 820,799 889,320" 150 | diff - <(grep -E '^\((627,364|991,263)\)' third_123.txt; grep -E '^\((820,799|889,320)\)' third_34.txt)
           python3 third_compare.py @../../gauss_descent/pairs34.txt @pairs_123.txt @pairs_other.txt | diff - third_compare.txt
@@ -515,7 +538,7 @@ jobs:
           python3 class_law5.py | diff - class_law5.txt
           python3 class_complete.py | diff - class_complete.txt
           python3 class_good.py --check 700
-          pip install -q sympy==1.14.0
+          pip install -q -c "$GITHUB_WORKSPACE/requirements.txt" sympy
           python3 class_selmer.py | diff - class_selmer.txt
           grep -qx '  the criterion and the local test at the primes below 620 leave the same classes for 425 ratios of 425' class_selmer.txt
           # review of 0b34613: Propositions A and B of COMPLETE.md, the rule at 2, the rows E, the weakness of Passes
@@ -551,7 +574,7 @@ jobs:
           grep -qx "ALL: {'cases': 1752, 'L_in_R': 1752, 'R_in_U': 1752, 'U_in_R': 1752, 'all3': 1732}" attack_out.txt
           grep -q "^mutation 'hint with the residue symbol reversed': 24 (base, prime) pairs; allowed set changes at 8, strictly larger at 8, a tuple with a witness is rejected at 0, a tuple that the exhaustion removes is allowed at 8$" mut_hint_out.txt
           cd ../structure
-          cd ../../perfect_triangle
+          cd "$GITHUB_WORKSPACE/experiments/cuboid_and_related/perfect_triangle"
           python3 pt.py scan 1 25 0.867 | head -n -1 | diff - <(head -n 174 pt_scan_200.txt)
           test "$(grep -c ' degenerate-only$' pt_scan_200.txt)" = 10604
           test "$(wc -l < pt_scan_200.txt)" = 10605
@@ -564,7 +587,7 @@ jobs:
           grep -qx '#E(F_13) = 16' pt_count.txt
           test "$(grep -c 'kept by the 4-form first step: True' pt_control.txt)" = 5
           cd ../rational_distance
-          cd ../cover_descent
+          cd "$GITHUB_WORKSPACE/scripts/census/cover_descent"
           cd ../second_descent
           grep -q "G has infinite order for every other rational tau: True$" degenerate_section.txt
           grep -q "^all identities hold: True$" lemma2_general.txt
@@ -575,13 +598,13 @@ jobs:
           (for r in 2,1 3,2 10,3 4,1 4,3 5,2; do python3 planted_control.py $r 30; done) | grep -v "PARI stack" | diff - planted_control.txt
           cd ../gauss_descent
           python3 subsets_summary.py | diff - subsets_summary.txt
-          cd ../hill
+          cd "$GITHUB_WORKSPACE/experiments/cuboid_and_related/hill_preprint"
           python3 hill_identity.py | diff - hill_identity.txt
           python3 hill_check.py | diff - hill_check.txt
           python3 ap_relaxed.py 250 | diff - ap_relaxed_250.txt
-          gcc -O2 -Wall -Wextra -Werror -fopenmp -o /tmp/ap_exact ap_exact.c
-          /tmp/ap_exact 250 | diff - ap_exact_250.txt
-          # no program above may rewrite a committed file (OUTPUTS.md)
+          gcc -O2 -Wall -Wextra -Werror -fopenmp -o $RUNNER_TEMP/ap_exact ap_exact.c
+          $RUNNER_TEMP/ap_exact 250 | diff - ap_exact_250.txt
+          # no program above may rewrite a committed file (docs/OUTPUTS.md)
           git diff --exit-code
 
   four-points:
@@ -600,51 +623,51 @@ jobs:
         shell: bash
         run: |
           set -e -o pipefail
-          pip install -q -r scripts/g1_full/requirements.txt
-          cd scripts/g1_full
+          pip install -q -c "$GITHUB_WORKSPACE/requirements.txt" -r scripts/census/g1_full/requirements.txt
+          cd scripts/census/g1_full
           (cd ../gauss_descent && python3 gauss_descent.py 820,799 889,320 4,3 72,65 | sed 's/  \[[0-9.]* s\]$//' | diff - ci_expected.txt && python3 gauss_descent.py --pmax=150 $(cat pairs_notrivial_1000.txt) | sed 's/  \[[0-9.]* s\]$//' | diff - gauss_descent_notrivial_1000.txt)
           (cd ../gauss_descent && python3 gd_check.py $(cat pairs34.txt) | diff - gd_check_34.txt && python3 gauss_descent.py --pmax=200 $(cat pairs157.txt) | sed 's/  \[[0-9.]* s\]$//' | diff - gauss_descent_157.txt) &
           GAUSS=$!
-          python3 dm4_twist.py 72,65 137,7 425,168 593,257 920,129 740,539 828,173 840,83 923,757 15,8 21,20 41,1 3 400 > /tmp/dm4_twist.out &
+          python3 dm4_twist.py 72,65 137,7 425,168 593,257 920,129 740,539 828,173 840,83 923,757 15,8 21,20 41,1 3 400 > $RUNNER_TEMP/dm4_twist.out &
           TWIST=$!
-          python3 dm4_identities.py | tee /tmp/dm4_identities.out
-          diff <(sed 's/ *\[[0-9]* s\]//' /tmp/dm4_identities.out) <(sed 's/ *\[[0-9]* s\]//' dm4_identities.txt)
-          mkdir /tmp/fresh
-          grep -v '#' dm4_pairs.txt | xargs -P 4 -I{} sh -c 'python3 dm4.py {} > /tmp/fresh/{}.jsonl'
-          cat /tmp/fresh/*.jsonl > /tmp/dm4_fresh.jsonl
-          test "$(wc -l < /tmp/dm4_fresh.jsonl)" = 52
-          python3 check_evidence.py --dm4 /tmp/dm4_fresh.jsonl
+          python3 dm4_identities.py | tee $RUNNER_TEMP/dm4_identities.out
+          diff <(sed 's/ *\[[0-9]* s\]//' $RUNNER_TEMP/dm4_identities.out) <(sed 's/ *\[[0-9]* s\]//' dm4_identities.txt)
+          mkdir $RUNNER_TEMP/fresh
+          grep -v '#' dm4_pairs.txt | xargs -P 4 -I{} sh -c 'python3 dm4.py {} > $RUNNER_TEMP/fresh/{}.jsonl'
+          cat $RUNNER_TEMP/fresh/*.jsonl > $RUNNER_TEMP/dm4_fresh.jsonl
+          test "$(wc -l < $RUNNER_TEMP/dm4_fresh.jsonl)" = 52
+          python3 check_evidence.py --dm4 $RUNNER_TEMP/dm4_fresh.jsonl
           wait $GAUSS
           wait $TWIST
-          diff <(sed 's/   \[[0-9]* s\]$//' /tmp/dm4_twist.out) dm4_twist.txt
-          grep -q "^72 configurations on twists, 0 outside the bounds" /tmp/dm4_twist.out
+          diff <(sed 's/   \[[0-9]* s\]$//' $RUNNER_TEMP/dm4_twist.out) dm4_twist.txt
+          grep -q "^72 configurations on twists, 0 outside the bounds" $RUNNER_TEMP/dm4_twist.out
       - name: dm_sigma.py and sigma_certify.py on the census ratios they close (G1_FULL_SYSTEM.md, the curves of F0*F8*GL)
         shell: bash
         run: |
           set -e -o pipefail
-          cd scripts/g1_full
-          python3 dm_sigma.py --effort=4 --magma=magma_sigma2_raw.txt,magma_sigma3_raw.txt 91,60 209,120 420,341 572,555 608,105 680,111 741,580 760,39 945,248 > /tmp/sigma_fresh.jsonl
-          python3 dm_sigma.py --magma=magma_sigma2_raw.txt,magma_sigma3_raw.txt 72,65 920,129 > /tmp/sigma_fresh2.jsonl
-          python3 check_sigma.py /tmp/sigma_fresh2.jsonl > /tmp/check_sigma2.txt
-          grep -q '^OK$' /tmp/check_sigma2.txt
-          python3 check_sigma.py /tmp/sigma_fresh.jsonl | tee /tmp/sigma_check.txt
-          grep -q "^of the 24 ratios open in the census before 24 November 2026: 15 closed" /tmp/sigma_check.txt
-          grep -q "^OK$" /tmp/sigma_check.txt
-          python3 sigma_certify.py 91,60:E+ 91,60:E- 209,120:E- 420,341:E- 572,555:E- 608,105:E+ 680,111:E- 741,580:E+ 760,39:E+ 945,248:E+ 72,65:E+ 920,129:E+ | grep -v 'PARI stack' > /tmp/sigma_evidence.txt
-          python3 sigma_exact.py --same-group /tmp/sigma_evidence.txt   # PARI may return -G or G + T: compared exactly up to those
+          cd scripts/census/g1_full
+          python3 dm_sigma.py --effort=4 --magma=magma_sigma2_raw.txt,magma_sigma3_raw.txt 91,60 209,120 420,341 572,555 608,105 680,111 741,580 760,39 945,248 > $RUNNER_TEMP/sigma_fresh.jsonl
+          python3 dm_sigma.py --magma=magma_sigma2_raw.txt,magma_sigma3_raw.txt 72,65 920,129 > $RUNNER_TEMP/sigma_fresh2.jsonl
+          python3 check_sigma.py $RUNNER_TEMP/sigma_fresh2.jsonl > $RUNNER_TEMP/check_sigma2.txt
+          grep -q '^OK$' $RUNNER_TEMP/check_sigma2.txt
+          python3 check_sigma.py $RUNNER_TEMP/sigma_fresh.jsonl | tee $RUNNER_TEMP/sigma_check.txt
+          grep -q "^of the 24 ratios open in the census before 24 November 2026: 15 closed" $RUNNER_TEMP/sigma_check.txt
+          grep -q "^OK$" $RUNNER_TEMP/sigma_check.txt
+          python3 sigma_certify.py 91,60:E+ 91,60:E- 209,120:E- 420,341:E- 572,555:E- 608,105:E+ 680,111:E- 741,580:E+ 760,39:E+ 945,248:E+ 72,65:E+ 920,129:E+ | grep -v 'PARI stack' > $RUNNER_TEMP/sigma_evidence.txt
+          python3 sigma_exact.py --same-group $RUNNER_TEMP/sigma_evidence.txt   # PARI may return -G or G + T: compared exactly up to those
           python3 sigma_twice.py | diff - sigma_twice.txt
-      - name: committed outputs of G1_FULL_SYSTEM.md and UNIFORM_RANK.md that no step above regenerates (OUTPUTS.md)
+      - name: committed outputs of G1_FULL_SYSTEM.md and UNIFORM_RANK.md that no step above regenerates (docs/OUTPUTS.md)
         shell: bash
         run: |
           set -e -o pipefail
-          cd scripts/g1_full
+          cd scripts/census/g1_full
           python3 dm4_degenerate.py 4,3 15,8 21,20 72,65 425,168 920,129 | diff - <(tail -n +2 dm4_degenerate.txt)
           (python3 dm4_validate.py 3,2 2 7/3 11/5 101/17 1009/331 20011/7919; python3 dm4_validate.py 72,65 2 7/3 101/17 1009/331) | diff - dm4_validate.txt
           python3 height_certify.py | diff - height_certify.txt
           python3 sigma_generic.py --pari | grep -v "PARI stack" | diff - sigma_generic_pari.txt
           python3 rank_indep_control.py 30 | diff - rank_indep_control.txt
           python3 rank_indep_control.py --census | diff - rank_indep_control_census.txt
-          pip install -q passagemath-eclib==10.8.14      # eclib is not in requirements.txt
+          pip install -q -c "$GITHUB_WORKSPACE/requirements.txt" passagemath-eclib      # eclib is not in scripts/census/g1_full/requirements.txt
           python3 eclib_check.py | diff - <(tail -n +3 eclib_check.txt)
           # no program of this job may rewrite a committed file
           git diff --exit-code
@@ -674,18 +697,18 @@ jobs:
           set -x
           # the environment these steps had in descents: gmpy ground types for sympy, the requirements, python-flint
           export SYMPY_GROUND_TYPES=gmpy
-          pip install -q -r scripts/g1_full/requirements.txt
-          pip install -q python-flint==0.9.0
+          pip install -q -c "$GITHUB_WORKSPACE/requirements.txt" -r scripts/census/g1_full/requirements.txt
+          pip install -q -c "$GITHUB_WORKSPACE/requirements.txt" python-flint
           # run 4: Fisher's pairing Theta_4 on E+ of (72,65) (rank exactly 1 without Magma), its rechecks, controls and refusals (about 70 s)
-          cd "$GITHUB_WORKSPACE/scripts/g1_full"
+          cd "$GITHUB_WORKSPACE/scripts/census/g1_full"
           for s in rank_fisher_theta4 rank_fisher_theta4_k4 rank_fisher_theta4_k6 rank_fisher_theta4_recheck rank_fisher_theta4_control; do
             python3 $s.py 2>/dev/null | grep -v 'PARI stack' | diff - $s.txt
           done
           python3 rank_fisher_theta4.py --negative 2>/dev/null | grep -v 'PARI stack' | diff - rank_fisher_theta4_negative.txt
-          pip install -q numpy==2.5.5
+          pip install -q -c "$GITHUB_WORKSPACE/requirements.txt" numpy
           # run 4: the 19 census L-value closures, eleven curves by the series without PARI (about 13 minutes)
-          (cd "$GITHUB_WORKSPACE/scripts/g1_full" && python3 census_lvalue_exact.py --pairs '112,15;127,97;240,161;401,79;288,175;463,113;352,135;575,48;863,191;697,696' | diff - <(sed 's/  (PARI lfun.*//' census_lvalue_exact.txt | head -n 10))
-          (cd "$GITHUB_WORKSPACE/scripts/g1_full" && python3 census_lvalue_exact.py --pairs '943,576' | diff - <(sed 's/  (PARI lfun.*//' census_lvalue_exact.txt | sed -n 11p))
+          (cd "$GITHUB_WORKSPACE/scripts/census/g1_full" && python3 census_lvalue_exact.py --pairs '112,15;127,97;240,161;401,79;288,175;463,113;352,135;575,48;863,191;697,696' | diff - <(sed 's/  (PARI lfun.*//' census_lvalue_exact.txt | head -n 10))
+          (cd "$GITHUB_WORKSPACE/scripts/census/g1_full" && python3 census_lvalue_exact.py --pairs '943,576' | diff - <(sed 's/  (PARI lfun.*//' census_lvalue_exact.txt | sed -n 11p))
           # run 3's Fisher descents (rank_fisher*, rank_second), which Theta_4 builds on (about 2.5 minutes)
           for s in rank_fisher rank_fisher5 rank_second; do
             python3 $s.py 2>/dev/null | grep -v 'PARI stack' | diff - $s.txt
@@ -695,7 +718,7 @@ jobs:
           python3 rank_fisher5_local.py --negative 2>/dev/null | grep -v 'PARI stack' | grep -v '^rank_fisher5_local.py: local points' | diff - rank_fisher5_local_negative.txt
           # run 6: Theta_4 by the general module: (72,65) again, (920,129), (760,39), D1 of (631,71) via E'; refusals,
           # controls, re-check, order, the Weil-reciprocity test of div g0 (about 3.5 minutes)
-          cd "$GITHUB_WORKSPACE/scripts/g1_full"
+          cd "$GITHUB_WORKSPACE/scripts/census/g1_full"
           for n in 72,65 920,129 760,39; do t=$(echo $n | tr , _)
             python3 rank_fisher_theta4_gen.py $n 2>/dev/null | grep -v 'PARI stack' | diff - rank_fisher_theta4_gen_$t.txt
             python3 rank_fisher_theta4_gen.py $n --negative 2>/dev/null | grep -v 'PARI stack' | diff - rank_fisher_theta4_gen_${t}_negative.txt
@@ -716,7 +739,7 @@ jobs:
           git diff --exit-code
 
   twist-search:
-    # scripts/search/twist_search.txt: no t0 = p/q != 1 with m, p, q <= 400 at which all four points are rational on a twist.
+    # scripts/census/search/twist_search.txt: no t0 = p/q != 1 with m, p, q <= 400 at which all four points are rational on a twist.
     if: github.event_name != 'push' || startsWith(github.ref, 'refs/tags/') || contains(github.event.head_commit.message, '[full ci]')
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -726,18 +749,18 @@ jobs:
         shell: bash
         run: |
           set -e
-          gcc -O2 -Wall -Wextra -Werror -o /tmp/twist_find scripts/search/twist_find.c -lm
-          /tmp/twist_find 400 400 2 200 > /tmp/tw1.out &
+          gcc -O2 -Wall -Wextra -Werror -o $RUNNER_TEMP/twist_find scripts/census/search/twist_find.c -lm
+          $RUNNER_TEMP/twist_find 400 400 2 200 > $RUNNER_TEMP/tw1.out &
           P1=$!
-          /tmp/twist_find 400 400 201 283 > /tmp/tw2.out &
+          $RUNNER_TEMP/twist_find 400 400 201 283 > $RUNNER_TEMP/tw2.out &
           P2=$!
-          /tmp/twist_find 400 400 284 346 > /tmp/tw3.out &
+          $RUNNER_TEMP/twist_find 400 400 284 346 > $RUNNER_TEMP/tw3.out &
           P3=$!
-          /tmp/twist_find 400 400 347 400 > /tmp/tw4.out &
+          $RUNNER_TEMP/twist_find 400 400 347 400 > $RUNNER_TEMP/tw4.out &
           P4=$!
           wait $P1; wait $P2; wait $P3; wait $P4
-          test ! -s /tmp/tw1.out
-          test ! -s /tmp/tw2.out
-          test ! -s /tmp/tw3.out
-          test ! -s /tmp/tw4.out
-          grep -qx 'twist_find 400 400: 0 solutions' scripts/search/twist_search.txt
+          test ! -s $RUNNER_TEMP/tw1.out
+          test ! -s $RUNNER_TEMP/tw2.out
+          test ! -s $RUNNER_TEMP/tw3.out
+          test ! -s $RUNNER_TEMP/tw4.out
+          grep -qx 'twist_find 400 400: 0 solutions' scripts/census/search/twist_search.txt

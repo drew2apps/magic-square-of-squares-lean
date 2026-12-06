@@ -2,11 +2,11 @@
 
 Written by an AI model (panel P1), not read by a person.
 
-> Committed as written apart from this note. It reviewed the release candidate of 0.7.0 (commit c857655 of the integration branch); its fixes are in `CHANGES.md` ("After the release panel"). Paths under `/home/claude/` are the panel's scratch folders.
+> Committed as written apart from this note. It reviewed the release candidate of 0.7.0 (commit c857655 of the integration branch); its fixes are in `CHANGES.md` ("After the release panel"). Paths under `<workspace>/` are the panel's scratch folders.
 
 Scope: tier-C written proofs new since 0.6.0: genus3/NOTES.md (t12), conductor-t11/NOTES.md (t11),
 reviews/review_z16.md law (b), spot-check of tier-C labels for pairing formula (note2) and Theorem B (explore5).
-Repository read at /home/claude/conductor/int11 (branch run11_int11), not edited. Scratch: /home/claude/conductor/panel_p1/.
+Repository read at <workspace>/int11 (branch run11_int11), not edited. Scratch: <workspace>/panel_p1/.
 
 Findings are appended as the review proceeds.
 

@@ -1,11 +1,11 @@
-> Integrator's note (i19, run 19; an AI model, not read by a person): the report of REFH18, the separate hostile review of agent h18's closing curves and second programs for the 192 computation-only census closures (`scripts/g1_full/closing_curves_192.tsv`, `experiments/census_second_program/`), copied unedited from the conductor's reports folder (`reports/refh18.md`, Final of 06:30 UTC 1 December 2026; sha256 ae7eef23274fe9b5…). Verdict: every number it recomputed matches; nothing fatal; fit for 0.8.2 after M1–M4. Applied by h18 (run 18, commit b2bd34e on `run18_h18_081`): M1 (the CI step installs sympy), M2 (the checker rebuilds every request's text; its forgeries among the 16 refused), M3 (Magma's rank 0 for the 60 counted only from a descent: Cassels–Tate for 46, `TwoPowerIsogenyDescentRankBound` = 0 for 14), M4 ("given modularity and Kolyvagin"; its LEDGER and CHANGES text, used by i19). Its line numbers refer to the reviewed state 1696d01. Paths in it (`/home/claude/...`) are the conductor's machine; its scripts are not in the repository.
+> Integrator's note (i19, run 19; an AI model, not read by a person): the report of REFH18, the separate hostile review of agent h18's closing curves and second programs for the 192 computation-only census closures (`scripts/g1_full/closing_curves_192.tsv`, `experiments/census_second_program/`), copied unedited from the conductor's reports folder (`reports/refh18.md`, Final of 06:30 UTC 1 December 2026; sha256 ae7eef23274fe9b5…). Verdict: every number it recomputed matches; nothing fatal; fit for 0.8.2 after M1–M4. Applied by h18 (run 18, commit b2bd34e on `run18_h18_081`): M1 (the CI step installs sympy), M2 (the checker rebuilds every request's text; its forgeries among the 16 refused), M3 (Magma's rank 0 for the 60 counted only from a descent: Cassels–Tate for 46, `TwoPowerIsogenyDescentRankBound` = 0 for 14), M4 ("given modularity and Kolyvagin"; its LEDGER and CHANGES text, used by i19). Its line numbers refer to the reviewed state 1696d01. Paths in it (`<workspace>`) are the conductor's machine; its scripts are not in the repository.
 
 # Report refh18 (run 18): hostile review of h18 (branch run18_h18_081, commits 2767779, 1696d01)
 
 Written by an AI model (refh18), not read by a person.
 
-Started: Tue Dec  1 06:02:54 UTC 2026. Scratch worktree `/home/claude/conductor/refh18_wt` (detached at 1696d01). Hard stop 18:00 UTC 1 Dec.
-Scratch code: `/home/claude/conductor/refh18/`. No Magma calculator used.
+Started: Tue Dec  1 06:02:54 UTC 2026. Scratch worktree `<workspace>/refh18_wt` (detached at 1696d01). Hard stop 18:00 UTC 1 Dec.
+Scratch code: `<workspace>/refh18/`. No Magma calculator used.
 
 ## Log
 - 06:02 started; read BRIEF_COMMON17, h18.md; worktree created.
@@ -53,7 +53,7 @@ Scratch code: `/home/claude/conductor/refh18/`. No Magma calculator used.
 ## Final
 
 Written 06:30 UTC 1 Dec 2026 (hard stop 18:00). Branch `run18_h18_081` (1696d01) reviewed in a detached worktree
-`/home/claude/conductor/refh18_wt` (clean, nothing committed). Scratch code and outputs: `/home/claude/conductor/refh18/`
+`<workspace>/refh18_wt` (clean, nothing committed). Scratch code and outputs: `<workspace>/refh18/`
 (`cov.py`, `rebuild.py`, `ana60.py`/`ana60.out`, `mwsi.py`, `dmparse.py`, `tpid.py`, `lrerun.py`/`lrerun.out`, `lchain.py`,
 `pariN.py`, `selall.py`, `forge.py`, `forge2.py`, `forge_tsv.py`). No Magma request made.
 

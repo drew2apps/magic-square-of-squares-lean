@@ -1,0 +1,63 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+rank_fisher_theta4_gen.py: Fisher's Theta_4 on E440phi1#521 (arXiv:1509.03234 Sects. 2, 3, 7), exact
+E: y^2 = x(x^2 + a x + b), a = 1137606, b = 267248675521; known point with x = -516961
+the lifted class 521 (E' side) -> C3' (rank_fisher5 steps (1)-(8) re-run, conic points re-checked); L = Q(sqrt 1042), L' = Q(sqrt 521)
+working curve (whose x-classes are the paired group): y^2 = x(x^2 + 1137606 x + 267248675521) (E); paired class y = -719
+  y is in the local image at R and at the bad primes [2, 7, 23, 521, 719] (rank_indep certified images); y in S'_1, and S'_4 = S'_2 contains y (rank_fisher.py, levels 2-3)
+  pencil discriminant (438 digits): primes [2, 3, 7, 23, 463, 521, 719]; B0 = [2, 3, 7, 23, 463, 521, 719]
+  level-4 twists Xi (sampled classes closed up to cosets, F_2 linear algebra) over R and [2, 3, 5, 7, 11, 13, 23, 463, 521, 719]: 2: [-2, -1438]
+C4: Xi W^2 = f0 with Xi = -2; k_1 = 13148205968 + 409085721 sqrt(1042) (N = -1504554288434797298 mod squares: xi4), k_3 = 281722345298/11 + -11851232031/11 sqrt(521) (N = c xi4 mod squares); sigma_1, tau_3 rational (22/4, 33/36 digits)
+  (I1) N1 N1' = (1042) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (521) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (119, 66, 759 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 467 digits)
+  R3 = t3 (W T3 + r Q0) with r = 17 digits / 17 digits: primes of den(r): [2, 5, 101, 359, 120049, 536051]; Q0 mod p in span(QA, QB) for: [2, 5, 101, 359, 120049, 536051]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 463, 719] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 101, 359, 463, 521, 719, 120049, 536051]
+  R: a point of C4(R) (interval enclosure), g0^0 there < 0
+  (I4) at p = 2 g0^0 takes the classes [(0, 3), (0, 7), (1, 3), (1, 7)] on C4(Q_p): [B] = T'
+  sum_v (g0(P_v), -719)_v: the term is -1 exactly at [23, 101, 359, 719, 120049, 536051, 'R']; product = -1
+  sum_v (g0(P_v), -1)_v: the term is -1 exactly at [2, 7, 23, 359, 536051, 'R']; product = +1
+    p = 2: classes of g0^0 on C4(Q_p) [(0, 3), (0, 7), (1, 3), (1, 7)]; terms -719:+1 -1:-1
+    p = 3: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -719:+1 -1:+1
+    p = 5: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -719:+1 -1:+1
+    p = 7: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -719:+1 -1:-1
+    p = 11: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -719:+1 -1:+1
+    p = 13: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -719:+1 -1:+1
+    p = 17: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -719:+1 -1:+1
+    p = 19: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -719:+1 -1:+1
+    p = 23: classes of g0^0 on C4(Q_p) [(1, 1)]; terms -719:-1 -1:-1
+    p = 29: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -719:+1 -1:+1
+    p = 31: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -719:+1 -1:+1
+    p = 37: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -719:+1 -1:+1
+    p = 41: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -719:+1 -1:+1
+    p = 43: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -719:+1 -1:+1
+    p = 101: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -719:-1 -1:+1
+    p = 359: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -719:-1 -1:-1
+    p = 463: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1)]; terms -719:+1 -1:+1
+    p = 521: classes of g0^0 on C4(Q_p) [(0, 0), (0, 1), (1, 0), (1, 1)]; terms -719:+1 -1:+1
+    p = 719: classes of g0^0 on C4(Q_p) [(0, 1)]; terms -719:-1 -1:+1
+    p = 120049: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -719:-1 -1:+1
+    p = 536051: classes of g0^0 on C4(Q_p) [(1, 0), (1, 1)]; terms -719:-1 -1:-1
+  (K2) the classes [-1] of the rational points pair to 0, as they must
+(K3) C4: Xi W^2 = f0 with Xi = -1438; k_1 = -626626489130/9 + 21469178329/9 sqrt(1042) (N = -1081774533384619257262 mod squares: xi4), k_3 = 2879100811681/4 + -121574027827/4 sqrt(521) (N = c xi4 mod squares); sigma_1, tau_3 rational (25/4, 30/36 digits)
+  (I1) N1 N1' = (1042) delta1^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I1) R3 R3' = (521) W^2 delta3^2 modulo I(C4) = (QA, QB, xi4 W^2 - f): checked (exact linear algebra)
+  (I2) resultants on the lines {l_1 = conj l_1 = 0}, {l_3 = conj l_3 = 0} (over Q) and {l_1 = delta3 = 0} (over L) are non-zero (119, 66, 517 digits): A_1, A_2 disjoint, A_3, A_4 disjoint, delta3 != 0 on A_1, A_2
+  (I3') the ruling of the cone through P1 meets C3' in two distinct points (discriminant of QA on it != 0, 467 digits)
+  R3 = t3 (W T3 + r Q0) with r = 2 digits / 17 digits: primes of den(r): [5, 101, 359, 120049, 536051]; Q0 mod p in span(QA, QB) for: [5, 101, 359, 120049, 536051]
+  f0 mod p in span(QA, QB) mod p only for p in [2, 3, 463, 719] (exact: gcd of the 3 x 3 minors); these are put into S
+  S = {R} u [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 101, 359, 463, 521, 719, 120049, 536051]
+Traceback (most recent call last):
+  File "<workspace>/repo7/experiments/r12e/explore_t4.py", line 13, in <module>
+    th = G.main(name)
+  File "<workspace>/repo7/scripts/g1_full/rank_fisher_theta4_gen.py", line 368, in main
+    r2, _, _ = theta4_value(M, D, C, Xi2, ys, B0, label='(K3) ')
+               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<workspace>/repo7/scripts/g1_full/rank_fisher_theta4_gen.py", line 280, in theta4_value
+    terms, classes = T.local_terms(M, D, C, Nz, Xi, S, ys)
+                     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<workspace>/repo7/scripts/g1_full/rank_fisher_theta4.py", line 720, in local_terms
+    assert cls, 'no usable point of C4(Q_%d) found' % p
+           ^^^
+AssertionError: no usable point of C4(Q_719) found

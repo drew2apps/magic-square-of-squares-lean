@@ -6,7 +6,7 @@ Written by an AI model (vb, run 21, 3 December 2026; corrected by i21 after the 
 second-descent chains and the census capstone were compiled and checked by the Lean kernel on the source files of
 release 0.8.3 (main `0f3cc52`), with the axioms each depends on; how those files compare, byte for byte, with the trees
 the separate Lean reviews built; what happened to CI run #98; and how anyone can repeat the check on their own machine
-with one script, [`scripts/verify_targets.sh`](../scripts/verify_targets.sh).
+with one script, [`scripts/checks/verify_targets.sh`](../scripts/checks/verify_targets.sh).
 
 **Bottom line.** On a clean GitHub runner with no build cache, the 88 repository files that the targets import, and
 M. Stoll's `EllipticCurves`, were compiled from source (Mathlib v4.36.0 from Mathlib's own cache), and
@@ -74,7 +74,7 @@ Source: the Lean files of main `0f3cc52` (release 0.8.3). Its tree on GitHub (`b
 | build | GitHub run | commit (parent: main `0f3cc52`) | what | result |
 |---|---|---|---|---|
 | vb-1 | [47009317484](https://github.com/drew2apps/magic-square-of-squares-lean/actions/runs/47009317484) | `b971b5e` = main + `VerifiedTargets.lean`, `VerifiedTargetsForge.lean`, `.lean-ci/run`, `.lean-ci/strict` | main's own `lean-ci.yml`, both jobs, full mode, strict | success: `main` 497 s (AUDIT OK, 2835 theorems; the committed audit files match), `rank` 428 s (1952 of 1952 `#print axioms` lines of the sources answered, 0 non-standard; every check and forge of `ci.yml` passed); `VerifiedTargets.lean` exit 0, its 34 lines = `axioms_targets.txt`; the forge refused at 20 22 26 31 36 39 |
-| vb-2 | [47010938105](https://github.com/drew2apps/magic-square-of-squares-lean/actions/runs/47010938105) | `7670f0e` = main + `VerifiedTargets.lean`, `VerifiedTargetsForge.lean`, `axioms_targets.txt`, `scripts/verify_targets.sh`, `.lean-ci/strict`, with the `lean-ci.yml` of §7 plus a test-only job | (a) the proposed CI step in the `rank` job; (b) job `verify-fresh`: `scripts/verify_targets.sh` on a clean runner, no cache | success: `main` 428 s and `rank` 461 s as in vb-1, and in `rank` the proposed step: the output of `VerifiedTargets.lean` equal to `axioms_targets.txt` (empty diff), the forge refused at its six lines; `verify-fresh` 1500 s: `VERIFY OK`, and its negative control (a forged expected file) refused with exit 1 |
+| vb-2 | [47010938105](https://github.com/drew2apps/magic-square-of-squares-lean/actions/runs/47010938105) | `7670f0e` = main + `VerifiedTargets.lean`, `VerifiedTargetsForge.lean`, `axioms_targets.txt`, `scripts/checks/verify_targets.sh`, `.lean-ci/strict`, with the `lean-ci.yml` of §7 plus a test-only job | (a) the proposed CI step in the `rank` job; (b) job `verify-fresh`: `scripts/checks/verify_targets.sh` on a clean runner, no cache | success: `main` 428 s and `rank` 461 s as in vb-1, and in `rank` the proposed step: the output of `VerifiedTargets.lean` equal to `axioms_targets.txt` (empty diff), the forge refused at its six lines; `verify-fresh` 1500 s: `VERIFY OK`, and its negative control (a forged expected file) refused with exit 1 |
 
 **Why two builds.** `lean-ci.yml` (like `ci.yml`) restores the lake cache of `main`; when the sources equal `main`'s,
 lake *replays* the cached `.olean` files and their stored messages instead of compiling (vb-1: 0 modules `Built`, 115
@@ -132,6 +132,13 @@ importGraph `8370c640`, ProofWidgets `2f0f3520`, aesop `66ff77cf`, Qq `ff055a2f`
 'LeanRank.Headline.no_mss_ratio_609_200' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LeanRank.Headline.no_mss_ratio_809_409' depends on axioms: [propext, Classical.choice, Quot.sound]
 ```
+
+[0.9.0 note (DOCS, after the review REV09-A; nothing above is changed): this sha256 and the block are of the
+34-line output before REF21H; the committed `axioms_targets.txt` has 37 lines (also `Headline.edge_sums_ne`,
+`HeadlineCensus.edge_sums_ne`, `Headline.computationOnly192_facts`), sha256
+`b5141477fe3b79f20c977f3bdf5c9830b3e530e53fe455425d7f34ee1429e05a`, unchanged since 0.8.4. In §3,
+`lean_rank/lakefile.toml` differs from its row in five comment lines since 0.8.5 (`105bafc`); now sha256
+`ab48bd8aec83f5bcf743cc59e81acf5c3180586b98224884f6107db9cad31633`, 2033 bytes.]
 
 ## 3. The import closure (sha256)
 
@@ -606,12 +613,12 @@ The four diffs, verbatim (unified diff, 2 lines of context):
 -  HeadlineCensus.census_capstone_ratio hs hd hne hm
 -
 -/-- **The list**: 192 census pairs, none of them in a list closed by a Lean theorem (checked by `decide +kernel`
--in `HeadlineCensus`; `scripts/check_counts.py` checks it against the census data). -/
+-in `HeadlineCensus`; `scripts/checks/check_counts.py` checks it against the census data). -/
 +  HeadlineCensus.census_capstone_ratio hs hd hm
 +
 +/-- **The list**: 192 distinct census pairs, none in `CoverDescent.ratios` or in `leanClosed` (the pairs a Lean theorem
 +of `lean_rank/` excludes), and with `leanClosed` they cover the 306 pairs of `CoverDescent.exceptions` (`decide +kernel`
-+in `HeadlineCensus`; `scripts/check_counts.py` compares the list with the census data). -/
++in `HeadlineCensus`; `scripts/checks/check_counts.py` compares the list with the census data). -/
  theorem computationOnly192_facts : HeadlineCensus.computationOnly192.length = 192 ∧
 -    ∀ x ∈ HeadlineCensus.computationOnly192, x ∈ G1.exceptions1000 ∧ x ∉ CoverDescent.ratios ∧
 -      ((x.1 : ℤ), (x.2 : ℤ)) ∉ HeadlineCensus.leanClosed :=
@@ -750,7 +757,7 @@ theorem, the checks, the forges) was skipped; the job was closed at 18:04:56, 57
 annotation reads "The hosted runner lost communication with the server. Anything in your workflow that terminates the
 runner process, starves it for CPU/Memory, or blocks its network access can cause this error."; GitHub kept no log of
 the job (the logs API answers "BlobNotFound"; `gh run view --log-failed`: "log not found"). So #98 says nothing about
-the Lean files, for or against: the runner died. Run 18 put it down to memory (`scripts/ci_memlog.sh`: a full build of
+the Lean files, for or against: the runner died. Run 18 put it down to memory (`scripts/checks/ci_memlog.sh`: a full build of
 `lean_rank/` with Lean's default of four threads used 13.2 of the runner's 16 GB and all of its swap); since then the
 Lean jobs set `LEAN_NUM_THREADS=2`. The next push, `e3c8fb6`, changed 9 files and no `.lean` or lake file
 (`CHANGES.md`, `CITATION.cff`, `MANIFEST.sha256`, `README.md`, `docs/DECISIONS.md`, four files under `experiments/`);
@@ -765,7 +772,7 @@ Main `0f3cc52` itself: runs #109 (46934033948, push) and #110 (46960842166, tag 
 git clone https://github.com/drew2apps/magic-square-of-squares-lean
 cd magic-square-of-squares-lean            # check out the release you want to verify
 curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh   # elan, if you have none
-bash scripts/verify_targets.sh
+bash scripts/checks/verify_targets.sh
 ```
 
 The script (from any directory) runs, in `lean_rank/`: `lake exe cache get` (Mathlib's `.olean` files, from
@@ -779,7 +786,7 @@ prints the difference and exits 1 (exit 2: a build step failed). `LEAN_NUM_THREA
 **Measured on GitHub's runner** (vb-2, job `verify-fresh`: ubuntu-latest, 4 cores, 15983 MB of memory, 3071 MB of swap,
 `LEAN_NUM_THREADS=2`, run 47010938105): 24 min 9 s in all: `lake exe cache get` 69 s, `lake build` of the closure 1372
 s, `VerifiedTargets.lean` 8 s. Peak memory in use 10.5 GB of the runner's 16 GB, with 1.8 GB of swap
-(`scripts/ci_memlog.sh`, every 15 s; single Lean processes reached a resident size of 13 GB, which counts the mapped
+(`scripts/checks/ci_memlog.sh`, every 15 s; single Lean processes reached a resident size of 13 GB, which counts the mapped
 `.olean` files); `lean_rank/.lake` took 8.6 GB of disk. The slowest modules: `CensusRowsB3` (285 s), `RankZero991Rows`
 (229 s), `G1Census1000` (214 s), `CensusRowsB6` (195 s); `EllipticCurves`' 39 modules took about 5 minutes of module
 time. A machine with less memory may need a lower `LEAN_NUM_THREADS` (not measured here). A second call with the

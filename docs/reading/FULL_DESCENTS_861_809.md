@@ -1,4 +1,4 @@
-Written by an AI model (i17i), not read by a person. A draft cover page, a stub (run 17, 30 November 2026); nothing
+Written with Claude (an AI model) for this project. A draft cover page, a stub (run 17, 30 November 2026); nothing
 has been sent to anyone. No new mathematics: it points to the existing proofs.
 
 # Reader packet (f): the full 2-descents of run 17, and the exclusions at 861:620, 809:409, 609:200
@@ -48,5 +48,5 @@ must be trusted": Lean v4.36.0, Mathlib v4.36.0, M. Stoll's `EllipticCurves` 216
 
 ## Known gaps
 
-From `LEDGER.md` and reviews R17M, R17N: no person has read anything here; R17N's gaps were wording only (fixed in
+From `LEDGER.md` and reviews R17M, R17N: nothing here has been peer-reviewed; R17N's gaps were wording only (fixed in
 run 17); the stub has no reading-time estimates and was not tested on a reader.

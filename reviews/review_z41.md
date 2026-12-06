@@ -1,4 +1,4 @@
-> Integrator's note (I16a, run 16): scripts and outputs in `experiments/referee_z41/` (`rp/`, the reruns of the authors' scripts, is not committed). Review z47 (run 16) corrects §1's row "Residual 131 → 86": the supports (6,6),(6,−5),(3,−6) and (6,6),(6,−3),(5,−6) have (j, h) = (3,1), (1,3) (open in round 12; in round 13's terms strips of types III and II, closed in round 13b). Text R15 (removing two lines of `residual_k6_l6_round12.txt`) was not applied: rounds 13/13b read that 86-line file; R14 was applied to the code, and the conductor reran `update_residual.py` after the fix: `residual_k6_l6_round12.txt` is byte-identical (86) and `closed_round12.txt` has the true sign patterns (see `update_residual.py`). Paths under `/home/claude/conductor/` are the reviewer's working copies. Written by an AI model, not read by a person.
+> Integrator's note (I16a, run 16): scripts and outputs in `experiments/referee_z41/` (`rp/`, the reruns of the authors' scripts, is not committed). Review z47 (run 16) corrects §1's row "Residual 131 → 86": the supports (6,6),(6,−5),(3,−6) and (6,6),(6,−3),(5,−6) have (j, h) = (3,1), (1,3) (open in round 12; in round 13's terms strips of types III and II, closed in round 13b). Text R15 (removing two lines of `residual_k6_l6_round12.txt`) was not applied: rounds 13/13b read that 86-line file; R14 was applied to the code, and the conductor reran `update_residual.py` after the fix: `residual_k6_l6_round12.txt` is byte-identical (86) and `closed_round12.txt` has the true sign patterns (see `update_residual.py`). Paths under `<workspace>/` are the reviewer's working copies. Written by an AI model, not read by a person.
 
 # z41 report: hostile review of round 12 `seven_cyclotomic/`
 
@@ -9,7 +9,7 @@ Started: Sun Nov 29 01:35:51 UTC 2026
 ## Progress
 - 01:36 read briefs; starting on SEVEN_CYCLO.md.
 - 01:50 read SEVEN_CYCLO.md, NOTES.md, ROUND12 notes, cyc7.py, pinch.py, update_residual.py; FC (HC) and round-10 notes.
-  Reruns in /home/claude/conductor/z41/rp (copies): lemma_check 0.4 s identical; q2_identity 0.4 s identical;
+  Reruns in <workspace>/z41/rp (copies): lemma_check 0.4 s identical; q2_identity 0.4 s identical;
   pinch_control 38 s, 30/30 (no committed output file).
 - 01:50 **FINDING F1 (serious, computational):** `update_residual.normal_form` maps every 2a sign pattern to
   `(1, ea*eb, 1)` (comment: "only e1*e2, |m|, |n| matter for 2a"). That is true for the inequalities, but
@@ -73,7 +73,7 @@ Started: Sun Nov 29 01:35:51 UTC 2026
 
 ## Review (z41)
 
-Written by an AI model (z41), not read by a person. Scripts and outputs: `/home/claude/conductor/z41/` (to go to
+Written by an AI model (z41), not read by a person. Scripts and outputs: `<workspace>/z41/` (to go to
 `experiments/referee_z41/`). Copies of the round-10/11/12 folders were run there; nothing in int16 was edited.
 
 ### 1. Claims restated, verdicts
@@ -205,7 +205,7 @@ holds as a computed tier-D statement conditional on (HC2) and PARI. Text fixes R
   resultant; 772 s and 881 s; (HC2) for `q = 5 | 20`). So **all 11 of round 12's pinch supports and the two F2
   supports are reproduced with independent code**; the remarks "(5,3) 2b not rerun" in §1 and "(5,3) 2b by one
   only" in §4 are superseded. Outputs: `pinch_0_5_tauelim.txt`, `pinch_6_9_adaptive.txt`, `pinch_10_adaptive.txt`,
-  `pinch_extra.txt` (all in `/home/claude/conductor/z41/`).
+  `pinch_extra.txt` (all in `<workspace>/z41/`).
 
 ## Final (revised 03:46 UTC, supersedes the Final above)
 Written by an AI model (z41), not read by a person.

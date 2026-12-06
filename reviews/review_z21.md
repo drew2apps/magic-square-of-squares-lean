@@ -218,7 +218,7 @@ The patch (`t11_r12.patch`):
 - [fix] experiments/r12c/NOTES.md:3-4 is a damaged copy of conductor-t11/NOTES.md:3 ("Nothing here changes the Not
   reviewed by a separate agent; ... lower them).\ncensus or any row's status."). Restore conductor-t11's line 3.
 - [nit, pre-existing, not in the bundle] experiments/census-wide/sd_pari.py:9 puts an absolute
-  /tmp/claude-0/-home-user/.../scratchpad/repo/scripts/gauss_descent on sys.path (it does not exist here; if it did,
+  <workspace>/repo/scripts/gauss_descent on sys.path (it does not exist here; if it did,
   `import scan` at line 138 would load code from it). It is imported by t11_lib.
 
 LEDGER text (replace in the row "Roadmap I, parts 1–2", the clause "conditional on a rank being 1 for the first two,"):
@@ -351,6 +351,6 @@ Not checked: Θ'₃ itself (only re-run); the CPS theorem (quoted, numerically c
 specification); i8_tierA_merge.py (needs the worker files); local_bf's disc partition against a literal list at
 521^3, 641^3, 1061^3 (both infeasible and irrelevant to the end result).
 
-My scripts and outputs: /home/claude/conductor/z21/ (my_local.py, my_five.txt, my_four.txt, cmp_sets.py,
+My scripts and outputs: <workspace>/z21/ (my_local.py, my_five.txt, my_four.txt, cmp_sets.py,
 cmp_sets_nine.txt, my_18313.py/.txt, my_dm18313.py, my_tierA.py, my_tierA_kept.txt, my_58391.py,
 i8rerun/rerun_58391.*, dm58391/out.jsonl, times_z21.txt).

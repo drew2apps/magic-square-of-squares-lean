@@ -1,11 +1,11 @@
-> Integrator's note (i21, run 21; an AI model, not read by a person): the report of REF21H, the separate hostile review of `lean_rank/LeanRank/Headline.lean` and `HeadlineCensus.lean` as i18 changed them after R18H's review (the version of 0.8.1–0.8.3), copied unedited from the conductor's reports folder (`reports/ref21h.md`, Final of 02:15 UTC 3 December 2026; sha256 fe179913cb304fa5…). Verdict: no FATAL; the statements are what LEDGER, README, CENSUS_TABLE and VERIFIED_BUILD say; MUST-1 (LEDGER's capstone row gave R18H's verdict and build for the changed version), SHOULD-1 to SHOULD-4 and nits, all applied in release 0.8.4 (see CHANGES.md, 0.8.4, "After the reviews REF21 and REF21H"): LEDGER's row, the two pins added to `lean_rank/scripts/VerifiedTargets.lean`, VERIFIED_BUILD §4 item 2, `lean_rank/scripts/Ref21hForge.lean` (F1–F6) and seven of its controls as `lean_rank/scripts/Ref21hChecks.lean` (its four list facts left out: 9.6 GB of memory), the docstrings. Its nit-5 (forge loops refusing "unknown identifier") was already in `ci.yml`. Paths below such as `/home/claude/conductor/…` are the review's working folders, not in this repository.
+> Integrator's note (i21, run 21; an AI model, not read by a person): the report of REF21H, the separate hostile review of `lean_rank/LeanRank/Headline.lean` and `HeadlineCensus.lean` as i18 changed them after R18H's review (the version of 0.8.1–0.8.3), copied unedited from the conductor's reports folder (`reports/ref21h.md`, Final of 02:15 UTC 3 December 2026; sha256 fe179913cb304fa5…). Verdict: no FATAL; the statements are what LEDGER, README, CENSUS_TABLE and VERIFIED_BUILD say; MUST-1 (LEDGER's capstone row gave R18H's verdict and build for the changed version), SHOULD-1 to SHOULD-4 and nits, all applied in release 0.8.4 (see CHANGES.md, 0.8.4, "After the reviews REF21 and REF21H"): LEDGER's row, the two pins added to `lean_rank/scripts/VerifiedTargets.lean`, VERIFIED_BUILD §4 item 2, `lean_rank/scripts/Ref21hForge.lean` (F1–F6) and seven of its controls as `lean_rank/scripts/Ref21hChecks.lean` (its four list facts left out: 9.6 GB of memory), the docstrings. Its nit-5 (forge loops refusing "unknown identifier") was already in `ci.yml`. Paths below such as `<workspace>/…` are the review's working folders, not in this repository.
 
 # REF21H: hostile review of lean_rank/LeanRank/Headline.lean and HeadlineCensus.lean (a2cdc25 = main 0f3cc52)
 
 Written by an AI model (ref21h), not read by a person.
 
 Started: Thu Dec  3 01:54:34 UTC 2026. Hard stop 16:00 UTC Thu 3 Dec 2026.
-Working folder: /home/claude/conductor/ref21h (git). Object tree read-only: /home/claude/conductor/int21_i21.
+Working folder: <workspace>/ref21h (git). Object tree read-only: <workspace>/int21_i21.
 
 ## Log
 
@@ -16,7 +16,7 @@ Working folder: /home/claude/conductor/ref21h (git). Object tree read-only: /hom
   blobs first appear in i18's a009cc7 (HeadlineCensus) and 6726f22 (Headline; a009cc7 had Headline eb658e37, 6726f22
   changed its docstring only), then be84e3c (release 0.8.1) carried them unchanged to a2cdc25.
 - 01:55 Step 1 done: exact diff aa7ddb1 -> a2cdc25 of both files saved as
-  /home/claude/conductor/ref21h/diff_aa7ddb1_a2cdc25.patch (279 lines; Headline +40/-21... see stat: Headline 61 lines
+  <workspace>/ref21h/diff_aa7ddb1_a2cdc25.patch (279 lines; Headline +40/-21... see stat: Headline 61 lines
   changed, HeadlineCensus 78; 107 insertions, 32 deletions). Summary of the change:
   * HeadlineCensus: new `bh_df` (b²+h² = d²+f²), new `edge_sums_ne` (|b+d| ≠ |h+f| under Nodup), `census_capstone_ratio`
     loses hypothesis `hne : (b+d).natAbs ≠ (h+f).natAbs` (now derived from edge_sums_ne inside the proof),
@@ -56,11 +56,11 @@ Working folder: /home/claude/conductor/ref21h (git). Object tree read-only: /hom
   the nine; NOT edge_sums_ne, computationOnly192_facts, _nodup, exceptions_cover (those are audited only by the
   rank job's per-file #print axioms). sha256 of the two files = VB §3's (2a33afd2…, aeb687fb…).
 - VB's verbatim diffs (§4) equal mine up to hunk-header context and one equivalent hunk alignment.
-- 02:06 Build **ref21h-1** started on GitHub (lean_ci_build.sh, path 1): tarball `/mnt/user-data/outputs/ref21h_1.tgz`
+- 02:06 Build **ref21h-1** started on GitHub (lean_ci_build.sh, path 1): tarball `<workspace>/ref21h_1.tgz`
   (sha256 4dd530f5…) = my two new files + `.lean-ci` (only rank; targets `rank:LeanRank.Ref21hControls`; run
   `scripts/Ref21hForge.lean`, `scripts/R18hForge.lean`, `scripts/HeadlineForge.lean`, the last two to read their error
   messages on the current files). Mac mirror's Headline.lean / HeadlineCensus.lean / R18hForge / HeadlineForge sha256 =
-  the object's (2a33afd2…, aeb687fb…, 8c923141…, 41055b0a…). New files (in /home/claude/conductor/ref21h/tree):
+  the object's (2a33afd2…, aeb687fb…, 8c923141…, 41055b0a…). New files (in <workspace>/ref21h/tree):
   `lean_rank/LeanRank/Ref21hControls.lean` (11 theorems, each with its #print axioms line: sallows_seven,
   sallows_not_isMSS, capstone_needs_diag, capstone_needs_anti, capstone_ratio_needs_diag,
   edge_sums_ne_needs_more_than_bd, one_one_not_census, exceptions1000_nodup, exceptions_nodup, exceptions1000_ordered,
@@ -207,7 +207,7 @@ statement of `Headline.computationOnly192_facts`). Replace item 2's text after t
 **SHOULD-3 (controls/forges for the new headline statement and the diagonals).** BRIEF_LEAN17 asks a forged negative and
 a non-vacuity control for every headline theorem; `edge_sums_ne` (now in Headline.lean) has neither, and the only
 control touching a diagonal (R18hForge G14) uses a square with repeated entries. Add
-`lean_rank/scripts/Ref21hForge.lean` (in `/home/claude/conductor/ref21h/tree/`) to the forge loops of ci.yml and
+`lean_rank/scripts/Ref21hForge.lean` (in `<workspace>/ref21h/tree/`) to the forge loops of ci.yml and
 lean-ci.yml as `'Ref21hForge:13 15 20 22 24 26'`, and the seven light controls of
 `lean_rank/LeanRank/Ref21hControls.lean` (`sallows_seven`, `sallows_not_isMSS`, `capstone_needs_diag`,
 `capstone_needs_anti`, `capstone_ratio_needs_diag`, `edge_sums_ne_needs_more_than_bd`, `one_one_not_census`) to
@@ -244,10 +244,10 @@ renamed constant, "unknown identifier") would pass. Today all 12 + 14 (+ my 6) f
 counts rest on `length`); proved in Ref21hControls (see SHOULD-3 on memory). My script confirms both are distinct.
 
 ## Files (nothing in any repository; nothing pushed or published but the helper's temporary lean-ci/ref21h-1 branch)
-- /home/claude/conductor/ref21h/ (git): diff_aa7ddb1_a2cdc25.patch, lists21.py (+ --negative), namesearch.py,
+- <workspace>/ref21h/ (git): diff_aa7ddb1_a2cdc25.patch, lists21.py (+ --negative), namesearch.py,
   tree/lean_rank/LeanRank/Ref21hControls.lean (11 #print axioms lines, listed above), tree/lean_rank/scripts/Ref21hForge.lean.
-- Tarball /mnt/user-data/outputs/ref21h_1.tgz (sha256 4dd530f5…); GitHub run 47017095125 (success); logs on the Mac in
-  ~/rh-replay/mss/scratch/lean_ci/out/ref21h-1/.
+- Tarball <workspace>/ref21h_1.tgz (sha256 4dd530f5…); GitHub run 47017095125 (success); logs on the Mac in
+  <workspace>/scratch/lean_ci/out/ref21h-1/.
 
 ## Final
 02:15 UTC. **No FATAL.** The current Headline.lean / HeadlineCensus.lean state what LEDGER, README, CENSUS_TABLE and

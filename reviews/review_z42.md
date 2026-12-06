@@ -1,4 +1,4 @@
-> Integrator's note (I16a, run 16): scripts and outputs in `experiments/referee_z42/` (`scratch/`, a copy of the tree, is not committed); the three summary files it proposed are in `experiments/l6-els-sieve/data/` (committed by round 18). Paths under `/home/claude/conductor/` are the reviewer's working copies. Written by an AI model, not read by a person.
+> Integrator's note (I16a, run 16): scripts and outputs in `experiments/referee_z42/` (`scratch/`, a copy of the tree, is not committed); the three summary files it proposed are in `experiments/l6-els-sieve/data/` (committed by round 18). Paths under `<workspace>/` are the reviewer's working copies. Written by an AI model, not read by a person.
 
 # z42 report
 
@@ -36,7 +36,7 @@ round-17 L6 bundle (`l6-els-sieve/l6_law_check.py`, `NOTES_L6.md`, untrusted `ru
   1 ≤ m ≤ 700, |n| ≤ 700, 25 | m²+n² (7,942 in the sketched case); an alternative completion also 3,971/3,971.
   Identities of LL-S, the m↔n swap, D3, D2 (P, Q) by sympy: all hold (`z42_identities.txt`).
 - [01:3x-01:5x] Part B: `l6_law_check.py` rerun on ext3e7/part_*.txt: byte-identical to law_check.txt, exit 0, 1 s. On the
-  r16 m ≤ 10⁷ parts (/home/claude/untrusted/r16cp2/runs/l6/sieve_part_{0,1}.txt): identical to law_check_1e7.txt.
+  r16 m ≤ 10⁷ parts (<workspace>/r16cp2/runs/l6/sieve_part_{0,1}.txt): identical to law_check_1e7.txt.
   Own test (`z42_partB.py`, 10 s): 365 S lines, distinct, coprime, 10⁷ < m ≤ 3·10⁷, n < m; SUMMARY totals = NOTES
   (points 2,043,847,965,563; skipped 681,252,370,366; noncoprime 20,005,150; survivors 365). Own test at 2 and 5 =
   rule on 365/365 pairs, both tuples (pass at 2: 70, at 5: 16, both: 3). The 3 pairs passing both:
@@ -225,7 +225,7 @@ recomputed. Two CI lines need uncommitted runs/; NOTES_L6's s20k line lacks its 
 Part B (s20k: 13 of 910; m ≤ 10⁷: only (4, 3), or the 3 pairs of 10⁷ < m ≤ 3·10⁷), with 2 and 5 still tested in the
 exact stage and LL-2/LL-5 named as dependencies.
 
-Files: `/home/claude/conductor/z42/` (z42_local.py, z42_enum2.py, z42_enum_odd.py, z42_run_odd.py,
+Files: `<workspace>/z42/` (z42_local.py, z42_enum2.py, z42_enum_odd.py, z42_run_odd.py,
 z42_witness5.py, z42_identities.py, z42_llS_sample.py, z42_depth12.py, z42_partB.py and their .txt outputs; each
 ends "# matches" and exits 1 otherwise; `z42_partB.py --neg` must fail); `z42/scratch/` (a copy of int16 with the
 proposed committed files and `experiments/referee_z42/`; every proposed CI line run there and passing).

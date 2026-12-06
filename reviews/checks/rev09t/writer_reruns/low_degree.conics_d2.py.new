@@ -1,0 +1,23 @@
+Written by an AI model (Claude, w3), not read by a person. conics_d2.py
+5-subsets of cells without a progression give 18 distinct smooth conics
+conic 8*E^2 + -16*a^2 + -9*b^2 + -8*Ea = 0 (E, a = alpha, b = beta): tangent cells 5 [(-1, -1), (-1, 1), (0, -1), (0, 1), (1, 0)]; special points on it 1; b = 7, r = 4, g = 13
+conic -12*E^2 + -1*a^2 + -4*b^2 + 12*Ea + 4*ab = 0 (E, a = alpha, b = beta): tangent cells 5 [(-1, -1), (-1, 0), (0, 0), (0, 1), (1, -1)]; special points on it 0; b = 8, r = 4, g = 17
+conic -12*E^2 + -1*a^2 + -4*b^2 + 12*Ea + -4*ab = 0 (E, a = alpha, b = beta): tangent cells 5 [(-1, 0), (-1, 1), (0, -1), (0, 0), (1, 1)]; special points on it 0; b = 8, r = 4, g = 17
+conic 15*E^2 + -25*a^2 + -25*b^2 + -6*Ea + -6*Eb + 14*ab = 0 (E, a = alpha, b = beta): tangent cells 5 [(-1, -1), (-1, 1), (0, 1), (1, -1), (1, 0)]; special points on it 0; b = 8, r = 4, g = 17
+conic 15*E^2 + -25*a^2 + -25*b^2 + -6*Ea + 6*Eb + -14*ab = 0 (E, a = alpha, b = beta): tangent cells 5 [(-1, -1), (-1, 1), (0, -1), (1, 0), (1, 1)]; special points on it 0; b = 8, r = 4, g = 17
+conic 8*E^2 + -9*a^2 + -16*b^2 + -8*Eb = 0 (E, a = alpha, b = beta): tangent cells 5 [(-1, -1), (-1, 0), (0, 1), (1, -1), (1, 0)]; special points on it 1; b = 7, r = 4, g = 13
+conic -12*E^2 + -4*a^2 + -1*b^2 + 12*Eb + 4*ab = 0 (E, a = alpha, b = beta): tangent cells 5 [(-1, -1), (-1, 1), (0, -1), (0, 0), (1, 0)]; special points on it 0; b = 8, r = 4, g = 17
+conic -12*E^2 + -4*a^2 + -1*b^2 + 12*Eb + -4*ab = 0 (E, a = alpha, b = beta): tangent cells 5 [(-1, 0), (0, -1), (0, 0), (1, -1), (1, 1)]; special points on it 0; b = 8, r = 4, g = 17
+conic 3*E^2 + -4*a^2 + -4*b^2 + -4*ab = 0 (E, a = alpha, b = beta): tangent cells 6 [(-1, -1), (-1, 0), (0, -1), (0, 1), (1, 0), (1, 1)]; special points on it 0; b = 6, r = 3, g = 5
+conic 3*E^2 + -4*a^2 + -4*b^2 + 4*ab = 0 (E, a = alpha, b = beta): tangent cells 6 [(-1, 0), (-1, 1), (0, -1), (0, 1), (1, -1), (1, 0)]; special points on it 0; b = 6, r = 3, g = 5
+conic 8*E^2 + -9*a^2 + -16*b^2 + 8*Eb = 0 (E, a = alpha, b = beta): tangent cells 5 [(-1, 0), (-1, 1), (0, -1), (1, 0), (1, 1)]; special points on it 1; b = 7, r = 4, g = 13
+conic -12*E^2 + -4*a^2 + -1*b^2 + -12*Eb + 4*ab = 0 (E, a = alpha, b = beta): tangent cells 5 [(-1, 0), (0, 0), (0, 1), (1, -1), (1, 1)]; special points on it 0; b = 8, r = 4, g = 17
+conic -12*E^2 + -4*a^2 + -1*b^2 + -12*Eb + -4*ab = 0 (E, a = alpha, b = beta): tangent cells 5 [(-1, -1), (-1, 1), (0, 0), (0, 1), (1, 0)]; special points on it 0; b = 8, r = 4, g = 17
+conic 15*E^2 + -25*a^2 + -25*b^2 + 6*Ea + -6*Eb + -14*ab = 0 (E, a = alpha, b = beta): tangent cells 5 [(-1, -1), (-1, 0), (0, 1), (1, -1), (1, 1)]; special points on it 0; b = 8, r = 4, g = 17
+conic 15*E^2 + -25*a^2 + -25*b^2 + 6*Ea + 6*Eb + 14*ab = 0 (E, a = alpha, b = beta): tangent cells 5 [(-1, 0), (-1, 1), (0, -1), (1, -1), (1, 1)]; special points on it 0; b = 8, r = 4, g = 17
+conic 8*E^2 + -16*a^2 + -9*b^2 + 8*Ea = 0 (E, a = alpha, b = beta): tangent cells 5 [(-1, 0), (0, -1), (0, 1), (1, -1), (1, 1)]; special points on it 1; b = 7, r = 4, g = 13
+conic -12*E^2 + -1*a^2 + -4*b^2 + -12*Ea + 4*ab = 0 (E, a = alpha, b = beta): tangent cells 5 [(-1, 1), (0, -1), (0, 0), (1, 0), (1, 1)]; special points on it 0; b = 8, r = 4, g = 17
+conic -12*E^2 + -1*a^2 + -4*b^2 + -12*Ea + -4*ab = 0 (E, a = alpha, b = beta): tangent cells 5 [(-1, -1), (0, 0), (0, 1), (1, -1), (1, 0)]; special points on it 0; b = 8, r = 4, g = 17
+summary (n_tangent, b, r, g): [(5, 7, 4, Fraction(13, 1)), (5, 8, 4, Fraction(17, 1)), (6, 6, 3, Fraction(5, 1))]
+conics with (b, r) = (5, 3) or genus 2, 3, 4: 0
+CHECK PASS

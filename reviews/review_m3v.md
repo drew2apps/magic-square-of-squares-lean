@@ -1,11 +1,11 @@
-> Integrator's note (i17h, run 17; an AI model, not read by a person): the report of m3v, an AI agent that took no part in research round 16, copied unedited from the conductor's reports folder (`reports/m3v.md`, finished 14:35 UTC 30 November 2026). It is the independent verification of Theorem M3-12 of round 16 (`experiments/research-pairing/round16_moonshot/moonshot_m3_bombieri_lang/MOONSHOT_M3.md` §10.5); it wrote its verdicts before it read the round's own review `moonshot_m3_check/REVIEW_M3.md`. Its scripts and outputs, named in it under `/home/claude/conductor/m3v/` (outside the repository), are in `experiments/research-pairing/round16_moonshot/m3_verification/`, unchanged (not its draft fragments `report_*.md`, a failed `pip` log, or `v3_genera_tail.txt`, the traceback of an earlier run of `v3_genera.py`); the Magma request/response log it names (`~/rh-replay/mss/magma_open/m3v_raw.txt` on the owner's Mac, appended by `ask.py`, which sent each script to the public Magma calculator) is there as `m3v_raw.txt` (sha256 `efe26e2a…cda96`): its three inputs are byte-identical to `magma_1_regularity.m`, `magma_2_groebner.m`, `magma_3_genera.m`, and the calculator's lines equal `magma_*_output.txt` up to whitespace, the separators m3v added when it condensed them, and m3v's two reading notes (`magma_3_output.txt` exactly; checked by i17h). Its finding on §10.1 (4) (the "only if" is false) is recorded, without editing the research file, in `moonshot_m3_bombieri_lang/ERRATUM_M3.md`, with what it affects. The tier of M3-12 in `LEDGER.md` (section "Round 16") is C: a written proof whose computational steps were recomputed exactly by two AI agents (the round's reviewer and m3v) with PARI, sympy and Magma; read by no person. The prior-art report on M3-12 is `review_m3p.md`. Run 18 (i18): one credit added in item 4 (marked in brackets), after p18 found that MagicNumbers proved the conic statement of Auel–Singer's Remark A.2 earlier (12 September 2026, `review_m3p.md`, addendum); the report is otherwise unedited.
+> Integrator's note (i17h, run 17; an AI model, not read by a person): the report of m3v, an AI agent that took no part in research round 16, copied unedited from the conductor's reports folder (`reports/m3v.md`, finished 14:35 UTC 30 November 2026). It is the independent verification of Theorem M3-12 of round 16 (`experiments/research-pairing/round16_moonshot/moonshot_m3_bombieri_lang/MOONSHOT_M3.md` §10.5); it wrote its verdicts before it read the round's own review `moonshot_m3_check/REVIEW_M3.md`. Its scripts and outputs, named in it under `<workspace>/m3v/` (outside the repository), are in `experiments/research-pairing/round16_moonshot/m3_verification/`, unchanged (not its draft fragments `report_*.md`, a failed `pip` log, or `v3_genera_tail.txt`, the traceback of an earlier run of `v3_genera.py`); the Magma request/response log it names (`<workspace>/magma_open/m3v_raw.txt` on the owner's Mac, appended by `ask.py`, which sent each script to the public Magma calculator) is there as `m3v_raw.txt` (sha256 `efe26e2a…cda96`): its three inputs are byte-identical to `magma_1_regularity.m`, `magma_2_groebner.m`, `magma_3_genera.m`, and the calculator's lines equal `magma_*_output.txt` up to whitespace, the separators m3v added when it condensed them, and m3v's two reading notes (`magma_3_output.txt` exactly; checked by i17h). Its finding on §10.1 (4) (the "only if" is false) is recorded, without editing the research file, in `moonshot_m3_bombieri_lang/ERRATUM_M3.md`, with what it affects. The tier of M3-12 in `LEDGER.md` (section "Round 16") is C: a written proof whose computational steps were recomputed exactly by two AI agents (the round's reviewer and m3v) with PARI, sympy and Magma; read by no person. The prior-art report on M3-12 is `review_m3p.md`. Run 18 (i18): one credit added in item 4 (marked in brackets), after p18 found that MagicNumbers proved the conic statement of Auel–Singer's Remark A.2 earlier (12 September 2026, `review_m3p.md`, addendum); the report is otherwise unedited.
 
 Written by an AI model (m3v), not read by a person.
 
 # m3v: independent hostile verification of Theorem M3-12 (rational curves on the magic-squares-of-squares surface)
 
-Started: Mon Nov 30 13:43 UTC 2026. Scratch: `/home/claude/conductor/m3v/`. Claim under test:
-`/home/claude/untrusted/r16/x/round16/moonshot_m3_bombieri_lang/MOONSHOT_M3.md` §10-11 (Theorem M3-12).
+Started: Mon Nov 30 13:43 UTC 2026. Scratch: `<workspace>/m3v/`. Claim under test:
+`<workspace>/r16/x/round16/moonshot_m3_bombieri_lang/MOONSHOT_M3.md` §10-11 (Theorem M3-12).
 
 Hard stop: 20:00 UTC 30 Nov (the conductor corrected the brief's "12:00 UTC" at 14:00). Finished at 14:35 UTC.
 
@@ -213,7 +213,7 @@ characteristic 0": a family over `K` gives one over `Q̄ ⊂ C` (finitely genera
 ### Item 6. Magma — **done (run, not just written)**
 
 Per the conductor's instruction the Magma checks were run on the public calculator through the owner's Mac
-(`~/rh-replay/mss/magma_open/ask.py`; raw XML appended to `m3v_raw.txt` there): `magma_1_regularity.m`
+(`<workspace>/magma_open/ask.py`; raw XML appended to `m3v_raw.txt` there): `magma_1_regularity.m`
 (regularity at lines, double points, and at the 8 triple points through the `ξ`-cover; 0.09 s),
 `magma_2_groebner.m` (vanishing locus, discriminant, line leaves by elimination, pencil, first integral; 0.08 s),
 `magma_3_genera.m` (genera by Kani–Rosen with Magma's `Genus`; 0.39 s). All three outputs agree with PARI
@@ -259,7 +259,7 @@ Per the conductor's instruction the Magma checks were run on the public calculat
   `ν < m` at some node were not excluded for `m ≥ 5`)."
 - §10.5 M3-12 status line: unchanged statement; add "independently re-verified (m3v, PARI + Magma, exact)".
 
-## Scripts and outputs (all in `/home/claude/conductor/m3v/`)
+## Scripts and outputs (all in `<workspace>/m3v/`)
 
 `v1_regularity.py`/`.txt`, `v1b_controls.py`/`.txt`, `v1c_m4_space.py`, `v1d_m4_identify.py` (item 1);
 `v2_web.py`/`.txt` (item 2); `v3_genera.py`/`.txt`, `v3b_kani_rosen.py`/`.txt` (item 3); `v4_search.py`,

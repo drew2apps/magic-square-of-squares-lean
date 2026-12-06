@@ -1,4 +1,4 @@
-> Integrator's note (conductor, run 15): committed with the prior-art corrections that rest on it (docs commit after 2a58aee). Its rows on the research session's round 9 (Theorem T2, Theorems P and Q, the three-prime folders) refer to material that was not yet published when it was committed; that material is integrated later in run 15 (I15b: `experiments/research-pairing/nine_two_primes_all/`, `nine_three_primes/`; Theorems P and Q there are now called N3-P and N3-Q), with the §3.5 texts applied; paths under /home/claude/... are the reviewer's working copies. Written by an AI model, not read by a person.
+> Integrator's note (conductor, run 15): committed with the prior-art corrections that rest on it (docs commit after 2a58aee). Its rows on the research session's round 9 (Theorem T2, Theorems P and Q, the three-prime folders) refer to material that was not yet published when it was committed; that material is integrated later in run 15 (I15b: `experiments/research-pairing/nine_two_primes_all/`, `nine_three_primes/`; Theorems P and Q there are now called N3-P and N3-Q), with the §3.5 texts applied; paths under <workspace> are the reviewer's working copies. Written by an AI model, not read by a person.
 
 # z35: prior-art audit for the centre-prime results
 
@@ -8,7 +8,7 @@ Started Sat Nov 28 18:55 UTC 2026 (`date -u`).
 
 ## Progress
 
-- 18:55 cloned github.com/uwe-schwarz/magic-squares-of-squares into /home/claude/untrusted/z35/ (29 commits,
+- 18:55 cloned github.com/uwe-schwarz/magic-squares-of-squares into <workspace>/z35/ (29 commits,
   2026-08-20 to 2026-08-27 by git dates). GitHub API not enabled for this session, so push dates could not be
   read; dates below are git author/committer dates (set by the committer, not independently verifiable).
 - 19:20 read uwe-schwarz: two-block-exponent-one.md (nine squares, e = p^k q^l all exponents, written proof,
@@ -51,7 +51,7 @@ A "magic hourglass" (Buell, Cain) = the seven cells other than the middle side c
 them magic; in centred form this is exactly our seven-square configuration `c², c² ± a, c² ± b, c² ± (a + b)`
 (the top row forces the third offset to be `−(a + b)`), as B also says.
 
-**B. github.com/uwe-schwarz/magic-squares-of-squares** (cloned at d35c18f into /home/claude/untrusted/z35/; nothing
+**B. github.com/uwe-schwarz/magic-squares-of-squares** (cloned at d35c18f into <workspace>/z35/; nothing
 run). README: "an AI-generated mathematical research project, not a human-authored proof … Nothing here has been
 peer reviewed"; Uwe Schwarz disclaims mathematical authorship. 29 commits, git dates 2026-08-20 09:41 +0200 to
 2026-08-27 11:03 UTC. Every file below was first committed in **220c912, 2026-08-20 09:41:52 +0200** ("Publish
