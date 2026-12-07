@@ -1,0 +1,101 @@
+PARI stack size set to 400000000 bytes, maximum size set to 400003072
+{"m": 29295, "n": 10849, "w": [-1, -1, 1, 1], "class": "closed", "odd": ["pairing", "rank0:E08"], "op": ["pairing", "rank0:ELU"]}
+{"m": 21251, "n": 5005, "w": [-1, 1, 1, 1], "class": "closed", "odd": ["pairing"], "op": ["pairing"]}
+{"m": 31521, "n": 24281, "w": [1, -1, 1, 1], "class": "closed", "odd": ["pairing", "rank0:ELU"], "op": ["pairing", "rank0:E08"]}
+{"m": 21777, "n": 1657, "w": [1, 1, -1, 1], "class": "closed", "odd": ["pairing", "rank0:Ep"], "op": ["pairing", "rank0:Ep"]}
+{"m": 30725, "n": 15939, "w": [1, -1, -1, -1], "class": "closed", "odd": ["pairing", "rank0:Ep"], "op": []}
+{"m": 21987, "n": 3077, "w": [1, 1, -1, 1], "class": "closed", "odd": ["pairing", "rank0:E08"], "op": ["rank0:ELU"]}
+{"m": 25067, "n": 18715, "w": [1, 1, 1, -1], "class": "closed", "odd": ["pairing", "rank0:ELU"], "op": ["pairing", "rank0:E08"]}
+{"m": 17343, "n": 3007, "w": [1, 1, -1, 1], "class": "closed", "odd": ["pairing", "rank0:Ep"], "op": ["pairing"]}
+{"m": 24265, "n": 23583, "w": [1, -1, -1, 1], "class": "closed", "odd": ["pairing", "rank0:Ep"], "op": ["pairing"]}
+{"m": 20815, "n": 1039, "w": [-1, 1, -1, -1], "class": "undecided", "odd": [], "op": []}
+{"m": 16791, "n": 6799, "w": [-1, 1, -1, 1], "class": "closed", "odd": ["pairing"], "op": ["pairing", "rank0:Ep"]}
+{"m": 18617, "n": 13583, "w": [1, -1, 1, -1], "class": "closed", "odd": ["pairing"], "op": ["pairing"]}
+{"m": 30115, "n": 14203, "w": [-1, -1, 1, 1], "class": "closed", "odd": ["pairing"], "op": []}
+{"m": 28883, "n": 12195, "w": [1, 1, 1, -1], "class": "closed", "odd": [], "op": ["pairing"]}
+{"m": 20915, "n": 1093, "w": [1, 1, -1, 1], "class": "closed", "odd": ["pairing", "rank0:Ep"], "op": ["pairing", "rank0:Ep"]}
+{"m": 27103, "n": 24233, "w": [-1, 1, 1, -1], "class": "closed", "odd": ["pairing", "rank0:ELU"], "op": ["pairing", "rank0:E08,Ep"]}
+{"m": 16949, "n": 1659, "w": [1, 1, -1, -1], "class": "undecided", "odd": [], "op": []}
+{"m": 29059, "n": 12115, "w": [-1, 1, 1, 1], "class": "closed", "odd": ["pairing", "rank0:E08"], "op": ["pairing", "rank0:ELU"]}
+{"m": 22357, "n": 995, "w": [-1, -1, -1, -1], "class": "closed", "odd": ["pairing"], "op": ["pairing"]}
+{"m": 23035, "n": 21973, "w": [-1, -1, 1, -1], "class": "closed", "odd": ["pairing"], "op": ["pairing"]}
+{"m": 19427, "n": 14539, "w": [1, -1, -1, -1], "class": "closed", "odd": ["pairing", "rank0:Ep"], "op": ["pairing", "rank0:Epp"]}
+{"m": 18667, "n": 12675, "w": [-1, -1, -1, 1], "class": "closed", "odd": ["pairing"], "op": ["pairing"]}
+{"m": 31899, "n": 15419, "w": [-1, -1, 1, 1], "class": "undecided", "odd": [], "op": []}
+{"m": 23459, "n": 11011, "w": [1, 1, -1, 1], "class": "closed", "odd": [], "op": ["pairing"]}
+{"m": 26047, "n": 13529, "w": [-1, 1, 1, -1], "class": "closed", "odd": ["pairing", "rank0:ELU,Epp"], "op": ["pairing", "rank0:E08,Ep"]}
+{"m": 30473, "n": 25655, "w": [-1, -1, -1, 1], "class": "closed", "odd": ["pairing", "rank0:E08"], "op": ["rank0:ELU"]}
+{"m": 22677, "n": 6013, "w": [1, 1, -1, 1], "class": "closed", "odd": ["pairing", "rank0:Ep"], "op": ["pairing"]}
+{"m": 30551, "n": 4743, "w": [1, -1, 1, 1], "class": "closed", "odd": ["rank0:E08"], "op": ["pairing", "rank0:ELU"]}
+{"m": 16177, "n": 975, "w": [-1, 1, -1, -1], "class": "closed", "odd": ["pairing"], "op": ["pairing"]}
+{"m": 21385, "n": 12321, "w": [1, -1, 1, -1], "class": "closed", "odd": ["pairing", "rank0:Ep"], "op": ["rank0:Epp"]}
+{"m": 16215, "n": 8519, "w": [-1, -1, -1, 1], "class": "closed", "odd": ["rank0:E08"], "op": ["pairing", "rank0:ELU"]}
+{"m": 30149, "n": 1229, "w": [-1, 1, 1, -1], "class": "closed", "odd": ["pairing"], "op": ["pairing"]}
+{"m": 29633, "n": 14481, "w": [-1, -1, -1, -1], "class": "closed", "odd": ["pairing"], "op": ["pairing"]}
+{"m": 17143, "n": 10215, "w": [1, -1, 1, 1], "class": "closed", "odd": ["pairing"], "op": ["pairing"]}
+{"m": 27713, "n": 18103, "w": [-1, 1, -1, 1], "class": "closed", "odd": ["pairing"], "op": []}
+{"m": 31229, "n": 23235, "w": [-1, 1, -1, -1], "class": "closed", "odd": ["pairing"], "op": []}
+{"m": 29357, "n": 4173, "w": [1, -1, 1, -1], "class": "closed", "odd": ["pairing", "rank0:Ep"], "op": ["pairing"]}
+{"m": 26653, "n": 8445, "w": [1, 1, 1, 1], "class": "closed", "odd": [], "op": ["pairing", "rank0:Ep"]}
+{"m": 28187, "n": 25459, "w": [-1, 1, 1, -1], "class": "closed", "odd": ["rank0:ELU"], "op": ["pairing", "rank0:E08,Ep"]}
+{"m": 18431, "n": 2655, "w": [1, 1, -1, -1], "class": "closed", "odd": [], "op": ["pairing", "rank0:Ep"]}
+{"m": 30781, "n": 19133, "w": [1, -1, -1, 1], "class": "closed", "odd": ["pairing", "rank0:E08,Ep"], "op": ["pairing", "rank0:ELU,Epp"]}
+{"m": 27149, "n": 9845, "w": [-1, -1, 1, -1], "class": "closed", "odd": ["pairing"], "op": ["pairing"]}
+{"m": 18383, "n": 2407, "w": [-1, 1, 1, -1], "class": "closed", "odd": ["pairing", "rank0:ELU"], "op": ["rank0:E08"]}
+{"m": 23497, "n": 7121, "w": [-1, 1, 1, -1], "class": "closed", "odd": [], "op": ["pairing"]}
+{"m": 30831, "n": 6521, "w": [-1, -1, 1, 1], "class": "closed", "odd": ["pairing", "rank0:E08"], "op": ["pairing", "rank0:ELU"]}
+{"m": 31399, "n": 6191, "w": [-1, 1, 1, 1], "class": "closed", "odd": ["pairing", "rank0:E08,ELU"], "op": ["rank0:E08,ELU"]}
+{"m": 19453, "n": 4693, "w": [1, -1, -1, 1], "class": "closed", "odd": ["pairing", "rank0:E08,Ep"], "op": ["pairing", "rank0:ELU,Epp"]}
+{"m": 28055, "n": 23961, "w": [1, 1, 1, 1], "class": "closed", "odd": ["pairing", "rank0:ELU,Ep"], "op": ["pairing", "rank0:E08"]}
+{"m": 20829, "n": 1075, "w": [1, 1, 1, -1], "class": "undecided", "odd": [], "op": []}
+{"m": 22999, "n": 11329, "w": [-1, -1, 1, -1], "class": "closed", "odd": ["pairing"], "op": ["pairing"]}
+{"m": 20917, "n": 10835, "w": [-1, 1, 1, 1], "class": "closed", "odd": ["pairing", "rank0:ELU"], "op": ["pairing", "rank0:E08,Ep"]}
+{"m": 16925, "n": 2619, "w": [-1, -1, 1, 1], "class": "closed", "odd": ["pairing"], "op": []}
+{"m": 22933, "n": 11635, "w": [1, -1, -1, 1], "class": "closed", "odd": ["pairing", "rank0:Ep"], "op": ["pairing", "rank0:Epp"]}
+{"m": 31941, "n": 4661, "w": [1, 1, -1, -1], "class": "closed", "odd": [], "op": ["pairing", "rank0:Ep"]}
+{"m": 28415, "n": 17127, "w": [1, -1, 1, -1], "class": "closed", "odd": ["pairing", "rank0:Ep"], "op": ["pairing"]}
+{"m": 20013, "n": 12413, "w": [-1, 1, 1, -1], "class": "closed", "odd": ["pairing"], "op": []}
+{"m": 20083, "n": 12723, "w": [-1, -1, -1, -1], "class": "closed", "odd": [], "op": ["pairing"]}
+{"m": 26241, "n": 1055, "w": [-1, 1, -1, -1], "class": "closed", "odd": [], "op": ["pairing"]}
+{"m": 29767, "n": 3913, "w": [1, -1, -1, -1], "class": "closed", "odd": ["pairing"], "op": ["pairing"]}
+{"m": 27615, "n": 26807, "w": [-1, -1, 1, -1], "class": "closed", "odd": ["pairing", "rank0:ELU"], "op": ["rank0:E08"]}
+{"m": 29105, "n": 15287, "w": [-1, -1, 1, 1], "class": "closed", "odd": ["pairing", "rank0:ELU"], "op": ["rank0:E08"]}
+{"m": 27621, "n": 12635, "w": [1, 1, 1, -1], "class": "closed", "odd": ["pairing", "rank0:Ep"], "op": ["pairing"]}
+{"m": 31681, "n": 21335, "w": [1, 1, 1, -1], "class": "closed", "odd": ["pairing", "rank0:Ep"], "op": []}
+{"m": 25123, "n": 16645, "w": [-1, -1, 1, 1], "class": "closed", "odd": ["pairing"], "op": []}
+{"m": 17797, "n": 3307, "w": [-1, -1, 1, -1], "class": "closed", "odd": [], "op": ["pairing"]}
+{"m": 18655, "n": 4743, "w": [1, 1, 1, -1], "class": "closed", "odd": ["pairing"], "op": []}
+{"m": 23301, "n": 3085, "w": [-1, 1, -1, -1], "class": "closed", "odd": ["pairing"], "op": ["pairing"]}
+{"m": 18359, "n": 3535, "w": [1, 1, 1, -1], "class": "closed", "odd": ["pairing"], "op": []}
+{"m": 26809, "n": 21161, "w": [-1, -1, -1, 1], "class": "closed", "odd": ["pairing", "rank0:E08"], "op": ["pairing", "rank0:ELU"]}
+{"m": 30379, "n": 6259, "w": [1, -1, -1, 1], "class": "closed", "odd": ["pairing", "rank0:E08"], "op": ["rank0:ELU"]}
+{"m": 25865, "n": 25217, "w": [1, -1, -1, 1], "class": "closed", "odd": ["pairing"], "op": ["pairing"]}
+{"m": 16033, "n": 12583, "w": [-1, -1, 1, 1], "class": "closed", "odd": ["pairing", "rank0:E08,ELU"], "op": ["rank0:E08,ELU"]}
+{"m": 26045, "n": 17157, "w": [-1, 1, 1, -1], "class": "closed", "odd": ["pairing"], "op": ["pairing"]}
+{"m": 19117, "n": 18107, "w": [1, 1, 1, 1], "class": "closed", "odd": ["pairing", "rank0:Ep"], "op": ["rank0:Epp"]}
+{"m": 31521, "n": 7601, "w": [-1, 1, 1, -1], "class": "closed", "odd": ["pairing"], "op": ["pairing"]}
+{"m": 29311, "n": 1969, "w": [1, 1, 1, -1], "class": "closed", "odd": [], "op": ["pairing", "rank0:Ep"]}
+{"m": 30317, "n": 21237, "w": [-1, -1, -1, 1], "class": "closed", "odd": [], "op": ["pairing"]}
+{"m": 30391, "n": 24791, "w": [-1, -1, 1, 1], "class": "closed", "odd": ["pairing", "rank0:E08"], "op": ["pairing", "rank0:ELU"]}
+{"m": 16917, "n": 4837, "w": [-1, -1, 1, -1], "class": "closed", "odd": ["pairing"], "op": ["pairing"]}
+{"m": 24927, "n": 9487, "w": [1, -1, -1, 1], "class": "undecided", "odd": [], "op": []}
+{"m": 27211, "n": 26061, "w": [1, -1, 1, -1], "class": "closed", "odd": ["pairing", "rank0:ELU,Ep"], "op": ["pairing", "rank0:E08"]}
+{"m": 29471, "n": 1121, "w": [1, 1, -1, -1], "class": "closed", "odd": ["pairing"], "op": ["pairing", "rank0:Ep"]}
+{"m": 20801, "n": 4855, "w": [-1, 1, -1, -1], "class": "closed", "odd": ["pairing"], "op": ["pairing", "rank0:Ep"]}
+{"m": 23065, "n": 649, "w": [-1, -1, -1, -1], "class": "undecided", "odd": [], "op": []}
+{"m": 19923, "n": 1427, "w": [-1, -1, 1, -1], "class": "closed", "odd": [], "op": ["pairing"]}
+{"m": 22585, "n": 21633, "w": [1, -1, 1, -1], "class": "closed", "odd": ["pairing", "rank0:ELU,Ep"], "op": ["pairing", "rank0:E08,Epp"]}
+{"m": 31045, "n": 6277, "w": [-1, -1, 1, 1], "class": "closed", "odd": ["pairing"], "op": ["pairing"]}
+{"m": 19955, "n": 15251, "w": [-1, -1, 1, -1], "class": "closed", "odd": ["pairing"], "op": ["pairing"]}
+{"m": 30317, "n": 10013, "w": [1, 1, -1, -1], "class": "closed", "odd": ["pairing", "rank0:Ep"], "op": ["pairing"]}
+{"m": 19243, "n": 2067, "w": [1, 1, 1, 1], "class": "closed", "odd": ["pairing", "rank0:Ep"], "op": []}
+{"m": 21327, "n": 4783, "w": [-1, -1, 1, -1], "class": "closed", "odd": ["pairing"], "op": ["pairing"]}
+{"m": 17913, "n": 8327, "w": [1, 1, 1, -1], "class": "undecided", "odd": [], "op": []}
+{"m": 19691, "n": 15909, "w": [1, 1, 1, 1], "class": "closed", "odd": ["pairing"], "op": []}
+{"m": 18951, "n": 919, "w": [-1, -1, 1, -1], "class": "closed", "odd": [], "op": ["pairing"]}
+{"m": 27895, "n": 9841, "w": [1, 1, 1, -1], "class": "closed", "odd": ["pairing", "rank0:Ep"], "op": ["rank0:Epp"]}
+{"m": 19581, "n": 11069, "w": [1, 1, -1, -1], "class": "undecided", "odd": [], "op": []}
+{"m": 23705, "n": 21081, "w": [-1, 1, -1, 1], "class": "undecided", "odd": [], "op": []}
+{"m": 31827, "n": 4027, "w": [1, 1, 1, -1], "class": "closed", "odd": ["pairing", "rank0:ELU,Ep"], "op": ["rank0:E08,Epp"]}
+{"m": 18441, "n": 3791, "w": [-1, -1, 1, 1], "class": "closed", "odd": ["pairing", "rank0:ELU"], "op": ["pairing", "rank0:E08"]}
+{"m": 26251, "n": 23611, "w": [1, 1, -1, 1], "class": "closed", "odd": [], "op": ["pairing"]}

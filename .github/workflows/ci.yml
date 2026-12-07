@@ -9,7 +9,8 @@ name: CI
 # run there (it runs on pushes to main, tags, pull requests and by hand).
 # Two levels here. Every push to main runs `build` (Lean, the axiom audit, the generated files, the C searches), `rank` (the
 # sub-project lean_rank/ on Lean v4.36.0 with Stoll's EllipticCurves, with the 26 main-tree modules it compiles, the roots of
-# lean_rank/lakefile.toml (their imports add none)) and `quick`
+# lean_rank/lakefile.toml (their imports add none); since 0.9.1 without lean_rank/LeanRank/QF78/, which the workflow qf78.yml
+# builds) and `quick`
 # (the manifest, the counts check, the transcript checkers and a few small reruns): 23, 12 and 27 minutes on GitHub's runner
 # (run 46316544746, branch lean-ci/run16c, tree = main 1389045). The long jobs, `four-points` (54 minutes there),
 # `census-support` (since run 17: the steps of the former job `descents` that a tier-B row rests on; 17 minutes on a dry run) and
@@ -46,6 +47,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    # 0.9.1 (POL, DR26 §9): a job limit above the sum of its steps' limits (120 + 45 + 30 min)
+    timeout-minutes: 210
     env:
       LEAN_NUM_THREADS: '2'
     steps:
@@ -145,19 +148,36 @@ jobs:
       - name: Memory log in the background (scripts/checks/ci_memlog.sh, every 15 s; its peak is printed by the last step)
         shell: bash
         run: nohup bash scripts/checks/ci_memlog.sh loop "$RUNNER_TEMP/mem.txt" > /dev/null 2>&1 &
+      # 0.9.1 (LR78, INT33; REV-LR78's M3): the default targets of lean_rank/ except LeanRank.QF78.* (the 320 modules of the
+      # 4-descent batch, about 11 h of module time, built by .github/workflows/qf78.yml): MagicSquareOfSquares (the roots
+      # above) and every module of lean_rank/LeanRank/ outside QF78/, the same modules as before 0.9.1. lean-action builds
+      # them (its 150-minute limit, as before) and the next step builds them again (a replay), so the axiom check below sees
+      # exactly the lines it saw before.
+      - name: The rank build's targets (the default targets of lean_rank/ without LeanRank.QF78.*)
+        id: targets
+        shell: bash
+        working-directory: lean_rank
+        run: |
+          T="MagicSquareOfSquares $(find LeanRank -name '*.lean' -not -path 'LeanRank/QF78/*' | sed 's#\.lean$##; s#/#.#g' | sort | tr '\n' ' ')"
+          echo "targets=$T" >> "$GITHUB_OUTPUT"
+          echo "$(echo $T | wc -w) targets; LeanRank/QF78: $(ls LeanRank/QF78/*.lean 2>/dev/null | wc -l) modules left to qf78.yml"
       - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
         timeout-minutes: 150
         with:
           lake-package-directory: lean_rank
+          build-args: ${{ steps.targets.outputs.targets }}
       - name: Axioms of every headline theorem (the print-axioms lines replayed by lake build), the checks, forged claims refused
         timeout-minutes: 60
         shell: bash
         working-directory: lean_rank
+        env:
+          TARGETS: ${{ steps.targets.outputs.targets }}
         run: |
           set -e -o pipefail
           lake --version > lakever.txt
           grep -q 'Lean version 4.36.0' lakever.txt
-          lake build > build.txt 2>&1 || { cat build.txt; exit 1; }
+          read -r -a T <<< "$TARGETS"
+          lake build "${T[@]}" > build.txt 2>&1 || { cat build.txt; exit 1; }
           # every `#print axioms` line of LeanRank/*.lean and of the main-tree modules that lean_rank compiles (its roots
           # and their imports, printed as ../MagicSquareOfSquares/*.lean; since run 16 four of them have such lines) (file
           # and line) is answered in the output of lake build, with the standard axioms only; no sorry
@@ -292,13 +312,13 @@ jobs:
       - name: the counts check of run 17 (scripts/checks/check_counts.py, I17a), the moving numbers against their sources and the documents
         shell: bash
         run: python3 -I -B scripts/checks/check_counts.py
-      - name: the links check of run 17 (scripts/checks/check_links.py, I17c), every relative Markdown link resolves and MAP.md names every Lean file, docs file and experiments folder
+      - name: the links check of run 17 (scripts/checks/check_links.py, I17c), every relative Markdown link resolves and docs/MAP.md names every Lean file, docs file and experiments folder
         shell: bash
         run: python3 -I -B scripts/checks/check_links.py
       - name: the tiers check (scripts/checks/check_tiers.py, 0.9.0), the tiers of the results in its list agree with LEDGER.md, and planted flips are caught
         shell: bash
         run: python3 -I -B scripts/checks/check_tiers.py && python3 -I -B scripts/checks/check_tiers.py --selftest
-      - name: the counts of README.md against their sources (scripts/checks/check_readme_numbers.py, 0.9.0), with planted changes refused
+      - name: the counts of README.md and of the pages its long sections moved to in 0.9.1, against their sources (scripts/checks/check_readme_numbers.py, 0.9.0), with planted changes refused
         shell: bash
         run: python3 -I -B scripts/checks/check_readme_numbers.py && python3 -I -B scripts/checks/check_readme_numbers.py --selftest
       - name: every Python package CI installs is pinned once, in requirements.txt (scripts/checks/check_pins.py, 0.9.0)
@@ -307,6 +327,12 @@ jobs:
       - name: every folder checksum list (SHA256SUMS, *.sha256, MANIFEST.txt) holds for the files it names (scripts/checks/check_sums.py)
         shell: bash
         run: python3 -I -B scripts/checks/check_sums.py && python3 -I -B scripts/checks/check_sums.py --selftest
+      - name: 0.9.1, every file the papers of papers/ cite is unchanged since 5322aec (scripts/checks/check_cited_files.py)
+        shell: bash
+        run: python3 -I -B scripts/checks/check_cited_files.py && python3 -I -B scripts/checks/check_cited_files.py --selftest
+      - name: 0.9.1, the Results tables of the topic READMEs are what LEDGER.md gives (scripts/tools/topic_tables.py), with a planted tier flip and a dropped row refused
+        shell: bash
+        run: python3 -I -B scripts/tools/topic_tables.py --check && python3 -I -B scripts/tools/topic_tables.py --selftest
       - name: the census table of run 18 (scripts/tools/census_table.py, d18), regenerated from the repository's data and compared byte for byte with docs/CENSUS_TABLE.md (under a second)
         shell: bash
         run: python3 -I -B scripts/tools/census_table.py | cmp - docs/CENSUS_TABLE.md
@@ -326,6 +352,9 @@ jobs:
           python3 -I -B scripts/tools/find_result.py --selftest
           python3 -I -B experiments/curves_on_the_surface/genus1_classification/run_1977/check_certs_1977.py
           python3 -I -B experiments/curves_on_the_surface/genus1_classification/run_1977/check_certs_1977.py --negative
+      - name: 0.9.1, the second routes of census rows by the forced-class sign laws (experiments/fibre_arithmetic_and_selmer/forced_class/check_second_routes.py; Theorems B, B′ and Corollary 4, tier C since the owner's decision of 7 December 2026; no count change), recomputed from the census list and compared with the committed table, with planted faults refused (plain Python; under a second)
+        shell: bash
+        run: python3 -I -B experiments/fibre_arithmetic_and_selmer/forced_class/check_second_routes.py && python3 -I -B experiments/fibre_arithmetic_and_selmer/forced_class/check_second_routes.py --selftest
       - name: transcript checkers, counts, and a small rerun of each descent program
         shell: bash
         run: |

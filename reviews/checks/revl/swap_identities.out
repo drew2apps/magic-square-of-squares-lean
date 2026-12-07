@@ -1,0 +1,17 @@
+ff4 == 4 F4: True
+ffL == 4 L : True
+ffU == 4 U : True
+ff0(R,S,t) == 1/4*ffL(m,n,tau)/(tau-1)^2 : True
+ff8(R,S,t) == 1/4*ffU(m,n,tau)/(tau-1)^2 : True
+ff4(R,S,t) == 1*ff4(m,n,tau)/(tau-1)^2 : True
+F0(R+S,R-S,t') * (tau-1)^2 / 4 == L(R,S,tau): True
+F8(R+S,R-S,t') * (tau-1)^2 / 4 == U(R,S,tau): True
+F4(R+S,R-S,t') * (tau-1)^2 / 4 == F4(R,S,tau): True
+L(R+S,R-S,t') * (tau-1)^2 / 4 == F0(R,S,tau): True
+U(R+S,R-S,t') * (tau-1)^2 / 4 == F8(R,S,tau): True
+t(1/tau) == -t(tau): True
+1/t(tau) == t(-tau): True
+f even: True
+f palindromic (f(1/tau) tau^6 == f): True
+F0F8F4 even: True  palindromic: True
+alpha.beta(tau,y) = (-1/tau, y/tau**3)  beta.alpha(tau,y) = (-1/tau, -y/tau**3)  => alpha.beta = iota.beta.alpha: True

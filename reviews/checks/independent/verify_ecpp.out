@@ -1,0 +1,23 @@
+step  1: N has 155 digits, q has 146 digits: OK
+step  2: N has 146 digits, q has 144 digits: OK
+step  3: N has 144 digits, q has 138 digits: OK
+step  4: N has 138 digits, q has 134 digits: OK
+step  5: N has 134 digits, q has 124 digits: OK
+step  6: N has 124 digits, q has 108 digits: OK
+step  7: N has 108 digits, q has  98 digits: OK
+step  8: N has  98 digits, q has  94 digits: OK
+step  9: N has  94 digits, q has  90 digits: OK
+step 10: N has  90 digits, q has  87 digits: OK
+step 11: N has  87 digits, q has  82 digits: OK
+step 12: N has  82 digits, q has  80 digits: OK
+step 13: N has  80 digits, q has  74 digits: OK
+step 14: N has  74 digits, q has  66 digits: OK
+step 15: N has  66 digits, q has  57 digits: OK
+step 16: N has  57 digits, q has  47 digits: OK
+step 17: N has  47 digits, q has  46 digits: OK
+step 18: N has  46 digits, q has  37 digits: OK
+step 19: N has  37 digits, q has  35 digits: OK
+step 20: N has  35 digits, q has  26 digits: OK
+step 21: N has  26 digits, q has  19 digits: OK
+last q = 2663718250179730729 deterministic MR prime: True
+CERTIFICATE VALID (own verifier): True

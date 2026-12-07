@@ -4,7 +4,7 @@ Written with Claude (an AI model) for this project (RS, the executor of release 
 
 Added in 0.9.0: these
 files were the top of `experiments/research-pairing/` until release 0.8.5 (that folder no longer exists:
-[docs/MOVED_IN_0.9.0.md](../../../docs/MOVED_IN_0.9.0.md)); the files are unchanged apart from path updates.
+[history/MOVED_IN_0.9.0.md](../../../history/MOVED_IN_0.9.0.md)); the files are unchanged apart from path updates.
 
 **What.** Run 10: on the pair curves `E_08`, `E_LU` (Frey curves of a Pythagorean triple) the Cassels–Tate pairing in
 closed form, checked on the pilot's kill lines (`check_local.py` with `parse.py`, `ct08.py`; outputs

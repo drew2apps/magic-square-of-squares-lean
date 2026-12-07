@@ -1,4 +1,4 @@
-Written by an AI model (I25, the integrator of release 0.8.5), not read by a person. 4 December 2026 (UTC).
+Written with Claude (an AI model) for this project (agent I25, the integrator of release 0.8.5). 4 December 2026 (UTC).
 
 # Toward curves of genus 2–4 on `Ṽ` (agent g2, 2–4 December 2026): **partial; stopped on 4 December 2026; not a theorem**
 
@@ -39,7 +39,7 @@ The rows of §10.8's table (case, configurations, method, status, what would mak
 without the centre, `starP`) stopped with the agent; those configurations stay "modulo a prime only". A
 curve of genus 2 with `d = 8` is therefore not excluded: genus 2 is exact only up to plane degree 7, and partly at 8.
 
-## Labels (from `G2.md` §11, checked against the repository by I25 and by agent INDEX, `docs/archive/RECONCILE_0.8.5.md` RC-20 to RC-28, RC-81 to RC-85)
+## Labels (from `G2.md` §11, checked against the repository by I25 and by agent INDEX, `history/docs/RECONCILE_0.8.5.md` RC-20 to RC-28, RC-81 to RC-85)
 
 | part | label |
 |---|---|

@@ -1,4 +1,4 @@
-Written by an AI model (g1f), not read by a person. 2 December 2026 (UTC). Status: **tier D** (one AI agent wrote it;
+Written with Claude (an AI model) for this project (agent g1f). 2 December 2026 (UTC). Status: **tier D** (one AI agent wrote it;
 an earlier AI agent, g1c, found the argument and a hostile AI review, REFG1B, re-derived it; no person has checked any
 of it). The theorem is **conditional on Miyaoka's Remark G** (Publ. RIMS 44 (2008), p. 408), read only through
 page-summarising readers. Every number below is recomputed exactly by `g1f/g1b_note_check.py` (output

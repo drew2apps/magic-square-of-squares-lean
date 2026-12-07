@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Written by an AI model (d18, run 18; the column "closing curve" and the second programs of run 18 added by h18; tier labels i21),
-not read by a person.
+"""Written by an AI model (d18, run 18; the column "closing curve" and the second programs of run 18 added by h18; tier labels i21;
+LR78's 4-descent batches by INT33, release 0.9.1), not read by a person.
 
 The census table: docs/CENSUS_TABLE.md, one row for each of the 425 pairs of the census of edge ratios m <= 1000, so
 that a reader can check the census without trusting the prose.  Every cell is read from the repository's own files
@@ -14,8 +14,10 @@ that a reader can check the census without trusting the prose.  Every cell is re
     of scripts/checks/check_counts_data.json;
   * the Lean theorem: CoverDescent.ratios (MagicSquareOfSquares/CoverDescentTable.lean, the 119 pairs with m^2 + n^2
     neither a square nor twice a square), censusClosureRatios (lean_rank/LeanRank/CensusClosureMSS.lean), the batches of
-    CensusRows.ratiosAll (lean_rank/LeanRank/CensusRowsB*.lean, by the `import` lines of CensusRows.lean), the nine; each
-    theorem name is looked up in its file (`theorem <name>`), and the script stops if it is not there;
+    CensusRows.ratiosAll (lean_rank/LeanRank/CensusRowsB*.lean, by the `import` lines of CensusRows.lean), since 0.9.1
+    the 4-descent batches of LR78 (`ratios` of lean_rank/LeanRank/QF78/Rows1-Rows11.lean, by the `import` lines of
+    QF78/Census.lean; 60 census pairs), the nine; each theorem name is looked up in its file (`theorem <name>`), and the
+    script stops if it is not there;
   * the programs: dm_evidence.txt (the run pair, the curve, `upper=magma`), magma_check.txt (Magma's bound for every
     line), magma_raw.txt (which of those answers are kept verbatim), eclib_check.txt (the E04 lines eclib did not
     reach), census_lvalue_identify.txt (the 19 rank-0 closures by L(E,1)), rank_indep_heights.txt (where the rank 1 of
@@ -24,8 +26,9 @@ that a reader can check the census without trusting the prose.  Every cell is re
     the second programs of run 18: experiments/census/second_programs/second_program.tsv (written by
     check_second_program.py from the verbatim Magma transcript, the own 2-descent and the exact L-values).
 
-It checks its totals against scripts/checks/check_counts_data.json and against the census sentence of README.md (268 / 122 +
-18 / 6 / 2 / 9; 233 with Lean, 192 on computations only), and stops with an error if one differs.
+It checks its totals against scripts/checks/check_counts_data.json and against the census sentence of experiments/census/README.md
+(since 0.9.1; README.md until then) (268 / 122 +
+18 / 6 / 2 / 9; since 0.9.1 293 with Lean, 132 on computations only), and stops with an error if one differs.
 
 Usage (from the repository root, or with --root):
     python3 -I -B scripts/tools/census_table.py                 # prints the table
@@ -37,6 +40,8 @@ import math
 import os
 import re
 import sys
+WEAKEST = []   # 0.9.1 (POL): the weakest tier-B rows of the last build (DR26 §9)
+CENSUS_PAGE = 'experiments/census/README.md'   # 0.9.1: the census paragraph (in README.md until 0.9.1)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 G1 = 'scripts/census/g1_full'
@@ -168,7 +173,20 @@ def load(root):
                 rows[p] = (mod.split('.')[-1], rel)
     if len(rows_all) != 144 or len(set(rows_all)) != 144:
         die('CensusRows.ratiosAll does not have 144 distinct ratios')
-    return D, census, S, method, dm_line, fp_line, nondeg, set(cc), rows, nine16, nine17, nine17c
+    # 0.9.1 (LR78, INT33): the 4-descent batches LeanRank.QF78.Rows1-Rows11, by the import lines of QF78/Census.lean
+    qrows, q_all = {}, []
+    for mod in re.findall(r'^import (LeanRank\.QF78\.Rows\d+)$', read(root, src['qf78_census']), re.M):
+        rel = os.path.join('lean_rank', *mod.split('.')) + '.lean'
+        lst = lean_list(read(root, rel), 'ratios')
+        if lst is None:
+            die(f'{rel}: no ratios list')
+        q_all += lst
+        for p in lst:
+            if p in S:
+                qrows[p] = (mod.split('.')[-1], rel)
+    if len(q_all) != D['breakdown']['qf78_ratios'] or len(set(q_all)) != len(q_all) or len(qrows) != D['breakdown']['lean_qf78']:
+        die('the QF78 batches do not have the ratios and census pairs of scripts/checks/check_counts_data.json')
+    return D, census, S, method, dm_line, fp_line, nondeg, set(cc), rows, nine16, nine17, nine17c, qrows
 
 
 # --------------------------------------------------------------------------------------- the programs, per line
@@ -320,7 +338,7 @@ EA_DM = {(195, 28), (223, 167), (609, 200), (809, 409)}
 
 
 def build(root):
-    D, census, S, method, dm_line, fp_line, nondeg, cc, rows, nine16, nine17, nine17c = load(root)
+    D, census, S, method, dm_line, fp_line, nondeg, cc, rows, nine16, nine17, nine17c, qrows = load(root)
     ev, magma, verbatim, eclib_none = dm_programs(root)
     th4 = theta4_files(root)
     sigp = sigma_programs(root)
@@ -355,6 +373,8 @@ def build(root):
         die(f'{lvalue_rel}: not the 19 pairs of census_lvalue_identify.txt')
 
     out_rows = []
+    del WEAKEST[:]
+    weakest = WEAKEST
     tally = {}
     for idx, p in enumerate(sorted(census), 1):
         m, n = p
@@ -374,6 +394,12 @@ def build(root):
             if not has_theorem(root, rel, nm):
                 die(f'{rel}: no theorem {nm}')
             lean.append(f'`{b}.{nm}` (`no_mss_rows_census`)')
+        if p in qrows:
+            b, rel = qrows[p]
+            nm = f'no_mss_{m}_{n}'
+            if not has_theorem(root, rel, nm):
+                die(f'{rel}: no theorem {nm}')
+            lean.append(f'`QF78.{b}.{nm}` (`no_mss_qf78_census`)')
         if p in NINE:
             mod, names, rel = NINE[p]
             lean.append(', '.join(f'`{mod}.{x}`' for x in names) + f' ([packet](reading/ratio_{m}_{n}.md))')
@@ -406,7 +432,7 @@ def build(root):
                     if sec[p][0] != 'rank 0 (ellrank)':
                         die(f'second_program.tsv: {p} is not a rank-0 closure by ellrank')
                     second = sec[p][1]
-            if p in cc or p in rows:
+            if p in cc or p in rows or p in qrows:
                 second += '; rank 0 also in Lean'
         elif k == 'dm_three_curves':
             e = ev[p]
@@ -475,10 +501,18 @@ def build(root):
         else:
             die(f'{p}: open')
         tally[(k, tier)] = tally.get((k, tier), 0) + 1
-        if (tier == 'computation only') != (p in ccrows):
-            die(f'{p}: closing_curves_192.tsv does not list exactly the computation-only pairs')
+        # closing_curves_192.tsv lists the 192 closures that were on computations only in release 0.9.0: since 0.9.1 the
+        # computation-only ones and the 60 of the QF78 batches
+        if (tier == 'computation only' or p in qrows) != (p in ccrows):
+            die(f'{p}: closing_curves_192.tsv does not list exactly the computation-only pairs of 0.9.0')
         ccol = rows_text(ccrows[p]) if p in ccrows else '—'
-        out_rows.append(f'| {idx} | {m} | {n} | {typ} | {meth} | {files} | {ccol} | {"; ".join(lean) if lean else "—"} | {tier} '
+        # 0.9.1 (POL, DR26 §9): the weakest tier-B rows, where PARI's upper rank bound is 3 and the bound 1 that the
+        # closure needs comes only from Magma's closed-source descent or from Fisher's Theta_4 (tier C)
+        shown = tier
+        if tier == 'computation only' and 'Fisher `Θ₄` gives rank ≤ 1 too' in second:
+            shown = 'computation only (weakest: the rank bound 1 rests on Magma or Fisher\'s `Θ₄` alone; note ¹)'
+            weakest.append(p)
+        out_rows.append(f'| {idx} | {m} | {n} | {typ} | {meth} | {files} | {ccol} | {"; ".join(lean) if lean else "—"} | {shown} '
                         f'| {prog} | {second} |')
     return D, census, tally, out_rows
 
@@ -496,14 +530,15 @@ def check_totals(root, D, census, tally):
         want.append((tally.get((k, 'computation only'), 0), n))
     if any(a != b for a, b in want):
         die(f'the totals differ from scripts/checks/check_counts_data.json: {want}')
-    flat = re.sub(r'\s+', ' ', read(root, 'README.md').replace('**', ''))
+    # 0.9.1 (POL): the README's census section moved to the census topic README
+    flat = re.sub(r'\s+', ' ', read(root, CENSUS_PAGE).replace('**', ''))
     for s in [f"{D['census']['listed']} listed, {D['census']['closed']} closed, {D['census']['open']} open",
               f"{tot('rank0')} by an elliptic curve of rank 0", f"{tot('dm_three_curves')} + {tot('sigma18')} by Demjanenko–Manin",
               f"{tot('four_point')} by four points", f"{tot('two_cover')} by Magma's two-cover descent",
               f"{tot('lean9')} in Lean, end to end", f"{lean} of the {len(census)} have a Lean proof",
               f"{comp} rest on PARI, Sage and Magma"]:
         if s not in flat:
-            die(f'README.md does not say "{s}"')
+            die(f'{CENSUS_PAGE} does not say "{s}"')
     return tot, lean, comp
 
 
@@ -527,7 +562,8 @@ def render(root):
              f'{comp} rest on computations only (PARI, Sage with eclib, Magma, and derivations not yet peer-reviewed). By the type of '
              f'`m² + n²`: {kinds.get("no square", 0)} no square, {kinds.get("square", 0)} a square, '
              f'{kinds.get("twice a square", 0)} twice a square. The script stops if any of these numbers differs from '
-             '`scripts/checks/check_counts_data.json` or from the census paragraph of `README.md`.')
+             '`scripts/checks/check_counts_data.json` or from the census paragraph of `experiments/census/README.md` (the README\'s '
+             'census section until release 0.9.1).')
     L.append('')
     L.append('| Method (tier B; the last row: tier A) | Pairs | With a Lean proof | Computation only |')
     L.append('|---|---|---|---|')
@@ -546,18 +582,28 @@ def render(root):
              'that `scripts/census/g1_full/open_pairs_1000.txt` does not list; the curve that closes each is reproduced by '
              '`global.py` (by `census_lvalue_identify.py` for the 19 closed by `L(E,1) ≠ 0`).')
     L.append('- **files**: the program and its committed output (paths under `scripts/census/g1_full/` unless given in full).')
-    L.append('- **closing curve** (computation-only rows): the rows of `scripts/census/g1_full/closing_curves_192.tsv` (run 18) '
+    L.append('- **closing curve** (the rows that were computation-only in release 0.9.0: today\'s computation-only rows and the 60 of '
+             'the 4-descent batches): the rows of `scripts/census/g1_full/closing_curves_192.tsv` (run 18) '
              'that give the curve or curves on which the tier-B step was computed: Weierstrass coefficients, the run pair, the '
              'map from the census pair, the method; written by `closing_curves_192.py --write` and checked by it without '
              'arguments (pure Python: every model rebuilt from `(m, n)`).')
     L.append('- **Lean**: the kernel-checked theorems that exclude the ratio for a magic square of squares. '
              '`IsMSS.ratio_ne_of_coverDescent` (main library, `MagicSquareOfSquares/CoverDescentTable.lean`) assumes '
              '`b ≠ d`, `h + f ≠ 0` and states `(b + d)·n ≠ (h + f)·m`; `CensusClosureMSS.no_mss_*` and the batch theorems '
-             '`CensusRowsB*.no_mss_*` (`lean_rank/`) assume nine distinct squares and state the signed ratio, '
+             '`CensusRowsB*.no_mss_*` and, since 0.9.1, `QF78.Rows*.no_mss_*` (`lean_rank/`; rank 0 by 4-descents, LR78) assume '
+             'nine distinct squares and state the signed ratio, `QF78.Census.no_mss_qf78_census` the census\'s form of the '
+             'latter, '
              '`CensusRowsCensus.no_mss_rows_census` the census\'s `|b + d| : |h + f|` in both orders; the nine of the last '
              'row are stated for `|b + d| : |h + f|`, both orders, nine distinct squares, and each has a one-page packet.')
-    L.append('- **tier**: "Lean" if one of those theorems covers the pair (233), else "computation only" (192); this is the '
+    L.append(f'- **tier**: "Lean" if one of those theorems covers the pair ({lean}), else "computation only" ({comp}); this is the '
              'split of `LEDGER.md` ("What the 425 closures rest on").')
+    # 0.9.1 (POL, DR26 §9): the weakest tier-B rows, marked in the column "tier"
+    L.append(f'- ¹ **weakest** ({len(WEAKEST)} of the {comp} computation-only closures: '
+             + ', '.join(f'({m},{n})' for m, n in sorted(WEAKEST)) + '): PARI\'s upper rank bound is 3, and the bound 1 that the '
+             'closure needs comes from either of two independent inputs and from no other source: Magma\'s '
+             '`TwoPowerIsogenyDescentRankBound` (closed source; run on the public calculator) or Fisher\'s `Θ₄` argument '
+             '(tier C). These are the weakest rows of tier B (DR26, marked since 0.9.1); `experiments/census/README.md`, '
+             '"Not proved here".')
     L.append('- **computed by**, **second program**: the software of the tier-B step and what else computed the same bound '
              '(the rank bound or the `L`-value): Magma\'s `TwoPowerIsogenyDescentRankBound` through the public calculator '
              '(answers in `magma_check.txt`; kept verbatim in `magma_raw.txt` for 42 of the 88 curves and, since run 18, in '

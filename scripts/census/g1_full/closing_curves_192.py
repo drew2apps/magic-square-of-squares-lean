@@ -133,7 +133,9 @@ def rank0_write():
 
 def rows_of(root, write):
     import census_table as ct
-    D, census, S, method, dm_line, fp_line, nondeg, cc, rows, n16, n17, n17c = ct.load(root)
+    # 0.9.1 (INT34): ct.load also returns the QF78 batches (since 0.9.1); not used here: the 60 census pairs they cover
+    # stay in closing_curves_192.tsv, which lists the 192 closures that were on computations only in release 0.9.0
+    D, census, S, method, dm_line, fp_line, nondeg, cc, rows, n16, n17, n17c, _qrows = ct.load(root)
     lval = ct.lvalue_pairs(root)
     ev, magma, verbatim, eclib_none = ct.dm_programs(root)
     import census_lvalue_exact as CLE

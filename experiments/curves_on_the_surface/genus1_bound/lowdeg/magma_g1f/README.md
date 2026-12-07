@@ -1,4 +1,4 @@
-Written by an AI model (g1f), not read by a person.
+Written with Claude (an AI model) for this project (agent g1f).
 
 # Magma requests of g1f (2 December 2026, UTC)
 

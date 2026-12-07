@@ -1,4 +1,4 @@
-Written by an AI model (i20, the integrator of release 0.8.3), not read by a person. Run 20, 2 December 2026 (UTC).
+Written with Claude (an AI model) for this project (agent i20, the integrator of release 0.8.3). Run 20, 2 December 2026 (UTC).
 
 # Curves of genus 1 on the resolved surface `Ṽ`: a degree bound, the low degrees, and the 16 curves over the centre line
 
@@ -144,7 +144,7 @@ Singular through `$SINGULAR`, then `PATH`, then passagemath's path, and creates 
 `orig_*` files are unchanged (so `orig_m9_patD.py` still names a path on REFG1B's machine: run `m9_patD_run.py`, its
 copy with the path fixed).
 
-Prior-art checks by i20 for the credits in `NOVELTY.md` (DES-27, M3-10): Kepler71's note §6 read in the clone (the
+Prior-art checks by i20 for the credits in `docs/NOVELTY.md` (DES-27, M3-10): Kepler71's note §6 read in the clone (the
 Proposition "if `U(ℚ)` is not Zariski dense in `X`, its infinitude is possible only through a curve of geometric genus
 0 or 1 with infinitely many rational points in `U`", Faltings and the Galois-conjugate components, route (7), and that
 Bombieri–Lang predicts the non-density); Auel–Singer's v1 PDF through a fetch tool (Prop. 3.3, Prop. 3.4, Remark 3.5:

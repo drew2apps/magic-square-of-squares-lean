@@ -1,6 +1,6 @@
 # l12-five-class-step3: the five-class step 3 at the three twice-square ratios, once more (long-running session, round 20)
 
-Written by an AI model (z52, run 17, 30 November 2026), not read by a person. Added by the integrator z52 so that every
+Written with Claude (an AI model) for this project (agent z52, run 17, 30 November 2026). Added by the integrator z52 so that every
 folder of `experiments/` has a README; the other files of this folder are the long-running session's, as delivered
 (round-20 checkpoint), apart from the integrator's note and the wording fixes in `NOTES_L12.md`. Nothing here is counted
 in the census.

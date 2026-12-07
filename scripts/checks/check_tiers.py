@@ -5,8 +5,8 @@ The tiers check: LEDGER.md is the authority on tiers.  For each labelled result 
 reads its tier from LEDGER.md (the "Tier" column of its row, or the tier of the LEDGER section the row is in) and
 fails if one of the other documents states a different tier for the same label:
 
-    README.md, docs/RESULTS_INDEX.md, CITATION.cff, MAP.md, docs/GLOSSARY.md, docs/reading/G1E_READER.md,
-    experiments/curves_on_the_surface/genus1_classification/G1E.md and h1/H1.md, every topic README
+    README.md, docs/RESULTS_INDEX.md, CITATION.cff, docs/MAP.md, docs/GLOSSARY.md, docs/reading/G1E_READER.md,
+    experiments/curves_on_the_surface/genus1_classification/G1E.md and h1/H1.md, docs/LEAN_RESULTS.md (0.9.1), every topic README
     experiments/<topic>/README.md, and the README of each result's own folder.
 
 What counts as "stating a tier" (anything else is not read):
@@ -35,6 +35,8 @@ import argparse, glob, os, re, sys
 # label: (LEDGER section (a substring of its heading), regex matched against the row's first cell,
 #         regexes that name the label in other documents, RESULTS_INDEX ids, the result's own folder)
 G1C = 'experiments/curves_on_the_surface/genus1_classification'
+FC = 'experiments/fibre_arithmetic_and_selmer/forced_class'
+FCS = 'The forced Cassels–Tate class'
 REG = {
     'G1E': ('Genus 1, the classification', r'^\*\*Theorem G1E\.',
             [r'(?<![\w-])(?:Theorem )?G1E(?![\w-])'], ['R-085-G1E'], G1C),
@@ -81,10 +83,29 @@ REG = {
                                       'experiments/fibre_arithmetic_and_selmer/selmer_e08/e08_selmer/generic_rank/tier_c'),
     'the genus 2-4 work (g2)': ('Research of 1–4 December 2026', r'^\*\*Genus 2–4 \(agent g2[;)]',
                                 [r'(?<![\w-])(?:genus|Genus) 2(?:–4)? (?:\(|work[ ,(]*)?(?:partial|in progress)', r'toward genus 2 \(partial'], ['R-085-G2'], None),
+    # 0.9.1 (INT31): the forced Cassels-Tate class; tier D in the candidate, tiers C and D by the owner's decision of
+    # 7 December 2026 (INT33): the labels below read their tier from LEDGER, so they need no change here
+    'Theorem 1 (forced class)': (FCS, r'^\*\*Theorem 1 \(forced class\)', [r'Theorem 1 \(forced class\)'], ['R-091-FC-THM1'],
+                                 FC + '/local_law'),
+    'Part A (forced class)': (FCS, r'^\*\*Part A \(forced class\)', [r'Part A \(forced class\)'], ['R-091-FC-PARTA'], None),
+    'Theorem B (forced class)': (FCS, r'^\*\*Theorem B \(forced class\), with', [r'Theorem B \(forced class\)'], ['R-091-FC-B'],
+                                 FC + '/theorem_b'),
+    'Corollary 4 (forced class)': (FCS, r'^\*\*Corollary 4 \(forced class\)', [r'Corollary 4 \(forced class\)'], ['R-091-FC-COR4'], None),
+    "Theorem B′ (forced class)": (FCS, r"^\*\*Theorem B′ \(forced class\)", [r"Theorem B′ \(forced class\)"], ['R-091-FC-BPRIME'], None),
+    'Theorem OP (forced class)': (FCS, r'^\*\*Theorem OP \(forced class\)', [r'Theorem OP \(forced class\)'], ['R-091-FC-OP'],
+                                  FC + '/sign_laws'),
+    'Theorems P, P′, P″ (forced class)': (FCS, r'^\*\*Theorems P, P′, P″ \(forced class\)', [r'Theorems P, P′, P″ \(forced class\)'],
+                                          ['R-091-FC-P'], FC + '/positive_proportion'),
+    'Lemma F1 (forced class)': (FCS, r'^\*\*Lemma F1 \(forced class\)', [r'Lemma F1 \(forced class\)'], ['R-091-FC-F1'], None),
+    'Theorems R and S (forced class)': (FCS, r'^\*\*Theorems R and S \(forced class\)', [r'Theorems R and S \(forced class\)'],
+                                        ['R-091-FC-RS'], None),
+    'the partner swap': (FCS, r'^\*\*The partner swap\.', [r'partner swap'], ['R-091-FC-SWAP'], None),
+    'the cuboid pilot': (FCS, r'^\*\*The cuboid pilot\.', [r'cuboid pilot'], ['R-091-FC-CUBOID'], None),
 }
 
-FILES = ['README.md', 'docs/RESULTS_INDEX.md', 'CITATION.cff', 'MAP.md', 'docs/GLOSSARY.md',
-         'docs/reading/G1E_READER.md', G1C + '/G1E.md', G1C + '/h1/H1.md']
+FILES = ['README.md', 'docs/RESULTS_INDEX.md', 'CITATION.cff', 'docs/MAP.md', 'docs/GLOSSARY.md',
+         'docs/reading/G1E_READER.md', G1C + '/G1E.md', G1C + '/h1/H1.md',
+         'docs/LEAN_RESULTS.md']   # 0.9.1 (POL): the README's Lean table moved there
 DATED = re.compile(r'\buntil\b|\bbefore\b|\bwas\b|\bwere\b|\bhad\b|when (?:H1 )?(?:written|wrote)|first written|'
                    r'at the time|form of 0\.8\.3|0\.8\.3(?:\'s)? form|History|\bformerly\b|\bthen\b', re.I)
 TIER_WORD = re.compile(r'(?:\(\s*tier|,\s*tier|:\s*tier|\bis tier|\bare tier|\bat tier|\bin tier|\(tier)\s*\**([ABCDEW])\b'
@@ -149,8 +170,15 @@ def label_res(label):
     return [re.compile(r, re.I if label.startswith('the ') or label.startswith('C1') else 0) for r in REG[label][2]]
 
 
+GENERATED = re.compile(r'<!-- results:begin -->.*?<!-- results:end -->', re.S)
+
+
 def statements(path, text):
     """Every (label, tier, line, how, excerpt) that `text` states."""
+    # 0.9.1 (POL): the Results tables of the topic READMEs are generated from LEDGER.md by scripts/tools/topic_tables.py
+    # and compared with it by its --check; they are not read here (a row such as "The Lean check of M3-12's algebra",
+    # tier A, would read as a statement about M3-12). Blanked, with their line breaks kept.
+    text = GENERATED.sub(lambda m: '\n' * m.group(0).count('\n'), text)
     out = []
     allre = [(lab, rx) for lab in REG for rx in label_res(lab)]
     # T: tables with a tier column

@@ -1,0 +1,41 @@
+== op_70.jsonl 70 max m 693
+ c_els Counter({True: 70})
+ (crit, s0p_els, failing place) Counter({(True, True, None): 59, (False, False, 13): 5, (False, False, 5): 5, (False, False, 53): 1})
+ with some p=5(8) | N 20
+ failing place is a p=5(8) prime with (2d/p)=-1: True
+ paired 59 agree with law 59 ; law -1: 9 ; local terms point-independent: 59
+ disagreements []
+== op_300.jsonl 300 max m 2991
+ c_els Counter({True: 300})
+ (crit, s0p_els, failing place) Counter({(True, True, None): 270, (False, False, 5): 22, (False, False, 13): 6, (False, False, 29): 2})
+ with some p=5(8) | N 68
+ failing place is a p=5(8) prime with (2d/p)=-1: True
+ paired 270 agree with law 270 ; law -1: 38 ; local terms point-independent: 270
+ disagreements []
+== bp_55.jsonl 55 max m 691
+ c_els Counter({True: 55})
+ (s0_els, failing place) Counter({(True, None): 55})
+ paired 55 agree with law 55 ; law -1: 30 ; local terms point-independent: 55
+ disagreements []
+== bp_200.jsonl 200 max m 2999
+ c_els Counter({True: 200})
+ (s0_els, failing place) Counter({(True, None): 200})
+ paired 200 agree with law 200 ; law -1: 111 ; local terms point-independent: 200
+ disagreements []
+== bpx_20.jsonl 20 max m 699
+ c_els Counter({True: 20})
+ (s0_els, failing place) Counter({(False, 5): 14, (False, 13): 6})
+ paired 0 agree with law 0 ; law -1: 0 ; local terms point-independent: 0
+ disagreements []
+== bpx_60.jsonl 60 max m 2967
+ c_els Counter({True: 60})
+ (s0_els, failing place) Counter({(False, 5): 48, (False, 13): 8, (False, 37): 2, (False, 29): 1, (False, 101): 1})
+ paired 0 agree with law 0 ; law -1: 0 ; local terms point-independent: 0
+ disagreements []
+== op2_40.jsonl 40 max m 18996
+ c_els Counter({True: 40})
+ (crit, s0p_els, failing place) Counter({(True, True, None): 18, (False, False, 5): 18, (False, False, 13): 3, (False, False, 29): 1})
+ with some p=5(8) | N 40
+ failing place is a p=5(8) prime with (2d/p)=-1: True
+ paired 18 agree with law 18 ; law -1: 0 ; local terms point-independent: 18
+ disagreements []

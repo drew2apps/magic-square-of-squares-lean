@@ -1,0 +1,1253 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{url}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{computation}[theorem]{Computation}
+
+\newcommand{\PP}{\mathbf{P}}
+\newcommand{\Q}{\mathbf{Q}}
+\newcommand{\Z}{\mathbf{Z}}
+\newcommand{\F}{\mathbf{F}}
+\newcommand{\cI}{\mathcal{I}}
+\newcommand{\wt}{\widetilde}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\Res}{Res}
+\DeclareMathOperator{\covol}{covol}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\Gal}{Gal}
+
+\title[Curves of genus at most one on the magic-squares surface]{Curves of genus at most one on the surface of
+$3\times 3$ magic squares of squares}
+\author{Drew Carlson}
+\date{6 December 2026}
+
+\begin{document}
+
+\begin{abstract}
+Let $\wt V$ be the minimal resolution of the surface $V\subset\PP^8$ of $3\times3$ magic squares of squares. We
+prove that over an algebraically closed field of characteristic $0$ every irreducible curve of geometric genus at
+most $1$ on $\wt V$ maps to a point or to one of thirteen lines of the plane. Consequently the curves of genus $1$
+are exactly the $16$ curves of Auel and Singer over the line where the centre vanishes, and the curves of genus $0$
+are the $256$ exceptional curves and the $128$ conics. With Faltings' theorem, no curve on the surface carries
+infinitely many magic squares of nine distinct rational squares up to scaling; if the rational points of $\wt V$
+are not Zariski dense, as the Bombieri--Lang conjecture predicts, there are only finitely many such squares. The
+proof uses nine explicit regular symmetric $24$-differentials and no degree bound. Three steps are established by
+verified computation: the regularity of the differentials, and, over the generic line of a pencil,
+Newton-polygon lower bounds for the multiplicities of two resultants, made generic by proved degree bounds in the
+slope, which meet an upper bound given by one gcd computed modulo a prime. Each computation has been carried out by
+at least two independently written programs; the programs and data are in a public repository and in the
+supplement to this paper.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+
+\subsection{The surface}
+Every $3\times3$ magic square can be written in Lucas' form, with entries the nine linear forms
+$\ell_c=E+i\alpha+j\beta$, $c=(i,j)\in\cI=\{-1,0,1\}^2$, $E$ the centre (see \cite[\S1.1]{Car-RC}). Let
+\[
+V=\{[z]\in\PP^8:\text{there is }(E:\alpha:\beta)\text{ with }z_c^2=\ell_c(E,\alpha,\beta)\text{ for all }c\in\cI\},
+\]
+the surface of $3\times3$ magic squares of squares, cut out by six quadrics. It is the surface $V$ of Auel--Singer
+\cite{AS26} and $X_{ms}$ of Bruin--Thomas--V\'arilly-Alvarado \cite[Thm.~1.5]{BTVA22}. The map
+$\pi:V\to\PP^2$, $[z]\mapsto(E:\alpha:\beta)$, is the quotient by the sign changes $G\cong(\Z/2)^8$, branched
+along the nine \emph{cell lines} $L_c=\{\ell_c=0\}$; $V$ has $256$ ordinary double points
+(Lemma~\ref{lem:V}; the $256$ singular points were found by Michaud-Rodgers \cite[Thm.~3.9]{MR19}). Let $\rho:\wt V\to V$ be the minimal resolution and $\wt\pi=\pi\circ\rho$. Let $U\subset V$
+be the open set where the nine values $z_c^2$ are pairwise distinct. A rational point of $U$ is a magic square of
+nine distinct rational squares, up to multiplying all entries by a common non-zero square; whether one exists is a
+long-standing open question (see \cite{Bre99} and \cite{AS26}).
+
+The \emph{thirteen special lines} of the plane $\PP^2=\{(E:\alpha:\beta)\}$ are the nine cell lines and the lines
+$\alpha=0$, $\beta=0$, $\alpha=\beta$, $\alpha=-\beta$.
+
+\subsection{Known results}
+Bruin, Thomas and V\'arilly-Alvarado \cite[Thm.~1.5]{BTVA22} proved that $V$ is algebraically quasi-hyperbolic:
+it contains only finitely many curves of geometric genus $0$ or $1$. Their proof counts symmetric differentials
+(sections of $S^m\Omega$ exist for $m\ge47$) and gives no explicit differential and no list; their \S7 says that
+the surface is out of range of current computational techniques for an explicit description of the locus of
+special curves. Auel and Singer \cite{AS26} proved that $\wt V$ is of general type \cite[Lemma~1.1]{AS26},
+exhibited the $128$ conics of squares with three distinct entries \cite[Prop.~3.1]{AS26} and $16$ smooth curves of
+genus $1$ over $\Q(i)$ in the hyperplane section of vanishing centre \cite[Prop.~3.3]{AS26}, proved that $V$
+contains no line \cite[Prop.~A.1]{AS26} (as had Michaud-Rodgers \cite[Thm.~5.4]{MR19}), and left open whether the $128$ conics are all the conics
+\cite[Remark~A.2]{AS26}. The curves of geometric genus $0$ on $\wt V$ are classified in \cite[Thm.~1.1]{Car-RC}
+by a symmetric $4$-differential $\omega_4$ and the web it defines. For genus $1$ that argument leaves open the
+curves on which $\omega_4$ does not vanish: such a curve lies over the dual of a smooth member of a pencil of
+plane cubics, by an unramified cover \cite[Remark~9.1]{Car-RC}. The present paper closes this case with
+differentials of degree $24$.
+
+Two related works treat these curves by other means. Dzoba \cite{Dz26} gave the genus-$0$ classification first, by
+a symmetric $4$-differential and the same pencil of plane cubics, and Jandhyala \cite{Jan26} checked that argument
+independently. For genus $1$, Jandhyala \cite[Thm.~1.1]{Jan26}, by a different method (divisors of four rational
+functions on the curve), shows that the $16$ curves of Auel and Singer are the only curves of geometric genus $1$ on
+$V$ of degree at most $6$ in $\PP^8$, and reduces degree $7$ to $110$ configurations. Dzoba \cite{Dz26} also bounds
+the degree of the plane image of such a curve by $153$, by Miyaoka's inequality on a double cover of $V$ (we know
+\cite{Dz26} through the account in \cite{Jan26}). The present paper treats all degrees and uses no degree bound.
+
+\subsection{Results}
+\begin{theorem}\label{thm:main}
+Let $k$ be an algebraically closed field of characteristic $0$, and let $C\subset\wt V$ be an irreducible curve over
+$k$ of geometric genus $g(C)\le1$. Then $\wt\pi(C)$ is a point or one of the thirteen special lines. Consequently:
+\begin{enumerate}
+\item $g(C)=1$ if and only if $C$ is the strict transform of one of the $16$ curves $C_\epsilon$ lying over the
+centre line $E=0$ (Proposition~\ref{prop:centre});
+\item $g(C)=0$ if and only if $C$ is one of the $256$ exceptional curves of $\rho$ or the strict transform of one
+of the $128$ conics lying over the lines $\alpha=0$ and $\beta=0$ (Lemma~\ref{lem:conics}).
+\end{enumerate}
+\end{theorem}
+
+Part~(2) is the genus-$0$ classification first stated by Dzoba \cite[Thm.~6.4]{Dz26} (as described in \cite{Jan26}); a
+complete proof that can be checked by hand is \cite[Thm.~1.1]{Car-RC}. It is included here
+because the argument below treats genus $0$ and genus $1$ together (Remark~\ref{rem:genus0}).
+
+\begin{corollary}\label{cor:faltings}
+Let $C\subset V_{\bar\Q}$ be an irreducible curve. Then $C\cap U(\Q)$ is finite. Equivalently, no curve on the
+surface $V$ carries infinitely many $3\times3$ magic squares of nine distinct rational squares up to scaling. The
+same holds for every irreducible curve on $\wt V_{\bar\Q}$, with $U$ replaced by $\rho^{-1}(U)$.
+\end{corollary}
+
+\begin{corollary}\label{cor:BL}
+Suppose that the rational points of $\wt V$ are not Zariski dense, as the Bombieri--Lang conjecture predicts for
+this surface of general type. Then $U(\Q)$ is finite: up to scaling there are only finitely many $3\times3$ magic
+squares of nine distinct rational squares.
+\end{corollary}
+
+Corollary~\ref{cor:BL} is conditional; nothing here decides whether a magic square of nine distinct squares exists.
+The deduction follows a known template (Vojta \cite{Voj00}, Garc\'{\i}a-Fritz \cite{GF18}; Stoll--Testa
+\cite[after Lemma~7.7]{ST}, for cuboids, conditional on their Question~7.5; for this surface, without a list of
+curves, \cite[\S6]{Kep26}); what is specific here is the list. Arithmetic constraints on a magic square of squares
+are studied in the companion paper \cite{Car-ER}.
+
+\subsection{The method}
+(1) Nine explicit symmetric $24$-differentials are regular on $\wt V$ (\S\ref{sec:diff}). (2) On a curve of genus
+$\le1$ they restrict to constant multiples of one differential, so the tangent lift of its plane image lies in a
+rank locus $Z$ (Lemma~\ref{lem:rank}). (3) On a line, two resultants of combinations of the minors that define $Z$
+have orders at the special points bounded below by exact Newton polygons, and the degree of their gcd is bounded
+above by one computation modulo a prime; when the bounds meet, $Z$ has nothing over the line off the special
+points. (4) We do this for the generic line of a pencil: its local data are polynomials of bounded degree in the
+slope, so finitely many exact specialisations decide them (Lemma~\ref{lem:cdeg}). (5) Hence a plane curve whose
+tangent lift lies in $Z$ is a special line (Proposition~\ref{prop:curve}). (6) Kummer theory and Riemann--Hurwitz
+give the genera over the special lines (\S\ref{sec:lines}).
+
+This is an instance of Bogomolov's method \cite{Des79}, made explicit by Vojta \cite{Voj00}, Garc\'{\i}a-Fritz
+\cite{GF18}, Garc\'{\i}a-Fritz--Urz\'ua \cite{GFU20} and Bruin--Thomas--V\'arilly-Alvarado
+\cite[Cor.~6.5]{BTVA22}. Compared with \cite{BTVA22}, three things are new here. First, the differentials are
+explicit and of degree $24$; \cite{BTVA22} proves that symmetric differentials exist in degrees $m\ge47$ by counting
+and exhibits none. Second, the result is the list of the curves of genus $\le1$, not only their finiteness. Third,
+the differentials are not required to vanish on the curves of genus $1$: they restrict to proportional
+differentials, and the resulting rank locus is controlled over the generic line of a pencil by lower bounds that
+meet an upper bound, instead of by solving a differential equation or bounding degrees. In the sources listed in
+\S\ref{sec:prior} we have found no classification of the curves of genus $1$ on $\wt V$ in all degrees, and no
+certificate of this kind.
+
+\subsection{Computer assistance}
+The proof is computer-assisted. Three statements, labelled \emph{Computation}, are established by a verified
+computation rather than by hand: the regularity of nine integer tensors (Computation~\ref{comp:reg}); the exact
+Newton polygons of three polynomials of bidegree $(233,71)$ at up to $544$ lines (Computation~\ref{comp:lower}); and
+one gcd of two polynomials of degree $30164$ modulo a prime (Computation~\ref{comp:upper}), used only as an upper
+bound (Lemma~\ref{lem:gauss}). By a verified computation we mean an exact computation, over $\Z$ or, for
+Computation~\ref{comp:upper}, modulo a prime, carried out by the program cited and recomputed by at least two
+independently written programs (Table~\ref{tab:vmap}). No step relies on a probabilistic argument: the computation
+modulo a prime gives a deterministic upper bound, since Lemma~\ref{lem:gauss} holds for every prime at which the
+specialised resultant is non-zero, and no lifting from the prime is needed. Everything else is proved in the text.
+For Computation~\ref{comp:reg}, Appendix~\ref{app:reg} reduces the conditions to explicit identities, proves part of
+them by hand and checks the rest with a short program. What a reader has to trust in the code is stated in
+\S\ref{sec:scope}.
+
+\subsection{Dependence on \texorpdfstring{\cite{Car-RC}}{[Car-RC]}}\label{sec:dep}
+This paper can be read without \cite{Car-RC}. It keeps the notation of \cite{Car-RC} for the surface (Lucas' form,
+$\ell_c$, $V$, $\wt V$, $\pi$, $\rho$) and uses one object from there, the $4$-differential $\omega_4$, only through
+$\eta_1=\omega_4^6$, one of the nine tensors. The regularity of $\eta_1$ is checked by Computation~\ref{comp:reg}
+together with the other eight, so it does not rest on \cite[Prop.~4.3]{Car-RC}, which proves the regularity of
+$\omega_4$ by hand; Appendix~\ref{app:reg} uses that proposition only as a second proof for $\eta_1$. No lemma of
+\S\S\ref{sec:surface}--\ref{sec:lines} uses a result of \cite{Car-RC}. Part~(2) of Theorem~\ref{thm:main} is
+\cite[Thm.~1.1]{Car-RC}, but it is reproved here (Remark~\ref{rem:genus0}). The two proofs share the differential
+$\omega_4$ and nothing else.
+
+\section{The surface and its resolution}\label{sec:surface}
+
+\subsection{The plane}\label{sec:plane}
+We use the affine chart $x=(E-\alpha)/\beta$, $y=(E+\alpha)/\beta$ of $\PP^2$, in which the nine cell lines are
+parallel to three directions. The companion paper \cite{Car-RC} uses the chart $E=1$, $a=\alpha/E$, $b=\beta/E$; the
+two are related by $x=(1-a)/b$ and $y=(1+a)/b$, and all statements here are about $\PP^2$ and do not depend on the
+chart. The letters $a,b$ are not used for plane coordinates in this paper. Since
+$\ell_{(i,j)}=\tfrac{\beta}{2}\bigl((1-i)x+(1+i)y+2j\bigr)$, the nine cell lines are $x=0,\pm1$ ($i=-1$),
+$y=0,\pm1$ ($i=1$) and $x+y=0,\pm2$ ($i=0$); the centre line $E=0$ is $x+y=0$; the other special lines are
+$\alpha=0$: $y=x$, $\alpha=\beta$: $y=x+2$, $\alpha=-\beta$: $y=x-2$, and $\beta=0$, the line at infinity. The cells
+$(\pm1,0)$, $(0,\pm1)$ are the corners of Lucas' square ($x=0$, $y=0$, $x+y=\pm2$), the cells $(\pm1,\pm1)$ the
+edges ($x=\pm1$, $y=\pm1$). Eight points lie on three cell lines (the \emph{triple points}): $(0,0)$, $(1,1)$,
+$(-1,-1)$, $(1,-1)$, $(-1,1)$ and the three points at infinity of the pencils $x=c$, $y=c$, $x+y=c$; twelve points
+lie on exactly two (the double points). Write
+\[
+X=x^3-x,\qquad Y=y^3-y,\qquad D=XY\bigl((x+y)^3-4(x+y)\bigr),
+\]
+so that $D$ is the product of the nine cell lines in the chart.
+
+\subsection{The cover}
+Let $K=k(\PP^2)$ and $L=K\bigl(\sqrt{\ell_c/\ell_{(0,0)}}:c\in\cI\bigr)$. The eight ratios are independent in
+$K^*/K^{*2}$ (a product of some of them has odd valuation along each line occurring in it), so $[L:K]=2^8$.
+
+\begin{lemma}\label{lem:V}
+$V$ is a normal irreducible complete intersection, equal to the normalisation of $\PP^2$ in $L$. It is smooth
+except at $256$ ordinary double points, $32$ over each triple point; at a node three of the $z_c$ vanish.
+\end{lemma}
+
+\begin{proof}
+The map $z\mapsto(z_{(0,0)}^2:z_{(1,0)}^2-z_{(0,0)}^2:z_{(0,1)}^2-z_{(0,0)}^2)$ is defined on $V$ (all
+$z_c^2=\ell_c$ vanish only at $z=0$) and finite, so $V$ has dimension $2$ and is a complete intersection, hence
+Cohen--Macaulay and unmixed \cite[Thms.~17.3, 17.6]{Mat86}. Off the triple points the completed local rings are
+$k[[A,B]][y_c:\ell_c(x)=0]/(y_c^2-\ell_c/\ell_{c'})$, with $\ell_{c'}(x)\ne0$, at most two $y_c$, and the $\ell_c$
+part of a coordinate system, so $V$ is smooth there; over a triple point the three $z_c$ that vanish satisfy
+$z_3^2=az_1^2+bz_2^2$ ($\ell_3=a\ell_1+b\ell_2$), a node, and the orbit has $2^8/2^3=32$ points. So $V$ is $R_1$
+and $S_2$, hence normal \cite[Thm.~23.8]{Mat86}; its generic fibre over $\PP^2$ is $\operatorname{Spec}L$, so it is
+irreducible, and a normal integral scheme finite over $\PP^2$ with function field $L$ is the normalisation.
+\end{proof}
+
+Let $\mathrm{Bl}\to\PP^2$ be the blow-up at the eight triple points, with exceptional lines $E_p$.
+
+\begin{lemma}\label{lem:W}
+The normalisation $W$ of $\mathrm{Bl}$ in $L$ is smooth and is the minimal resolution $\wt V$ of $V$. The map
+$W\to\mathrm{Bl}$ is ramified with index exactly $2$ along the strict transforms of the nine cell lines and along
+the eight $E_p$, and is unramified along every other prime divisor. Over each triple point lie $32$ exceptional
+curves, smooth rational of self-intersection $-2$.
+\end{lemma}
+
+\begin{proof}
+Locally on $\mathrm{Bl}$: off the cell lines and the $E_p$ the map is \'etale; on one cell line $f=0$, $W$ is
+$\{w^2=f\}$; at a double point $\{w_1^2=A,\,w_2^2=B\}$. At a point of $E_p=\{t=0\}$ the three lines through $p$
+are $t\lambda_i(s)u_i$ with units $u_i$ and pairwise non-proportional linear $\lambda_i$; where no $\lambda_i$
+vanishes, $W$ is $\{z^2=t\}$ (the other generators are square roots of units, which exist in $k[[t,s]]$), and
+where $\lambda_1=0$ it is $\{z^2=t,\,w^2=\lambda_1\}$. So $W$ is smooth with the stated ramification. Over the
+generic point of $E_p$ the residue field extension has degree $4$ (ratios of two lines through $p$ restrict to
+$\lambda_i/\lambda_j$, two of them independent modulo squares), so there are $2^8/8=32$ components over $E_p$,
+each a $(\Z/2)^2$-cover of $E_p\cong\PP^1$ branched at three points, of genus $0$. As $W$ is normal with function
+field $L$, $W\to\PP^2$ factors through $V$; $W\to V$ is proper birational and an isomorphism off the triple
+points. Its fibre over a node is a curve (otherwise $W\to V$ would be finite and birational there, hence an
+isomorphism onto the normal $V$, which is not smooth there), connected by Zariski's main theorem; so the $32$
+curves over $E_p$ are the fibres over the $32$ nodes. From $\pi_W^*E_p=2\sum_qC_q$ and $E_p^2=-1$ one gets
+$4\cdot32\,C_q^2=-256$, so $C_q^2=-2$, and a resolution whose exceptional curves are $(-2)$-curves is minimal.
+\end{proof}
+
+\section{The symmetric differentials}\label{sec:diff}
+
+\subsection{A regularity criterion}
+A rational section $\eta$ of $S^m\Omega_{\PP^2}$ pulls back to a rational section $\wt\pi^*\eta$ of
+$S^m\Omega_{\wt V}$; we call $\eta$ \emph{regular on $\wt V$} if $\wt\pi^*\eta$ is a global section. In the chart
+we write
+\[
+\eta=\sum_{k=0}^m A_k(x,y)\,dx^k\,dy^{m-k}\Big/D^{m/2}\qquad(m\text{ even},\ A_k\in\Q[x,y]).
+\]
+
+\begin{proposition}\label{prop:crit}
+$\eta$ is regular on $\wt V$ if and only if for each of the $18$ divisors $\Delta$ of $\mathrm{Bl}$ consisting of
+the strict transforms of the nine cell lines, the line $\beta=0$ and the eight $E_p$, and for coordinates $(t,s)$
+at the generic point of $\Delta=\{t=0\}$, writing $\eta=\sum_K c_K\,dt^K ds^{m-K}$,
+\[
+e_\Delta\ord_\Delta(c_K)+(e_\Delta-1)K\ge0\qquad\text{for all }K,
+\]
+where $e_\Delta=2$, except $e_\Delta=1$ for $\beta=0$.
+\end{proposition}
+
+\begin{proof}
+$\wt V$ is smooth (Lemma~\ref{lem:W}) and $S^m\Omega$ is locally free, so a rational section is regular if and
+only if it is regular at the generic point of every prime divisor \cite[Thm.~11.5]{Mat86}. The $A_k$ are
+polynomials and $D$ vanishes only on the cell lines, and $\wt\pi$ is \'etale over the complement of the cell lines
+and $\beta=0$, so only the prime divisors over these ten lines and the exceptional curves (which lie over the
+$E_p$) matter. Let $C$ lie over $\Delta$ with index $e=e_\Delta$ (Lemma~\ref{lem:W}), $\varpi$ a uniformiser at
+$C$, $t=v\varpi^e$ with $v$ a unit. Then $(d\varpi,ds)$ is a basis of $\Omega_{\wt V}$ at the generic point of
+$C$, and $dt=\varpi^{e-1}(ev\,d\varpi+\varpi\,dv)$, so $(dt/\varpi^{e-1},ds)$ is a basis too. In it
+$\eta=\sum_Kc_K\varpi^{(e-1)K}(dt/\varpi^{e-1})^Kds^{m-K}$, which is regular at $C$ if and only if
+$\ord_C(c_K)+(e-1)K=e\ord_\Delta(c_K)+(e-1)K\ge0$ for all $K$.
+\end{proof}
+
+\subsection{The nine tensors}
+Let $m=24$. A computer search of the regular symmetric $24$-differentials invariant under $\alpha\mapsto-\alpha$
+and $\beta\mapsto-\beta$ (linear algebra modulo primes, lifted to $\Z$ by Chinese remaindering and lattice
+reduction) produced nine integer tensors
+\[
+\eta_i=N_i(x,y,u)\,\frac{dx^{24}}{D^{12}},\qquad N_i=\sum_{k=0}^{24}A_{i,k}(x,y)\,u^{24-k}\quad(i=1,\dots,9),
+\]
+with $u=dy/dx$. Here $A_{i,k}=W_kQ_{i,k}$ with $W_k=X^{12-\lfloor k/2\rfloor}Y^{12-\lfloor(24-k)/2\rfloor}$ (a
+factor forced by Proposition~\ref{prop:crit} along the lines $x=c$ and $y=c$) and $Q_{i,k}$ a polynomial with
+integer coefficients of at most $67$ bits. The $A_{i,k}$ have total degree $\le78$ and degree $\le64$ in $x$ and
+in $y$. The tensor $\eta_1$ is $\omega_4^6$, with $\omega_4$ the differential of \cite{Car-RC}. The coefficients are
+deposited (\S\ref{sec:data}). The proof uses only the following computation, not the search.
+
+\begin{computation}[regularity]\label{comp:reg}
+For each $i\le9$ and each of the $18$ divisors $\Delta$ of Proposition~\ref{prop:crit},
+$\min_K\bigl(e_\Delta\ord_\Delta(c_K)+(e_\Delta-1)K\bigr)=0$. Hence $\eta_1,\dots,\eta_9$ are regular on $\wt V$.
+\end{computation}
+
+Appendix~\ref{app:reg} makes this checkable without the programs of Table~\ref{tab:vmap}. Along the six cell lines
+$x=c$, $y=c$ the conditions hold for all nine tensors by the factor $W_k$, by hand (Lemma~\ref{lem:regxy}); for
+$\eta_1=\omega_4^6$ all $18$ follow from \cite[Prop.~4.3]{Car-RC}; along the three exceptional curves over the points
+at infinity they are bounds on the degrees of the $A_{i,k}$; and the remaining conditions are stated as explicit
+identities between low-order coefficients, checked by a short program of the supplement.
+
+\subsection{The rank locus}\label{sec:rank}
+Write $N=(N_1,\dots,N_9)$, $\dot N=N_x+uN_y$ and $N_u=\partial N/\partial u$, rows of length $9$ with entries in
+$\Z[x,y,u]$. (Along a curve with parameter $t$, $\frac{d}{dt}N=x'\dot N+u'N_u$.) Each of the $\binom93=84$ minors of
+size $3$ of the $3\times9$ matrix $(N;\dot N;N_u)$ has degree $\le72$ in $u$, and its coefficient of $u^{72}$
+vanishes (the leading coefficients of the rows $N$ and $N_u$ are $A_{i,0}$ and $24A_{i,0}$). Read each minor as a
+binary form of degree $71$ in $(u:w)$, so that $u=\infty$ is included; let $I\subset\Z[x,y][u,w]$ be the ideal they
+generate and $Z=V(I)\subset\mathbf{A}^2\times\PP^1$ its zero set, the locus where $(N;\dot N;N_u)$ has rank $\le2$. For a plane curve $\Gamma$ let its \emph{tangent lift} $\hat\Gamma\subset
+\mathbf{A}^2\times\PP^1$ be the closure of the points $(P,u_P)$, $P$ a smooth affine point of $\Gamma$ and $u_P$ the
+slope of $T_P\Gamma$. Since the projection $\mathbf{A}^2\times\PP^1\to\mathbf{A}^2$ is proper, $\hat\Gamma$ maps
+onto $\Gamma\cap\mathbf{A}^2$.
+
+\begin{lemma}\label{lem:rank}
+Let $C\subset\wt V$ be an irreducible curve of geometric genus $g\le1$ whose image $\Gamma=\wt\pi(C)$ is a curve
+other than a cell line and the line $\beta=0$. Then $\hat\Gamma\subset Z$; if $g=0$, $N$ vanishes on $\hat\Gamma$.
+\end{lemma}
+
+\begin{proof}
+Let $\nu:\wt C\to\wt V$ be the normalisation of $C$. By Computation~\ref{comp:reg}, $\nu^*\wt\pi^*\eta_i$ is a
+regular section of $\omega_{\wt C}^{\otimes24}$, which has degree $24(2g-2)$ \cite[Lemma~53.8.4]{Stacks}. If $g=0$
+it is zero; if $g=1$, $\omega_{\wt C}\cong\mathcal{O}$ and $\nu^*\wt\pi^*\eta_i=c_i\theta^{24}$ with $\theta$ a
+nowhere-vanishing regular $1$-form and $c_i\in k$. Let $t$ be a local parameter at a point of the dense open set of
+$\wt C$ that maps to smooth affine points of $\Gamma$ off the cell lines, where $\wt C\to\Gamma$ is unramified and
+$x'=dx/dt\ne0$ (if $x$ is not constant on $\Gamma$). With $dx=x'dt$, $dy=y'dt$, $u=y'/x'$,
+\[
+N_i(x(t),y(t),u(t))=c_i\lambda(t),\qquad\lambda=D^{12}(\theta/dt)^{24}/x'^{24},
+\]
+one function $\lambda$ for all $i$. Differentiating, $x'\dot N_i+u'N_{u,i}=c_i\lambda'$. If $c\ne0$,
+$x'\dot N+u'N_u=(\lambda'/\lambda)N$ with $x'\ne0$, so $\dot N$ lies in the span of $N$ and $N_u$ and the rank is
+$\le2$; if $c=0$ (in particular if $g=0$), $N=0$. These points are dense in $\hat\Gamma$ and $Z$ is closed. If $x$
+is constant on $\Gamma$ (a line $x=x_0$), use $y$ as parameter and $w=1/u$: $N=u^{24}\tilde N(x,y,w)$,
+$\dot N=u^{25}(\tilde N_y+w\tilde N_x)$, $N_u=24u^{23}\tilde N-u^{22}\tilde N_w$, so for any three columns
+$\det(N,\dot N,N_u)=-u^{71}\det(\tilde N,\tilde N_y+w\tilde N_x,\tilde N_w)$, and the same argument gives rank
+$\le2$ at $w=0$: the minors, as forms of degree $71$, vanish at $u=\infty$.
+\end{proof}
+
+\section{Proof of Theorem~\ref{thm:main}}\label{sec:proof}
+
+\subsection{Overview}
+By Lemma~\ref{lem:rank} it suffices to show that the only plane curves whose tangent lift lies in $Z$ are special
+lines. The argument has five steps.
+\begin{enumerate}
+\item[(i)] \emph{A larger set.} Three integer combinations $M_0,M_1,M_2$ of the $84$ minors vanish on $Z$
+(Lemma~\ref{lem:superset}). A point of $Z$ over an affine point of a line $L$ is therefore a common zero, in $u$, of
+$M_0$ and $M_j$, and its abscissa is a common root of the two resultants $R_{01},R_{02}$.
+\item[(ii)] \emph{Lower bounds.} At each special point $s$ of $L$, Newton polygons give an explicit number
+$\lambda_j(s)\le\ord_sR_{0j}$ (Lemmas~\ref{lem:res} and~\ref{lem:covol}).
+\item[(iii)] \emph{Upper bound.} The degree of $\gcd(R_{01},R_{02})$ is at most the degree of the gcd of the
+reductions modulo a prime (Lemma~\ref{lem:gauss}).
+\item[(iv)] \emph{The squeeze.} If $\sum_s\min_j\lambda_j(s)$ equals the upper bound, every inequality is an equality,
+and the gcd has no root off the special points (Lemma~\ref{lem:meet}).
+\item[(v)] \emph{All lines at once.} We apply (i)--(iv) to the generic line $L_c$ of a pencil. Its local data are
+polynomials in the slope $c$ of proved bounded degree (Lemma~\ref{lem:cdeg}), so finitely many integer slopes
+determine them (Computation~\ref{comp:lower}); the upper bound needs one slope (Computation~\ref{comp:upper}).
+Proposition~\ref{prop:curve} then rules out every curve other than a special line.
+\end{enumerate}
+Only inequalities are used. The choices made (the matrices $C_j$, the centres, the prime, the slopes) can make the
+certificate fail, if the two bounds do not meet; they cannot make it succeed wrongly.
+
+\subsection{Minors and resultants on a line}\label{sec:minors}
+Fix three integer $9\times3$ matrices $C_0,C_1,C_2$ (entries in $[-9,9]$, drawn with a fixed seed, \S\ref{sec:data};
+they are printed in Appendix~\ref{app:cj}) and put $M_j=\det\bigl((N;\dot N;N_u)\,C_j\bigr)$.
+
+\begin{lemma}\label{lem:superset}
+Each $M_j$ lies in the ideal $I$ of the minors, so $Z\subseteq V(M_0,M_1,M_2)$. In particular, if $(P,u_P)\in Z$, then
+$u_P$ is a common zero of the binary forms $M_0(P;\cdot)$, $M_1(P;\cdot)$ and $M_2(P;\cdot)$.
+\end{lemma}
+
+\begin{proof}
+By the Cauchy--Binet formula, $\det(BC)=\sum_S\det B_S\cdot\det C^S$ for a $3\times9$ matrix $B$ and a $9\times3$
+matrix $C$, the sum over the $3$-element sets $S$ of columns of $B$ (equivalently rows of $C$), with $B_S$ and $C^S$
+the corresponding $3\times3$ submatrices. With $B=(N;\dot N;N_u)$ this writes $M_j$ as an integer combination of
+the minors.
+\end{proof}
+
+The ideal $(M_0,M_1,M_2)$ is in general strictly smaller than $I$, and $V(M_0,M_1,M_2)$ may be strictly larger than
+$Z$. The proof needs only the inclusion of Lemma~\ref{lem:superset}, and it shows that even the larger set has
+nothing over the generic line of the pencil off the special points. So the choice of the $C_j$ cannot cause a point
+of $Z$ to be missed: a choice with extra common zeros would only make the two bounds below fail to meet. This is why
+no deterministic choice is needed; any $C_j$ for which the computations succeed give a proof. Combinations of all
+$84$ minors are used because a single minor of $(N;\dot N;N_u)$ involves only three of the nine tensors, and three
+combinations because one resultant does not suffice: $V(M_0,M_1)$ is a curve in $\mathbf{A}^2\times\PP^1$, whose
+image meets every line, and $R_{01}$ vanishes at each such meeting point; the gcd with $R_{02}$ keeps only the
+abscissae over which $M_0$ also has a common zero with $M_2$.
+
+On a line $L:y=c_1x+c_0$ over a field $F\supseteq\Q$ the restrictions $M_j(x,u)\in F[x,u]$ have formal degree
+$233=78+77+78$ in $x$ and $71$ in $u$. Let
+\[
+R_{0j}(x)=\Res_u^{(71,71)}(M_0,M_j)\qquad(j=1,2),
+\]
+the Sylvester resultant of the two binary forms of degree $71$ in $(u:w)$, of formal degree $2\cdot71\cdot233=33086$
+in $x$, and $R_{0j}^h(x,z)$ its homogenisation of degree $33086$. If a point of $Z$ lies over the affine point of
+$L$ with abscissa $x_0$, the forms $M_0(x_0,\cdot)$, $M_j(x_0,\cdot)$ have a common zero in $\PP^1$
+(Lemma~\ref{lem:superset}), so $R_{0j}(x_0)=0$.
+
+The \emph{special points} of $L$ are its intersections with the thirteen special lines: twelve affine points and
+its point at infinity. $L$ is \emph{in general position} if its slope is not $0,\pm1$ and its twelve affine special
+points are distinct. At each special point $s$ we use a finite set of \emph{centres}, points of the fibre
+$\{s\}\times\PP^1$, listed in Table~\ref{tab:local}: the direction of the special line, and, on the five special
+lines fixed pointwise by an involution of the configuration, the direction towards the isolated fixed point of that
+involution ($(E:\alpha:\beta)\mapsto(E:-\alpha:\beta)$ for $\alpha=0$, $(E:-\alpha:-\beta)$ for $E=0$,
+$(E:\beta:\alpha)$ and $(E:-\beta:-\alpha)$ for $\alpha=\pm\beta$, $(E:\alpha:-\beta)$ for $\beta=0$); at infinity
+only the latter is used. At a centre we use local coordinates $(e,t)$: $e=x-s$ (at infinity $e=\xi=1/x$, with
+$\xi^{233}M_j(1/\xi,u)$), and $t=u-u_0$, or $t=1/u$ for $u_0=\infty$, or $t=u-c_1-c_0\xi$ at infinity.
+
+For a polynomial $F(e,t)\ne0$ let $\supp F\subset\mathbf{N}^2$ be its set of exponents, $\Gamma_+(F)$ the convex
+hull of $\supp F+\mathbf{R}^2_{\ge0}$, its lower boundary the \emph{Newton chain}, and $\covol\Gamma_+$ the area of
+$\mathbf{R}^2_{\ge0}\setminus\Gamma_+$. The \emph{content} of $M_j$ at $s$ is the largest $\gamma$ with
+$(x-s)^\gamma\mid M_j$; put $\hat M_j=M_j/(x-s)^{\gamma_j}$.
+
+\subsection{Four lemmas}
+
+\begin{lemma}\label{lem:res}
+Let $F$ be a field of characteristic $0$, $A=F[e]_{(e)}$, and $P,Q\in A[u]$ of formal degree $n$, with
+$\Res_n(P,Q)\ne0$ and $e\nmid P$. Then $\ord_e\Res_n(P,Q)=\sum_p\ell(\mathcal{O}_p/(P,Q))$, the sum over the points
+$p$ of $\PP^1(\bar F)$ over $e=0$, $\mathcal{O}_p$ the local ring of $\operatorname{Spec}A\times\PP^1$ there.
+Moreover, for any $P=e^f\hat P$ and $Q=e^g\hat Q$ of formal degree $n$,
+$\ord_e\Res_n(P,Q)=n(f+g)+\ord_e\Res_n(\hat P,\hat Q)$.
+\end{lemma}
+
+\begin{proof}
+The last statement holds because $\Res_n$ is homogeneous of degree $n$ in the coefficients of each argument. For
+the first, $P(0,\cdot)$ is a non-zero form, so some $u_1\in\PP^1(F)$ is not a zero of it; a change of coordinate in
+$PGL_2(F)$ moving $u_1$ to $\infty$ multiplies $\Res_n$ by a non-zero constant and preserves local lengths, and
+after it the leading coefficient $p_n$ of $P$ is a unit. Then $B=A[u]/(P)$ is free of rank $n$ over $A$,
+$\Res_n(P,Q)=p_n^n\det(Q\cdot:B\to B)$, and multiplication by $Q$ is injective. Indeed, over an algebraic closure
+of $\operatorname{Frac}A$, with $t_1,\dots,t_n$ the roots of $P$, the product formula for the resultant
+\cite[Ch.~IV, \S8]{Lan02} gives $\Res_n(P,Q)=p_n^n\prod_iQ(t_i)$ when $Q$ has degree exactly $n$; both sides are polynomials in the
+coefficients of $Q$, so the identity holds for every $Q$ of formal degree $n$; and the eigenvalues
+of multiplication by $Q$ on $B\otimes\overline{\operatorname{Frac}A}$ are the $Q(t_i)$, with multiplicity, so
+$\prod_iQ(t_i)=\det(Q\cdot)$. By elementary divisors over the discrete valuation ring $A$, the order of its determinant is the length
+of its cokernel $A[u]/(P,Q)$, a finite-dimensional $F$-vector space supported at the points over $e=0$; base change
+to $\bar F$ splits a point of degree $r$ into $r$ points of the same length.
+\end{proof}
+
+\begin{lemma}\label{lem:covol}
+Let $\mathcal{O}=F[e,t]_{(e,t)}$, $P,Q\in\mathcal{O}$ with $\ell(\mathcal{O}/(P,Q))<\infty$, and $J$ a monomial
+ideal with $P,Q\in J$, and let $\Gamma_+(J)$ be the convex hull of the exponents of the monomials of $J$. If its
+boundary meets both axes, then $\ell(\mathcal{O}/(P,Q))\ge2\covol\Gamma_+(J)$.
+\end{lemma}
+
+\begin{proof}
+Let $\mathfrak{q}=(P,Q)$. Each $\mathfrak{q}^i/\mathfrak{q}^{i+1}$ is generated over $\mathcal{O}/\mathfrak{q}$ by
+the $i+1$ products $P^aQ^{i-a}$, so $\ell(\mathcal{O}/\mathfrak{q}^n)\le\frac{n(n+1)}{2}\ell(\mathcal{O}/\mathfrak{q})$.
+Since $\mathfrak{q}\subseteq J$, $\ell(\mathcal{O}/\mathfrak{q}^n)\ge\ell(\mathcal{O}/J^n)$. The ideal $J^n$ is
+monomial and primary to the maximal ideal, so the monomials outside it are a basis of $\mathcal{O}/J^n$; every
+monomial of $J^n$ has its exponent in $n\Gamma_+(J)$, so $\ell(\mathcal{O}/J^n)\ge n^2\covol\Gamma_+(J)-C'n$ for a
+constant $C'$. Hence $\ell(\mathcal{O}/\mathfrak{q})\ge2(n^2\covol\Gamma_+(J)-C'n)/(n(n+1))$ for every $n$; let
+$n\to\infty$.
+\end{proof}
+
+\begin{lemma}\label{lem:gauss}
+Let $D$ be a unique factorisation domain, $F_1,F_2\in D[x,z]$ binary forms, $G$ their gcd over $\operatorname{Frac}D$
+taken primitive in $D[x,z]$, and $\varphi:D\to\F_p$ a ring map with $\varphi(F_1)\ne0$. Then
+$\deg G\le\deg\gcd(\varphi F_1,\varphi F_2)$.
+\end{lemma}
+
+\begin{proof}
+By Gauss's lemma $G$ divides $F_i$ in $D[x,z]$, $F_i=GH_i$. Then $\varphi(G)\varphi(H_1)=\varphi(F_1)\ne0$, so
+$\varphi(G)$ is a non-zero form of degree $\deg G$ dividing both $\varphi(F_i)$.
+\end{proof}
+
+\begin{lemma}\label{lem:meet}
+Let $L$ be a line in general position over a field $F\supseteq\Q$ with $R_{01},R_{02}\ne0$, and for each special
+point $s$ let $\lambda_j(s)\le\ord_sR^h_{0j}$. Let $G$ be the gcd of $R^h_{01},R^h_{02}$ over $F$ and $D_p$ an upper
+bound for $\deg G$. If $\sum_s\min(\lambda_1(s),\lambda_2(s))=D_p$, the sum over all thirteen special points, then
+$G$ is a constant times $\prod_s(x-sz)^{\mu_s}\cdot z^{\mu_\infty}$ with $\mu_s=\min(\lambda_1(s),\lambda_2(s))$
+(the product over the affine special points), and every point of $Z$ over an affine point of $L$ lies over a
+special point.
+\end{lemma}
+
+\begin{proof}
+$\sum_s\min(\lambda_1(s),\lambda_2(s))\le\sum_s\ord_sG\le\deg G\le D_p$, with equality throughout, and
+$\ord_sG\ge\min(\lambda_1(s),\lambda_2(s))$ for each $s$; so $\ord_sG=\mu_s$ and $G$ has no root outside the
+special points, and by \S\ref{sec:minors} the abscissa of a point of $Z$ over $L$ is a common root of $R_{01}$ and
+$R_{02}$.
+\end{proof}
+
+The lower bounds come from Lemmas~\ref{lem:res} and~\ref{lem:covol}: at a special point $s$, with $P=\hat M_0$ (not
+divisible by $x-s$) and $Q=\hat M_j$ in the local coordinates of each centre, and dropping the other points of the
+fibre (whose terms are $\ge0$),
+\begin{equation}\label{eq:lambda}
+\ord_sR_{0j}\ \ge\ \lambda_j(s)=71(\gamma_0+\gamma_j)+\sum_{\text{centres}}2\covol\bigl(\Gamma_+(\hat M_0)\cup
+\Gamma_+(\hat M_j)\bigr),
+\end{equation}
+where the hull of the union is meant: Lemma~\ref{lem:covol} is applied with $J$ the monomial ideal generated by the
+monomials whose exponents lie in that hull, which contains $\hat M_0$ and $\hat M_j$. The centres must be pairwise
+distinct, and the supports must be the exact
+supports in characteristic $0$ (a support computed modulo a prime may be too small). At infinity the same holds
+for $\ord_{z=0}R^h_{0j}$, because $\Res_u\bigl(\xi^{233}M_0(1/\xi,u),\xi^{233}M_j(1/\xi,u)\bigr)=R^h_{0j}(1,\xi)$.
+
+\begin{remark}[what the bounds are]\label{rem:bounds}
+(1) Each $\lambda_j(s)$ is a lower bound for $\ord_sR_{0j}$, and nothing more is claimed for it. It could be strict:
+\eqref{eq:lambda} drops the points of the fibre other than the centres, and the length at a centre can exceed twice
+the covolume. The proof never uses the exact orders of the $R_{0j}$. Lemma~\ref{lem:meet} uses only
+$\mu_s=\min_j\lambda_j(s)\le\ord_sG$ and an upper bound for $\deg G$; when $\sum_s\mu_s$ equals that bound, the chain
+$\sum_s\mu_s\le\sum_s\ord_sG\le\deg G\le D_p$ is a chain of equalities.
+
+(2) In particular, centres that were not used, and points of the fibre that were dropped, contribute nothing to $G$:
+a contribution would make $\sum_s\ord_sG$ larger than $D_p$. Dropping a point is always on the safe side, since every
+term in Lemma~\ref{lem:res} is $\ge0$.
+
+(3) On the reference line $c^*=-2$ the bounds are in fact sharp, for each resultant and not only for the gcd: modulo
+$p=67108763$ the orders of $R_{01}$ and of $R_{02}$ at the thirteen special points are exactly the numbers $\lambda$ of
+Table~\ref{tab:local} (Table~\ref{tab:upper}). Since reduction modulo $p$ can only raise the order at a rational
+point, the orders over $\Q$ lie between $\lambda$ and these values, so they equal $\lambda$. This is a check, and
+is not used.
+\end{remark}
+
+\subsection{The pencil and the degree in its parameter}
+Let $O=(2,5)$, that is $(E:\alpha:\beta)=(7:3:2)$, on no special line ($7+3i+2j\in[2,12]$,
+$\alpha,\beta,\alpha\pm\beta\ne0$). Let $c$ be an indeterminate, $K=\Q(c)$, and $L_c:y=c(x-2)+5$ the generic line
+of the pencil through $O$. Then $M_j\in\Z[c][x,u]$ and $R^h_{0j}\in\Z[c][x,z]$. Table~\ref{tab:local} lists the
+special points $s(c)$ of $L_c$, rational functions of degree $\le1$, and the centres; they are pairwise distinct
+elements of $K$ and of $\PP^1(K)$ (the two centres of degree $1$ equal $1$ only at $c=1$).
+
+\begin{lemma}\label{lem:cdeg}
+Let $s(c)=P(c)/Q(c)$ be a special point of $L_c$ and $u_0=R(c)/S(c)$ a centre there (with $S=1$ for a constant
+centre), and let $\Phi_j(e,t;c)$ be $Q^{233}S^{71}M_j(s+e,u_0+t)$ (with $t=1/u$ and $w^{71}M_j(x,1/w)$ for
+$u_0=\infty$, and $\xi^{233}M_j(1/\xi,c+(5-2c)\xi+t)$ at infinity). Then $\Phi_j\in\Z[c][e,t]$, and every coefficient
+of $\Phi_j$ is a polynomial in $c$ of degree at most the number $d_s$ of Table~\ref{tab:local}. For an integer $c^*$
+with $Q(c^*)S(c^*)\ne0$, $\Phi_j(e,t;c^*)$ is the local expansion of the minor $M_j$ of the line $L_{c^*}$ at the
+corresponding point and centre, times $Q(c^*)^{233}S(c^*)^{71}\ne0$.
+\end{lemma}
+
+\begin{proof}
+On $L_c$ a monomial $x^ay^b$ becomes $x^a\bigl(c(x-2)+5\bigr)^b$, a polynomial in $x$ whose coefficients have degree
+$\le b\le64$ in $c$; since $N$, $N_x$, $N_y$ and $N_u$ are computed in the plane before restriction and have degree
+$\le64$ in $y$, every entry of $N$, $\dot N$, $N_u$ on $L_c$ has coefficients of $c$-degree $\le64$, and every
+coefficient
+$m_{a,i}(c)$ of $x^au^i$ in the $3\times3$ determinant $M_j$ has $c$-degree $\le3\cdot64=192$. At $x=s+e$ with
+$s=P/Q$ non-constant, $Q^{233}(P/Q+e)^a=\sum_\mu\binom a\mu P^{a-\mu}Q^{233-a+\mu}e^\mu$ adds at most $233$ to the
+$c$-degree, and nothing if $s$ is constant. At $u=u_0+t$ with $u_0=R/S$ non-constant,
+$S^{71}(R/S+t)^i=\sum_\nu\binom i\nu R^{i-\nu}S^{71-i+\nu}t^\nu$ adds at most $71$, and nothing for a constant
+centre or for $t=1/u$. At infinity the coefficients of $\xi^{233}M_j(1/\xi,u)$ are the $m_{a,i}$, and each
+coefficient of $(c+(5-2c)\xi+t)^i$ has $c$-degree $\le i\le71$. So the $c$-degrees are at most $192$, $425$, $496$
+and $263$ in the four cases of Table~\ref{tab:local} (constant point; non-constant point with constant centre;
+non-constant point and centre; infinity), and the numbers $d_s=234$, $467$, $538$, $305$ of the table, which are
+these plus $42$, are upper bounds as well. (The computations were planned with the larger numbers $d_s$, from an
+earlier and cruder count; any upper bound may be used, and a larger one only increases the number of slopes
+needed.) Restriction to the line, the substitutions and the specialisation
+$c\mapsto c^*$ are ring maps, which commute.
+\end{proof}
+
+So if at $d_s+1$ distinct integers $c^*$ (with $Q(c^*)S(c^*)\ne0$) every exponent outside a region $\mathcal{R}$
+has coefficient $0$ in $\Phi_j(\cdot;c^*)$, the generic $\Phi_j$ has its support in $\mathcal{R}$: each coefficient
+outside $\mathcal{R}$ is a polynomial of degree $\le d_s$ with $d_s+1$ zeros. This transfer is rigorous because the
+degree bound $d_s$ is proved, not estimated: a coefficient that vanishes at some slopes \emph{accidentally}, without
+vanishing identically, has at most $d_s$ zeros, so it cannot vanish at all $d_s+1$ slopes used. Only this direction
+is needed. Vanishing that occurs at a special slope but not generically would make the support at that slope
+smaller than the generic support; it cannot make a generic coefficient outside $\mathcal{R}$ look zero, because that
+would require $d_s+1$ zeros.
+
+\begin{table}[t]
+\caption{Special points and centres of $L_c$, the bound $d_s$ of Lemma~\ref{lem:cdeg}, and the data of
+Computation~\ref{comp:lower} for $M_0,M_1,M_2$: content $\gamma$, Newton chain at each centre, and
+$\lambda=142\gamma+\sum2\covol$.}\label{tab:local}
+\small
+\begin{tabular}{@{}lllrrll@{}}
+\toprule
+special line & $s(c)$ & centres $u_0$ & $d_s$ & $\gamma$ & chains & $\lambda$\\
+\midrule
+$x=0$ & $0$ & $\infty$ & 234 & 12 & A & 2809\\
+$x=\pm1$ & $\pm1$ & $\infty$ & 234 & 3 & B & 2539\\
+$y=0$ & $(2c-5)/c$ & $0$ & 467 & 12 & A & 2809\\
+$y=\pm1$ & $(2c-5\pm1)/c$ & $0$ & 467 & 3 & B & 2539\\
+$x+y=\pm2$ & $(2c-5\pm2)/(c+1)$ & $-1$ & 467 & 12 & A & 2809\\
+$x+y=0$ & $(2c-5)/(c+1)$ & $-1$; $1$ & 467 & 3 & C; F & 2565\\
+$\alpha=0$ & $(2c-5)/(c-1)$ & $1$; $-1$ & 467 & 0 & D; E & 295\\
+$\alpha=\beta$ & $(2c-3)/(c-1)$ & $1$; $(5c-6)/(c-2)$ & 538 & 0 & F; E & 5\\
+$\alpha=-\beta$ & $(2c-7)/(c-1)$ & $1$; $(c+4)/(8-3c)$ & 538 & 0 & F; E & 5\\
+$\beta=0$ & $\infty$ & $u=c+(5-2c)\xi$ & 305 & 0 & G & 2922\\
+\bottomrule
+\end{tabular}
+
+\medskip
+\begin{tabular}{@{}lll@{}}
+\toprule
+chain & vertices ($e$-exponent, $t$-exponent) & $2\covol$\\
+\midrule
+A & $(0,47)$, $(23,1)$, $(24,0)$ & 1105\\
+B & $(0,65)$, $(32,1)$, $(33,0)$ & 2113\\
+C & $(0,66)$, $(1,63)$, $(29,7)$, $(36,0)$ & 2138\\
+D & $(0,19)$, $(1,16)$, $(17,0)$ & 291\\
+E & $(0,2)$, $(2,0)$ & 4\\
+F & $(0,1)$, $(1,0)$ & 1\\
+G & $(0,55)$, $(2,52)$, $(52,2)$, $(56,0)$ & 2922\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{The computations}
+The integer slopes are taken in the order $2,-2,3,-3,4,-4,\dots$, omitting those for which $L_{c^*}$ is not in
+general position, namely $2,3,4,-4,5,6,-6,8$; the list begins $-2,-3,-5,7,-7,-8,9,-9,\dots$ and is the file
+\nolinkurl{lines_1977.txt} of \cite{Repo} (its first $544$ entries). None of the slopes used is $0$, $\pm1$ or $2$, so $Q(c^*)S(c^*)\ne0$ ($Q\in\{c,c\pm1\}$,
+$S\in\{c-2,8-3c\}$). The reference slope is $c^*=-2$ (the line $y=-2x+9$).
+
+\begin{computation}[lower side]\label{comp:lower}
+For the first $544$ slopes in this order ($|c^*|\le277$), the exact contents and Newton chains of $M_0,M_1,M_2$
+over $\Z$ were computed at every special point and centre of $L_{c^*}$, at each special point $s$ for the first
+$d_s+6$ slopes ($240$ at $x=0,\pm1$; $473$ at $y=0,\pm1$, $x+y=0,\pm2$, $\alpha=0$; $544$ at $\alpha=\pm\beta$; $311$
+at infinity). At every one of them the data are identical to those of the reference slope, given in
+Table~\ref{tab:local}.
+\end{computation}
+
+\begin{computation}[upper side]\label{comp:upper}
+At $c^*=-2$, modulo the prime $p=67108763$: $\deg R_{01}=\deg R_{02}=30164$, the affine gcd has degree $24262$,
+and the homogeneous gcd of $R^h_{01},R^h_{02}$ has degree $D_p=24262+(33086-30164)=27184$. Its multiplicity at each
+affine special point equals the bound $\lambda$ of Table~\ref{tab:local}, and its non-special part has degree $0$.
+\end{computation}
+
+Only the first sentence is used, and one prime suffices, because Lemma~\ref{lem:gauss} gives a deterministic bound
+for every prime at which the specialised resultant is non-zero. As checks we repeated the computation at $c^*=-2$
+modulo a second prime, $p=67108859$, and at a second slope, $c^*=7$ (the line $y=7x-9$), modulo $p=67108763$. In
+both, $\deg R_{01}=\deg R_{02}=30164$, $D_p=27184$, the multiplicities are those of Table~\ref{tab:upper}, and the
+non-special part has degree $0$. In each run the multiplicities equal the lower bounds $\lambda$, so the squeeze of
+Lemma~\ref{lem:meet} closes on that line by itself: $27184=\sum_s\mu_s\le\deg G\le D_p=27184$.
+
+\begin{table}[ht]
+\caption{Computation~\ref{comp:upper} and its checks: the special points of $L_{-2}$ and $L_7$, the multiplicity of
+the modular gcd there (the same in the three runs: $c^*=-2$ modulo $67108763$ and modulo $67108859$, and $c^*=7$
+modulo $67108763$), and the orders of $R_{01}$ and $R_{02}$ themselves at $c^*=-2$ modulo $67108763$.}\label{tab:upper}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lllrrrr@{}}
+\toprule
+special line & $x$ on $L_{-2}$ & $x$ on $L_7$ & $\lambda$ & mult.\ of gcd & $\ord R_{01}$ & $\ord R_{02}$\\
+\midrule
+$x=0$ & $0$ & $0$ & 2809 & 2809 & 2809 & 2809\\
+$x=\pm1$ & $\pm1$ & $\pm1$ & 2539 & 2539 & 2539 & 2539\\
+$y=0$ & $9/2$ & $9/7$ & 2809 & 2809 & 2809 & 2809\\
+$y=1$, $y=-1$ & $4$, $5$ & $10/7$, $8/7$ & 2539 & 2539 & 2539 & 2539\\
+$x+y=2$, $x+y=-2$ & $7$, $11$ & $11/8$, $7/8$ & 2809 & 2809 & 2809 & 2809\\
+$x+y=0$ & $9$ & $9/8$ & 2565 & 2565 & 2565 & 2565\\
+$\alpha=0$ & $3$ & $3/2$ & 295 & 295 & 295 & 295\\
+$\alpha=\beta$, $\alpha=-\beta$ & $7/3$, $11/3$ & $11/6$, $7/6$ & 5 & 5 & 5 & 5\\
+$\beta=0$ & $\infty$ & $\infty$ & 2922 & 2922 & 2922 & 2922\\
+\midrule
+total & & & 27184 & 27184 & 27184 & 27184\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{The generic line}
+
+\begin{proposition}\label{prop:generic}
+Let $F$ be a field of characteristic $0$. Over $F(c)$ the gcd of $R^h_{01}$ and $R^h_{02}$ is a constant times
+$\prod_s\bigl(x-s(c)z\bigr)^{\lambda(s)}z^{2922}$, the product over the twelve affine special points of $L_c$, with
+$\lambda(s)$ as in Table~\ref{tab:local}; the exponents sum to $27184$. In particular every common root of $R_{01}$
+and $R_{02}$ in $\overline{F(c)}$ is an affine special point of $L_c$.
+\end{proposition}
+
+\begin{proof}
+First $F=\Q$. \emph{Upper side.} Specialising $c\mapsto-2$ gives the minors of the line $y=-2x+9$ with the same
+$C_j$, and the formal-degree resultant commutes with this ring map; Computation~\ref{comp:upper} and
+Lemma~\ref{lem:gauss} (with $D=\Z[c]$, $\varphi:c\mapsto-2\bmod p$) give $\deg G\le27184$ and $R_{0j}\ne0$.
+\emph{Lower side.} At each special point and centre let
+$\mathcal{R}_j=\{(a,b):a\ge\gamma_j,\ (a-\gamma_j,b)\in\Gamma_+(\text{reference chain})\}$, a convex set closed
+upwards. At more than $d_s$ slopes the support of $\Phi_j(\cdot;c^*)$ lies in $\mathcal{R}_j$: it is the support of
+the expansion of $\hat M_j$ shifted by $(\gamma_j,0)$, which lies in the convex hull of the vertices of its own
+Newton chain plus the quadrant, likewise shifted, and by Computation~\ref{comp:lower} these are the reference
+content and vertices. By Lemma~\ref{lem:cdeg} the generic support lies in $\mathcal{R}_j$, so $(x-s(c))^{\gamma_j}$
+divides $M_j$; and the content is exactly $\gamma_j$, since a larger generic content would specialise to a larger
+content at $c^*=-2$. Hence the support of $\hat M_j$ lies on or above the reference chain, which meets both axes,
+and Lemmas~\ref{lem:res} and~\ref{lem:covol} give \eqref{eq:lambda} with the values of Table~\ref{tab:local}. They
+sum to $4\cdot2809+4\cdot2539+2565+295+5+5+2922=27184$, and Lemma~\ref{lem:meet} gives the claim. For general $F$,
+the gcd of polynomials over $\Q(c)$ is unchanged by the field extension $F(c)/\Q(c)$ (Euclid's algorithm), and the
+special points are the same.
+\end{proof}
+
+\begin{proposition}\label{prop:curve}
+Let $k$ be algebraically closed of characteristic $0$ and $\Gamma\subset\PP^2_k$ an irreducible curve whose tangent
+lift lies in $Z$. Then $\Gamma$ is a special line.
+\end{proposition}
+
+\begin{proof}
+Suppose not. Over an algebraic closure of $k(c)$ the line $L_c$ meets $\Gamma$ at some point $P$, and
+$L_c\ne\Gamma$. If $P=O$, it is on no special line. If $P\ne O$ lay on a special line $l$, then $P\in\Gamma\cap l$. Since $\Gamma\ne l$,
+$\Gamma\cap l$ is a finite scheme over the algebraically closed field $k$, so each of its points over any field
+containing $k$ is a $k$-point; then $O$ and $P$ are $k$-points, the line $OP=L_c$ is defined over $k$, and its slope
+$c$ would lie in $k\cup\{\infty\}$; but $c$ is transcendental over $k$. So $P$ is not special; in particular $P$ is
+affine, because the point at infinity of $L_c$ lies on the special line $\beta=0$. The tangent lift of $\Gamma$, which
+lies in $Z$, maps onto $\Gamma\cap\mathbf{A}^2$ (\S\ref{sec:rank}), so it has a point $(P,u_P)$ over $P$, and hence $x(P)$ is a common root of $R_{01}$ and $R_{02}$ on $L_c$ (\S\ref{sec:minors}),
+contradicting Proposition~\ref{prop:generic} with $F=k$.
+\end{proof}
+
+Proposition~\ref{prop:generic} is a statement about the generic line. What follows is that the image in $\PP^2$ of
+$Z$ contains no curve other than special lines. It does not exclude fibres of $Z$ over finitely many non-special
+points of the plane, and they would not matter for Theorem~\ref{thm:main}, which concerns curves. On the two lines
+$L_{-2}$ and $L_7$ of Computation~\ref{comp:upper} there are none, since there the non-special part of the gcd has
+degree $0$. We have not looked for such points elsewhere.
+
+\subsection{End of the proof}
+Let $C\subset\wt V$ be irreducible of geometric genus $\le1$. If $\wt\pi(C)$ is a point, $C$ is contracted by $\rho$
+($\pi$ is finite), so it is an exceptional curve, smooth rational (Lemma~\ref{lem:W}). Otherwise $\Gamma=\wt\pi(C)$
+is a curve; if it is a cell line or $\beta=0$ it is special, and otherwise its tangent lift lies in $Z$
+(Lemma~\ref{lem:rank}), so it is a special line (Proposition~\ref{prop:curve}). Then $C$ is the strict transform of a
+component of $\pi^{-1}(\Gamma)$, of the same geometric genus, and Proposition~\ref{prop:kummer} with
+Table~\ref{tab:lines}, Lemma~\ref{lem:conics} and Proposition~\ref{prop:centre} give parts (1) and (2).\qed
+
+\section{The curves over the special lines}\label{sec:lines}
+
+\begin{proposition}\label{prop:kummer}
+Let $l\subset\PP^2$ be a line. If $l$ is not a cell line let $n=9$ and use the nine forms $\ell_c$; if $l=L_{c_0}$
+let $n=8$ and use the other eight. For $P\in l$ let $v_P\in\F_2^n$ be the indicator of the forms vanishing at $P$,
+$b$ the number of $P$ with $v_P\ne0$, and $r$ the dimension of the span of the $v_P$ in $\F_2^n/\langle(1,\dots,1)
+\rangle$. Then $\pi^{-1}(l)$ has $2^{n-1-r}$ irreducible components; each is birational to the $(\Z/2)^r$-cover of
+$l\cong\PP^1$ branched with index $2$ exactly at the $b$ points, of geometric genus $1+2^{r-2}(b-4)$. The
+irreducible curves of $\wt V$ with image $l$ are their strict transforms, of the same geometric genus.
+\end{proposition}
+
+\begin{proof}
+If $l$ is not a cell line, its generic point lies in the \'etale locus, where $V$ is
+$\operatorname{Spec}\mathcal{O}[y_c]/(y_c^2-\ell_c/\ell_{(0,0)})$, so the fibre over it is
+$k(l)[y_c]/(y_c^2-g_c)$, $g_c=(\ell_c/\ell_{(0,0)})|_l$. On $k(l)=k(\PP^1)$ a function with even divisor is a
+constant times a square, so the class of $\prod_{c\in T}\ell_c/\ell_{(0,0)}^{|T|}$ ($T$ an even set of forms) is
+determined by the parities $|T\cap v_P|$; by duality of the even subsets and $\F_2^n/\langle\mathbf{1}\rangle$, the
+$g_c$ generate a group of order $2^r$ modulo squares. A Kummer algebra $F[y_1,\dots,y_{n-1}]/(y_i^2-g_i)$ whose
+$g_i$ generate a group of order $2^r$ in $F^*/F^{*2}$ is a product of $2^{n-1-r}$ copies of a Galois field
+extension of degree $2^r$ (split off $y_i/(h_iy_j)$ for dependent $g_i$; induction for the rest). A point $P$
+ramifies if and only if some element of the group has odd order there, if and only if $v_P\notin\{0,\mathbf{1}\}$,
+if and only if $v_P\ne0$: at most three cell lines pass through a point, so $|v_P|\le3<n$ and $v_P\ne\mathbf{1}$.
+The inertia groups have order $2$, and Riemann--Hurwitz \cite[\S53.12]{Stacks} gives $2g-2=-2\cdot2^r+b\,2^{r-1}$.
+
+Now let $l=L_{c_0}$ be a cell line, $\eta$ its generic point, and fix $c_1\ne c_0$. Then $L$ is the compositum of
+$L'=K\bigl(\sqrt{\ell_c/\ell_{c_1}}:c\ne c_0\bigr)$ and $K\bigl(\sqrt{\ell_{c_0}/\ell_{c_1}}\bigr)$. The functions
+$\ell_c/\ell_{c_1}$, $c\ne c_0$, are units at $\eta$, so $L'/K$ is unramified over $\eta$; and $\ell_{c_0}/\ell_{c_1}$
+has valuation $1$ at $\eta$, hence odd valuation at every prime of $L'$ over $\eta$, so $L/L'$ is ramified of index
+$2$ there with the same residue field. Therefore the components of $\pi^{-1}(l)$ correspond to the primes of $L'$
+over $\eta$, with function fields the factors of the Kummer algebra
+$k(l)[y_c:c\ne c_0,c_1]/(y_c^2-g_c)$, $g_c=(\ell_c/\ell_{c_1})|_l$, with seven generators. The argument of the first
+paragraph applies to it with the $n=8$ forms $\ell_c$, $c\ne c_0$, in place of nine: at a point of $l$ at most two
+of these eight forms vanish (the third cell line through it, if any, is $l$ itself), so again $v_P\ne\mathbf{1}$, and
+$P$ is a branch point if and only if $v_P\ne0$. Finally $\rho$ is an isomorphism off the nodes.
+\end{proof}
+
+\begin{computation}\label{comp:lines}
+For the thirteen special lines the data $b$, $r$ and the resulting components and genera are those of
+Table~\ref{tab:lines} (exact $\F_2$-linear algebra on the incidences). The vectors $v_P$ are listed in full in
+Table~\ref{tab:parity} of Appendix~\ref{app:parity}, from which $b$ and $r$ can be checked by hand.
+\end{computation}
+
+\begin{table}[ht]
+\caption{The curves over the thirteen special lines.}\label{tab:lines}
+\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+special line & number & $n$ & $b$ & $r$ & components & genus\\
+\midrule
+corner cells $x=0$, $y=0$, $x+y=\pm2$ & 4 & 8 & 6 & 5 & 4 & 17\\
+edge cells $x=\pm1$, $y=\pm1$ & 4 & 8 & 5 & 4 & 8 & 5\\
+centre $E=0$ ($x+y=0$) & 1 & 8 & 4 & 3 & 16 & 1\\
+$\alpha=0$, $\beta=0$ & 2 & 9 & 3 & 2 & 64 each & 0\\
+$\alpha=\beta$, $\alpha=-\beta$ & 2 & 9 & 5 & 4 & 16 each & 5\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+On the centre line the branch points are its four triple points.
+
+\begin{lemma}\label{lem:conics}
+The $64$ components over $\alpha=0$ are the smooth conics $Q_\epsilon=\{z_{(i,j)}=\epsilon_{(i,j)}y_j\}$,
+$\epsilon\in\{\pm1\}^\cI$ with $\epsilon_{(0,j)}=1$, where $(y_{-1}:y_0:y_1)$ runs over the conic
+$y_{-1}^2+y_1^2=2y_0^2$; the same holds over $\beta=0$ with $i$ and $j$ exchanged. The points of these $128$ conics
+are the magic squares of squares with entries among $E-\beta$, $E$, $E+\beta$ (resp.\ $E-\alpha$, $E$, $E+\alpha$),
+each three times.
+\end{lemma}
+
+\begin{proof}
+On $\alpha=0$, $\ell_{(i,j)}=E+j\beta$. With $E=y_0^2$ and $\beta=y_1^2-y_0^2=y_0^2-y_{-1}^2$ one has
+$z_{(i,j)}^2=y_j^2=\ell_{(i,j)}(E,0,\beta)$, so each $Q_\epsilon$ is a smooth conic on $V$ over $\alpha=0$; the $64$
+are distinct, and by Proposition~\ref{prop:kummer} there are exactly $64$ components. A smooth curve is isomorphic
+to its strict transform.
+\end{proof}
+
+\begin{proposition}\label{prop:centre}
+Over the centre line $E=0$ the fibre of $\pi$ lies in the hyperplane $z_{(0,0)}=0$ and is the union of the $16$
+curves
+\[
+C_\epsilon:\quad
+\begin{aligned}
+&z_{(0,0)}=0,\quad z_{(-1,0)}=\epsilon_1iz_{(1,0)},\quad z_{(0,-1)}=\epsilon_2iz_{(0,1)},\\
+&z_{(-1,-1)}=\epsilon_3iz_{(1,1)},\quad z_{(-1,1)}=\epsilon_4iz_{(1,-1)},
+\end{aligned}
+\]
+$\epsilon\in\{\pm1\}^4$, $i^2=-1$, where $(z_{(1,0)}:z_{(0,1)}:z_{(1,1)}:z_{(1,-1)})=(a_1:a_2:a_3:a_4)$ runs over the
+curve $C_0:a_3^2=a_1^2+a_2^2$, $a_4^2=a_1^2-a_2^2$ in $\PP^3$. Each $C_\epsilon$ is a smooth curve of genus $1$,
+defined over $\Q(i)$ and not over $\Q$; complex conjugation maps $C_\epsilon$ to $C_{-\epsilon}$; and no
+$C_\epsilon$ has a real point.
+\end{proposition}
+
+\begin{proof}
+Over $E=0$, $z_{(i,j)}^2=i\alpha+j\beta$, so $z_{(0,0)}=0$, $z_{(-1,0)}^2=-z_{(1,0)}^2$,
+$z_{(0,-1)}^2=-z_{(0,1)}^2$, $z_{(-1,-1)}^2=-z_{(1,1)}^2$, $z_{(-1,1)}^2=-z_{(1,-1)}^2$,
+$z_{(1,1)}^2=z_{(1,0)}^2+z_{(0,1)}^2$ and $z_{(1,-1)}^2=z_{(1,0)}^2-z_{(0,1)}^2$; this is the union of the
+$C_\epsilon$, and there are $16$ components by Proposition~\ref{prop:kummer}. The Jacobian matrix of $C_0$ has rank
+$2$ at every point (if its rank were $<2$, then $a_3a_4=0$, and the equations and the rank condition force
+$a_1=a_2=0$ and then $a_3=a_4=0$), so $C_0$ is a smooth complete intersection of two quadrics in $\PP^3$, of genus
+$1$. The equations of $C_\epsilon$ have coefficients in $\Q(i)$ and conjugation changes the sign of $i$, so
+$\overline{C_\epsilon}=C_{-\epsilon}\ne C_\epsilon$. A real point of $V$ over $E=0$ would have
+$\alpha=z_{(1,0)}^2\ge0$ and $-\alpha=z_{(-1,0)}^2\ge0$, so $\alpha=0$, likewise $\beta=0$, and then all $z_c=0$.
+\end{proof}
+
+By \cite[Prop.~3.3]{AS26} each $C_\epsilon$ is isomorphic over $\Q(i)$ to $y^2=x^3-x$; this is not used.
+
+\section{The corollaries}
+
+\begin{proof}[Proof of Corollary~\ref{cor:faltings}]
+Let $C\subset V_{\bar\Q}$ be an irreducible curve. If some $\sigma\in\Gal(\bar\Q/\Q)$ has $C^\sigma\ne C$, the
+rational points of $C$ lie in the finite set $C\cap C^\sigma$. Otherwise $C$ is defined over $\Q$ and geometrically
+irreducible; if it has infinitely many rational points, its normalisation does, and by Faltings' theorem
+\cite{Fal83} its geometric genus is $\le1$. Its strict transform on $\wt V$ is birational to it and not exceptional,
+so by Theorem~\ref{thm:main} it is one of the $16$ curves $C_\epsilon$ or one of the $128$ conics. The $C_\epsilon$
+have no real point (Proposition~\ref{prop:centre}), a contradiction; the conics lie in $V\setminus U$
+(Lemma~\ref{lem:conics}). The statement on $\wt V$ is the same argument, the exceptional curves mapping to nodes,
+which are not in $U$ (Lemma~\ref{lem:V}). The equivalence holds because a square up to scaling gives the $2^8$
+points of $U(\Q)$ that differ by the signs of the $z_c$.
+\end{proof}
+
+\begin{proof}[Proof of Corollary~\ref{cor:BL}]
+The nodes are not in $U$, so $\rho$ is an isomorphism over $U$, and under the hypothesis $U(\Q)$ lies in the image
+of a proper closed subset of $\wt V$. Its image in $V$ is a finite union of points and irreducible curves over
+$\bar\Q$, and Corollary~\ref{cor:faltings} applies to each curve. $\wt V$ is of general type
+\cite[Lemma~1.1]{AS26}, so the hypothesis is the Bombieri--Lang conjecture for $\wt V$.
+\end{proof}
+
+\begin{remark}\label{rem:genus0}
+For $g=0$, Lemma~\ref{lem:rank} gives $N=0$ on the tangent lift, and the proof above reproves
+\cite[Thm.~1.1]{Car-RC}. The reduction to the special lines is different ($24$-differentials and the certificate of
+\S\ref{sec:proof} instead of the web of $\omega_4$), and \S\ref{sec:lines} does not use \cite{Car-RC}. The two
+proofs share only the differential $\omega_4$, through $\eta_1=\omega_4^6$ (\S\ref{sec:dep}).
+\end{remark}
+
+\section{Further remarks}
+
+\subsection{Why degree \texorpdfstring{$24$}{24}}
+The method needs at least three linearly independent regular symmetric differentials of one degree $m$ that are
+pulled back from the plane: with two, the $3\times2$ matrix $(N;\dot N;N_u)$ has rank $\le2$ everywhere and $Z$ is
+everything. The search of \S\ref{sec:diff}, modulo a prime, found the following in the space invariant under the
+covering group: for $m\le23$ only the powers of $\omega_4$ (one dimension when $4\mid m$, none otherwise), except
+$m=20$, where there is one more, $\eta_{20}$, so dimension $2$; and in degree $24$ a space of dimension $9$ in the
+eigenspace invariant under $\alpha\mapsto-\alpha$ and $\beta\mapsto-\beta$, spanned over $\Q$ by $\eta_1,\dots,\eta_9$.
+So $24$ is the least degree in which the method can start. The search is not part of the proof, and a statement
+that a space is $0$ or small modulo a prime is used only here, as motivation.
+
+\subsection{Other routes, not used}
+\emph{A degree bound.} If Miyaoka's Remark~G \cite[p.~408]{Miy08} applies to $\wt V$, every curve of geometric
+genus $1$ on $\wt V$ lies over a plane curve of degree $d\le152$ (compare the bound $153$ of \cite{Dz26}, obtained,
+as reported in \cite{Jan26}, by applying Miyaoka's inequality on a double cover of $V$), which meets the special lines in at most
+$13d\le1976$ points, so $1977$ lines of the pencil would suffice, each certified by the version of
+\S\ref{sec:proof} for a single line. All $1977$ were certified, with the multiplicities of Table~\ref{tab:local}
+(the list is \nolinkurl{lines_1977.txt}, the certificates \nolinkurl{run_1977/l1/certs_1977.tar.xz} of \cite{Repo},
+with SHA-256 \texttt{29d62ecd\ldots a389c9d8}); this route does not need Lemma~\ref{lem:cdeg}.
+
+\emph{Miyaoka's hypotheses.} We have not verified that the hypotheses of Remark~G of \cite{Miy08} hold for $\wt V$,
+and the degree bound $152$ above is conditional on them. The proof of Theorem~\ref{thm:main} does not use it: the
+generic-line certificate of \S\ref{sec:proof} replaces any degree bound. A reader who checks those hypotheses obtains
+a second, independent proof of the reduction to special lines from the $1977$ certificates.
+
+\emph{Other checks.} Eliminating $u$ over the whole plane (a plane curve of degree about $5900$ to factor) was not
+attempted. With $c$ a variable modulo the prime $2^{62}-57$, no coefficient of the generic local expansions lies
+outside the reference regions at any of the $13$ points; this is evidence modulo a prime for
+Lemma~\ref{lem:cdeg}, and is not used.
+
+\subsection{Scope}\label{sec:scope}
+The three Computations are the only places where the proof rests on code. For each we give an independent program
+short enough to read: for Computation~\ref{comp:reg}, the two programs \nolinkurl{regtriple.py} and
+\nolinkurl{reglines.py} of the supplement (plain Python integers, about $250$ lines together, implementing the
+criteria of Appendix~\ref{app:reg} and failing on the negative controls in \nolinkurl{regcontrols.py}); for
+Computation~\ref{comp:lower}, the functions in lines $242$--$338$ of \nolinkurl{h1/p4/simple_check.py} of
+\cite{Repo}, plain Python with no library, and \nolinkurl{local.py} of the supplement; for
+Computation~\ref{comp:upper}, \nolinkurl{modp.py} of the supplement, NumPy only. Agreement between independently
+written programs is strong evidence that they are correct, but it is not a proof; a reader who wants to remove the
+remaining trust should read these programs. Theorem~\ref{thm:main} says nothing about curves of genus $\ge2$, and the
+corollaries say nothing about whether $U(\Q)$ is empty. For the perfect-cuboid surface the analogous classification is
+Stoll--Testa's Question~7.5 \cite{ST}; nothing here bears on it.
+
+\subsection{Prior work}\label{sec:prior}
+The list of curves is Auel--Singer's; the finiteness is Bruin--Thomas--V\'arilly-Alvarado's, whose \S7 (version~3
+of the arXiv source of \cite{BTVA22}) gives no list and no explicit differential for this surface; Bruin, Ilten and
+Xu \cite{BIX25} do not mention this surface. The singular points and the absence of lines are in
+\cite{MR19}; the genus-$0$ classification and a degree bound for genus $1$ are in \cite{Dz26}; the classification of
+the curves of genus $1$ of degree at most $6$ is in \cite{Jan26} (\S1.2). The sources behind the statement in
+\S1.4 are these: searches of the web and of arXiv between 2 and 6 December 2026; the zbMATH Open searches of
+1 December 2026 reported in \cite[Appendix~C]{Car-RC}; \cite{AS26}, read in full; \cite{Jan26} and \cite{MR19}; the arXiv
+sources of \cite{BTVA22,BIX25,ST}; and the works citing \cite{BTVA22}.
+
+\section{Verification and data}\label{sec:verif}
+
+\subsection{Verification map}
+Table~\ref{tab:vmap} lists, for each computational step, the program the proof cites and the independently written
+programs that recompute it. All other steps are proved in the text. No part of the proof is formalised in a proof
+assistant.
+
+\begin{table}[ht]
+\caption{Computations and their independent recomputations. Paths are relative to
+\nolinkurl{experiments/curves_on_the_surface/genus1_classification/} of \cite{Repo}; ``Supplement'' is the
+supplement to this paper.}\label{tab:vmap}
+\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.11\textwidth}>{\raggedright\arraybackslash}p{0.27\textwidth}>{\raggedright\arraybackslash}p{0.58\textwidth}@{}}
+\toprule
+step & cited program & independent recomputations\\
+\midrule
+Comp.~\ref{comp:reg} & \nolinkurl{../round17/round17_tensor_scan/ts_new24_exact.py} (PARI; $26$ charts, $650$
+conditions per tensor) & \nolinkurl{../genus1_bound/r17check/check_more.py} (SymPy; all $18$ divisors, rerun for
+this version, output in the Supplement); \nolinkurl{h1/p1/p1_run.py} (python-flint; test vectors in two random chart
+sets); \nolinkurl{independent/rv_p1.py} (python-flint); Supplement \nolinkurl{regtriple.py} and
+\nolinkurl{reglines.py} (Python integers; the criteria of Appendix~\ref{app:reg}, all $18$ divisors; controls
+\nolinkurl{regcontrols.py}; symmetries \nolinkurl{symcheck.py}; $\eta_1=\omega_4^6$ \nolinkurl{eta1check.py})\\
+Comp.~\ref{comp:lower} & \nolinkurl{generic_cert.py} (python-flint; all $544$ slopes, data \nolinkurl{gen_spec/}) &
+\nolinkurl{h1/p4/simple_check.py} with \nolinkurl{h1/p4/run_slopes.py} (plain Python; all $544$ stored files, $66$
+slopes
+recomputed from the tensors); \nolinkurl{independent/rv_batch.py} (all $544$ slopes, $5430$ points, no differences);
+\nolinkurl{p6_sage.py} (Sage, Singular, PARI; $c^*=277$); Supplement \nolinkurl{local.py} (Python integers; minors
+recomputed from the tensors; $c^*=-2,-3,7,-9,13,-50,101,-277$)\\
+Comp.~\ref{comp:upper} & \nolinkurl{generic_cert.py} mode \texttt{modp} (python-flint; $c^*=-2$) &
+\nolinkurl{independent/rv_modp.py} (python-flint, bivariate resultant, a different algorithm; $c^*=-2$); Supplement
+\nolinkurl{modp.py} (NumPy; evaluation at $33087$ points and interpolation, Euclid modulo $p$; $c^*=-2$ with
+$p=67108763$ and $p=67108859$, and $c^*=7$; Table~\ref{tab:upper}); Supplement \nolinkurl{resorders.py} (orders of
+$R_{01}$, $R_{02}$ themselves, $c^*=-2$); \nolinkurl{p6_sage.py} (Singular; on the line $y=7x+3$, not of the
+pencil, where it gives the same $D_p=27184$)\\
+Lemma~\ref{lem:cdeg} & written proof & arithmetic also in \nolinkurl{h1/p4/simple_check.py} (part D)\\
+Comp.~\ref{comp:lines} & \nolinkurl{special_lines.py} & \nolinkurl{h1/p5/p5_genera.py}; \nolinkurl{h1/p5/p5_singular.py}
+(Singular's genus, $9$ of the $13$ lines); \nolinkurl{independent/rv_p5.py}; Supplement
+\nolinkurl{special_lines_check.py} and \nolinkurl{parity_table.py} (Table~\ref{tab:parity})\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The programs fail, as they must, when a special point is treated as non-special, when one tensor coefficient is
+changed, and on a planted conic, where the non-special part of the modular gcd is exactly the two points of the
+conic on the line.
+
+\subsection{Data and reproducibility}\label{sec:data}
+All programs, data and outputs are in the public repository \cite{Repo}, release v0.9.0; every file cited is
+taken at the commit below. The tensors are the nine tensors \texttt{pp\_1}, \dots, \texttt{pp\_9} of
+\nolinkurl{round17/round17_tensor_scan/new24_exact.json}, a JSON object preceded by one line of text, which a
+loader must skip. The pins are
+\begin{center}\scriptsize
+\begin{tabular}{@{}ll@{}}
+commit & \texttt{5322aec9036da2e8e88cdb1e300ac5bc059c0f1d}\\
+tensor file SHA-256 & \texttt{5f7b4a7c29d571491b01251af45932cadddef6e846efffbf7fbd4de9ff0639f5}
+\end{tabular}
+\end{center}
+The matrices $C_j$ are drawn by Python's \texttt{random.Random(20261202)}, entry by entry, $C_0$ first, each row of
+a matrix in turn. The package versions are those pinned in \nolinkurl{requirements.txt} of \cite{Repo}: Python~3.13,
+python-flint~0.9.0, cypari2~2.2.9, passagemath~10.8.14 (Sage and Singular), SymPy~1.14.0 and NumPy~2.5.5.
+
+The supplement to this paper is a single archive, \nolinkurl{G1E_supplement.zip}, distributed with the paper. It
+contains the programs marked ``Supplement'' in Table~\ref{tab:vmap}, the module \nolinkurl{minors.py} they share,
+the commands with their outputs and running times, and the output of the rerun of \nolinkurl{check_more.py} of
+\cite{Repo}. The programs use only Python, NumPy and, in \nolinkurl{eta1check.py} only to expand the small
+polynomial $\tilde N$, SymPy. The files of the archive (in its folder \nolinkurl{G1E_supplement/}), other than its
+\nolinkurl{README.md}, and the archive itself have the following SHA-256 hashes.
+\begin{center}\tiny
+\begin{tabular}{@{}l@{\ \ }l@{}}
+\nolinkurl{eta1check.py} & \texttt{d3492101a859346341b2951843827f1fc7223958e832cd5db98de9f0ea8738e6}\\
+\nolinkurl{local.py} & \texttt{362869943a8e733d09ab200bae1bc08614cd919dddaa5c63bef886ded9113a58}\\
+\nolinkurl{minors.py} & \texttt{139be9c1243ba701463aca346dba378fe50c85a26c7265edd1f6ba7a8a9026eb}\\
+\nolinkurl{modp.py} & \texttt{8a647f988b83f956ea3428165c262bb5fc106828deb58334cf312895c713b0eb}\\
+\nolinkurl{parity_table.py} & \texttt{8696de192b9c06f0646b08175114df7830e97573e7de987f695c3fc859d490ae}\\
+\nolinkurl{regcontrols.py} & \texttt{d2de555ee0ccadefd83d6b3cde69b7fd2894df4b6db644ddeff5caf59f8e6428}\\
+\nolinkurl{reglines.py} & \texttt{655c99759074f09d45bf4b5cf293e5872181b041b77c3ee84b3b8411011460fa}\\
+\nolinkurl{regtriple.py} & \texttt{839253103939f40340100712c8139cecf9cb39352c283b832776890f7271567d}\\
+\nolinkurl{resorders.py} & \texttt{71cf50e43be1f43234e701d58530b37e9c5b17f7447e6d9f242093bd9ba90dd6}\\
+\nolinkurl{special_lines_check.py} & \texttt{803be202d70432ad815a3ce1f2f942d1d32d67ee7c912112f82a5c78e43a7dbc}\\
+\nolinkurl{symcheck.py} & \texttt{670833d1d1cc896d26b14cb4c4a71d678129de3f0f883c176762ec1947df686b}\\
+\end{tabular}
+\end{center}
+\begin{center}\tiny
+\begin{tabular}{@{}l@{\ \ }l@{}}
+\nolinkurl{outputs/check_more_rerun.txt} & \texttt{d21b5aae849a67843ca2ece99655e83aef9c92f64a34eaf14a445c021e844601}\\
+\nolinkurl{outputs/eta1check.txt} & \texttt{8a61be881b28697b36ac04529ef53abc7db2a619e78d4eed83595eac4462d058}\\
+\nolinkurl{outputs/lower_-2.txt} & \texttt{bd121aef633469a3c26deb10d5a70a732ae8c8e7e19026ca481460e66ae03fa6}\\
+\nolinkurl{outputs/lower_-277.txt} & \texttt{3f0dd24d88972847fc468a8c18435212d3ba9e6d071bdb32311c91a96706566c}\\
+\nolinkurl{outputs/lower_-3_7.txt} & \texttt{6de6e26296940a7049f7e789140fd0b796e09d32ce28101f9680d80d48978dbc}\\
+\nolinkurl{outputs/lower_101_-9.txt} & \texttt{df677a93f607cdf36068827d28af5cc7a6c50e10c067a0b9ab69fcd9799bb600}\\
+\nolinkurl{outputs/lower_13_-50.txt} & \texttt{edc42d2b9337735c64f8ea0b2840873d6321e5a86f03845a192083942595029e}\\
+\nolinkurl{outputs/parity_table.txt} & \texttt{c1caf46cc911792fccca9f781671ba47254a3eba4d0146c7979655ba1ef2463c}\\
+\nolinkurl{outputs/regcontrols.txt} & \texttt{221e938effb8af53842e34348891ab0086aca5cfcfc774102f8ab0dc64c29480}\\
+\nolinkurl{outputs/reglines.txt} & \texttt{092fccdaafefe7c74f05a307ff23210eb899a3d6873e9f401ffc7fe7377b32e5}\\
+\nolinkurl{outputs/regtriple.txt} & \texttt{ba5921685c767cd91e7186a263fcd73aaadd036198d047913c4099438ee736ac}\\
+\nolinkurl{outputs/regtriple_dump.txt} & \texttt{af0bd4a740f76501ac3be66e3f2159a35cc1494fa321a47c7b8f1c2e8aa59def}\\
+\nolinkurl{outputs/resorders_c-2.txt} & \texttt{2f1498bd4f1d7df007bab790149dccafa9182786eec188c1648bfe9a9a145939}\\
+\nolinkurl{outputs/special_lines.txt} & \texttt{1fb5117731b11f09603d81b38764e5855985343a929de305aaca2b33c7a88a99}\\
+\nolinkurl{outputs/symcheck.txt} & \texttt{bc61ba40d52187043f3feabf845d7b0ff046b4343ce642a5ac1c1946d4d7a447}\\
+\nolinkurl{outputs/upper_c-2.txt} & \texttt{4d74774f64da92982170f74d3da7230d471d87c003915748beb082152a3aff7a}\\
+\nolinkurl{outputs/upper_c-2_p67108859.txt} & \texttt{7bd6d728a4f641dbc3b40bf4114587652eb141cc95cb5fd3c2febc84bea01a5e}\\
+\nolinkurl{outputs/upper_c7.txt} & \texttt{ef2c7a53313df105db1045656b875c9b74f7cf9c3298861362b16548ddbd41e5}\\
+\midrule
+\nolinkurl{G1E_supplement.zip} & \texttt{a62314cf67d839c3f9a49cd7ddb3150f1b7835da769fccea5d372ac10bf6329b}\\
+\end{tabular}
+\end{center}
+
+\appendix
+
+\section{Regularity of the nine tensors}\label{app:reg}
+This appendix makes Computation~\ref{comp:reg} checkable without the programs cited for it. We use the notation of
+Proposition~\ref{prop:crit}; a condition at a divisor $\Delta$ means the inequalities of that proposition for all $K$.
+The programs named here are in the supplement; they use only Python integers, and they were written independently
+of the programs of Table~\ref{tab:vmap}.
+
+\subsection{Symmetries}
+For every $i$ and $k$,
+\[
+A_{i,24-k}(x,y)=A_{i,k}(y,x),\qquad A_{i,k}(-x,-y)=A_{i,k}(x,y),
+\]
+identities between integer polynomials checked coefficient by coefficient (\nolinkurl{symcheck.py}). Since $D$ is
+symmetric and $D(-x,-y)=-D(x,y)$, they say that each $\eta_i$ is invariant under $\sigma:(x,y)\mapsto(y,x)$, which
+is $\alpha\mapsto-\alpha$, and $\tau:(x,y)\mapsto(-x,-y)$, which is $\beta\mapsto-\beta$. Both permute the cell
+forms, so they lift to $\wt V$, and the condition at $\Delta$ holds if and only if it holds at its image. The group
+$\langle\sigma,\tau\rangle$ of order $4$ has ten orbits on the $18$ divisors:
+$\{x=0,\,y=0\}$, $\{x=\pm1,\,y=\pm1\}$, $\{x+y=0\}$, $\{x+y=\pm2\}$, $\{\beta=0\}$, $\{E_{(0,0)}\}$,
+$\{E_{(1,1)},E_{(-1,-1)}\}$, $\{E_{(1,-1)},E_{(-1,1)}\}$, $\{E_{\infty,x},E_{\infty,y}\}$ and $\{E_{\infty,x+y}\}$,
+where $E_{\infty,x}$ is the exceptional line over the point at infinity of the pencil $x=c$, and so on. The programs
+below check all $18$ divisors anyway.
+
+\subsection{The lines \texorpdfstring{$x=c$}{x=c} and \texorpdfstring{$y=c$}{y=c}}
+
+\begin{lemma}\label{lem:regxy}
+For every $i$, the conditions of Proposition~\ref{prop:crit} hold along the six cell lines $x=c$ and $y=c$,
+$c\in\{0,\pm1\}$.
+\end{lemma}
+
+\begin{proof}
+Along $x=c$ take $t=x-c$, $s=y$, so $dt=dx$, $ds=dy$, $e_\Delta=2$ and $c_K=A_{i,K}/D^{12}$. The polynomial $D$ has a
+simple zero along $x=c$, and $A_{i,K}$ is divisible by $W_K$, hence by $X^{12-\lfloor K/2\rfloor}$, which vanishes to
+order $12-\lfloor K/2\rfloor$ there. So $2\ord(c_K)+K\ge2\bigl(12-\lfloor K/2\rfloor-12\bigr)+K=K-2\lfloor K/2\rfloor\ge0$.
+Along $y=c$ take $t=y-c$, $s=x$; then $c_K=A_{i,24-K}/D^{12}$, and $Y^{12-\lfloor K/2\rfloor}$ divides
+$W_{24-K}$.
+\end{proof}
+
+This is the reason for the factor $W_k$ of \S\ref{sec:diff}: it is exactly what these six conditions force.
+
+\subsection{The tensor \texorpdfstring{$\eta_1$}{eta1}}
+In the chart, $(x+y)^6N_1$ is a non-zero rational multiple of $\tilde N^6D^6$, where $\tilde N(x,y,u)\,dx^4/(E^2\prod_{c\ne
+(0,0)}\ell_c)$ is the formula for $\omega_4$ in \cite[\S4]{Car-RC}; this is an identity between integer polynomials
+with $20375$ monomials, checked by \nolinkurl{eta1check.py}. So $\eta_1$ is a constant multiple of $\omega_4^6$. As
+$\omega_4$ is regular on $\wt V$ \cite[Prop.~4.3]{Car-RC}, by a proof that can be checked by hand, and a product of
+regular symmetric differentials is regular, $\eta_1$ is regular. This proof uses \cite{Car-RC}; the proof of
+Theorem~\ref{thm:main} does not, since Computation~\ref{comp:reg} covers $\eta_1$ as well (\S\ref{sec:dep}).
+
+\subsection{The exceptional lines over the affine triple points}
+Let $p=(x_0,y_0)\in\{(0,0),(\pm1,\pm1)\}$ and use the chart $x=x_0+t$, $y=y_0+ts$ of $\mathrm{Bl}$, in which $E_p$ is
+$t=0$. Then $dx=dt$, $dy=s\,dt+t\,ds$, and $D=t^3D'$ with $D'$ a unit at the generic point of $E_p$ (three cell lines
+pass through $p$). Expanding $dy^{24-k}$,
+\begin{gather*}
+\eta_i=\sum_{K=0}^{24}\frac{t^{24-K}S_{i,K}}{t^{36}D'^{12}}\,dt^K\,ds^{24-K},\\
+S_{i,K}=\sum_{k\le K}\binom{24-k}{K-k}s^{K-k}A_{i,k}(x_0+t,y_0+ts),
+\end{gather*}
+and the condition at $E_p$ ($e=2$) becomes
+\begin{equation}\label{eq:Ep}
+2\ord_tS_{i,K}\ge24+K\qquad(K=0,\dots,24).
+\end{equation}
+Let $o$ be the least total degree of the $A_{i,k}$ in $x-x_0,y-y_0$. Then $\ord_tS_{i,K}\ge o$, so \eqref{eq:Ep} holds
+for $K\le2o-24$, and for larger $K$ it says that the parts of $S_{i,K}$ of $t$-degree $d$ vanish for
+$o\le d<12+\lceil K/2\rceil$. For $\eta_1$, $o\ge24$ at all five points, so \eqref{eq:Ep} holds trivially. For
+$\eta_2,\dots,\eta_9$, $o=22$ at $(0,0)$ and $o=20$ at the four points $(\pm1,\pm1)$, and \eqref{eq:Ep} is a finite list
+of polynomial identities in $s$: at $(0,0)$ the parts of $t$-degree $22$ of $S_{i,21},S_{i,22}$ and of $t$-degrees
+$22,23$ of $S_{i,23},S_{i,24}$ vanish; at $(\pm1,\pm1)$ the parts of $t$-degree $20$ to $11+\lceil K/2\rceil$ of
+$S_{i,K}$ vanish for $K=17,\dots,24$. They involve only the homogeneous parts of degrees $o$ to $23$ of the $A_{i,k}$
+at $p$, and they hold for all nine tensors (\nolinkurl{regtriple.py}; the least $t$-degrees of the $S_{i,K}$ are in its
+output). Since $o<24$, the simpler sufficient criterion of \cite[Lemma~3.5]{Car-RC}, which here asks for order at
+least $24$ at $p$, applies to $\eta_1$ but not to $\eta_2,\dots,\eta_9$: for them the lowest parts must cancel in the
+combinations $S_{i,K}$. The data are too long to print usefully; for $\eta_2$ at the origin they are $223$
+coefficients of up to $17$ decimal digits, listed in \nolinkurl{outputs/regtriple_dump.txt}, from which
+the identities can be checked with any computer algebra system.
+
+\subsection{The lines \texorpdfstring{$x+y=c$}{x+y=c}}
+Take $t=x+y-c$, $s=x$, so $dx=ds$, $dy=dt-ds$ and $u+1=dt/ds$. Write $N_i=\sum_KB_{i,K}(u+1)^K$, that is
+$B_{i,K}=\sum_k\binom{24-k}{K}(-1)^{24-k-K}A_{i,k}$. Then $\eta_i=\sum_K(B_{i,K}/D^{12})\,dt^Kds^{24-K}$, $D$ has a
+simple zero along the line, and the condition is $\ord_{x+y=c}B_{i,K}\ge12-\lfloor K/2\rfloor$: the polynomial
+$B_{i,K}(x,c-x+t)$ has no term $t^j$ with $j<12-\lfloor K/2\rfloor$. This holds for all nine tensors and
+$c\in\{0,\pm2\}$ (\nolinkurl{reglines.py}).
+
+\subsection{The line at infinity}
+Here $e=1$. In the chart $x=1/t$, $y=s/t$ one has $dx=-dt/t^2$ and $dy=(t\,ds-s\,dt)/t^2$. Put
+$A^h_{i,k}(s,t)=t^{78}A_{i,k}(1/t,s/t)$, a polynomial since $A_{i,k}$ has total degree $\le78$, and note that
+$t^9D(1/t,s/t)$ equals $s^3(1+s)^3$ at $t=0$. Expanding as above,
+\begin{gather*}
+c_K=\pm\,t^{6-K}S'_{i,K}\big/\bigl(t^9D(1/t,s/t)\bigr)^{12},\\
+S'_{i,K}=\sum_{k\le K}\binom{24-k}{K-k}s^{K-k}A^h_{i,k}(s,t),
+\end{gather*}
+and the condition $\ord_tc_K\ge0$ is $\ord_tS'_{i,K}\ge K-6$: the parts of total degree $>84-K$ of the $A_{i,k}$ must
+cancel in $S'_{i,K}$. This holds for all nine tensors (\nolinkurl{reglines.py}).
+
+\subsection{The exceptional lines over the points at infinity}
+Over the point at infinity of the pencil $x=c$ use the chart $x=s$, $y=1/t$ of $\mathrm{Bl}$, in which the exceptional
+line is $t=0$. Then $dx=ds$, $dy=-dt/t^2$, and $t^6D(s,1/t)$ is a unit at the generic point of $t=0$; so
+$c_K=\pm A_{i,24-K}(s,1/t)\,t^{72-2K}\cdot(\text{unit})$, of order $72-2K-\deg_yA_{i,24-K}$. The condition ($e=2$)
+becomes a bound on degrees:
+\[
+\deg_yA_{i,k}\le36+\tfrac32k\qquad(k=0,\dots,24).
+\]
+For $\eta_2,\dots,\eta_9$ the degree in $y$ of $A_{i,k}$ is $36+\lfloor3k/2\rfloor$ for $k\le9$ and $40+k$ for $k\ge9$;
+for $\eta_1$ it is $36$ for $k\le1$ and $36+k$ for $2\le k\le18$ and $54$ for $k\ge18$. All satisfy the bound. Over
+the point at infinity of
+$y=c$ the condition is $\deg_xA_{i,k}\le72-\tfrac32k$, which is the same by the symmetry $\sigma$. Over the point at
+infinity of $x+y=c$, use the coordinates $(x,v)$, $v=x+y$, and write
+$\eta_i=\sum_J\tilde A_{i,J}(x,v)\,dx^Jdv^{24-J}/D^{12}$ with
+$\tilde A_{i,J}=\sum_{k\le J}\binom{24-k}{J-k}(-1)^{J-k}A_{i,k}(x,v-x)$; the chart $x=1/t$, $v=s$ gives, in the
+same way, $\deg_x\tilde A_{i,J}\le72-\tfrac32J$. The largest value of $\deg_x\tilde A_{i,J}$ over the nine tensors is
+$62-J$ for $J\le20$ and $60-J$ for $J\ge21$; all satisfy the bound
+(\nolinkurl{reglines.py}).
+
+\subsection{Controls}
+The programs fail as they should when one coefficient of $\eta_2$ is changed (\nolinkurl{regcontrols.py}): each of the
+conditions at the exceptional lines, at $x+y=c$, at $\beta=0$ and at the three points at infinity fails for at least
+one of the eight changes tried, while $\eta_1$ is unaffected. The conditions along $x=c$ and $y=c$ cannot fail in
+this way, because the programs, like the tensor file, store $A_{i,k}$ as $W_kQ_{i,k}$; that is the content of
+Lemma~\ref{lem:regxy}.
+
+\section{The matrices \texorpdfstring{$C_j$}{Cj}}\label{app:cj}
+Row $r$ of $C_j$ multiplies the column of $\eta_r$ in $(N;\dot N;N_u)$. The matrices are those drawn by
+\texttt{random.Random(20261202)} as in \S\ref{sec:data}; we print them so that the proof can be checked without
+Python's generator.
+\[
+C_0^{\mathsf T}=\begin{pmatrix}
+-4&-5&8&0&-8&-5&-7&2&-2\\
+0&7&-2&6&1&-7&1&6&5\\
+-9&-2&-9&8&-5&8&0&4&8
+\end{pmatrix},
+\]
+\[
+C_1^{\mathsf T}=\begin{pmatrix}
+0&3&-5&-4&-1&-3&-2&-1&2\\
+4&8&3&2&6&4&-7&-1&3\\
+-6&9&6&-3&6&1&-6&4&5
+\end{pmatrix},
+\]
+\[
+C_2^{\mathsf T}=\begin{pmatrix}
+-1&-5&-9&5&3&-6&1&8&9\\
+-1&-1&3&0&8&-7&-4&-7&-2\\
+5&5&-3&-4&-6&8&8&5&-2
+\end{pmatrix}.
+\]
+
+\section{Parity vectors on the special lines}\label{app:parity}
+Table~\ref{tab:parity} lists, for each of the thirteen special lines $l$, every point $P$ of $l$ with $v_P\ne0$
+(as $(E:\alpha:\beta)$), and the cells $c$ whose forms vanish at $P$; on a cell line $L_{c_0}$ the form $\ell_{c_0}$
+itself is left out. The numbers $b$, $r$ and the genus of Proposition~\ref{prop:kummer} follow by hand: $b$ is the
+number of points listed, and $r$ is the rank of the listed vectors in $\F_2^n/\langle\mathbf{1}\rangle$. On a cell line at
+most two cells are listed at a point, and on the other lines at most three, so $v_P\ne\mathbf{1}$, as used in the proof
+of Proposition~\ref{prop:kummer}.
+
+As controls, the same recipe gives, for a line through exactly one double point, $b=8$ and $r=7$, so two components
+of genus $129$, and for a line through no double point, $b=9$, $r=8$, one component of genus $321$.
+
+\begin{table}[ht]
+\caption{The points $P$ with $v_P\ne0$ on the thirteen special lines, with the cells $(i,j)$ whose forms vanish at
+$P$.}\label{tab:parity}
+\scriptsize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.17\textwidth}rrr>{\raggedright\arraybackslash}p{0.62\textwidth}@{}}
+\toprule
+line & $b$ & $r$ & genus & points $P=(E:\alpha:\beta)$ and the cells vanishing there\\
+\midrule
+$L_{(-1,0)}$: $x=0$ & 6 & 5 & 17 & $(0:0:1)$: $(0,0),(1,0)$; $(1:1:-1)$: $(0,1)$; $(1:1:-2)$: $(1,1)$; $(1:1:0)$: $(-1,-1),(-1,1)$; $(1:1:1)$: $(0,-1)$; $(1:1:2)$: $(1,-1)$\\
+$L_{(1,0)}$: $y=0$ & 6 & 5 & 17 & $(0:0:1)$: $(-1,0),(0,0)$; $(1:-1:-1)$: $(0,1)$; $(1:-1:-2)$: $(-1,1)$; $(1:-1:0)$: $(1,-1),(1,1)$; $(1:-1:1)$: $(0,-1)$; $(1:-1:2)$: $(-1,-1)$\\
+$L_{(0,-1)}$: $x+y=2$ & 6 & 5 & 17 & $(0:1:0)$: $(0,0),(0,1)$; $(1:-1:1)$: $(1,0)$; $(1:-2:1)$: $(1,1)$; $(1:0:1)$: $(-1,-1),(1,-1)$; $(1:1:1)$: $(-1,0)$; $(1:2:1)$: $(-1,1)$\\
+$L_{(0,1)}$: $x+y=-2$ & 6 & 5 & 17 & $(0:1:0)$: $(0,-1),(0,0)$; $(1:-1:-1)$: $(1,0)$; $(1:-2:-1)$: $(1,-1)$; $(1:0:-1)$: $(-1,1),(1,1)$; $(1:1:-1)$: $(-1,0)$; $(1:2:-1)$: $(-1,-1)$\\
+$L_{(-1,-1)}$: $x=1$ & 5 & 4 & 5 & $(0:1:-1)$: $(0,0),(1,1)$; $(1:-1:2)$: $(1,0)$; $(1:0:1)$: $(0,-1),(1,-1)$; $(1:1:0)$: $(-1,0),(-1,1)$; $(1:2:-1)$: $(0,1)$\\
+$L_{(-1,1)}$: $x=-1$ & 5 & 4 & 5 & $(0:1:1)$: $(0,0),(1,-1)$; $(1:-1:-2)$: $(1,0)$; $(1:0:-1)$: $(0,1),(1,1)$; $(1:1:0)$: $(-1,-1),(-1,0)$; $(1:2:1)$: $(0,-1)$\\
+$L_{(1,-1)}$: $y=1$ & 5 & 4 & 5 & $(0:1:1)$: $(-1,1),(0,0)$; $(1:-1:0)$: $(1,0),(1,1)$; $(1:-2:-1)$: $(0,1)$; $(1:0:1)$: $(-1,-1),(0,-1)$; $(1:1:2)$: $(-1,0)$\\
+$L_{(1,1)}$: $y=-1$ & 5 & 4 & 5 & $(0:1:-1)$: $(-1,-1),(0,0)$; $(1:-1:0)$: $(1,-1),(1,0)$; $(1:-2:1)$: $(0,-1)$; $(1:0:-1)$: $(-1,1),(0,1)$; $(1:1:-2)$: $(-1,0)$\\
+$L_{(0,0)}$: $x+y=0$ & 4 & 3 & 1 & $(0:0:1)$: $(-1,0),(1,0)$; $(0:1:-1)$: $(-1,-1),(1,1)$; $(0:1:0)$: $(0,-1),(0,1)$; $(0:1:1)$: $(-1,1),(1,-1)$\\
+$\alpha=0$: $y=x$ & 3 & 2 & 0 & $(0:0:1)$: $(-1,0),(0,0),(1,0)$; $(1:0:-1)$: $(-1,1),(0,1),(1,1)$; $(1:0:1)$: $(-1,-1),(0,-1),(1,-1)$\\
+$\beta=0$: at infinity & 3 & 2 & 0 & $(0:1:0)$: $(0,-1),(0,0),(0,1)$; $(1:-1:0)$: $(1,-1),(1,0),(1,1)$; $(1:1:0)$: $(-1,-1),(-1,0),(-1,1)$\\
+$\alpha=\beta$: $y=x+2$ & 5 & 4 & 5 & $(0:1:1)$: $(-1,1),(0,0),(1,-1)$; $(1:-1:-1)$: $(0,1),(1,0)$; $(1:-\tfrac12:-\tfrac12)$: $(1,1)$; $(1:1:1)$: $(-1,0),(0,-1)$; $(1:\tfrac12:\tfrac12)$: $(-1,-1)$\\
+$\alpha=-\beta$: $y=x-2$ & 5 & 4 & 5 & $(0:1:-1)$: $(-1,-1),(0,0),(1,1)$; $(1:-1:1)$: $(0,-1),(1,0)$; $(1:-\tfrac12:\tfrac12)$: $(1,-1)$; $(1:1:-1)$: $(-1,0),(0,1)$; $(1:\tfrac12:-\tfrac12)$: $(-1,1)$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section*{Acknowledgements}
+AI tools were used in this work, including in finding the differentials, in finding and writing the proofs, in the
+computations and programs, in the literature search and in writing and editing the text; the author takes full
+responsibility for the paper. The computations use FLINT
+(through python-flint), PARI/GP, Singular, Sage (passagemath), SymPy and NumPy.
+
+\begin{thebibliography}{99}
+
+\bibitem{AS26} A.~Auel and B.~Singer, \emph{The algebraic geometry of 3-by-3 magic squares of squares},
+arXiv:2609.09351v1 (8 September 2026), preprint.
+
+\bibitem{Bre99} A.~Bremner, \emph{On squares of squares}, Acta Arith.\ \textbf{88} (1999), no.~3, 289--297,
+doi:10.4064/aa-88-3-289-297.
+
+\bibitem{BIX25} N.~Bruin, N.~Ilten and Z.~Xu, \emph{Local Euler characteristics of $A_n$-singularities and their
+application to hyperbolicity}, \'Epijournal G\'eom.\ Alg\'ebrique \textbf{9} (2025); arXiv:2312.01722.
+
+\bibitem{BTVA22} N.~Bruin, J.~Thomas and A.~V\'arilly-Alvarado, \emph{Explicit computation of symmetric
+differentials and its application to quasihyperbolicity}, Algebra Number Theory \textbf{16} (2022), no.~6,
+1377--1405, doi:10.2140/ant.2022.16.1377; arXiv:1912.08908.
+
+\bibitem{Car-RC} D.~Carlson, \emph{Rational curves on the surface of $3\times3$ magic squares of squares},
+manuscript, 6 December 2026; an earlier version is aiXiv:2612.00004.
+
+\bibitem{Car-ER} D.~Carlson, \emph{Edge ratios of $3\times3$ magic squares of squares: an infinite family and a
+positive proportion excluded}, manuscript, 7 December 2026.
+
+\bibitem{Des79} M.~Deschamps, \emph{Courbes de genre g\'eom\'etrique born\'e sur une surface de type g\'en\'eral
+[d'apr\`es F.~A.~Bogomolov]}, S\'eminaire Bourbaki 1977/78, Exp.~519, Lecture Notes in Math.\ 710, Springer, 1979,
+233--247.
+
+\bibitem{Dz26} C.~Dzoba, \emph{E1-DIFFERENTIALS.md}, in the repository github.com/dzoba/magic-squares-of-squares,
+commit \texttt{aa23aa92df02e3ad2870703e4521d375168f3441} (24 October 2026); unrefereed, no longer public; cited as
+described in \cite{Jan26}.
+
+\bibitem{Fal83} G.~Faltings, \emph{Endlichkeitss\"atze f\"ur abelsche Variet\"aten \"uber Zahlk\"orpern},
+Invent.\ Math.\ \textbf{73} (1983), no.~3, 349--366, doi:10.1007/BF01388432.
+
+\bibitem{GF18} N.~Garc\'{\i}a-Fritz, \emph{Quadratic sequences of powers and Mohanty's conjecture}, Int.\ J.\
+Number Theory \textbf{14} (2018), no.~2, 479--507, doi:10.1142/S1793042118500306; arXiv:1610.05340.
+
+\bibitem{GFU20} N.~Garc\'{\i}a-Fritz and G.~Urz\'ua, \emph{Families of explicit quasi-hyperbolic and hyperbolic
+surfaces}, Math.\ Z.\ \textbf{296} (2020), 573--593, doi:10.1007/s00209-019-02439-x; arXiv:1804.07671.
+
+\bibitem{Jan26} V.~Jandhyala, \emph{Genus-one curves of low degree on the surface of three-by-three magic squares
+of squares}, preprint, version~1 (22 November 2026), Zenodo, doi:10.5281/zenodo.24441957.
+
+\bibitem{Kep26} Kepler71, \emph{magic-square-of-squares}, GitHub repository,
+\url{https://github.com/Kepler71/magic-square-of-squares} (commit \texttt{d18639c}), note on the constraints at
+infinity (14 September
+2026); unrefereed.
+
+\bibitem{Lan02} S.~Lang, \emph{Algebra}, 3rd ed., Grad.\ Texts in Math.\ 211, Springer, 2002.
+
+\bibitem{Mat86} H.~Matsumura, \emph{Commutative Ring Theory}, Cambridge Stud.\ Adv.\ Math.\ 8, Cambridge Univ.\
+Press, 1986.
+
+\bibitem{MR19} P.~Michaud-Rodgers, \emph{Magic squares of squares}, MA4K9 dissertation, University of Warwick,
+April 2019.
+
+\bibitem{Miy08} Y.~Miyaoka, \emph{The orbibundle Miyaoka--Yau--Sakai inequality and an effective
+Bogomolov--McQuillan theorem}, Publ.\ Res.\ Inst.\ Math.\ Sci.\ \textbf{44} (2008), 403--417.
+
+\bibitem{Repo} D.~Carlson, \emph{Magic square of squares: what is proved in Lean, what is computed, what is open},
+\url{https://github.com/drew2apps/magic-square-of-squares-lean}, release v0.9.0 (tag v0.9.0, commit
+\texttt{5322aec9036da2e8e88cdb1e300ac5bc059c0f1d}, 6 December 2026), archived on Zenodo, version DOI
+10.5281/zenodo.24885474 (all versions: 10.5281/zenodo.24435351). The files cited are at that commit.
+
+\bibitem{Stacks} The Stacks project authors, \emph{The Stacks project},
+\url{https://stacks.math.columbia.edu}.
+
+\bibitem{ST} M.~Stoll and D.~Testa, \emph{Curves on the surface of cuboids}, Math.\ Comp., to appear,
+doi:10.1090/mcom/4238; arXiv:1009.0388.
+
+\bibitem{Voj00} P.~Vojta, \emph{Diagonal quadratic forms and Hilbert's tenth problem}, in: Hilbert's Tenth
+Problem: Relations with Arithmetic and Algebraic Geometry (Ghent, 1999), Contemp.\ Math.\ 270, Amer.\ Math.\ Soc.,
+2000, 261--274.
+
+\end{thebibliography}
+
+\end{document}

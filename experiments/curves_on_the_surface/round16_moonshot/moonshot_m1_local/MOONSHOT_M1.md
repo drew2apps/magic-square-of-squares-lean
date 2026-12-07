@@ -461,7 +461,7 @@ it removes 99.08 per cent. After it:
   for any base and for five forms, "not written out"; the thresholds 67,583 and 2,370,560), `COMPLETE.md` (Theorems C,
   C′, rows E), `designed_survivor_hunt/i1` (label laws; 17, 41, 73), `l9-failure-atlas`, `l3-killing-prime`, `GAUSS_DESCENT.md`,
   `LAST_PAIR.md` §11–12, `LEDGER.md`. M1-N, M1-B and M1-H write out what Proposition N's remark announces; M1-7 is a row
-  of an existing table; M1-R recounts existing totals by prime. `NOVELTY.md` LOC-22 records that the principle of
+  of an existing table; M1-R recounts existing totals by prime. `docs/NOVELTY.md` LOC-22 records that the principle of
   Proposition N (a) is in the Kepler71 notes for another system.
 - Web (29 November 2026; abstract pages only, nothing quoted):
   Bruin and Stoll, *Two-cover descent on hyperelliptic curves*, arXiv:0803.2052 (the method of which the tuple descent

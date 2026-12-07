@@ -30,7 +30,7 @@ siblings, `../delta_half/` and `selmer_e08/e08_selmer/generic_rank/tier_c/`, whe
   `ITEM_REPORT.md` and `FIXES.md`. This README is not listed: later notes go here, never into the listed files.
   `sha256sum -c SHA256SUMS` passes.
 - The files name the paths of release 0.8.5 (`experiments/research-pairing/moonshot_ms/` is now
-  `experiments/fibre_arithmetic_and_selmer/moonshot_arithmetic/`): read them with `docs/MOVED_IN_0.9.0.md`. The names
+  `experiments/fibre_arithmetic_and_selmer/moonshot_arithmetic/`): read them with `history/MOVED_IN_0.9.0.md`. The names
   `ITEM_REPORT.md` proposes (`tier_c/LEMMA_F_PROOF.md`) were not used, so that the folder stays as delivered: the proof
   is `PROOF.md` here.
 - Review trail: `reviews/tier_promotions_0.9.0/r1/` (review r1: holds, with gaps; its programs and outputs) and

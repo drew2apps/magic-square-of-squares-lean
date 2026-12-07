@@ -63,7 +63,7 @@ quadruples; PARI: `0 ≤ rank ≤ 0`, torsion of order 4 (a program's output, no
 - All Lean: statements read, proofs not checked, nothing compiled. The name check is a text search.
 - `exists_classes4` (the four classes and the restriction to primes `≡ ±1 mod 8`), the 2-descent machinery of
   `RankZeroGen*.lean` (including injectivity of the descent map), M. Stoll's library (not in the tree).
-- The prior-art statements about Kepler71 and uwe-schwarz: quoted from `NOVELTY.md` (LOC-10, C4), `LOCAL_LAW.md`
+- The prior-art statements about Kepler71 and uwe-schwarz: quoted from `docs/NOVELTY.md` (LOC-10, C4), `LOCAL_LAW.md`
   §9 and review z42; I opened neither repository.
 - `SECOND_DESCENT_CHAIN.md`, `SHEET_195_28.md`, reviews z39/z43/z51: read in part and quoted.
 

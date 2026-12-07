@@ -43,7 +43,7 @@ All of these are bounds for a fixed set of primes; none bounds the primes.
 
 ## 2. Prior art for "the centre cannot be a prime power / needs three primes"
 
-Written by an AI model (I15a), not read by a person. Rewritten in run 15 (28 November 2026) after review z35, which
+Written with Claude (an AI model) for this project (agent I15a). Rewritten in run 15 (28 November 2026) after review z35, which
 found three outside sources that the searches of rounds 7 and 8 and of reviews z22, z27 and z33 missed (see
 `reviews/README.md`). No priority is claimed for anything in this folder. The former 2.1 to 2.3 are kept as 2.4 to
 2.6, and the former 2.4 ("no source found") is replaced by 2.7.

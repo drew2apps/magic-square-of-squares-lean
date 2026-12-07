@@ -1,6 +1,6 @@
 # The genus-3 quotient `y² = F0·F8·L·U` and the corner K-curve of (627,364): a separate session's note, checked
 
-Written by an AI model (build agent t12), not read by a person. Not reviewed by a separate agent.
+Written with Claude (an AI model) for this project (build agent t12). Not reviewed by a separate agent.
 **Experiment, not counted; tier D of `LEDGER.md`, with the written proofs of sections A and D in tier C.**
 Nothing here changes a count or closes a ratio.
 

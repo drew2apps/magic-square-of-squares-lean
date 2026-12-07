@@ -14,7 +14,7 @@ Each argument is a phrase; a line matches when it contains every phrase (case ig
 normalisation that drops backticks, asterisks, parentheses and `≡`, so "5 mod 8" finds
 "≡ 5 (mod 8)"). If a phrase of several words is found nowhere, its words are matched separately
 and the hit is marked "words". Searched, in this order: docs/RESULTS_INDEX.md, docs/LEAN_THEOREMS.md,
-docs/LEAN_THEOREMS_RANK.md, NOVELTY.md, LEDGER.md, MAP.md, docs/*.md, docs/**/*.md (with --all also
+docs/LEAN_THEOREMS_RANK.md, docs/NOVELTY.md, LEDGER.md, docs/MAP.md, docs/*.md, docs/**/*.md (with --all also
 experiments/**/*.md, reviews/*.md and the other top-level .md files). Output: path:line and the matching row, cut around the match.
 Plain Python 3, no dependencies.
 """
@@ -26,7 +26,7 @@ import sys
 import unicodedata
 
 PRIMARY = ['docs/RESULTS_INDEX.md', 'docs/LEAN_THEOREMS.md', 'docs/LEAN_THEOREMS_RANK.md',
-           'NOVELTY.md', 'LEDGER.md', 'MAP.md']
+           'docs/NOVELTY.md', 'LEDGER.md', 'docs/MAP.md']
 
 
 def norm(s):

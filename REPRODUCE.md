@@ -7,8 +7,8 @@ For a reader who wants to rerun things, possibly on a machine without network ac
 | level | what it checks | needs | time |
 |---|---|---|---|
 | **Quick** | the files are the committed ones; the census counts and the README's counts, the tiers of the results in its list and every link, against their sources; the census table and the theorem lists regenerated; the 1977 line certificates of G1E's cross-check | Python 3 only | under a minute |
-| **Lean** | every proof of both Lean projects, and the axioms of every theorem | Lean (elan), network for Mathlib's cache, 12–16 GB of memory | about 45 minutes |
-| **Full** | everything CI reruns: both Lean jobs, the census computations, the experiments (`ci.yml` in full and `research.yml`) | GitHub's runners, or a Linux machine with the packages of `requirements.txt` | about 2–3 hours on GitHub (jobs in parallel), about 9–10 hours of runner time in all |
+| **Lean** | every proof of both Lean projects, and the axioms of every theorem | Lean (elan), network for Mathlib's cache, 12–16 GB of memory | about 45 minutes, plus 3–4 hours for the 60 census rows of 0.9.1 (`lean_rank/LeanRank/QF78/`) |
+| **Full** | everything CI reruns: the three Lean jobs (`build`, `rank`, `qf78`), the census computations, the experiments (`ci.yml` in full, `research.yml` and `qf78.yml`) | GitHub's runners, or a Linux machine with the packages of `requirements.txt` | about 3–6 hours on GitHub (jobs in parallel; `qf78`'s part `large` is the longest, not yet measured on GitHub); about 9–10 hours of runner time in all without `qf78`, whose own time on GitHub is not yet measured |
 
 ### Quick (under a minute, Python 3, no packages)
 
@@ -19,12 +19,13 @@ bash scripts/checks/quick.sh
 It runs `verify_manifest.py` (section 1), `check_counts.py` (the census counts stated in the text, against the Lean lists
 and data files), `census_table.py` (regenerates `docs/CENSUS_TABLE.md` and compares it byte for byte), `check_tiers.py`
 (the tiers of the results in its list, as stated in the front documents and the topic and item READMEs, against
-`LEDGER.md`), `check_readme_numbers.py` (the other counts of `README.md` against the files they come from),
+`LEDGER.md`), `check_readme_numbers.py` (the other counts of `README.md` and, since 0.9.1, of the pages its long sections moved to:
+`docs/LEAN_RESULTS.md`, `docs/RESULTS_INDEX.md` and three topic READMEs, against the files they come from),
 `check_links.py`, `check_pins.py` (the Python pins), `check_sums.py` (every folder checksum list),
 `lean_theorems.py --check` (the theorem lists against the Lean sources) and `find_result.py --selftest`, and the tally of
 the 1977 certificates (`check_certs_1977.py` with its planted faults). Each prints one line; the script ends with
 `quick: ALL OK`. A few more checks need one package (`pip install -c requirements.txt sympy`, seconds each):
-`scripts/census/g1_full/closing_curves_192.py` (every closing curve of the 192 computation-only closures rebuilt from
+`scripts/census/g1_full/closing_curves_192.py` (every closing curve of the 192 closures that were computation-only in release 0.9.0 rebuilt from
 `(m, n)`) and `experiments/census/second_programs/check_second_program.py`.
 
 ### Lean (both projects)
@@ -33,10 +34,11 @@ the 1977 certificates (`check_certs_1977.py` with its planted faults). Each prin
 |---|---|---|---|
 | main library `MagicSquareOfSquares/` (Lean v4.33.1) | `lake exe cache get && lake build` | about 20 minutes with Mathlib's cache | about 10 GB |
 | its axiom audit | `lake env lean scripts/checks/Audit.lean` (ends with `AUDIT OK`) | a few minutes | as above |
-| `lean_rank/` (Lean v4.36.0, Mathlib v4.36.0, M. Stoll's `EllipticCurves`) | `(cd lean_rank && lake exe cache get && LEAN_NUM_THREADS=2 lake build)` | 15–25 minutes (`EllipticCurves` compiles from source) | about 11 GB with two threads, 13 GB with four (section 4a) |
+| `lean_rank/` (Lean v4.36.0, Mathlib v4.36.0, M. Stoll's `EllipticCurves`) without the 60 census rows of 0.9.1 | `(cd lean_rank && lake exe cache get && LEAN_NUM_THREADS=2 lake build MagicSquareOfSquares $(find LeanRank -name '*.lean' -not -path 'LeanRank/QF78/*' \| sed 's#\.lean$##; s#/#.#g'))` (the target list of CI's `rank` job) | 15–25 minutes (`EllipticCurves` compiles from source) | about 11 GB with two threads, 13 GB with four (section 4a) |
+| the 60 census rows of 0.9.1 (`lean_rank/LeanRank/QF78/`, 320 modules) | `(cd lean_rank && LEAN_NUM_THREADS=3 lake build LeanRank.QF78.Census LeanRank.QF78.Controls)`, then the three forge files as in `.github/workflows/qf78.yml` | about 11 h of module time; 3–4 h with three or four processes on the owner's computer (`qf78.yml`'s header); a plain `lake build` in `lean_rank/` builds these too | not measured; every module built in a 10 GiB VM |
 | the census closures and the capstone from source, no cache but Mathlib's | `bash scripts/checks/verify_targets.sh` | about 25 minutes on GitHub's runner | about 11 GB, 9 GB of disk (`docs/VERIFIED_BUILD.md` §6) |
 
-The two projects hold 5148 Lean theorems (`theorem` and `lemma` declarations: 1549 in `MagicSquareOfSquares/`, 3599 in `lean_rank/LeanRank/`), counted by `python3 scripts/tools/lean_theorems.py --count`; this is the theorem count used in every document, and CI checks it. Other numbers in older records count other things: `scripts/checks/declared_theorems.txt` (1543) counts the lines that begin with `theorem ` or `private theorem ` in the main library (no `lemma`, no `@[simp] theorem`); the axiom audit's "2835 theorems (including auxiliary ones)" counts every declaration it visits, auxiliary ones included; a build's number of `#print axioms` lines counts the theorems it prints; a count given with a date or a CI run (2827, 1597, …) is that of its date.
+The two projects hold 10500 Lean theorems (`theorem` and `lemma` declarations: 1549 in `MagicSquareOfSquares/`, 8951 in `lean_rank/LeanRank/`), counted by `python3 scripts/tools/lean_theorems.py --count`; this is the theorem count used in every document, and CI checks it. Other numbers in older records count other things: `scripts/checks/declared_theorems.txt` (1543) counts the lines that begin with `theorem ` or `private theorem ` in the main library (no `lemma`, no `@[simp] theorem`); the axiom audit's "2835 theorems (including auxiliary ones)" counts every declaration it visits, auxiliary ones included; a build's number of `#print axioms` lines counts the theorems it prints; a count given with a date or a CI run (2827, 1597, …) is that of its date.
 
 `lean_rank/` prints a `#print axioms` line for each theorem it lists; CI checks that every one answers with the three
 standard axioms (`propext`, `Classical.choice`, `Quot.sound`). On a machine with less memory, set
@@ -96,7 +98,7 @@ python3 scripts/checks/verify_manifest.py
 | Python packages | every package CI installs, once: `requirements.txt` (the workflows install from it as constraints, `pip install -c requirements.txt <package>`; `scripts/checks/check_pins.py` checks that no workflow names a version itself) | `requirements.txt` |
 | PARI (through `cypari2`), passagemath (Sage libraries, eclib) | `cypari2==2.2.9` (PARI 2.17.4), `passagemath-*==10.8.14` | `requirements.txt`; the four packages of the job `four-points` also in `scripts/census/g1_full/requirements.txt` (checked to agree); `passagemath-eclib` is installed in that job for `eclib_check.py`. The outputs are pinned to PARI 2.17.4: under PARI 2.19.1 the second-twist control of `experiments/census/theta4_719_161/` differs (reported by an outside reviewer; not reproduced here); CI's run is the reference |
 | sympy, python-flint, numpy | `sympy==1.14.0`, `python-flint==0.9.0`, `numpy==2.5.5` (`requirements.txt`); with python-flint installed, set `SYMPY_GROUND_TYPES=gmpy` (the committed outputs were made with gmpy ground types; with flint ground types some review scripts stop with a `TypeError`, as `descents` did at `f0d7edc` and `25f4e0b`) | `.github/workflows/ci.yml` |
-| GitHub Actions | `actions/checkout`, `actions/setup-python`, `leanprover/lean-action`, each by commit hash; in `lean-ci.yml` also `actions/cache/restore` (the commit that lean-action itself pins) and `actions/upload-artifact` v7.0.2 | `.github/workflows/ci.yml`, `research.yml`, `lean-ci.yml` |
+| GitHub Actions | `actions/checkout`, `actions/setup-python`, `leanprover/lean-action`, each by commit hash; in `lean-ci.yml` and `qf78.yml` also `actions/cache/restore` (the commit that lean-action itself pins) and `actions/upload-artifact` v7.0.2; in `qf78.yml` (0.9.1) also `actions/download-artifact` 37930b1c… (v7.0.0; the commit of the tags v7 and v7.0.0, checked by REV-LR78 with `git ls-remote`) | `.github/workflows/ci.yml`, `research.yml`, `lean-ci.yml`, `qf78.yml` |
 | C compiler | `gcc` of the runner image `ubuntu-latest`, not pinned | — |
 
 Not pinned and not reproducible here: **Magma**. Its outputs are transcripts of the public calculator (`*_raw.txt`), with the version printed in each transcript; CI checks that the committed summaries follow from the transcripts, not the transcripts themselves. Python package hashes are not pinned, and only the packages CI names have pinned versions (`requirements.txt`); `scripts/census/g1_full/requirements-freeze.txt` records what pip resolved for the others on 24 November 2026.
@@ -135,6 +137,8 @@ network after `pip install`, and compares its output with committed files (`diff
 rerun a job by hand: install `requirements.txt`, `export GITHUB_WORKSPACE=$PWD`, and run the commands of its `run:`
 blocks from the repository root.
 
+Since 0.9.1 a third workflow, `.github/workflows/qf78.yml`, builds the 320 modules of `lean_rank/LeanRank/QF78/` (too long
+for `rank`); a release that counts them is made only from a commit on which it is green too.
 `ci.yml` runs `build`, `rank` and `quick` on every push to `main`, and all its jobs on a pull request, on a tag, by
 hand, and on a push whose commit message contains `[full ci]`. `research.yml` runs once a week on `main` (Sundays
 05:17 UTC), on a tag and by hand. **A release is made only from a commit on which both are green.** Before tagging,
@@ -144,7 +148,8 @@ by a newer push, so start them only when no other push is pending.
 | Job | Workflow, when; tier | What it runs | Time on GitHub's runner |
 |---|---|---|---|
 | `build` | `ci.yml`, every push; A | the main library (`lake build`), the axiom audit (`scripts/checks/Audit.lean`, `AuditInternal.lean`), the checks and forge files of `scripts/checks/`, the generated Lean files against their generators, the C searches on small ranges, the records of the Demjanenko–Manin closures (`check_evidence.py`) | about 23 minutes |
-| `rank` | `ci.yml`, every push; A | `lean_rank/` (Lean v4.36.0, Mathlib, M. Stoll's `EllipticCurves`): every `#print axioms` line answered with the three standard axioms, `VerifiedTargets.lean` against `axioms_targets.txt`, the checks files compiled and every forge file refused at its listed lines (the lists: the job's `run:` block) | about 12 minutes with the cache |
+| `rank` | `ci.yml`, every push; A | `lean_rank/` (Lean v4.36.0, Mathlib, M. Stoll's `EllipticCurves`; since 0.9.1 without `LeanRank/QF78/`, which `qf78.yml` builds): every `#print axioms` line answered with the three standard axioms, `VerifiedTargets.lean` against `axioms_targets.txt`, the checks files compiled and every forge file refused at its listed lines (the lists: the job's `run:` block) | about 12 minutes with the cache |
+| `qf78` (parts `large`, `rest`) and `census` | `qf78.yml` (since 0.9.1): pushes to `lean-ci/**`, tags, pull requests that touch Lean, by hand, pushes to `main` with `[full ci]`; A | `lean_rank/LeanRank/QF78/` (LR78's 60 census rows by 4-descents): each part builds its batches with three Lean processes and answers every `#print axioms` line of the modules it builds with the standard axioms; `census` takes the parts' `.olean` files, compiles `Census.lean` with `lake env lean`, checks its axioms and refuses every forged claim of `QF78Forge.lean` (12), `QF78RowsForge.lean` (83), `QF78CensusForge.lean` (3). The counts 293 / 132 of 0.9.1 rest on it | not yet run when 0.9.1 was prepared; on the owner's computer about 11 h of module time with one process (`large`: critical path 2.6 h at that speed) |
 | `quick` | `ci.yml`, every push; B and the documents | the quick check (manifest, counts, census table, tiers, README numbers, links, pins, theorem lists, results index, the 1977 certificates), the closing curves and second programs of the 192, the extended census table, the Magma transcript checkers, small reruns of each descent program | about 27 minutes |
 | `four-points` | `ci.yml`, full run; B | the four-point closures and the 18 of `F0·F8·GL` in full; committed outputs of `G1_FULL_SYSTEM.md` and `UNIFORM_RANK.md` that nothing else regenerates | about 54 minutes |
 | `census-support` | `ci.yml`, full run; B | what the rows of 18, 122 and 268 closures name as support: Fisher's `Θ₄`, the Fisher descents it builds on, 11 of the 19 `L`-value closures without PARI | about 17 minutes |
@@ -164,7 +169,7 @@ command and time of each (the wide runs, the Magma transcripts and others). No j
 above; their READMEs give the commands, times and the results of the reruns made for their release. To check the Lean
 closures of the census and the capstone from source with no cache but Mathlib's: `bash scripts/checks/verify_targets.sh`
 (`docs/VERIFIED_BUILD.md`, §6). The jobs' history (runs, agents, counts at each date, CI run ids) is in
-[docs/archive/REPRODUCE_JOBS_0.8.5.md](docs/archive/REPRODUCE_JOBS_0.8.5.md).
+[history/docs/REPRODUCE_JOBS_0.8.5.md](history/docs/REPRODUCE_JOBS_0.8.5.md).
 
 ## 4a. Lean builds of candidate trees (`lean-ci.yml`, since run 17)
 

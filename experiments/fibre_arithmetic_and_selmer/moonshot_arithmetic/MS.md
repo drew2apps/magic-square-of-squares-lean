@@ -1,4 +1,4 @@
-Written by an AI model (ms), not read by a person.
+Written with Claude (an AI model) for this project (agent ms).
 
 > Integrator's note (I25, release 0.8.5, 4 December 2026; an AI model, not read by a person). This file is agent ms's `MS.md` (3–4 December 2026) as delivered, with the following changes, all marked `[I25…]` or `[= …]` in the text, made after the repository check that the release's brief asks for (nothing else was edited; no statement was strengthened; two wording brackets of the hostile review REV25-C, marked `[REV25-C …]`/`[I25/REV25-C …]`, were added later):
 > - §8.2's "Theorem D" is renamed "the density bound (a special case of Loughran–Smeets 2016, Thm 1.2, given Δ = 1/2)" (heading and §8.3), and its novelty sentence is corrected: density zero is already argued in `docs/G1_FULL_SYSTEM.md`, Result 1b; what §8.2 adds is the rate, which is Loughran–Smeets's.
@@ -367,7 +367,7 @@ density 1/4 (`Σ g(p)/p = ½ log log x + O(1)`). Take `x = 2X²`. ∎
 shape predicts. All 21,598 rows of the extended census satisfy L5 [= Result 1b's law, `IsMSS.edge_norm`] (so L5 is already inside the census's congruences;
 it adds no exclusion there). *Novelty:* the density statement was not found in the repository (M1-Z proves density
 zero only for one fixed tuple and says the union over tuples is not covered) nor in one web search; it is an easy
-corollary of a known law, so I claim nothing beyond "not found in the sources searched". [I25, 4 December 2026, after the repository check: density zero is already argued in the repository, `docs/G1_FULL_SYSTEM.md`, Result 1b ("the excluded ratios have density 1", not in Lean), from the same law; what this section adds is the rate `(log X)^{−1/2}`, and that rate is a special case of Loughran–Smeets 2016 (GAFA 26), Thm 1.2, given `Δ = 1/2` (§8.3; `docs/archive/PRIOR_ART_2026-12.md`, Part A3). Label: extends Result 1b; the rate is in the literature.]
+corollary of a known law, so I claim nothing beyond "not found in the sources searched". [I25, 4 December 2026, after the repository check: density zero is already argued in the repository, `docs/G1_FULL_SYSTEM.md`, Result 1b ("the excluded ratios have density 1", not in Lean), from the same law; what this section adds is the rate `(log X)^{−1/2}`, and that rate is a special case of Loughran–Smeets 2016 (GAFA 26), Thm 1.2, given `Δ = 1/2` (§8.3; `history/docs/PRIOR_ART_2026-12.md`, Part A3). Label: extends Result 1b; the rate is in the literature.]
 
 ### 8.3 Why `δ = 1/2` is what local methods give (the Loughran–Smeets picture)
 

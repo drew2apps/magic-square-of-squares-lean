@@ -1,0 +1,21 @@
+55	OK	theorem_b/PROOF.md	*The halving case, for the other direction.* For an odd–odd pair (m, n), the partner is ((m + n)/2, (m − n)/2)
+55	OK	theorem_b/PROOF.md	So an exclusion of an opposite-parity ratio R :
+55	OK	theorem_b/PROOF.md	S excludes its odd–odd partner (R + S) :
+55	OK	theorem_b/PROOF.md	(R − S) with no further condition: t = 1 is never a solution at an odd–odd ratio, because m² + n² ≡ 2 (mod 8) 
+55	OK	theorem_b/PROOF.md	Conversely, an exclusion of an odd–odd m : n excludes ((m + n)/2) :
+55	OK	theorem_b/PROOF.md	((m − n)/2) by `fullSquares_partner`, provided ((m + n)/2)² + ((m − n)/2)² = (m² + n²)/2 is not a square; if i
+55	OK	theorem_b/PROOF.md	Both statements are "no FullSquares solution", which is what the census counts.
+64	OK	theorem_b/PROOF.md	*Example.* Census row 357 : 20 (r = 357, s = 20 ≡ 4 mod 8, N = 357² + 20² = 127,849, prime ≡ 1 mod 8) is exclu
+64	OK	theorem_b/PROOF.md	Both rows are already closed in the census in tier A (`CoverDescent`), so this is a second route, not a new cl
+69	OK	limits/RECOUNT.md	In a partner class {odd m:n, OP (m+n)/2 :
+69	OK	limits/RECOUNT.md	(m−n)/2}, closing the OP member closes the odd member always (`fullSquares_partner_half`; t = 1 is never a sol
+126	OK	limits/RECOUNT.md	- E′ of the OP member and E″ of the odd member are two elliptic quotients of that genus-2 curve, by lifts of τ
+126	OK	limits/RECOUNT.md	They are 2-isogenous over ℚ: the lifts generate a dihedral group of order 8 in Aut(C), so Jac(C) is isogenous 
+126	OK	limits/RECOUNT.md	Checked exactly (PARI ellisomat) on 60 classes, isogeny degree 2 in all 60.
+126	OK	limits/RECOUNT.md	Likewise E′ of the odd member is 2-isogenous to E″ of the OP member.
+126	OK	limits/RECOUNT.md	- So the four curves of the rank-0 test are the same on both members up to isomorphism (E08 ↔ ELU) and 2-isoge
+126	OK	limits/RECOUNT.md	The two Cassels tests of a class are on E′(m:n) and on a curve 2-isogenous to E″(m:n); these are quotients of 
+252	MISSING		- Local criterion at q = p (short argument, unreviewed):
+252	OK	limits/R33.md	D_κ is soluble at p iff ((m² − n²)/p) = 1.
+252	OK	limits/R33.md	Since m² ≡ −n² (mod p), this is (2/p) = 1.
+252	OK	limits/R33.md	So on the classes studied here (p ≡ 1 mod 8) it always holds, for both members.

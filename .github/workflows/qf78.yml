@@ -1,0 +1,355 @@
+# Written by an AI model (LR78, the proposal release091/ci_qf78.yml), not read by a person; integrated for release 0.9.1
+# by INT32 and INT33 (written with Claude (an AI model)) with the fixes of the hostile review REV-LR78
+# (reviews/review_revlr78.md): M1 (the isogeny step named by its Lean lemmas, not by a Python generator) and M4 (the
+# hand-off to the job `census` does not depend on Lake's traces: "The hand-off" below); and one fix of INT33: the check
+# that the two parts reach every QF78 module counted Census, which no part builds (only the job census does), so it
+# would have failed in both parts. Not yet run on GitHub: the release that states the counts 293 / 132 (the 60 rows as
+# Lean exclusions) is published only after a green run of this workflow on its commit (LEDGER.md, the LR78 row).
+#
+# What it builds: the 4-descent batch of lean_rank/LeanRank/QF78/ (new modules only; the lean_rank project does not
+# move): the framework (Leaf, Tree, TreeR, Map, Coset, Assembly, Gen, Chunk, Fast, FastT, RowChunk), the 36 class
+# certificates (C<m>_<n>*.lean: 32 on the census curve E_{m,n}, 9 of them with some cosets on a translated model
+# x -> x - e2 or x -> x - e3, and 4 on the 2-isogenous curve E2: 983_73, 1289_223, 1103_529, 1279_47, whose rank 0
+# comes back to the census curve along the 2-isogeny in Lean, by LeanRank.RankZeroMaps.finite_of_isog with
+# finite_of_finrank and finrank_eq_zero_of_finite, in Rows10 and Rows11), the 11 census batches Rows1-Rows11 (60
+# census rows, the theorems no_mss_m_n / ratio_ne_m_n / finrank_m_n listed per row in LEDGER.md's LR78 row) and Controls
+# (non-vacuity controls) and Census (the census form `|b + d| : |h + f|` of the 60 rows, the list checked against
+# `computationOnly192`, and the census capstone sharpened to 132 pairs); then the forge files
+# lean_rank/scripts/QF78Forge.lean (12 forged claims), QF78RowsForge.lean (83) and QF78CensusForge.lean (3), each claim
+# refused.
+#
+# Why its own workflow: the glob `LeanRank.+` of lean_rank/lakefile.toml makes QF78 part of the default targets, so a
+# plain `lake build` in the existing `rank` jobs would build it too, which they cannot afford (about 11 h of module
+# time). Also, their axiom checks read `glob.glob('LeanRank/*.lean')` (not recursive): QF78's answered #print axioms
+# lines would count as "answered but not in the sources" and fail them. So, since 0.9.1, the `rank` jobs of ci.yml and
+# lean-ci.yml build the default targets except LeanRank.QF78.* (MagicSquareOfSquares and every module of
+# lean_rank/LeanRank/ outside QF78/; their axiom checks see exactly the lines they saw before): in ci.yml a step before
+# lean-action computes that list and passes it to lean-action's `build-args` (so the build keeps lean-action's
+# 150-minute limit; REV-LR78's M3), and the next step builds the same list again (a replay); in lean-ci.yml, in full
+# mode, the same list replaces the default targets. If a later tree makes those axiom checks recursive
+# (`LeanRank/**/*.lean`), they must skip LeanRank/QF78/ instead.
+#
+# Time and memory, measured on the owner's Mac (rhreplay container in a 10 GiB VM on a 16 GB host that compresses and
+# swaps; one Lean process at a time; Lean v4.36.0; the "Built ... (Ns)" lines of LR78's build logs, which are not in
+# this repository; REV-LR78 recomputed the figures from them): 295 of the 320 QF78 modules measured, 10.8 h of module
+# time, + ~0.5 h not separately measured (C624_407 ~26 min; the framework modules a few minutes). The modules of a
+# class import each other in a chain, so a class builds one module at a time: C673_239 2.6 h (its pair chunks are of
+# the older drop layout), C967_881 2.3 h, C911_391 0.8 h, C713_216 0.7 h, every other class under 0.5 h. Greedy
+# schedule of the measured modules on T parallel processes: T=3 3.6 h, T=4 2.7 h (bounded below by C673_239's 2.6 h).
+# GitHub's runner is not measured and may be slower per process than the Mac, so the batch is split in two parts:
+#   large: Rows7, Rows8 (classes 952_495, 600_481, 168_95, 624_407, 673_239, 911_391, 967_881): ~6.9 h of module
+#          time, chains up to 2.6 h; with 3 processes ~2.6-2.8 h at the Mac's speed;
+#   rest:  Controls, Rows1-Rows6, Rows9-Rows11 (the other 29 classes): ~4.4 h of module time, ~1.5 h with 3 processes;
+# then a job `census` (after both) that takes their QF78 build outputs (artifacts, one day), builds Census (seconds),
+# checks every QF78 `#print axioms` line and runs the three forge files. One job building everything (targets Census
+# and Controls, LEAN_NUM_THREADS 3-4) is the simpler variant if GitHub's runner is not slower than the Mac.
+# The hand-off (REV-LR78, M4): the job census does not ask Lake whether the parts' QF78 modules are up to date. Lake
+# v4.36.0 replays a module only if its .olean, .ilean and .c exist and its saved trace matches, and that trace mixes in
+# the content hashes of the module's imports' .olean files (Lake's Build/Module.lean), so the .olean files of the
+# framework modules, which both parts build, would have to be byte-identical across the two runners (never tested);
+# otherwise Lake would rebuild QF78 there for hours. Instead each part uploads its .olean files
+# (lean_rank/.lake/build/lib/lean/LeanRank/QF78/); the job census checks that every QF78 module but Census has one (it
+# stops in seconds otherwise), builds with Lake only the modules outside QF78 that QF78 and the forge files import (from
+# the cache: replayed), and compiles Census itself with `lake env lean` and the lakefile's options, writing Census.olean
+# (QF78CensusForge.lean imports it), the way the forge files are run. Nothing of QF78 is rebuilt there; each part has
+# already checked the print-axioms lines of the modules it built, and the census job checks those of Census.
+# Memory per Lean process was not measured (the harness has no /usr/bin/time); every module built with one process in
+# the 10 GiB VM; kernel checks are chunked (most chunk theorems 1-60 s). The first run's time_v.txt and mem.txt measure
+# both on GitHub. Job timeout 350 min (GitHub's limit is 360). If `large` is too slow: regenerate C673_239 in the block
+# layout (LR78's generator with BLK=673_239; its chain would drop to ~1.4 h by the measured costs; not built), or give
+# C673_239 and C967_881 their own matrix entries (REV-LR78, M4).
+name: qf78
+# When (INT33): on every push to a branch lean-ci/** (as lean-ci.yml; no path filter, so a new branch pushed at an old
+# commit runs too), on tags, on pull requests that touch Lean or this file, by hand, and on pushes to main whose commit
+# message contains [full ci] (as ci.yml's long jobs); a push to main without it shows both jobs as skipped.
+on:
+  push:
+    branches: [main, 'lean-ci/**']
+    tags: ['v*']
+  pull_request:
+    paths: ['lean_rank/**', 'MagicSquareOfSquares/**', '.github/workflows/qf78.yml']
+  workflow_dispatch:
+
+concurrency:
+  group: qf78-${{ github.ref }}
+  # a newer push cancels the older run on lean-ci/** branches and pull requests; on main and on tags it waits
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' && !startsWith(github.ref, 'refs/tags/') }}
+
+permissions:
+  contents: read
+
+jobs:
+  qf78:
+    if: github.event_name != 'push' || github.ref != 'refs/heads/main' || contains(github.event.head_commit.message, '[full ci]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - part: large
+            targets: LeanRank.QF78.Rows7 LeanRank.QF78.Rows8
+          - part: rest
+            targets: >-
+              LeanRank.QF78.Controls LeanRank.QF78.Rows1 LeanRank.QF78.Rows2 LeanRank.QF78.Rows3 LeanRank.QF78.Rows4
+              LeanRank.QF78.Rows5 LeanRank.QF78.Rows6 LeanRank.QF78.Rows9 LeanRank.QF78.Rows10 LeanRank.QF78.Rows11
+    env:
+      LEAN_CI_THREADS: '3'
+      TARGETS: ${{ matrix.targets }}
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - name: Logs
+        shell: bash
+        run: |
+          mkdir -p ci-logs; : > ci-logs/hard.txt
+          git log -1 --format='%H %s' > ci-logs/commit.txt
+          echo "job start $(date -u +%FT%TZ), part ${{ matrix.part }}" > ci-logs/timing.txt
+      # the same cache as the rank job (restore only, the key lean-action uses for lake-package-directory lean_rank)
+      - uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25 # v5, the commit lean-action pins; restore only
+        id: cache
+        with:
+          path: lean_rank/.lake
+          key: lake-${{ runner.os }}-${{ runner.arch}}-${{ hashFiles(format('{0}/lean-toolchain', 'lean_rank')) }}-${{ hashFiles(format('{0}/lake-manifest.json', 'lean_rank')) }}-${{ github.sha }}
+          restore-keys: lake-${{ runner.os }}-${{ runner.arch}}-${{ hashFiles(format('{0}/lean-toolchain', 'lean_rank')) }}-${{ hashFiles(format('{0}/lake-manifest.json', 'lean_rank')) }}
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+        with:
+          lake-package-directory: lean_rank
+          build: false
+          test: false
+          lint: false
+          use-github-cache: false
+      - name: Sources of QF78 (no sorry, native_decide, axiom or unsafe declaration; first line says AI-written); the two parts together reach every QF78 module
+        shell: bash
+        working-directory: lean_rank
+        run: |
+          L=$GITHUB_WORKSPACE/ci-logs
+          if grep -nE '\bsorry\b|native_decide|^\s*(private\s+)?axiom\s|\bunsafe\b|implemented_by|extern' LeanRank/QF78/*.lean scripts/QF78*.lean; then
+            echo "QF78 sources: sorry / native_decide / axiom / unsafe / implemented_by / extern" | tee -a $L/hard.txt; exit 1; fi
+          for f in LeanRank/QF78/*.lean scripts/QF78*.lean; do head -1 "$f" | grep -q 'Written by an AI model' || { echo "$f: first line" | tee -a $L/hard.txt; exit 1; }; done
+          # every QF78 module but Census (which the job census compiles) is imported by a target of one of the two parts
+          # (the static list of both parts, in each job)
+          python3 - LeanRank.QF78.Rows7 LeanRank.QF78.Rows8 LeanRank.QF78.Controls LeanRank.QF78.Rows1 LeanRank.QF78.Rows2 \
+            LeanRank.QF78.Rows3 LeanRank.QF78.Rows4 LeanRank.QF78.Rows5 LeanRank.QF78.Rows6 LeanRank.QF78.Rows9 \
+            LeanRank.QF78.Rows10 LeanRank.QF78.Rows11 > $L/reach.txt <<'PY' || { cat $L/reach.txt | tee -a $L/hard.txt; exit 1; }
+          import glob, re, sys
+          mods = {f[:-5].replace('/', '.') for f in glob.glob('LeanRank/QF78/*.lean')} - {'LeanRank.QF78.Census'}
+          todo, seen = list(sys.argv[1:]), set()
+          while todo:
+              m = todo.pop()
+              if m in seen or m not in mods: continue
+              seen.add(m)
+              todo += re.findall(r'^import (\S+)', open(m.replace('.', '/') + '.lean').read(), re.M)
+          print(len(mods), 'QF78 modules besides Census,', len(seen), 'reached from the targets of both parts')
+          for m in sorted(mods - seen): print('not built by either part:', m)
+          sys.exit(1 if mods - seen else 0)
+          PY
+      - name: lake build of this part's targets; every print-axioms line of the QF78 modules it builds answered, standard axioms only
+        id: build
+        shell: bash
+        working-directory: lean_rank
+        timeout-minutes: 330
+        run: |
+          L=$GITHUB_WORKSPACE/ci-logs
+          lake --version > $L/lakever.txt
+          grep -q 'Lean version 4.36.0' $L/lakever.txt || { echo "not Lean 4.36.0: $(cat $L/lakever.txt)" >> $L/hard.txt; exit 1; }
+          echo "runner: $(nproc) cores, $(awk '/^MemTotal:/{printf "%d MB", $2/1024}' /proc/meminfo) memory, $(awk '/^SwapTotal:/{printf "%d MB", $2/1024}' /proc/meminfo) swap; LEAN_NUM_THREADS=$LEAN_CI_THREADS; cache: ${MATCHED:-none restored}" >> $L/timing.txt
+          ECHO=1 bash "$GITHUB_WORKSPACE/scripts/checks/ci_memlog.sh" loop $L/mem.txt & MEM=$!
+          export LEAN_NUM_THREADS=$LEAN_CI_THREADS
+          read -r -a T <<< "$TARGETS"
+          s=$(date +%s)
+          if /usr/bin/time -v -o $L/time_v.txt lake build "${T[@]}" > $L/build.txt 2>&1; then rc=0; else rc=$?; fi
+          echo "lake build ${T[*]}: exit $rc, $(( $(date +%s) - s )) s" >> $L/timing.txt
+          kill $MEM 2>/dev/null || true
+          bash "$GITHUB_WORKSPACE/scripts/checks/ci_memlog.sh" summary $L/mem.txt > $L/mem_peak.txt || true
+          cat $L/mem_peak.txt >> $L/timing.txt
+          grep -E 'Maximum resident|Elapsed|Exit status' $L/time_v.txt >> $L/timing.txt || true
+          grep -o 'Built LeanRank\.QF78\.[A-Za-z0-9_]* ([0-9.]*s)' $L/build.txt | sort -t'(' -k2 -rn > $L/module_times.txt || true
+          tail -n 3 $L/build.txt
+          [ $rc = 0 ] || { echo "lake build failed: exit $rc (build.txt)" >> $L/hard.txt; exit $rc; }
+          # every `#print axioms` line of the QF78 modules reached from this part's targets (file and line) is answered in
+          # the build log with a subset of propext, Classical.choice, Quot.sound; no sorry
+          python3 - "$L/build.txt" "${T[@]}" > $L/axioms.txt <<'PY' || { cat $L/axioms.txt | tee -a $L/hard.txt; exit 1; }
+          import glob, re, sys
+          ok = {'propext', 'Classical.choice', 'Quot.sound'}
+          build = open(sys.argv[1]).read()
+          mods = {f[:-5].replace('/', '.') for f in glob.glob('LeanRank/QF78/*.lean')}
+          todo, seen = list(sys.argv[2:]), set()
+          while todo:
+              m = todo.pop()
+              if m in seen or m not in mods: continue
+              seen.add(m)
+              todo += re.findall(r'^import (\S+)', open(m.replace('.', '/') + '.lean').read(), re.M)
+          files = [m.replace('.', '/') + '.lean' for m in seen]
+          src = {(f, i + 1) for f in files for i, l in enumerate(open(f).read().split('\n')) if l.startswith('#print axioms ')}
+          pat = re.compile(r"^info: (\S+?):(\d+):\d+: '.*?' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)", re.M)
+          got, bad = set(), []
+          for m in pat.finditer(build):
+              if not m.group(1).startswith('LeanRank/QF78/'): continue
+              got.add((m.group(1), int(m.group(2))))
+              if m.group(3) is not None and not {a.strip() for a in m.group(3).split(',')} <= ok:
+                  bad.append(m.group(0))
+          sorry = 'sorryAx' in build or "declaration uses 'sorry'" in build or 'declaration uses `sorry`' in build
+          print(len(files), 'QF78 modules in this part,', len(src), 'print-axioms lines;', len(got), 'answered by lake build;', len(bad), 'with a non-standard axiom')
+          for b in bad: print('non-standard:', b[:300])
+          if sorry: print('sorry in the build log')
+          for x in sorted(src - got)[:20]: print('not answered:', x)
+          for x in sorted(got - src)[:20]: print('answered but not in this part:', x)
+          sys.exit(1 if bad or sorry or got != src else 0)
+          PY
+          cat $L/axioms.txt
+        env:
+          MATCHED: ${{ steps.cache.outputs.cache-matched-key }}
+      - name: This part's QF78 build outputs, for the job census
+        if: steps.build.outcome == 'success'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: qf78-build-${{ matrix.part }}
+          path: lean_rank/.lake/build/lib/lean/LeanRank/QF78/
+          retention-days: 1
+          # 0.9.1 (INT34, REF091F's F20): a missing hand-off fails here, in the part that made it; the path runs through the
+          # hidden folder .lake, so hidden files are included explicitly (harmless if the default already includes them)
+          if-no-files-found: error
+          include-hidden-files: true
+      - name: Job summary
+        if: always()
+        shell: bash
+        run: |
+          { echo "## qf78 (${{ matrix.part }})"; cat ci-logs/timing.txt ci-logs/axioms.txt ci-logs/hard.txt 2>/dev/null; } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: logs-qf78-${{ matrix.part }}
+          path: ci-logs/
+
+  census:
+    needs: qf78
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      LEAN_CI_THREADS: '3'
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - name: Logs
+        shell: bash
+        run: |
+          mkdir -p ci-logs; : > ci-logs/hard.txt
+          git log -1 --format='%H %s' > ci-logs/commit.txt
+          echo "job start $(date -u +%FT%TZ), census" > ci-logs/timing.txt
+      - uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25 # v5, the commit lean-action pins; restore only
+        id: cache
+        with:
+          path: lean_rank/.lake
+          key: lake-${{ runner.os }}-${{ runner.arch}}-${{ hashFiles(format('{0}/lean-toolchain', 'lean_rank')) }}-${{ hashFiles(format('{0}/lake-manifest.json', 'lean_rank')) }}-${{ github.sha }}
+          restore-keys: lake-${{ runner.os }}-${{ runner.arch}}-${{ hashFiles(format('{0}/lean-toolchain', 'lean_rank')) }}-${{ hashFiles(format('{0}/lake-manifest.json', 'lean_rank')) }}
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+        with:
+          lake-package-directory: lean_rank
+          build: false
+          test: false
+          lint: false
+          use-github-cache: false
+      # pin as the repository pins its actions (v7.0.0, the release that reads upload-artifact v7's artifacts; REV-LR78
+      # checked with git ls-remote that 37930b1c... is the commit of the tags v7 and v7.0.0)
+      - uses: actions/download-artifact@37930b1c2abaa49bbe596cd826c3c89aef350131 # v7.0.0
+        with:
+          pattern: qf78-build-*
+          merge-multiple: true
+          path: lean_rank/.lake/build/lib/lean/LeanRank/QF78/
+      - name: The parts' outputs hold an .olean for every QF78 module but Census (and none for Census)
+        shell: bash
+        working-directory: lean_rank
+        run: |
+          L=$GITHUB_WORKSPACE/ci-logs; O=.lake/build/lib/lean/LeanRank/QF78; n=0
+          for f in LeanRank/QF78/*.lean; do
+            m=$(basename "$f" .lean)
+            [ "$m" = Census ] && continue
+            [ -s "$O/$m.olean" ] || { echo "no .olean from the parts for LeanRank.QF78.$m" | tee -a $L/hard.txt; n=$((n + 1)); }
+          done
+          [ ! -e "$O/Census.olean" ] || { echo "the parts' outputs hold a Census.olean" | tee -a $L/hard.txt; n=$((n + 1)); }
+          echo "$(ls $O/*.olean 2>/dev/null | wc -l) .olean files from the parts; $n missing or unexpected" | tee -a $L/timing.txt
+          [ $n = 0 ]
+      - name: Census compiled against the parts' modules (Lake builds only the imports outside QF78); its print-axioms lines answered, standard axioms only
+        id: build
+        shell: bash
+        working-directory: lean_rank
+        timeout-minutes: 100
+        run: |
+          L=$GITHUB_WORKSPACE/ci-logs; O=.lake/build/lib/lean/LeanRank/QF78
+          lake --version > $L/lakever.txt
+          grep -q 'Lean version 4.36.0' $L/lakever.txt || { echo "not Lean 4.36.0: $(cat $L/lakever.txt)" >> $L/hard.txt; exit 1; }
+          echo "runner: $(nproc) cores, $(awk '/^MemTotal:/{printf "%d MB", $2/1024}' /proc/meminfo) memory; LEAN_NUM_THREADS=$LEAN_CI_THREADS; cache: ${MATCHED:-none restored}" >> $L/timing.txt
+          export LEAN_NUM_THREADS=$LEAN_CI_THREADS
+          # the modules outside QF78 that the QF78 modules and the forge files import (from the cache, replayed; never a
+          # QF78 module: none of them imports QF78)
+          mapfile -t D < <(sed -n 's/^import \([A-Za-z][A-Za-z0-9_.]*\)[[:space:]]*$/\1/p' LeanRank/QF78/*.lean scripts/QF78*.lean | grep -v '^LeanRank\.QF78\.' | sort -u)
+          echo "imports outside QF78: ${D[*]}" >> $L/timing.txt
+          s=$(date +%s)
+          if lake build "${D[@]}" > $L/build_deps.txt 2>&1; then rc=0; else rc=$?; fi
+          echo "lake build of the imports outside QF78: exit $rc, $(( $(date +%s) - s )) s" >> $L/timing.txt
+          tail -n 3 $L/build_deps.txt
+          [ $rc = 0 ] || { echo "lake build of the imports outside QF78 failed: exit $rc (build_deps.txt)" >> $L/hard.txt; exit $rc; }
+          ! grep -q 'LeanRank\.QF78\.' $L/build_deps.txt || { echo "a QF78 module was built with the imports (build_deps.txt)" >> $L/hard.txt; exit 1; }
+          # Census itself, as lake would compile it (the lakefile's leanOptions; module name from the root lean_rank/),
+          # against the .olean files of the parts; it writes Census.olean and Census.ilean
+          s=$(date +%s)
+          if lake env lean -DautoImplicit=false -DrelaxedAutoImplicit=false -R . -o $O/Census.olean -i $O/Census.ilean LeanRank/QF78/Census.lean > $L/census.txt 2>&1; then rc=0; else rc=$?; fi
+          echo "lake env lean LeanRank/QF78/Census.lean: exit $rc, $(( $(date +%s) - s )) s" >> $L/timing.txt
+          tail -n 12 $L/census.txt
+          [ $rc = 0 ] || { echo "LeanRank/QF78/Census.lean failed: exit $rc (census.txt)" >> $L/hard.txt; exit $rc; }
+          # every `#print axioms` line of Census.lean is answered, with a subset of propext, Classical.choice, Quot.sound;
+          # no error, no sorry (`lean` prints the answers without a position: 'NAME' depends on axioms: [...])
+          python3 - LeanRank/QF78/Census.lean $L/census.txt > $L/axioms.txt <<'PY' || { cat $L/axioms.txt | tee -a $L/hard.txt; exit 1; }
+          import re, sys
+          ok = {'propext', 'Classical.choice', 'Quot.sound'}
+          src = {l.split()[2] for l in open(sys.argv[1]).read().split('\n') if l.startswith('#print axioms ')}
+          out = open(sys.argv[2]).read()
+          pat = re.compile(r"^'(\S+?)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)", re.M)
+          got, bad = set(), []
+          for m in pat.finditer(out):
+              got.add(m.group(1))
+              if m.group(2) is not None and not {a.strip() for a in m.group(2).split(',')} <= ok:
+                  bad.append(m.group(0))
+          errors = re.findall(r'^\S+:\d+:\d+: error', out, re.M)
+          sorry = 'sorryAx' in out or "declaration uses 'sorry'" in out or 'declaration uses `sorry`' in out
+          print('Census.lean:', len(src), 'print-axioms lines;', len(got & src), 'answered;', len(bad), 'with a non-standard axiom;', len(errors), 'errors')
+          for b in bad: print('non-standard:', b[:300])
+          if sorry: print('sorry in the output')
+          for x in sorted(src - got): print('not answered:', x)
+          for x in sorted(got - src): print('answered but not printed by Census.lean:', x)
+          sys.exit(1 if bad or sorry or errors or got != src or len(src) == 0 else 0)
+          PY
+          cat $L/axioms.txt
+        env:
+          MATCHED: ${{ steps.cache.outputs.cache-matched-key }}
+      - name: Forged claims refused, each at its own claim (QF78Forge 12, QF78RowsForge 83, QF78CensusForge 3), no other error
+        if: steps.build.outcome == 'success'
+        shell: bash
+        working-directory: lean_rank
+        run: |
+          L=$GITHUB_WORKSPACE/ci-logs
+          for f in QF78Forge:12 QF78RowsForge:83 QF78CensusForge:3; do
+            n=${f#*:}; f=${f%:*}
+            if lake env lean scripts/$f.lean > $L/$f.txt 2>&1; then echo "$f: forged claims accepted" | tee -a $L/hard.txt; exit 1; fi
+            ! grep -qE "unknown (identifier|constant|namespace|tactic)|[Uu]nknown (identifier|constant)|deep recursion|maximum recursion|deterministic\) timeout|unexpected token|[Aa]mbiguous|failed to synthesize|function expected|object file .* does not exist" $L/$f.txt \
+              || { echo "$f: an error that is not a refusal" | tee -a $L/hard.txt; exit 1; }
+            # the claims are the blocks that start at a line `-- F...`; each error must fall in a claim, one error per claim
+            python3 - scripts/$f.lean $L/$f.txt $n <<'PY' || { echo "$f: not one refusal per claim" | tee -a $L/hard.txt; exit 1; }
+          import re, sys
+          src = open(sys.argv[1]).read().split('\n'); out = open(sys.argv[2]).read(); n = int(sys.argv[3])
+          starts = [i + 1 for i, l in enumerate(src) if l.startswith('-- F')] + [len(src) + 1]
+          errs = [int(m.group(1)) for m in re.finditer(r'^\S*' + re.escape(sys.argv[1].split('/')[-1]) + r':(\d+):\d+: error', out, re.M)]
+          hit = [sum(1 for e in errs if a <= e < b) for a, b in zip(starts, starts[1:])]
+          print(len(starts) - 1, 'claims,', len(errs), 'errors, claims with exactly one error:', hit.count(1))
+          sys.exit(0 if len(starts) - 1 == n and len(errs) == n and hit.count(1) == n else 1)
+          PY
+          done
+      - name: Job summary
+        if: always()
+        shell: bash
+        run: |
+          { echo "## qf78 census"; cat ci-logs/timing.txt ci-logs/axioms.txt ci-logs/hard.txt 2>/dev/null; } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: logs-qf78-census
+          path: ci-logs/

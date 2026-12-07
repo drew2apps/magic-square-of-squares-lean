@@ -1,4 +1,4 @@
-Written by an AI model (i21, run 21, release 0.8.4), not read by a person.
+Written with Claude (an AI model) for this project (agent i21, run 21, release 0.8.4).
 
 # `ref20a_singular/`: 7 of g1c's 39 quintic classes settled without Magma (REF20A's programs)
 

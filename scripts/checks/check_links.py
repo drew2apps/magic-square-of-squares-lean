@@ -4,7 +4,7 @@
 The links check: (1) every relative Markdown link `[text](target)` in a Markdown file of the tree resolves to a file
 or folder of the tree (links to web pages and to anchors in the same file are not checked; text in fenced code is
 skipped; `reviews/` is skipped, except `reviews/checks/`, the reviewers' folders (`experiments/referee_*/` until release
-0.9.0): the reports are records and quote old text); (2) `MAP.md` names every Lean file of
+0.9.0): the reports are records and quote old text); (2) `docs/MAP.md` names every Lean file of
 `MagicSquareOfSquares/` and `lean_rank/LeanRank/` (as `` `Name` ``), every file of `docs/` (by its path), and every
 folder of `experiments/` and every folder inside one of them (since release 0.9.0, when `experiments/` became topic
 folders; until then: every folder of `experiments/` and of `experiments/research-pairing/`) (as `` `name/` ``); (3) (run 18, after review REF18:
@@ -44,6 +44,50 @@ def md_files(root):
                 yield os.path.relpath(os.path.join(dp, f), root)
 
 
+# 0.9.1 (POL, after POLINV's draft for 1.0.0): records keep their bytes. A link of a record (history/, reviews/checks/,
+# CHANGES.md) that no longer resolves is accepted if it resolves through the redirect table history/MOVED_IN_0.9.1.tsv:
+# read from the record's old place (a record that moved), or to a target that moved. Such links are counted and
+# reported, not failed.
+REDIRECT_TABLE = os.path.join('history', 'MOVED_IN_0.9.1.tsv')
+REDIRECTED = []
+_TABLES = {}
+
+
+def _tables(root):
+    if root not in _TABLES:
+        fwd, rev = {}, {}
+        t = os.path.join(root, REDIRECT_TABLE)
+        if os.path.exists(t):
+            for line in open(t, encoding='utf-8'):
+                if line.startswith('#') or line.startswith('old_path\t') or not line.strip():
+                    continue
+                f = line.rstrip('\n').split('\t')
+                if len(f) >= 2:
+                    fwd[f[0]] = f[1]
+                    rev[f[1]] = f[0]
+        _TABLES[root] = (fwd, rev)
+    return _TABLES[root]
+
+
+def redirected(root, rel, path):
+    rel = rel.replace(os.sep, '/')
+    if not (rel.startswith(('history/', 'reviews/checks/')) or rel == 'CHANGES.md'):
+        return False
+    fwd, rev = _tables(root)
+    for base in (rel, rev.get(rel, rel)):
+        tgt = os.path.normpath(os.path.join(os.path.dirname(base), path)).replace(os.sep, '/').rstrip('/')
+        if os.path.exists(os.path.join(root, tgt)):
+            return True
+        if tgt in fwd and os.path.exists(os.path.join(root, fwd[tgt])):
+            return True
+        pre = [(o, n) for o, n in fwd.items() if o.startswith(tgt + '/')]
+        if pre:  # a folder: its files moved under one new folder
+            o, n = pre[0]
+            if os.path.isdir(os.path.join(root, n[:len(n) - (len(o) - len(tgt))])):
+                return True
+    return False
+
+
 def broken_links(root, rel, text):
     out = []
     text = re.sub(r'```.*?```', lambda m: '\n' * m.group(0).count('\n'), text, flags=re.S)
@@ -56,12 +100,15 @@ def broken_links(root, rel, text):
             if not path or not re.search(r'[A-Za-z0-9_./-]', path) or re.fullmatch(r'[^/.]*[^\x00-\x7f][^/.]*', path):
                 continue  # mathematics such as ](ℚ_p) is not a link
             if not os.path.exists(os.path.normpath(os.path.join(root, os.path.dirname(rel), path))):
+                if redirected(root, rel, path):
+                    REDIRECTED.append(f'{rel}:{n}: {t}')
+                    continue
                 out.append(f'{rel}:{n}: {t}')
     return out
 
 
 DELIM = re.compile(r'^\s*\|?\s*:?-+:?\s*(\|\s*:?-+:?\s*)*\|?\s*$')
-# the research session's deliveries, at their places since release 0.9.0 (docs/MOVED_IN_0.9.0.md)
+# the research session's deliveries, at their places since release 0.9.0 (history/MOVED_IN_0.9.0.md)
 RECORDS = (
     'reviews/checks/',
     'experiments/census/nine_ratios_sheets/',
@@ -118,11 +165,15 @@ RECORDS = (
     'experiments/seven_squares/side_chabauty/',
     'experiments/seven_squares/review_fixes_rounds_12_13/',
     'experiments/local_laws_and_pairings/pairing_formula/',
-    'experiments/archive/research_session_rounds/',
+    'history/sessions/research_session_rounds/',
     # 0.9.0 (PROMO): the tier-promotion writer w2's FIXES.md, copied unedited and pinned by its folder's SHA256SUMS
     # (one table row has `4 | mn` in a code span)
     'experiments/fibre_arithmetic_and_selmer/selmer_e08/e08_selmer/tier_c_w2/FIXES.md',
     'experiments/fibre_arithmetic_and_selmer/selmer_e08/parity_barrier/tier_c_w2/FIXES.md',
+    # 0.9.1 (INT31): three notes of the forced-class research whose tables have pipes in their formulas (reported, not edited)
+    'experiments/fibre_arithmetic_and_selmer/forced_class/limits/R33.md',
+    'experiments/fibre_arithmetic_and_selmer/forced_class/limits/STRUCTURE.md',
+    'experiments/fibre_arithmetic_and_selmer/forced_class/sign_laws/LAWS.md',
 )
 
 
@@ -182,7 +233,7 @@ def map_missing(root, map_text):
 
 def read_map(root):
     try:
-        with open(os.path.join(root, 'MAP.md'), encoding='utf-8') as f:
+        with open(os.path.join(root, 'docs/MAP.md'), encoding='utf-8') as f:
             return f.read()
     except OSError:
         return None
@@ -207,9 +258,9 @@ def run(root, extra_md=None, map_text=None, records=None):
     if map_text is None:
         map_text = read_map(root)
     if map_text is None:
-        fails.append('MAP.md missing')
+        fails.append('docs/MAP.md missing')
     else:
-        fails += ['not in MAP.md: ' + m for m in map_missing(root, map_text)]
+        fails += ['not in docs/MAP.md: ' + m for m in map_missing(root, map_text)]
     return fails, n
 
 
@@ -223,6 +274,8 @@ def main(argv):
         print('FAIL', f)
     print(f'tables: {len(records)} malformed rows in records kept as delivered (the research session\'s folders, '
           f'reviews/checks/: RECORDS), reported, not edited')
+    print(f'redirected: {len(set(REDIRECTED))} links of records (history/, reviews/checks/, CHANGES.md) resolve only through '
+          f'{REDIRECT_TABLE} (moved in 0.9.1), reported, not edited')
     # negative tests
     mp = read_map(root) or ''
     neg = [run(root, extra_md=('README.md', 'see [x](docs/NO_SUCH_FILE.md)'))[0],
@@ -234,7 +287,7 @@ def main(argv):
     if fails or refused != len(neg):
         print(f'check_links: FAILED ({len(fails)} failures in {n} Markdown files)')
         return 1
-    print(f'check_links: OK ({n} Markdown files outside reviews/ or in reviews/checks/, every relative link resolves; MAP.md names every '
+    print(f'check_links: OK ({n} Markdown files outside reviews/ or in reviews/checks/, every relative link resolves; docs/MAP.md names every '
           f'Lean file, docs file, experiments folder and folder of a topic folder; every table row outside the records has its header\'s cells)')
     return 0
 

@@ -35,7 +35,7 @@ are.
   `38428759f4ab21216b3de0ba14f8f474f8eff3c3625fdbc3241a94eda8ea24d3`); the integrator appended 2 lines, for
   `ITEM_REPORT.md` and `FIXES.md`. This README is not listed. `sha256sum -c SHA256SUMS` passes.
 - The files name the paths of release 0.8.5 (`experiments/selmer_e08/` is now
-  `experiments/fibre_arithmetic_and_selmer/selmer_e08/`): read them with `docs/MOVED_IN_0.9.0.md`. The proof is
+  `experiments/fibre_arithmetic_and_selmer/selmer_e08/`): read them with `history/MOVED_IN_0.9.0.md`. The proof is
   `PROOF.md` here (the name `LOWER_BOUNDS_PROOF.md` that `ITEM_REPORT.md` proposes was not used). The other files of
   `../` (`fam4.py`, `gt.gp`, …) are the Selmer session's, tier D.
 - Review trail: `reviews/tier_promotions_0.9.0/r1/` (review r1: holds, with gaps) and

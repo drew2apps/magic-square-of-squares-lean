@@ -1,6 +1,6 @@
 > Integrator's note (I16a, run 16): this is X8's report, copied from the conductor's folder with review z45's replacement texts applied (Theorem B's prior art, Najman, the Hypothesis-H line, Theorem P's further checks, Theorem U′'s wording, the final paragraph). Paths `<workspace>/x8/` are this folder; the scripts' `sys.path` lines were changed to paths relative to the file. Written by an AI model, not read by a person.
 
-Written by an AI model (X8), not read by a person.
+Written with Claude (an AI model) for this project (agent X8).
 
 # X8 report — exceptional locus, uniform subfamily
 

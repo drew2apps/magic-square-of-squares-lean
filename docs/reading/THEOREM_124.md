@@ -24,7 +24,7 @@ primitive in the corollary, and is in the theorem ("no common factor").
 statement with its own proof, by a different method (a factor table of `2^n ± 1`); checking it checks that method,
 not a new fact. Prior art: the two-prime case for all exponents was claimed earlier, with another written proof, in
 the AI-generated, unrefereed archive github.com/uwe-schwarz/magic-squares-of-squares (20 August 2026 by its git
-log); `NOVELTY.md`, row NSQ-05 and section 5.
+log); `docs/NOVELTY.md`, row NSQ-05 and section 5.
 
 ## What a computer did, and what is left to the reader
 

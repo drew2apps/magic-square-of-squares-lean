@@ -1,9 +1,9 @@
-Written by an AI model (i21, run 21, release 0.8.4), not read by a person.
+Written with Claude (an AI model) for this project (agent i21, run 21, release 0.8.4).
 
 # `two_descent_triage/`: can a 2-descent move a computation-only closure to Lean? (K12's triage, REFK12's exact bounds)
 
 **Tier D (computed / experimental)** (`LEDGER.md`, "Tiers"). Not counted; it changes no closure and no count (425
-listed, 425 closed, 0 open; 233 with a Lean proof, 192 on computations only). No person has read any of it. Until
+listed, 425 closed, 0 open; 293 with a Lean proof, 132 on computations only since release 0.9.1; 233 / 192 before). No person has read any of it. Until
 release 0.8.4 these programs were outside the repository (`LEDGER.md`, the row of K12's checker, said so); i21 copied
 them here and reran the cheap steps.
 
@@ -27,8 +27,8 @@ Build agent K12 (run 18) wrote a Lean checker for full 2-descents over `ℚ × �
   exact square test, so a lower bound), `refk12/full2.py` (complete 2-descent over `ℚ × ℚ` on the curves with full
   2-torsion), on 771 curves (`refk12/triage_all.tsv`); on the 772nd (`a = −709289630404`, `b = 20882706457600000000`)
   explicit everywhere-local witnesses, `refk12/lift_witness.py`, `refk12/lift_witness_709.txt`, give `dim Sel² ≥ 3 > 1`.
-  So **none of the 78 rank-0 computation-only closures moves to Lean through such a 2-descent**; the split stays 233 /
-  192. Scope (REFK12's correction of K12's wording): curves of the classes of the 12 curves of the pair and the 4
+  So **none of the 78 rank-0 computation-only closures moves to Lean through such a 2-descent**; the split stayed 233 /
+  192 (since release 0.9.1, 60 of the 78 are in Lean by 4-descents, `lean_rank/LeanRank/QF78/`; `LEDGER.md`). Scope (REFK12's correction of K12's wording): curves of the classes of the 12 curves of the pair and the 4
   full-2-torsion curves of the partner; REFK12's PARI screen of the partner's other 8 curves (`refk12/partner_check.*`)
   finds none either; other quotient curves, 3-descents, Cassels–Tate pairings and second descents are not covered;
   the other 114 computation-only closures (Demjanenko–Manin, four points) were not triaged.

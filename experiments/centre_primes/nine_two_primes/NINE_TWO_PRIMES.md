@@ -1,6 +1,6 @@
 # Nine squares, two primes: the centre root is not `p^k q^l` with `k, l ≤ 124`
 
-Written by an AI model (N9), not read by a person. Run 14, 28 November 2026. Reviewed by a separate AI agent (z33,
+Written with Claude (an AI model) for this project (agent N9). Run 14, 28 November 2026. Reviewed by a separate AI agent (z33,
 run 14): the proof holds; the table and the BB step were re-implemented independently (no FS2 filter, 23,522,304
 evaluations, none zero).
 "Proved" below means: written out here step by step, every computational step an exact-arithmetic script that I ran

@@ -2,32 +2,71 @@ Written with Claude (an AI model) for this project.
 
 # `experiments/seven_squares/`: seven squares: the hourglass
 
-Added in 0.9.0, when `experiments/` was regrouped by topic; the paths in this folder's notes and programs were updated to the new layout (the old paths: [docs/MOVED_IN_0.9.0.md](../../docs/MOVED_IN_0.9.0.md)). Labels used here (tiers, result names such as G1E or M3-12, agent and review ids such as z15 or REV25-A, run numbers) are explained in [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
+Added in 0.9.0, when `experiments/` was regrouped by topic; the paths in this folder's notes and programs were updated to the new layout (the old paths: [history/MOVED_IN_0.9.0.md](../../history/MOVED_IN_0.9.0.md)). Labels used here (tiers, result names such as G1E or M3-12, agent and review ids such as z15 or REV25-A, run numbers) are explained in [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
 The research session's and the long-running session's work on squares with seven square entries (the hourglass): two primes (`seven_hg5` in Lean), a fixed cofactor and a fixed prime power, cyclotomic and cone steps, Baker bounds, the residual after each round, side Chabauty, and the extended sweeps. Tiers C (written proofs) and D (computed), A for `seven_hg5`. Not counted in the census.
 
-| Folder | What (from its README) | Tier | Until 0.8.5 |
-|---|---|---|---|
-| [`few_centre_primes_search/`](few_centre_primes_search/README.md) | centres with one, two or three primes `≡ 1 (mod 4)` (long-running session, rounds 14, 15) | D (the searches), with written lemmas. | `experiments/l4-few-primes/` |
-| [`fixed_cofactor_sweeps_extended/`](fixed_cofactor_sweeps_extended/README.md) | the sweeps (HC1), (HC2) extended (long-running session, rounds 18 and 20) | D (computed, exact). | `experiments/l8-hc-extend/` |
-| [`hourglass_fixed_cofactor/`](hourglass_fixed_cofactor/README.md) | Theorem HC, seven squares with a fixed cofactor (research session, round 11) | C (Theorem HC) and D ((HC1)). | `experiments/research-pairing/hourglass_fixed_cofactor/` |
-| [`hourglass_fixed_cofactor_check/`](hourglass_fixed_cofactor_check/README.md) | the session's check of Theorem FC (round 11) | D when written (a record). | `experiments/research-pairing/hourglass_fixed_cofactor_check/` |
-| [`hourglass_fixed_prime_power/`](hourglass_fixed_prime_power/README.md) | the sweep (HC2) (research session, round 11) | D. | `experiments/research-pairing/hourglass_fixed_prime_power/` |
-| [`hourglass_four_forms/`](hourglass_four_forms/README.md) | the hourglass as four forms, a dead end (research session, round 11) | D. | `experiments/research-pairing/hourglass_four_forms/` |
-| [`hourglass_long_shots/`](hourglass_long_shots/README.md) | far-fetched routes for seven squares (research session, round 11) | C (the written proofs) and D (the counts). | `experiments/research-pairing/hourglass_long_shots/` |
-| [`review_fixes_rounds_12_13/`](review_fixes_rounds_12_13/README.md) | round 14's fixes to rounds 12–13b (run 16) | D. | `experiments/research-pairing/review_fixes_r12_r13/` |
-| [`seven_cone_crosscheck/`](seven_cone_crosscheck/README.md) | each cone family's curves through the other family's 2-descent program (run 16, research round 14) | D (a computation comparing two programs of the same session). | `experiments/research-pairing/seven_cone_crosscheck/` |
-| [`seven_cone_curves/`](seven_cone_curves/README.md) | the 28 cone supports left open, as curves (run 16, research round 14, sub-agent `conegeo`) | D (computed; 7H-G-2 and 7H-G-6 are written arguments). | `experiments/research-pairing/seven_cone_curves/` |
-| [`seven_cone_diagonal/`](seven_cone_diagonal/README.md) | the three diagonal cone supports of the seven-square residual (run 16, research round 14, sub-agent `conediag`) | D (MAP.md) | `experiments/research-pairing/seven_cone_diagonal/` |
-| [`seven_cone_residual/`](seven_cone_residual/README.md) | the seven-square residual for k, l ≤ 6 after round 14 (run 16) | D (computed), conditional on rounds 10–13b, X7 and the six closures. | `experiments/research-pairing/seven_cone_residual/` |
-| [`seven_cone_symmetric/`](seven_cone_symmetric/README.md) | the three symmetric cone supports of the seven-square residual (run 16, research round 14, sub-agent `conesym`) | D (computed), as `seven_cone_diagonal/`. | `experiments/research-pairing/seven_cone_symmetric/` |
-| [`seven_cyclotomic/`](seven_cyclotomic/README.md) | seven squares, cyclotomic statements (research session, round 12) | C (the statements) and D (the residual). | `experiments/research-pairing/seven_cyclotomic/` |
-| [`seven_goal_baker/`](seven_goal_baker/README.md) | bounds by linear forms in logarithms (research session, rounds 13, 13b) | C (7G-B5 conditional on a quoted input, tier E). | `experiments/research-pairing/seven_goal_baker/` |
-| [`seven_goal_cones/`](seven_goal_cones/README.md) | the cones of exponent ratios (research session, rounds 13, 13b) | C and D. | `experiments/research-pairing/seven_goal_cones/` |
-| [`seven_goal_eliminations/`](seven_goal_eliminations/README.md) | modular eliminations (research session, rounds 13, 13b) | C (the certificates) and D (the residual). | `experiments/research-pairing/seven_goal_eliminations/` |
-| [`seven_goal_modular/`](seven_goal_modular/README.md) | congruences modulo 8 (research session, rounds 13, 13b) | C. | `experiments/research-pairing/seven_goal_modular/` |
-| [`seven_goal_residual/`](seven_goal_residual/README.md) | the residual after rounds 13, 13b (research session) | D. | `experiments/research-pairing/seven_goal_residual/` |
-| [`seven_two_primes/`](seven_two_primes/README.md) | seven squares, two primes (research session, round 10) | C (the proofs), D (the counts); A for `seven_hg5`. | `experiments/research-pairing/seven_two_primes/` |
-| [`side_chabauty/`](side_chabauty/README.md) | the seven-square side supports with twist ±3 (run 16, agent X7) | D (MAP.md) | `experiments/research-pairing/x7_side_chabauty/` |
-| [`sunit_r2/`](sunit_r2/README.md) | Theorem S2, centre root `pq` (research session, round 8) | C. | `experiments/research-pairing/sunit_r2/` |
-| [`two_prime_supports/`](two_prime_supports/README.md) | the open supports of Theorem S2 (long-running session, round 16) | D (conditional). | `experiments/l7-two-prime-supports/` |
+<!-- results:begin -->
+
+## Results
+
+Generated by `scripts/tools/topic_tables.py` from [LEDGER.md](../../LEDGER.md), the tier authority, with the map `scripts/tools/topic_map.tsv`; do not edit by hand (`quick.sh` compares it). One row per LEDGER row of this topic, its label shortened; LEDGER gives the full statement, where the proof or computation is, and what it rests on. Tiers: A Lean kernel; B census closure by computation; C written proof checked by separate AI reviews, not yet peer-reviewed; D computed or experimental (or an AI-written proof resting on quoted theorems).
+
+| Result (LEDGER label) | Tier | LEDGER section |
+|---|---|---|
+| Lemma R1 in Lean: the root of the centre of a seven-square configuration, and of a 3×3 magic square of distinct squares, has two distinct prime … | A | Tier A |
+| Seven squares, two primes, bounded exponents, in Lean: no hourglass (seven distinct squares `c², c² ± a, c² ± b, c² ± (a + b)`) has a centre root … | A | Tier A |
+| Lemma R1: no seven-square configuration (`c² ± a`, `c² ± b`, `c² ± (a + b)` squares, `a, b, a + b ≠ 0`) when `c` has at most one prime factor … | C | Tier C |
+| Theorem S2 of research round 8: no seven-square configuration, hence no 3×3 magic square of nine distinct squares, has centre root `pq` (`p ≠ q` … | C | Tier C |
+| The first open case `e = p²q`, reduced: up to `σ ↔ σ̄` one support survives, `(2,1), (2,−1), (1,1)`; in the sign type `ε_a = ε_b`, … | C | Tier C |
+| Seven squares, two primes (research rounds 10 and 11; names after review z38, the old ones in parentheses): Lemmas HgA (A), HgB (B) (the first step … | C | Tier C |
+| Theorem HC (seven squares, a fixed cofactor; research round 11; Theorem FC there before review z37): let `M ≥ 1` have all its prime factors … | C | Tier C |
+| 7C-T, 7C-A, 7C-B and the reduction of 7C-P (seven squares, centre root `p^k q^l`, research round 12) | C | Tier C |
+| 7C-Q2: on the side supports with twist ±3, `∓ab·c·u·D·p^{2j}` is a fourth power modulo `σ`; a congruence sieve on `π` alone cannot prove emptiness | C | Tier C |
+| 7G-E-1, 7G-E-2 (seven squares, research rounds 13/13b): a modular certificate (`κ mod r ∉ Φ_r`, `r ≡ 3 (mod 4)` ⇒ no primitive integer solution of … | C | Tier C |
+| 7G-W (a)–(d), 7G-F; 7G-M-1, 7G-M-1a (mod 8: `μ ≡ 1 + e₁ + e₃`; 20 side sign patterns closed, `μ = +3` on the other 20; = X7's Lemma X7-M8, found … | C | Tier C |
+| 7G-B5: for fixed `(p, q)`, `max(k, l) ≤ K₀(p, q)` (e.g | C | Tier C |
+| Beyond the census, `1000 < m ≤ 9000`: every coprime ratio excluded except (7735,4968), open; seven exclusions conditional on a rank being 1; nine … | D | Tier D |
+| L4: no seven-square configuration `e², e² ± x₁, e² ± x₂, e² ± (x₁ + x₂)` with centre root `g·p^a` (`p < 10⁶`, `a ≤ 60`; `p < 1.3·10⁶`, `a ≤ 64`) or … | D | Tier D |
+| Seven squares, two primes: the residual table and the searches of rounds 10 and 11 | D | Tier D |
+| (HC1): for every integer `M ≤ 10⁸`, every prime `q` and every `l ≥ 0`, no seven-square configuration with centre root `M·q^l`; equivalently, if a … | D | Tier D |
+| (HC2): for every prime power `p^k ≤ 10¹¹` with `p ≡ 1 (mod 4)` (2,059,034,302 of them, 25,425,302 of them `≤ 10⁹`), every prime `q ≠ p` and every … | D | Tier D |
+| The hourglass as four forms (research round 11), a dead end | D | Tier D |
+| L4-3: no seven-square configuration (`x₃ = x₁ + x₂`, three distinct `\|x\|`) and no nine-square one with centre root `g·p^a q^b r^c`, `p < q < r` … | D | Tier D |
+| L7, conditional on Theorem S2(a), (b): no seven-square configuration with centre root `t^k·r`, `k ∈ {2, 3}`, `r < 10⁹` (the open supports of `(2,1)`, … | D | Tier D |
+| Seven squares, two primes, `k, l ≤ 6`: the residual after rounds 12, 13 and 13b | D | Tier D |
+| X8's Hypothesis-H line `r = 20(24w + 5)`, `s = 21(16w + 3)` is admissible, and 9 of its `w ≤ 2·10⁷` give members of PF_E (all seven values prime) | D | Tier D |
+| X7: the seven-square side families with twist ±3, `(K, m) = (5, 4)` and `(6, 5)` with `e₁ = e₃ = +1`, have no configuration, for every `p, q, μ` and … | D | Tier D |
+| 7H-D: the diagonal cone supports `(k,−k),(k,k),(k−1,−(k−1))`, k = 4, 5, 6 (12 sign patterns): relation (E) has only the solutions `ζ, η ∈ {±1, ±i}`, … | D | Tier D |
+| 7H-S: the symmetric cone supports `(k,k),(k,−(k−1)),(k−1,−k)`, k = 4, 5, 6 (12 sign patterns): no solution of (E) with two Gaussian blocks of coprime … | D | Tier D |
+| Seven squares, two primes, `k, l ≤ 6`: the current list of open supports, after round 14: 28 supports, 88 sign patterns | D | Tier D |
+
+<!-- results:end -->
+
+## Folders
+
+| Folder | What (from its README) | Tier |
+|---|---|---|
+| [`few_centre_primes_search/`](few_centre_primes_search/README.md) | centres with one, two or three primes `≡ 1 (mod 4)` (long-running session, rounds 14, 15) | D (the searches), with written lemmas. |
+| [`fixed_cofactor_sweeps_extended/`](fixed_cofactor_sweeps_extended/README.md) | the sweeps (HC1), (HC2) extended (long-running session, rounds 18 and 20) | D (computed, exact). |
+| [`hourglass_fixed_cofactor/`](hourglass_fixed_cofactor/README.md) | Theorem HC, seven squares with a fixed cofactor (research session, round 11) | C (Theorem HC) and D ((HC1)). |
+| [`hourglass_fixed_cofactor_check/`](hourglass_fixed_cofactor_check/README.md) | the session's check of Theorem FC (round 11) | D when written (a record). |
+| [`hourglass_fixed_prime_power/`](hourglass_fixed_prime_power/README.md) | the sweep (HC2) (research session, round 11) | D. |
+| [`hourglass_four_forms/`](hourglass_four_forms/README.md) | the hourglass as four forms, a dead end (research session, round 11) | D. |
+| [`hourglass_long_shots/`](hourglass_long_shots/README.md) | far-fetched routes for seven squares (research session, round 11) | C (the written proofs) and D (the counts). |
+| [`review_fixes_rounds_12_13/`](review_fixes_rounds_12_13/README.md) | round 14's fixes to rounds 12–13b (run 16) | D. |
+| [`seven_cone_crosscheck/`](seven_cone_crosscheck/README.md) | each cone family's curves through the other family's 2-descent program (run 16, research round 14) | D (a computation comparing two programs of the same session). |
+| [`seven_cone_curves/`](seven_cone_curves/README.md) | the 28 cone supports left open, as curves (run 16, research round 14, sub-agent `conegeo`) | D (computed; 7H-G-2 and 7H-G-6 are written arguments). |
+| [`seven_cone_diagonal/`](seven_cone_diagonal/README.md) | the three diagonal cone supports of the seven-square residual (run 16, research round 14, sub-agent `conediag`) | D (docs/MAP.md) |
+| [`seven_cone_residual/`](seven_cone_residual/README.md) | the seven-square residual for k, l ≤ 6 after round 14 (run 16) | D (computed), conditional on rounds 10–13b, X7 and the six closures. |
+| [`seven_cone_symmetric/`](seven_cone_symmetric/README.md) | the three symmetric cone supports of the seven-square residual (run 16, research round 14, sub-agent `conesym`) | D (computed), as `seven_cone_diagonal/`. |
+| [`seven_cyclotomic/`](seven_cyclotomic/README.md) | seven squares, cyclotomic statements (research session, round 12) | C (the statements) and D (the residual). |
+| [`seven_goal_baker/`](seven_goal_baker/README.md) | bounds by linear forms in logarithms (research session, rounds 13, 13b) | C (7G-B5 conditional on a quoted input, tier E). |
+| [`seven_goal_cones/`](seven_goal_cones/README.md) | the cones of exponent ratios (research session, rounds 13, 13b) | C and D. |
+| [`seven_goal_eliminations/`](seven_goal_eliminations/README.md) | modular eliminations (research session, rounds 13, 13b) | C (the certificates) and D (the residual). |
+| [`seven_goal_modular/`](seven_goal_modular/README.md) | congruences modulo 8 (research session, rounds 13, 13b) | C. |
+| [`seven_goal_residual/`](seven_goal_residual/README.md) | the residual after rounds 13, 13b (research session) | D. |
+| [`seven_two_primes/`](seven_two_primes/README.md) | seven squares, two primes (research session, round 10) | C (the proofs), D (the counts); A for `seven_hg5`. |
+| [`side_chabauty/`](side_chabauty/README.md) | the seven-square side supports with twist ±3 (run 16, agent X7) | D (docs/MAP.md) |
+| [`sunit_r2/`](sunit_r2/README.md) | Theorem S2, centre root `pq` (research session, round 8) | C. |
+| [`two_prime_supports/`](two_prime_supports/README.md) | the open supports of Theorem S2 (long-running session, round 16) | D (conditional). |

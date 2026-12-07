@@ -1,0 +1,8 @@
+Q_0(0, 0) += 1 in pp_2: failing divisors ['E(0,0)', 'E(1,1)', 'E(-1,-1)', 'E(1,-1)', 'E(-1,1)', 'x+y=0', 'x+y=2', 'x+y=-2']; pp_1 unchanged and passing
+Q_12(0, 0) += 1 in pp_2: failing divisors ['E(0,0)', 'E(1,1)', 'E(-1,-1)', 'E(1,-1)', 'E(-1,1)', 'x+y=0', 'x+y=2', 'x+y=-2']; pp_1 unchanged and passing
+Q_24(0, 0) += 1 in pp_2: failing divisors ['E(0,0)', 'E(1,1)', 'E(-1,-1)', 'E(1,-1)', 'E(-1,1)', 'x+y=0', 'x+y=2', 'x+y=-2']; pp_1 unchanged and passing
+Q_5(2, 1) += 1 in pp_2: failing divisors ['E(0,0)', 'E(1,1)', 'E(-1,-1)', 'E(1,-1)', 'E(-1,1)', 'x+y=0', 'x+y=2', 'x+y=-2', 'E_inf(x+y=c)']; pp_1 unchanged and passing
+Q_0(40, 0) += 1 in pp_2: failing divisors ['E(1,1)', 'E(-1,-1)', 'E(1,-1)', 'E(-1,1)', 'x+y=0', 'x+y=2', 'x+y=-2', 'beta=0', 'E_inf(y=c)', 'E_inf(x+y=c)']; pp_1 unchanged and passing
+Q_24(0, 40) += 1 in pp_2: failing divisors ['E(1,1)', 'E(-1,-1)', 'E(1,-1)', 'E(-1,1)', 'x+y=0', 'x+y=2', 'x+y=-2', 'beta=0', 'E_inf(x=c)', 'E_inf(x+y=c)']; pp_1 unchanged and passing
+Q_10(30, 10) += 1 in pp_2: failing divisors ['E(1,1)', 'E(-1,-1)', 'E(1,-1)', 'E(-1,1)', 'x+y=0', 'x+y=2', 'x+y=-2', 'beta=0', 'E_inf(x+y=c)']; pp_1 unchanged and passing
+Q_12(5, 5) += 1 in pp_2: failing divisors ['E(0,0)', 'E(1,1)', 'E(-1,-1)', 'E(1,-1)', 'E(-1,1)', 'x+y=0', 'x+y=2', 'x+y=-2', 'E_inf(x+y=c)']; pp_1 unchanged and passing

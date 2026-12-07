@@ -27,7 +27,7 @@ cover this item and the root numbers (`../../parity_barrier/tier_c_w2/`, where i
   `a7f7f409b7a6d883ec2947d392be1fce54e551a5a6ed5a4155e8b175ebb8dbd1`); the integrator appended 2 lines, for
   `ITEM_REPORT.md` and `FIXES.md`. This README is not listed. `sha256sum -c SHA256SUMS` passes.
 - The files name the paths of release 0.8.5 (`experiments/selmer_e08/` is now
-  `experiments/fibre_arithmetic_and_selmer/selmer_e08/`): read them with `docs/MOVED_IN_0.9.0.md`.
+  `experiments/fibre_arithmetic_and_selmer/selmer_e08/`): read them with `history/MOVED_IN_0.9.0.md`.
 - PARI: the writer did not run PARI; review r2 ran PARI/GP 2.19.1: `ellrank` on the PARI-built Jacobian equals the
   rule on 7,442 ratios, 0 mismatches (`PROOF.md` §5a, the reviewer's data; its programs and outputs in
   `reviews/tier_promotions_0.9.0/r2/`).

@@ -2,7 +2,7 @@
 
 > Integrator's note (I16c, run 16): X7's log, unchanged. Review z49 (an AI agent): holds, tier D; Lemma X7-M8 is round 13's 7G-M-1 (its 20 closures are not new in run 16); beyond the round-12 list the claim "all exponents" rests on round 10's sign-pattern assignment, not rechecked (see `X7_SIDE_MOD8.md` §0).
 
-Written by an AI model (X7), not read by a person.
+Written with Claude (an AI model) for this project (agent X7).
 
 Started: Sun Nov 29 01:35:57 UTC 2026
 
@@ -130,7 +130,7 @@ Started: Sun Nov 29 01:35:57 UTC 2026
 
 ## Final
 
-Written by an AI model (X7), not read by a person. Tier D throughout (written proofs + scripts run here; nothing
+Written with Claude (an AI model) for this project (agent X7). Tier D throughout (written proofs + scripts run here; nothing
 reviewed). No census count changes. No priority claimed.
 
 **Bottom line.** All 20 side supports with twist ±3 left open by round 12 (k, l <= 6) are closed for all primes and all

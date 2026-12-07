@@ -1,4 +1,4 @@
-Written by an AI model (ms), not read by a person.
+Written with Claude (an AI model) for this project (agent ms).
 
 > Integrator's note (I25, release 0.8.5; an AI model, not read by a person): Lemma F's multiplicities and its two-map Demjanenko–Manin closures **extend Result 4 of `docs/G1_FULL_SYSTEM.md`** (its table of multiplicities is in the repository since release 0.3.2: `E0L` four times in the Jacobian of the genus-49 curve, `E04` and `D1` twice, `E_a` twice since run 13; the Demjanenko–Manin closures of the census rest on it); what this note adds is the bookkeeping over the whole group `G` of order 128 (39 atoms, 20 isotypic classes) and the conjugation signs. The mirror symmetry of §2 is the partner map of `MagicSquareOfSquares/CensusPartners.lean`. Otherwise unedited.
 

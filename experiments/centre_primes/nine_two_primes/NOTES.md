@@ -1,6 +1,6 @@
 # nine_two_primes: notes
 
-Written by an AI model (N9), not read by a person. Run 14, 28 November 2026. Experiment folder; nothing here changes
+Written with Claude (an AI model) for this project (agent N9). Run 14, 28 November 2026. Experiment folder; nothing here changes
 the census. Intended place: `experiments/centre_primes/nine_two_primes/`.
 
 ## What is here

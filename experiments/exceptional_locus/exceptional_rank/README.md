@@ -1,6 +1,6 @@
 # x8_exceptional_rank: the exceptional locus of the second descent, a uniform subfamily (run 16, agent X8)
 
-Written by an AI model (I16a, the run-16 integrator), not read by a person.
+Written with Claude (an AI model) for this project (agent I16a, the run-16 integrator).
 
 **What.** `X8_REPORT.md` (X8's report, with review z45's replacement texts applied). On the square type, the 2-Selmer group
 of the second-descent curve `E: y² = x(x + a²)(x − b²)` (`a = r² + 2rs − s²`, `b = |r² − 2rs − s²|`, `k = r² + s²`) and of its

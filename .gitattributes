@@ -1,0 +1,20 @@
+# Written with Claude (an AI model) for this project (POL, release 0.9.1; POLISH_PLAN §9, DR26).
+# No line-ending conversion anywhere: pinned bytes (MANIFEST.sha256, the folder checksum lists, the papers' cited
+# files) stay byte for byte on every checkout, on every platform.
+* -text
+# Binary data: never diffed or merged as text.
+*.npy binary
+*.xz binary
+*.gz binary
+*.pkl binary
+*.pdf binary
+*.zip binary
+# Generated files (by their scripts; compared by CI): folded in GitHub's diffs and language statistics.
+MANIFEST.sha256 linguist-generated
+docs/LEAN_THEOREMS.md linguist-generated
+docs/LEAN_THEOREMS_RANK.md linguist-generated
+docs/CENSUS_TABLE.md linguist-generated
+*.jsonl linguist-generated
+# Records: documentation in GitHub's language statistics.
+reviews/** linguist-documentation
+history/** linguist-documentation

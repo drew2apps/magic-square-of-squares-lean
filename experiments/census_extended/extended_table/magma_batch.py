@@ -12,7 +12,7 @@ requests.json.  Kinds:
 usage: magma_batch.py N kind id,id,... | magma_batch.py N kind --from FILE"""
 import sys, json, os
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(os.environ.get('MSS_WORKSPACE', '<workspace>'), 'x9k')   # the session's output folder (0.9.0: MSS_WORKSPACE, see docs/MOVED_IN_0.9.0.md)
+OUT = os.path.join(os.environ.get('MSS_WORKSPACE', '<workspace>'), 'x9k')   # the session's output folder (0.9.0: MSS_WORKSPACE, see history/MOVED_IN_0.9.0.md)
 C = {}
 for l in open(os.path.join(HERE, 'curves.jsonl')):
     c = json.loads(l); C[c['id']] = c

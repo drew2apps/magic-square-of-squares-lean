@@ -1,4 +1,4 @@
-Written by an AI model (I25, the integrator of release 0.8.5), not read by a person. 4 December 2026 (UTC).
+Written with Claude (an AI model) for this project (agent I25, the integrator of release 0.8.5). 4 December 2026 (UTC).
 
 # Moonshot arithmetic (agent ms, 2–4 December 2026): labelled tier-D experiments
 
@@ -45,13 +45,13 @@ family" clause of `MS.md` §12.3 and everything else here stay tier D. `MS.md` �
 
 Labels: **already in repo** (with the place), **extends** (with what is added), **new** (not found in the repository;
 for the literature only "not found in the sources searched"), **withdrawn**. These are the integrator's labels from the
-repository check of 4 December 2026 (searched: `NOVELTY.md`, `LEDGER.md`, `MAP.md`, `docs/*.md`, the Lean theorem
-names, the experiment READMEs, for the terms of each row); they follow agent INDEX's reconciliation (`docs/archive/RECONCILE_0.8.5.md`, rows RC-29 to
+repository check of 4 December 2026 (searched: `docs/NOVELTY.md`, `LEDGER.md`, `docs/MAP.md`, `docs/*.md`, the Lean theorem
+names, the experiment READMEs, for the terms of each row); they follow agent INDEX's reconciliation (`history/docs/RECONCILE_0.8.5.md`, rows RC-29 to
 RC-55, RC-78, RC-86) where the two differed; `docs/RESULTS_INDEX.md` (section "Release 0.8.5") lists the results.
 
 | § of MS.md / folder | what | tier | label |
 |---|---|---|---|
-| §1, `item1/` | covers and Faltings: the orbifold fundamental group of `(ℙ², ½A)` is finite of order 2¹⁵ (Todd–Coxeter, Magma `ms_1`–`ms_3`); every cover of `V` étale in codimension one sits under one simply connected surface with `q = 0`: no-go for that route | D (computed, two programs) | **extends**: `experiments/curves_on_the_surface/genus1_bound/` (G1-Z and `h_group.py`: a quotient of order 2⁹ of the same orbifold group, the double cover branched at the 256 nodes); Auel–Singer prove `π₁(Ṽ) = 1` (`docs/archive/PRIOR_ART_2026-12.md` A1) |
+| §1, `item1/` | covers and Faltings: the orbifold fundamental group of `(ℙ², ½A)` is finite of order 2¹⁵ (Todd–Coxeter, Magma `ms_1`–`ms_3`); every cover of `V` étale in codimension one sits under one simply connected surface with `q = 0`: no-go for that route | D (computed, two programs) | **extends**: `experiments/curves_on_the_surface/genus1_bound/` (G1-Z and `h_group.py`: a quotient of order 2⁹ of the same orbifold group, the double cover branched at the 256 nodes); Auel–Singer prove `π₁(Ṽ) = 1` (`history/docs/PRIOR_ART_2026-12.md` A1) |
 | §2, `item2/` | the fibration by `κ`, the first integral of `ω₄`'s web: 4-valued on `V`, monodromy `S₄`; no uniform obstruction | D (written, exact checks) | **extends** M3-12 (`κ` and its web: `MOONSHOT_M3.md` §10; Lean `kappa_first_integral`) |
 | §3, `item3/` | no ball or bidisc uniformisation compatible with the nodes; no Hirzebruch–Kummer cover of the arrangement with `c₁² = 3c₂` | D | **extends** M3-4 (the orbifold Chern numbers of the base pair, `MOONSHOT_M3.md` §4) |
 | §4, `item4/` | a bounded search on the rational `κ`-leaves: 107104 points, at most 4 square cells, no 7- or 8-square near miss; controls (planted, random) | D (computed) | **new** (a null search) |
@@ -59,7 +59,7 @@ RC-55, RC-78, RC-86) where the two differed; `docs/RESULTS_INDEX.md` (section "R
 | §7, `item7/` | the natural algebraic Brauer classes vanish on every local point (proved at ∞ and odd `p`, sampled at 2); the lattice of 400 known curves | D | **extends** the repository's barrier results (no local test, hence no Brauer–Manin obstruction from these covers, on the degenerate types: `docs/BARRIER.md`; M1); new: the vanishing of these classes everywhere locally |
 | §8.1 | the law "L5" | D | **already in repo**: Result 1b, `IsMSS.edge_norm` (tier A) |
 | §8.2, `item8/` | the density bound `O(X²/(log X)^{1/2})` for the edge ratios, and its numerics | D | **extends** Result 1b (the rate); the bound is a special case of Loughran–Smeets 2016, Thm 1.2, given `Δ = 1/2` |
-| §8.3 | `Δ = 1/2` for the ratio fibration (the fibre over `x² + 1 = 0`: non-reduced, a double component plus 32 multiplicity-one exceptional curves defined over ℚ(ζ₈), none over ℚ(i)) | D (written; the fibre's field data recomputed by REV25-C); C since 0.9.0 (`tier_c/delta_half/`) | **new** (the computation; the frame is Loughran–Smeets'); **consistent with** `XEXC_GEOMETRY.md:119-121` (no *multiple* fibre: this fibre has multiplicity-one components, so the gcd of its multiplicities is 1; the absorption by √(x²+1) there holds on X_exc, not on X5 = Ṽ) (`docs/archive/RECONCILE_0.8.5.md`, RC-37) |
+| §8.3 | `Δ = 1/2` for the ratio fibration (the fibre over `x² + 1 = 0`: non-reduced, a double component plus 32 multiplicity-one exceptional curves defined over ℚ(ζ₈), none over ℚ(i)) | D (written; the fibre's field data recomputed by REV25-C); C since 0.9.0 (`tier_c/delta_half/`) | **new** (the computation; the frame is Loughran–Smeets'); **consistent with** `XEXC_GEOMETRY.md:119-121` (no *multiple* fibre: this fibre has multiplicity-one components, so the gcd of its multiplicities is 1; the absorption by √(x²+1) there holds on X_exc, not on X5 = Ṽ) (`history/docs/RECONCILE_0.8.5.md`, RC-37) |
 | §9 | the pairing conjecture as "`δ ∈ {1, 2}` iff `m² + n²` is a square or twice a square" | D | **already in repo**: the dichotomy is a Lean theorem (`G1Centre.lean`, as §10's corrections say); the pairing conjecture stays open (NOVELTY's "pairing conjecture" rows) |
 | §10, `item10/` | Lemma G (the Gaussian form of square and twice-square ratios); the "Pythagorean bridge" (ranks of the quotients on `(s² − 1, 2s)`); §10.2 | D | the Gaussian form: **already in repo** (`docs/G1_FULL_SYSTEM.md`, Result 1b; Lean `IsMSS.edge_params`, `G1Centre.lean`); the bridge: **already in repo** for all five (`XEXC_GEOMETRY.md`, `EMIX_RANK.md`: over the base `y` of X_exc, `x = (y² − 1)/(2y)`, `E_0L` = `E_mix` has rank 3 and `E_04` ≅ `E_c1`, `E_L4` ≅ `E_c2` rank 1; the identification `XEXC_GEOMETRY.md:126-127`, recomputed by REV25-C); §10.2 (the partner map does not preserve squares over ℚ): **withdrawn** by MS itself (§12.4) |
 | §11, `item11/` | the multiplicities of the elliptic quotients and where Demjanenko–Manin applies on 18 rows | D (computed) | **extends** Result 4 of `docs/G1_FULL_SYSTEM.md` |

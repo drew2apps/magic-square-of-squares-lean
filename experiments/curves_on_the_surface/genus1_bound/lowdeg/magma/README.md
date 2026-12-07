@@ -1,4 +1,4 @@
-Written by an AI model (g1c), not read by a person.
+Written with Claude (an AI model) for this project (agent g1c).
 
 `g1c_raw.txt`: verbatim requests and responses of the public Magma calculator (V2.29-10), 14 requests (table 1) and the quintic series `g1c_v*` (table 2), 1 December 2026
 (UTC), sent from the owner's computer by `ask.py` (the owner's client for the public calculator, outside the repository) under the shared lease (`magma_lease.py`, tag g1c).

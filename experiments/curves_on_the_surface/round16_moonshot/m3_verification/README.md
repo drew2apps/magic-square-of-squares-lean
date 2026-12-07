@@ -1,4 +1,4 @@
-Written by an AI model (i17h), not read by a person.
+Written with Claude (an AI model) for this project (agent i17h).
 
 # `m3_verification/`: the independent verification of Theorem M3-12 (agents m3v and m3p, 30 November 2026)
 
@@ -25,7 +25,7 @@ recomputed exactly, by the round's own reviewer (`../moonshot_m3_check/REVIEW_M3
   contradiction with Bruin–Thomas–Várilly-Alvarado or Auel–Singer; the 148 classes of Auel–Singer whose genus they do
   not state have genus 49 under m3p's reconstruction in the plane model (`m3p/as148_conics.py`, `as148_lines.py`);
   the model reproduces Auel–Singer's (count, genus, degree) for Props 3.1, 3.7 and 4.3 (`as37_check.py`,
-  `as384_check.py`). M3-12: "not found in the sources searched" (`NOVELTY.md`, row M3-12).
+  `as384_check.py`). M3-12: "not found in the sources searched" (`docs/NOVELTY.md`, row M3-12).
 
 ## Files
 
@@ -79,7 +79,7 @@ what they compute and their hashes: `reviews/review_m3p.md` §2.3.
 
 ## `p18_retest/` (agent p18, run 18, 30 November 2026)
 
-Written by an AI model (p18), not read by a person. The retest that `../moonshot_m3_bombieri_lang/ERRATUM_M3.md` §3
+Written with Claude (an AI model) for this project (agent p18). The retest that `../moonshot_m3_bombieri_lang/ERRATUM_M3.md` §3
 called for: the scan M3-S and the last column of §10.3 redone for `m = 2…8`, all 256 characters, with the exact
 regularity criterion along the exceptional curves, with p18's own code; result in the erratum's §5 (the counts of
 the research's `ν ≥ m` scan hold unchanged; only `ω₄`, `ω₄²` are regular). Files, checks and times:

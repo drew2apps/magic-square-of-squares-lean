@@ -1,4 +1,4 @@
-Written by an AI model (I25, the integrator of release 0.8.5), not read by a person. 4 December 2026 (UTC).
+Written with Claude (an AI model) for this project (agent I25, the integrator of release 0.8.5). 4 December 2026 (UTC).
 
 # Selmer sessions of 3–4 December 2026: `E_08`'s 2-Selmer matrix, the generic ranks of Lemma F's classes, the parity barrier, row (13899, 1180)
 
@@ -68,9 +68,9 @@ local factor, the 2-adic ones and the additive odd cases included, is proved in 
 
 ## What is here, with tier and label
 
-Labels: **already in repo**, **extends**, **new** (not found in the repository; searched `NOVELTY.md`, `LEDGER.md`,
+Labels: **already in repo**, **extends**, **new** (not found in the repository; searched `docs/NOVELTY.md`, `LEDGER.md`,
 `docs/*.md`, the Lean names, the experiment READMEs), **withdrawn**. The labels follow agent INDEX's
-reconciliation (`docs/archive/RECONCILE_0.8.5.md`, rows RC-56 to RC-67, RC-80, RC-88, RC-89) where the two differed;
+reconciliation (`history/docs/RECONCILE_0.8.5.md`, rows RC-56 to RC-67, RC-80, RC-88, RC-89) where the two differed;
 `docs/RESULTS_INDEX.md` (section "Release 0.8.5") lists the results. `row3_chabauty/`, `parity_barrier/`, `parity_barrier/prime2/` and
 `uniform_closure/` came after that reconciliation; their labels are the conductor's (4 December).
 

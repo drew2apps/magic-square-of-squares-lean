@@ -1,6 +1,6 @@
 # Ratios with 1000 < m ≤ 3000: what is left once every method is combined (experiment, 26 Nov 2026)
 
-Written by an AI model (Claude), not read by a person. Nothing here changes the repository's census, which stops at m ≤ 1000 and changes only by the owner's decision.
+Written with Claude (an AI model) for this project (Claude). Nothing here changes the repository's census, which stops at m ≤ 1000 and changes only by the owner's decision.
 
 ## The result
 **If every program involved is right, every coprime ratio m : n with 1000 < m ≤ 3000 is excluded** (subject to the conditions of the label table: PARI's rank bounds throughout, Demjanenko–Manin generators saturated only at primes ≤ 1000, and for the rank-1 route (a) and (b)) by at least one of the repository's methods or by the two sweeps run here.

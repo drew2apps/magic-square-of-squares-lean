@@ -309,7 +309,7 @@ Lean and did not determine which of the two builds answers the lines of this fil
 
 ## 6. Prior art (as found by the repository's reviews; no novelty is claimed)
 
-What the sources say, quoted from `NOVELTY.md` (row LOC-10, section C4) and `LOCAL_LAW.md` §9; **I did not open
+What the sources say, quoted from `docs/NOVELTY.md` (row LOC-10, section C4) and `LOCAL_LAW.md` §9; **I did not open
 the Kepler71 repository myself**:
 
 - *Kepler71* (github.com/Kepler71/magic-square-of-squares; unrefereed notes, described there as AI-written;
@@ -318,12 +318,12 @@ the Kepler71 repository myself**:
   divisible by 4, or both are odd with a condition modulo 16), the witnesses `t ≡ ±1 (mod 8)` and a decision
   procedure refining classes of `(u : v)`; and the statement that a prime `p ≡ 5 (mod 8)` dividing `m² + n²` to an
   **odd** power leaves no `ℚ_p`-point (through the centre form). The repository's Lean file `G1Primes.lean` has that
-  last statement for the five-form system (`NOVELTY.md` TOOL-02 credits it to Kepler71).
+  last statement for the five-form system (`docs/NOVELTY.md` TOOL-02 credits it to Kepler71).
 - How LL-5 differs: it concerns the Gaussian classes of the four corner forms for `τ^±`, without the centre, and
   its condition is `v_5(m² + n²) ≥ 2`, not "even": at `c = 3` the tuples pass at 5, while the system with the
   centre has no `ℚ_5`-point for odd `c` (two lines, proved here, not checked by script: `F4 = 2(m² + n²)(u² + v²)` a
   square forces `v_5(u² + v²)` odd, so `u ≡ ±ιv`, and then `F0 = m²v² + n²u² ≡ −2n²v²` is a unit non-residue). For
-  `c = 1` both find an obstruction at 5; neither statement implies the other. `NOVELTY.md`: LL-2 and LL-5 for `τ^±` as stated were "not found in the sources searched (z44)"; the
+  `c = 1` both find an obstruction at 5; neither statement implies the other. `docs/NOVELTY.md`: LL-2 and LL-5 for `τ^±` as stated were "not found in the sources searched (z44)"; the
   method is Kepler71's for another system; uwe-schwarz's repository has no statement of these laws (review z42,
   a text search). `LOCAL_LAW.md` §9 itself presents the laws as routine local bookkeeping (Hensel, square classes).
 - Inside this repository, earlier and nearby: Theorem E's condition at 5 on the product `d0·d8`

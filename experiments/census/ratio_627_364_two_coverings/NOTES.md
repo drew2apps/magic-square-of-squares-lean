@@ -1,6 +1,6 @@
 # (627,364): a point search for rank 2 of the corner curve over ℚ(i) (build agent t13)
 
-**Written by an AI model (build agent t13), not read by a person.** Tier D (experiment). Not reviewed by a
+**Written with Claude (an AI model) for this project (build agent t13).** Tier D (experiment). Not reviewed by a
 separate agent. No census count changes. 27 November 2026 (UTC).
 
 ## Bottom line

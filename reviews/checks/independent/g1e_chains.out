@@ -1,0 +1,10 @@
+minors built in 2.0 s; degrees (x,u): [(233, 71), (233, 71), (233, 71)]
+x=0                centre inf  : content 12  chain [(0, 47), (23, 1), (24, 0)]  2covol 1105  (M0,M1,M2 identical: True)
+x=1                centre inf  : content 3  chain [(0, 65), (32, 1), (33, 0)]  2covol 2113  (M0,M1,M2 identical: True)
+x=-1               centre inf  : content 3  chain [(0, 65), (32, 1), (33, 0)]  2covol 2113  (M0,M1,M2 identical: True)
+x+y=0              centre -1   : content 3  chain [(0, 66), (1, 63), (29, 7), (36, 0)]  2covol 2138  (M0,M1,M2 identical: True)
+x+y=0              centre 1    : content 3  chain [(0, 1), (1, 0)]  2covol 1  (M0,M1,M2 identical: True)
+alpha=0            centre 1    : content 0  chain [(0, 19), (1, 16), (17, 0)]  2covol 291  (M0,M1,M2 identical: True)
+alpha=0            centre -1   : content 0  chain [(0, 2), (2, 0)]  2covol 4  (M0,M1,M2 identical: True)
+beta=0 (infinity)  centre G    : content 0  chain [(0, 55), (2, 52), (52, 2), (56, 0)]  2covol 2922  (M0,M1,M2 identical: True)
+total time 14.4 s

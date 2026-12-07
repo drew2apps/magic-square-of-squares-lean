@@ -1,0 +1,7 @@
+521 297 r 409 s 112 {'N': '5^2*7193^1', 'd': 7193, 'dim': 5, 'c_in': True, 's0_in': False}
+833 319 r 257 s 576 {'N': '5^2*15913^1', 'd': 15913, 'dim': 5, 'c_in': True, 's0_in': False}
+879 697 r 91 s 788 {'N': '5^2*25169^1', 'd': 25169, 'dim': 5, 'c_in': True, 's0_in': True, 'repo': 1, 'own': 1, 'localprod': 1, 'Q': 1, 'G': -1, 'neg_terms': {}}
+933 331 r 301 s 632 {'N': '5^2*17^1*1153^1', 'd': 19601, 'dim': 4, 'c_in': True, 's0_in': True, 'repo': -1, 'own': -1, 'localprod': -1, 'Q': -1, 'G': 1, 'neg_terms': {17: (1, 1, -1)}}
+TALLY ('c_in', True, 's0_in', False) 2
+TALLY ('own', -1, 'rule_ok', True) 1
+TALLY ('own', 1, 'rule_ok', True) 1

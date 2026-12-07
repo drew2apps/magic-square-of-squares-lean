@@ -1,0 +1,498 @@
+Written by an AI model (agent G1C), not read by a person.
+check_more.py: eta20/row1 at infinity; the 12 exact degree-24 tensors everywhere (own criterion).
+
+Part 1. eta20 and row1 at P1, P2, P3 and along the line at infinity (m = 20).
+  [eta20 at P1] min local degree 17; D=17 nu=8: theta^6 divides: True; chart min v-power: 0; D=18 nu=12: theta^4 divides: True; chart min v-power: 0; D=19 nu=16: theta^2 divides: True; chart min v-power: 0
+  [eta20 at P1]   holomorphic: True ; regular on V~ near the node: True
+  [eta20] line at infinity (chart of P1): numerator divisible by q^14: True (min q-power 14)
+  [eta20 at P2] min local degree 17; D=17 nu=8: theta^6 divides: True; chart min v-power: 0; D=18 nu=12: theta^4 divides: True; chart min v-power: 0; D=19 nu=16: theta^2 divides: True; chart min v-power: 0
+  [eta20 at P2]   holomorphic: True ; regular on V~ near the node: True
+  [eta20] line at infinity (chart of P2): numerator divisible by q^14: True (min q-power 14)
+  [eta20 at P3] min local degree 18; D=18 nu=12: theta^4 divides: True; chart min v-power: 0; D=19 nu=16: theta^2 divides: True; chart min v-power: 4
+  [eta20 at P3]   holomorphic: True ; regular on V~ near the node: True
+  [eta20] line at infinity (chart of P3): numerator divisible by q^14: True (min q-power 14)
+  time 9.8 s
+  [row1 at P1] min local degree 20; all weights >= m
+  [row1 at P1]   holomorphic: True ; regular on V~ near the node: True
+  [row1] line at infinity (chart of P1): numerator divisible by q^10: True (min q-power 10)
+  [row1 at P2] min local degree 20; all weights >= m
+  [row1 at P2]   holomorphic: True ; regular on V~ near the node: True
+  [row1] line at infinity (chart of P2): numerator divisible by q^10: True (min q-power 10)
+  [row1 at P3] min local degree 20; all weights >= m
+  [row1 at P3]   holomorphic: True ; regular on V~ near the node: True
+  [row1] line at infinity (chart of P3): numerator divisible by q^10: True (min q-power 10)
+  time 13.4 s
+  [eta20*(1+x) [NEGATIVE control] at P1] min local degree 17; D=17 nu=8: not divisible by the local line factors; D=18 nu=12: not divisible by the local line factors; D=19 nu=16: not divisible by the local line factors
+  [eta20*(1+x) [NEGATIVE control] at P1]   holomorphic: False ; regular on V~ near the node: False
+  [eta20*(1+x) [NEGATIVE control]] line at infinity (chart of P1): numerator divisible by q^15: False (min q-power 14)
+
+Part 2. The 12 exact degree-24 tensors (m = 24).
+  loaded and expanded (A_k = W_k Q_k), time 20.9 s
+  [mm_1] line x = -1    OK
+  [mm_1] line y = -1    OK
+  [mm_1] line x = 0     OK
+  [mm_1] line y = 0     OK
+  [mm_1] line x = 1     OK
+  [mm_1] line y = 1     OK
+  [mm_1] line x+y = -2  OK
+  [mm_1] line x+y = 0   OK
+  [mm_1] line x+y = 2   OK
+  [mm_1] node over (x,y)=(0,0): min local degree 21; D=21 nu=12 terms=127: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=243: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [mm_1]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [mm_1] node over (x,y)=(1,1): min local degree 20; D=20 nu=8 terms=63: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=145: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [mm_1]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [mm_1] node over (x,y)=(-1,1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=131: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [mm_1]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [mm_1] node over (x,y)=(1,-1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=131: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [mm_1]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [mm_1] node over (x,y)=(-1,-1): min local degree 20; D=20 nu=8 terms=63: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=145: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [mm_1]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [mm_1 at P1] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [mm_1 at P1]   holomorphic: True ; regular on V~ near the node: True
+  [mm_1] line at infinity (chart of P1): numerator divisible by q^17: True (min q-power 17)
+  [mm_1 at P2] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [mm_1 at P2]   holomorphic: True ; regular on V~ near the node: True
+  [mm_1] line at infinity (chart of P2): numerator divisible by q^17: True (min q-power 17)
+  [mm_1 at P3] min local degree 21; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 4; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [mm_1 at P3]   holomorphic: True ; regular on V~ near the node: True
+  [mm_1] line at infinity (chart of P3): numerator divisible by q^17: True (min q-power 17)
+  time 69.0 s
+  [mm_2] line x = -1    OK
+  [mm_2] line y = -1    OK
+  [mm_2] line x = 0     OK
+  [mm_2] line y = 0     OK
+  [mm_2] line x = 1     OK
+  [mm_2] line y = 1     OK
+  [mm_2] line x+y = -2  OK
+  [mm_2] line x+y = 0   OK
+  [mm_2] line x+y = 2   OK
+  [mm_2] node over (x,y)=(0,0): min local degree 21; D=21 nu=12 terms=127: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=243: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [mm_2]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [mm_2] node over (x,y)=(1,1): min local degree 20; D=20 nu=8 terms=63: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=145: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [mm_2]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [mm_2] node over (x,y)=(-1,1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=131: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [mm_2]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [mm_2] node over (x,y)=(1,-1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=131: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [mm_2]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [mm_2] node over (x,y)=(-1,-1): min local degree 20; D=20 nu=8 terms=63: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=145: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [mm_2]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [mm_2 at P1] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [mm_2 at P1]   holomorphic: True ; regular on V~ near the node: True
+  [mm_2] line at infinity (chart of P1): numerator divisible by q^17: True (min q-power 17)
+  [mm_2 at P2] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [mm_2 at P2]   holomorphic: True ; regular on V~ near the node: True
+  [mm_2] line at infinity (chart of P2): numerator divisible by q^17: True (min q-power 17)
+  [mm_2 at P3] min local degree 21; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 4; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [mm_2 at P3]   holomorphic: True ; regular on V~ near the node: True
+  [mm_2] line at infinity (chart of P3): numerator divisible by q^17: True (min q-power 17)
+  time 117.7 s
+  [mm_3] line x = -1    OK
+  [mm_3] line y = -1    OK
+  [mm_3] line x = 0     OK
+  [mm_3] line y = 0     OK
+  [mm_3] line x = 1     OK
+  [mm_3] line y = 1     OK
+  [mm_3] line x+y = -2  OK
+  [mm_3] line x+y = 0   OK
+  [mm_3] line x+y = 2   OK
+  [mm_3] node over (x,y)=(0,0): min local degree 21; D=21 nu=12 terms=127: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=243: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [mm_3]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [mm_3] node over (x,y)=(1,1): min local degree 20; D=20 nu=8 terms=63: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=145: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [mm_3]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [mm_3] node over (x,y)=(-1,1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=131: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [mm_3]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [mm_3] node over (x,y)=(1,-1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=131: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [mm_3]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [mm_3] node over (x,y)=(-1,-1): min local degree 20; D=20 nu=8 terms=63: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=145: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [mm_3]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [mm_3 at P1] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [mm_3 at P1]   holomorphic: True ; regular on V~ near the node: True
+  [mm_3] line at infinity (chart of P1): numerator divisible by q^17: True (min q-power 17)
+  [mm_3 at P2] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [mm_3 at P2]   holomorphic: True ; regular on V~ near the node: True
+  [mm_3] line at infinity (chart of P2): numerator divisible by q^17: True (min q-power 17)
+  [mm_3 at P3] min local degree 21; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 4; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [mm_3 at P3]   holomorphic: True ; regular on V~ near the node: True
+  [mm_3] line at infinity (chart of P3): numerator divisible by q^17: True (min q-power 17)
+  time 166.7 s
+  [pp_1] line x = -1    OK
+  [pp_1] line y = -1    OK
+  [pp_1] line x = 0     OK
+  [pp_1] line y = 0     OK
+  [pp_1] line x = 1     OK
+  [pp_1] line y = 1     OK
+  [pp_1] line x+y = -2  OK
+  [pp_1] line x+y = 0   OK
+  [pp_1] line x+y = 2   OK
+  [pp_1] node over (x,y)=(0,0): min local degree 24; all weights >= m (nothing to check)
+  [pp_1]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_1] node over (x,y)=(1,1): min local degree 24; all weights >= m (nothing to check)
+  [pp_1]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_1] node over (x,y)=(-1,1): min local degree 24; all weights >= m (nothing to check)
+  [pp_1]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_1] node over (x,y)=(1,-1): min local degree 24; all weights >= m (nothing to check)
+  [pp_1]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_1] node over (x,y)=(-1,-1): min local degree 24; all weights >= m (nothing to check)
+  [pp_1]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_1 at P1] min local degree 24; all weights >= m
+  [pp_1 at P1]   holomorphic: True ; regular on V~ near the node: True
+  [pp_1] line at infinity (chart of P1): numerator divisible by q^12: True (min q-power 12)
+  [pp_1 at P2] min local degree 24; all weights >= m
+  [pp_1 at P2]   holomorphic: True ; regular on V~ near the node: True
+  [pp_1] line at infinity (chart of P2): numerator divisible by q^12: True (min q-power 12)
+  [pp_1 at P3] min local degree 24; all weights >= m
+  [pp_1 at P3]   holomorphic: True ; regular on V~ near the node: True
+  [pp_1] line at infinity (chart of P3): numerator divisible by q^12: True (min q-power 12)
+  time 186.8 s
+  [pp_2] line x = -1    OK
+  [pp_2] line y = -1    OK
+  [pp_2] line x = 0     OK
+  [pp_2] line y = 0     OK
+  [pp_2] line x = 1     OK
+  [pp_2] line y = 1     OK
+  [pp_2] line x+y = -2  OK
+  [pp_2] line x+y = 0   OK
+  [pp_2] line x+y = 2   OK
+  [pp_2] node over (x,y)=(0,0): min local degree 22; D=22 nu=16 terms=173: theta^4 divides: True; chart min v-power (>=0 needed): 0
+  [pp_2]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_2] node over (x,y)=(1,1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=143: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [pp_2]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_2] node over (x,y)=(-1,1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=129: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [pp_2]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_2] node over (x,y)=(1,-1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=129: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [pp_2]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_2] node over (x,y)=(-1,-1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=143: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [pp_2]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_2 at P1] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [pp_2 at P1]   holomorphic: True ; regular on V~ near the node: True
+  [pp_2] line at infinity (chart of P1): numerator divisible by q^18: True (min q-power 18)
+  [pp_2 at P2] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [pp_2 at P2]   holomorphic: True ; regular on V~ near the node: True
+  [pp_2] line at infinity (chart of P2): numerator divisible by q^18: True (min q-power 18)
+  [pp_2 at P3] min local degree 22; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 4
+  [pp_2 at P3]   holomorphic: True ; regular on V~ near the node: True
+  [pp_2] line at infinity (chart of P3): numerator divisible by q^18: True (min q-power 18)
+  time 235.4 s
+  [pp_3] line x = -1    OK
+  [pp_3] line y = -1    OK
+  [pp_3] line x = 0     OK
+  [pp_3] line y = 0     OK
+  [pp_3] line x = 1     OK
+  [pp_3] line y = 1     OK
+  [pp_3] line x+y = -2  OK
+  [pp_3] line x+y = 0   OK
+  [pp_3] line x+y = 2   OK
+  [pp_3] node over (x,y)=(0,0): min local degree 22; D=22 nu=16 terms=173: theta^4 divides: True; chart min v-power (>=0 needed): 0
+  [pp_3]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_3] node over (x,y)=(1,1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=143: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [pp_3]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_3] node over (x,y)=(-1,1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=129: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [pp_3]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_3] node over (x,y)=(1,-1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=129: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [pp_3]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_3] node over (x,y)=(-1,-1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=143: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [pp_3]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_3 at P1] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [pp_3 at P1]   holomorphic: True ; regular on V~ near the node: True
+  [pp_3] line at infinity (chart of P1): numerator divisible by q^18: True (min q-power 18)
+  [pp_3 at P2] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [pp_3 at P2]   holomorphic: True ; regular on V~ near the node: True
+  [pp_3] line at infinity (chart of P2): numerator divisible by q^18: True (min q-power 18)
+  [pp_3 at P3] min local degree 22; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 4
+  [pp_3 at P3]   holomorphic: True ; regular on V~ near the node: True
+  [pp_3] line at infinity (chart of P3): numerator divisible by q^18: True (min q-power 18)
+  time 285.8 s
+  [pp_4] line x = -1    OK
+  [pp_4] line y = -1    OK
+  [pp_4] line x = 0     OK
+  [pp_4] line y = 0     OK
+  [pp_4] line x = 1     OK
+  [pp_4] line y = 1     OK
+  [pp_4] line x+y = -2  OK
+  [pp_4] line x+y = 0   OK
+  [pp_4] line x+y = 2   OK
+  [pp_4] node over (x,y)=(0,0): min local degree 22; D=22 nu=16 terms=173: theta^4 divides: True; chart min v-power (>=0 needed): 0
+  [pp_4]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_4] node over (x,y)=(1,1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=143: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [pp_4]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_4] node over (x,y)=(-1,1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=129: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [pp_4]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_4] node over (x,y)=(1,-1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=129: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [pp_4]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_4] node over (x,y)=(-1,-1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=143: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [pp_4]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_4 at P1] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [pp_4 at P1]   holomorphic: True ; regular on V~ near the node: True
+  [pp_4] line at infinity (chart of P1): numerator divisible by q^18: True (min q-power 18)
+  [pp_4 at P2] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [pp_4 at P2]   holomorphic: True ; regular on V~ near the node: True
+  [pp_4] line at infinity (chart of P2): numerator divisible by q^18: True (min q-power 18)
+  [pp_4 at P3] min local degree 22; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 4
+  [pp_4 at P3]   holomorphic: True ; regular on V~ near the node: True
+  [pp_4] line at infinity (chart of P3): numerator divisible by q^18: True (min q-power 18)
+  time 334.5 s
+  [pp_5] line x = -1    OK
+  [pp_5] line y = -1    OK
+  [pp_5] line x = 0     OK
+  [pp_5] line y = 0     OK
+  [pp_5] line x = 1     OK
+  [pp_5] line y = 1     OK
+  [pp_5] line x+y = -2  OK
+  [pp_5] line x+y = 0   OK
+  [pp_5] line x+y = 2   OK
+  [pp_5] node over (x,y)=(0,0): min local degree 22; D=22 nu=16 terms=173: theta^4 divides: True; chart min v-power (>=0 needed): 0
+  [pp_5]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_5] node over (x,y)=(1,1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=143: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [pp_5]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_5] node over (x,y)=(-1,1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=129: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [pp_5]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_5] node over (x,y)=(1,-1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=129: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [pp_5]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_5] node over (x,y)=(-1,-1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=143: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [pp_5]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_5 at P1] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [pp_5 at P1]   holomorphic: True ; regular on V~ near the node: True
+  [pp_5] line at infinity (chart of P1): numerator divisible by q^18: True (min q-power 18)
+  [pp_5 at P2] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [pp_5 at P2]   holomorphic: True ; regular on V~ near the node: True
+  [pp_5] line at infinity (chart of P2): numerator divisible by q^18: True (min q-power 18)
+  [pp_5 at P3] min local degree 22; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 4
+  [pp_5 at P3]   holomorphic: True ; regular on V~ near the node: True
+  [pp_5] line at infinity (chart of P3): numerator divisible by q^18: True (min q-power 18)
+  time 383.3 s
+  [pp_6] line x = -1    OK
+  [pp_6] line y = -1    OK
+  [pp_6] line x = 0     OK
+  [pp_6] line y = 0     OK
+  [pp_6] line x = 1     OK
+  [pp_6] line y = 1     OK
+  [pp_6] line x+y = -2  OK
+  [pp_6] line x+y = 0   OK
+  [pp_6] line x+y = 2   OK
+  [pp_6] node over (x,y)=(0,0): min local degree 22; D=22 nu=16 terms=173: theta^4 divides: True; chart min v-power (>=0 needed): 0
+  [pp_6]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_6] node over (x,y)=(1,1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=143: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [pp_6]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_6] node over (x,y)=(-1,1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=129: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [pp_6]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_6] node over (x,y)=(1,-1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=129: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [pp_6]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_6] node over (x,y)=(-1,-1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=143: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [pp_6]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_6 at P1] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [pp_6 at P1]   holomorphic: True ; regular on V~ near the node: True
+  [pp_6] line at infinity (chart of P1): numerator divisible by q^18: True (min q-power 18)
+  [pp_6 at P2] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [pp_6 at P2]   holomorphic: True ; regular on V~ near the node: True
+  [pp_6] line at infinity (chart of P2): numerator divisible by q^18: True (min q-power 18)
+  [pp_6 at P3] min local degree 22; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 4
+  [pp_6 at P3]   holomorphic: True ; regular on V~ near the node: True
+  [pp_6] line at infinity (chart of P3): numerator divisible by q^18: True (min q-power 18)
+  time 432.8 s
+  [pp_7] line x = -1    OK
+  [pp_7] line y = -1    OK
+  [pp_7] line x = 0     OK
+  [pp_7] line y = 0     OK
+  [pp_7] line x = 1     OK
+  [pp_7] line y = 1     OK
+  [pp_7] line x+y = -2  OK
+  [pp_7] line x+y = 0   OK
+  [pp_7] line x+y = 2   OK
+  [pp_7] node over (x,y)=(0,0): min local degree 22; D=22 nu=16 terms=173: theta^4 divides: True; chart min v-power (>=0 needed): 0
+  [pp_7]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_7] node over (x,y)=(1,1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=143: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [pp_7]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_7] node over (x,y)=(-1,1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=129: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [pp_7]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_7] node over (x,y)=(1,-1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=129: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [pp_7]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_7] node over (x,y)=(-1,-1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=143: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [pp_7]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_7 at P1] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [pp_7 at P1]   holomorphic: True ; regular on V~ near the node: True
+  [pp_7] line at infinity (chart of P1): numerator divisible by q^18: True (min q-power 18)
+  [pp_7 at P2] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [pp_7 at P2]   holomorphic: True ; regular on V~ near the node: True
+  [pp_7] line at infinity (chart of P2): numerator divisible by q^18: True (min q-power 18)
+  [pp_7 at P3] min local degree 22; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 4
+  [pp_7 at P3]   holomorphic: True ; regular on V~ near the node: True
+  [pp_7] line at infinity (chart of P3): numerator divisible by q^18: True (min q-power 18)
+  time 482.2 s
+  [pp_8] line x = -1    OK
+  [pp_8] line y = -1    OK
+  [pp_8] line x = 0     OK
+  [pp_8] line y = 0     OK
+  [pp_8] line x = 1     OK
+  [pp_8] line y = 1     OK
+  [pp_8] line x+y = -2  OK
+  [pp_8] line x+y = 0   OK
+  [pp_8] line x+y = 2   OK
+  [pp_8] node over (x,y)=(0,0): min local degree 22; D=22 nu=16 terms=173: theta^4 divides: True; chart min v-power (>=0 needed): 0
+  [pp_8]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_8] node over (x,y)=(1,1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=143: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [pp_8]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_8] node over (x,y)=(-1,1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=129: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [pp_8]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_8] node over (x,y)=(1,-1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=129: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [pp_8]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_8] node over (x,y)=(-1,-1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=143: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [pp_8]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_8 at P1] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [pp_8 at P1]   holomorphic: True ; regular on V~ near the node: True
+  [pp_8] line at infinity (chart of P1): numerator divisible by q^18: True (min q-power 18)
+  [pp_8 at P2] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [pp_8 at P2]   holomorphic: True ; regular on V~ near the node: True
+  [pp_8] line at infinity (chart of P2): numerator divisible by q^18: True (min q-power 18)
+  [pp_8 at P3] min local degree 22; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 4
+  [pp_8 at P3]   holomorphic: True ; regular on V~ near the node: True
+  [pp_8] line at infinity (chart of P3): numerator divisible by q^18: True (min q-power 18)
+  time 531.4 s
+  [pp_9] line x = -1    OK
+  [pp_9] line y = -1    OK
+  [pp_9] line x = 0     OK
+  [pp_9] line y = 0     OK
+  [pp_9] line x = 1     OK
+  [pp_9] line y = 1     OK
+  [pp_9] line x+y = -2  OK
+  [pp_9] line x+y = 0   OK
+  [pp_9] line x+y = 2   OK
+  [pp_9] node over (x,y)=(0,0): min local degree 22; D=22 nu=16 terms=173: theta^4 divides: True; chart min v-power (>=0 needed): 0
+  [pp_9]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_9] node over (x,y)=(1,1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=143: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [pp_9]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_9] node over (x,y)=(-1,1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=129: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [pp_9]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_9] node over (x,y)=(1,-1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=129: theta^6 divides: True; chart min v-power (>=0 needed): 4; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=255: theta^2 divides: True; chart min v-power (>=0 needed): 4
+  [pp_9]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_9] node over (x,y)=(-1,-1): min local degree 20; D=20 nu=8 terms=81: theta^8 divides: True; chart min v-power (>=0 needed): 0; D=21 nu=12 terms=143: theta^6 divides: True; chart min v-power (>=0 needed): 0; D=22 nu=16 terms=205: theta^4 divides: True; chart min v-power (>=0 needed): 0; D=23 nu=20 terms=261: theta^2 divides: True; chart min v-power (>=0 needed): 0
+  [pp_9]   holomorphic on C^2_xi (low weights): True ; regular on V~ near the node: True
+  [pp_9 at P1] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [pp_9 at P1]   holomorphic: True ; regular on V~ near the node: True
+  [pp_9] line at infinity (chart of P1): numerator divisible by q^18: True (min q-power 18)
+  [pp_9 at P2] min local degree 20; D=20 nu=8: theta^8 divides: True; chart min v-power: 0; D=21 nu=12: theta^6 divides: True; chart min v-power: 0; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 0
+  [pp_9 at P2]   holomorphic: True ; regular on V~ near the node: True
+  [pp_9] line at infinity (chart of P2): numerator divisible by q^18: True (min q-power 18)
+  [pp_9 at P3] min local degree 22; D=22 nu=16: theta^4 divides: True; chart min v-power: 0; D=23 nu=20: theta^2 divides: True; chart min v-power: 4
+  [pp_9 at P3]   holomorphic: True ; regular on V~ near the node: True
+  [pp_9] line at infinity (chart of P3): numerator divisible by q^18: True (min q-power 18)
+  time 580.6 s
+
+Summary (lines: True = all nine cell lines pass; nodes: (holomorphic, regular); infinity: (line at infinity ok, holomorphic, regular))
+   ('eta20', 'P1', (True, True, True))
+   ('eta20', 'P2', (True, True, True))
+   ('eta20', 'P3', (True, True, True))
+   ('row1', 'P1', (True, True, True))
+   ('row1', 'P2', (True, True, True))
+   ('row1', 'P3', (True, True, True))
+   ('eta20*(1+x)', 'P1', (False, False, False))
+   ('mm_1', 'lines', True)
+   ('mm_1', (0, 0), (True, True))
+   ('mm_1', (1, 1), (True, True))
+   ('mm_1', (-1, 1), (True, True))
+   ('mm_1', (1, -1), (True, True))
+   ('mm_1', (-1, -1), (True, True))
+   ('mm_1', 'P1', (True, True, True))
+   ('mm_1', 'P2', (True, True, True))
+   ('mm_1', 'P3', (True, True, True))
+   ('mm_2', 'lines', True)
+   ('mm_2', (0, 0), (True, True))
+   ('mm_2', (1, 1), (True, True))
+   ('mm_2', (-1, 1), (True, True))
+   ('mm_2', (1, -1), (True, True))
+   ('mm_2', (-1, -1), (True, True))
+   ('mm_2', 'P1', (True, True, True))
+   ('mm_2', 'P2', (True, True, True))
+   ('mm_2', 'P3', (True, True, True))
+   ('mm_3', 'lines', True)
+   ('mm_3', (0, 0), (True, True))
+   ('mm_3', (1, 1), (True, True))
+   ('mm_3', (-1, 1), (True, True))
+   ('mm_3', (1, -1), (True, True))
+   ('mm_3', (-1, -1), (True, True))
+   ('mm_3', 'P1', (True, True, True))
+   ('mm_3', 'P2', (True, True, True))
+   ('mm_3', 'P3', (True, True, True))
+   ('pp_1', 'lines', True)
+   ('pp_1', (0, 0), (True, True))
+   ('pp_1', (1, 1), (True, True))
+   ('pp_1', (-1, 1), (True, True))
+   ('pp_1', (1, -1), (True, True))
+   ('pp_1', (-1, -1), (True, True))
+   ('pp_1', 'P1', (True, True, True))
+   ('pp_1', 'P2', (True, True, True))
+   ('pp_1', 'P3', (True, True, True))
+   ('pp_2', 'lines', True)
+   ('pp_2', (0, 0), (True, True))
+   ('pp_2', (1, 1), (True, True))
+   ('pp_2', (-1, 1), (True, True))
+   ('pp_2', (1, -1), (True, True))
+   ('pp_2', (-1, -1), (True, True))
+   ('pp_2', 'P1', (True, True, True))
+   ('pp_2', 'P2', (True, True, True))
+   ('pp_2', 'P3', (True, True, True))
+   ('pp_3', 'lines', True)
+   ('pp_3', (0, 0), (True, True))
+   ('pp_3', (1, 1), (True, True))
+   ('pp_3', (-1, 1), (True, True))
+   ('pp_3', (1, -1), (True, True))
+   ('pp_3', (-1, -1), (True, True))
+   ('pp_3', 'P1', (True, True, True))
+   ('pp_3', 'P2', (True, True, True))
+   ('pp_3', 'P3', (True, True, True))
+   ('pp_4', 'lines', True)
+   ('pp_4', (0, 0), (True, True))
+   ('pp_4', (1, 1), (True, True))
+   ('pp_4', (-1, 1), (True, True))
+   ('pp_4', (1, -1), (True, True))
+   ('pp_4', (-1, -1), (True, True))
+   ('pp_4', 'P1', (True, True, True))
+   ('pp_4', 'P2', (True, True, True))
+   ('pp_4', 'P3', (True, True, True))
+   ('pp_5', 'lines', True)
+   ('pp_5', (0, 0), (True, True))
+   ('pp_5', (1, 1), (True, True))
+   ('pp_5', (-1, 1), (True, True))
+   ('pp_5', (1, -1), (True, True))
+   ('pp_5', (-1, -1), (True, True))
+   ('pp_5', 'P1', (True, True, True))
+   ('pp_5', 'P2', (True, True, True))
+   ('pp_5', 'P3', (True, True, True))
+   ('pp_6', 'lines', True)
+   ('pp_6', (0, 0), (True, True))
+   ('pp_6', (1, 1), (True, True))
+   ('pp_6', (-1, 1), (True, True))
+   ('pp_6', (1, -1), (True, True))
+   ('pp_6', (-1, -1), (True, True))
+   ('pp_6', 'P1', (True, True, True))
+   ('pp_6', 'P2', (True, True, True))
+   ('pp_6', 'P3', (True, True, True))
+   ('pp_7', 'lines', True)
+   ('pp_7', (0, 0), (True, True))
+   ('pp_7', (1, 1), (True, True))
+   ('pp_7', (-1, 1), (True, True))
+   ('pp_7', (1, -1), (True, True))
+   ('pp_7', (-1, -1), (True, True))
+   ('pp_7', 'P1', (True, True, True))
+   ('pp_7', 'P2', (True, True, True))
+   ('pp_7', 'P3', (True, True, True))
+   ('pp_8', 'lines', True)
+   ('pp_8', (0, 0), (True, True))
+   ('pp_8', (1, 1), (True, True))
+   ('pp_8', (-1, 1), (True, True))
+   ('pp_8', (1, -1), (True, True))
+   ('pp_8', (-1, -1), (True, True))
+   ('pp_8', 'P1', (True, True, True))
+   ('pp_8', 'P2', (True, True, True))
+   ('pp_8', 'P3', (True, True, True))
+   ('pp_9', 'lines', True)
+   ('pp_9', (0, 0), (True, True))
+   ('pp_9', (1, 1), (True, True))
+   ('pp_9', (-1, 1), (True, True))
+   ('pp_9', (1, -1), (True, True))
+   ('pp_9', (-1, -1), (True, True))
+   ('pp_9', 'P1', (True, True, True))
+   ('pp_9', 'P2', (True, True, True))
+   ('pp_9', 'P3', (True, True, True))
+  all positive items pass: True
+  negative control fails (expected): True
+  total time 580.6 s

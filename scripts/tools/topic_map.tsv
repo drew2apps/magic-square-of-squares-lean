@@ -1,0 +1,28 @@
+# Written with Claude (an AI model) for this project (POL, release 0.9.1). The map of scripts/tools/topic_tables.py:
+# which topic folder of experiments/ a LEDGER row belongs to, when the row names no experiments/<topic>/ path.
+# kind: label (a prefix of the row's bold label; first match wins over everything), section (a prefix of the LEDGER
+# section heading, after the path rule), kw (a regex on the label, tried in order, the last resort). Topic "-": no topic.
+kind	key	topic
+label	Lemma R1 in Lean: the root of the centre of a seven-square	seven_squares
+label	Lemma R1: no seven-square configuration	seven_squares
+label	Brunori	census
+label	Rank 0 by a full 2-descent in Lean for the curves of 861:620	census
+label	The first open case `e = p²q`	seven_squares
+label	The class of `Q_b` from the four-class Lean checker	census
+label	Documents	local_laws_and_pairings
+kw	[Ss]even|hourglass|\b7[A-Z]-	seven_squares
+kw	centre|Theorem T2|Theorem 124|three primes	centre_primes
+kw	Beyond the census|1000 < m|m ≤ 5000|m ≤ 9000|890 square-type	census_extended
+kw	X5|X_exc|[Ee]xceptional|Pencils|Frobenius-gcd|`q = 0`	exceptional_locus
+kw	M3-12|[Gg]enus|Ṽ|G1E|G1-	curves_on_the_surface
+kw	LL-|τ|[Ll]ocal law|good-prime|good prime|Theorem [EFG]\b|X8|Hypothesis H|LG-H|Proposition N|Cand	local_laws_and_pairings
+kw	E_08|E_LU|Jac|F0·F8·F4|forced|Lemma F\b|partner|Shioda	fibre_arithmetic_and_selmer
+kw	census|ratio|Θ₄|rank 0|rank E|L\(E,1\)|closed in tier A|Start here|second-descent|UNIFORM_RANK|Lemma [BD]\b|class of a solution|One power|step to|degenerate|valuation half|Selmer bound|square-type|class 2|corners|F0·F8·GL	census
+kw	cuboid|triangle|rational distance|Hill	cuboid_and_related
+section	Tier B	census
+section	Round 16	curves_on_the_surface
+section	Round 17	curves_on_the_surface
+section	Genus 1	curves_on_the_surface
+section	The forced Cassels	fibre_arithmetic_and_selmer
+section	Research of 1–4 December	fibre_arithmetic_and_selmer
+section	Tier promotions	fibre_arithmetic_and_selmer

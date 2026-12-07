@@ -1,6 +1,6 @@
 # x9_plain_descent_routes: rank-0 routes by a plain 2-descent for three pairs open in run 16 (run 16, agent X9)
 
-Written by an AI model (I16a, the run-16 integrator), not read by a person.
+Written with Claude (an AI model) for this project (agent I16a, the run-16 integrator).
 
 **What.** `LEANABLE_ROUTES.md` (X9's note, with review z46's corrections applied) and `X9_REPORT.md` (X9's log). For the
 twice-square member of each open pair, the two tuples left by step 3 of `SECOND_DESCENT_CHAIN.md` are those of `t = 0` and

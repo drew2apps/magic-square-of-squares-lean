@@ -1,4 +1,4 @@
-Written by an AI model (I25, the integrator of release 0.8.5), not read by a person. 4 December 2026 (UTC).
+Written with Claude (an AI model) for this project (agent I25, the integrator of release 0.8.5). 4 December 2026 (UTC).
 
 # The 1977-line run: G1E's per-line certificate on the 1977 lines of the pencil (tier D, a cross-check)
 

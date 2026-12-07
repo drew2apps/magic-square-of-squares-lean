@@ -100,7 +100,7 @@ monomial identity, says nothing about magic squares of squares.
 on covers of `V` (Gaussian factors `x_k ± i·y_k`: these make things worse, quality 1/2 for
 `√2·x_k = P_k² + Q_k²`); Vojta's conjecture for the surface. The conditional statement "Bombieri–Lang implies
 finiteness provided the curves of genus ≤ 1 with infinitely many points are degenerate" is already DES-27 of
-`NOVELTY.md` and is not repeated.
+`docs/NOVELTY.md` and is not repeated.
 
 ## W-3. Quotients by sign changes — a classification; dead for arithmetic
 
@@ -292,7 +292,7 @@ arXiv:2111.05085 (for the quoted form of Brownawell–Masser). One web search fo
 squares of squares (10 results: arXiv:1506.06621, 1610.03430, 1908.03236, 2510.08286, Wikipedia, MathWorld,
 MathPages kmath417; titles only, none about polynomial solutions). Repository: keyword searches for octahedral,
 Campedelli (none), resonance/multinet (none), Mason/Brownawell (none relevant), function field / polynomial solution
-(none), orthogonal/orthostochastic (none); `NOVELTY.md` DES-24, DES-27, `sunit_theorem/`, `xexc_curves/`,
+(none), orthogonal/orthostochastic (none); `docs/NOVELTY.md` DES-24, DES-27, `sunit_theorem/`, `xexc_curves/`,
 `xexc_geometry/` read in part.
 **Not searched:** Zenodo, GitHub (uwe-schwarz, Kepler71, others), multimagie.com, MathPages beyond the title,
 the bodies of the three arXiv papers, the literature on Campedelli surfaces and on arrangements (Falk–Yuzvinsky on

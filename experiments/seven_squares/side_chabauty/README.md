@@ -1,6 +1,6 @@
 # x7_side_chabauty: the seven-square side supports with twist ±3 (run 16, agent X7)
 
-Written by an AI model (I16a, the run-16 integrator), not read by a person.
+Written with Claude (an AI model) for this project (agent I16a, the run-16 integrator).
 
 **What.** `X7_SIDE_MOD8.md` (X7's note, with review z49's replacement texts applied) and `X7_REPORT.md` (X7's log).
 Lemma X7-M8 (`μ ≡ 1 + e₁ + e₃ (mod 8)`; the same statement as round 13's 7G-M-1, found independently; it closes the

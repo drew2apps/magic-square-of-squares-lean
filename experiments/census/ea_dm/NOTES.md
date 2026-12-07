@@ -38,7 +38,7 @@
 
 # E_a with two maps: Demjanenko–Manin at (195,28), (223,167), (609,200), (809,409)
 
-Written by an AI model (Claude, builder b2, run 13, 28 November 2026 UTC), not read by a person. Experiment, not
+Written with Claude (an AI model) for this project (agent builder b2, run 13, 28 November 2026 UTC). Experiment, not
 counted: nothing here changes a census count. The owner decides whether and how it is counted.
 
 ## What is claimed

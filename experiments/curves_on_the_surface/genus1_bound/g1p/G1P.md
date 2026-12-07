@@ -1,4 +1,4 @@
-Written by an AI model (g1p), not read by a person. Run 20, 2 December 2026 (UTC). Nothing here changes a census
+Written with Claude (an AI model) for this project (agent g1p). Run 20, 2 December 2026 (UTC). Nothing here changes a census
 count; nothing was sent anywhere; the repository and the paper were not touched.
 
 Corrected after the separate review REF20A ([reviews/review_ref20a.md](../../../../reviews/review_ref20a.md)) by the
@@ -42,7 +42,7 @@ of C1. §3 has the same status, resting on standard theorems quoted from memory 
 the 2-descent of X.1.4, and the rank of `E` over a quadratic field). Both were candidates for tier C when written; since then the separate review REF20A
 (`reviews/review_ref20a.md`) has checked both, and `LEDGER.md` lists them at tier D.
 
-## 1. Prior art (searched 2 December 2026, extending `NOVELTY.md`, `docs/REFERENCES.md`, `PRIOR_ART_TABLE.md` and the
+## 1. Prior art (searched 2 December 2026, extending `docs/NOVELTY.md`, `docs/REFERENCES.md`, `PRIOR_ART_TABLE.md` and the
 paper's search paragraph of 1 December 2026; nothing listed there was searched again)
 
 | source (date; how read) | exact statement, where | relation to C1 |

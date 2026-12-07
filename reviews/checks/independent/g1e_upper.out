@@ -1,0 +1,17 @@
+u-degrees mod p: [(233, 71), (233, 71), (233, 71)]  2 s
+deg R_01 = 30164  (71 s)
+deg R_02 = 30164  (138 s)
+affine gcd degree: 24262  homogeneous D_p = 27184 (if both R have degree 30164)
+  x=0          x = 0        multiplicity 2809
+  x=1          x = 1        multiplicity 2539
+  x=-1         x = -1       multiplicity 2539
+  y=0          x = 9/2      multiplicity 2809
+  y=1          x = 4        multiplicity 2539
+  y=-1         x = 5        multiplicity 2539
+  x+y=2        x = 7        multiplicity 2809
+  x+y=-2       x = 11       multiplicity 2809
+  x+y=0        x = 9        multiplicity 2565
+  alpha=0      x = 3        multiplicity 295
+  alpha=beta   x = 7/3      multiplicity 5
+  alpha=-beta  x = 11/3     multiplicity 5
+sum of affine multiplicities 24262 ; non-special part degree 0  total time 143 s

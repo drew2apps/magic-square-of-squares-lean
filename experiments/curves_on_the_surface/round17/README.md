@@ -1,4 +1,4 @@
-Written by an AI model (i19), not read by a person.
+Written with Claude (an AI model) for this project (agent i19).
 
 # `round17/`: research round 17, "after the census: the surface, and the exceptional locus in families" (30 November 2026)
 
@@ -54,7 +54,7 @@ delivered: pass `round17_tensor_scan/new20_exact.json` to `check_1_*`, `check_2_
 `cl_lib.py` line 37 and `cl_checks.py` line 212 load `HERE.parent / "round17_tensor_scan" / ...` instead of `HERE / ...`.
 These two one-line changes are the only edits to delivered files of this round other than the path updates of 0.9.0
 (old paths of the delivered notes and scripts rewritten to the new layout; the table of moves is
-[docs/MOVED_IN_0.9.0.md](../../../docs/MOVED_IN_0.9.0.md)). `cl_checks.py` (python-flint 0.9.0) still prints the
+[history/MOVED_IN_0.9.0.md](../../../history/MOVED_IN_0.9.0.md)). `cl_checks.py` (python-flint 0.9.0) still prints the
 committed `cl_checks.txt` byte for byte. The removed copies are in the history (release v0.8.5).
 
 **Reviews.** The round reviewed four folders itself (`round17_reviews/`, one hostile read each by a sub-agent that had
@@ -66,7 +66,7 @@ corrections below (M1–M5 must, S1–S4 should). The statements REF17 calls saf
 agents of run 18: G1C's G1-B (a bound on the plane degree of curves of genus 1, given Miyaoka's Remark G; in this
 repository since release 0.8.3, `../genus1_bound/`, tier D, reviews REFG1B and REF20A) and CUB-1 (on the cuboid
 surface; it belongs to the cuboid repository and is **not in this release**). Prior art: no literature search was
-made for the new tensors (the round's notes §7); [NOVELTY.md](../../../NOVELTY.md) §2.13 lists the round's items as
+made for the new tensors (the round's notes §7); [docs/NOVELTY.md](../../../docs/NOVELTY.md) §2.13 lists the round's items as
 "not searched" where no search was made.
 
 | Folder | Goal | Round's own review | REF17 |
@@ -140,7 +140,7 @@ hold, not pairs closed. Not reviewed by REF17.
 **`round17_m3_proofs/` (sub-agent g3; `M3_PROOFS.tex`, `.pdf`, `proofs_check.py`). Tier D for the document** (written
 proofs of steps that the M3-12 referee packet marks "computer"; no new claims; 74 exact checks). The round's review
 (g3check: not broken; 21 items, 20 applied); the corrected version was not re-read by that reviewer; textbook
-locations are from memory. A companion to the M3-12 paper (posted on aiXiv as aiXiv:2612.00004, <https://aixiv.online/abs/2612.00004>; not peer reviewed; not in this release), not part of it. Not reviewed by REF17.
+locations are from memory. A companion to the M3-12 paper (posted on aiXiv as aiXiv:2612.00004, <https://aixiv.online/abs/2612.00004>; not peer reviewed; its version 2 is `papers/rational-curves/` (release 0.9.1), posted on aiXiv as aiXiv:2612.00004v2 on 7 December 2026), not part of it. Not reviewed by REF17.
 
 **`round17_cuboid_scouting/` (sub-agent g4; `CUBOID_SCOUTING.md`). Tier D, recorded as subsumed.** G4-1, G4-2, G4-3
 (the dimensions `D(m)` = 13, 8, 68, 80, 220, 280, 532 for `m = 2, …, 8`), G4-N and G4-4 agree with the separate

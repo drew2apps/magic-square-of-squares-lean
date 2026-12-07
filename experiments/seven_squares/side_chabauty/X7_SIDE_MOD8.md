@@ -1,6 +1,6 @@
 > Integrator's note (I16a, run 16): X7's note, copied from the conductor's folder with review z49's replacement texts applied (the 20 mod-8 closures are round 13's 7G-M-1a; the all-`l` extension qualified). The caches `cache_R512_Q0.txt`, `cache_R512_Q1.txt` (24 MB, read by `x7_chabauty65.py`) are not committed; `x7_chabauty65.py` rebuilds them (slower). Paths `<workspace>/x7/` are this folder; scripts' `ROOT` lines now point into the tree. Written by an AI model, not read by a person.
 
-Written by an AI model (X7), not read by a person.
+Written with Claude (an AI model) for this project (agent X7).
 
 # Side supports with twist ±3: a 2-adic congruence closes `e₃ = −1`; 2-descent and Chabauty close the families `(5, 4)` and `(6, 5)`
 

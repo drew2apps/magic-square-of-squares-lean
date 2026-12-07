@@ -14,7 +14,7 @@ adds something. Labels used below are explained in [docs/GLOSSARY.md](docs/GLOSS
    separate review finds that it holds, and only by the owner's decision. Say "proved" only for tier A, or for tier C
    with its tier named.
 2. **LEDGER first.** LEDGER.md is the authority on tiers. Write or change the LEDGER row first; then make
-   [docs/RESULTS_INDEX.md](docs/RESULTS_INDEX.md), [MAP.md](MAP.md), [NOVELTY.md](NOVELTY.md), the folder's
+   [docs/RESULTS_INDEX.md](docs/RESULTS_INDEX.md), [docs/MAP.md](docs/MAP.md), [docs/NOVELTY.md](docs/NOVELTY.md), the folder's
    README and [CHANGES.md](CHANGES.md) agree with it. `scripts/checks/check_tiers.py` fails when a tier stated
    elsewhere differs from LEDGER's.
 3. **Search before you derive (Rule 0).** Many results here go by several names. Before you compute or write, run
@@ -22,9 +22,9 @@ adds something. Labels used below are explained in [docs/GLOSSARY.md](docs/GLOSS
    "edge_norm", "Result 1b"). Label every result **already in repo** (cite it), **extends** (cite it and say what is
    new), **new**, or **withdrawn**.
 4. **Nothing is claimed new without a prior-art search.** Search the literature and say what was searched. Then write
-   "not found in the sources searched", never "first" or "new" on its own. Record the search in `NOVELTY.md`.
+   "not found in the sources searched", never "first" or "new" on its own. Record the search in `docs/NOVELTY.md`.
 5. **Counts change only by the owner's decision.** No change may alter a census count (425 listed, 425 closed,
-   0 open; 233 in Lean, 192 by computation), a statement, a proof step or a certificate without it.
+   0 open; 293 in Lean, 132 by computation), a statement, a proof step or a certificate without it.
    `scripts/checks/check_counts.py` checks the counts in the text.
 6. **Pinned files are never edited.** A file listed in a `SHA256SUMS` file, or whose hash a certificate records
    (for example `g1e_lib.py` and `line_cert.py` of the genus-1 classification), may be moved, never changed. Put a
@@ -49,10 +49,10 @@ It runs `verify_manifest.py` (every file has the hash in `MANIFEST.sha256`), `ch
 ## Check one census row
 
 1. Find the pair in [docs/CENSUS_TABLE.md](docs/CENSUS_TABLE.md): its method, files, closing curve and Lean theorem.
-2. **A row with a Lean proof** (233 of 425): read the theorem's statement in the file named in the row (for the nine
+2. **A row with a Lean proof** (293 of 425): read the theorem's statement in the file named in the row (for the nine
    counted on Lean, start with the one-page packet in [docs/reading/](docs/reading/README.md)). Then build it (below).
    Check that the statement says what the row says: the ratio, the order, the hypotheses.
-3. **A row closed by computation only** (192 of 425): its closing curve is a row of
+3. **A row closed by computation only** (132 of 425): its closing curve is a row of
    `scripts/census/g1_full/closing_curves_192.tsv` (Weierstrass coefficients `[a1, a2, a3, a4, a6]`, the method, the
    map from the census pair). Recompute the rank with PARI, for example for (15, 8):
 
@@ -77,14 +77,15 @@ It runs `verify_manifest.py` (every file has the hash in `MANIFEST.sha256`), `ch
 
 A census row lives in these files: the pair in `MagicSquareOfSquares/G1Census1000.lean` (`exceptions1000`, generated
 by `scripts/census/g1_full/gen_census1000.py`); its method in `scripts/census/g1_full/open_pairs_1000.txt`,
-`dm_closures.txt` or `scripts/checks/check_counts_data.json`; for the 192 computation-only rows, its closing curve in
-`scripts/census/g1_full/closing_curves_192.tsv`; its Lean theorem, if any, in the files named in
+`dm_closures.txt` or `scripts/checks/check_counts_data.json`; for the 132 computation-only rows (and the 60 that moved to
+Lean in 0.9.1), its closing curve in `scripts/census/g1_full/closing_curves_192.tsv`; its Lean theorem, if any, in the files named in
 `docs/CENSUS_TABLE.md` (map: [scripts/census/g1_full/README.md](scripts/census/g1_full/README.md)). A check is a
 program that rebuilds the row from `(m, n)` and prints one line per pair, with its output committed beside it and a
 step in `.github/workflows/ci.yml`, job `quick`: `python3 -I -B <program> | diff - <output>`. Then
 `python3 scripts/checks/verify_manifest.py --write` and `bash scripts/checks/quick.sh`. A check never changes a count;
 a change of method or tier starts with the LEDGER row and needs the owner's decision (rules 2 and 5); a changed count
-also needs `check_counts_data.json`, `census_table.py`'s totals, README's census section and `docs/CENSUS_TABLE.md`
+also needs `check_counts_data.json`, `census_table.py`'s totals, the census section of `experiments/census/README.md` (the README's until 0.9.1) and
+`docs/CENSUS_TABLE.md`
 regenerated.
 
 ## Add a Lean proof
@@ -152,11 +153,9 @@ person's reading is what each one needs most.
   `experiments/fibre_arithmetic_and_selmer/selmer_e08/parity_barrier/tier_c_w2/PROOF.md` §2, and check (H), (TC) and
   (T5) there against their sources. That is the path back to tier C for the closed forms of the root numbers, their
   prime-2 factors included (`LEDGER.md`).
-- **The 78 computed rank-0 rows in Lean** (planned for 0.9.1): the census rows closed by rank 0 that have no Lean proof
-  yet ([docs/CENSUS_TABLE.md](docs/CENSUS_TABLE.md)).
-- **Mark the 8 weakest tier-B rows in `docs/CENSUS_TABLE.md`** (planned for 0.9.1): the 8 rows whose bound 1 comes
-  only from Magma or from Fisher's `Θ₄` (README, "Not proved here"); the table and its generator
-  `scripts/tools/census_table.py` change together.
+- **The 18 computed rank-0 rows left out of Lean**: 0.9.1 put 60 of the 78 rank-0 rows of 0.9.0 into Lean by 4-descents
+  (`lean_rank/LeanRank/QF78/`); the other 18 rest on `L(E,1) ≠ 0` only, and the 4-descent found no certificate for their
+  curves ([docs/CENSUS_TABLE.md](docs/CENSUS_TABLE.md), the rank-0 rows marked "computation only").
 
 ## Style
 

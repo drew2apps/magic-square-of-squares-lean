@@ -1,4 +1,4 @@
-Written by an AI model (i17h), not read by a person.
+Written with Claude (an AI model) for this project (agent i17h).
 
 # `round16_moonshot/`: research round 16, "the moon shot" (research session, 29–30 November 2026)
 
@@ -17,7 +17,7 @@ line "Written by an AI model, not read by a person." in its first three lines (i
 rerun is at the end of the round notes); i17h ran none of the session's scripts. Added in run 17, not by the session:
 `m3_verification/` (the verification of M3-12 by agents m3v and m3p, with their programs and the Magma log) and
 `moonshot_m3_bombieri_lang/ERRATUM_M3.md`. Tiers below are those of [LEDGER.md](../../../LEDGER.md), section "Round 16";
-prior art: [NOVELTY.md](../../../NOVELTY.md) §2.11.
+prior art: [docs/NOVELTY.md](../../../docs/NOVELTY.md) §2.11.
 
 **M3: rational curves on the surface (folders `moonshot_m3_bombieri_lang/`, `moonshot_m3_check/`, `m3_verification/`).
 Tier C for Theorem M3-12; verdict: holds.** In the Lucas form the surface `V ⊂ ℙ⁸` of 3×3 magic squares of squares

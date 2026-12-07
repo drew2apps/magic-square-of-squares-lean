@@ -1,0 +1,10 @@
+# Written with Claude (an AI model), POL, 7 December 2026 (UTC). The moves of release 0.9.1 (POLISH_PLAN C3 and C4, without C2 and C5: no file the papers cite moves).
+# old_path	new_path	commit	reason. A path ending in / is a folder moved whole; the longest matching row wins.
+old_path	new_path	commit	reason
+experiments/archive/	history/sessions/	C3	records of the AI sessions (round notes 6-14, the 26 November summary); nothing cites them as evidence
+docs/archive/	history/docs/	C3	superseded documents (the README until run 17, the 0.5.0 note, RECONCILE_0.8.5, the 0.8.5 CI jobs, a prior-art log, the Kepler71 audit)
+docs/MOVED_IN_0.9.0.md	history/MOVED_IN_0.9.0.md	C3	the 0.9.0 redirect table, next to 0.9.1's
+docs/BEYOND_THE_WALL.md	history/docs/BEYOND_THE_WALL.md	C3	a snapshot of 0.8.5 (DR26 finding 14)
+scripts/tools/restructure_0_9_0/	history/restructure_0_9_0/	C3	the 0.9.0 "nothing lost" tools, records of that work
+NOVELTY.md	docs/NOVELTY.md	C4	prior art per result: reference, not a front document
+MAP.md	docs/MAP.md	C4	the file-by-file map: reference, not a front document (check_links rule 2 reads it)

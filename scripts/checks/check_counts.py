@@ -1,26 +1,33 @@
 #!/usr/bin/env python3
-"""Written by an AI model (i17a, run 17; the second decision of run 17 by i17f, the third by i17i; rule C7 edited by z52, rule C9 added by i17h, run 17; the check of the capstone's list added by k11, run 18), not read by a person.
+"""Written by an AI model (i17a, run 17; the second decision of run 17 by i17f, the third by i17i; rule C7 edited by z52, rule C9 added by i17h, run 17; the check of the capstone's list added by k11, run 18; LR78's 60 rows and the recursive scan of lean_rank/LeanRank by INT33, release 0.9.1), not read by a person.
 
 The counts check: the moving numbers of the repository (scripts/checks/check_counts_data.json) against
 
   A. the sources they come from: the 425 pairs of G1Census1000.lean, the 119 of CoverDescentTable.lean, the six of
      CensusClosureMSS.lean, the 144 ratios of the batches of CensusRows.lean (K7, run 17), scripts/census/g1_full/
      open_pairs_1000.txt and dm_closures.txt (the tier-B methods), the seven-square residual file; and what the 425
-     closures rest on (233 with a Lean proof, 192 on computations only), and (k11, run 18) the list `computationOnly192`
-     of lean_rank/LeanRank/HeadlineCensus.lean, on which the capstone `LeanRank.Headline.census_capstone` rests: it
-     must be exactly the 192, and its `nineRatios` the nine closures counted on Lean; the counts of release 0.7.0 (416 / 9), of
+     closures rest on (since 0.9.1: 293 with a Lean proof, 132 on computations only; 233 / 192 until 0.9.0), and (k11,
+     run 18) the list `computationOnly192` of lean_rank/LeanRank/HeadlineCensus.lean, on which the capstone
+     `LeanRank.Headline.census_capstone` rests: it must be exactly the 192 closures that were on computations only in
+     release 0.9.0, and its `nineRatios` the nine closures counted on Lean; since 0.9.1 (LR78, INT33) also the 72 ratios
+     of the 4-descent batches LeanRank.QF78.Rows1-Rows11 (the `import` lines of lean_rank/LeanRank/QF78/Census.lean):
+     72 distinct, 12 with m > 1000, the other 60 census pairs closed by rank 0, among the 192, disjoint from every other
+     Lean list, and exactly the 60 rows of scripts/census/g1_full/closing_curves_192.tsv whose method is "rank 0
+     (ellrank)"; then `computationOnly132` of QF78/Census.lean (the 192 without them, `census_capstone_qf78`) must be
+     defined as that filter and stated with length 132; the counts of release 0.7.0 (416 / 9), of
      run 16 (418 / 7) and of run 17 before its last decision (422 / 3) follow from them by leaving out the closures
      counted by the owner's decisions of run 16 (2) and of run 17 (4, then 3);
   B. the sentences of the current-state files that state them (LEDGER's header and census rows, the census line of
-     the one-page README with its link to docs/DECISIONS.md, the census paragraph of docs/archive/OVERVIEW.md (the README
-     until run 17), docs/DECISIONS.md, the status line of docs/archive/PAPER.md); the paths are in the data file, "files";
-  C. phrases that contradict them, in the current-state files: README.md, MAP.md, docs/archive/OVERVIEW.md, docs/archive/PAPER.md,
+     the one-page README with its link to docs/DECISIONS.md, the census paragraph of history/docs/OVERVIEW.md (the README
+     until run 17), docs/DECISIONS.md, the status line of history/docs/PAPER.md); the paths are in the data file, "files";
+  C. phrases that contradict them, in the current-state files: README.md, docs/MAP.md, history/docs/OVERVIEW.md, history/docs/PAPER.md,
      docs/DECISIONS.md, the reader packets docs/reading/*.md, LEDGER.md
-     (header, tiers table, census section, and the table rows that mention run 16 or 17), NOVELTY.md (the headings of
+     (header, tiers table, census section, and the table rows that mention run 16 or 17), docs/NOVELTY.md (the headings of
      section 2 and the rows of sections 2.1 and 2.9), CHANGES.md (the lead line and the entries of runs 16 and later:
      the entries of earlier runs were true when written and are excluded by that rule), every README.md outside
-     docs/archive/ and reviews/ (but inside reviews/checks/, the reviewers' folders that were experiments/referee_*/
-     until release 0.9.0), and the comments of every Lean file of MagicSquareOfSquares/ and lean_rank/LeanRank/.
+     history/ (docs/archive/ until 0.9.1) and reviews/ (but inside reviews/checks/, the reviewers' folders that were experiments/referee_*/
+     until release 0.9.0), and the comments of every Lean file of MagicSquareOfSquares/ and lean_rank/LeanRank/ (since
+     0.9.1 with its subfolders: LeanRank/QF78/; REV-LR78, S1).
 
 Rules for C. Text is cut into units (a table row, or a paragraph of prose or of a Lean comment) and units into
 sentences (at '. ' and at table cell borders); quoted text ("...") is ignored; a sentence that reports what a text said
@@ -221,12 +228,39 @@ def check_sources(root, D, fail):
     if len(rows_new) != B['lean_census_rows'] or len(rows & nondeg) != B['census_rows_also_cover_descent']:
         fail('A', 'breakdown', f'CensusRows: {len(rows_new)} new with Lean, {len(rows & nondeg)} also by cover descent, '
              f'data {B["lean_census_rows"]}, {B["census_rows_also_cover_descent"]}')
-    lean = nondeg | ccs | set(two) | rows
+    # LR78's 4-descent batches (release 0.9.1): the ratios of the modules LeanRank.QF78.Census imports (Rows1-Rows11);
+    # their census pairs have a Lean proof (counted since 0.9.1, once the workflow qf78 is green on the release commit)
+    qt = read_or_fail(root, src['qf78_census'], fail, 'A')
+    q_all = []
+    qmods = re.findall(r'^import (LeanRank\.QF78\.Rows\d+)$', qt, re.M)
+    for mod in qmods:
+        lst = lean_list(strip_comments(read(root, os.path.join('lean_rank', *mod.split('.')) + '.lean')), 'ratios')
+        if lst is None:
+            fail('A', mod, 'no ratios list')
+            lst = []
+        q_all += lst
+    qset = set(q_all)
+    qcen = qset & S
+    out = {p for p in qset if p[0] > 1000}
+    if (len(qmods) != 11 or len(q_all) != B['qf78_ratios'] or len(qset) != len(q_all) or len(qcen) != B['lean_qf78']
+            or qset != qcen | out or not qcen <= rank0 or qcen & (set(opn) | set(two) | ccs | nondeg | rows)):
+        fail('A', src['qf78_census'], f'QF78: {len(qmods)} batches, {len(q_all)} ratios ({len(qset)} distinct), {len(qcen)} '
+             f'census pairs, {len(out)} with m > 1000; data {B["qf78_ratios"]}, {B["lean_qf78"]}; or a census pair not among '
+             'the rank-0 closures, or already in another Lean list, or a ratio with m <= 1000 outside the census')
+    ell = set()
+    for line in read_or_fail(root, src['closing_curves'], fail, 'A').split('\n'):
+        f = line.split('\t')
+        if len(f) > 3 and not line.startswith('#') and f[3] == 'rank 0 (ellrank)':
+            ell.add((int(f[1]), int(f[2])))
+    if qcen != ell:
+        fail('A', src['closing_curves'], f'the QF78 census pairs are not the {len(ell)} rows closed by "rank 0 (ellrank)": '
+             f'{len(qcen - ell)} not there, {len(ell - qcen)} not in QF78')
+    lean = nondeg | ccs | set(two) | rows | qcen
     if (len(nondeg) != B['lean_cover_descent'] or len(ccs) != B['lean_census_closure'] or len(two16) != B['lean_run16']
             or len(two17) + len(three17) != B['lean_run17']
-            or len(lean) != B['lean'] or len(nondeg) + len(ccs) + len(two) + len(rows_new) != B['lean']):
+            or len(lean) != B['lean'] or len(nondeg) + len(ccs) + len(two) + len(rows_new) + len(qcen) != B['lean']):
         fail('A', 'breakdown', f'Lean: {len(nondeg)} + {len(ccs)} + {len(two16)} + {len(two17) + len(three17)} + '
-             f'{len(rows_new)} = {len(lean)}, data {B}')
+             f'{len(rows_new)} + {len(qcen)} = {len(lean)}, data {B}')
     closed = S - set(opn)
     comp = closed - lean
     if len(comp) != B['computation_only'] or B['lean'] + B['computation_only'] != c['closed']:
@@ -242,7 +276,7 @@ def check_sources(root, D, fail):
     if len(rows) != R['supports'] or sum(l.count('OPEN') for l in rows) != R['sign_patterns']:
         fail('A', R['file'], f'{len(rows)} supports, {sum(l.count("OPEN") for l in rows)} patterns; data '
              f'{R["supports"]}, {R["sign_patterns"]}')
-    return comp, set(two)
+    return comp, set(two), qcen
 
 
 # ------------------------------------------------------------------------- A2: the list of the capstone (k11, run 18)
@@ -265,16 +299,28 @@ def check_headline(root, D, fail, res, text=None):
     if res is None:
         fail('A', rel, 'the census sources were not read, so the list was not compared')
         return
-    comp, nine = res
+    comp, nine, qcen = res
     text = strip_comments(text)
     lst = lean_list(text, 'computationOnly192')
     if lst is None:
         fail('A', rel, 'no computationOnly192 list')
         return
     S = set(lst)
-    if len(lst) != len(S) or S != comp or len(lst) != D['breakdown']['computation_only']:
-        fail('A', rel, f'computationOnly192: {len(lst)} pairs ({len(S)} distinct), {len(S - comp)} not on computations '
-             f'only, {len(comp - S)} on computations only missing; data {D["breakdown"]["computation_only"]}')
+    # since 0.9.1 the pinned list of 0.9.0 is the computation-only closures together with the 60 of QF78
+    if len(lst) != len(S) or S != comp | qcen or comp & qcen or len(lst) != D['breakdown']['computation_only_0_9_0']:
+        fail('A', rel, f'computationOnly192: {len(lst)} pairs ({len(S)} distinct), {len(S - comp - qcen)} neither on '
+             f'computations only nor in QF78, {len(comp - S)} on computations only missing, {len(qcen - S)} of QF78 '
+             f'missing; data {D["breakdown"]["computation_only_0_9_0"]}')
+    # computationOnly132 of QF78/Census.lean: the filter of computationOnly192 by the batches' ratios, of the right length
+    qrel = D['sources']['qf78_census']
+    qt = strip_comments(read_or_fail(root, qrel, fail, 'A'))
+    n = D['breakdown']['computation_only']
+    if not re.search(r'def computationOnly132 : List \(ℕ × ℕ\) :=\s*HeadlineCensus\.computationOnly192\.filter '
+                     r'\(fun q => decide \(\(\(q\.1 : ℤ\), \(q\.2 : ℤ\)\) ∉ ratiosQF78\)\)', qt) or \
+            not re.search(r'theorem computationOnly132_length : computationOnly132\.length = ' + str(n) + r' :=', qt) or \
+            len(S - qcen) != n:
+        fail('A', qrel, f'computationOnly132 is not computationOnly192 without the ratios of the batches, or its length is '
+             f'not stated as {n}')
     m = re.search(r'theorem computationOnly192_length : computationOnly192\.length = (\d+) :=', text)
     if not m or int(m.group(1)) != len(lst):
         fail('A', rel, 'computationOnly192_length does not state the length of the list')
@@ -538,13 +584,14 @@ def check_text(root, D, fail):
         if os.path.exists(os.path.join(root, rel)):
             scan.append((rel, md_units(read(root, rel)), {'ledger_like': rel == F['decisions']}))
     scan.append(('LEDGER.md', ledger_units(read(root, 'LEDGER.md')), {'ledger_like': True}))
-    scan.append(('NOVELTY.md', novelty_units(read(root, 'NOVELTY.md')), {}))
+    scan.append(('docs/NOVELTY.md', novelty_units(read(root, 'docs/NOVELTY.md')), {}))
     scan.append(('CHANGES.md', changes_units(read(root, 'CHANGES.md')), {}))
     for dp, dn, fn in os.walk(root):
         rel = os.path.relpath(dp, root)
         top = rel.split(os.sep)[0]
         # 0.9.0: reviews/ is skipped except reviews/checks/ (the reviewers' folders, experiments/referee_*/ until 0.9.0)
-        dn[:] = sorted(d for d in dn if not d.startswith('.') and not (rel == '.' and d == 'archive')
+        # 0.9.1 (POL): history/ (records of earlier states, docs/archive/ and experiments/archive/ until 0.9.1) is skipped
+        dn[:] = sorted(d for d in dn if not d.startswith('.') and not (rel == '.' and d in ('archive', 'history'))
                        and not (rel == 'reviews' and d != 'checks')
                        and not (rel == 'docs' and d == 'archive'))
         if rel != '.' and 'README.md' in fn and top != 'archive' and rel != 'reviews' and os.path.join(rel, 'README.md') not in rels:
@@ -553,11 +600,14 @@ def check_text(root, D, fail):
     closure = lean_closure(root, D['counted_lean_roots'])
     for base, prefix in [('MagicSquareOfSquares', 'MagicSquareOfSquares.'), (os.path.join('lean_rank', 'LeanRank'), 'LeanRank.')]:
         d = os.path.join(root, base)
-        for f in sorted(os.listdir(d)):
-            if f.endswith('.lean'):
-                r = os.path.join(base, f)
-                mod = prefix + f[:-5]
-                scan.append((r, lean_comment_units(read(root, r)), {'lean': True, 'closure': mod in closure}))
+        # 0.9.1 (REV-LR78, S1): lean_rank/LeanRank with its subfolders (LeanRank/QF78/); MagicSquareOfSquares/ has none
+        for dp, dn, fn in sorted(os.walk(d)):
+            dn.sort()
+            for f in sorted(fn):
+                if f.endswith('.lean'):
+                    r = os.path.relpath(os.path.join(dp, f), root)
+                    mod = prefix + os.path.relpath(os.path.join(dp, f), d)[:-5].replace(os.sep, '.')
+                    scan.append((r, lean_comment_units(read(root, r)), {'lean': True, 'closure': mod in closure}))
     nfiles = 0
     for path, units, kw in scan:
         nfiles += 1
@@ -603,6 +653,11 @@ def negative(root, D):
         lean=134, lean_census_rows=0, computation_only=291,
         computation_only_by_method={"rank0": 177, "dm_three_curves": 94, "sigma18": 18, "four_point": 2}))))
     tests.append(('run 16 count 417 / 8', mut(lambda E: E['census']['run_16'].update(closed=417, open=8))))
+    # (INT33, 0.9.1) the counts of 0.9.0, without LR78's 60 rows, and the 60 counted twice
+    tests.append(('0.9.0 counts 233 / 192', mut(lambda E: E['breakdown'].update(
+        lean=233, lean_qf78=0, computation_only=192,
+        computation_only_by_method={"rank0": 78, "dm_three_curves": 94, "sigma18": 18, "four_point": 2}))))
+    tests.append(('QF78 ratios 71', mut(lambda E: E['breakdown'].update(qf78_ratios=71))))
     refused = 0
     for name, E in tests:
         f, _ = run(root, E)
@@ -610,19 +665,19 @@ def negative(root, D):
     planted = [
         ('C1', 'README.md', 'No square has ratio 195:28 (`no_mss_195_28`); not counted: the census is unchanged.', {}),
         ('C2', 'LEDGER.md', 'At the nine open ratios exactly two tuples remain.', {}),
-        ('C3', 'NOVELTY.md', 'The census is 425 listed, 416 closed, 9 open.', {}),
+        ('C3', 'docs/NOVELTY.md', 'The census is 425 listed, 416 closed, 9 open.', {}),
         ('C4', 'CHANGES.md', 'Not done: the nine open ratios stay open in the census.', {}),
         ('C5', 'X.lean', '`(3,2)`, `(2,3)` (finite checks in the written proof) are not formalised.', {'lean': True}),
         ('C6', 'LEDGER.md', 'Both green on GitHub, run 46311585473 of the test branch.', {'ledger_like': True}),
         ('C7', 'README.md', 'The (HC1) sweep to 10⁸ is still running.', {}),
         ('C8', 'Y.lean', 'Written by an AI model. Experiment, not counted.', {'lean': True, 'closure': True}),
-        ('C9', 'NOVELTY.md', '| M3-12 | the curves of genus 0 | D (exact sympy/PARI computations; unreviewed) |', {}),
+        ('C9', 'docs/NOVELTY.md', '| M3-12 | the curves of genus 0 | D (exact sympy/PARI computations; unreviewed) |', {}),
         ('C9', 'README.md', 'Theorem M3-12 is proved in Lean.', {}),
         ('C1', 'LEDGER.md', 'The routes of 719:161 and 991:263 need the five-class step, so these ratios stay open.', {}),
-        ('C2', 'MAP.md', 'The seven open ratios and the second descent.', {}),
+        ('C2', 'docs/MAP.md', 'The seven open ratios and the second descent.', {}),
         ('C3', 'README.md', 'The census: 425 listed, 418 closed, 7 open.', {}),
         ('C3', 'X/README.md', 'Nothing here changes the census (418 closed, 7 open since run 16).', {}),
-        ('C1', 'MAP.md', 'K10 at 861:620 (`NoMSS861Final`): not counted in the census.', {}),
+        ('C1', 'docs/MAP.md', 'K10 at 861:620 (`NoMSS861Final`): not counted in the census.', {}),
         ('C2', 'README.md', 'The three open ratios, (609,200), (809,409), (861,620).', {}),
         ('C3', 'LEDGER.md', 'The census: 425 listed, 422 closed, 3 open.', {}),
         ('C8', 'Z.lean', 'Written by an AI model (k8). Experiment, not counted.', {'lean': True, 'closure': True}),

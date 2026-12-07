@@ -5,14 +5,15 @@ type: software
 authors:
   - family-names: Carlson
     given-names: Drew
+    orcid: "https://orcid.org/0009-0002-2198-2181"
 repository-code: "https://github.com/drew2apps/magic-square-of-squares-lean"
 license: Apache-2.0
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24435351
     description: "Zenodo concept DOI; resolves to the latest archived version"
-version: 0.9.0
-date-released: 2026-12-06
+version: 0.9.1
+date-released: 2026-12-07
 abstract: >-
   Is there a 3x3 magic square whose nine entries are distinct perfect squares? The problem is open, and it is not
   solved here. This repository holds Lean 4 proofs, computations and written proofs about it; each result has a
@@ -22,10 +23,13 @@ abstract: >-
   484 residue classes at 34 primes, so for m <= 1000 it is one of 425 pairs; one edge root exceeds 500); the root
   of the centre has three distinct prime factors congruent to 1 modulo 4; the two elliptic quotients of
   y^2 = F0 F8 GL have rank at least 1 for every ratio with mn(m^2 - n^2) != 0 (with M. Stoll's Mordell-Weil library); and one theorem,
-  census_capstone, reduces the edge ratio of any magic square of nine distinct squares with m <= 1000 to 192 pairs. The census of the ratios m <= 1000: all 425 are
-  closed, 233 with Lean proofs and 192 by computations with PARI, Sage and Magma (rank 0, the Demjanenko-Manin
-  argument, four points). Written proofs (tier C): the curves of geometric genus 0 on the resolved surface of
-  magic squares of squares are the 256 exceptional curves and the 128 conics (M3-12, tier C); and the curves of
+  census_capstone, reduces the edge ratio of any magic square of nine distinct squares with m <= 1000 to 192 pairs,
+  and since 0.9.1 census_capstone_qf78 (60 more rows by 4-descents) to 132. The census of the ratios m <= 1000: all 425 are
+  closed, 293 with Lean proofs and 132 by computations with PARI, Sage and Magma (rank 0, the Demjanenko-Manin
+  argument, four points). Since 0.9.1, 60 of the rank-0 closures also have a Lean proof, by 4-descents, built by the
+  CI workflow qf78.
+  The three papers written from the repository are in papers/ (they cite release 0.9.0). Written proofs (tier C): the curves of geometric genus 0 on the resolved surface of
+  magic squares of squares are the 256 exceptional curves and the 128 conics (M3-12, tier C; first stated by C. Dzoba, no priority claimed); and the curves of
   geometric genus at most 1 are classified, with no degree bound (Theorem G1E, tier C): the 16 curves of genus 1
   found by Auel and Singer are the only ones (Bruin, Thomas and Varilly-Alvarado had proved that there are
   finitely many such curves). Hence, given Faltings' theorem, no curve on the surface carries infinitely many
@@ -33,11 +37,16 @@ abstract: >-
   finitely many up to scaling. Seven more items with written proofs were promoted to tier C in release 0.9.0
   (among them Lemma F and H^0(S^2 Omega) = 0) and passed by a separate AI review (REV09-T); after a later AI deep
   review (DR26), the closed forms of the root numbers among them are tier D (second kind: the proof rests on a
-  quoted paper read only through PDF-to-text tools), their prime-2 factors included. Six of the seven are at tier C. Computed or experimental (tier D): an
+  quoted paper read only through PDF-to-text tools), their prime-2 factors included. Six of the seven are at tier C.
+  Release 0.9.1 adds, at tier C (written proofs checked by separate AI reviews; the outlines and computations at tier D),
+  the forced Cassels-Tate class on an elliptic curve of
+  each edge ratio: a sign law that excludes an explicit infinite family of edge ratios passing every congruence test
+  of the census, and, ordered by (m^2 + n^2)/2, a positive proportion of the partner classes of such ratios, with no
+  change to the census. Computed or
+  experimental (tier D): an
   extended census beyond m = 1000; a degree bound for curves of genus 1, given a quoted remark of Miyaoka
   (G1-B, tier D); research notes; and partial work on curves of genus 2 to 4 (stopped on 4 December 2026). The
-  Lean code has 5148 Lean theorems (`theorem` and `lemma` declarations: 1549 in `MagicSquareOfSquares/`, 3599 in
-  `lean_rank/LeanRank/`). Nothing is claimed as new beyond "not found in the sources searched". The project is led
+  Lean code has 10500 Lean theorems (`theorem` and `lemma` declarations: 1549 in `MagicSquareOfSquares/`, 8951 in `lean_rank/LeanRank/`). Nothing is claimed as new beyond "not found in the sources searched". The project is led
   by its author, who set its direction, researched the literature, reviewed the results and discussed them with
   others; the Lean code, the written proofs, the programs and the documents were written with Claude, Anthropic's
   AI model. Each result says what has checked it (the Lean kernel, computer algebra, or separate AI reviews of a

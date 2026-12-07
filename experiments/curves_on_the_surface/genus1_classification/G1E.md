@@ -1,4 +1,4 @@
-Written by an AI model (g1e), not read by a person. Run 20 research agent, 2-3 December 2026 (UTC).
+Written with Claude (an AI model) for this project (agent g1e). Run 20 research agent, 2-3 December 2026 (UTC).
 Nothing here changes a census count. Nothing was sent anywhere. Status words follow the repository's tiers.
 **Current status (release 0.8.5, `LEDGER.md` section "Genus 1, the classification", the authority):** Theorem G1E,
 G1E-12, Lemma LC and the written proof chain below are **tier C**: a written proof whose computational steps are exact

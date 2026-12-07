@@ -1,4 +1,4 @@
-Written by an AI model (g1c), not read by a person. Run 18 research agent, 30 November – 1 December 2026 (UTC).
+Written with Claude (an AI model) for this project (agent g1c). Run 18 research agent, 30 November – 1 December 2026 (UTC).
 Revised by g1f (an AI model, 2 December 2026) after the hostile review REFG1B (`reports/refg1b.md`): findings M1, M2,
 S1–S3 and the nits are applied; every change is listed in §11 and committed separately in `g1f/` (git log).
 Nothing here changes a census count. Nothing was sent anywhere. Status words follow the repository's tiers: **proved**
@@ -539,7 +539,7 @@ With all five, the list would be complete; nothing here is a claim that it is.
 
 ## 11. Changes by g1f (2 December 2026, after REFG1B)
 
-Written by an AI model (g1f), not read by a person. Each item is a separate commit in `g1f/` (git log).
+Written with Claude (an AI model) for this project (agent g1f). Each item is a separate commit in `g1f/` (git log).
 
 - **M1 (quintic case list).** `lowdeg/configs_d5all.py` and `configs_d4.py`: `canon()` now keys an odd point by
   (label, image point = the set of cell lines through it, odd set). Re-enumeration: **48** quintic classes

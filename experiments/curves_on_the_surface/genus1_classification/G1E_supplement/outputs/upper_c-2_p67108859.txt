@@ -1,0 +1,18 @@
+minors exact at c = -2: 24s
+evaluated: 33s
+R01: degree 30164 (fallback points 0); check at 3 random points ok; 43s
+R02: degree 30164 (fallback points 0); check at 3 random points ok; 52s
+affine gcd degree 24262; homogeneous gcd degree D_p = 24262 + 2922 = 27184; 53s
+  multiplicity at x=0     (x = 0): 2809
+  multiplicity at x=1     (x = 1): 2539
+  multiplicity at x=-1    (x = -1): 2539
+  multiplicity at y=0     (x = 9/2): 2809
+  multiplicity at y=1     (x = 4): 2539
+  multiplicity at y=-1    (x = 5): 2539
+  multiplicity at x+y=2   (x = 7): 2809
+  multiplicity at x+y=-2  (x = 11): 2809
+  multiplicity at x+y=0   (x = 9): 2565
+  multiplicity at a=0     (x = 3): 295
+  multiplicity at a=b     (x = 7/3): 5
+  multiplicity at a=-b    (x = 11/3): 5
+sum over affine special points 24262; non-special part degree 0; total 187s

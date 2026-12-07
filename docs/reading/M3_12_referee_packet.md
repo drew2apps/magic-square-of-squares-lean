@@ -11,7 +11,7 @@ The source write-up is `R16/moonshot_m3_bombieri_lang/MOONSHOT_M3.md` §10 (kept
 author); not yet peer-reviewed.
 
 *Added in release 0.8.2 (run 19, i19, an AI model):* the paper written from this proof is posted
-on aiXiv as aiXiv:2612.00004v1, <https://aixiv.online/abs/2612.00004> (not peer reviewed; not in this release; its numbering differs from this packet's). Some of its algebra
+on aiXiv as aiXiv:2612.00004v1, <https://aixiv.online/abs/2612.00004> (not peer reviewed; its numbering differs from this packet's; a later version, with different numbering, is `papers/rational-curves/` (release 0.9.1), posted on aiXiv as aiXiv:2612.00004v2 on 7 December 2026). Some of its algebra
 and finite computations are kernel-checked in Lean (`LEDGER.md`, section "Round 16", the row on M3-12's Lean check, in
 the wording of the review REFK13); the geometry is not, and the theorem stays tier C.
 
@@ -223,12 +223,17 @@ regular on `Ṽ` are `ω₄` (`m = 4`) and `ω₄²` (`m = 8`); see `ERRATUM_M3.
   branched along lines): Vojta 2000 (Büchi's surfaces), García-Fritz–Urzúa, Math. Z. 2020 (Cor. 4.3), and
   Bruin–Thomas–Várilly-Alvarado for Barth's sextic (§8). M3-12 is this method applied to the nine-line arrangement
   of the 3×3 grid.
-- **Not found in the sources searched** (m3p; p18; `NOVELTY.md` row M3-12): the differential `ω₄` (and `ω₃`), the
+- *Added in release 0.9.1 (INT33, 7 December 2026):* **the list of all rational curves on `Ṽ` and corollary (a) are
+  not new.** They were stated first by C. Dzoba (`E1-DIFFERENTIALS.md`, Theorem 6.4, 24 October 2026; unrefereed;
+  known here only through V. Jandhyala's account), by a symmetric differential and the same pencil of plane cubics, and
+  checked by Jandhyala's computer check (Zenodo 10.5281/zenodo.24441957), which also states corollary (a). No
+  priority is claimed (`docs/NOVELTY.md`, row M3-12). The next item records what the searches of 30 November 2026 found.
+- **Not found in the sources searched** (m3p; p18; `docs/NOVELTY.md` row M3-12; until 0.9.0): the differential `ω₄` (and `ω₃`), the
   integration of its web by the pencil of cubics, the list of all rational curves on `Ṽ`, and corollary (a). The
   searches were made through page-summarising readers and code search; MathPages, multimagie.com, zbMATH and
   MathSciNet were not searched.
 - *Added in release 0.8.4 (i21, 3 December 2026):* the sentence above describes the searches of m3p and p18 only (30 November
-  2026); for zbMATH it is stale. The paper posted as aiXiv:2612.00004v1 (not in this repository) has an appendix "Sources
+  2026); for zbMATH it is stale. The paper posted as aiXiv:2612.00004v1 (a later version, with different numbering, is `papers/rational-curves/` (release 0.9.1), posted on aiXiv as aiXiv:2612.00004v2 on 7 December 2026) has an appendix "Sources
   checked" (Appendix C; read by i21 in the LaTeX source that `LEDGER.md` cites, SHA-256 `29f99be6…bc1ea`, which differs
   from the posted source only in two comment lines). It states a later search by the author with AI research tools
   (22 November to 1 December 2026): the works cited, the papers citing Bruin–Thomas–Várilly-Alvarado and Auel–Singer on

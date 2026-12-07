@@ -92,4 +92,4 @@ A longer companion (added in run 17): [LL5_NOTE.md](../../experiments/curves_on_
 - LL-3, LL-7 and the tables for every tuple (LL-T) are proved by enumeration in `LOCAL_LAW.md` (tier C/D), not in
   Lean; LL-U is a conjecture. The `τ±` sieve needs LL-7 as well.
 - Prior art (review z44): the Kepler71 notes have a 2-adic criterion of this shape, its witnesses and procedure, and
-  the emptiness at `p ≡ 5 (mod 8)`, for another system; no novelty is claimed (`LOCAL_LAW.md` §9, `NOVELTY.md`).
+  the emptiness at `p ≡ 5 (mod 8)`, for another system; no novelty is claimed (`LOCAL_LAW.md` §9, `docs/NOVELTY.md`).

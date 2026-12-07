@@ -1,4 +1,4 @@
-Written by an AI model (g1f), not read by a person.
+Written with Claude (an AI model) for this project (agent g1f).
 
 # `prop/`: the quintic systems with derived vanishing orders (g1f, 2 December 2026)
 

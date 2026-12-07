@@ -213,7 +213,7 @@ groups of `E_08, E_LU, E_mix` and the class of `τ^±` in them are computable in
   nothing is asserted about their content. Zenodo, GitHub (uwe-schwarz), multimagie.com: not searched.
 - The methods are standard (Hensel, Hasse's bound, quadratic reciprocity, Hypothesis H as in conditional
   Hasse-principle arguments). Presented as bookkeeping for the project.
-- Found later (`NOVELTY.md` LOC-22, from review z44's reading for Proposition N): the principle behind LG-H — near
+- Found later (`docs/NOVELTY.md` LOC-22, from review z44's reading for Proposition N): the principle behind LG-H — near
   a rational point at which all forms are non-zero squares, any finite set of local conditions leaves infinite
   progressions of parameters — is in the Kepler71 notes (`bridge/qc40/MIXED_GENUS2_BRIDGE_2026-09-12.md` §1, 12
   September 2026) for another system.

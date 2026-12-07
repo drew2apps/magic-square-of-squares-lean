@@ -1,0 +1,8 @@
+A15000 {'ratios': 98, 'pairings': 2129, 'AGREE': 2129, 'DIFF': 0, 'pairing -1': 790, 'closed ratios': 66}
+B3000 {'ratios': 148, 'pairings': 1144, 'AGREE': 1144, 'DIFF': 0, 'pairing -1': 304, 'closed ratios': 80}
+census {'ratios': 46, 'pairings': 323, 'AGREE': 323, 'DIFF': 0, 'pairing -1': 39, 'closed ratios': 9}
+control {'ratios': 20, 'pairings': 130, 'AGREE': 130, 'DIFF': 0, 'pairing -1': 0, 'closed ratios': 0}
+TOTAL {'ratios': 312, 'pairings': 3726, 'AGREE': 3726, 'DIFF': 0, 'pairing -1': 1133, 'closed ratios': 155}
+repo failed (DFull found no 2-adic local point): [(2021, 640), (2176, 1025), (13225, 5248), (13489, 13056)]
+ratios of ratio_sets.txt with no comparison: 4 [(2021, 640), (2176, 1025), (13225, 5248), (13489, 13056)]
+time per ratio (s): median 0.9, max 562.5, total 5963

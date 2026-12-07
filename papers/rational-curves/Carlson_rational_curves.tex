@@ -1,0 +1,1587 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{computation}[theorem]{Computation}
+
+\newcommand{\PP}{\mathbf{P}}
+\newcommand{\cI}{\mathcal{I}}
+\newcommand{\wt}{\widetilde}
+\DeclareMathOperator{\ord}{ord}
+
+\title[Rational curves on the magic-squares surface]{Rational curves on the surface of $3\times 3$ magic squares of squares}
+\author{Drew Carlson}
+\date{6 December 2026}
+
+\begin{document}
+
+\begin{abstract}
+Let $V\subset \PP^8$ be the surface of $3\times3$ magic squares of squares, up to scaling: a complete
+intersection of six quadrics with $256$ ordinary double points. We give a complete, self-contained proof that, over
+an algebraically closed field of characteristic $0$, the irreducible curves of geometric genus $0$ on the minimal
+resolution $\wt V$ are exactly the $256$ exceptional curves and the strict transforms of $128$ conics, the squares
+with at most three distinct entries. In particular, $V$ contains no rational curve of degree other than $2$ in
+$\PP^8$, and there is no one-parameter family of magic squares of nine distinct squares, rational in the parameter
+and non-constant up to a common factor. This classification was first stated by Dzoba in an unrefereed document of
+October 2026, with an argument through a symmetric differential and the same pencil of plane cubics, and that
+argument was confirmed by an independent computer check of Jandhyala; the part of degree at most $2$ was known
+earlier, from Michaud-Rodgers and from Auel and Singer (no lines) and the MagicNumbers archive (the $128$ conics). We
+follow the same route
+and write out every step: an explicit symmetric $4$-differential $\omega_4$, regular on $\wt V$, with a
+hand-checkable criterion along the exceptional curves; the rational first integral of the $4$-web it defines in the
+plane, whose rational integral curves are fifteen lines and two conics; and the geometric genera of the curves above
+these and the cell lines, from Riemann--Hurwitz. The computations involved are exact and short and are printed in
+full; they have been checked independently, in at least two of SymPy, PARI/GP and Magma, and part of the algebra in
+the proof
+assistant Lean~4.
+\end{abstract}
+
+\maketitle
+
+
+\section{Introduction}
+
+\subsection{The surface}\label{sec:intro-form}
+Every $3\times 3$ magic square (rows, columns and both diagonals with one
+sum) can be written in Lucas' form
+\[
+\begin{array}{ccc}
+E+\alpha & E-\alpha-\beta & E+\beta \\
+E-\alpha+\beta & E & E+\alpha-\beta \\
+E-\beta & E+\alpha+\beta & E-\alpha
+\end{array}
+\]
+(adding the four lines through the centre and subtracting the three rows shows that the common sum is $3E$, with
+$E$ the centre; then $\alpha$ and $\beta$ are read off two corners, and each other entry is a line sum minus two
+known entries; conversely this square is magic), so the nine entries are the nine linear forms
+$\ell_c=E+i\alpha+j\beta$, $c=(i,j)\in\cI=\{-1,0,1\}^2$.
+The forms with $(i,j)=(\pm1,0)$ or $(0,\pm1)$ occur at the corners of the
+displayed square, those with $(i,j)=(\pm1,\pm1)$ at the midpoints of its
+sides (``edge cells''), and $(0,0)$ is the centre. Let
+\[
+V=\{[z]\in\PP^8:\text{there is }(E:\alpha:\beta)\text{ with }
+z_c^2=\ell_c(E,\alpha,\beta)\text{ for all }c\in\cI\},
+\]
+the surface of $3\times 3$ magic squares of squares, cut out by the six
+quadrics that express that $(z_c^2)$ lies in the three-dimensional space of
+magic squares. It is the surface $V$ of Auel--Singer \cite{AS26} and
+$X_{ms}$ of Bruin--Thomas--V\'arilly-Alvarado \cite[Thm.~1.5]{BTVA22}.
+The map $\pi:V\to\PP^2$, $[z]\mapsto(E:\alpha:\beta)$, is the quotient by
+the sign changes $G=\{\pm1\}^9/\pm1\cong(\mathbf{Z}/2)^8$, branched along
+the nine \emph{cell lines} $L_c=\{\ell_c=0\}$. $V$ has exactly $256$
+singular points, all ordinary double points (Lemma~\ref{lem:cover}); let
+$\rho:\wt V\to V$ be the blow-up of these points (the minimal resolution)
+and $\mathcal{E}_q=\rho^{-1}(q)$ the exceptional curves. By a curve on $V$ or $\wt V$ we mean an irreducible
+closed curve. Strict transform is a bijection from the curves on $V$ to the curves on $\wt V$ other than the
+$\mathcal{E}_q$; a curve and its strict transform have the same normalisation, hence the same geometric genus.
+
+A rational point of $V$ with $z_c$ non-zero and $z_c^2$ pairwise distinct is
+a magic square of nine distinct squares; whether one exists is a long-standing
+open question (see \cite{Bre99} and \cite{AS26}). This is one motivation for the present paper. $\wt V$ is of
+general type \cite{AS26}. The Bombieri--Lang conjecture \cite{Lan86}, in its weak form, predicts that for every
+number field $K$ the set $\wt V(K)$ is not Zariski dense. Its Zariski closure would then be a finite union of
+points and curves; by Faltings' theorem \cite{Fal83}, applied to their normalisations, the curves of geometric
+genus at least $2$ among them contain only finitely many $K$-points. So, conditionally on that conjecture, all but
+finitely many $K$-points of $\wt V$ lie on finitely many curves of geometric genus $0$ or $1$. The results of this
+paper are unconditional; the conjecture only explains why the curves of genus $0$ and $1$ are the ones to
+determine. The curves of geometric genus $1$ are treated in the companion paper \cite{Car-G1}; the present paper
+does not depend on it.
+
+\subsection{Results}
+
+\begin{theorem}[Dzoba \cite{Dz26}]\label{thm:main}
+Let $k$ be an algebraically closed field of characteristic $0$. The
+irreducible curves of geometric genus $0$ on $\wt V$ are exactly
+\begin{enumerate}
+\item the $256$ exceptional curves $\mathcal{E}_q$, and
+\item the strict transforms of the $128$ conics of $V\subset\PP^8$ lying
+over the lines $\alpha=0$ and $\beta=0$ of $\PP^2$, $64$ over each
+(Lemma~\ref{lem:conics}); the points of those over $\alpha=0$ are the magic
+squares with entries among $E-\beta,E,E+\beta$, and similarly
+for $\beta=0$.
+\end{enumerate}
+Equivalently, the irreducible curves of geometric genus $0$ on $V$ itself
+are exactly these $128$ conics; in particular $V$ contains no rational
+curve of degree $\ne2$ in $\PP^8$.
+\end{theorem}
+
+\begin{corollary}\label{cor:family}
+Let $K$ be a field of characteristic $0$ and $s$ an indeterminate.
+\begin{enumerate}
+\item Let $g\ne0$ and $z_c\in K(s)$, not all $z_c$ zero, be such that
+$(gz_c^2)_{c\in\cI}$ is a magic square. Then one of the following holds:
+\begin{enumerate}
+\item[(a)] there are $h\in K(s)$ and $a_c\in K$, not all zero, with $z_c=ha_c$ for all $c$ (the family is
+constant up to a common factor);
+\item[(b)] $z_c^2=E+j\beta$ for all $c=(i,j)$, with $E,\beta\in K(s)$;
+\item[(c)] $z_c^2=E+i\alpha$ for all $c=(i,j)$, with $E,\alpha\in K(s)$.
+\end{enumerate}
+In cases (b) and (c) the nine entries take at most three distinct values. In particular there is no
+one-parameter family of $3\times3$ magic squares of nine distinct squares over $K$, rational in the parameter,
+that is non-constant up to a common factor. Geometrically: the image of a non-constant rational map
+$\PP^1_{\bar K}\to V$ does not meet the locus of points whose nine entries $z_c^2$ are pairwise distinct.
+\item (Proved earlier in \cite{MN26}; for lines, \cite[Thm.~5.4]{MR19} and \cite[Prop.~A.1]{AS26}.) Over $\bar K$, $V$
+contains
+no line and exactly $128$ irreducible conics.
+\end{enumerate}
+\end{corollary}
+
+\emph{Relation to earlier results.} Bruin, Thomas and V\'arilly-Alvarado proved that $\wt V$ has only finitely
+many curves of geometric genus $0$ or $1$ \cite[Thm.~1.5]{BTVA22}, without listing them. Theorem~\ref{thm:main} was
+first stated by Dzoba in an unrefereed document dated 24 October 2026 \cite[Thm.~6.4]{Dz26}, with a proof by a
+symmetric differential and the same pencil of plane cubics, and was confirmed by an independent computer check of
+Jandhyala \cite{Jan26}, which also records the table of genera of Proposition~\ref{prop:table}; we know Dzoba's
+document through that check. Part~(1) of Corollary~\ref{cor:family} is a direct consequence of
+Theorem~\ref{thm:main}, and its geometric form is stated in \cite{Jan26} as a consequence of \cite[Thm.~6.4]{Dz26}.
+Part~(2) was proved earlier by other means: the absence of lines by Michaud-Rodgers \cite[Thm.~5.4]{MR19} and then by
+Auel and Singer \cite[Prop.~A.1]{AS26}, who left
+open whether the $128$ conics are all the conics on $V$ \cite[Remark~A.2]{AS26}, and the completeness of the $128$
+conics in the MagicNumbers archive \cite{MN26}, by an elementary argument. Dzoba's document is unrefereed and no
+longer publicly available. The contribution of the present paper is a complete written proof that can be checked line
+by line: the explicit differential $\omega_4$ and its regularity along the exceptional curves by a criterion that can
+be checked by hand (Proposition~\ref{prop:regular}, \S\ref{sec:exceptional}); the first integral of its web and the
+completeness of the list of its rational integral curves (Proposition~\ref{prop:web}); and the parity data behind the
+genera (\S\ref{sec:genera}). Every computation is printed; those listed in Table~\ref{tab:vmap} have been recomputed
+in at least two of SymPy, PARI/GP and Magma (those of Lemma~\ref{lem:cover} in one), and part of the algebra is
+checked in Lean~4 (\S\ref{sec:computed}). We claim no priority for the classification, the method or
+the table of genera.
+
+\begin{remark}\label{rem:notdecide}
+Theorem~\ref{thm:main} does not decide whether a magic square of nine distinct squares exists: such a square lies on
+no rational curve of $V$, but it may lie on a curve of genus $\ge1$ or on no curve of low genus. Arithmetic
+constraints on such a square are studied in the companion paper \cite{Car-ER}.
+\end{remark}
+
+\subsection{Prior work}\label{sec:prior}
+Bruin, Thomas and V\'arilly-Alvarado \cite[Thm.~1.5]{BTVA22} prove that $V$
+is \emph{algebraically quasi-hyperbolic}: it has only finitely many curves
+of geometric genus $0$ or $1$. Their proof is a count of sections using the
+$256$ nodes: it shows that $\wt V$ has many symmetric differentials
+(sections of $S^m\Omega$ for $m\ge47$; indeed
+$h^0(\wt V,S^{47}\Omega)\ge8448$), but gives no explicit differential on $V$
+and no list of curves. In \S7 of \cite{BTVA22} they write: ``Unfortunately, $X_{ms}$ is out of range of
+current computational techniques'', so the methods of their Cor.~6.5 (curves in the resultant locus of two
+differentials) cannot be applied there.
+
+Auel and Singer \cite{AS26} (preprint) compute the invariants of $\wt V$
+($q=0$, $p_g=111$, $K^2=576$, $c_2=768$), exhibit the $128$ conics (their
+family $Z_3$) and $16$ curves of genus $1$ over the centre line $E=0$,
+prove that $V$ contains no line (Prop.~A.1, by Gr\"obner bases), and leave
+open whether the $128$ conics are all the conics on $V$ (Remark~A.2).
+
+The MagicNumbers archive \cite{MN26} (an unrefereed online research archive; record dated 12 September 2026)
+proves the degree-$\le2$ statement by an elementary argument: binary forms, unique factorisation, a case analysis
+on the centre. It also bounds the order to which the centre can vanish on a rational curve of any degree. It does
+not classify higher-degree or genus-$1$ curves; a companion record judged a complete low-genus classification out
+of reach at the time, for want of an explicit differential.
+
+Bogomolov's idea was to control the curves of bounded genus on a surface of general type with a symmetric
+differential; see \cite{Des79}. Vojta \cite{Voj00} made the idea explicit for B\"uchi's surfaces,
+Garc\'ia-Fritz \cite{GF18} and Garc\'ia-Fritz--Urz\'ua \cite[Cor.~4.3]{GFU20} developed it for cyclic covers of
+the plane branched along lines tangent to a conic, and Bruin--Thomas--V\'arilly-Alvarado use it for the
+perfect-cuboid surface \cite[Lemma~7.2]{BTVA22} and, by resultants of two differentials, for Barth's sextic
+\cite[\S8.1]{BTVA22}. For the arrangement of the nine lines dual to the $3\times3$ grid it was carried out by
+Dzoba \cite{Dz26}, whose argument, as described in \cite{Jan26}, uses a regular symmetric differential built from
+the two plane cubics of \S\ref{sec:web}, finds the same first integral, the same fifteen integral lines and the
+same two dual conics, and computes the same genera. Jandhyala \cite{Jan26} re-derived each computational step of
+that argument with independent programs (SymPy and PARI/GP) on 25 October 2026; his check is a computer check, not
+a referee report. The present paper gives the argument in full, with proofs of each step.
+
+\subsection{Outline of the proof}
+(1) $\pi:V\to\PP^2$ is a $(\mathbf{Z}/2)^8$ Kummer cover branched along
+nine lines (\S\ref{sec:surface}). (2) The rational tensor $\eta_4$ of
+\S\ref{sec:omega} pulls back to a section $\omega_4$ of $S^4\Omega_{\wt V}$
+(Proposition~\ref{prop:regular}); the check along the exceptional curves
+uses only the sufficient direction of the local criterion of
+\S\ref{sec:exceptional}. (3) The pullback of a regular symmetric
+differential to the normalisation of a rational curve is zero, so the image $\Gamma\subset\PP^2$ of a
+rational curve is a cell line or an integral curve of the $4$-web
+$\eta_4=0$ (Proposition~\ref{prop:integral}). (4) The web has the rational
+first integral $\kappa=c_1(c_1^2-c_0^2)/c_2(c_2^2-c_0^2)$ in the coordinates
+$(c_0:c_1:c_2)$ of the tangent line; so the tangent lines of a non-linear integral
+curve lie on one cubic of the pencil through the nine points dual to the
+cell lines, and the rational integral curves are $15$ lines and $2$ conics
+(\S\ref{sec:web}). (5) Over these curves, Riemann--Hurwitz for
+$(\mathbf{Z}/2)^r$-covers of $\PP^1$ gives genus $0$ only over $\alpha=0$
+and $\beta=0$ (\S\ref{sec:genera}).
+
+\subsection{Computations}
+The proof uses a few short exact computations: the local expansions of $\omega_4$ (step 2,
+Computation~\ref{comp:omega}), the line integral curves, the first-integral identity and the singular members of
+the pencil (step 4, \S\ref{sec:web}), and the intersection data for the genera (step 5, \S\ref{sec:genera}). All
+are printed in a form that can be checked by hand. They have also been checked with independent programs in SymPy,
+PARI/GP and Magma, and part of the algebra in Lean~4; \S\ref{sec:computed} summarises these checks.
+
+
+\section{The surface and its resolution}\label{sec:surface}
+
+\subsection{The nine lines}
+Identify the cell line $L_c$ with the point $(1:i:j)$ of the dual plane.
+Three cell lines are concurrent if and only if the three points $(i,j)$ are
+collinear in the affine plane, i.e.\ form one of the eight lines of the
+$3\times3$ grid: three rows $\{i=\mathrm{const}\}$, three columns
+$\{j=\mathrm{const}\}$, two diagonals. (These are lines of the index grid,
+not of the magic square.) No four points of the grid are collinear.
+
+\begin{lemma}\label{lem:arrangement}
+The nine cell lines meet in $20$ points: $8$ triple points, one for each
+line $\{P,M,Q\}$ of the grid ($M$ the middle cell), where
+$\ell_M=(\ell_P+\ell_Q)/2$; and $12$ double points. The triple points are
+$(0:1:0)$, $(0:0:1)$, $(0:1:\pm1)$ (on the centre line $E=0$) and
+$(1:\pm1:0)$, $(1:0:\pm1)$. A corner-cell line passes through $2$ triple
+and $4$ double points, an edge-cell line through $3$ and $2$, the centre
+line through $4$ and $0$.
+\end{lemma}
+
+\begin{proof}
+$\ell_c$ is affine-linear in $c$, so $\ell_M=(\ell_P+\ell_Q)/2$ for a grid
+line. Of the $36$ pairs of cells, $24$ lie on a grid line; the other $12$
+give double points. The counts per line follow from the grid: a corner cell
+lies on $2$ grid lines, an edge cell on $3$, the centre on $4$.
+\end{proof}
+
+\subsection{The cover}
+
+The nine forms span the three-dimensional space of linear forms, so they
+satisfy six independent linear relations; applied to the $z_c^2$ they give
+the six quadrics defining $V$. Over a point $x\in\PP^2$ the $z$ with
+$z_c^2=\ell_c(x)$ form one $G$-orbit, so $\pi$ is the quotient by $G$,
+finite of degree $256$.
+
+\begin{lemma}\label{lem:cover}
+\begin{enumerate}
+\item The scheme defined by the six quadrics is reduced, so equals $V$; $V$
+is an irreducible, normal complete intersection of degree $64$. (Of (1), the rest of the paper uses only that $V$
+is reduced and irreducible, so that $k(V)$ is a field.)
+\item Over a point on no cell line $\pi$ is \'etale. Over a point on exactly
+one cell line $L_c$, $V$ is smooth and, in suitable local (formal)
+coordinates $(w,s)$, $\pi(w,s)=(w^2,s)$ with $w^2=\ell_c/L_0$, $L_0$ a
+linear form not vanishing at $x$. Over a double point, $V$ is smooth and
+$\pi(w_1,w_2)=(w_1^2,w_2^2)$.
+\item Over the triple point of the grid line $\{P,M,Q\}$ lie $32$ points;
+at each, $V$ is formally isomorphic to the cone
+$y_M^2=(y_P^2+y_Q^2)/2$, an ordinary double point; here $y_c=z_c$ for the
+representative $x$ of the base point normalised by $L_0(x)=1$, $L_0$ a
+linear form with $L_0\ne0$ at the triple point.
+\end{enumerate}
+Hence $V$ has exactly $256$ singular points, all ordinary double points.
+\end{lemma}
+
+\begin{proof}
+Over the open set $\{L_0\ne0\}$ of $\PP^2$,
+$V$ is $\{(x,y)\in k^3\times k^9:L_0(x)=1,\ y_c^2=\ell_c(x)\}/\pm1$.
+At a point over $x$, the $y_c$ with $\ell_c(x)\ne0$ are, in the completed
+local ring, power series in local coordinates $(A,B)$ of $\PP^2$ at $x$:
+a unit $f$ of $k[[A,B]]$ has a square root in $k[[A,B]]$: write $f=c^2(1+g)$ with $c\in k^*$ ($k$ is
+algebraically closed) and $g$ in the maximal ideal, and use the binomial series of $(1+g)^{1/2}$, whose
+coefficients lie in $\mathbf{Z}[\tfrac12]$ (or Hensel's lemma, \cite[\S7.5]{Eis95}; characteristic $\ne2$). So the completed local ring is
+$k[[A,B]][y_c:\ell_c(x)=0]/(y_c^2-\ell_c/L_0)$. If none, one or two cell forms
+vanish at $x$ (two cell forms are linearly independent), this gives (2). At a triple
+point take $A=\ell_P/L_0$, $B=\ell_Q/L_0$; then $\ell_M/L_0=(A+B)/2$ and
+the ring is $k[[y_P,y_Q,y_M]]/(y_M^2-(y_P^2+y_Q^2)/2)$, an $A_1$
+singularity; the six other $z_c$ are non-zero, giving $2^6/2=32$ points.
+$8\times32=256$. For (1): eliminating $x$ (it is a linear function of the
+$z_c^2$), the scheme defined by the six quadrics is
+$\{(x,z):z_c^2=\ell_c(x)\}$, so the local computations above apply to it.
+It has dimension $2$ ($\pi$ is finite), so it is a complete intersection
+of six quadrics, of degree $2^6$ and Cohen--Macaulay; it is generically
+reduced and its singular locus is finite, so it is reduced and normal
+(Serre's criterion, \cite[Thm.~23.8]{Mat86}, \cite[Tags~031R, 031S]{Stacks}). Every component has dimension $2$
+and maps onto $\PP^2$, so $V$ is irreducible because the generic fibre of $\pi$ is the
+field $k(a,b)(\sqrt{\ell_c/E}:c)$ of degree $2^8$ ($a=\alpha/E$,
+$b=\beta/E$). Indeed, the eight polynomials $\ell_c/E=1+ia+jb$, $c\ne(0,0)$, have degree $1$ and are pairwise
+non-proportional, so they are pairwise non-associated irreducibles of the unique factorisation domain $k[a,b]$. A
+product of a non-empty subset of them therefore has a prime factor of multiplicity one and is not a constant times a
+square in $k(a,b)$; so their classes in $k(a,b)^*/k(a,b)^{*2}$ are independent, and by Kummer theory
+(characteristic $\ne2$) adjoining their square roots gives a field of degree $2^8$.
+\end{proof}
+
+\subsection{The resolution}
+$\rho:\wt V\to V$ blows up the $256$ nodes; $\wt V$ is smooth, each
+$\mathcal{E}_q$ is a smooth rational curve with $\mathcal{E}_q^2=-2$, and
+$G$ acts on $\wt V$. We use two local descriptions near $\mathcal{E}_q$,
+with $y_P,y_Q,y_M$ as in Lemma~\ref{lem:cover}(3):
+\begin{itemize}
+\item[(R1)] \emph{Blow-up chart.} In the chart of the blow-up of the cone at its vertex in which $y_P$ generates
+the ideal of the vertex, that is $y_P=t$, $y_Q=ts$, $y_M=tr$, the strict transform of $\{y_M^2=(y_P^2+y_Q^2)/2\}$ is
+$\{(t,s,r):2r^2=1+s^2\}$, the product of the smooth affine conic $2r^2=1+s^2$ in the $(s,r)$-plane with the
+$t$-line, and $\mathcal{E}_q$ is $\{t=0\}$, a copy of the projective conic
+$\mathcal{E}_q=\{y_M^2=(y_P^2+y_Q^2)/2\}\subset\PP^2$. The projection $(t,s,r)\mapsto(t,s)$ is \'etale where
+$\partial(2r^2-1-s^2)/\partial r=4r\ne0$. So near every point of $\mathcal{E}_q$ with $r\ne0$ in this chart, that is
+at all but four points of $\mathcal{E}_q$ (the two with $y_P=0$, which lie in the other chart, $s=\infty$, and the
+two with $y_M=0$), $(t,s)$ are local coordinates on $\wt V$ and $\mathcal{E}_q=\{t=0\}$. On $\PP^2$:
+$A=y_P^2=t^2$, $B=y_Q^2=t^2s^2$.
+\item[(R2)] \emph{Double cover.} The cone is $\mathbf{A}^2_\xi/\pm1$ via
+$(y_P,y_Q,y_M)=(\xi_1^2-\xi_2^2-2\xi_1\xi_2,\,
+\xi_1^2-\xi_2^2+2\xi_1\xi_2,\,\xi_1^2+\xi_2^2)$: these are linear combinations, with determinant $8$, of the
+invariants $\xi_1^2,\xi_1\xi_2,\xi_2^2$ of $\pm1$, and $y_M^2-(y_P^2+y_Q^2)/2=4(\xi_1^2\xi_2^2-(\xi_1\xi_2)^2)=0$;
+so they identify $\mathbf{A}^2_\xi/\pm1$ with the cone, and the quotient map is \'etale off $0$. The involution
+$\xi\mapsto-\xi$ lifts to the blow-up of $\mathbf{A}^2_\xi$ at $0$; in the chart $\xi_1=\zeta$, $\xi_2=\zeta h$ it
+is $(\zeta,h)\mapsto(-\zeta,h)$, which fixes the exceptional curve $\{\zeta=0\}$ pointwise. Its invariants are
+generated by $Z=\zeta^2$ and $h$, so the quotient is smooth, with coordinates $(Z,h)$, and the image of the
+exceptional curve is $\{Z=0\}$; the other chart, $\xi_2=\zeta'$, $\xi_1=\zeta'h'$, is symmetric. The quotient is
+the minimal resolution of the cone, so $(Z,h)$ are coordinates on $\wt V$ and $\mathcal{E}_q=\{Z=0\}$.
+\end{itemize}
+
+\subsection{The conics and the curves over the cell lines}
+
+\begin{lemma}\label{lem:conics}
+$\pi^{-1}(\{\alpha=0\})$ is the union of the $64$ smooth conics
+\[
+C_\varepsilon=\{z_{i,j}=\varepsilon_{i,j}y_j\ (i,j\in\{-1,0,1\}):
+y_{-1}^2+y_1^2=2y_0^2\},
+\]
+where $\varepsilon_{0,j}=1$ and $\varepsilon_{i,j}\in\{\pm1\}$ for
+$i=\pm1$ ($2^6=64$ choices), each spanning a plane of $\PP^8$; similarly
+over $\beta=0$. On $C_\varepsilon$ the entries are $E+j\beta$
+($E=y_0^2$, $E\pm\beta=y_{\pm1}^2$), so they take the values
+$E-\beta,E,E+\beta$, each in three of the nine positions.
+\end{lemma}
+
+\begin{proof}
+On $\alpha=0$, $\ell_{i,j}=E+j\beta$ does not depend on $i$, so
+$z_{i,j}=\pm z_{0,j}$, and $(E-\beta)+(E+\beta)=2E$.
+\end{proof}
+
+These are Auel--Singer's family $Z_3$ \cite[Prop.~3.1]{AS26}. Bremner's parametrised square
+\cite[\S0]{Bre99}, with $(m^2+n^2)^2$ on the main diagonal and $(m^2-2mn-n^2)^2$, $(m^2+2mn-n^2)^2$ in the other cells,
+is a parametrisation of one of them: $y_0=m^2+n^2$, $y_{\mp1}=m^2\mp2mn-n^2$ satisfy $y_{-1}^2+y_1^2=2y_0^2$. Each
+$C_\varepsilon$ passes through six nodes ($y_j=0$ for one $j$), two over
+each of the three triple points on $\alpha=0$. The curves of $V$ over a
+cell line $L_c$ are the components of $V\cap\{z_c=0\}$; their genera are
+computed in \S\ref{sec:genera}.
+
+\section{Symmetric differentials on the cover}
+
+\subsection{Characters}
+The group $G$ acts on $k(V)$ with fixed field $k(\PP^2)$; its characters
+are the \emph{even} subsets $T\subset\cI$, with eigenfunctions
+$f_T=\prod_{c\in T}z_c/z_{c'}^{|T|}$ ($c'$ any fixed cell),
+$f_T^2\in k(\PP^2)$. Every rational section of $S^m\Omega_V$ is uniquely
+$\sum_T f_T\pi^*\eta_T$ with $\eta_T$ rational sections of
+$S^m\Omega_{\PP^2}$. In this paper only the trivial character occurs:
+$\omega=\pi^*\eta$. (The other characters enter only
+Remark~\ref{rem:scan}.)
+
+\subsection{Vanishing on rational curves}
+
+\begin{lemma}\label{lem:vanish}
+Let $X$ be a smooth projective surface, $\omega\in
+H^0(X,S^m\Omega_X)$ with $m\ge1$, and $\nu:\PP^1\to X$ the normalisation
+of an irreducible curve of geometric genus $0$. Then the image of
+$\nu^*\omega$ in $H^0(\PP^1,S^m\Omega_{\PP^1})$ is $0$.
+\end{lemma}
+
+\begin{proof}
+$\Omega_{\PP^1}\cong\mathcal{O}(-2)$ (e.g.\ \cite[II, Example~8.20.1]{Har77}), so
+$S^m\Omega_{\PP^1}=\mathcal{O}(-2m)$ has no non-zero section.
+\end{proof}
+
+\subsection{Regularity along the ramification curves}
+Let $L$ be a cell line $L_c$ and $R\subset V$ an irreducible component of
+$\pi^{-1}(L)$. Let $f=\ell_c/\ell_{c'}$ with $c'\ne c$, and
+$s\in k(\PP^2)$ regular at the generic point of $L$ with $s|_L$
+non-constant. Then $df,ds$ is a basis of $\Omega_{\PP^2}$ at the generic
+point of $L$; write a rational section of $S^m\Omega_{\PP^2}$ as
+$\eta=\sum_{k=0}^m c_k(df)^k(ds)^{m-k}$.
+
+\begin{lemma}\label{lem:ram}
+$\pi^*\eta$ is regular at the generic point of $R$ if and only if
+$\ord_L(c_k)\ge-\lfloor k/2\rfloor$ for $k=0,\dots,m$. (For
+$f_T\pi^*\eta$ with $c\in T$ the bound is $-\lfloor(k+1)/2\rfloor$.)
+\end{lemma}
+
+\begin{proof}
+Let $v$ be the valuation of $k(V)$ at the generic point of $R$ and
+$w=z_c/z_{c'}$, so $w^2=f$. Since $\pi$ has ramification index $2$ along
+$R$ (Lemma~\ref{lem:cover}(2)), $v=2\ord_L$ on $k(\PP^2)$ and $v(w)=1$;
+$w$ is a uniformiser of the discrete valuation ring $\mathcal{O}_{V,R}$
+and $s$ restricts to a separating transcendental element of its residue
+field, so $dw,ds$ is a basis of $\Omega_V$ there and the
+$(dw)^k(ds)^{m-k}$ a basis of $S^m\Omega_V$. As $df=2wdw$,
+$\pi^*\eta=\sum_k2^k c_k w^k(dw)^k(ds)^{m-k}$, which is regular if and
+only if $2\ord_L(c_k)+k\ge0$ for all $k$. With the factor $f_T$,
+$c\in T$ (and $c'\ne c$ in the definition of $f_T$), one has $v(f_T)=1$, which adds $1$.
+\end{proof}
+
+Both directions are proved; only the ``if'' direction is used in the proof of Theorem~\ref{thm:main}
+(Remark~\ref{rem:scan} also uses the ``only if''),
+and in fact Computation~\ref{comp:omega}(1) computes the orders upstairs
+directly. Because of the ``if and only if'', the condition does not depend
+on $c'$ or $s$. It is also unchanged if $f$ is replaced by $f_1=uf$ with
+$u$ a unit at the generic point of $L$ (so any local equation of $L$,
+e.g.\ $\ell_c/L_0$, may be used): $df_1=(u+fu_f)df+fu_sds$, so a
+coefficient $c_k$ in the basis $(df_1,ds)$ contributes to the coefficients
+$c_j$, $j\le k$, in the basis $(df,ds)$ with a factor $f^{k-j}$, and
+$-\lfloor k/2\rfloor+k-j\ge-\lfloor j/2\rfloor$.
+
+\subsection{Regularity along the exceptional curves: a sufficient condition
+only}\label{sec:exceptional}
+Let $q$ be a node, $\varpi:(\mathbf{A}^2_\xi,0)\to(V,q)$ the double cover
+of (R2), and $\omega$ a rational section of $S^m\Omega_V$ regular on a
+punctured neighbourhood of $q$. Then $\varpi^*\omega$ is regular on a
+punctured neighbourhood of $0$ ($\varpi$ is \'etale there), hence regular
+at $0$ (the complement has codimension $2$ on a smooth surface). Write
+$\varpi^*\omega=\sum_{j=0}^m g_j(\xi)(d\xi_1)^{m-j}(d\xi_2)^j$ and let
+$\nu$ be the least total degree of a monomial occurring in some $g_j$.
+Since $\xi\mapsto-\xi$ multiplies $(d\xi_1)^{m-j}(d\xi_2)^j$ by $(-1)^m$, the $\pm1$-invariance gives
+$g_j(-\xi)=(-1)^m g_j(\xi)$: every monomial occurring in the $g_j$ has degree $\equiv m\pmod2$; in
+particular $\nu\equiv m\pmod2$.
+
+\begin{lemma}\label{lem:node}
+If $\nu\ge m$, then $\rho^*\omega$ is regular along $\mathcal{E}_q$.
+\end{lemma}
+
+\begin{proof}
+In the chart $\xi_1=\zeta$, $\xi_2=\zeta h$ of (R2), a monomial of degree
+$\nu'$ (so $\nu'\ge\nu$ and $\nu'\equiv m\pmod2$, \S\ref{sec:exceptional}) times
+$(d\xi_1)^{m-j}(d\xi_2)^j=(d\zeta)^{m-j}(hd\zeta+\zeta dh)^j$
+is a sum of terms $\zeta^{\nu'+l}(\dots)(d\zeta)^{m-l}(dh)^l$ with regular
+coefficients. With $Z=\zeta^2$, $d\zeta=dZ/(2\zeta)$, each becomes
+$\zeta^{\nu'+2l-m}(\dots)(dZ)^{m-l}(dh)^l$, and $\nu'+2l-m\ge\nu-m\ge0$ is
+even. The other chart is symmetric.
+\end{proof}
+
+\begin{remark}\label{rem:converse}
+The converse is false. The form
+$(\xi_1d\xi_2-\xi_2d\xi_1)d\xi_1^2$ has $m=3$, $\nu=1$, is $\pm1$-invariant,
+and equals $\tfrac14\,dh\,dZ^2$ in the chart above, so it is regular. The
+proof of Theorem~\ref{thm:main} uses Lemma~\ref{lem:node} only in the direction stated (and
+Lemma~\ref{lem:nodeplane} to compute $\nu$); for $\omega_4$ the regularity along $\mathcal{E}_q$ is also checked
+directly in the chart (R1), as a cross-check.
+\end{remark}
+
+The integer $\nu$ can be read off in the plane.
+
+\begin{lemma}[the node criterion in plane terms]\label{lem:nodeplane}
+Let $x$ be the triple point of the grid line $\{P,M,Q\}$, $L_0$ a linear form with $L_0(x)\ne0$, and
+$A=\ell_P/L_0$, $B=\ell_Q/L_0$, local coordinates of $\PP^2$ at $x$ with $\ell_M/L_0=(A+B)/2$
+(Lemma~\ref{lem:cover}(3)). Let $\eta\ne0$ be a rational section of $S^m\Omega_{\PP^2}$ that near $x$ has the
+form $\eta=N\big/\prod_{c\in\cI}(\ell_c/L_0)^{e_c}$, with integers $e_c\ge0$ and
+$N=\sum_{j=0}^mn_j\,(dA)^{m-j}(dB)^j$ regular at $x$. Let $o$, the \emph{order} of $N$ at $x$, be the least total
+degree of a monomial in the Taylor expansions of the $n_j$ in $A,B$ at $x$, and put $e=e_P+e_M+e_Q$. Let $q$ be a
+node over $x$, and suppose that $\omega=\pi^*\eta$ is regular on a punctured neighbourhood of $q$. Then the integer
+$\nu$ of \S\ref{sec:exceptional} is $\nu=4o+3m-4e$. In particular, if $o\ge e-m/2$, then $\rho^*\omega$ is
+regular along $\mathcal{E}_q$.
+\end{lemma}
+
+\begin{proof}
+By Lemma~\ref{lem:arrangement} the cell lines through $x$ are $L_P,L_M,L_Q$ and no other, so
+$U=\prod_{c\in\cI\setminus\{P,M,Q\}}(\ell_c/L_0)^{e_c}$ is a unit at $x$ and
+$\eta=NU^{-1}\big/\big(A^{e_P}((A+B)/2)^{e_M}B^{e_Q}\big)$. By Lemma~\ref{lem:cover}(3) and (R2), in the
+coordinates $(A,B)$ the map $\Phi=\pi\circ\varpi$ is $\xi\mapsto(y_P(\xi)^2,y_Q(\xi)^2)$, where $y_P,y_Q,y_M$ are
+the three quadratic forms of (R2), and $\Phi^*((A+B)/2)=y_M^2$. So the denominator pulls back to the non-zero form
+$H=y_P^{2e_P}y_M^{2e_M}y_Q^{2e_Q}$ of degree $4e$, and $\Phi^*U^{-1}$ is a unit of $k[[\xi]]$ with constant term
+$U(x)^{-1}$.
+
+A monomial $A^aB^b$ pulls back to a form of degree $4(a+b)$, and $\Phi^*dA=2y_P\,dy_P$, $\Phi^*dB=2y_Q\,dy_Q$ have
+cubic forms as coefficients. Write $N=\sum_{d\ge o}N^{(d)}$ with $N^{(d)}=\sum_jn_j^{(d)}(dA)^{m-j}(dB)^j$,
+$n_j^{(d)}$ the part of degree $d$ of the Taylor expansion of $n_j$. The coefficients of $\Phi^*N^{(d)}$ in the basis
+$(d\xi_1)^{m-k}(d\xi_2)^k$ are forms of degree $4d+3m$; so those of $\Phi^*N$ have no terms of degree $<4o+3m$,
+and their part of degree $4o+3m$ is $\Phi^*N^{(o)}$. This is not zero. Indeed the Jacobian determinant of $\Phi$ is
+$4y_Py_Q\det\partial(y_P,y_Q)/\partial(\xi_1,\xi_2)=32\,y_Py_Qy_M\ne0$. So over $k(\xi)$ the $m+1$ products
+$(\Phi^*dA)^{m-j}(\Phi^*dB)^j$ are linearly independent, and
+$\Phi^*N^{(o)}=\sum_jn_j^{(o)}(y_P^2,y_Q^2)\,(\Phi^*dA)^{m-j}(\Phi^*dB)^j$ vanishes only if every
+$n_j^{(o)}(y_P^2,y_Q^2)$ does. And $\Phi$ is dominant (its Jacobian determinant is non-zero), so $y_P^2$ and
+$y_Q^2$ are algebraically independent, and $n_j^{(o)}(y_P^2,y_Q^2)\ne0$ for the $j$ with $n_j^{(o)}\ne0$. Hence
+$\Phi^*(NU^{-1})$ has $\xi$-order exactly $4o+3m$: multiplying by $\Phi^*U^{-1}$ multiplies the part of lowest
+degree by $U(x)^{-1}$.
+
+Finally $\varpi^*\omega=\Phi^*\eta=\sum_jg_j\,(d\xi_1)^{m-j}(d\xi_2)^j$ with $g_j\in k[[\xi]]$
+(\S\ref{sec:exceptional}), and $H\cdot\varpi^*\omega=\Phi^*(NU^{-1})$. For $f\ne0$ in $k[[\xi]]$ let
+$\mathrm{in}(f)$ be its part of lowest degree. As the polynomial ring $k[\xi]$ is a domain and $H$ is a form,
+$\mathrm{in}(Hg_j)=H\,\mathrm{in}(g_j)$ whenever $g_j\ne0$; taking the least degree over $j$ gives $4e+\nu=4o+3m$.
+The last assertion is Lemma~\ref{lem:node}, since $\nu\ge m$ if and only if $o\ge e-m/2$. (Not used: splitting by
+degree modulo $4$, since the terms of $\Phi^*n_j$ and of $\Phi^*U^{-1}$ have degrees $\equiv0\pmod4$, the
+coefficients of the products $(\Phi^*dA)^{m-j}(\Phi^*dB)^j$ are forms of degree $3m$, and $\deg H=4e$, every
+monomial of every $g_j$ has degree $\equiv3m\pmod4$, in accordance with $\nu\equiv m\pmod2$.)
+\end{proof}
+
+\begin{remark}\label{rem:order}
+(The order does not depend on the choices.) The order $o$ is the largest integer with
+$N\in\mathfrak{m}_x^o\,S^m\Omega_{\PP^2,x}$, $\mathfrak{m}_x$ the maximal ideal of $\mathcal{O}_{\PP^2,x}$,
+because two bases of the free module $S^m\Omega_{\PP^2,x}$ differ by a matrix invertible over
+$\mathcal{O}_{\PP^2,x}$. So $o$ does not depend on which two of the three lines through $x$ give the coordinates
+($A$ and $(A+B)/2$, say), nor on $L_0$ (which multiplies $A$ and $B$ by one unit). In the chart $L_0=1$, with
+affine coordinates $(u,v)$ centred at $x$, $A$ and $B$ are linear forms in $u,v$, independent since $L_P\ne L_Q$;
+so $(dA,dB)$ is $(du,dv)$ times a constant invertible matrix, and $o$ is the least total degree in $u,v$ of the
+coefficients of $N$ in the basis $(du)^{m-j}(dv)^j$. Nor does $4o+3m-4e$ depend on how $\eta$ is written:
+multiplying $N$ and the denominator by $\ell_c/L_0$ raises $o$ and $e$ by $1$ if $x\in L_c$, and changes neither
+otherwise.
+\end{remark}
+
+
+\section{The differential \texorpdfstring{$\omega_4$}{omega4}}\label{sec:omega}
+
+In the chart $E=1$, $a=\alpha/E$, $b=\beta/E$, put $u_0=adb-bda$ and
+$D=(1-a^2)(1-b^2)(1-(a-b)^2)(1-(a+b)^2)$, the product of the eight
+non-central cell forms. Let
+\begin{equation}\label{eq:eta4}
+\eta_4=\frac{Q}{D},\qquad
+\begin{aligned}
+Q&=u_0^4-a^2db^4-b^2da^4-3(a^2+b^2)da^2db^2\\
+&\quad +4ab\,da\,db\,(da^2+db^2)+3da^2db^2.
+\end{aligned}
+\end{equation}
+Homogeneously, with $x=(E,\alpha,\beta)$ and
+$w=x\times dx=(\alpha d\beta-\beta d\alpha,\ \beta dE-Ed\beta,\
+Ed\alpha-\alpha dE)$,
+\begin{equation}\label{eq:eta4hom}
+\eta_4=\frac{\wt N(x;w)}{E^2\prod_{c\ne(0,0)}\ell_c},\qquad
+\begin{aligned}
+\wt N=E^2w_0^4-\alpha^2w_1^4-\beta^2w_2^4
+-3(\alpha^2+\beta^2)w_1^2w_2^2\\
+-4\alpha\beta w_1w_2(w_1^2+w_2^2)+3E^2w_1^2w_2^2.
+\end{aligned}
+\end{equation}
+Since $(\lambda x)\times d(\lambda x)=\lambda^2\,x\times dx$, numerator
+and denominator have weight $10$, and \eqref{eq:eta4hom} is a rational
+section of $S^4\Omega_{\PP^2}$ whose restriction to $E=1$ is
+\eqref{eq:eta4}. Its poles lie on the cell lines only, with order $\le1$
+along $L_c$, $c\ne(0,0)$, and $\le2$ along $E=0$. It is invariant under
+the group of order $8$ generated by $\alpha\mapsto-\alpha$ and
+$\alpha\leftrightarrow\beta$, which permutes the cell lines: $\alpha\mapsto-\alpha$ sends $w$ to
+$(-w_0,w_1,-w_2)$ and $\alpha\leftrightarrow\beta$ sends it to $(-w_0,-w_2,-w_1)$, and both fix $\wt N$ (which is
+even in $w$, so the sign of $w$ does not matter) and permute the cell forms, $\ell_{(i,j)}\mapsto\ell_{(-i,j)}$,
+resp.\ $\ell_{(j,i)}$. Put
+$\omega_4=(\pi\circ\rho)^*\eta_4$, a $G$-invariant rational section of
+$S^4\Omega_{\wt V}$.
+
+\begin{lemma}[transport by the symmetries]\label{lem:symm}
+Let $g$ be one of the eight linear automorphisms of $\PP^2$ generated by $\sigma:(E:\alpha:\beta)\mapsto
+(E:-\alpha:\beta)$ and $\tau:(E:\alpha:\beta)\mapsto(E:\beta:\alpha)$. Then $g^*\eta_4=\eta_4$, and $g$ permutes the
+cell lines, fixing the centre line. For every triple point $x$, $g(x)$ is a triple point, and the integers $o$ and
+$e$ of Lemma~\ref{lem:nodeplane} for $\eta_4$ (written as in Computation~\ref{comp:omega}(2) below) are the same at
+$x$ and at $g(x)$. For every cell line $L$, $\pi^*\eta_4$ is regular at the generic points over $L$ if and only if
+it is regular at the generic points over $g(L)$. The triple points form three orbits,
+$\{(0:1:0),(0:0:1)\}$, $\{(0:1:1),(0:1:-1)\}$ and $\{(1:\pm1:0),(1:0:\pm1)\}$.
+\end{lemma}
+
+\begin{proof}
+$g^*\eta_4=\eta_4$ and $g^*\ell_{(i,j)}=\ell_{(-i,j)}$, resp.\ $\ell_{(j,i)}$, were shown above; the cell
+permutations $(i,j)\mapsto(-i,j)$ and $(i,j)\mapsto(j,i)$ fix $(0,0)$. So $g$ maps the three cell lines through $x$
+onto the three through $g(x)$ and fixes the centre line; as the exponent of $\ell_c$ in the denominator of
+\eqref{eq:eta4hom} is $2$ for the centre and $1$ for the other cells, $e$ is the same at $x$ and $g(x)$. Let $L_0$
+be a linear form with $L_0(g(x))\ne0$ and write
+$\eta_4=N\big/\prod_c(\ell_c/L_0)^{e_c}$ near $g(x)$, as in Lemma~\ref{lem:nodeplane}. Pulling back by $g$,
+$\eta_4=g^*\eta_4=g^*N\big/\prod_c(g^*\ell_c/g^*L_0)^{e_c}$ near $x$, which has the same form, with the linear
+form $g^*L_0$, non-zero at $x$, and the cell forms permuted. Now $g^*$ is an isomorphism of local rings
+$\mathcal{O}_{\PP^2,g(x)}\to\mathcal{O}_{\PP^2,x}$ that maps the maximal ideal onto the maximal ideal and
+$S^4\Omega_{\PP^2,g(x)}$ onto $S^4\Omega_{\PP^2,x}$, so $g^*N\in\mathfrak{m}_x^o\,S^4\Omega_{\PP^2,x}$ if and only if
+$N\in\mathfrak{m}_{g(x)}^o\,S^4\Omega_{\PP^2,g(x)}$. By Remark~\ref{rem:order} the order is the largest such $o$ and
+does not depend on how $\eta_4$ is written, so it is the same at $x$ and $g(x)$. For the cell lines, $g^*$ maps the
+discrete valuation ring of $\PP^2$ at the generic point of $g(L)$ onto that at the generic point of $L$, and the
+criterion of Lemma~\ref{lem:ram} is an equivalence that does not depend on the choice of $f$ and $s$. Finally
+$\sigma$ fixes $(0:1:0)$, $(0:0:1)$, $(1:0:\pm1)$ and swaps $(0:1:1)\leftrightarrow(0:1:-1)$,
+$(1:1:0)\leftrightarrow(1:-1:0)$, while $\tau$ swaps $(0:1:0)\leftrightarrow(0:0:1)$,
+$(1:1:0)\leftrightarrow(1:0:1)$, $(1:-1:0)\leftrightarrow(1:0:-1)$ and fixes $(0:1:\pm1)$; this gives the three
+orbits.
+\end{proof}
+
+\begin{computation}\label{comp:omega}
+\begin{enumerate}
+\item \emph{Cell lines.} For each of the nine cell lines $L_c$, $c=(i,j)$, take in Lemma~\ref{lem:ram}
+$c'=(0,0)$, and $s=\alpha/E$ if $j\ne0$, $s=\beta/E$ if $j=0$; for the centre line take $c'=(1,0)$ and
+$s=\beta/(E+\alpha)$. In the coordinates $(w,s)$ upstairs, $w=z_c/z_{c'}$ with $w^2=f=\ell_c/\ell_{c'}$, the
+orders in $w$ of the coefficients of $(dw)^{4-k}(ds)^k$, $k=0,\dots,4$, are
+$[2,1,0,1,0]$ (the eight non-central lines) and $[2,1,2,1,0]$ (the centre
+line), all $\ge0$. (Note the order of the basis: the entry for $k$ is the coefficient of $(dw)^{4-k}(ds)^k$, which
+corresponds to the index $4-k$ of Lemma~\ref{lem:ram}. The program \texttt{v1\_regularity.py} finds the same orders
+in another chart, with $w^2=\ell_c/L_0$ for a fixed linear form $L_0$; the orders may depend on such choices, their
+non-negativity does not, by the ``if and only if'' of Lemma~\ref{lem:ram}.)
+
+By hand: by Lemma~\ref{lem:symm} it suffices to treat one corner line, one
+edge line and the centre line. For $c\ne(0,0)$ the pole of $\eta_4$ along
+$L_c$ is simple, so Lemma~\ref{lem:ram} only asks that the coefficients
+of $ds^4$ and $df\,ds^3$ in $\wt N(x;x\times dx)$ vanish on $L_c$. (The charts below use $f=\ell_c/\beta$, resp.\
+$f=E/\alpha$ for the centre line, which is not a quotient of two cell forms; this change of $f$ is allowed by the
+paragraph after Lemma~\ref{lem:ram}, since $\beta$, resp.\ $\alpha$, is a unit at the generic point of $L_c$; so are
+the other cell forms and, for $c\ne(0,0)$, $E^2$.) In the
+chart $\beta=1$ with $x=(f-s,s,1)$, i.e.\ $f=E+\alpha$, $s=\alpha$ (corner
+line $L_{(1,0)}$), they are $-2f(s-f)(f^2-1)$ and $6f(s-f)(f^2-1)$; with
+$x=(f-s-1,s,1)$, i.e.\ $f=E+\alpha+\beta$ (edge line $L_{(1,1)}$), they are
+$-2f(f-1)(f-2)(s+1-f)$ and $6f(f-1)(f-2)(s+1-f)$. For the centre line the
+pole is $E^2$, and in the chart $\alpha=1$ with $x=(E,1,\gamma)$ the
+coefficients of $d\gamma^4$, $dEd\gamma^3$, $dE^2d\gamma^2$,
+$dE^3d\gamma$, $dE^4$ are $E^2(1-E^2)$, $0$,
+$3E^2(E^2+\gamma^2-1)$, $2\gamma E(1-\gamma^2-3E^2)$, $3E^2\gamma^2$,
+divisible by $E^2,E^2,E^2,E,E^2$ respectively, as required by
+Lemma~\ref{lem:ram} (bounds $0,0,-1,-1,-2$).
+\item \emph{Exceptional curves.} By item (1), and since $\pi$ is \'etale off the cell lines
+(Lemma~\ref{lem:cover}(2)), where $\eta_4$ is regular, $\omega_4$ is regular at the generic point of every prime
+divisor of the smooth surface $V$ minus the nodes, hence on it (a section regular in codimension $1$ is regular; see
+the proof of Proposition~\ref{prop:regular}). So Lemma~\ref{lem:nodeplane} applies at every node $q$, over any
+triple point $x$, to \eqref{eq:eta4hom} written in a chart $L_0=1$, $L_0$ a coordinate not vanishing at $x$:
+$m=4$, $N=\wt N(X;X\times dX)$, where $X$ is the representative with $L_0(X)=1$ of the moving point, and $e_c=2$ for
+the centre, $e_c=1$ for the other cells. So $e=3$ at the four triple points off $E=0$ and $e=4$ at the four on
+$E=0$ (there $L_M$ is the centre line), and $\nu=4o-4e+12$. By Lemma~\ref{lem:symm}, $o$ and $e$ are constant on the
+three orbits of triple points, $\{(0:1:0),(0:0:1)\}$, $\{(0:1:\pm1)\}$ and $\{(1:\pm1:0),(1:0:\pm1)\}$. By hand, at
+one point of each, in affine coordinates $(u,v)$ centred at it (Remark~\ref{rem:order}), with $w=X\times dX$ (the
+results at all eight points are collected in Table~\ref{tab:triple}):
+\begin{itemize}
+\item $x=(1:1:0)$, chart $E=1$, $X=(1,1+u,v)$: $\wt N=Q(1+u,v;du,dv)$ of \eqref{eq:eta4}, with
+$u_0=(1+u)dv-v\,du$. The constant terms $dv^4-dv^4-3du^2dv^2+3du^2dv^2$ cancel, and the terms of degree $1$, from
+$u_0^4$, $-a^2db^4$, $-3(a^2+b^2)da^2db^2$ and $4ab\,da\,db(da^2+db^2)$, are
+\[
+\begin{aligned}
+&4dv^3(u\,dv-v\,du)-2u\,dv^4\\
+&\quad-6u\,du^2dv^2+4v\,du\,dv(du^2+dv^2)\\
+&=2u\,dv^4-6u\,du^2dv^2+4v\,du^3dv\ne0.
+\end{aligned}
+\]
+So $o=1$.
+\item $x=(0:0:1)$, chart $\beta=1$, $X=(u,v,1)$: $w=(-dv,\,du,\,\delta)$ with $\delta=u\,dv-v\,du$, and
+\[
+\begin{aligned}
+\wt N&=u^2dv^4-v^2du^4-\delta^4-3(1+v^2)du^2\delta^2\\
+&\quad-4v\,du\,\delta(du^2+\delta^2)+3u^2du^2\delta^2.
+\end{aligned}
+\]
+As $\delta$ has degree $1$ in the coefficients, every term has degree $\ge2$, and those of degree $2$ are
+\[
+\begin{aligned}
+&u^2dv^4-v^2du^4-3du^2\delta^2-4v\,du^3\delta\\
+&\qquad=u^2dv^4-3u^2du^2dv^2+2uv\,du^3dv\ne0.
+\end{aligned}
+\]
+So $o=2$.
+\item $x=(0:1:1)$, chart $\alpha=1$, $X=(u,1,1+v)$: $w=(dv,\,w_1,\,-du)$ with $w_1=du+\delta$,
+$\delta=v\,du-u\,dv$, and, sorted by powers of $v$ (the part free of $v$ uses
+$w_1^4+6w_1^2du^2-4w_1du(w_1^2+du^2)+du^4=(w_1-du)^4=\delta^4$),
+\[
+\begin{aligned}
+\wt N&=u^2dv^4-w_1^4-(1+v)^2du^4\\
+&\quad-3\big(1+(1+v)^2\big)w_1^2du^2\\
+&\quad+4(1+v)w_1du(w_1^2+du^2)+3u^2w_1^2du^2\\
+&=u^2dv^4+3u^2w_1^2du^2-\delta^4\\
+&\quad+v\big((du+\delta)^4-du^4-\delta^4\big)\\
+&\quad-v^2(du^4+3w_1^2du^2).
+\end{aligned}
+\]
+Every term has degree $\ge2$, and those of degree $2$ are
+\[
+\begin{aligned}
+&u^2dv^4+3u^2du^4+4v\,du^3\delta-4v^2du^4\\
+&\qquad=u^2dv^4-4uv\,du^3dv+3u^2du^4\ne0.
+\end{aligned}
+\]
+So $o=2$.
+\end{itemize}
+Hence $o=e-2$, that is $\nu=4=m$, at all eight triple points, and $\omega_4$ is regular along every
+$\mathcal{E}_q$ by Lemmas~\ref{lem:nodeplane} and~\ref{lem:node}. Table~\ref{tab:triple} lists, for each of the
+eight triple points, the lowest-degree part of $\wt N$ in the chart used: the three representatives are the
+computations above, and the other five are their images under Lemma~\ref{lem:symm} (they were also computed
+directly, which gives the same $o$).
+
+\begin{table}[ht]
+\caption{The node computation at the eight triple points: the chart $X$ of the moving point (affine coordinates
+$(u,v)$ centred at the point), the three cells whose lines pass through it, $e$, the lowest-degree part of
+$\wt N(X;X\times dX)$ (degree $o$ in $u,v$), and $\nu=4o+3m-4e$ with $m=4$. Rows marked $*$ are computed by hand in
+Computation~\ref{comp:omega}(2); the others follow by Lemma~\ref{lem:symm}.}\label{tab:triple}
+\footnotesize\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}llcl>{$}l<{$}cc@{}}
+\toprule
+point & $X$ & cells & $e$ & \text{lowest-degree part of }\wt N & $o$ & $\nu$\\
+\midrule
+$(0:1:0)$ & $(u,1,v)$ & $(0,\pm1),(0,0)$ & $4$ & u^2dv^4-3u^2du^2dv^2+2uv\,du^3dv & $2$ & $4$\\
+$(0:0:1)^*$ & $(u,v,1)$ & $(\pm1,0),(0,0)$ & $4$ & u^2dv^4-3u^2du^2dv^2+2uv\,du^3dv & $2$ & $4$\\
+$(0:1:1)^*$ & $(u,1,1+v)$ & $(1,-1),(-1,1),(0,0)$ & $4$ & u^2dv^4-4uv\,du^3dv+3u^2du^4 & $2$ & $4$\\
+$(0:1:-1)$ & $(u,1,-1+v)$ & $(1,1),(-1,-1),(0,0)$ & $4$ & u^2dv^4-4uv\,du^3dv+3u^2du^4 & $2$ & $4$\\
+$(1:1:0)^*$ & $(1,1+u,v)$ & $(-1,j)$, $j=0,\pm1$ & $3$ & 2u\,dv^4-6u\,du^2dv^2+4v\,du^3dv & $1$ & $4$\\
+$(1:-1:0)$ & $(1,-1+u,v)$ & $(1,j)$, $j=0,\pm1$ & $3$ & -2u\,dv^4+6u\,du^2dv^2-4v\,du^3dv & $1$ & $4$\\
+$(1:0:1)$ & $(1,u,1+v)$ & $(i,-1)$, $i=0,\pm1$ & $3$ & 2v\,du^4-6v\,du^2dv^2+4u\,du\,dv^3 & $1$ & $4$\\
+$(1:0:-1)$ & $(1,u,-1+v)$ & $(i,1)$, $i=0,\pm1$ & $3$ & -2v\,du^4+6v\,du^2dv^2-4u\,du\,dv^3 & $1$ & $4$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\emph{Cross-check} (computed, not used in the proof). $G$ acts on the $32$ nodes over a triple point by the sign
+changes of the six non-zero coordinates, which form one orbit. At one node over each of the eight triple
+points, in the chart (R1), the coefficients of $(dt)^{4-k}(ds)^k$ have
+$t$-orders exactly $[0,1,2,3,4]$: regular, and not identically zero on
+$\mathcal{E}_q$. (The polynomial identities behind these orders, at all eight triple points, and the coefficients
+of Appendix~\ref{app:handcheck} are also checked in Lean, \S\ref{sec:lean}; that $(t,s)$ are coordinates at the
+generic point of $\mathcal{E}_q$ is not.) Through (R2), every coefficient has order exactly $4$ in
+$\xi$, so $\nu=4=m$, as Lemma~\ref{lem:nodeplane} says. Negative controls
+fail as they should: $\omega_4\cdot E/\ell_{(1,0)}$ has a pole along
+$L_{(1,0)}$, and $db^4/D$ has poles along six lines.
+\end{enumerate}
+\end{computation}
+
+The chart expansion at $(0:0:1)$ is printed in Appendix~\ref{app:handcheck}, as a confirmation of
+Computation~\ref{comp:omega}(2).
+
+\begin{proposition}\label{prop:regular}
+$\omega_4\in H^0(\wt V,S^4\Omega_{\wt V})$, and $\omega_4\ne0$.
+\end{proposition}
+
+\begin{proof}
+A rational section of a locally free sheaf on a normal variety that is
+regular at the generic point of every prime divisor is regular (a
+noetherian normal domain is the intersection of its localisations at the
+height-one primes; \cite[Thm.~11.5]{Mat86}). Let $\Delta\subset\wt V$
+be a prime divisor. If $\Delta$ is exceptional, $\Delta=\mathcal{E}_q$ with $q$ over a triple point $x$. By
+Computation~\ref{comp:omega}(2), $o=e-2$ at $x$: it was computed at one triple point in each orbit of the symmetry
+group of order $8$, and Lemma~\ref{lem:symm} carries it to all eight. Lemma~\ref{lem:nodeplane}
+then gives $\nu=m$ at every node $q$ over $x$, and Lemma~\ref{lem:node} the regularity along $\mathcal{E}_q$; the
+hypothesis of Lemma~\ref{lem:nodeplane}, that $\omega_4$ is regular on a punctured neighbourhood of $q$, follows from
+the two other cases below, applied to the prime divisors of the smooth surface $V$ minus the nodes. So the
+symmetry is used only to pass from triple point to triple point; the $G$-invariance of $\omega_4$ is not used here.
+(It is used only by the cross-check in the chart (R1), which is made at one node over each triple point: $G$ is
+transitive on the $32$ nodes over a triple point and fixes $\omega_4$.) If $\rho(\Delta)$ lies over a cell line, use
+Computation~\ref{comp:omega}(1). Otherwise $\pi\circ\rho$ is \'etale at
+the generic point of $\Delta$ and maps it to the generic point of a curve
+of $\PP^2$ that is not a cell line, where $\eta_4$ is regular. Finally $\omega_4\ne0$, because $\eta_4\ne0$ and
+$\pi\circ\rho$ is dominant and generically \'etale, so the pull-back of a non-zero rational section is non-zero.
+\end{proof}
+
+\begin{remark}\label{rem:genus1}
+(Consistency with the genus-$1$ curves over $E=0$.) In the chart
+$\alpha=1$, with $\gamma=\beta/\alpha$ and $w^2=E$ upstairs, the
+restriction of $\omega_4$ to a ramification curve over $E=0$ is
+(coefficient of $d\gamma^4$ at $E=0$)$\cdot d\gamma^4$:
+\[
+\omega_4|_R=\frac{d\gamma^4}{\gamma^2(\gamma^2-1)^2}
+=\left(\frac{d\gamma^2}{\gamma(\gamma^2-1)}\right)^2,
+\]
+since $\wt N=E^2(1-E^2)d\gamma^4$ there and
+$\prod_{c\ne(0,0)}\ell_c=\gamma^2(1-\gamma^2)^2$ at $E=0$. So
+$\omega_4|_R=(d\gamma/y)^4$ with $y^2=\gamma(\gamma^2-1)$. Here $R$ is a $(\mathbf{Z}/2)^3$-cover of $\PP^1_\gamma$
+branched at the four triple points $\gamma=0,\pm1,\infty$ with inertia of order $2$ (Proposition~\ref{prop:table});
+the four inertia generators span $(\mathbf{Z}/2)^3$ and sum to $0$, so a character takes the value $-1$ on all four,
+and $R$ is an \'etale $(\mathbf{Z}/2)^2$-cover of the corresponding quadratic subcover, $y^2=-\gamma(\gamma^2-1)$;
+$y\mapsto iy$ identifies it with $y^2=\gamma(\gamma^2-1)$ and leaves $(d\gamma/y)^4$ unchanged. Hence $d\gamma/y$
+pulls back to a regular differential without zeros on $R$, and $\omega_4|_R$ is a non-zero constant times $(dz)^4$
+for the invariant differential $dz$ of $R$, as the genus-$1$ analogue of Lemma~\ref{lem:vanish} requires
+($\omega|_C$ is a constant times $(dz)^4$) on the $16$ curves of genus $1$
+over $E=0$.
+\end{remark}
+
+\begin{remark}\label{rem:found}
+(How $\omega_4$ was found; uniqueness.) $\omega_4$ was found by linear
+algebra in the space $H_4$ of invariant tensors satisfying
+Lemma~\ref{lem:ram} along all nine lines ($\dim H_4=6$, exact over
+$\mathbf{Q}$). The subspace of $H_4$ regular along all $256$ exceptional
+curves, computed with the exact condition in the chart (R1), is
+$\langle\omega_4\rangle$. None of this is used: the proof needs only the
+formula \eqref{eq:eta4}. The differential of \cite{Dz26}, as described in \cite{Jan26}, is likewise regular and
+unique up to a constant, and is built from the same two cubics.
+\end{remark}
+
+\section{The integral curves of the web}\label{sec:web}
+
+\subsection{From rational curves to integral curves}
+For $x\in\PP^2$ off the cell lines and a line $c=(c_0:c_1:c_2)$ through
+$x$ (so $c\cdot x=0$), the tangent direction of $c$ at $x$ is annihilated
+by $\eta_4$ iff $\wt N(x;c)=0$, because on a curve through $x$ with tangent
+line $c$ the vector $x\times dx$ is a multiple of $c$. An irreducible
+curve $\Gamma\subset\PP^2$ is an \emph{integral curve} (of the web
+$\eta_4=0$) if $\wt N(x;T_x\Gamma)=0$ at general points $x\in\Gamma$; in
+the chart $E=1$, with a local parametrisation $\gamma$ at a general point,
+if $Q(\gamma;\gamma')\equiv0$.
+
+\begin{proposition}\label{prop:integral}
+Let $C\subset\wt V$ be an irreducible curve of geometric genus $0$, not
+exceptional, and $\Gamma=\pi(\rho(C))$. Then $\Gamma$ is a curve, and
+either $\Gamma$ is a cell line, or $\Gamma$ is an integral curve.
+\end{proposition}
+
+\begin{proof}
+$\rho$ contracts only the $\mathcal{E}_q$ and $\pi$ is finite, so
+$\Gamma$ is a curve. Suppose $\Gamma$ is not a cell line. Let
+$\nu:\PP^1\to C$ be the normalisation and
+$\psi=\pi\circ\rho\circ\nu:\PP^1\to\Gamma$, a finite separable map. As
+rational sections, $\nu^*\omega_4=\psi^*\eta_4$ (defined, since $\Gamma$
+is not contained in the polar locus of $\eta_4$), and it is $0$ by
+Lemma~\ref{lem:vanish} and Proposition~\ref{prop:regular}. At a general
+point of $\PP^1$ with local parameter $\sigma$,
+$\psi^*\eta_4=Q(\psi;\psi')D(\psi)^{-1}d\sigma^4$, and $\psi'$ is a
+non-zero multiple of the tangent vector of $\Gamma$ at a general point
+because $\psi$ is generically \'etale onto the normalisation of $\Gamma$
+(characteristic $0$). As $Q$ is homogeneous in the tangent vector,
+$Q(\gamma;\gamma')\equiv0$.
+\end{proof}
+
+\subsection{The lines}
+
+\begin{lemma}\label{lem:lines}
+Exactly $15$ lines are integral curves: the nine cell lines,
+$\alpha=0$, $\beta=0$, and the four lines $\alpha\pm\beta=\pm\sqrt3\,E$.
+\end{lemma}
+
+\begin{proof}
+Put $db=p\,da$ and $u=ap-b$ (the tangent line is $b=pa-u$). Identically
+\begin{equation}\label{eq:F}
+F(a,p,u):=Q(a,ap-u;1,p)=2apu(p^2-1)+(u^2-1)(u^2-3p^2).
+\end{equation}
+On the line $b=p_0a-u_0$, $Q=2p_0u_0(p_0^2-1)a+(u_0^2-1)(u_0^2-3p_0^2)$ (times
+$da^4$), which vanishes identically iff $p_0u_0(p_0^2-1)=0$ and
+$(u_0^2-1)(u_0^2-3p_0^2)=0$:
+$(p_0,u_0)\in\{(0,0),(0,\pm1),(\pm1,\pm1),(\pm1,\pm\sqrt3)\}$, eleven lines
+($b=0$; $b=\mp1$; the four edge-cell lines; $\alpha\pm\beta=\pm\sqrt3E$
+up to signs). On $a=a_0$, $Q=a_0^2(a_0^2-1)db^4$: $a_0\in\{0,\pm1\}$. The
+line at infinity is the centre line, on which $\wt N=0$.
+\end{proof}
+
+\subsection{The first integral}
+\emph{The setting.} Let $\mathbf{I}=\{(x,c)\in\PP^2\times\PP^{2*}:c\cdot x=0\}$ be the incidence variety of points
+and lines through them (the projectivised tangent bundle of $\PP^2$). A curve $\Gamma\subset\PP^2$ that is not a
+line has a \emph{tangent lift}, the closure $\hat\Gamma\subset\mathbf{I}$ of $\{(x,T_x\Gamma):x\in\Gamma\text{
+general}\}$; its image in $\PP^{2*}$ is the dual curve of $\Gamma$, the closure of the set of its tangent lines
+\cite[Lecture~15]{Har92}. The web is the surface $\mathbf{W}=\{(x,c)\in\mathbf{I}:\wt N(x;c)=0\}$, which meets the
+fibre of $\mathbf{I}$ over a general point $x$ in the four directions annihilated by $\eta_4$; by definition, $\Gamma$
+is an integral curve if and only if $\hat\Gamma\subset\mathbf{W}$. In the chart $E=1$ of $\PP^2$, with $c_2\ne0$,
+$\mathbf{I}$ has coordinates $(a,b,p)$, the line through $(1:a:b)$ with slope $p$ being $b=pa-u$, $u=ap-b$, that is
+$c=(u:-p:1)$; the tangent lift of a curve $b=b(a)$ is $p=b'$, and on it $u'=ap'$. In these coordinates
+$\mathbf{W}$ is $\{F(a,p,u)=0\}$, by \eqref{eq:F}. Lemma~\ref{lem:kappa} says that the function
+$\kappa(c)=c_1(c_1^2-c_0^2)/c_2(c_2^2-c_0^2)$, which depends on the line $c$ only, has derivative
+$-p'F/(u^2-1)^2$ along every tangent lift; so $\kappa$ is constant along the tangent lift of every integral curve,
+which is what we mean by a rational first integral of the web. Since $\kappa$ is a function on $\PP^{2*}$, this
+says that the dual curve of an integral curve lies in one fibre $K_\lambda=\{\kappa=\lambda\}$ of the pencil of
+cubics in $\PP^{2*}$ defined by $\kappa$. The proof of Proposition~\ref{prop:web} carries this out in the function
+field of $\Gamma$, so that it applies to every irreducible curve, whatever its singularities.
+
+For a curve with tangent line $c=(c_0:c_1:c_2)$ at $(1:a:b)$ we have
+$(c_0:c_1:c_2)=(u:-p:1)$. Let
+\[
+\kappa=\frac{p(p^2-u^2)}{u^2-1}=\frac{c_1(c_1^2-c_0^2)}{c_2(c_2^2-c_0^2)}.
+\]
+
+\begin{lemma}\label{lem:kappa}
+Identically in $a,p,u$:
+$\displaystyle \frac{\partial\kappa}{\partial p}
++a\frac{\partial\kappa}{\partial u}=-\frac{F(a,p,u)}{(u^2-1)^2}$.
+\end{lemma}
+
+\begin{proof}
+Directly,
+$\partial\kappa/\partial p=(3p^2-u^2)/(u^2-1)=(3p^2-u^2)(u^2-1)/(u^2-1)^2$ and
+$\partial\kappa/\partial u=\big(-2up(u^2-1)-2up(p^2-u^2)\big)/(u^2-1)^2=-2up(p^2-1)/(u^2-1)^2$, so
+$\partial\kappa/\partial p+a\,\partial\kappa/\partial u=\big((3p^2-u^2)(u^2-1)-2apu(p^2-1)\big)/(u^2-1)^2$, and the
+numerator is $-F(a,p,u)$ by \eqref{eq:F}.
+\end{proof}
+
+For $\lambda\in k\cup\{\infty\}$ let $K_\lambda\subset\PP^{2*}$ be the
+cubic $K_\lambda:c_1(c_1^2-c_0^2)=\lambda c_2(c_2^2-c_0^2)$, in
+$(p:u:z)=(-c_1:c_0:c_2)$: $u^2(p+\lambda z)=p^3+\lambda z^3$. Its base
+points are $c_1,c_2\in\{0,\pm c_0\}$, i.e.\ the nine points $(1:i:j)$: the
+cell lines themselves, viewed as points of the dual plane (they form a
+$3\times3$ grid there).
+
+\begin{lemma}\label{lem:pencil}
+$K_\lambda$ is smooth for $\lambda\in k\setminus\{0,1,-1\}$. $K_0$ and
+$K_\infty$ are three concurrent lines; $K_{\pm1}$ is the line
+$c_1=\pm c_2$ and the smooth conic $c_1^2\pm c_1c_2+c_2^2=c_0^2$, meeting
+in two points.
+\end{lemma}
+
+\begin{proof}
+In the affine chart $c_0=1$, with $X=c_1$, $Y=c_2$, $K_\lambda$ is
+$X^3-X=\lambda(Y^3-Y)$. A singular point in this chart with
+$\lambda\ne0$ has $3X^2=1$, $3Y^2=1$, so $X^3-X=-\tfrac23X$,
+$Y^3-Y=-\tfrac23Y$, hence $X=\lambda Y$ and $\lambda^2=1$. At infinity
+($c_0=0$) the curve is $c_1^3=\lambda c_2^3$; its partial derivatives are
+$3c_1^2$ and $-3\lambda c_2^2$ (and $0$ in $c_0$), which vanish together
+with $c_0=0$ only at the non-existent point $c_1=c_2=0$, so $K_\lambda$ is
+smooth at infinity for $\lambda\ne0$; for $\lambda=0$ or $\infty$ the
+curve is the union of the three lines described. The factorisations are
+$c_1^3-c_1c_0^2\mp(c_2^3-c_2c_0^2)
+=(c_1\mp c_2)(c_1^2\pm c_1c_2+c_2^2-c_0^2)$; the line meets the conic where
+$3c_1^2=c_0^2$, two points. Consistency: the nine base points are
+distinct, so blowing them up gives a rational elliptic surface with Euler
+number $12$, and the singular fibres contribute $4+4+2+2=12$ (types IV,
+IV, I$_2$, I$_2$).
+\end{proof}
+
+\begin{proposition}\label{prop:web}
+Let $\Gamma$ be an integral curve that is not a line. Then either
+$\Gamma$ has geometric genus $\ge1$, or $\Gamma$ is one of the conics
+\[
+\Gamma_+:4(\alpha^2-\alpha\beta+\beta^2)=3E^2,\qquad
+\Gamma_-:4(\alpha^2+\alpha\beta+\beta^2)=3E^2.
+\]
+Hence the integral curves of geometric genus $0$ are the $15$ lines of
+Lemma~\ref{lem:lines} and $\Gamma_\pm$.
+\end{proposition}
+
+\begin{proof}
+$\Gamma$ is not the centre line, so it meets the chart $E=1$; it is not a
+vertical line, so $a$ is a separating transcendental element of
+$k(\Gamma)$; let $'=d/da$. Put $p=b'$, $u=ap-b\in k(\Gamma)$. The
+integral-curve condition is $F(a,p,u)=0$ in $k(\Gamma)$, and $u'=ap'$.
+Since $\Gamma$ is not a line, $p'\ne0$. If $u^2=1$ then $u'=0$, so
+$ap'=0$, impossible; so $\kappa\in k(\Gamma)$ is defined, and by
+Lemma~\ref{lem:kappa}
+$\kappa'=p'(\kappa_p+a\kappa_u)=-p'F/(u^2-1)^2=0$. So $\kappa$ is a
+constant $\lambda\in k$ (if $\kappa\notin k$, then $\kappa$ is transcendental over $k$, $k(\Gamma)$ is finite and
+separable over $k(\kappa)$, and $d/da$, which vanishes on $k(\kappa)$, vanishes on $k(\Gamma)$, contradicting
+$a'=1$), and at a general point of $\Gamma$ the tangent line $(u:-p:1)$ lies on $K_\lambda$, which is the equation
+$p(p^2-u^2)=\lambda(u^2-1)$. Below we use that $k(\Gamma)$ is a field, that $a\notin k$, and that $p'\ne0$.
+
+If $\lambda=0$, then $p(p-u)(p+u)=0$, and $p=0$, $p=u$, $p=-u$ give $p'=0$, $a=1$, $a=-1$ respectively (using
+$u'=ap'$), all impossible.
+
+If $\lambda=\pm1$, then $(p\pm1)(p^2\mp p+1-u^2)=0$. Here $p=\mp1$ would give $p'=0$, so
+\begin{equation}\label{eq:dualconic}
+u^2=p^2\mp p+1.
+\end{equation}
+Differentiating, with $u'=ap'$, gives $2ua\,p'=(2p\mp1)p'$, that is $(2ua-2p\pm1)p'=0$; as $p'\ne0$,
+\[
+p=ua\pm\tfrac12.
+\]
+Substituting this and $b=ap-u$, one checks the polynomial identity in $a,u$
+\[
+4(a^2\mp ab+b^2)-3=-4(a^2-1)\,\big(u^2-p^2\pm p-1\big),
+\]
+whose right-hand side vanishes by \eqref{eq:dualconic}. So $\Gamma$ lies on the irreducible conic $\Gamma_\pm$, and
+$\Gamma=\Gamma_\pm$.
+
+Otherwise $\lambda\notin\{0,\pm1\}$, and $K_\lambda$ is a smooth (Lemma~\ref{lem:pencil}), hence irreducible, plane
+cubic, of genus $1$ \cite[Tag~0BYD]{Stacks}. The map $x\mapsto T_x\Gamma=(u:-p:1)$ is a rational map from $\Gamma$ to
+$K_\lambda$, non-constant as $p'\ne0$; it extends to a non-constant morphism from the normalisation of $\Gamma$
+onto the curve $K_\lambda$ of genus $1$, so $\Gamma$ has geometric genus $\ge1$ by Riemann--Hurwitz
+\cite[IV, Cor.~2.4]{Har77}.
+
+Conversely $\Gamma_\pm$ are integral curves. The tangent line of $\Gamma_\pm$ at $x=(E:\alpha:\beta)$ is the
+gradient of its equation, $c=(-6E,\ 8\alpha\mp4\beta,\ 8\beta\mp4\alpha)$, and identically
+\[
+c_1^2\pm c_1c_2+c_2^2-c_0^2=12\big(4(\alpha^2\mp\alpha\beta+\beta^2)-3E^2\big),
+\]
+so along $\Gamma_\pm$ the tangent line lies on the conic $c_1^2\pm c_1c_2+c_2^2=c_0^2$ of $K_{\pm1}$ (the dual conic
+of $\Gamma_\pm$). In the coordinates $(c_0:c_1:c_2)=(u:-p:1)$ this is \eqref{eq:dualconic}, so $\kappa=\pm1$ is
+constant along $\Gamma_\pm$ (here $u^2\ne1$ and $p'\ne0$ as above), and $F=0$ by Lemma~\ref{lem:kappa}. The lines
+are classified by Lemma~\ref{lem:lines}.
+\end{proof}
+
+\emph{Completeness.} Every irreducible curve $\Gamma\subset\PP^2$ is covered by Lemma~\ref{lem:lines} and
+Proposition~\ref{prop:web}: the line at infinity $E=0$ and the vertical lines $a=a_0$ (the only irreducible curves
+on which $a=\alpha/E$ is undefined or constant) are treated in Lemma~\ref{lem:lines}, and on every other curve $a$
+is a separating transcendental element of $k(\Gamma)$, as the proof of Proposition~\ref{prop:web} uses. That proof
+uses only the identity $F(a,p,u)=0$ in the field $k(\Gamma)$, and no existence or uniqueness theorem for
+solutions of a differential equation. So it applies equally to singular curves (only general points of $\Gamma$
+enter), to envelopes and other singular solutions of the web, to curves along which two of the four directions
+coincide (the discriminant of the quartic form $Q(x;\cdot)$, see Remark~\ref{rem:tests}), and to curves through
+the four points where $\eta_4$ vanishes as a tensor: none of these needs a separate argument.
+
+\begin{remark}\label{rem:tests}
+(Consistency and tests.) In the chart $E=1$, $\eta_4$ vanishes as a tensor
+only at the four triple points $(1:\pm1:0)$, $(1:0:\pm1)$; the discriminant
+of $Q$ in $p$ is $-432a^2b^2DT$ with
+$T=(a^2-b^2)^2+2(a^2+b^2)-3$ absolutely irreducible and not an integral
+curve. Tests that do not use the first integral: among all smooth conics
+over $\mathbf{F}_7,\mathbf{F}_{11},\mathbf{F}_{13}$ the integral curves
+are exactly $\Gamma_\pm$; power-series integral curves over
+$\mathbf{F}_{211},\mathbf{F}_{1009}$ ($2412$ initial conditions) satisfy a
+relation of degree $\le5$ exactly on $\Gamma_\pm$. These are tests, not
+proofs.
+\end{remark}
+
+
+\section{Genera of the preimages}\label{sec:genera}
+
+\begin{lemma}\label{lem:genera}
+Let $\Gamma\subset\PP^2$ be an irreducible rational curve that is not a
+cell line, $\phi:\PP^1\to\Gamma$ its normalisation, and for
+$P\in\PP^1$ let $v_P\in\mathbf{F}_2^{\cI}$ be the vector of
+$\ord_P(\phi^*\ell_c)\bmod2$. Let $b$ be the number of $P$ with
+$v_P\ne0$ and $r$ the dimension of the span of the $v_P$ in
+$\mathbf{F}_2^{\cI}/\langle\mathbf{1}\rangle$. Then $\pi^{-1}(\Gamma)$ has
+$2^{8-r}$ irreducible components, and the normalisation of each is a
+$(\mathbf{Z}/2)^r$-cover of $\PP^1$ branched at the $b$ points with
+inertia of order $2$, of genus $1+2^{r-2}(b-4)$. For a cell line $L_c$ the
+same holds for the components of $V\cap\{z_c=0\}$ with the eight other
+forms, $\mathbf{F}_2^{\cI\setminus\{c\}}/\langle\mathbf{1}\rangle$ and
+$2^{7-r}$ components.
+\end{lemma}
+
+\emph{Conventions.} Here $\phi^*\ell_c$ is a section of $\phi^*\mathcal{O}(1)$, and $\ord_P$ its order of
+vanishing at $P$; it is non-zero, as $\Gamma$ is not a cell line. Only quotients of cell forms are functions, and
+the functions that matter below are $g_T=\prod_{c\in T}\ell_c/\ell_{c'}^{|T|}$ for even subsets $T\subset\cI$
+($c'$ fixed); as $|T|$ is even, $\ord_P\phi^*g_T\equiv\langle T,v_P\rangle\pmod2$, where $\langle\,,\rangle$ is the
+standard pairing of $\mathbf{F}_2^{\cI}$ and $T$ is identified with its indicator vector. The even subsets are
+exactly the vectors orthogonal to $\mathbf{1}$, so they pair perfectly with $\mathbf{F}_2^{\cI}/\langle\mathbf
+1\rangle$, and only the class of $v_P$ modulo $\mathbf{1}$ enters; this is why $\mathbf 1$ is divided out. Two
+facts are used. (a) $v_P\ne\mathbf{1}$ for every $P$: at most three cell lines pass through a point of $\PP^2$
+(Lemma~\ref{lem:arrangement}), so at most three cell forms vanish at $P$. Hence $v_P\in\langle\mathbf1\rangle$ if and
+only if $v_P=0$, and $b$ is the number of $P$ with $v_P\notin\langle\mathbf1\rangle$. (b) For each $c$,
+$\sum_P\ord_P\phi^*\ell_c=\deg\phi^*\mathcal{O}(1)=\deg\Gamma$, so $\sum_Pv_P=(\deg\Gamma)\,\mathbf{1}$, and the
+images of the $v_P$ in the quotient sum to $0$.
+
+\begin{proof}
+The function-field algebra of $\pi^{-1}(\Gamma)$ over $k(\PP^1)$ is generated by square roots of the $\phi^*g_T$,
+$T$ even. By Kummer theory (characteristic $\ne2$, and $\pm1\in k$), adjoining the square roots of a set of
+functions gives an algebra that is a product of copies of one field, Galois over $k(\PP^1)$ with group dual to the
+subgroup $H$ of $k(\PP^1)^*/k(\PP^1)^{*2}$ generated by their classes; the number of copies is $2^8/|H|$. The class
+of $\phi^*g_T$ is trivial if and only if all its orders are even (on $\PP^1$, a function with even divisor is a
+square up to a constant), that is, if and only if $\langle T,v_P\rangle=0$ for all $P$. By the perfect pairing, $H$
+has rank $r$, and the algebra is a product of $2^{8-r}$ fields of degree $2^r$. The inertia group at $P$ is dual to
+the image of $H$ in $\mathbf{Z}/2$ under $\ord_P\bmod2$; so it is non-trivial if and only if
+$\langle T,v_P\rangle=1$ for some even $T$, that is, if and only if $v_P\notin\langle\mathbf{1}\rangle$, which by (a)
+means $v_P\ne0$; it then has order $2$, being a quotient of $\mathbf{Z}/2$. These $P$ are the $b$ branch points.
+Riemann--Hurwitz (\cite[IV, Cor.~2.4]{Har77}, \cite[Tag~0C1B]{Stacks}; tame, as the characteristic is $0$):
+$2g-2=2^r(-2)+b\,2^{r-1}$. For $L_c$, $V\cap\{z_c=0\}$ is the cover of $L_c$ by the square roots of the other eight
+forms, with group $(\mathbf{Z}/2)^8/\pm1$, and the same argument applies with $\cI\setminus\{c\}$ in place of
+$\cI$; (a) holds there because at most two of the eight other cell lines pass through a point of $L_c$.
+\end{proof}
+
+\begin{proposition}\label{prop:table}
+For the rational integral curves of Proposition~\ref{prop:web} and the
+cell lines, the invariants of Lemma~\ref{lem:genera} are:
+\begin{center}
+\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.7cm}>{\raggedright\arraybackslash}p{5.0cm}ccc@{}}
+\toprule
+curve & intersection with the cell lines & $b$ & $r$ & genus (components)\\
+\midrule
+$\alpha=0$; $\beta=0$ & the three triple points of the columns (rows), transversally & $3$ & $2$ & $0$ ($64$ each)\\
+$\alpha\pm\beta=\pm\sqrt3E$ & one triple point on $E=0$; six simple crossings & $7$ & $6$ & $49$ ($4$ each)\\
+$\Gamma_+$; $\Gamma_-$ & tangent to six lines; two crossings with each of three & $6$ & $3$ & $5$ ($32$ each)\\
+corner-cell line & $2$ triple points, $4$ double points & $6$ & $5$ & $17$ ($4$)\\
+edge-cell line & $3$ triple points, $2$ double points & $5$ & $4$ & $5$ ($8$)\\
+centre line $E=0$ & $4$ triple points & $4$ & $3$ & $1$ ($16$)\\
+\bottomrule
+\end{tabular}
+\end{center}
+In particular the genus is $0$ only over $\alpha=0$ and $\beta=0$. The same table is recorded in
+\cite{Jan26} for \cite{Dz26} (with the names ``corner'' and ``edge'' cells exchanged).
+\end{proposition}
+
+\begin{proof}
+Lemma~\ref{lem:genera} with the following parity vectors. In every case below the distinct non-zero parity vectors
+have pairwise disjoint supports. Such vectors are linearly independent in $\mathbf{F}_2^{\cI}$, and a sum of some
+of them equals $\mathbf 1$ only if their supports cover $\cI$; so if the supports of all of them cover $\cI$ the
+only relation in the quotient by $\langle\mathbf1\rangle$ is that their sum is $0$, and $r$ is their number minus
+one, while otherwise they stay independent and $r$ is their number (with $\cI\setminus\{c\}$ in place of $\cI$
+over a cell line). On $\alpha=0$,
+$\ell_{i,j}=E+j\beta$ vanishes to order $1$ at the triple point of column
+$j$; $v_P$ is the indicator of column $j$; the three sum to $\mathbf{1}$,
+and any two are independent in the quotient, so $r=2$. On
+$\alpha+\beta=\sqrt3E$ (the others by symmetry and $\sqrt3\mapsto-\sqrt3$):
+the point at infinity is the triple point $(0:1:-1)$ of the diagonal
+$\{(-1,-1),(0,0),(1,1)\}$, with vector of weight $3$, and the six other
+forms vanish at six distinct simple points, with unit vectors; the seven
+vectors sum to $\mathbf{1}$, and the six unit vectors together with the
+weight-$3$ vector span a $6$-dimensional space in the quotient, so $r=6$.
+$\Gamma_+$ is a smooth conic, so it is its own normalisation, isomorphic to $\PP^1$, and the order of $\ell_c$ at a
+point $P$ is the intersection multiplicity of $L_c$ and $\Gamma_+$ at $P$, the multiplicity of the corresponding
+root of the quadratic obtained by restricting $\ell_c$. $\Gamma_+$ is tangent to the six lines $a=\pm1$, $b=\pm1$,
+$a-b=\pm1$ at the six points $(1,\tfrac12)$, $(-1,-\tfrac12)$, $(\tfrac12,1)$,
+$(-\tfrac12,-1)$, $(\tfrac12,-\tfrac12)$, $(-\tfrac12,\tfrac12)$ (even
+order, no contribution), and meets each of $a+b=\pm1$ and $E=0$ in two
+points ($12a^2\mp12a+1=0$, $a^2-ab+b^2=0$); the vectors are
+$e_{(1,1)}$, $e_{(-1,-1)}$, $e_{(0,0)}$, each twice, so $b=6$; the three distinct vectors do not cover $\cI$,
+so $r=3$, and they sum to $0$ with multiplicities, as (b) requires for a conic;
+$\Gamma_-$ by $\beta\mapsto-\beta$. On a cell line $L_c$ each of the other
+eight lines vanishes at exactly one point, so the vectors sum to
+$\mathbf{1}$; at a triple point the vector has weight $2$, at a double
+point weight $1$; the ranks are $5$, $4$, $3$, the single relation among
+the vectors in each case being that their sum is $\mathbf{1}$.
+\end{proof}
+
+Table~\ref{tab:parity} lists the data of the proof point by point: for each curve its branch points (the points
+where some cell form vanishes to odd order) and at each the set of cells whose forms vanish there to odd order,
+i.e.\ the support of the parity vector $v_P$ (for a cell line $L_c$, of the eight other forms). Points are given in
+$(E:\alpha:\beta)$ or, for $\Gamma_+$, in the chart $E=1$; a row of $\Gamma_-$ is obtained from that of $\Gamma_+$ by
+$\beta\mapsto-\beta$, i.e.\ $(i,j)\mapsto(i,-j)$, and the other lines $\alpha\pm\beta=\pm\sqrt3E$ and cell lines by
+the symmetry of order $8$.
+
+\begin{table}[ht]
+\caption{Parity data for Proposition~\ref{prop:table}: each branch point $P$, with the support of $v_P$.}\label{tab:parity}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.9cm}>{\raggedright\arraybackslash}p{7.3cm}cccc@{}}
+\toprule
+curve & branch point $P\mapsto$ cells whose forms vanish to odd order at $P$ & $b$ & $r$ & comp. & genus\\
+\midrule
+$\alpha=0$ & $(1:0:1)\mapsto$ column $j=-1$; $(1:0:-1)\mapsto$ column $j=1$; $(0:0:1)\mapsto$ column $j=0$
+ & $3$ & $2$ & $64$ & $0$\\
+$\beta=0$ & $(1:1:0)\mapsto$ row $i=-1$; $(1:-1:0)\mapsto$ row $i=1$; $(0:1:0)\mapsto$ row $i=0$
+ & $3$ & $2$ & $64$ & $0$\\
+$\alpha+\beta=\sqrt3E$ & $(0:1:-1)\mapsto\{(-1,-1),(0,0),(1,1)\}$; $(1:a:\sqrt3-a)$ for
+ $a=-1,\ 1,\ 1+\sqrt3,\ \sqrt3-1,\ (\sqrt3-1)/2,\ (\sqrt3+1)/2$ $\mapsto$ $\{(1,0)\}$, $\{(-1,0)\}$, $\{(0,1)\}$,
+ $\{(0,-1)\}$, $\{(1,-1)\}$, $\{(-1,1)\}$ respectively & $7$ & $6$ & $4$ & $49$\\
+$\Gamma_+$ & the two points with $a+b=-1$, $12a^2+12a+1=0$ $\mapsto\{(1,1)\}$; the two with $a+b=1$,
+ $12a^2-12a+1=0$ $\mapsto\{(-1,-1)\}$; the two at infinity, $a^2-ab+b^2=0$ $\mapsto\{(0,0)\}$
+ & $6$ & $3$ & $32$ & $5$\\
+$L_{(1,0)}$ (corner) & $(1:-1:0)\mapsto\{(1,-1),(1,1)\}$; $(0:0:1)\mapsto\{(-1,0),(0,0)\}$;
+ $L_{(1,0)}\cap L_c\mapsto\{c\}$ for $c=(0,1),(0,-1),(-1,-1),(-1,1)$ & $6$ & $5$ & $4$ & $17$\\
+$L_{(1,1)}$ (edge) & $(1:-1:0)\mapsto\{(1,-1),(1,0)\}$; $(1:0:-1)\mapsto\{(-1,1),(0,1)\}$;
+ $(0:1:-1)\mapsto\{(-1,-1),(0,0)\}$; $L_{(1,1)}\cap L_c\mapsto\{c\}$ for $c=(-1,0),(0,-1)$
+ & $5$ & $4$ & $8$ & $5$\\
+$L_{(0,0)}$ (centre) & $(0:1:0)\mapsto\{(0,-1),(0,1)\}$; $(0:0:1)\mapsto\{(-1,0),(1,0)\}$;
+ $(0:1:1)\mapsto\{(1,-1),(-1,1)\}$; $(0:1:-1)\mapsto\{(-1,-1),(1,1)\}$ & $4$ & $3$ & $16$ & $1$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:paritymatrix} gives the same data as matrices: for one curve of each kind, the parity vectors $v_P$
+of its branch points, one per row, so that $r$ can be read off as in the proof of
+Proposition~\ref{prop:table}. The parity vectors of all seventeen curves of Proposition~\ref{prop:table} (both
+signs and all lines of each kind), and of the six lines $\alpha=\pm\beta$, $\alpha=\pm2\beta$, $\beta=\pm2\alpha$
+below, are also given in machine-readable form (\texttt{parity\_data.json}, \texttt{parity\_data.csv}) in the
+supplementary files, together with the program \texttt{parity\_data.py} (SymPy) that recomputes them from the
+definitions: it parametrises each curve by binary forms, factors $\phi^*\ell_c$ over $\mathbf{Q}$ or
+$\mathbf{Q}(\sqrt3)$, reads the orders off the multiplicities of the irreducible factors, and computes $b$, $r$,
+the number of components and the genus by Lemma~\ref{lem:genera}.
+
+\begin{table}[ht]
+\caption{Parity matrices. Each vector $v_P$ is written in the cell order
+$(-1,-1)$, $(-1,0)$, $(-1,1)$, $(0,-1)$, $(0,0)$, $(0,1)$, $(1,-1)$, $(1,0)$, $(1,1)$; over a cell line $L_c$ the position of $c$ is
+shown as $\cdot$. A point of $\Gamma_+$ with irrational coordinates contributes one vector per point, so the two
+conjugate points of each pair appear separately.}\label{tab:paritymatrix}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{1.9cm}>{\raggedright\arraybackslash}p{6.8cm}cccc@{}}
+\toprule
+curve & parity vectors $v_P$ & $b$ & $r$ & comp. & genus\\
+\midrule
+$\alpha=0$ & \texttt{100100100}\ \texttt{010010010}\ \texttt{001001001} & $3$ & $2$ & $64$ & $0$\\
+$\alpha+\beta=\sqrt3E$ & \texttt{100010001}\ \texttt{010000000}\ \texttt{001000000}\ \texttt{000100000}\ \texttt{000001000}\ \texttt{000000100}\ \texttt{000000010} & $7$ & $6$ & $4$ & $49$\\
+$\Gamma_+$ & \texttt{100000000}\ \texttt{100000000}\ \texttt{000010000}\ \texttt{000010000}\ \texttt{000000001}\ \texttt{000000001} & $6$ & $3$ & $32$ & $5$\\
+$L_{(0,0)}$ & \texttt{1000$\cdot$0001}\ \texttt{0100$\cdot$0010}\ \texttt{0010$\cdot$0100}\ \texttt{0001$\cdot$1000} & $4$ & $3$ & $16$ & $1$\\
+$L_{(1,0)}$ & \texttt{1000000$\cdot$0}\ \texttt{0100100$\cdot$0}\ \texttt{0010000$\cdot$0}\ \texttt{0001000$\cdot$0}\ \texttt{0000010$\cdot$0}\ \texttt{0000001$\cdot$1} & $6$ & $5$ & $4$ & $17$\\
+$L_{(1,1)}$ & \texttt{10001000$\cdot$}\ \texttt{01000000$\cdot$}\ \texttt{00100100$\cdot$}\ \texttt{00010000$\cdot$}\ \texttt{00000011$\cdot$} & $5$ & $4$ & $8$ & $5$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+As a consistency check with the curve families of Auel and Singer \cite[Props.~3.1, 3.6]{AS26}: the genera $17$,
+$5$, $1$ over the cell lines agree with theirs, and Lemma~\ref{lem:genera} applied to lines that are not integral
+curves gives genus $5$ over $\alpha=\pm\beta$ ($b=5$, $r=4$) and genus $49$ over $\alpha=\pm2\beta$ and
+$\beta=\pm2\alpha$ ($b=7$, $r=6$), which also agree with theirs. None of this is used in the proof.
+
+\section{Proofs of Theorem~\ref{thm:main} and Corollary~\ref{cor:family}}
+\label{sec:proofs}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+The $\mathcal{E}_q$ are smooth rational curves (in the chart of (R2), $\mathcal{E}_q=\{Z=0\}$ with coordinate $h$,
+and in the symmetric chart $\xi_2=\zeta$, $\xi_1=\zeta h'$ with coordinate $h'=1/h$; so
+$\mathcal{E}_q\cong\PP^1$), and by Lemma~\ref{lem:conics}
+and Proposition~\ref{prop:table} the $128$ curves of (2) have genus $0$.
+Conversely let $C\subset\wt V$ be irreducible of geometric genus $0$ and
+not exceptional. By Proposition~\ref{prop:integral},
+$\Gamma=\pi(\rho(C))$ is a cell line or an integral curve; $\rho(C)$ is a
+component of $\pi^{-1}(\Gamma)$, whose normalisation maps onto the
+normalisation of $\Gamma$. If $\Gamma$ has geometric genus $\ge1$, so does
+$C$ (a non-constant map from the normalisation of $C$ to the normalisation
+of $\Gamma$ cannot lower the genus in characteristic $0$, by Riemann--Hurwitz); so by
+Proposition~\ref{prop:web} $\Gamma$ is a cell line, one of the six other
+lines of Lemma~\ref{lem:lines}, or $\Gamma_\pm$. By
+Proposition~\ref{prop:table} the components over these have genus $0$ only
+over $\alpha=0$ and $\beta=0$, where they are the conics of
+Lemma~\ref{lem:conics}. The last sentence of the theorem follows because
+normalisation factors through $\wt V$: the strict transform gives a
+bijection between curves on $V$ and non-exceptional curves on $\wt V$,
+preserving geometric genus.
+\end{proof}
+
+Nothing in the proof depends on $k$ beyond characteristic $0$ (used for
+separability, for the constants of $d/da$ in Proposition~\ref{prop:web}, and for tame Riemann--Hurwitz; the
+square roots in Lemma~\ref{lem:cover} need only characteristic $\ne2$); the
+computations are over $\mathbf{Q}$ and $\mathbf{Q}(\sqrt3)$.
+
+\begin{proof}[Proof of Corollary~\ref{cor:family}]
+(1) Dividing by $g$, $(z_c^2)$ is magic, so $[z]\in V(K(s))\subset
+V(\bar K(s))$. If the corresponding map $\PP^1_{\bar K}\to V$ is constant,
+its image is a $\bar K$-point whose coordinates, the ratios $z_c/z_d$,
+lie in $K(s)\cap\bar K=K$; this is case (a). Otherwise its
+image is a rational curve on $V$, by Theorem~\ref{thm:main} one of the
+$128$ conics, so $\alpha\equiv0$ or $\beta\equiv0$ along the family, which
+is case (b) or (c) (Lemma~\ref{lem:conics}); then the entries
+repeat across $i$ (resp.\ $j$), so the nine squares are not distinct. In
+particular the image cannot lie over a cell line: the components there
+have genus $\ge1$ (Proposition~\ref{prop:table}), so they admit no
+non-constant map from $\PP^1$. For the geometric form: the image of a non-constant rational map
+$\PP^1_{\bar K}\to V$ is an irreducible curve of geometric genus $0$ on $V$, so one of the $128$ conics
+(Theorem~\ref{thm:main}), and at each point of these the entries take at most three distinct values
+(Lemma~\ref{lem:conics}).
+(2) A line or an irreducible conic on $V$ is a rational curve, hence one
+of the $128$ conics.
+\end{proof}
+
+
+\section{Verification}\label{sec:computed}
+
+\subsection{Summary}
+The proofs are those in the text. Table~\ref{tab:vmap} records, for each step, which parts are also checked in
+Lean (\S\ref{sec:lean}; ``1st'' and ``2nd'' refer to the two groups of files described there) and which programs
+recompute the computations it uses (Appendix~\ref{app:scripts}).
+
+\begin{table}[tp]
+\caption{Computer checks of the steps of the proof.}\label{tab:vmap}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.9cm}>{\raggedright\arraybackslash}p{4.3cm}>{\raggedright\arraybackslash}p{4.8cm}@{}}
+\toprule
+step (proved in the text) & checked in Lean & recomputed by\\
+\midrule
+Lemma~\ref{lem:cover}: nodes, local structure, charts (R1), (R2) & 2nd: magic squares are Lucas' squares; the
+linear relation among the $\ell_c$; the eight forms $1+ia+jb$ prime, pairwise non-associated, no product a square
+& \texttt{ck1\_plane\_model.py} (one program)\\
+Lemma~\ref{lem:conics}: the $128$ conics & 2nd: the equations over $\alpha=0$ & ---\\
+Formulae \eqref{eq:eta4}, \eqref{eq:eta4hom} & 1st: \eqref{eq:eta4hom} restricts to \eqref{eq:eta4}, weight $10$,
+invariance & \texttt{sd\_theorem.py}, \texttt{ck4\_web.py}, \texttt{v1\_regularity.py}\\
+Lemmas~\ref{lem:vanish}--\ref{lem:node}, \ref{lem:nodeplane}: regularity criteria & only $o$, $e$ and
+$4o+3m-4e=4$ at the triple points & ---\\
+Computation~\ref{comp:omega}(1): cell lines & 1st: printed coefficients, divisibility on all nine lines; 2nd: the
+expansions in $(w,s)$ & \texttt{v1\_regularity.py}, \texttt{ck2\_regularity\_symbolic.py},
+\texttt{magma\_1\_regularity.m}\\
+Computation~\ref{comp:omega}(2), Lemma~\ref{lem:symm}, Table~\ref{tab:triple}: triple points & 1st: lowest parts,
+$o$, $e$, $\nu=4$ at all eight; 2nd: the expansions in $(t,s)$ and Appendix~\ref{app:handcheck} &
+\texttt{v1\_regularity.py}, \texttt{ck2\_regularity\_symbolic.py}, \texttt{magma\_1\_regularity.m}\\
+Propositions~\ref{prop:regular}, \ref{prop:integral} & 2nd: $x\times dx=lc$ and $\wt N(x;x\times dx)=l^4\wt N(x;c)$
+& ---\\
+Lemma~\ref{lem:lines}: the fifteen lines & 1st: the solutions, and that the lines are the fifteen listed &
+\texttt{ck4\_web.py}, \texttt{v2\_web.py}, \texttt{magma\_2\_groebner.m}\\
+Lemma~\ref{lem:kappa}: the first integral & 1st: identity~\eqref{eq:F} and $\kappa'=0$ & \texttt{sd\_theorem.py},
+\texttt{ck4\_web.py}, \texttt{v2\_web.py}, \texttt{magma\_2\_groebner.m}\\
+Lemma~\ref{lem:pencil}: the pencil & 1st: factorisations, smoothness, no singular member for
+$\lambda\ne0,\pm1$ & \texttt{ck4\_web.py}, \texttt{v2\_web.py}, \texttt{magma\_2\_groebner.m}\\
+Proposition~\ref{prop:web}: $\Gamma_\pm$ & 1st, 2nd: the algebra of the proof; $\Gamma_\pm$ are integral curves;
+not the field-theoretic steps & \texttt{v2\_web.py}, \texttt{magma\_2\_groebner.m}\\
+Lemma~\ref{lem:genera}: genus formula & --- (only the counts $b$, $r$, $2^{8-r}$) & \texttt{v3b\_kani\_rosen.py},
+\texttt{magma\_3\_genera.m} (other methods)\\
+Proposition~\ref{prop:table} and Tables~\ref{tab:parity}, \ref{tab:paritymatrix} & 1st, 2nd: branch points,
+supports, $b$, $r$, components and genus for every row & \texttt{v3\_genera.py}, \texttt{ck5\_genera.py},
+\texttt{magma\_3\_genera.m}, \texttt{parity\_data.py}\\
+Theorem~\ref{thm:main}, Corollary~\ref{cor:family} & --- & ---\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Every computation listed in the third column has been carried out in at least two of SymPy, PARI/GP \cite{PARI}
+and Magma \cite{BCP97}, except those of Lemma~\ref{lem:cover}, which were carried out in one; its count of $256$
+nodes agrees with \cite[Thm.~3.9]{MR19} and \cite{BTVA22}. A search for maps $\PP^1\to V$ that does not use $\omega_4$
+(over finite fields in
+low degree, and over $\mathbf{Q}$ with small coefficients) found none outside $\alpha=0$ and $\beta=0$
+(Appendix~\ref{app:scripts}).
+
+
+
+\subsection{The Lean check}\label{sec:lean}
+Part of the algebra and of the finite computations of the proof is checked in the proof assistant Lean~4 with
+the Mathlib library. The files are in \texttt{lean\_rank/LeanRank} of the repository \cite{Repo}; versions and the
+build command are given in Appendix~\ref{app:scripts}. No theorem depends on axioms beyond Lean's
+standard three (\texttt{propext}, \texttt{Classical.choice}, \texttt{Quot.sound}). The module names are those of
+the repository.
+
+\emph{First group} (modules \texttt{M3Identities}, \texttt{M3Finite} and \texttt{M3Rank}, $127$ theorems). Checked are: that
+formula~\eqref{eq:eta4hom} restricts to \eqref{eq:eta4} at $E=1$, has weight $10$, and is invariant under
+$\alpha\mapsto-\alpha$ and $\alpha\leftrightarrow\beta$, which permute the cell forms; in
+Computation~\ref{comp:omega}(1), the coefficients printed for $L_{(1,0)}$, $L_{(1,1)}$ and $E=0$, and on each of
+the nine cell lines the divisibility that Lemma~\ref{lem:ram} asks for; in Computation~\ref{comp:omega}(2), the
+expansion by degree of $\wt N(X;X\times dX)$ at each of the eight triple points, whose lowest part (the printed
+one at the three points treated) is non-zero, of degree $o=1$ off $E=0$ and $o=2$ on it, the integers $e$ from
+the incidences, and $4o+3m-4e=4$; identity~\eqref{eq:F}, and, over any field of characteristic $0$, the solutions
+of the equations in the proof of Lemma~\ref{lem:lines}, with the fact that the fifteen resulting lines are
+distinct and are the nine cell lines, $\alpha=0$, $\beta=0$ and $\alpha\pm\beta=\pm\sqrt3E$;
+Lemma~\ref{lem:kappa} with its denominators cleared, and that $F(a,p,u)=0$ and $u^2\ne1$ give $\kappa'=0$ for any
+derivation with $a'=1$ and $b'=p$; the factorisations of $K_0$, $K_\infty$ and $K_{\pm1}$, the smoothness of the
+conics in $K_{\pm1}$, and, by an ideal-membership certificate, that $K_\lambda$ has no singular point for
+$\lambda\in k\setminus\{0,\pm1\}$; that $\Gamma_\pm$ are the dual conics of the conics in $K_{\pm1}$, are smooth,
+and satisfy $\wt N(x;T_x\Gamma_\pm)=0$, so are integral curves; the twenty intersection points of the cell lines
+and their incidences (Lemma~\ref{lem:arrangement}); and, for every row of Table~\ref{tab:parity}, the branch
+points with the supports of their parity vectors (read off the incidences for the lines, off the restrictions of
+the equation to the cell lines for $\Gamma_\pm$), the number $b$, the dimension $r+1$ of the $\mathbf{F}_2$-span
+of $\mathbf 1$ and the parity vectors, and the values of $1+2^{r-2}(b-4)$ and of $2^{8-r}$ ($2^{7-r}$ over a cell
+line). Polynomial identities are proved over every commutative ring, the statements about solutions and
+smoothness over every field of characteristic $0$, and the finite facts over $\mathbf{Z}$ and
+$\mathbf{Z}[\sqrt3]$.
+
+\emph{Second group} (modules \texttt{M3K14Up}, \texttt{M3K14R1}, \texttt{M3K14Web}, \texttt{M3K14Misc},
+\texttt{M3K14Kummer} and \texttt{M3K14Square}, $155$ theorems). The kernel also checks: that a $3\times3$ array over any commutative ring is a magic square
+exactly when it is Lucas' square with $E,\alpha,\beta$ its centre and two of its corners minus the centre, each
+cell in the position stated in \S\ref{sec:intro-form}; that
+$\ell_{(i,j)}=(1-i-j)\ell_{(0,0)}+i\ell_{(1,0)}+j\ell_{(0,1)}$, so that $z$ satisfies the six quadrics exactly
+when $z_c^2=\ell_c(x)$ for some $x$; that over a field of characteristic $0$ the eight polynomials $1+ia+jb$,
+$(i,j)\ne(0,0)$, are prime and pairwise non-associated in $k[a,b]$, and that no product of a non-empty set of
+them is a constant times a square in $k(a,b)$; that $z_c^2=\ell_c(E,0,\beta)$ for all $c$ gives
+$z_{(i,j)}^2=z_{(0,j)}^2$ and $z_{(0,-1)}^2+z_{(0,1)}^2=2z_{(0,0)}^2$, and conversely; on each of the nine cell
+lines $L_c$, in the chart $\ell_{c'}=1$ with $w^2=\ell_c/\ell_{c'}$ ($c'=(0,0)$, and $(1,0)$ for the centre line)
+and $s=\alpha$ or $\beta$ (the chart of Computation~\ref{comp:omega}(1)), an identity writing
+$\wt N(x;x\times dx)/(E^2\prod_{c\ne0}\ell_c)(x)$ at the point $x(w,s)$ as
+$\sum_k w^{o_k}(M_k/U)(dw)^{4-k}(ds)^k$ with polynomials $M_k,U$ not divisible by $w$ and $o=[2,1,0,1,0]$
+($[2,1,2,1,0]$ on the centre line); at each of the eight triple points, at the point $X(t,s)$ with $A=t^2$,
+$B=t^2s^2$ of the chart (R1), the same with $t$-orders exactly $[0,1,2,3,4]$, and the coefficients printed in
+Appendix~\ref{app:handcheck} (the cross-check of Computation~\ref{comp:omega}(2); the proof of
+Proposition~\ref{prop:regular} uses Lemma~\ref{lem:nodeplane}); that for a derivation $D$ of a commutative domain
+in which $3\ne0$ (in particular of a field of characteristic $0$) with $Da=1$, $Db=p$, $u=ap-b$, $Dp\ne0$ and
+$F(a,p,u)=0$, one has $u^2\ne1$, $D\kappa=0$, $\kappa\ne0$, $(u:-p:1)\in K_\kappa$, and $4(a^2-ab+b^2)=3$ if
+$\kappa=1$, $4(a^2+ab+b^2)=3$ if $\kappa=-1$ (the algebra of the proof of Proposition~\ref{prop:web}); that if a
+line $c\ne0$ contains $x$ and $dx$, then $x\times dx=lc$ and $\wt N(x;x\times dx)=l^4\wt N(x;c)$; that two
+members of the pencil $K_\lambda$ have no common point on $c_0=0$, and that the line and the conic of $K_{\pm1}$
+meet exactly in $(\pm\sqrt3:1:\pm1)$; birational parametrisations of $\Gamma_\pm$ over $\mathbf{Z}$ along which
+six cell forms pull back to constants times squares of linear forms and three to quadratics with discriminants
+$24,-12,24$; and, for every row of Table~\ref{tab:parity}, that $r$ is the dimension of the image of the span of
+$\mathbf 1$ and the parity vectors in $\mathbf{F}_2^{\cI}/\langle\mathbf 1\rangle$
+($\mathbf{F}_2^{\cI\setminus\{c\}}/\langle\mathbf 1\rangle$ over $L_c$) and that exactly $2^{8-r}$ ($2^{7-r}$)
+even subsets are orthogonal to every parity vector.
+
+\emph{Not formalised}: the cover and its resolution (Lemma~\ref{lem:cover} beyond the
+algebraic facts listed, Lemma~\ref{lem:conics} beyond points, the charts (R1) and (R2)); that $w$ and $t$ are
+uniformisers and $(w,s)$, $(t,s)$ coordinates at the generic points of the ramification and exceptional curves,
+and that $U$ is a unit there, so that the identities above give the regularity of $\omega_4$;
+Lemmas~\ref{lem:vanish}--\ref{lem:node} and Lemma~\ref{lem:nodeplane} (of which only $o$, $e$ and $4o+3m-4e=4$
+are checked); Propositions~\ref{prop:regular} and~\ref{prop:integral} (beyond $x\times dx=lc$); in
+Proposition~\ref{prop:web}, the exclusion of vertical curves, that $k(\Gamma)$ with $d/da$ is such a domain, that
+$Dp\ne0$ for a curve that is not a line, that $D\kappa=0$ gives $\kappa\in k$, that $4(a^2\mp ab+b^2)=3$ in
+$k(\Gamma)$ gives $\Gamma=\Gamma_\pm$, that the curve has geometric genus at least $1$ for
+$\kappa\in k\setminus\{0,\pm1\}$; Kummer
+theory and Riemann--Hurwitz in Lemma~\ref{lem:genera}; the equality of the orders of vanishing with the
+multiplicities read off; and the deductions of Theorem~\ref{thm:main} and Corollary~\ref{cor:family}.
+
+
+\section{Remarks}
+
+\begin{remark}\label{rem:genusone}
+(Genus one.) The curves of geometric genus $1$ on $\wt V$ are classified in the companion paper \cite{Car-G1}, by
+other symmetric differentials; that argument builds on the construction of $\omega_4$, so it is not an independent
+check of the present paper. The arguments here say the following. Let $C\subset\wt V$ be a non-exceptional curve of
+geometric genus $1$, $\wt C$ its normalisation and $\Gamma=\pi(\rho(C))$. As $S^4\Omega_{\wt C}$ is trivial,
+$\omega_4|_{\wt C}$ is a constant multiple of $(dz)^4$ for a nowhere-vanishing $1$-form $dz$, and it need not vanish;
+so Lemma~\ref{lem:vanish} does not apply, and $\Gamma$ need not be an integral curve. If $\omega_4|_{\wt C}=0$, the
+proof of Proposition~\ref{prop:integral} shows that $\Gamma$ is a cell line or an integral curve. Over the fifteen
+lines of Lemma~\ref{lem:lines} and $\Gamma_\pm$, the only components of genus $1$ are the $16$ curves over $E=0$
+found by Auel and Singer \cite[Prop.~3.3]{AS26} (Proposition~\ref{prop:table}), and $\omega_4$ does not vanish on
+them (Remark~\ref{rem:genus1}). So $\Gamma$ is none of these, and by the proof of Proposition~\ref{prop:web} its tangent
+lines lie on a smooth cubic $K_\lambda$, $\lambda\notin\{0,\pm1\}$; thus $\Gamma$ is the dual curve of $K_\lambda$
+\cite[Lecture~15]{Har92} and has geometric genus $1$, and by Riemann--Hurwitz a component over $\Gamma$ has genus
+$1$ only if the cover is unramified over the normalisation of $\Gamma$, that is, only if every cell form vanishes to
+even order at every point of it. Thus
+$\omega_4$ alone constrains the curves of genus $1$ on which it vanishes, and says nothing about the others; the
+companion paper uses differentials of degree $24$ for these. Nothing here uses this remark. There is no regular
+symmetric differential other than $\omega_4$ and $\omega_4^2$ for $m\le9$ (Remark~\ref{rem:scan}).
+\end{remark}
+
+\begin{remark}\label{rem:scan}
+(No second differential in low degree.) The scan works in the space of tensors $\sum_T f_T\,\pi^*\eta_T$ whose
+$\eta_T$ have poles only along the cell lines, of order at most $\lfloor m/2\rfloor$ along $L_c$, $c\notin T$, and
+$\lfloor(m+1)/2\rfloor$ along $L_c$, $c\in T$; it imposes there the exact conditions of Lemma~\ref{lem:ram} (both
+directions) and the exact condition along the exceptional curves (in the chart (R1)). This scan of all $256$
+characters (linear algebra modulo $10^9+7$, where a zero dimension is a proof and a non-zero one an upper bound)
+finds, for $2\le m\le9$, no tensor regular on $\wt V$ other than $\omega_4$ ($m=4$) and $\omega_4^2$ ($m=8$); for
+the trivial character also none for $m=10,11$. For $m\le8$ the counts agree orbit by orbit with an earlier scan,
+which used the sufficient condition $\nu\ge m$ of Lemma~\ref{lem:node}. This was computed by one program only
+(for $m=4$, trivial character, also by the program behind Remark~\ref{rem:found}) and is not used. Its code and
+outputs are in \texttt{m3\_verification/p18\_retest/} (Appendix~\ref{app:scripts}).
+\end{remark}
+
+
+\section*{Acknowledgements}
+AI tools were used in this work, including in finding the differential $\omega_4$, in finding and writing the proofs,
+in the computations, programs and Lean formalisation, in the literature search and in writing and editing the text;
+the author takes full responsibility for the
+paper. The Magma computations were run on the online Magma calculator of the Computational Algebra Group,
+University of Sydney.
+
+
+\begin{thebibliography}{99}
+
+\bibitem{AS26} A.~Auel and B.~Singer, \emph{The algebraic geometry of 3-by-3 magic squares of squares},
+arXiv:2609.09351v1 (8 September 2026), preprint.
+
+\bibitem{Bre99} A.~Bremner, \emph{On squares of squares}, Acta Arith.\ \textbf{88} (1999), no.~3, 289--297,
+doi:10.4064/aa-88-3-289-297.
+
+\bibitem{BTVA22} N.~Bruin, J.~Thomas and A.~V\'arilly-Alvarado, \emph{Explicit computation of symmetric
+differentials and its application to quasihyperbolicity}, Algebra Number Theory \textbf{16} (2022), no.~6,
+1377--1405, doi:10.2140/ant.2022.16.1377.
+
+\bibitem{BCP97} W.~Bosma, J.~Cannon and C.~Playoust, \emph{The Magma algebra system I: the user language},
+J.\ Symbolic Comput.\ \textbf{24} (1997), 235--265.
+
+\bibitem{Car-G1} D.~Carlson, \emph{Curves of genus at most one on the surface of $3\times3$ magic squares of
+squares}, manuscript, 6 December 2026.
+
+\bibitem{Car-ER} D.~Carlson, \emph{Edge ratios of $3\times3$ magic squares of squares: an infinite family and a
+positive proportion excluded}, manuscript, 7 December 2026.
+
+\bibitem{Des79} M.~Deschamps, \emph{Courbes de genre g\'eom\'etrique born\'e sur une surface de type g\'en\'eral
+[d'apr\`es F.~A.~Bogomolov]}, S\'eminaire Bourbaki 1977/78, Exp.~519, Lecture Notes in Math.\ 710, Springer, 1979,
+233--247.
+
+\bibitem{Dz26} C.~Dzoba, \emph{E1-DIFFERENTIALS.md} (Theorem 6.4), in the repository
+github.com/dzoba/magic-squares-of-squares, commit \texttt{aa23aa92df02e3ad2870703e4521d375168f3441}
+(24 October 2026); unrefereed, no longer public; cited as described in \cite{Jan26}.
+
+\bibitem{Fal83} G.~Faltings, \emph{Endlichkeitss\"atze f\"ur abelsche Variet\"aten \"uber Zahlk\"orpern},
+Invent.\ Math.\ \textbf{73} (1983), no.~3, 349--366, doi:10.1007/BF01388432.
+
+\bibitem{GF18} N.~Garc\'{\i}a-Fritz, \emph{Quadratic sequences of powers and Mohanty's conjecture}, Int.\ J.\
+Number Theory \textbf{14} (2018), no.~2, 479--507, doi:10.1142/S1793042118500306; arXiv:1610.05340.
+
+\bibitem{GFU20} N.~Garc\'{\i}a-Fritz and G.~Urz\'ua, \emph{Families of explicit quasi-hyperbolic and hyperbolic
+surfaces}, Math.\ Z.\ \textbf{296} (2020), 573--593, doi:10.1007/s00209-019-02439-x; arXiv:1804.07671.
+
+\bibitem{Eis95} D.~Eisenbud, \emph{Commutative Algebra with a View Toward Algebraic Geometry}, Grad.\ Texts in
+Math.\ 150, Springer, 1995.
+
+\bibitem{Har77} R.~Hartshorne, \emph{Algebraic Geometry}, Grad.\ Texts in Math.\ 52, Springer, 1977.
+
+\bibitem{Har92} J.~Harris, \emph{Algebraic Geometry: A First Course}, Grad.\ Texts in Math.\ 133, Springer, 1992;
+Lecture~15, Gauss maps, tangential and dual varieties, 186--199.
+
+\bibitem{Mat86} H.~Matsumura, \emph{Commutative Ring Theory}, Cambridge Stud.\ Adv.\ Math.\ 8, Cambridge Univ.\
+Press, 1986.
+
+\bibitem{Jan26} V.~Jandhyala, \emph{Genus-one curves of low degree on the surface of three-by-three magic squares
+of squares}, preprint, version~1 (22 November 2026), Zenodo, doi:10.5281/zenodo.24441957; with the check
+\texttt{verify/thm64-dzoba/VERIFY\_THM64.md} of \cite[Thm.~6.4]{Dz26}, dated 25 October 2026.
+
+\bibitem{KR89} E.~Kani and M.~Rosen, \emph{Idempotent relations and factors of Jacobians}, Math.\ Ann.\
+\textbf{284} (1989), 307--327, doi:10.1007/BF01442878.
+
+\bibitem{Lan86} S.~Lang, \emph{Hyperbolic and Diophantine analysis}, Bull.\ Amer.\ Math.\ Soc.\ (N.S.)
+\textbf{14} (1986), no.~2, 159--205, doi:10.1090/S0273-0979-1986-15426-1.
+
+\bibitem{MN26} MagicNumbers (Ofer Tiber Labs), research archive on magic squares of squares,
+\url{https://labs.ofertiber.com/magic-square/}: records \texttt{conic-classification-20260912} (``Lines and conics
+on the magic-square surface''), \texttt{center-divisor-assessment-20260912},
+\texttt{low-genus-feasibility-20260912}; unrefereed.
+
+\bibitem{MR19} P.~Michaud-Rodgers, \emph{Magic squares of squares}, MA4K9 dissertation, University of Warwick,
+April 2019.
+
+\bibitem{PARI} The PARI Group, \emph{PARI/GP version 2.17.4}, Univ.\ Bordeaux.
+
+\bibitem{Repo} D.~Carlson, \emph{Magic square of squares: what is proved in Lean, what is computed, what is open},
+\url{https://github.com/drew2apps/magic-square-of-squares-lean}, release v0.9.0 (tag v0.9.0, commit
+\texttt{5322aec9036da2e8e88cdb1e300ac5bc059c0f1d}, 6 December 2026), archived on Zenodo, version DOI
+10.5281/zenodo.24885474 (all versions: 10.5281/zenodo.24435351). The files cited are at that commit.
+
+\bibitem{Stacks} The Stacks project authors, \emph{The Stacks project},
+\url{https://stacks.math.columbia.edu}.
+
+\bibitem{Voj00} P.~Vojta, \emph{Diagonal quadratic forms and Hilbert's tenth problem}, in: Hilbert's Tenth
+Problem: Relations with Arithmetic and Algebraic Geometry (Ghent, 1999), Contemp.\ Math.\ 270, Amer.\ Math.\
+Soc., 2000, 261--274.
+
+\end{thebibliography}
+
+
+\appendix
+
+\section{Programs and reproducibility}\label{app:scripts}
+All files are in the repository \cite{Repo} at release v0.9.0 (commit \texttt{5322aec}), archived on Zenodo; the
+programs below are in its directory \nolinkurl{experiments/curves_on_the_surface/round16_moonshot}. They were run
+with Python 3.13, SymPy 1.14.0, cypari2 2.2.9 with PARI/GP 2.17.4, and Magma V2.29-10; the Lean files are built with
+\texttt{leanprover/lean4:v4.36.0} and Mathlib at commit \texttt{fc4f59e577fe}, as pinned in
+\texttt{lean\_rank/lake-manifest.json}, by \texttt{(cd lean\_rank \&\& lake exe cache get \&\& lake build)}. The
+README of the supplementary files gives the SHA-256 hash of every file cited, the commands that rerun the programs
+and compare their output with the committed output, the record of reruns, and the continuous-integration runs that
+build the Lean files. The supplementary files also contain the parity data of \S\ref{sec:genera} and the program
+that produces it.
+
+{\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{center}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.38\textwidth}>{\raggedright\arraybackslash}p{0.52\textwidth}}
+\toprule
+program & what it computes\\
+\midrule
+\multicolumn{2}{l}{\texttt{moonshot\_m3\_bombieri\_lang/} (SymPy)}\\
+\texttt{sd\_theorem.py} & regularity, web, pencil, lines, genera\\
+\texttt{sd\_web.py} & $\omega_3$, its web, resultant with $\omega_4$\\
+\texttt{sd\_exact.py} & the space $H_4$ (Remark~\ref{rem:found})\\
+\midrule
+\multicolumn{2}{l}{\texttt{moonshot\_m3\_check/} (SymPy, PARI/GP, mpmath)}\\
+\texttt{ck1\_plane\_model.py} & arrangement, Jacobian ranks, the $256$ nodes\\
+\texttt{ck2\_regularity\_symbolic.py} & regularity in its own local coordinates\\
+\texttt{ck3\_regularity\_numeric.py} & numerical test along $37$ families of approach\\
+\texttt{ck4\_web.py} & identities, pencil, lines, invariance\\
+\texttt{ck5\_genera.py} & genera\\
+\texttt{ck6\_bruteforce.py}, \texttt{ck7\_misc.py} & finite-field tests; genus-$1$ checks\\
+\midrule
+\multicolumn{2}{l}{\texttt{m3\_verification/} (PARI/GP via cypari2; Magma)}\\
+\texttt{v1\_regularity.py}, \texttt{v1b\_controls.py} & Computation~\ref{comp:omega}; controls\\
+\texttt{v1c\_m4\_space.py}, \texttt{v1d\_m4\_identify.py} & regular part of $H_4$, which is
+$\langle\omega_4\rangle$ (Remark~\ref{rem:found})\\
+\texttt{v2\_web.py} & web, lines, first integral, pencil, conics\\
+\texttt{v3\_genera.py}, \texttt{v3b\_kani\_rosen.py} & Proposition~\ref{prop:table}; genera by the method of
+Kani--Rosen \cite{KR89}\\
+\texttt{v4\_search.py}, \texttt{v4b\_search\_Q.py} & searches over $\mathbf{F}_p$ and over $\mathbf{Q}$\\
+\texttt{magma\_1\_regularity.m} & regularity through the $\xi$-cover\\
+\texttt{magma\_2\_groebner.m} & web by Gr\"obner bases\\
+\texttt{magma\_3\_genera.m} & genera with \texttt{Genus}\\
+\bottomrule
+\end{tabular}
+\end{center}
+}
+
+The directory \texttt{m3\_verification/p18\_retest/} contains the scan of Remark~\ref{rem:scan} (program
+\texttt{scan.py}, linear algebra modulo $10^9+7$ with python-flint), with its controls and outputs.
+
+\emph{A search that does not use $\omega_4$.} The program \texttt{v4\_search.py} enumerates over $\mathbf{F}_p$, up
+to $\mathrm{PGL}_2(\mathbf{F}_p)$, all morphisms $\PP^1\to V$ of degree $e\le5$ in $\PP^8$ (plane degree $2e$) that
+have a model over $\mathbf{F}_p$, using that every cell form pulls back to a constant times a square of a binary form
+of degree $e$ ($e=1$: $p=13,37,61,97$; $e=2$: $p=13,37,61,73,97$; $e=3$: $p=13,37$; $e=4$: $p=13,17,23$; $e=5$:
+$p=11,13$), and \texttt{v4b\_search\_Q.py} searches over $\mathbf{Q}$ with small coefficients. Every non-constant
+map found has image in $\alpha=0$ or $\beta=0$.
+
+
+\section{A hand check at one triple point}\label{app:handcheck}
+This confirms Computation~\ref{comp:omega}(2) in the chart (R1); the proof uses the plane computation there
+(Lemma~\ref{lem:nodeplane}). At the triple point $(0:0:1)$ (grid line $\{(-1,0),(0,0),(1,0)\}$, forms
+$E-\alpha$, $E$, $E+\alpha$), in the chart $\beta=1$ take $A=E-\alpha=t^2$, $B=E+\alpha=t^2s^2$ as in (R1), so
+$E=t^2(1+s^2)/2$, $\alpha=t^2(s^2-1)/2$. Then $\omega_4=\sum_{k=0}^4c_k\,(dt)^{4-k}(ds)^k$ with
+\[
+c_0=\frac{-16(s^2-1)^2}{(t^4-1)\Delta},\quad
+c_1=\frac{-64st(s^2-1)}{(t^4-1)\Delta},\quad
+c_2=\frac{48t^2(s^2t^4-2s^2+1)}{(t^4-1)\Delta},
+\]
+\[
+c_3=\frac{32st^3(2s^2+1)}{(s^2+1)\Delta},\quad
+c_4=\frac{16s^2t^4}{(s^2+1)\Delta},
+\]
+\[
+\Delta=(s^2t^2-1)(s^2t^2+1)(s^2t^2+t^2-2)(s^2t^2+t^2+2).
+\]
+At $t=0$, $\Delta=4$, so $c_k=t^k\cdot(\text{unit})$ for generic $s$ and $c_0|_{t=0}=4(s^2-1)^2\ne0$: $\omega_4$ is
+regular along $\mathcal{E}_q$ and does not vanish on it. (The excluded values $s^2=-1$ are the points $r=0$ of
+(R1).) The expansion is computed from \eqref{eq:eta4hom}; a reader can check it by substituting
+$x=(t^2(1+s^2)/2,\,t^2(s^2-1)/2,\,1)$ and $dx$ into \eqref{eq:eta4hom}. Up to the symmetry of order $8$, the triple
+points form three orbits, $\{(0:1:0),(0:0:1)\}$, $\{(0:1:\pm1)\}$ and $\{(1:\pm1:0),(1:0:\pm1)\}$
+(Lemma~\ref{lem:symm}); the data at all eight points are in Table~\ref{tab:triple}, and the full expansions at the
+other two orbits are computed in the programs of Appendix~\ref{app:scripts} but not printed here. The coefficients above, and the
+corresponding identities at all eight triple points, are also checked in Lean (\S\ref{sec:lean}).
+
+
+\section{Sources checked}\label{app:sources}
+The literature search behind \S\ref{sec:prior} was made between 22 November and 6 December 2026. It covered
+\cite{Dz26} through \cite{Jan26}, \cite{BTVA22}, \cite{AS26}, \cite{MR19}, \cite{MN26} (records to 4 October 2026),
+\cite{GFU20},
+\cite{GF18}, \cite{Bre99}, Rome--Yamagishi (arXiv:2406.09364), the survey in Stoll--Testa (arXiv:1009.0388),
+Bruin--Ilten--Xu (arXiv:2312.01722), Bruin's 2023 FoCM abstract on regular symmetric differentials, and
+Bauer--Catanese on Hirzebruch--Kummer coverings (arXiv:1803.02984), which treats Kummer covers of the plane
+branched over line arrangements but does not classify curves on them.
+
+\emph{Citing papers.} The thirteen records that Semantic Scholar lists as citing \cite{BTVA22} were assessed by
+title and abstract on 6 December 2026 (two of them are records without a title or abstract). Those on cotangent
+bundles and symmetric differentials (among them work on surface quotient singularities and bigness of the
+cotangent bundle, which considers cyclic covers of $\PP^2$ branched along line arrangements), on magic squares of
+powers, and on curves on the cuboid surface (curves of degree at most $6$) do not classify the rational curves on
+$V$. The papers citing \cite{AS26} were checked on Semantic Scholar by 1 December 2026.
+
+\emph{Databases.} zbMATH Open was searched on 1 December 2026 for the title ``squares of squares'' (eight
+documents: Bremner 1999 and 2001, Robertson 1996, Choudhry 2007 on pseudo-magic squares, Boyer 2005, Pirsic 2019 on
+$8\times8$ squares, Hengeveld--Labruna--Li 2021 over finite fields, Auel--Singer 2026), for ``magic square'' with
+``curve'', ``surface'' or ``elliptic'' (twelve documents, among them Goins 2010 on semi-magic squares and
+elliptic curves), and for ``symmetric differentials'' with ``rational curves'' (only \cite{BTVA22}). arXiv was
+searched through web search engines on 6 December 2026 for Kummer covers of the plane branched over line
+arrangements, curves on such covers, and rational curves on the surface of magic squares of squares, and the most
+recent related preprints were read (among them arXiv:2609.18798 and arXiv:2609.27625). Web and GitHub searches
+were made on the same dates.
+
+Apart from \cite{Dz26} and \cite{Jan26}, none of these sources gives the list of rational curves of
+Theorem~\ref{thm:main} or a regular symmetric differential on $\wt V$.
+
+\end{document}

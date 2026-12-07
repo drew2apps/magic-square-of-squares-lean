@@ -1,6 +1,13 @@
-Written by an AI model (vb, run 21, 3 December 2026; corrected by i21 after the reviews REF21 and REF21H), not read by a person.
+Written with Claude (an AI model) for this project (agent vb, run 21, 3 December 2026; corrected by i21 after the reviews REF21 and REF21H).
 
 # A verified build of the census closures and the capstone
+
+**Since release 0.9.1** (INT33, written with Claude (an AI model)): 60 of the 192 pairs that this record calls
+"without a Lean exclusion" have one, by the 4-descents of `lean_rank/LeanRank/QF78/` (`LEDGER.md`, row "60 more census
+ratios excluded end to end in Lean, by 4-descents"; built by the CI workflow `qf78`, not by `verify_targets.sh`), and
+`LeanRank.QF78.Census.census_capstone_qf78` reduces the census to 132 pairs. The pinned files quoted below
+(`Headline.lean`, `HeadlineCensus.lean`, `VerifiedTargets.lean`, `axioms_targets.txt`) are unchanged, so their
+docstrings still say 233 / 192: they, and this record, describe release 0.9.0 and earlier.
 
 **What this is.** One record, for an outside reader, of how the Lean theorems that close the census pairs of the
 second-descent chains and the census capstone were compiled and checked by the Lean kernel on the source files of

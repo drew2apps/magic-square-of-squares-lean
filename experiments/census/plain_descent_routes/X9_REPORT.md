@@ -1,4 +1,4 @@
-Written by an AI model (X9), not read by a person.
+Written with Claude (an AI model) for this project (agent X9).
 
 > Integrator's note (I16c, run 16): X9's log, unchanged. Review z46 (an AI agent): holds with stated gaps; (809,409)'s rank 0 now also by z46's own descent; corrections are in `LEANABLE_ROUTES.md`.
 
@@ -35,7 +35,7 @@ Started: Sun Nov 29 01:55:53 UTC 2026
 
 ## Final
 
-Written by an AI model (X9), not read by a person. Deliverable: `<workspace>/x9/LEANABLE_ROUTES.md`.
+Written with Claude (an AI model) for this project (agent X9). Deliverable: `<workspace>/x9/LEANABLE_ROUTES.md`.
 
 Bottom line: every one of the three open pairs has a route whose only rank input is rank 0 by a plain 2-descent,
 with step 8 closing (only degenerate t), PARI R+s = 0 plus an own exact descent (except (809,409): PARI only).

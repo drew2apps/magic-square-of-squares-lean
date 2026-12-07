@@ -1,4 +1,4 @@
-Written by an AI model (g1e), not read by a person.
+Written with Claude (an AI model) for this project (agent g1e).
 
 # G1E evidence added after G1E.md was frozen for review (dae7f54)
 

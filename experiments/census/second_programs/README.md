@@ -1,16 +1,16 @@
 # census_second_program: a second program for the census closures that rest on computations only (run 18, agent h18)
 
-Written by an AI model (h18, run 18, 30 November 2026), not read by a person. Nothing here changes a count: these are
+Written with Claude (an AI model) for this project (agent h18, run 18, 30 November 2026). Nothing here changes a count: these are
 second programs for closures that the census already counts (tier B).
 **Tier.** B (second programs for tier-B steps). **LEDGER.** The census rows "An elliptic curve of rank 0",
-"Demjanenko–Manin", "Four points" (what the 192 computation-only closures rest on). **Review.** refh18 (a separate AI
+"Demjanenko–Manin", "Four points" (what the 192 closures that were computation-only until release 0.9.0 rest on; since 0.9.1 60 of them, the rank-0 closures by `ellrank`, also have a Lean proof). **Review.** REFH18 (a separate AI
 agent, 1 December 2026): every number recomputed matches, holds with gaps; its must-fix items M1–M4 and should-fix items
 are applied. **CI.** Job `quick`: `scripts/census/g1_full/closing_curves_192.py` (every model rebuilt),
 `check_second_program.py` (with `--negative`) and `rank0_torsion.py`, pure Python and sympy, no Magma, no PARI.
 
 ## Results in one paragraph
 
-Every one of the 192 computation-only closures now has its closing curve in a file (`scripts/census/g1_full/closing_curves_192.tsv`)
+Every one of the 192 closures that were computation-only until release 0.9.0 has its closing curve in a file (`scripts/census/g1_full/closing_curves_192.tsv`)
 and a second program for its rank step. The 60 rank-0 closures by `ellrank` alone: rank 0 by a descent in Magma (2-descent
 and the Cassels–Tate pairing in `MordellWeilShaInformation` for 46, `TwoPowerIsogenyDescentRankBound` = 0 for 14; on the
 curve or on a curve of its class joined by exact 2-isogenies) **and** by an exact `L(E,1) > 0` certificate without
@@ -128,7 +128,7 @@ above 28).
 | File | What |
 |---|---|
 | `magma_h18_raw.txt` | Every request of this run to the Magma calculator and its response, verbatim (`ask.py`; the first requests were tests, kept) |
-| `check_second_program.py` | The CI check: the transcript against the curves (every curve rebuilt from its pair, Magma's printed minimal models checked isomorphic, its printed points checked on them, the generator sent = `dm_evidence.txt`'s `G`, the points sent = `dm4_log.jsonl`'s), the isogeny joins recomputed, `descent2.py` and `rank0_lvalue.py --check` rerun; writes `second_program.tsv`; `--negative`: 16 forged transcripts, all refused (among them review refh18's forgeries of the request text); every request used is compared with the template it was made from |
+| `check_second_program.py` | The CI check: the transcript against the curves (every curve rebuilt from its pair, Magma's printed minimal models checked isomorphic, its printed points checked on them, the generator sent = `dm_evidence.txt`'s `G`, the points sent = `dm4_log.jsonl`'s), the isogeny joins recomputed, `descent2.py` and `rank0_lvalue.py --check` rerun; writes `second_program.tsv`; `--negative`: 16 forged transcripts, all refused (among them review REFH18's forgeries of the request text); every request used is compared with the template it was made from |
 | `second_program.tsv` | One line per computation-only pair with its second programs; read by `scripts/tools/census_table.py` (column "second program") |
 | `descent2.py`, `rank0_selmer.txt` | The own exact 2-descent on the 36 classes |
 | `rank0_lvalue.py`, `rank0_lvalue.jsonl`, `rank0_lvalue.txt` | `L(E,1) > 0` without PARI, all 36 classes |

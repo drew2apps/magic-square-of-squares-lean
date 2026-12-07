@@ -333,6 +333,10 @@ jobs:
           TV=(); if [ -x /usr/bin/time ]; then TV=(/usr/bin/time -v -a -o "$L/time_v.txt"); fi
           mapfile -t T < $L/targets.txt
           mapfile -t S < $L/serial.txt
+          # 0.9.1 (LR78, INT33): in full mode the default targets of lean_rank/ except LeanRank.QF78.* (the 4-descent batch,
+          # about 11 h of module time, built by .github/workflows/qf78.yml): MagicSquareOfSquares and every module of
+          # LeanRank/ outside QF78/, the same modules as before 0.9.1
+          if [ "$MODE" = full ]; then T=(MagicSquareOfSquares $(find LeanRank -name '*.lean' -not -path 'LeanRank/QF78/*' | sed 's#\.lean$##; s#/#.#g' | sort)); fi
           rc=0
           # the modules of serial.txt first, each by its own `lake build` (in full mode only): the heaviest kernel checks then
           # do not run beside each other; the whole build after them replays their output

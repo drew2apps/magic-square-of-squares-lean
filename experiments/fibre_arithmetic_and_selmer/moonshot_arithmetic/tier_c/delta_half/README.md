@@ -28,7 +28,7 @@ and `selmer_e08/e08_selmer/generic_rank/tier_c/`, where identical copies are.
   `d02a7ba84d0877530abe38cffa1631689d6a3520265912a7d26240f177fd1eac`); the integrator appended 2 lines, for
   `ITEM_REPORT.md` and `FIXES.md`. This README is not listed. `sha256sum -c SHA256SUMS` passes.
 - The files name the paths of release 0.8.5 (`experiments/research-pairing/moonshot_ms/` is now
-  `experiments/fibre_arithmetic_and_selmer/moonshot_arithmetic/`): read them with `docs/MOVED_IN_0.9.0.md`. The proof
+  `experiments/fibre_arithmetic_and_selmer/moonshot_arithmetic/`): read them with `history/MOVED_IN_0.9.0.md`. The proof
   is `PROOF.md` here (the name `DELTA_HALF_PROOF.md` that `ITEM_REPORT.md` proposes was not used).
 - Review trail: `reviews/tier_promotions_0.9.0/r1/` (review r1: holds, with gaps) and
   `reviews/tier_promotions_0.9.0/CONFIRM.md` (every gap addressed). A note of CONFIRM.md: the D3(d) check of

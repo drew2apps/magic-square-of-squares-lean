@@ -1,6 +1,6 @@
 > Integrator's note (I16a, run 16): X9's file, copied from the conductor's folder with review z46's corrections applied (the (809,409) rank input, the five-class step 3, the `partner_forms` citation, the count of own descents in §§6–7). Paths `<workspace>/x9/` are this folder; scripts' `sys.path` lines now point here. Written by an AI model, not read by a person.
 
-Written by an AI model (X9), not read by a person.
+Written with Claude (an AI model) for this project (agent X9).
 
 # Rank-0 routes certifiable by a plain 2-descent, for the six ratios whose chain needs more
 

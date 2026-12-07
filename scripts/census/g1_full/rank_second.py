@@ -78,6 +78,8 @@ HINTS_FILE = os.path.join(here, 'rank_second_hints.json')
 HINTS = {'conic': {}}
 NPREC = 40            # p-adic precision of the local points
 NPTS = 3              # local points per place (each with the four sign choices)
+WIDE_LOCAL_XS = False # release 0.9.1, round 30's fix of DFull.local_xs, opt-in: set rank_second.WIDE_LOCAL_XS = True to
+                      # widen the exponent window where the sampler finds too few local points (see local_xs)
 
 OUT = []
 def say(s=''):
@@ -815,6 +817,21 @@ class DFull:
                 x = Fr(x.numerator, x.denominator)
                 if x.denominator % p == 0 and vp(x.denominator, p) % 2: continue
             if s.ok_x(x, p) and x not in out: out.append(x)
+        if len(out) < want and p != 'inf' and WIDE_LOCAL_XS:
+            # Fallback (round 30's fix, release 0.9.1), reached only where the loop above found too few points and the
+            # assertion below would fire. When two roots are p-adically close (V = max v_p(e_i - e_j) >= 15 in the known
+            # cases: 106 ratios at p = 2 and one at p = 17), the local points sit deeper than p^13; widen the exponent
+            # window by V. Off by default: programs that catch the assertion (h7_e04_rank.py prints "pairing not
+            # computed") would print other lines with it on, so only callers that set WIDE_LOCAL_XS = True get it
+            # (test: scripts/census/g1_full/local_xs_wide_test.py).
+            V = max(vp(s.es[i] - s.es[j], p) for i in range(3) for j in range(i + 1, 3))
+            for _ in range(200000):
+                if len(out) >= want: break
+                e = s.es[rng.randrange(3)]
+                x = e + Fr(rng.randrange(1, p ** 5)) * Fr(p) ** rng.randrange(-6, 14 + V) * rng.choice((1, -1))
+                x = Fr(x.numerator, x.denominator)
+                if x.denominator % p == 0 and vp(x.denominator, p) % 2: continue
+                if s.ok_x(x, p) and x not in out: out.append(x)
         assert len(out) == want, ('no local point found', p)
         s.cache[p] = out
         return out

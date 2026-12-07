@@ -27,7 +27,7 @@ unrefereed archive github.com/uwe-schwarz/magic-squares-of-squares (`research/pr
 20 August 2026 by its git log; not checked here), and restated by MagicNumbers (9 September 2026); MathPages kmath417
 claims more than two such primes in outline; Voronsbekher's Zenodo preprint (13 August 2026) has `p^k` and `pq` for
 seven squares; a Lean proof of the prime-power case (Kantharr, pushed by 26 November 2026) is earlier than this
-repository's Lemma R1. This repository's part is the kernel-checked proof (`NOVELTY.md`, NSQ-05; `LEDGER.md`, tier A).
+repository's Lemma R1. This repository's part is the kernel-checked proof (`docs/NOVELTY.md`, NSQ-05; `LEDGER.md`, tier A).
 It decides nothing open: it is a necessary condition on a square that may not exist.
 
 ## What the kernel did, and what is left to the reader

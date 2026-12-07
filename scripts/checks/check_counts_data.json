@@ -1,5 +1,5 @@
 {
-  "_comment": "Written by an AI model (i17a, run 17; the second census decision by i17f, the third by i17i, run 17), not read by a person. The moving numbers of the repository, read by scripts/check_counts.py. Change them here, and only by a decision of the repository owner for the census (docs/DECISIONS.md).",
+  "_comment": "Written by an AI model (i17a, run 17; the second census decision by i17f, the third by i17i, run 17; the 60 rows of LR78's 4-descent batches by INT33, release 0.9.1), not read by a person. The moving numbers of the repository, read by scripts/check_counts.py. Change them here, and only by a decision of the repository owner for the census (docs/DECISIONS.md).",
   "census": {
     "listed": 425,
     "closed": 425,
@@ -20,22 +20,25 @@
               [680, 111], [791, 569], [741, 580], [760, 39], [799, 721], [945, 248], [72, 65], [137, 7], [920, 129]],
   "two_cover": [[820, 799], [889, 320]],
   "breakdown": {
-    "lean": 233,
+    "lean": 293,
     "lean_cover_descent": 119,
     "lean_census_closure": 6,
     "lean_run16": 2,
     "lean_run17": 7,
     "lean_census_rows": 99,
     "census_rows_also_cover_descent": 26,
-    "computation_only": 192,
-    "computation_only_by_method": {"rank0": 78, "dm_three_curves": 94, "sigma18": 18, "four_point": 2}
+    "lean_qf78": 60,
+    "qf78_ratios": 72,
+    "computation_only_0_9_0": 192,
+    "computation_only": 132,
+    "computation_only_by_method": {"rank0": 18, "dm_three_curves": 94, "sigma18": 18, "four_point": 2}
   },
   "seven_squares_residual": {"file": "experiments/seven_squares/seven_cone_residual/residual_k6_l6_round14.txt",
                              "supports": 28, "sign_patterns": 88, "cone_supports_closed_round14": 6},
   "counted_lean_roots": ["LeanRank.NoMSS195Final", "LeanRank.NoMSS195Census", "LeanRank.NoMSS991Census",
                          "LeanRank.NoMSS719Census", "LeanRank.NoMSS861Final", "LeanRank.NoMSS809Closed",
-                         "LeanRank.CensusRowsCensus"],
-  "files": {"readme": "README.md", "map": "MAP.md", "overview": "docs/archive/OVERVIEW.md", "paper": "docs/archive/PAPER.md",
+                         "LeanRank.CensusRowsCensus", "LeanRank.QF78.Census"],
+  "files": {"readme": "README.md", "map": "docs/MAP.md", "overview": "history/docs/OVERVIEW.md", "paper": "history/docs/PAPER.md",
             "decisions": "docs/DECISIONS.md", "reading": "docs/reading"},
   "sources": {
     "census_list": "MagicSquareOfSquares/G1Census1000.lean",
@@ -44,6 +47,7 @@
     "census_rows": "lean_rank/LeanRank/CensusRows.lean",
     "open_pairs": "scripts/census/g1_full/open_pairs_1000.txt",
     "dm_closures": "scripts/census/g1_full/dm_closures.txt",
-    "declared_theorems": "scripts/checks/declared_theorems.txt", "headline_census": "lean_rank/LeanRank/HeadlineCensus.lean"
+    "declared_theorems": "scripts/checks/declared_theorems.txt", "headline_census": "lean_rank/LeanRank/HeadlineCensus.lean",
+    "qf78_census": "lean_rank/LeanRank/QF78/Census.lean", "closing_curves": "scripts/census/g1_full/closing_curves_192.tsv"
   }
 }

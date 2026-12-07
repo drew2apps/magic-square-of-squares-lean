@@ -1,0 +1,1571 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\setlength{\emergencystretch}{3em}
+\raggedbottom
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem*{thmA}{Theorem A}
+\newtheorem*{thmB}{Theorem B}
+\newtheorem*{thmC}{Theorem C}
+\newtheorem*{thmD}{Theorem D}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+
+\newcommand{\Q}{\mathbf{Q}}
+\newcommand{\Z}{\mathbf{Z}}
+\newcommand{\F}{\mathbf{F}}
+\newcommand{\PP}{\mathbf{P}}
+\newcommand{\Sel}{\operatorname{Sel}_2}
+\newcommand{\Nm}{\operatorname{N}}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\Cl}{\operatorname{Cl}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cQ}{\mathcal{Q}}
+\newcommand{\fa}{\mathfrak{a}}
+\newcommand{\fb}{\mathfrak{b}}
+\newcommand{\fp}{\mathfrak{p}}
+\newcommand{\fq}{\mathfrak{q}}
+\newcommand{\leg}[2]{\left(\frac{#1}{#2}\right)}
+\newcommand{\qr}[2]{\left(\frac{#1}{#2}\right)_{\!4}}
+\newcommand{\FS}{\mathrm{FullSquares}}
+\newcommand{\DS}{\mathrm{DiagonalSquares}}
+\DeclareMathOperator{\Frob}{Frob}
+\DeclareFontFamily{U}{wncy}{}
+\DeclareFontShape{U}{wncy}{m}{n}{<->wncyr10}{}
+\DeclareSymbolFont{mcy}{U}{wncy}{m}{n}
+\DeclareMathSymbol{\Sha}{\mathord}{mcy}{"58}
+
+\title[Edge ratios of magic squares of squares]{Edge ratios of $3\times3$ magic squares of squares: an infinite family
+and a positive proportion excluded}
+\author{Drew Carlson}
+\date{7 December 2026}
+
+\begin{document}
+
+\begin{abstract}
+Let $m>n\ge1$ be coprime integers. A $3\times3$ magic square of squares whose edge ratio is $m:n$ gives a rational
+point on a $2$-covering of an elliptic curve $E'=E'_{m,n}$ whose $2$-descent class is fixed by the ratio alone: it
+is the forced class $c=(1,2b,2b)$, $b=m^2+n^2$. We prove that $c$ lies in the $2$-Selmer group of $E'$ exactly when
+every prime $p\equiv5\pmod 8$ divides $b$ to an even power and a $2$-adic condition holds. On the family of ratios
+with $m,n$ odd, every prime factor of $N=b/2$ congruent to $1$ modulo $8$ and $N$ not a square, the Cassels--Tate
+pairing of $c$ with an explicit second Selmer class, computed by Cassels' formula with tangent planes, is a product
+of quartic residue symbols and equals $(-1)^{s/4}$, where $s$ is the even one of $(m\pm n)/2$. When $s\equiv4\pmod
+8$, neither $m:n$ nor its partner ratio is the edge ratio of a magic square of squares. From one Gaussian prime whose
+norm has $155$ digits we build an explicit infinite set of ratios that pass a fixed finite set of congruence tests
+and are excluded in this way. Two further sign laws and a Selberg--Delange count over $\Z[i]$, in the form of
+Loughran and Matthiesen, show that, ordered by $N$, a proportion of at least $0.52097$ of the partner classes that
+pass those tests carry no magic square of squares. These classes are themselves a set of density zero among all
+ratios, and nothing here decides whether a magic square of nine distinct squares exists.
+\end{abstract}
+
+\maketitle
+
+
+\section{Introduction}
+
+\subsection{The problem}
+A $3\times3$ \emph{magic square of squares} is an array of nine integer squares whose three rows, three columns and
+two diagonals have one common sum. We write its rows as
+\begin{equation}\label{eq:square}
+(z_1^2,z_2^2,z_3^2),\qquad (z_4^2,z_5^2,z_6^2),\qquad (z_7^2,z_8^2,z_9^2)
+\end{equation}
+with $z_j\in\Z$; no distinctness is assumed. Whether a magic square of nine distinct squares exists is an open
+problem. Up to scaling, these squares are the rational points of a surface $V\subset\PP^8$, a complete intersection
+of six quadrics with $256$ nodes, which is of general type \cite{AS26}; it has only finitely many curves of geometric
+genus $0$ or $1$ \cite[Thm.~1.5]{BTV22}, its curves of genus $0$ are the $128$ conics of squares with at most three
+distinct entries (\cite{Car-RC}, which credits the first statement to Dzoba), and its curves of genus $1$ are studied
+in \cite{Car-G1}. This paper takes a
+different, arithmetic, approach: we fix the ratio of two sums of edge roots and ask whether a square with that ratio
+can exist.
+
+\subsection{Edge ratios}
+The cells $z_2^2,z_4^2,z_6^2,z_8^2$ in the middle of the sides are the \emph{edge cells}.
+
+\begin{definition}\label{def:edge}
+Let $m,n\ge1$ be coprime. We say that $m:n$ is an \emph{edge ratio} of a magic square of squares if there are
+integers $z_1,\dots,z_9$ with \eqref{eq:square} magic, $z_2\ne z_4$, $z_8+z_6\ne0$ and $(z_2+z_4)\,n=(z_8+z_6)\,m$.
+\end{definition}
+
+A square with nine distinct entries has an edge ratio: $z_2^2\ne z_4^2$ and $z_6^2\ne z_8^2$ force $z_2\pm z_4\ne0$
+and $z_6\pm z_8\ne0$, and changing the signs of $z_2,z_4$ or of $z_6,z_8$ makes both sums positive (rotations,
+reflections and sign changes give others). Each edge ratio leads to a system of five forms in one rational parameter
+$t$ (\S\ref{sec:forms}); the system is symmetric in $m$ and $n$, so we may take $m\ge n$.
+
+\emph{The ratio $1:1$ is not treated in this paper.} For $m=n=1$ the five forms are $1+t^2$ (twice), $t^2+1$,
+$(t-1)^2$ and $(t+1)^2$, which are all squares at $t=(u^2-1)/(2u)$ for every $u\in\Q^\times$, and the curve $E'$ below
+degenerates (its three roots coincide). Nothing below excludes $1:1$; from now on $m>n$.
+
+The census of the repository \cite{Repo} treats every coprime ratio $m:n$ with $1000\ge m>n$: all but $425$ fail one of
+the congruence tests of Definition~\ref{def:admissible} below, and each of the remaining $425$ is excluded there by a
+further argument (some formalised in Lean, some by computations of rank bounds and descents). Almost every ratio
+fails those tests (Remark~\ref{rem:density}), and the ratios that pass are the subject of this paper. Two results of
+\cite{Repo} bear on them. A descent on the four corner cells shows in Lean that for $m\le1000$ the edge ratio of a
+magic square of squares has $m^2+n^2$ a square or twice a square
+(\texttt{IsMSS.ratio\_norm\_sq\_or\_two\_sq\_of\_le\_1000} in \texttt{CoverDescentTable.lean}), and the same descent,
+run as a computation that is neither a proof nor refereed (\texttt{docs/COMPLETE.md}, \S7), leaves only such ratios
+for every coprime $m:n$ with $m\le15000$. The admissible classes of this paper have $m^2+n^2$ neither a square nor
+twice a square, so in those ranges they are already excluded, among them $377:337$ of Example~\ref{ex:17} and the
+seeds of Corollary~\ref{cor:thmC}. What this paper adds are proofs for infinite families and for a positive proportion
+of all admissible classes, with no bound on $m$.
+
+\subsection{The forced class}
+Three cells of the five-form system, those on one diagonal (two opposite corners and the centre), say that
+$m^2+n^2t^2$, $n^2+m^2t^2$ and
+$(m^2+n^2)(t^2+1)/2$ are squares. A solution $t$ therefore gives a rational point on a $2$-covering $D$ of the
+elliptic curve $E'=E'_{m,n}$, and the class of that covering is the same for every solution:
+\begin{gather*}
+E':\ y^2=(x+2bm^2n^2)(x+2bm^4)(x+2bn^4),\qquad b=m^2+n^2;\\
+c=(1,2b,2b)
+\end{gather*}
+in the coordinates of \S\ref{sec:forms}. We call $c$ the \emph{forced class} of the ratio. If $c$ is not in the
+$2$-Selmer group, the ratio is excluded by a local condition. If it is, and the Cassels--Tate pairing $\langle
+c,s\rangle$ is $-1$ for some $s\in\Sel(E')$, then $c$ is not the class of a rational point, $D(\Q)=\emptyset$, and the
+ratio is excluded. The idea has been used before: in notes of September 2026, Kepler71 \cite{Kep26} excluded the
+ratios $19:16$, $19:5$ and $11:4$ by such a pairing, computed with Fisher's binary quartics \cite{Fis22}, on the three
+diagonal cells alone (these three ratios also fail a congruence test of the full system). Here the pairing is
+evaluated in closed form on infinite families.
+
+\subsection{Results}
+The letters A--D name the four main theorems of this paper.\footnote{They are unrelated to the lettered theorems of
+the repository \cite{Repo}, whose Theorems~B and~D are other results.} Write $v_p$ for the $p$-adic valuation and, for a prime $p\equiv1\pmod 8$, $\qr2p\in\{\pm1\}$ for the quartic residue
+symbol, $\qr2p\equiv2^{(p-1)/4}\pmod p$.
+
+\begin{thmA}[the local law; Theorem~\ref{thm:local}]
+Let $m>n\ge1$ be coprime and $b=m^2+n^2$. Then $c\in\Sel(E'_{m,n})$ if and only if
+\begin{itemize}
+\item[(P5)] every prime $p\equiv5\pmod8$ divides $b$ to an even power, and
+\item[(P2)] $4\mid mn$ if $m,n$ have opposite parity, and $b\equiv2\pmod{16}$ if $m,n$ are both odd.
+\end{itemize}
+\end{thmA}
+
+The conditions (P5) and (P2) appear in the notes of Kepler71 \cite{Kep26}, for the curve in the parameter $t$ cut out
+by the three diagonal cells: there it is shown that this curve has points over $\Q_2$ exactly when (P2) holds, and no
+points over $\Q_p$ when a prime $p\equiv5\pmod8$ divides $b$ to an odd power. Theorem~A is the corresponding statement
+for the covering $D$, whose points include the images of those of the $t$-curve: its necessity is the stronger
+statement, and the sufficiency at the odd places is new here.
+
+A coprime pair $m>n$ with $m,n$ odd determines the pair $\{r,s\}=\{(m+n)/2,(m-n)/2\}$, of opposite parity; we write
+$r$ for the odd one and $s$ for the even one, and put $N=r^2+s^2=b/2$. The \emph{partner} of $m:n$ is the ratio
+$\max(r,s):\min(r,s)$. The family $\cF$ consists of the odd pairs with
+\[
+4\mid s,\qquad \text{every prime factor of $N$ is $\equiv1\pmod8$},\qquad \text{$N$ not a square.}
+\]
+On $\cF$ the class $s_0=(N,1,N)$ is in $\Sel(E')$ (Proposition~\ref{prop:s0}).
+
+\begin{thmB}[the sign law; Theorem~\ref{thm:sign}, Corollaries~\ref{cor:excl} and~\ref{cor:partner}]
+On $\cF$,
+\[
+\langle c,s_0\rangle=\prod_{p\mid N}\qr2p^{v_p(N)}=(-1)^{s/4}.
+\]
+If $s\equiv4\pmod8$, then neither $m:n$ nor its partner is an edge ratio of a magic square of squares.
+\end{thmB}
+
+\begin{thmC}[an infinite family; Corollary~\ref{cor:thmC}]
+There are infinitely many coprime pairs $m>n\ge1$ that pass the congruence tests of Definition~\ref{def:admissible}
+and such that neither $m:n$ nor its partner is an edge ratio of a magic square of squares; an explicit infinite set
+of them is built from one Gaussian prime whose norm has $155$ digits.
+\end{thmC}
+
+Two further sign laws extend Theorem~B: Theorem~\ref{thm:signE} allows primes $p\equiv5\pmod8$ in $N$ (to even
+powers), and Theorem~\ref{thm:OP} gives a law for a second class on the curve of the partner. Partner classes
+correspond to primitive ideals of $\Z[i]$, and the three laws are values of characters on them. Let $T(X)$ be the
+number of \emph{admissible} partner classes (Definition~\ref{def:admissible}: those that pass the congruence tests,
+with $N$ not a square) with $N\le X$.
+
+\begin{thmD}[a positive proportion; Theorems~\ref{thm:KB} and~\ref{thm:KBOP}]
+Among the partner classes counted by $T(X)$, the share of those that one of the three sign laws excludes tends, as
+$X\to\infty$, to
+\[
+\kappa=\Pi_1-\tfrac12\Pi_2=0.52097\ldots,\quad
+\Pi_1=\prod_{p\equiv5\,(8)}\frac{p^2}{p^2+1},\quad
+\Pi_2=\prod_{p\equiv5\,(8)}\frac{p^2(p^2-1)}{(p^2+1)^2}.
+\]
+The three sign laws exclude disjoint sets of classes. Neither member of such a class is an edge ratio of a magic
+square of squares, so the lower density, ordered by $N$,
+of admissible partner classes that carry no magic square of squares is at least $0.52097$ (and $0.45331$ from
+Theorem~B alone).
+\end{thmD}
+
+The limits do not depend on the test (T1) of Definition~\ref{def:admissible}: the same shares hold among all partner
+classes whose forced class lies in $\Sel(E')$ and whose $N$ is not a square (Remark~\ref{rem:T1}).
+
+\subsection{Scope}
+\begin{itemize}
+\item Nothing here decides whether a magic square of nine distinct squares exists. Theorem~D leaves a share
+$0.4790\ldots=1-\kappa$ of the admissible partner classes undecided by the methods of this paper (split by type after
+the proof of Theorem~D;
+the classes with mixed symbols account for $0.0007$), and we do not know whether a $2$-descent on $E'$ can reach
+density one. The descent on the four corner cells recalled above excludes every admissible class with $m\le1000$ in
+Lean and every one with $m\le15000$ by computation; no proof of it for all ratios is known.
+\item The admissible partner classes are a set of density zero among all ratios (Remark~\ref{rem:density}), and the
+densities are for the ordering by $N$; for the ordering by $\max(m,n)$ nothing is claimed.
+\item The proofs use three results that are quoted, not re-proved: Cassels' formula for the Cassels--Tate pairing in
+the form of Fisher, Schaefer and Stoll and of Shukla and Stoll (\S\ref{sec:CT}), the injectivity of the Kummer map,
+and a Selberg--Delange lemma of Loughran and Matthiesen (\S\ref{sec:count}). Gauss's criterion for $\qr2p$ is proved
+in Lemma~\ref{lem:gauss} from the reciprocity law for the Jacobi symbol.
+\end{itemize}
+
+\subsection{Method and prior work}
+The pairing is computed by Cassels' formula \cite{Cas98}, in the forms of Fisher, Schaefer and Stoll \cite[\S3 and
+Thm.~5.2]{FSS10} and of Shukla and Stoll \cite[\S3.2 and Thm.~5.6]{SS23}, who prove that it is the Cassels--Tate
+pairing; two identities (Lemmas~\ref{lem:tangent} and~\ref{lem:norm}) make its tangent planes explicit. The counting
+uses a Selberg--Delange lemma of Loughran and Matthiesen \cite[Lemma~2.8]{LM24}. Laws of this kind are known for
+congruent number curves. Xu \cite{Xu26} expresses Cassels pairings on the curves $y^2=x^3-n^2x$, for $n$ a product of
+primes $\equiv1\pmod8$, through quartic and R\'edei symbols, with distribution results through governing fields; Lei
+and Xu \cite{LX26} study Cassels pairings on $y^2=x(x-m)(x+4m)$; and Z.~Wang \cite{Wan15a,Wan15b} describes congruent
+number curves of rank $0$ whose $2$-primary Tate--Shafarevich group is $(\Z/2)^2$, and their distribution. So the
+shape ``an explicit Cassels--Tate value is a character on a frobenian family, so a positive proportion is closed'' is
+known there. What is specific here is the curve $E'$, which is not of those shapes, the forced class, the family
+$\cF$ and the application to edge ratios. Searches of arXiv and of the web on 6 and 7 December 2026 found no other
+work that applies the Cassels--Tate pairing to magic squares of squares besides the notes \cite{Kep26}; Auel and
+Singer \cite{AS26} suggest the \'etale Brauer--Manin obstruction as a possible route to the existence question.
+
+\subsection{Plan}
+Section~\ref{sec:forms} sets up the five forms, the curve $E'$, the partner map and the congruence tests.
+Section~\ref{sec:local} proves Theorem~A. Section~\ref{sec:CT} recalls Cassels' formula and proves the tangent
+lemma. Section~\ref{sec:sign} proves Theorems~B and~C, Section~\ref{sec:further} the two further sign laws, and
+Section~\ref{sec:count} Theorem~D. Section~\ref{sec:computations} lists the formal and computational checks.
+
+\section{The five forms, the curve \texorpdfstring{$E'$}{E'} and the partner map}\label{sec:forms}
+
+Proposition~\ref{prop:bridge}, Proposition~\ref{prop:partner} and the obstruction quoted in \S\ref{sec:tests} are
+formalised in Lean~4 (\S\ref{sec:computations}); the rest of this section draws short consequences.
+
+\subsection{The five forms}
+For $m,n\in\Z_{\ge0}$ and $t\in\Q$ put $b=m^2+n^2$ and
+\begin{gather*}
+F_0=m^2+n^2t^2,\qquad F_8=n^2+m^2t^2,\qquad F_4=\frac{b(t^2+1)}{2},\\
+L=F_4-2mnt,\qquad U=F_4+2mnt.
+\end{gather*}
+If all five are squares in $\Q$ we write $\FS(m,n,t)$, and if the first three are we write $\DS(m,n,t)$. The
+system is symmetric in $m$ and $n$.
+
+\begin{proposition}\label{prop:bridge}
+Let $z_1,\dots,z_9\in\Z$ form a magic square of squares \eqref{eq:square}, and let $m,n\in\Z_{\ge0}$ with $n>0$,
+$(z_2+z_4)n=(z_8+z_6)m$, $z_8+z_6\ne0$ and $z_2\ne z_4$. Then $\FS(m,n,t)$ holds for $t=(z_8+z_6)/(z_2-z_4)$.
+\end{proposition}
+
+So an edge ratio $m:n$ (Definition~\ref{def:edge}) gives a rational solution of $\FS(m,n,t)$; the five forms
+correspond to the five cells other than the edge cells.
+
+\subsection{The curve and the forced class}
+Let $E:y^2=(x-e_1)(x-e_2)(x-e_3)$ with distinct $e_i\in\Q$, and $T_i=(e_i,0)$. The Kummer map
+$\delta:E(\Q)/2E(\Q)\to(\Q^\times/\Q^{\times2})^3$ is $P\mapsto(x-e_1,x-e_2,x-e_3)$, with the usual rule at $T_i$ (the
+$i$-th coordinate is the product of the other two); it is injective \cite[Prop.~X.1.4]{Sil09}. A triple
+$s=(s_1,s_2,s_3)$ with $s_1s_2s_3$ a square has the $2$-covering $D_s: x-e_i=s_iy_i^2$ $(i=1,2,3)$, an intersection of
+two quadrics in $\PP^3$ (\S\ref{sec:CT}), with $y=\sqrt{s_1s_2s_3}\,y_1y_2y_3$. A rational point of $D_s$ maps to a
+$P\in E(\Q)$ with $\delta(P)=s$, and $s\in\Sel(E)$ exactly when $D_s(\Q_v)\ne\emptyset$ for every place $v$.
+
+For coprime $m>n\ge1$ let $b=m^2+n^2$, $a=m^2-n^2$, and let $E'=E'_{m,n}$ be the curve above with
+\[
+e_1=-2bm^2n^2,\qquad e_2=-2bm^4,\qquad e_3=-2bn^4.
+\]
+Here $e_2-e_1=-2bm^2a$, $e_3-e_1=2bn^2a$, $e_2-e_3=-2ab^2$. Equivalently, $E'$ is the quadratic twist by $2ab$ of
+$y^2=X(X+m^2)(X-n^2)$, by $x=2abX-2bm^2n^2$.
+
+\begin{lemma}\label{lem:D}
+Put $x=2bm^2n^2X$. Then $x-e_1=m^2n^2\cdot2b(X+1)$, $x-e_2=2bm^2(n^2X+m^2)$ and $x-e_3=2bn^2(m^2X+n^2)$. Hence the
+$2$-covering of $c=(1,2b,2b)$ is, up to isomorphism over $\Q$,
+\[
+D:\quad z_0^2=n^2X+m^2,\qquad z_1^2=m^2X+n^2,\qquad z_2^2=2b(X+1),
+\]
+and a solution $t$ of $\FS(m,n,t)$ gives the rational point $X=t^2$ of $D$. In particular, if $m:n$ is an edge ratio
+of a magic square of squares, then $c\in\delta(E'(\Q))$.
+\end{lemma}
+
+\begin{proof}
+The three identities are immediate. At $X=t^2$ the right-hand sides are $F_0$, $F_8$ and $4F_4$, which are squares by
+$\DS(m,n,t)$. The image of $(X,z_0,z_1,z_2)$ in $E'(\Q)$ is $(2bm^2n^2X,\,2bm^2n^2z_0z_1z_2)$, whose Kummer class is
+$(m^2n^2z_2^2,\,2bm^2z_0^2,\,2bn^2z_1^2)=(1,2b,2b)$ modulo squares. The last sentence is
+Proposition~\ref{prop:bridge}.
+\end{proof}
+
+The class $c$ is the same for $m:n$ and $n:m$. The Cassels--Tate pairing $\langle\ ,\ \rangle$ on $\Sel(E')$ vanishes
+on $\delta(E'(\Q))$ (\S\ref{sec:CT}), so:
+
+\begin{corollary}\label{cor:obstruction}
+If $c\notin\Sel(E'_{m,n})$, or if $\langle c,s\rangle=-1$ for some $s\in\Sel(E'_{m,n})$, then $D(\Q)=\emptyset$,
+$\FS(m,n,t)$ has no solution $t\in\Q$, and $m:n$ is not an edge ratio of a magic square of squares.
+\end{corollary}
+
+\subsection{The partner map}
+
+\begin{proposition}\label{prop:partner}
+Let $m,n,M,N'\in\Z_{\ge0}$ and $t\in\Q$ with $t\ne1$ and $\FS(m,n,t)$.
+\begin{enumerate}
+\item If $M=m+n$ and $N'=m-n$, then $\FS(M,N',(t+1)/(t-1))$.
+\item If $2M=m+n$ and $2N'=m-n$, then $\FS(M,N',(t+1)/(t-1))$.
+\end{enumerate}
+Moreover, if $m^2+n^2$ is not a square in $\Q$, then $\FS(m,n,1)$ fails, since $F_0=m^2+n^2$ at $t=1$.
+\end{proposition}
+
+Let $m>n\ge1$ be coprime and both odd, and let $\{r,s\}=\{(m+n)/2,(m-n)/2\}$ with $r$ odd and $s$ even. Then $r,s$ are
+coprime, $m=r+s$, $n=|r-s|$, and
+\begin{equation}\label{eq:rs}
+b=m^2+n^2=2N,\qquad a=m^2-n^2=4rs,\qquad N=r^2+s^2.
+\end{equation}
+The partner of $m:n$ is $R:S$ with $R=\max(r,s)$, $S=\min(r,s)$; it has opposite parity, $R+S=m$, $R-S=n$ and
+$R^2+S^2=N$. Conversely every coprime pair of opposite parity is the partner of exactly one odd pair. We call
+$\{m:n,\,R:S\}$ a \emph{partner class}, with \emph{odd member} $m:n$ and \emph{opposite-parity member} (OP member)
+$R:S$. The notation for the two members, used from here on, is:
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+& odd member $m:n$ & OP member $R:S$\\
+\midrule
+parity & $m,n$ odd & $R,S$ of opposite parity\\
+from the other & $m=R+S$, $n=R-S$ & $\{R,S\}=\{r,s\}=\{(m\pm n)/2\}$\\
+sum of squares & $b=m^2+n^2=2N$ & $R^2+S^2=N=r^2+s^2$\\
+difference of squares & $a=m^2-n^2=4rs$ & $a'=R^2-S^2$ (\S\ref{sec:further})\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here $r$ is the odd and $s$ the even one of $R,S$.
+
+\begin{corollary}\label{cor:partners}
+Let $\{m:n,R:S\}$ be a partner class.
+\begin{enumerate}
+\item If $\FS(R,S,t)$ has no rational solution, neither has $\FS(m,n,t)$.
+\item If $\FS(m,n,t)$ has no rational solution and $N$ is not a square, then neither has $\FS(R,S,t)$.
+\end{enumerate}
+\end{corollary}
+
+\begin{proof}
+(1) Let $\FS(m,n,t)$. Since $m^2+n^2\equiv2\pmod8$ is not a square, $t\ne1$, and
+Proposition~\ref{prop:partner}(2) with $(M,N')=((m+n)/2,(m-n)/2)$ gives a solution for $\{R,S\}$ (the system is
+symmetric). (2) Let $\FS(R,S,t)$. Since $R^2+S^2=N$ is not a square, $t\ne1$, and Proposition~\ref{prop:partner}(1)
+with $(M,N')=(R+S,R-S)=(m,n)$ gives a solution for $m:n$.
+\end{proof}
+
+The hypothesis on $N$ in (2) is needed: if $N$ is a square, $t=1$ solves $\FS(R,S,t)$ (a square with repeated
+entries), as at $609:200$, the partner of $809:409$.
+
+\subsection{The congruence tests}\label{sec:tests}
+Let $\cQ$ be the set of the $34$ primes
+\begin{gather*}
+7,17,23,31,41,47,73,79,89,103,113,127,137,151,167,191,193,\\
+199,223,233,239,257,263,271,281,311,313,337,353,439,457,521,599,607.
+\end{gather*}
+Every $q\in\cQ$ is $\equiv\pm1\pmod8$. For $q\in\cQ$ let $C_q\subset\F_q$ be the set of $x$ such that at no point
+$(u:v)\in\PP^1(\F_q)$ are the five forms for $(m,n)=(x,1)$, made homogeneous in $t=u/v$ (that is,
+$v^2F_0,v^2F_8,4v^2F_4,4v^2L,4v^2U$), all squares in $\F_q$ ($0$ counted as a square): the classes at which the
+system has no point modulo $q$. There are $484$ such classes in all. For $x\in C_q$ and $m,n\in\Z_{\ge0}$ with $q\nmid
+n$ and $m\equiv xn\pmod q$, the system $\FS(m,n,t)$ has no solution $t\in\Q$: a solution, scaled to a primitive point
+$(u:v)$, would reduce to a point modulo $q$ at which all five forms are squares. (That no other prime gives such
+classes is computed in \cite{Repo} and is not used here.)
+
+\begin{definition}\label{def:admissible}
+A coprime pair $m>n\ge1$ \emph{passes the congruence tests} if
+\begin{itemize}
+\item[(T1)] for every $q\in\cQ$ with $q\nmid n$, $m/n\bmod q\notin C_q$;
+\item[(T2)] condition (P2) of Theorem~A holds;
+\item[(T3)] condition (P5) of Theorem~A holds.
+\end{itemize}
+A partner class is \emph{admissible} if its members pass the congruence tests and $N$ is not a square.
+\end{definition}
+
+These are the tests of the census of \cite{Repo}. Each is necessary for a solution of $\FS(m,n,t)$: (T1) by the
+obstruction just described, (T2) and (T3) by Theorem~A and Lemma~\ref{lem:D}. At $q\in\{7,17,31,47\}$, (T1) contains
+the condition that $m^2+n^2$ be a square modulo $q$.
+
+\begin{lemma}\label{lem:bothmembers}
+A member of a partner class passes the congruence tests if and only if the other member does.
+\end{lemma}
+
+\begin{proof}
+(T2): with $r$ odd, the odd member has $b=2N$ and $N\equiv1+s^2\pmod 8$, so $b\equiv2\pmod{16}$ if and only if
+$4\mid s$; the OP member satisfies (P2) if and only if $4\mid RS=rs$, that is $4\mid s$. (T3): the two values of $b$
+are $2N$ and $N$. (T1): with $x=m/n$, the partner ratio is $\pm(x+1)/(x-1)$ or its inverse modulo $q$ (the factor $2$
+cancels), and this map from $\PP^1(\F_q)$ to itself exchanges $\infty$ with $1$ and $-1$ with $0$. Each of the $34$
+sets $C_q$ is invariant under $x\mapsto-x$, $x\mapsto1/x$ and $x\mapsto(x+1)/(x-1)$, and contains none of $0,1,-1$
+(and the test is skipped at $x=\infty$), so the test at $q$ passes for one member exactly when it passes for the other.
+The invariance and the exclusion of $0,\pm1$ are a finite check of the $484$ classes (\S\ref{sec:computations}).
+\end{proof}
+
+So an admissible partner class, an odd ratio that passes the tests with $N$ not a square, and an OP ratio that passes
+them with $N$ not a square are three labellings of one set.
+
+\section{The forced class and the local law}\label{sec:local}
+
+\begin{theorem}[Theorem~A]\label{thm:local}
+Let $m>n\ge1$ be coprime, $b=m^2+n^2$. Then $c=(1,2b,2b)\in\Sel(E'_{m,n})$ if and only if \textup{(P5)} and
+\textup{(P2)} hold.
+\end{theorem}
+
+\begin{proof}
+Write $\ell_0=n^2X+m^2$, $\ell_1=m^2X+n^2$, $\ell_2=2b(X+1)$, so that $D$ of Lemma~\ref{lem:D} is $z_0^2=\ell_0$,
+$z_1^2=\ell_1$, $z_2^2=\ell_2$. We have $c\in\Sel(E')$ exactly when $D(\Q_v)\ne\emptyset$ for every $v$. An affine
+point is an $X\in\Q_v$ at which $\ell_0,\ell_1,\ell_2$ are squares in $\Q_v$ (zero allowed), and $D$ has a point at
+infinity exactly when $2b$ is a square in $\Q_v$. Exchanging $m$ and $n$ exchanges $\ell_0$ and $\ell_1$, so we may
+use symmetry. Points found modulo $p$ with non-zero values lift by Hensel's lemma.
+
+\emph{The real place.} Any $X>0$.
+
+\emph{Odd $p\nmid mnab$.} The components of $c$ are $p$-units and $p$ is a prime of good reduction of $E'$ (the
+differences $e_i-e_j$ are $-2bm^2a$, $2bn^2a$, $-2ab^2$), so $c$ is unramified at $p$ and lies in the local image.
+Directly: $D$ reduces to a smooth curve of genus $1$ over $\F_p$, which has a point by the Hasse--Weil bound.
+
+\emph{Odd $p\mid mn$.} Say $p\mid n$ (the case $p\mid m$ is symmetric); then $b\equiv m^2\pmod p$. Put
+$X=(w^2-n^2)/m^2$ with $w$ a $p$-adic unit: then $\ell_1=w^2$, $\ell_0\equiv m^2$, and $\ell_2\equiv2(w^2+m^2)$ modulo
+$p$. The affine conic $2(w^2+m^2)=T^2$ over $\F_p$ has $p-1\ge6$ points if $\leg2p=1$ (then $p\ge7$) and $p+1$
+points, none with $w=0$, if $\leg2p=-1$; at most two have $T=0$. So some point has $wT\ne0$, and it lifts.
+
+\emph{Odd $p\mid a$.} Then $p\nmid mnb$ and $b\equiv2m^2$. Take $X=0$: $\ell_0=m^2$, $\ell_1=n^2$,
+$\ell_2=2b\equiv(2m)^2$.
+
+\emph{Odd $p\mid b$, $k=v_p(b)\ge1$.} Then $p\equiv1\pmod4$, $p\nmid mna$, and $m^2\equiv-n^2$, so for $X\in\Z_p$,
+$\ell_0\equiv n^2(X-1)$ and $\ell_1\equiv-n^2(X-1)$; since $-1$ is a square, $\ell_0$ is a unit square if and only if
+$\ell_1$ is. Write $b=p^k\beta$ and $\chi=\leg{\cdot}{p}$.
+\begin{itemize}
+\item $k$ even. We need $x\in\F_p\smallsetminus\{\pm1\}$ with $\chi(x-1)=1$ and $\chi(2\beta(x+1))=1$. With
+$\varepsilon=\chi(2\beta)$, the number of such $x$ is $\bigl(p-2-\chi(-2)-\varepsilon(\chi(2)+1)\bigr)/4$, by
+$\sum_{x\ne\pm1}\chi(x-1)=-\chi(-2)$, $\sum_{x\ne\pm1}\chi(x+1)=-\chi(2)$ and $\sum_x\chi(x^2-1)=-1$. Since
+$\chi(-2)=\chi(2)$, it is at least $(p-5)/4\ge3$ if $p\equiv1\pmod8$ and equal to $(p-1)/4\ge1$ if $p\equiv5\pmod8$.
+Lifting $x$ to $X$ makes $\ell_0,\ell_1$ unit squares and $\ell_2=p^k\cdot2\beta(X+1)$ a square.
+\item $k$ odd, $p\equiv1\pmod8$. Take $X=-1+p^ju$ with $j\ge1$, $j\equiv k\pmod2$, and $u$ a unit with $2\beta u$ a
+square. Then $\ell_0\equiv-2n^2$ and $\ell_1\equiv2n^2$ are unit squares ($\chi(2)=\chi(-2)=1$), and
+$\ell_2=p^{k+j}\cdot2\beta u$ is a square.
+\item $k$ odd, $p\equiv5\pmod8$: no point. If $X\in\Z_p$ and $X\not\equiv-1$, then $v_p(\ell_2)=k$ is odd. If
+$X\equiv-1\pmod p$, then $\ell_0\equiv-2n^2$ is a unit and $\chi(-2)=-1$. If $v_p(X)=-e<0$, then $v_p(\ell_0)=-e$ and
+$v_p(\ell_2)=k-e$ have different parities. The point at infinity needs $v_p(2b)=k$ even.
+\end{itemize}
+
+\emph{$p=2$, opposite parity, $4\mid mn$.} Then $b\equiv1\pmod8$, and $X=1$ gives $\ell_0=\ell_1=b$, $\ell_2=4b$.
+
+\emph{$p=2$, opposite parity, $n\equiv2\pmod4$} ($m\equiv2\pmod 4$ is symmetric): no point. Here $b\equiv5\pmod8$. For
+odd $X\in\Z_2$, $\ell_0\equiv4X+1\equiv5\pmod8$. For even $X\in\Z_2$, $X+1$ is a unit and $v_2(\ell_2)=1$. For $X=u/2$
+with $u$ a unit, $\ell_0=2n'^2u+m^2\equiv3\pmod4$, where $n=2n'$. For $X=u/4$, $v_2(\ell_2)=-1$. For $v_2(X)=-e\le-3$,
+$v_2(\ell_0)=2-e$ and $v_2(\ell_2)=1-e$ have different parities. At infinity, $v_2(2b)=1$.
+
+\emph{$p=2$, both odd, $b\equiv2\pmod{16}$.} $X=0$ gives $\ell_0=m^2$, $\ell_1=n^2$, $\ell_2=4\cdot(b/2)$ with
+$b/2\equiv1\pmod8$.
+
+\emph{$p=2$, both odd, $b\equiv10\pmod{16}$: no point.} Write $m^2=1+8A$, $n^2=1+8B$. Then $b/2=1+4(A+B)\equiv5\pmod8$
+means $A+B$ is odd, so $A-B$ is odd and $v_2(a)=3$. A point needs $\ell_2=4(b/2)(X+1)$ to be a square. For
+$X\in\Z_2$, $X\ne-1$, write $X+1=2^jw$ with $w$ a unit: we need $j$ even and $w\equiv5\pmod8$, and $\ell_0=n^22^jw+a$,
+$\ell_1=m^22^jw-a$. If $j=0$, $\ell_0\equiv w\equiv5\pmod8$. If $j=2$, both unit parts $w\pm a/4$ would have to be
+$\equiv1\pmod8$, forcing $a/2\equiv0\pmod8$, against $v_2(a)=3$. If $j\ge4$, $v_2(\ell_0)=v_2(a)=3$. If $X=-1$,
+$\ell_0=a$. For $X=2^{-e}u$ with $u$ a unit: if $e=1$, $v_2(\ell_0)=-1$; if $e=2$, $\ell_2$ square forces
+$u\equiv1\pmod8$ and then $\ell_0=(n^2u+4m^2)/4$ has unit part $\equiv5\pmod8$; if $e\ge3$, $\ell_0$ square forces
+$u\equiv1\pmod8$, and then the unit part of $\ell_2$ is $\equiv5u\equiv5\pmod8$. At infinity, $2b=4(b/2)$ with
+$b/2\equiv5\pmod8$.
+Recall that a nonzero element of $\Q_2$ is a square exactly when its valuation is even and its unit part is
+$\equiv1\pmod8$. The table collects the cases.
+\begin{center}
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+range of $X$ & obstruction \\
+\midrule
+$X+1=2^jw$, $j$ odd & $v_2(\ell_2)$ odd \\
+$X+1=w$ ($j=0$) & $\ell_2$ square forces $w\equiv5$, so $\ell_0\equiv5\pmod8$ \\
+$X+1=4w$ ($j=2$) & unit parts of $\ell_0,\ell_1$ differ by $a/2\equiv4\pmod8$ \\
+$X+1=2^jw$, $j\ge4$ & $v_2(\ell_0)=3$ \\
+$X=-1$ & $\ell_0=a$, $v_2(a)=3$ \\
+$v_2(X)=-1$ & $v_2(\ell_0)=-1$ \\
+$v_2(X)=-2$ & $\ell_2$ square forces $u\equiv1$, so unit part of $\ell_0\equiv5\pmod8$ \\
+$v_2(X)\le-3$ & $\ell_0$ square forces $u\equiv1$, so unit part of $\ell_2\equiv5\pmod8$ \\
+$X=\infty$ & $2b=4(b/2)$ with $b/2\equiv5\pmod8$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+These cases cover every place. They give a point exactly when (P5) holds at every $p\equiv5\pmod8$ and (P2) holds at
+$2$.
+\end{proof}
+
+For a magic square of squares, (P5) is a necessary condition on its edge ratio; the theorem shows that the three
+diagonal cells alone force it, together with (P2), and nothing more locally.
+
+\begin{remark}[density zero]\label{rem:density}
+By Theorem~\ref{thm:local}, $c\in\Sel(E'_{m,n})$ forces (P5), and the coprime pairs $m>n$ with $m\le H$ and (P5)
+number $\ll H^2/\sqrt{\log H}$. Indeed $m+in$ generates a primitive ideal of $\Z[i]$ of norm $b\le2H^2$, each ideal
+has at most four generators, and the primitive ideals with (P5) are counted by $\sum_{k\le Y}\rho(k)$, where
+$\rho(k)$ is the number of primitive ideals of norm $k$ satisfying (P5). This $\rho$ is multiplicative, $\rho(k)\le
+\tau(k)$, $\rho(p^j)\le j+1$, and at an odd prime $\rho(p)=2\cdot\mathbf 1[p\equiv1\pmod8]$, a class function of the
+Frobenius of $p$ in $\Q(\zeta_8)$ with mean $\tfrac12$; so $\sum_{k\le Y}\rho(k)\ll Y/\sqrt{\log Y}$ by
+Theorem~\ref{thm:LM} below. So outside a set of ratios of density zero the ratio is excluded locally, and admissible
+partner classes form a set of density zero.
+\end{remark}
+
+
+\section{The Cassels--Tate pairing and the tangent lemma}\label{sec:CT}
+
+\subsection{Cassels' formula}
+Let $E:y^2=(x-e_1)(x-e_2)(x-e_3)$ over $\Q$, with $T_i=(e_i,0)$. For $\mathbf a=(a_1,a_2,a_3)\in\Sel(E)$ the covering
+$C_{\mathbf a}$ of \S\ref{sec:forms} is the curve in $\PP^3$, with coordinates $(y_1:y_2:y_3:z)$, given by
+$a_iy_i^2+e_iz^2=a_jy_j^2+e_jz^2$ for $i,j\in\{1,2,3\}$. Its pencil of quadrics has four singular members. For
+$\{i,j,k\}=\{1,2,3\}$ the member $H_i:a_jy_j^2-a_ky_k^2=(e_k-e_j)z^2$ does not involve $y_i$, and one member $H_z$ does
+not involve $z$. Each is a cone over a conic $C_i$ (resp.\ $C_z$) in the plane of the three other coordinates, and
+the projection from its vertex maps $C_{\mathbf a}$ onto that conic. If $C_{\mathbf a}(\Q_v)\ne\emptyset$ for all $v$,
+each $C_i$ has points everywhere locally, hence a rational point (Hasse--Minkowski); let $\ell_i$ be the linear form,
+in the three coordinates other than $y_i$, of the tangent line of $C_i$ at a rational point. We write $(\ ,\ )_v$ for
+the quadratic Hilbert symbol at $v$.
+
+\begin{theorem}[Cassels]\label{thm:cassels}
+Let $\mathbf a,\mathbf a'\in\Sel(E)$, and let $\langle\mathbf a,\mathbf a'\rangle\in\{\pm1\}$ be the Cassels--Tate
+pairing of their images in $\Sha(E/\Q)[2]$. For each place $v$ let $P_v\in C_{\mathbf a}(\Q_v)$ be a point at
+which $\ell_1\ell_2\ell_3\ne0$. Then
+\[
+\langle\mathbf a,\mathbf a'\rangle=\prod_v\prod_{i=1}^3\bigl(\ell_i(P_v),a'_i\bigr)_v.
+\]
+\end{theorem}
+
+This formula goes back to Cassels \cite{Cas98}. We use it in the form of Shukla and Stoll \cite[\S3.2,
+(3.10)]{SS23} (their $H_i$ is the cone that forgets the coordinate $\Gamma_i$, and its tangent is paired with
+$\beta'_i$), who prove that it equals the Cassels--Tate pairing \cite[Thm.~5.6]{SS23}. Fisher, Schaefer and Stoll
+\cite[\S3 and Thm.~5.2]{FSS10} state it with functions $f_j$ on $C_{\mathbf a}$ such that $\operatorname{div}f_j=2D_j$
+with $[D_j]\mapsto T_j$ under $\operatorname{Pic}^0(C_{\mathbf a})\cong E$, and prove that it is the Cassels--Tate
+pairing. They do not say which tangent plane gives $f_j$; Lemma~\ref{lem:tangent} below shows that $f_j=\ell_j/\ell_z$
+satisfies their condition, so the two statements agree.
+
+Since $a'_1a'_2a'_3$ is a square, the product at $v$ does not change when the coordinates of $P_v$ are scaled, and by
+the product formula ($\prod_v(\lambda,a'_i)_v=1$ for $\lambda\in\Q^\times$) it does not change when an $\ell_i$ is
+scaled by a rational number $\lambda$. Since the formula holds for
+every choice of local points, each local factor does not depend on $P_v$. The pairing vanishes when $\mathbf
+a\in\delta(E(\Q))$, whose image in $\Sha$ is $0$; so $\langle\mathbf a,\mathbf a'\rangle=-1$ implies
+$C_{\mathbf a}(\Q)=\emptyset$ (Corollary~\ref{cor:obstruction}).
+
+\subsection{The tangent lemma}
+We need the formula for coverings of the shape of $D$. Let $\alpha,\gamma\in\Q$ with $\alpha\gamma(\gamma-\alpha)\ne0$,
+let $E:Y^2=X(X-\alpha)(X-\gamma)$, and let $\delta\in\Q^\times$. The covering of the class $(1,\delta,\delta)$ is
+\begin{equation}\label{eq:Dcov}
+D:\quad u^2-\alpha z^2=\delta v^2,\qquad u^2-\gamma z^2=\delta w^2,
+\end{equation}
+in $\PP^3$ with coordinates $(u:v:w:z)$, with the covering map $(X,Y)=(u^2/z^2,\delta uvw/z^3)$. Its four cones are
+\begin{gather*}
+Q_r:\ v^2-w^2=\tfrac{\gamma-\alpha}{\delta}z^2,\qquad Q_m:\ u^2-\delta w^2=\gamma z^2,\\
+Q_s:\ u^2-\delta v^2=\alpha z^2,\qquad Q_z:\ (\gamma-\alpha)u^2=\delta(\gamma v^2-\alpha w^2),
+\end{gather*}
+where $Q_r,Q_m,Q_s,Q_z$ do not involve $u,v,w,z$ respectively. Write $C_j$ for the conic of the cone that forgets
+$j\in\{u,v,w,z\}$.
+
+\begin{lemma}[tangent lemma]\label{lem:tangent}
+Let $k$ be a field of characteristic $0$, $j\in\{u,v,w,z\}$, $P_0\in C_j(\bar k)$, and let $\ell_{j,P_0}$ be the linear
+form, in the three coordinates other than $j$, of the tangent line of $C_j$ at $P_0$.
+\begin{enumerate}
+\item $\operatorname{div}(\ell_{j,P_0}|_D)=2G_j(P_0)$, where $G_j(P_0)$ is the fibre, of degree $2$, of the projection
+$\pi_j:D\to C_j$ over $P_0$.
+\item The class $[G_j]=[G_j(P_0)]\in\operatorname{Pic}^2(D)$ does not depend on $P_0$.
+\item Under $\operatorname{Pic}^0(D)\cong E$, $[G_u-G_z]\mapsto T_1=(0,0)$, $[G_v-G_z]\mapsto T_2=(\alpha,0)$ and
+$[G_w-G_z]\mapsto T_3=(\gamma,0)$.
+\end{enumerate}
+Hence $f_j=\ell_j/\ell_z$ has $\operatorname{div}f_j=2(G_j-G_z)$ with $[G_j-G_z]\mapsto T_j$: the cone that forgets $u$
+(resp.\ $v$, $w$) belongs to the first (resp.\ second, third) component of a class.
+\end{lemma}
+
+\begin{proof}
+(1) The cone over $C_j$, with vertex the $j$-th coordinate point $V_j$, contains $D$, and $D$ does not pass through
+$V_j$. The plane $H$ through $V_j$ and the tangent line at $P_0$ is tangent to the cone along the ruling $\rho$ over
+$P_0$, so $H$ cuts the cone in $2\rho$. $D$ is cut out on the cone by any other quadric $Q'$ of the pencil, so $H\cdot
+D=2\rho\cdot Q'=2(\rho\cap D)$, and $\rho\cap D=\pi_j^{-1}(P_0)$ has degree $2$. (2) $C_j\cong\PP^1$ over $\bar k$,
+and the fibres of a morphism to $\PP^1$ are linearly equivalent.
+
+(3) Over $\bar k$ identify $D$ with $E$ by a point of $D$. The covering map $\varphi$ is then $P\mapsto2P+\beta$ for
+some $\beta\in E$. Let $\sigma_j$ be the involution of $D$ that changes the sign of the coordinate $j$. It fixes $X$
+and changes the sign of $Y$, so $\varphi\circ\sigma_j=-\varphi$. Writing $\sigma_j(P)=\epsilon P+c_j$ with
+$\epsilon\in\operatorname{Aut}(E)$, we get $2\epsilon P+2c_j+\beta=-2P-\beta$ for all $P$, so $\epsilon=-1$ and
+$\sigma_j(P)=c_j-P$. The fibre $G_j(P_0)$ is $\{P,\sigma_j(P)\}$, whose sum is $c_j$; so $[G_j-G_z]\mapsto c_j-c_z$,
+which is the translation $\sigma_j\circ\sigma_z$. For $j=u$ this translation is $(u,v,w,z)\mapsto(-u,v,w,-z)=(u,-v,-w,z)$:
+it fixes the function $g_1=u/z$ and changes the signs of $g_2=\sqrt\delta\,v/z$ and $g_3=\sqrt\delta\,w/z$. These satisfy
+$g_1^2=X\circ\varphi$, $g_2^2=X\circ\varphi-\alpha$, $g_3^2=X\circ\varphi-\gamma$, and translation by $T\in E[2]$
+multiplies $g_i$ by the Weil pairing $e_2(T,T_i)$. Since $e_2(T_k,T_i)=-1$ exactly when $i\ne k$, the translation
+that fixes $g_1$ and changes the signs of $g_2,g_3$ is by $T_1$. So $c_u-c_z=T_1$, and in the same way $c_v-c_z=T_2$
+and $c_w-c_z=T_3$.
+\end{proof}
+
+The lemma does not use the value of $\delta$.
+
+\begin{corollary}\label{cor:cassels-D}
+Let $c=(1,\delta,\delta)\in\Sel(E)$ with $D$ as in \eqref{eq:Dcov}, and $s=(s_1,s_2,s_3)\in\Sel(E)$. Let
+$\ell_u,\ell_v,\ell_w$ be tangent forms of $C_u,C_v,C_w$ at rational points. Then
+\[
+\langle c,s\rangle=\prod_v\bigl(\ell_u(P_v),s_1\bigr)_v\bigl(\ell_v(P_v),s_2\bigr)_v\bigl(\ell_w(P_v),s_3\bigr)_v
+\]
+for any $P_v\in D(\Q_v)$ off the zeros of $\ell_u\ell_v\ell_w$. Since $Q_r$, $Q_m$, $Q_s$ are the cones over $C_u$,
+$C_v$, $C_w$, their tangent forms are paired with $s_1$, $s_2$, $s_3$ respectively. In particular the cone $Q_z$, whose
+conic may have no explicit point, does not enter.
+\end{corollary}
+
+\begin{proof}
+$D$ is $C_c$ with $(y_1,y_2,y_3)=(u,v,w)$, so this is Theorem~\ref{thm:cassels}. In the form of \cite{FSS10} it is the
+choice $f_j=\ell_j/\ell_z$ of Lemma~\ref{lem:tangent}, since $\prod_j(\ell_z(P_v),s_j)_v=(\ell_z(P_v),s_1s_2s_3)_v=1$.
+\end{proof}
+
+\subsection{The tangent of a norm conic}
+
+\begin{lemma}\label{lem:norm}
+Let $K$ be a commutative \'etale $\Q$-algebra of rank $2$, with norm $\Nm_K$, trace $\Tr_K$ and conjugation
+$\xi\mapsto\bar\xi$. Let $Q$ be the conic $\Nm_K(\xi)=\kappa z^2$ with $\kappa\in\Q^\times$, let
+$(\xi_0,z_0)\in Q(\Q)$, and let $\ell(\xi,z)=\frac12\Tr_K(\xi\bar\xi_0)-\kappa zz_0$ be its tangent form at
+$(\xi_0,z_0)$. Then for every point $(\xi,z)$ of $Q$ over any extension field,
+\[
+-2zz_0\,\ell(\xi,z)=\Nm_K(z_0\xi-z\xi_0).
+\]
+\end{lemma}
+
+\begin{proof}
+$\Nm_K(z_0\xi-z\xi_0)=z_0^2\Nm_K(\xi)-zz_0\Tr_K(\xi\bar\xi_0)+z^2\Nm_K(\xi_0)=2\kappa z^2z_0^2-zz_0\Tr_K(\xi\bar\xi_0)$.
+\end{proof}
+
+\section{The sign law on the family \texorpdfstring{$\cF$}{F}}\label{sec:sign}
+
+\subsection{The family and the second class}
+Throughout this section $r,s>0$ are coprime with $r$ odd and $4\mid s$, and
+\[
+N=r^2+s^2,\qquad \nu=rs,\qquad m=r+s,\qquad n=|r-s|,
+\]
+so that $m,n$ are odd and coprime, $b=2N$ and $a=4\nu$ by \eqref{eq:rs}. The family $\cF$ is defined by
+\begin{itemize}
+\item[(F1)] every prime factor of $N$ is $\equiv1\pmod8$, and
+\item[(F2)] $N$ is not a square.
+\end{itemize}
+Write $N=df^2$ with $d$ squarefree; then $d>1$ and $d\equiv1\pmod8$. Modulo squares $c=(1,2b,2b)=(1,d,d)$, and we
+put
+\[
+s_0=(N,1,N)=(d,1,d).
+\]
+By Theorem~\ref{thm:local}, $c\in\Sel(E')$: (F1) gives (P5), and $b=2N$ with $N\equiv1\pmod8$ gives (P2).
+
+\begin{proposition}\label{prop:s0}
+On $\cF$, $s_0\in\Sel(E')$.
+\end{proposition}
+
+\begin{proof}
+With $x=2bm^2n^2X$ as in Lemma~\ref{lem:D}, $x-e_1=4Nm^2n^2(X+1)$, $x-e_2=4Nm^2(n^2X+m^2)$ and $x-e_3=4Nn^2(m^2X+n^2)$.
+So the covering of $s_0$ is $X+1=\lambda^2$, $w_1^2=m^2X+n^2$, $w_2^2=N(n^2X+m^2)$, that is,
+\[
+D_0:\quad w_1^2=m^2(\lambda^2-1)+n^2,\qquad w_2^2=N\bigl(n^2(\lambda^2-1)+m^2\bigr).
+\]
+We find a point over every completion.
+\begin{itemize}
+\item $\lambda=1$ gives $(w_1,w_2)=(n,m\sqrt N)$, a point wherever $N$ is a square: at $\infty$, at $2$ ($N\equiv1
+\pmod8$), and at every odd $p\nmid N$ with $\leg Np=1$.
+\item At odd $p\nmid mn\nu N$ the curve $E'$ has good reduction and $s_0$ is unramified.
+\item At odd $p\mid\nu$: $N\equiv s^2$ or $r^2\pmod p$, a non-zero square.
+\item At odd $p\mid m$: $N\equiv n^2/2$, so $\leg Np=\leg2p$. If this is $-1$, take $\lambda\in\Z_p$ with $\lambda^2-1$
+a non-residue (there are $(p-1)/2$ such residues): then $w_1^2\equiv n^2$ and $w_2^2\equiv Nn^2(\lambda^2-1)$ are unit
+squares.
+\item At odd $p\mid n$ with $\leg2p=-1$: take $\lambda=\tau/n$ with $\tau$ a unit such that $\tau^2+m^2$ is a
+non-residue (such $\tau$ exist). Then $w_2^2=N(\tau^2+m^2-n^2)\equiv N(\tau^2+m^2)$ is a unit square, since
+$N\equiv m^2/2$ is a non-residue; and $w_1^2=m^2\tau^2/n^2-a$ is a square, its leading term being $m^2\tau^2/n^2$.
+\item At $p\mid N$ (so $p\equiv1\pmod8$, any exponent): put $\lambda^2=2+\varepsilon$ with $\varepsilon=2N\eta/m^2$,
+$\eta=2N\rho^2-1$, $\rho\in\Z_p^\times$. Then exactly $w_1^2=2N+m^2\varepsilon=4N^2\rho^2$ and
+$w_2^2=N(2N+n^2\varepsilon)=(N/m)^2(2a+4Nn^2\rho^2)$. Since $n^2\equiv-m^2$, $2a\equiv4m^2\pmod p$, so $w_2^2$ is $N^2$
+times a unit square; and $\lambda^2\equiv2\pmod p$ is a square because $\leg2p=1$.
+\end{itemize}
+The places listed include all those dividing $2mnab=2mn\cdot4\nu\cdot2N$, so $s_0\in\Sel(E')$.
+\end{proof}
+
+(F1) is used only at $p\mid N$, and only through $\leg2p=1$ (compare Lemma~\ref{lem:s0E}).
+
+\subsection{Gauss's criterion}
+
+\begin{lemma}[Gauss]\label{lem:gauss}
+Let $p=A^2+B^2$ be a prime with $p\equiv1\pmod8$, $A$ odd and $B$ even. Then $4\mid B$ and $\qr2p=(-1)^{B/4}$.
+\end{lemma}
+
+\begin{proof}
+Since $A^2\equiv1\pmod8$, $B^2\equiv0\pmod 8$, so $4\mid B$. All congruences are modulo $p$. From
+$(A+B)^2=p+2AB\equiv2AB$ we get $(2AB)^{(p-1)/4}\equiv(A+B)^{(p-1)/2}\equiv\leg{A+B}p$, so
+\[
+2^{(p-1)/4}\equiv\leg{A+B}p\,(AB)^{-(p-1)/4}.
+\]
+Since $B^2\equiv-A^2$, we have $(B/A)^2\equiv-1$ and
+\[
+(AB)^{(p-1)/4}=A^{(p-1)/2}\bigl((B/A)^2\bigr)^{(p-1)/8}\equiv\leg Ap(-1)^{(p-1)/8}.
+\] By Jacobi reciprocity ($p\equiv1\pmod4$), $\leg Ap=\leg{p}{|A|}=\leg{B^2}{|A|}=1$. Next $A+B$ is odd
+and coprime to $A$, and $2p=(A+B)^2+(A-B)^2\equiv4A^2\pmod{A+B}$, so with $c=|A+B|$,
+\[
+\leg{A+B}p=\leg pc=\leg2c=(-1)^{(c^2-1)/8},\qquad \frac{c^2-1}8=\frac{p-1}8+\frac{AB}4.
+\]
+Together, $2^{(p-1)/4}\equiv(-1)^{(p-1)/8+AB/4}(-1)^{(p-1)/8}=(-1)^{AB/4}=(-1)^{B/4}$, as $A$ is odd and $4\mid B$.
+\end{proof}
+
+The following additivity is used twice. If $A,C$ are odd and $B,D\equiv0\pmod4$, then $(A+iB)(C+iD)$ has odd real part
+and imaginary part $AD+BC$, with $(AD+BC)/4=A(D/4)+C(B/4)\equiv B/4+D/4\pmod2$. So
+\begin{equation}\label{eq:additive}
+u+iv\longmapsto(-1)^{v/4}
+\end{equation}
+is multiplicative on Gaussian integers with $u$ odd and $4\mid v$, and it is unchanged by $u+iv\mapsto-(u+iv)$.
+
+\subsection{The theorem}
+
+\begin{theorem}[Theorem~B]\label{thm:sign}
+On $\cF$,
+\[
+\langle c,s_0\rangle=\prod_{p^e\,\|\,N}\qr2p^e=(-1)^{s/4}.
+\]
+\end{theorem}
+
+\begin{proof}
+\emph{Step 1: the model.} Substitute $x=e_1+16X$, $y=64Y$ (Kummer classes do not change). Then $E'$ becomes
+$Y^2=X(X-\alpha)(X-\gamma)$ with
+\[
+\alpha=\frac{e_2-e_1}{16}=-N\nu m^2,\qquad \gamma=\frac{e_3-e_1}{16}=N\nu n^2,\qquad \gamma-\alpha=2N^2\nu,
+\]
+and the covering of $c=(1,d,d)$ is $D_c$ of \eqref{eq:Dcov} with $\delta=d$. Two of its cones matter:
+\[
+Q_s:\ u^2-dv^2=\alpha z^2,\qquad Q_r:\ v^2-w^2=\frac{2N^2\nu}{d}z^2=2N\nu f^2z^2.
+\]
+$Q_r$ has the rational point $P_r=(v,w,z)=(fm^2,fn^2,2)$, since $f^2(m^4-n^4)=f^2\cdot4\nu\cdot2N$. $Q_s$ has a
+rational point $P_s=(u_0,v_0,z_0)$ by Hasse--Minkowski, since $D_c(\Q_v)\ne\emptyset$ for all $v$ and $D_c$ maps to
+$Q_s$; its coordinates are never needed. Note $z_0\ne0$, since $u_0^2=dv_0^2$ is impossible with $d>1$ squarefree.
+
+\emph{Step 2: Cassels' formula.} By Corollary~\ref{cor:cassels-D} with $s_0=(d,1,d)$, the cones $Q_r$ (over $C_u$)
+and $Q_s$ (over $C_w$) are paired with $d$, the cone $Q_m$ (over $C_v$) is paired with $1$ and drops out, and
+\begin{equation}\label{eq:pair1}
+\langle c,s_0\rangle=\prod_v\bigl(\ell_r(P_v),d\bigr)_v\bigl(\ell_s(P_v),d\bigr)_v,
+\end{equation}
+with $\ell_r$ the tangent form of $Q_r$ at $P_r$ and $\ell_s$ that of $Q_s$ at $P_s$. We take every $P_v$ with $z=1$.
+
+\emph{Step 3: the cone $Q_s$ drops out.} Lemma~\ref{lem:norm} with $K=\Q(\sqrt d)$, $\xi=u+v\sqrt d$, $\kappa=\alpha$
+gives $\ell_s(P_v)=-\Nm_K(z_0\xi-\xi_0)/(2z_0)$. Where $d$ is not a square in $\Q_v$, the norm has Hilbert symbol $1$
+with $d$; where $d$ is a square, every symbol with $d$ is $1$. So $(\ell_s(P_v),d)_v=(-2z_0,d)_v$, and
+$\prod_v(-2z_0,d)_v=1$ by the product formula, as $-2z_0$ and $d$ are rational.
+
+\emph{Step 4: the cone $Q_r$ factors.} Lemma~\ref{lem:norm} with $K=\Q\times\Q$, $\Nm(v+w,v-w)=v^2-w^2$ and $P_0=P_r$,
+for which $v_0+w_0=2fN$, $v_0-w_0=4f\nu$, $z_0=2$, gives at $z=1$
+\begin{gather*}
+\ell_r=-\tfrac14\bigl(2(v+w)-2fN\bigr)\bigl(2(v-w)-4f\nu\bigr)=-L,\\
+L=(v+w-fN)(v-w-2f\nu).
+\end{gather*}
+Since $\prod_v(-1,d)_v=1$, \eqref{eq:pair1} becomes
+\begin{equation}\label{eq:pair2}
+\langle c,s_0\rangle=\prod_v\bigl(L(P_v),d\bigr)_v
+\end{equation}
+for any affine points $P_v=(u,v,w)\in D_c(\Q_v)$ at which $L\ell_s\ne0$ (only finitely many points are excluded, and
+$D_c(\Q_v)$ is infinite). Each factor of \eqref{eq:pair2} differs from the local factor of Theorem~\ref{thm:cassels}
+by a constant, so it does not depend on $P_v$.
+
+\emph{Step 5: the places that can contribute.} The factor at $v$ is $1$ when $d$ is a square in $\Q_v$: at $\infty$
+($d>0$), at $2$ ($d\equiv1\pmod8$) and at odd $q\nmid N$ with $\leg dq=1$. For odd $q\nmid N$ we have $\leg dq=\leg
+Nq$. If $q\mid\nu$ then $N\equiv s^2$ or $r^2$, so $\leg Nq=1$: no prime of $\nu$ contributes. If $q\mid mn$ then
+$2N=m^2+n^2$ gives $\leg Nq=\leg2q$. So only these places remain: (i) odd $q\nmid N\nu mn$ with $\leg dq=-1$; (ii)
+$q\mid mn$ with $\leg2q=-1$; (iii) $p\mid N$. At an odd $q$ with $\leg dq=-1$, $(L,d)_q=(-1)^{v_q(L)}$.
+
+\emph{Step 6: the local factors.}
+
+(i) Odd $q\nmid N\nu mn$ with $\leg dq=-1$. $D_c$ has good reduction at $q$ ($d,\alpha,\gamma,\alpha-\gamma$ are
+$q$-units). On $D_c$, $z\ell_r=-(v+w-fNz)(v-w-2f\nu z)$ (Step 4, homogeneous). Modulo $q$, $\ell_r$ is the tangent of
+the smooth conic $v^2-w^2=2N\nu f^2z^2$ at $(fm^2,fn^2,2)$, so on $D_c$ modulo $q$ it vanishes only at the two points
+over that point (Lemma~\ref{lem:tangent}(1)), where $u^2=dv^2+\alpha z^2=Nm^2n^2=d(fmn)^2$. Since $d$ is not a square
+modulo $q$ and $q\nmid fmn$, these points are not $\F_q$-rational. $D_c$ has no $\F_q$-point with $z=0$ (that needs
+$u^2=dv^2=dw^2$). So every point of $D_c(\Q_q)$, scaled to be primitive, has $z$ a unit, and after scaling to $z=1$ the
+number $L(P)$ is a $q$-adic unit. Hence $(L(P),d)_q=1$ at every point.
+
+(ii) $q\mid m$, $\leg2q=-1$. Here $q\nmid rs$, $s\equiv-r$, $\nu\equiv-r^2$, $n^2\equiv4r^2$ and $N\equiv2r^2\pmod q$.
+The first equation $u^2-dv^2=-N\nu m^2$ has right-hand side of even valuation $2v_q(m)\ge2$, and the norm form of the
+unramified extension $\Q_q(\sqrt d)$ represents every element of even valuation; take such $u,v$, which are then
+$\equiv0\pmod q$. The second equation gives $w^2=u^2/d-f^2\nu n^2\equiv(2fr^2)^2\pmod q$; take the root $w\equiv-2fr^2$.
+Then $v+w-fN\equiv-4fr^2$ and $v-w-2f\nu\equiv4fr^2$ are units, and the factor is $1$.
+
+(ii$'$) $q\mid n$, $\leg2q=-1$. Symmetrically $s\equiv r$, $\nu\equiv r^2$, $m\equiv2r$, $N\equiv2r^2$. The second
+equation forces $u,w\equiv0$, the first gives $v^2\equiv f^2\nu m^2\equiv(2fr^2)^2$, and with $v\equiv-2fr^2$ both
+factors of $L$ are $\equiv-4fr^2$, units.
+
+(iii) $p\mid N$, $p^e\,\|\,N$. Here $p\equiv1\pmod8$ and $p\nmid mn\nu$. Modulo $p$, $s\equiv\iota r$ with
+$\iota^2\equiv-1$, so $\nu\equiv\iota r^2$; as $p\equiv1\pmod8$, $\iota$ is a square modulo $p$, hence so is $\nu$.
+Let $\mu\in\Z_p$ with $\mu^2=\nu$. Take $u=p^k$ with $k$ large. Then $v^2=f^2\nu m^2+u^2/d$ and
+$w^2=-f^2\nu n^2+u^2/d$, and for large $k$ the terms $u^2/d$ are $p$-adically smaller than the others, which have
+valuation $2v_p(f)$. Since $-1$ and $\nu$ are squares in $\Z_p$, there are $v=fm\mu(1+O(p))$ and $w=fn\mu\iota'(1+O(p))$
+with $\iota'^2=-1$, and we choose $\iota'$ with $n\iota'\equiv m\pmod p$. Then $v+w-fN=f(2m\mu+O(p))$ and
+$v-w-2f\nu=f(-2\nu+O(p))$, so
+\[
+L=f^2\cdot(-4m\nu\mu)(1+O(p)),\qquad v_p(L)=2v_p(f).
+\]
+If $e$ is even, $p\nmid d$ and $v_p(L)$ is even, so $(L,d)_p=1$. If $e$ is odd, write $d=pd'$; then, using
+$\leg{-1}p=1$ and $(p,p)_p=\leg{-1}p$,
+\[
+(L,d)_p=(L,p)_p(L,d')_p=\leg{-4m\nu\mu}{p}=\leg mp\leg\mu p.
+\]
+Now $m^2=N+2\nu\equiv2\nu\pmod p$, so $\leg mp=(m^2)^{(p-1)/4}=\qr2p\qr\nu p$, and $\leg\mu p=\qr\nu p$. So the factor
+is $\qr2p\qr\nu p^2=\qr2p$. In both cases it is $\qr2p^e$.
+
+By Steps 5 and 6, $\langle c,s_0\rangle=\prod_{p^e\|N}\qr2p^e$, the first equality.
+
+\emph{Step 7: the second equality.} Write $r+is=\pm\prod_j\pi_j$ with one Gaussian prime $\pi_j=A_j+iB_j$, $A_j$ odd,
+$B_j$ even, for each prime factor $p_j=A_j^2+B_j^2$ of $N$ counted with multiplicity (possible because every such prime
+is $\equiv1\pmod8$; the unit is $\pm1$ because $r$ is odd and $s$ even). By Lemma~\ref{lem:gauss}, $4\mid B_j$ and
+$\qr2{p_j}=(-1)^{B_j/4}$, and by the multiplicativity of \eqref{eq:additive}, $(-1)^{s/4}=\prod_j(-1)^{B_j/4}=\prod_{p^e\|N}\qr2p^e$.
+\end{proof}
+
+\begin{corollary}[prime case]\label{cor:prime}
+If $N=p$ is prime, $\langle c,s_0\rangle=\qr2p$.
+\end{corollary}
+
+\begin{corollary}\label{cor:excl}
+On $\cF$, if $s\equiv4\pmod8$, then $\FS(m,n,t)$ has no rational solution, and $m:n$ is not an edge ratio of a magic
+square of squares.
+\end{corollary}
+
+\begin{proof}
+$\langle c,s_0\rangle=-1$ with $s_0\in\Sel(E')$ (Proposition~\ref{prop:s0}), so Corollary~\ref{cor:obstruction}
+applies.
+\end{proof}
+
+\begin{corollary}\label{cor:partner}
+On $\cF$, if $s\equiv4\pmod8$, the partner $\max(r,s):\min(r,s)$ is not an edge ratio of a magic square of squares
+either.
+\end{corollary}
+
+\begin{proof}
+Corollary~\ref{cor:excl} and Corollary~\ref{cor:partners}(2), which applies by (F2).
+\end{proof}
+
+\begin{example}\label{ex:17}
+$(r,s)=(1,4)$: $N=17$, $m:n=5:3$, partner $4:1$. Here $\langle c,s_0\rangle=\qr2{17}=2^4\bmod17=-1$, so neither $5:3$
+nor $4:1$ is an edge ratio (both also fail (T1) at $q=7$). The ratio $377:337$, which passes the congruence tests, has
+$(r,s)=(357,20)$ and $N=127{,}849$ prime; it and its partner $357:20$ are excluded in the same way.
+\end{example}
+
+\subsection{Two infinite families}
+
+\begin{proposition}\label{prop:17k}
+Let $k\ge1$ be odd and $(1+4i)^k=X_k+iY_k$. Then $(r,s)=(|X_k|,|Y_k|)$ lies in $\cF$ with $s\equiv4\pmod8$ and
+$N=17^k$. So the ratios $(|X_k|+|Y_k|):\bigl||X_k|-|Y_k|\bigr|$, which are pairwise distinct, and their partners, are
+not edge ratios of magic squares of squares.
+\end{proposition}
+
+\begin{proof}
+$(1+4i)^k\equiv1+4ik\pmod{16}$ because $(4i)^2=-16$, so $X_k\equiv1\pmod{16}$ and $Y_k\equiv4k\equiv4\pmod8$. A
+rational prime dividing $X_k$ and $Y_k$ divides $(1+4i)^k$, so it is $17$, and then $1-4i$ divides $(1+4i)^k$, which
+is impossible. $N=17^k$ is not a square since $k$ is odd, and distinct $k$ give distinct $N$. Apply
+Corollaries~\ref{cor:excl} and~\ref{cor:partner}.
+\end{proof}
+
+These ratios ($5:3$, $99:5$, $1525:717$, \dots) need not pass the congruence tests; the next family does. Let
+$M=\prod_{q\in\cQ}q$ be the product of the $34$ primes of \S\ref{sec:tests}, and let
+\[
+\alpha=A+iB,\qquad A=1+187\cdot8M,\qquad B=8M.
+\]
+Its norm $q_\alpha=A^2+B^2$ has $155$ digits and $q_\alpha\equiv1\pmod{16}$, and it is prime. Indeed
+$q_\alpha-1=16M(139880M+187)$, and $139880M+187$ is divisible by $17\cdot3^2\cdot19\cdot197$; so
+$F=2^4\cdot3^2\cdot17\cdot19\cdot197\cdot M$ divides $q_\alpha-1$, and for each prime $\ell\mid F$ one has
+$a^{q_\alpha-1}\equiv1\pmod{q_\alpha}$ and $\gcd(a^{(q_\alpha-1)/\ell}-1,q_\alpha)=1$, with $a=5$ for $\ell=2$ and $a=2$
+for odd $\ell$. These are Pocklington's conditions, and they show that $q_\alpha$ is prime. Let $p$ be a prime factor
+of $q_\alpha$ and $\ell$ a prime factor of $F$. The order of $a$ modulo $p$ divides $q_\alpha-1$ but not
+$(q_\alpha-1)/\ell$, so $\ell$ divides it, and hence $\ell\mid p-1$. So the radical $\operatorname{rad}(F)=2\cdot3\cdot
+19\cdot197\cdot M=22458\,M$ (recall $17\in\cQ$) divides $p-1$. As $q_\alpha=A^2+B^2<(1500M)^2$, this gives
+$p>22458\,M>\sqrt{q_\alpha}$, so $p=q_\alpha$.
+Since $0<B<A$, $0<\arg\alpha<\pi/4$.
+
+\begin{corollary}[Theorem~C]\label{cor:thmC}
+Let $(x_0,y_0)$ be one of the thirteen pairs
+\begin{gather*}
+(357,20),\ (53,340),\ (185,308),\ (435,92),\ (457,100),\ (399,164),\ (95,476),\\
+(153,428),\ (433,148),\ (31,564),\ (555,196),\ (421,540),\ (511,460).
+\end{gather*}
+Put $\pi_0=x_0+iy_0$ and $\pi_0\alpha^k=x_k+iy_k$. For the infinitely many $k\ge1$ for which $\pi_0\alpha^k$ lies in the
+same open octant of the plane as $\pi_0$, the ratio $(x_k+y_k):|x_k-y_k|$ passes the congruence tests, and neither it
+nor its partner $\max(x_k,y_k):\min(x_k,y_k)$ is an edge ratio of a magic square of squares. Distinct $k$ give
+distinct ratios.
+\end{corollary}
+
+\begin{proof}
+Each seed has $y_0\equiv4\pmod8$, $N_0=x_0^2+y_0^2$ prime and $\equiv1\pmod8$, and its ratio $m_0:n_0=(x_0+y_0):|x_0-y_0|$
+passes the congruence tests (a direct check, \S\ref{sec:computations}; the ratios run from $377:337$ to $971:51$).
+Since $\alpha\equiv1\pmod{8M}$, $x_k\equiv x_0$ and $y_k\equiv y_0\pmod{8M}$; so $x_k$ is odd and $y_k\equiv4\pmod8$.
+$N_k=N_0q_\alpha^k$ has every prime factor $\equiv1\pmod8$ and is not a square ($N_0\ne q_\alpha$ divides it once). A
+rational prime dividing $x_k$ and $y_k$ would divide $N_k$ and so be $N_0$ or $q_\alpha$, and both of its Gaussian prime
+factors would divide $\pi_0\alpha^k$; but $\pi_0$ and $\alpha$ are Gaussian primes of different norms, so $\pi_0\alpha^k$
+is divisible by no such pair. So $(|x_k|,|y_k|)\in\cF$.
+
+No $\pi_0\alpha^k$ lies on a line bounding an octant ($x_k$ is odd and $y_k\ne0$ is even). The arguments $\arg\pi_0+k\arg\alpha$
+increase without bound in steps smaller than $\pi/4$, the width of an octant, so they fall in the open octant of
+$\pi_0$ at least once in every turn. For such $k$, $x_k,y_k>0$ and $x_k-y_k$ has the sign of $x_0-y_0$, so
+$m_k=x_k+y_k\equiv m_0$ and $n_k=|x_k-y_k|\equiv n_0\pmod{8M}$. The tests (T1) and (T2) depend only on $m,n$ modulo
+$8M$, and (T3) holds on $\cF$; so $m_k:n_k$ passes the congruence tests, as $m_0:n_0$ does. Corollaries~\ref{cor:excl}
+and~\ref{cor:partner} exclude it and its partner. Distinct $k$ give distinct $N_k$.
+\end{proof}
+
+The existence part of Theorem~C also follows from Theorem~\ref{thm:KB}, since $\kappa_B>0$ and $T(X)\to\infty$
+(Lemmas~\ref{lem:LMapp} and~\ref{lem:cong}); what Corollary~\ref{cor:thmC} adds is an explicit family, with no
+analytic input.
+
+\section{Two further sign laws}\label{sec:further}
+
+\subsection{Outside the family}
+Keep $r$ odd, $4\mid s$, $\gcd(r,s)=1$, $N=r^2+s^2=df^2$ not a square, $m=r+s$, $n=|r-s|$, $s_0=(d,1,d)$, and replace
+(F1) by
+\begin{itemize}
+\item[(E1)] every prime $p\equiv5\pmod8$ divides $N$ to an even power, and
+\item[(E2)] $\leg dp=1$ for each such $p$.
+\end{itemize}
+Every prime factor of $N$ is $\equiv1\pmod4$, so under (E1) every prime factor of $d$ is $\equiv1\pmod8$, $d\equiv1\pmod
+8$ and $N\equiv1\pmod8$.
+
+\begin{lemma}\label{lem:s0E}
+Under \textup{(E1)} and \textup{(E2)}, $s_0\in\Sel(E'_{m,n})$.
+\end{lemma}
+
+\begin{proof}
+Follow the proof of Proposition~\ref{prop:s0} place by place. At $\infty$, at $2$, at good primes, and at odd $p$
+dividing $\nu$, $m$ or $n$, it uses only $N>0$, $N\equiv1\pmod8$ and the symbols $\leg Np$ for $p\nmid N$. At $p\mid N$
+with $p\equiv1\pmod8$ it uses only $\leg2p=1$. At $p\mid N$ with $p\equiv5\pmod8$, (E1) gives $N=p^{2e}N_1$ with $p\nmid
+N_1$ and $N_1=d(f/p^e)^2$, so $N$ is a square in $\Q_p$ by (E2), and $\lambda=1$ gives a point.
+\end{proof}
+
+\begin{theorem}\label{thm:signE}
+Under \textup{(E1)} and \textup{(E2)},
+\[
+\langle c,s_0\rangle=\prod_{\substack{p\equiv1\,(8)\\ p^e\|N}}\qr2p^e=(-1)^{s/4+\sum_{p\equiv5\,(8)}v_p(N)/2}.
+\]
+If this is $-1$, neither $m:n$ nor its partner is an edge ratio of a magic square of squares.
+\end{theorem}
+
+\begin{proof}
+$c\in\Sel(E')$ by Theorem~\ref{thm:local} ((E1) is (P5), and $N\equiv1\pmod8$ gives (P2)), and $s_0\in\Sel(E')$ by
+Lemma~\ref{lem:s0E}. Steps 1--5 and Step 6 (i), (ii), (ii$'$) of the proof of Theorem~\ref{thm:sign} use (F1) only
+through $d>1$, $d\equiv1\pmod8$. Step 6 (iii) applies unchanged at $p\equiv1\pmod8$. At $p\equiv5\pmod8$ dividing $N$,
+$d$ is a square in $\Q_p$ by (E2), so the factor is $1$. For the second equality, a prime $p\equiv5\pmod8$ enters
+$r+is=\pm\prod_j\pi_j$ as $\pi^{v_p(N)}$ with $\pi=A+iB$, $A$ odd, $B\equiv2\pmod4$ (only one of $\pi,\bar\pi$ occurs,
+as $\gcd(r,s)=1$); $\pi^2$ has odd real part and imaginary part $2AB\equiv4\pmod8$, so by the multiplicativity of
+\eqref{eq:additive} each $\pi^2$ adds $1$ to $s/4$ modulo $2$. The last sentence is Corollary~\ref{cor:obstruction}
+with Corollary~\ref{cor:partners}(2).
+\end{proof}
+
+For example, the ratio $933:331$ has $(r,s)=(301,632)$, $N=5^2\cdot17\cdot1153$, $d=17\cdot1153\equiv1\pmod5$,
+$s/4=158$ and $v_5(N)/2=1$, so $\langle c,s_0\rangle=-1$.
+
+When every $\leg dp$ is $-1$, a class on the curve of the partner takes over (Theorem~\ref{thm:OP}).
+
+\subsection{The opposite-parity member}
+Now let $R:S$ be the OP member of a partner class, with $R>S$, $N=R^2+S^2=df^2$ not a square, $a'=R^2-S^2$ (odd), and
+let $s\in\{R,S\}$ be the even one. Assume
+\begin{itemize}
+\item[(S)] every prime factor of $N$ is $\equiv1\pmod8$, or is $\equiv5\pmod8$ and divides $N$ to an even power;
+\end{itemize}
+and $4\mid s$. (This holds on every admissible class.) Then $d\equiv N\equiv1\pmod8$ and $d$ is a product of primes
+$\equiv1\pmod8$. On $E'_{R,S}$ we have $b=N$, $(e_1,e_2,e_3)=(-2NR^2S^2,-2NR^4,-2NS^4)$, and modulo squares
+\[
+c=(1,2N,2N)=(1,2d,2d),\qquad s'_0=(2d,1,2d).
+\]
+
+\begin{theorem}\label{thm:OP}
+Assume \textup{(S)} and $4\mid s$.
+\begin{enumerate}
+\item $s'_0\in\Sel(E'_{R,S})$ if and only if $\leg{2d}p=1$ for every prime $p\equiv5\pmod8$ dividing $N$.
+\item If so, $\langle c,s'_0\rangle=(-1)^{\sum_{p\equiv5\,(8)}v_p(N)/2}$.
+\item If this is $-1$, neither $R:S$ nor its odd partner is an edge ratio of a magic square of squares.
+\end{enumerate}
+\end{theorem}
+
+For $p\equiv5\pmod8$, $\leg{2d}p=1$ means $\leg dp=-1$, so the classes reached by Theorems~\ref{thm:signE}
+and~\ref{thm:OP} are disjoint. On $\cF$ the law (2) gives $+1$ and adds nothing.
+
+\begin{proof}
+\emph{Step 1: $c\in\Sel$.} Theorem~\ref{thm:local}: (S) is (P5) and $4\mid RS$ is (P2).
+
+\emph{Step 2: the formula.} With $x=e_1+X$, $E'$ is $Y^2=X(X-\alpha)(X-\gamma)$ with $\alpha=e_2-e_1=-2NR^2a'$,
+$\gamma=e_3-e_1=2NS^2a'$, $\gamma-\alpha=2N^2a'$, and the covering of $c$ is \eqref{eq:Dcov} with $\delta=2d$. Its cone
+$Q_r$ is $v^2-w^2=(N^2a'/d)z^2=df^4a'z^2$, with the rational point $P_r=(fR^2,fS^2,1)$; its cone $Q_s$ is
+$u^2-2dv^2=\alpha z^2$, which has a rational point $(u_0,v_0,z_0)$ with $z_0\ne0$ ($2d$ is not a square). By
+Corollary~\ref{cor:cassels-D} with $s'_0=(2d,1,2d)$, and Lemma~\ref{lem:norm} applied as in Steps 3 and 4 of the proof
+of Theorem~\ref{thm:sign} (now $v_0+w_0=fN$, $v_0-w_0=fa'$, $z_0=1$, and the constants $(-2z_0,2d)_v$ and $(-2,2d)_v$
+have product $1$ over all $v$),
+\begin{equation}\label{eq:pairOP}
+\langle c,s'_0\rangle=\prod_v\bigl(L(P_v),2d\bigr)_v,\qquad L=(v+w-fN)(v-w-fa'),
+\end{equation}
+for affine points $P_v\in D_c(\Q_v)$ (with $z=1$) off finitely many points.
+
+\emph{Step 3: a parametrisation.} On $Q_r$ with $z=1$ put $V=v+w$, $W=v-w$, so $VW=f^2Na'$. The points with $V\ne0$ are
+$V=fN\theta$, $W=fa'/\theta$ with $\theta\in\Q_v^\times$, and $\theta=1$ is $P_r$. Then
+$L=f^2Na'(\theta-1)(\theta^{-1}-1)=-f^2Na'(\theta-1)^2/\theta$, and from $v=f(N\theta+a'/\theta)/2$ and $2df^2=2N$,
+\begin{gather*}
+u^2=2dv^2+\alpha=\frac{N\,G(\theta)}{2\theta^2},\\
+G(\theta)=N^2\theta^4-2a'^2\theta^2+a'^2,\\
+G(\theta)=(N\theta^2-a')^2+4a'S^2\theta^2=(N\theta^2+a')^2-4a'R^2\theta^2.
+\end{gather*}
+So the points of $D_c(\Q_v)$ in this chart are given by the $\theta\in\Q_v^\times$ with $2NG(\theta)$ a square, and
+the factor of \eqref{eq:pairOP} at $v$ is
+\begin{equation}\label{eq:Tv}
+T_v=(-Na'\theta,2d)_v.
+\end{equation}
+The chart misses finitely many points, and $D_c(\Q_v)$ is infinite, so every $v$ has points in the chart; $T_v$ does
+not depend on the point.
+
+\emph{Step 4: the places outside $2d$.} At $\infty$, $2d>0$. At odd $p\nmid Na'$, $T_p=\leg{2d}p^{v_p(\theta)}$ and
+$\leg{2d}p=\leg{2N}p$. If $v_p(\theta)>0$ then $G=a'^2(1+O(p))$, and if $v_p(\theta)<0$ then
+$G=N^2\theta^4(1+O(p))$; either way $2NG$ is a square only if $2N$ is a square modulo $p$. So if $\leg{2d}p=-1$ every
+local point has $v_p(\theta)=0$, and $T_p=1$ in both cases. At odd $p\mid a'$, $p\nmid N$: $N\equiv2R^2$, so $2N$ is a
+square and $T_p=1$. At $p\mid N$ with $k=v_p(N)$ even: $G\equiv a'^2(1-2\theta^2)\pmod{p^{2k}}$, and the number of
+$\theta\in\F_p^\times$ with $\leg{1-2\theta^2}p=+1$ (resp.\ $-1$) is $(p-3-2\leg2p)/2$ (resp.\
+$(p-1)/2$), since $p\equiv1\pmod4$ as $p\mid R^2+S^2$; both are positive as $p\ge5$; so there is a point with $\theta$ a unit, and since $p\nmid a'$ ($a'\equiv2R^2$),
+$v_p(Na'\theta)=k$ is even and $T_p=1$. This holds at $p\equiv5\pmod8$ with no condition on $\leg{2d}p$.
+
+\emph{Step 5: the place $2$.} Since $d\equiv N\equiv1\pmod8$ and $a'\equiv\pm1\pmod8$, $T_2=(\theta,2)_2$ for a unit
+$\theta$, which is $1$ if $\theta^2\equiv1\pmod{16}$ and $-1$ if $\theta^2\equiv9\pmod{16}$. Suppose $s=S$, with
+$S=2^\sigma S'$, $\sigma\ge2$, $S'$ odd; then $a'\equiv N\equiv R^2\pmod{16}$. Put $A_\theta=N\theta^2-a'$; as $\theta$
+runs over the units, $A_\theta$ runs over $8\Z_2$. Choose $A_\theta=2^{1+\sigma}A'$ with $A'$ odd. Then
+$G=2^{2+2\sigma}(A'^2+a'S'^2\theta^2)$ with $A'^2+a'S'^2\theta^2\equiv2\pmod8$; the residue of $\theta^2$ modulo $16$
+is fixed by $\sigma$, so $A'$ can be chosen with $A'^2+a'S'^2\theta^2\equiv2\pmod{16}$, and then $2NG$ is a square.
+Now $\theta^2=(A_\theta+a')/N\equiv1+A_\theta/R^2\pmod{16}$, which is $1$ if $8\mid S$ and $9$ if $S\equiv4\pmod8$.
+So $T_2=(-1)^{S/4}$. If $s=R$ the same argument with $A_\theta=N\theta^2+a'$ and the third form of $G$ gives
+$T_2=(-1)^{R/4}$. So $T_2=(-1)^{s/4}$.
+
+\emph{Step 6: the places $p\mid d$.} Here $p\equiv1\pmod8$ and $k=v_p(N)$ is odd; write $d=pd''$, $N=p^kN'$,
+$f=p^{(k-1)/2}f'$, so $N'=d''f'^2$. Choose a unit $\theta$ with $2\theta^2\equiv1\pmod p$ and adjust it modulo $p^2$ so
+that $1-2\theta^2$ has valuation $1$ and a chosen unit part; since $G\equiv a'^2(1-2\theta^2)\pmod{p^{2k}}$,
+$v_p(2NG)=k+1$ is even and its unit part can be made a square. At this point $-Na'\theta$ has odd valuation $k$ and
+$2d$ has valuation $1$, so, using $\leg2p=\leg{-1}p=1$,
+\[
+T_p=\leg{-N'a'\theta}{p}\leg{2d''}{p}=\leg{N'}p\leg{a'}p\leg\theta p\leg{d''}{p}=\leg\theta p=\qr2p,
+\]
+because $a'\equiv2R^2$, $\leg{N'}p=\leg{d''}p$, and $\leg\theta p\equiv(\theta^2)^{(p-1)/4}\equiv2^{-(p-1)/4}\equiv\qr2p$.
+
+\emph{Step 7: the product.} By Steps 4--6, $\prod_vT_v=(-1)^{s/4}\prod_{p\mid d}\qr2p$. The pair $(r,s)$ of the class is
+$\{R,S\}$ with $r$ odd, and by Step 7 of the proof of Theorem~\ref{thm:sign} and the proof of
+Theorem~\ref{thm:signE}, $(-1)^{s/4}=\prod_{p\equiv1\,(8)}\qr2p^{v_p(N)}\cdot(-1)^{\sum_{p\equiv5\,(8)}v_p(N)/2}$. The
+primes $p\equiv1\pmod8$ with $v_p(N)$ odd are those dividing $d$, so $\prod_vT_v=(-1)^{\sum_{p\equiv5\,(8)}v_p(N)/2}$.
+This is (2), given that $s'_0\in\Sel$.
+
+\emph{Step 8: the Selmer criterion.} The covering of $s'_0$ is $x-e_1=2dU^2$, $x-e_2=V^2$, $x-e_3=2dW^2$, that is
+\[
+V^2-2dU^2=2Na'R^2Z^2,\qquad U^2-W^2=a'f^2S^2Z^2.
+\]
+\emph{Only if.} Let $p\equiv5\pmod8$, $p^k\,\|\,N$ with $k\ge2$ even, and $\leg{2d}p=-1$. At a primitive point, $p\mid
+Z$ would give $V^2\equiv2dU^2$ and $U^2\equiv W^2$, so $U\equiv V\equiv W\equiv0$; so $p\nmid Z$, and we may take
+$Z=1$. The form $V^2-2dU^2$ is anisotropic modulo $p$ and its value has valuation $k$, so $v_p(U),v_p(V)\ge k/2$; the
+second equation, whose right-hand side has valuation $k$, then gives $v_p(W)\ge k/2$. With $U=p^{k/2}U_1$ and so on,
+$V_1^2-2dW_1^2=(V^2-2dW^2)/p^k=2a'N^2/p^k$ (the first equation plus $2d$ times the second gives $V^2-2dW^2=2a'N^2$) has valuation $k\ge2$, so $V_1\equiv W_1\equiv0$, and then $U_1^2\equiv
+a'f'^2S^2\equiv-2(R^2f')^2\pmod p$ with $f'=f/p^{k/2}$. But $\leg{-2}p=-1$.
+
+\emph{If.} We give a point at each place; all choices lift by Hensel's lemma. At $\infty$, $U$ large; at $p\nmid
+2Na'RS$, $s'_0$ is unramified. At $2$, if $S$ is even, then $a'\equiv1\pmod8$, odd $U$ makes $W^2\equiv U^2\pmod{16}$,
+and one of $U=1,3$ makes $V^2=2(dU^2+Na'R^2)$ equal to $4$ times a number $\equiv1\pmod8$; if $R=2^\mu R'$ is even,
+then $a'\equiv-1\pmod8$, and $U=2^\mu U'$ with $U'$ odd lets us make $dU'^2+Na'R'^2$ equal to $8$ times a number $\equiv1\pmod8$ (as $-Na'R'^2/d\equiv1\pmod8$), so that $V^2=2^{2\mu+1}(dU'^2+Na'R'^2)$ is a square, and $W^2=U^2-a'f^2S^2\equiv1\pmod8$. At $p\mid d$,
+with $N=p^kN'$ and $f=p^{(k-1)/2}f'$, $a'f'^2S^2\equiv-2(R^2f')^2$ is a square $\rho^2$ ($\leg{-2}p=1$), and
+$U=p^{(k-1)/2}\rho$, $W=0$ give $V^2=2a'N'^2p^{2k}$, a square as $2a'\equiv(2R)^2$. At $p\mid N$ with $k$ even,
+$\leg{2d}p=-1$ and $p\equiv1\pmod8$, write $N=p^kN'$ and $f=p^{k/2}f'$, so that $N'=df'^2$ and $f'$ is a unit; as at
+$p\mid d$, $a'f'^2S^2\equiv-2(R^2f')^2$ is the square of a unit $\rho_0$. Then $Z=1$, $W=0$, $U=p^{k/2}\rho_0$ satisfy
+the second equation, and the first gives $V^2=2dU^2+2Na'R^2=2p^ka'N'(S^2+R^2)=2a'N'^2p^{2k}$, a square as
+$2a'\equiv(2R)^2$. At an odd $p\nmid2d$ with $\leg{2d}p=1$ (this covers $p\mid N$ with $k$
+even and $\leg{2d}p=1$; $p\mid a'$, where $2N\equiv(2R)^2$; and $p\mid RS$ with $\leg2p=1$, where $N\equiv R^2$ or
+$S^2$), take $Z=1$ and $v_p(U)$ very negative: then $W^2=U^2(1-a'f^2S^2U^{-2})$ and
+$V^2=2dU^2(1+Na'R^2d^{-1}U^{-2})$ are squares. At $p\mid S$ with $\leg2p=-1$: $N\equiv a'\equiv R^2$ and $d\equiv
+(R/f)^2$, so for a unit $U$ the second equation gives $W^2\equiv U^2$ and the first $V^2\equiv2R^2\bigl((U/f)^2+R^4\bigr)$; there
+are $(p-\leg{-1}p)/2\ge1$ residues $x\ne0$ with $x^2+R^4$ a non-residue, and $U=fx$ makes $V^2$ a non-zero square. At
+$p\mid R$ with $\leg2p=-1$: $\leg{2d}p=-1$, so the norm form $V^2-2dU^2$ of the unramified extension represents
+$2Na'R^2$, of even valuation $2v_p(R)\ge2$, with $U\equiv V\equiv0$, and then $W^2=U^2-a'f^2S^2\equiv(fS^2)^2$ as
+$a'\equiv-S^2$. These points lift by Hensel's lemma. This proves (1).
+
+\emph{Step 9.} (3) follows from (2) by Corollary~\ref{cor:obstruction} for $R:S$, and Corollary~\ref{cor:partners}(1)
+for the odd partner.
+\end{proof}
+
+\subsection{The forced class is not a torsion class}
+
+\begin{proposition}\label{prop:torsion}
+Let $\{m:n,R:S\}$ be a partner class with $N$ not a square. On $E'$ of either member, $c$ is not the Kummer class of a
+torsion point. Hence if either member is an edge ratio of a magic square of squares, $E'(\Q)$ of that member has
+positive rank.
+\end{proposition}
+
+\begin{proof}
+Since $\delta$ is injective \cite[Prop.~X.1.4]{Sil09}, $T_i\in2E(\Q)$ if and only if $\delta(T_i)$ is trivial, that
+is, if and only if $e_i-e_j$ and $e_i-e_k$ are squares. On the odd member, in the model $Y^2=X(X-\alpha)(X-\gamma)$ of
+Theorem~\ref{thm:sign} with $\alpha=-N\nu m^2$, $\gamma=N\nu n^2$, this would need $N\nu$ and $-N\nu$ to be squares
+($T_1$), or $-N\nu$ and $-2\nu$ ($T_2$), or $N\nu$ and $2\nu$ ($T_3$); the last two make $2N$ a square, impossible as $N$
+is odd. On the OP member it would need $2Na'$ and $-2Na'$, or $-2Na'$ and $-2a'$, or $2Na'$ and $2a'$ to be squares; the
+last two make $N$ a square. So no $T_i$ is in $2E'(\Q)$, and $E'(\Q)$ has no point of order $4$. Hence the $2$-primary
+torsion of $E'(\Q)$ is $E'[2]$; a torsion point $P$ of odd order $k$ is $2\cdot\bigl(\tfrac{k+1}2P\bigr)\in2E'(\Q)$; so the
+image of the torsion subgroup under $\delta$ is $\delta(E'[2])$. On the odd member $\delta(T_1),\delta(T_2),\delta(T_3)$ are
+$(-1,N\nu,-N\nu)$, $(-N\nu,2N,-2\nu)$, $(N\nu,2\nu,2N)$ modulo squares; on the OP member they are $(-1,2Na',-2Na')$,
+$(-2Na',N,-2a')$, $(2Na',2a',N)$. The class $c$ is $(1,d,d)$, respectively $(1,2d,2d)$, with $d>1$, so $c\ne1$. If some
+$\delta(T_i)$ had first coordinate $1$, then $i\ne1$, and in one of the coordinates where $c$ has $d$ (resp.\ $2d$) it
+has $2N\equiv2d$ (resp.\ $N\equiv d$) modulo squares, which differs from $d$ (resp.\ $2d$) by the non-square $2$. So
+$c\notin\delta(E'[2])$. The last sentence follows from
+Lemma~\ref{lem:D}.
+\end{proof}
+
+\section{A positive proportion of admissible partner classes}\label{sec:count}
+
+\subsection{Classes as ideals}
+A partner class is determined by $\pi=r+is$ with $r$ odd, $s$ even, $r,s>0$, $\gcd(r,s)=1$ (\S\ref{sec:forms}), and
+$N=r^2+s^2=\Nm(\pi)$. An ideal of $\Z[i]$ is \emph{primitive} if it is divisible by no rational integer $>1$.
+
+\begin{lemma}\label{lem:ideals}
+$\pi\mapsto\{(\pi),(\bar\pi)\}$ is a bijection from partner classes to pairs $\{\fa,\bar\fa\}$ of ideals of $\Z[i]$
+that are coprime to $(1+i)$, primitive, and different from $(1)$; and $\fa\ne\bar\fa$ for such $\fa$.
+\end{lemma}
+
+\begin{proof}
+An ideal coprime to $1+i$ has the four generators $\pm\pi,\pm i\pi$; exactly two of them, $\pm\pi$, have odd real part,
+and exactly one of these has $r>0$. Conjugation changes the sign of $s$, so the pair $\{\fa,\bar\fa\}$ fixes $s>0$
+($s=0$ only for $\fa=(1)$, as $\fa$ is primitive), and $\fa=\bar\fa$ would force $s=0$. Primitivity of $\fa$ is
+$\gcd(r,s)=1$.
+\end{proof}
+
+For such an ideal we write $\pi_\fa=r+is$ for a generator with odd real part; it is defined up to sign. All the
+functions of $\pi_\fa$ used below are unchanged by $\pi\mapsto-\pi$ and by $\pi\mapsto\bar\pi$.
+
+For $q\in\cQ$ and $\pi=r+is$ with $r$ odd and $s$ even, let $\Phi_q(\pi)=1$ if $q\mid r-s$ or $(r+s)/(r-s)\bmod
+q\notin C_q$, and $\Phi_q(\pi)=0$ otherwise. Since $C_q$ is invariant under $x\mapsto-x$ and $x\mapsto1/x$, $\Phi_q$ is
+a function of $\pi\bmod q$, unchanged by $\pi\mapsto-\pi$ and $\pi\mapsto\bar\pi$, and the odd member
+$(r+|s|):|r-|s||$ of the class of $\fa$ passes the test (T1) at $q$ exactly when $\Phi_q(\pi_\fa)=1$. Put
+$\Phi=\prod_{q\in\cQ}\Phi_q$.
+
+\begin{lemma}\label{lem:admissible}
+The class of $\fa$ is admissible if and only if
+\begin{itemize}
+\item[(S)] every prime $p\mid N$ is $\equiv1\pmod8$, or is $\equiv5\pmod8$ and divides $N$ to an even power,
+\item[(C)] $\Phi(\pi_\fa)=1$, and $N$ is not a square,
+\end{itemize}
+with $N=\Nm\fa$. Under \textup{(S)}, $N\equiv1\pmod8$ and $4\mid s$.
+\end{lemma}
+
+\begin{proof}
+(T3) is (S), as primes $\equiv3\pmod4$ do not divide $N$. Under (S), $N\equiv1\pmod8$ (each $p^2$ with $p\equiv5\pmod
+8$ is $\equiv1\pmod8$), hence $4\mid s$, and then (T2) holds by the proof of Lemma~\ref{lem:bothmembers}. (T1) is
+$\Phi(\pi_\fa)=1$, by Lemma~\ref{lem:bothmembers} for either member.
+\end{proof}
+
+Let $(\mathrm{S_F})$ be the stronger condition that every prime $p\mid N$ is $\equiv1\pmod8$. Let $T(X)$ be the number of
+admissible classes with $N\le X$, and for a set $K$ of classes let $T_K(X)$ count those in $K$. Write $S=S(N)=\{p\equiv5
+\pmod8:p\mid N\}$, $e_p=v_p(N)$, and $d$ for the squarefree part of $N$. We use the sets of admissible classes
+\begin{align*}
+K_B&=\bigl\{(\mathrm{S_F})\text{ holds and }s\equiv4\pmod8\bigr\},\\
+K_{B'}&=\Bigl\{S\ne\emptyset,\ \leg dp=1\text{ for all }p\in S,\ (-1)^{s/4+\sum_{p\in S}e_p/2}=-1\Bigr\},\\
+K_{OP}&=\Bigl\{S\ne\emptyset,\ \leg dp=-1\text{ for all }p\in S,\ (-1)^{\sum_{p\in S}e_p/2}=-1\Bigr\}.
+\end{align*}
+By Corollaries~\ref{cor:excl} and~\ref{cor:partner} and Theorems~\ref{thm:signE} and~\ref{thm:OP}, no member of a class
+in $K_B\cup K_{B'}\cup K_{OP}$ is an edge ratio of a magic square of squares. The three sets are disjoint.
+
+\subsection{The sign}\label{sec:lambda}
+For $\pi=u+iv$ with $u$ odd and $4\mid v$ put $\lambda(\pi)=(-1)^{v/4}$. It depends only on $\pi\bmod 8$, is unchanged
+by $\pi\mapsto\pm\bar\pi$, and is multiplicative by \eqref{eq:additive}. On the set
+\[
+R_K=\{u+iv\in\Z[i]/2^K:\ u\text{ odd},\ v\equiv0\pmod4\}\qquad(K\ge3),
+\]
+which is a subgroup of $(\Z[i]/2^K)^\times$ (by the computation before \eqref{eq:additive}), $\lambda$ is a
+non-trivial character: $\lambda(1+4i)=-1$. If $\pi_\fp=A+iB$ is a Gaussian prime of norm $p\equiv5\pmod8$ with $A$
+odd, then $B\equiv2\pmod4$, $\pi_\fp^2$ has odd real part and imaginary part $2AB\equiv4\pmod8$, so
+$\lambda(\pi_\fp^{2k})=(-1)^k$.
+
+\subsection{The analytic input}
+Let $g_A$ (resp.\ $g_F$) be the indicator function, on non-zero ideals of $\Z[i]$, of being coprime to $1+i$,
+primitive, and satisfying (S) (resp.\ $(\mathrm{S_F})$) for $N=\Nm\fa$. Put $S_g(X)=\sum_{\Nm\fa\le X}g(\fa)$.
+
+Let $\mathfrak m$ be a positive integer with $8\mid\mathfrak m$. Since $\Z[i]$ is a principal ideal domain with unit
+group $\mu_4$, the ray class group modulo $\mathfrak m$ is $\Cl_{\mathfrak m}=(\Z[i]/\mathfrak m)^\times/\mu_4$, the
+class of an ideal $\fa$ coprime to $\mathfrak m$ being that of any generator. Let $H_8\subset\Cl_{\mathfrak m}$ be the
+subgroup of classes of norm $\equiv1\pmod8$ (well defined, as units have norm $1$); it has index $2$, and we write
+$\chi_8$ for the non-trivial character of $\Cl_{\mathfrak m}/H_8$, so that $\chi_8(\fa)=\leg2{\Nm\fa}$. Characters
+$\psi$ of $\Cl_{\mathfrak m}$ are extended by $0$ to ideals not coprime to $\mathfrak m$; $\psi_0$ is the principal one.
+Put $S_g(X;\psi)=\sum_{\Nm\fa\le X}g(\fa)\psi(\fa)$.
+
+We quote a Selberg--Delange lemma. Following \cite[Defs.~2.1, 2.6 and 2.7]{LM24}, a multiplicative function
+$\rho:\mathbf N\to\mathbf C$ is \emph{frobenian} if (a) there are a finite Galois extension $L/\Q$ with group $\Gamma$,
+a finite set $\Sigma$ of primes containing those that ramify in $L$, and a class function $\varphi$ on $\Gamma$ with
+$\rho(p)=\varphi(\Frob_p)$ for $p\notin\Sigma$; (b) $|\rho(n)|\ll_\varepsilon n^\varepsilon$ for every
+$\varepsilon>0$; and (c) there is $H$ with $|\rho(p^k)|\le H^k$ for all primes $p$ and $k\ge1$. Its \emph{mean} is
+$m(\rho)=|\Gamma|^{-1}\sum_{\gamma\in\Gamma}\varphi(\gamma)$.
+
+\begin{theorem}[{Loughran--Matthiesen \cite[Lemma~2.8]{LM24}}]\label{thm:LM}
+Let $\rho$ be a frobenian multiplicative function with mean $m=m(\rho)$. Then, for $x\ge2$,
+\[
+\sum_{n\le x}\rho(n)=c_\rho\,x(\log x)^{m-1}+O\bigl(x(\log x)^{\operatorname{Re}m-2}\bigr),
+\]
+where $c_\rho$ is the product of a factor depending only on $m$ and the convergent Euler product
+$\prod_p\bigl(\sum_{k\ge0}\rho(p^k)p^{-k}\bigr)(1-1/p)^m$. If $\rho$ is real-valued and non-negative and $m\ne0$, then
+$c_\rho>0$.
+\end{theorem}
+
+\begin{lemma}\label{lem:LMapp}
+Let $8\mid\mathfrak m$, $g\in\{g_A,g_F\}$, and let $\psi$ be a character of $\Cl_{\mathfrak m}$.
+\begin{enumerate}
+\item If $\psi\in\{\psi_0,\chi_8\}$, then $S_g(X;\psi)=S_g(X;\psi_0)=(C_{g,\mathfrak m}+o(1))X/\sqrt{\log X}$ with
+$C_{g,\mathfrak m}>0$.
+\item Otherwise $S_g(X;\psi)\ll X/\log X$.
+\item Let $C_g=C_{g,8}$, so that $S_g(X)=(C_g+o(1))X/\sqrt{\log X}$. Then $C_{g,\mathfrak m}=C_g\prod_{p\mid\mathfrak
+m,\,p\text{ odd}}\epsilon_p(g)^{-1}$, where $\epsilon_p(g)=\sum_{k\ge0}p^{-k}\#\{\fa:g(\fa)=1,\ \Nm\fa=p^k\}$; thus
+$\epsilon_q(g)=(q+1)/(q-1)$ for $q\equiv1\pmod8$, $\epsilon_q(g)=1$ for $q\equiv3\pmod4$ and for $q\equiv5\pmod8$ when
+$g=g_F$, and $\epsilon_p(g_A)=(p^2+1)/(p^2-1)$ for $p\equiv5\pmod8$. In particular
+$C_{g_A}/C_{g_F}=\prod_{p\equiv5\,(8)}(p^2+1)/(p^2-1)$.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Put $\rho_\psi(n)=\sum_{\Nm\fa=n}g(\fa)\psi(\fa)$, so that $S_g(X;\psi)=\sum_{n\le X}\rho_\psi(n)$. It is multiplicative,
+by unique factorisation of ideals and because $g$ and $\psi$ are multiplicative on coprime ideals. We check the
+conditions of the definition. (b) and (c): $|\rho_\psi(n)|$ is at most the number of ideals of norm $n$, which is at
+most the number $\tau(n)$ of divisors of $n$, and $|\rho_\psi(p^k)|\le k+1\le2^k$. (a): let $L_{\mathfrak m}$ be the
+ray class field of $\Q(i)$ modulo $\mathfrak m$, so that the Artin map identifies $\operatorname{Gal}(L_{\mathfrak
+m}/\Q(i))$ with $\Cl_{\mathfrak m}$; since $\mathfrak m$ is a rational integer, complex conjugation preserves the
+modulus, and $L_{\mathfrak m}/\Q$ is Galois, with group $\Gamma$. Let $\Sigma$ be the set of primes dividing $\mathfrak
+m$. For $\gamma\in\operatorname{Gal}(L_{\mathfrak m}/\Q(i))$ whose image in $\Cl_{\mathfrak m}$ lies in $H_8$ put
+$\varphi(\gamma)=\psi(\gamma)+\psi(\sigma\gamma\sigma^{-1})$, with $\sigma$ a lift of complex conjugation, and put
+$\varphi(\gamma)=0$ for all other $\gamma\in\Gamma$. This is a class function: conjugation by an element of the
+abelian group $\operatorname{Gal}(L_{\mathfrak m}/\Q(i))$ fixes $\gamma$, and conjugation by $\sigma$ acts on
+$\Cl_{\mathfrak m}$ as complex conjugation, which preserves $H_8$ (a class and its conjugate have the same norm) and
+exchanges the two terms of $\varphi(\gamma)$, because $\sigma^2\in\operatorname{Gal}(L_{\mathfrak m}/\Q(i))$ commutes
+with $\gamma$. For $p\notin\Sigma$: if $p\equiv3\pmod4$
+there is no primitive ideal of norm $p$ and $\Frob_p\notin\operatorname{Gal}(L_{\mathfrak m}/\Q(i))$; if
+$p\equiv5\pmod8$ the ideals of norm $p$ are excluded by (S) and $(\mathrm{S_F})$, and their classes are not in $H_8$; if
+$p\equiv1\pmod8$, $p=\fp\bar\fp$, the Frobenius class of $p$ consists of the Artin symbols of $\fp$ and $\bar\fp$, which
+lie in $H_8$. In every case $\rho_\psi(p)=\varphi(\Frob_p)$. So $\rho_\psi$ is frobenian, and its mean is
+\[
+m(\rho_\psi)=\frac1{2|\Cl_{\mathfrak m}|}\sum_{x\in H_8}\bigl(\psi(x)+\psi(\bar x)\bigr)
+=\frac12\cdot\mathbf 1[\psi|_{H_8}=1]=\frac12\cdot\mathbf 1[\psi\in\{\psi_0,\chi_8\}],
+\]
+since $H_8$ has index $2$ and is stable under conjugation. Theorem~\ref{thm:LM} gives (2), and gives (1) for
+$\psi_0$, with $C_{g,\mathfrak m}>0$ as $\rho_{\psi_0}\ge0$. Every $\fa$ with $g(\fa)=1$ has $\Nm\fa\equiv1\pmod8$
+(Lemma~\ref{lem:admissible}), so $\chi_8(\fa)=\psi_0(\fa)$ on the support and $S_g(X;\chi_8)=S_g(X;\psi_0)$. (3): the
+Euler products of $\rho_{\psi_0}$ for $\mathfrak m$ and for $8$ differ only at the odd primes dividing $\mathfrak m$,
+where the first has factor $1$ and the second $\epsilon_p(g)$, and the mean is the same, so the factor depending only
+on $m$ cancels. The values of $\epsilon_p$ follow from the list of primitive ideals of norm $p^k$: two for every $k\ge1$
+if $p\equiv1\pmod8$; none if $p\equiv3\pmod4$; for $p\equiv5\pmod8$, two if $k$ is even and none if $k$ is odd under
+(S), and none under $(\mathrm{S_F})$; and $1+2\sum_{k\ge1}p^{-k}=(p+1)/(p-1)$, $1+2\sum_{k\ge1}p^{-2k}=(p^2+1)/(p^2-1)$.
+The Euler products of $g_A$ and $g_F$ for $\mathfrak m=8$ differ only at $p\equiv5\pmod8$, and the ratio of the factors
+there is absolutely convergent, which gives the last statement.
+\end{proof}
+
+\subsection{The congruence conditions}
+
+\begin{lemma}\label{lem:cong}
+Let $K\ge3$, let $P_0$ be a finite set of primes $\equiv5\pmod8$, $p_0=\prod_{p\in P_0}p$ ($p_0=1$ if $P_0=\emptyset$), and
+$\mathfrak m=2^Kp_0\prod_{q\in\cQ}q$. Let $\Psi_2:\Z[i]/2^K\to\mathbf C$, $\Psi_5:\Z[i]/p_0\to\mathbf C$ and
+$\Phi'_q:\Z[i]/q\to\mathbf C$ $(q\in\cQ)$ be functions of absolute value at most $1$, and put
+$\Psi(\pi)=\Psi_2(\pi)\Psi_5(\pi)\prod_{q\in\cQ}\Phi'_q(\pi)$ for $\pi\in\Z[i]$. Assume $\Psi(-\pi)=\Psi(\pi)$. Let
+$g=g_F$ if $P_0\ne\emptyset$, and $g\in\{g_A,g_F\}$ if $P_0=\emptyset$. Then, as $X\to\infty$,
+\[
+\sum_{\Nm\fa\le X}g(\fa)\Psi(\pi_\fa)=\Bigl(\langle\Psi_2\rangle\,\langle\Psi_5\rangle\prod_{q\in\cQ}\delta_q(\Phi'_q)+o(1)\Bigr)S_g(X),
+\]
+where $\langle\Psi_2\rangle$ is the average of $\Psi_2$ over $R_K$, $\langle\Psi_5\rangle$ is the average of $\Psi_5$
+over $(\Z[i]/p_0)^\times$, and $\delta_q(\Phi'_q)$ is the average of $\Phi'_q$ over the non-zero elements of $\Z[i]/q$.
+\end{lemma}
+
+Note that $\Psi_2$ and the $\Phi'_q$ need not be invariant under $\pi\mapsto-\pi$ one by one; only $\Psi$ is.
+
+\begin{proof}
+\emph{(a) Functions on $\Cl_{\mathfrak m}$.} Let $O\subset(\Z[i]/\mathfrak m)^\times$ be the set of residues with odd
+real part (meaningful as $2\mid\mathfrak m$). A unit modulo $2$ has exactly one of its real and imaginary parts odd,
+and multiplication by $i$ exchanges them; so each $\mu_4$-orbit in $(\Z[i]/\mathfrak m)^\times$ meets $O$ in a pair
+$\{x,-x\}$. Hence there is a function $F$ on $\Cl_{\mathfrak m}$ with $F([\fa])=\Psi(\pi_\fa)$ for every $\fa$ coprime
+to $\mathfrak m$ and prime to $1+i$. Let $R_{\mathfrak m}\subset O$ be the set of residues with norm $\equiv1\pmod8$.
+By the Chinese remainder theorem the conditions ``odd real part'' and ``norm $\equiv1\pmod8$'' concern only the
+component modulo $2^K$, where together they say $u$ odd and $4\mid v$; so
+\[
+R_{\mathfrak m}=R_K\times(\Z[i]/p_0)^\times\times\prod_{q\in\cQ}(\Z[i]/q)^\times,
+\]
+a product set. The map $R_{\mathfrak m}\to H_8$ is two-to-one with fibres $\{x,-x\}$, and $\Psi$ is even, so the
+average of $F$ over $H_8$ is the average of $\Psi$ over $R_{\mathfrak m}$, which is the product of the averages of the
+factors over the factors of $R_{\mathfrak m}$.
+
+\emph{(b) Ideals coprime to $\mathfrak m$.} Expanding $F=\sum_\psi\hat F(\psi)\psi$ over the characters of
+$\Cl_{\mathfrak m}$, with $|\hat F(\psi)|\le1$, Lemma~\ref{lem:LMapp} gives, for any function $\Psi$ as in the
+statement,
+\begin{equation}\label{eq:coprimesum}
+\sum_{\substack{\Nm\fa\le Y\\ (\fa,\mathfrak m)=1}}g(\fa)\Psi(\pi_\fa)=\bigl(\hat F(\psi_0)+\hat F(\chi_8)\bigr)S_g(Y;\psi_0)
++O\Bigl(|\Cl_{\mathfrak m}|\frac{Y}{\log Y}\Bigr),
+\end{equation}
+and $\hat F(\psi_0)+\hat F(\chi_8)=|\Cl_{\mathfrak m}|^{-1}\sum_xF(x)(1+\chi_8(x))$ is the average of $F$ over $H_8$.
+
+\emph{(c) The primes of $\cQ$.} Let $\cQ_1=\{q\in\cQ:q\equiv1\pmod8\}$; every other $q\in\cQ$ is $\equiv7\pmod8$, so it
+is inert in $\Z[i]$ and divides no primitive ideal. No prime of $P_0$ divides an ideal in the support of $g$ ($g=g_F$
+when $P_0\ne\emptyset$). For $q\in\cQ_1$ write $q=\fq_q\bar\fq_q$. A primitive ideal is divisible by at most one of
+$\fq_q,\bar\fq_q$, so every $\fa$ with $g(\fa)=1$ factors uniquely as $\fa=\fb\fa'$ with $\fa'$ coprime to $\mathfrak
+m$ and $\fb=\prod_{q\in\cQ_1}\fb_q$, $\fb_q\in\{(1)\}\cup\{\fq_q^j,\bar\fq_q^j:j\ge1\}$; conversely, for such $\fb$ and
+$\fa'$ coprime to $\mathfrak m$, $g(\fb\fa')=g(\fa')$. Moreover $\pi_{\fb\fa'}=\pm\pi_\fb\pi_{\fa'}$, as a product of
+two elements with odd real part and even imaginary part has odd real part. So
+\[
+\sum_{\Nm\fa\le X}g(\fa)\Psi(\pi_\fa)=\sum_\fb\ \sum_{\substack{\Nm\fa'\le X/\Nm\fb\\ (\fa',\mathfrak m)=1}}
+g(\fa')\Psi_\fb(\pi_{\fa'}),\qquad \Psi_\fb(\pi)=\Psi(\pi_\fb\pi).
+\]
+Each $\Psi_\fb$ is even and of the form of the statement, with factors $\Psi_2(\pi_\fb\,\cdot)$,
+$\Psi_5(\pi_\fb\,\cdot)$ and $\Phi'_q(\pi_\fb\,\cdot)$. Since $\pi_\fb$ has odd real part and norm $\equiv1\pmod8$,
+its residue modulo $2^K$ lies in the group $R_K$; it is a unit modulo $p_0$; and modulo $q$ the factors $\pi_{\fb_{q'}}$
+with $q'\ne q$ are units. So, by (a), the average of the function on $\Cl_{\mathfrak m}$ attached to $\Psi_\fb$ over $H_8$
+is
+\[
+\langle\Psi_2\rangle\,\langle\Psi_5\rangle\prod_{q\in\cQ}a_q(\fb_q),
+\]
+where $a_q(\fb_q)$ is the average of $x\mapsto\Phi'_q(\pi_{\fb_q}x)$ over $(\Z[i]/q)^\times$.
+
+\emph{(d) Truncation.} Fix $j_0\ge1$. The ideals $\fa$ with $\Nm\fa\le X$, $g(\fa)=1$ and $\fq_q^{j_0+1}\mid\fa$ for some
+$q\in\cQ_1$ (or the same with $\bar\fq_q$) are of the form $\fq_q^{j_0+1}\fa''$ with $g(\fa'')=1$, so they number at
+most $2\sum_{q\in\cQ_1}S_g(X/q^{j_0+1})\le4\sum_qq^{-j_0-1}S_g(X)$ for $X$ large, by Lemma~\ref{lem:LMapp}(1). Call this
+bound $\varepsilon(j_0)S_g(X)$; $\varepsilon(j_0)\to0$ as $j_0\to\infty$. For each of the finitely many remaining $\fb$
+(all exponents at most $j_0$), \eqref{eq:coprimesum} with $Y=X/\Nm\fb$ and Lemma~\ref{lem:LMapp}(1),(3) give
+\[
+\sum_{\fa'}g(\fa')\Psi_\fb(\pi_{\fa'})=\Bigl(\langle\Psi_2\rangle\langle\Psi_5\rangle\prod_qa_q(\fb_q)\cdot
+\frac{1}{\Nm\fb}\prod_{q\in\cQ_1}\frac{q-1}{q+1}+o(1)\Bigr)S_g(X),
+\]
+since $C_{g,\mathfrak m}/C_g=\prod_{q\in\cQ_1}(q-1)/(q+1)$ (the primes of $P_0$ and those $\equiv7\pmod8$ contribute
+$\epsilon_p(g)=1$). Summing over $\fb$, the sum of the lemma is
+\begin{multline*}
+\Bigl(\langle\Psi_2\rangle\langle\Psi_5\rangle\prod_{q\in\cQ\smallsetminus\cQ_1}a_q(1)\prod_{q\in\cQ_1}
+\frac{q-1}{q+1}\Bigl(a_q(1)+\sum_{j=1}^{j_0}q^{-j}\bigl(a_q(\fq_q^j)+a_q(\bar\fq_q^j)\bigr)\Bigr)\\
++o(1)+O(\varepsilon(j_0))\Bigr)S_g(X).
+\end{multline*}
+
+\emph{(e) The local factors.} For $q\equiv7\pmod8$, $\Z[i]/q$ is a field and $a_q(1)=\delta_q(\Phi'_q)$. For
+$q\in\cQ_1$, identify $\Z[i]/q$ with $\F_q\times\F_q$ by reduction modulo $\fq_q$ and $\bar\fq_q$. For $j\ge1$,
+$\pi_{\fq_q^j}\equiv(0,y_0)$ with $y_0\ne0$, so as $x$ runs over the units, $\pi_{\fq_q^j}x$ runs uniformly over the
+$q-1$ elements $(0,y)$, $y\ne0$, whatever $j$; similarly for $\bar\fq_q^j$. Let $A_0,A_1,A_2$ be the averages of
+$\Phi'_q$ over the $(q-1)^2$ units, the $q-1$ elements $(0,y)$ and the $q-1$ elements $(x,0)$. Then the factor at $q$
+tends, as $j_0\to\infty$, to
+\[
+\frac{q-1}{q+1}\Bigl(A_0+\frac{A_1+A_2}{q-1}\Bigr)=\frac{(q-1)^2A_0+(q-1)A_1+(q-1)A_2}{q^2-1}=\delta_q(\Phi'_q),
+\]
+with an error $O(q^{-j_0})$. Letting $X\to\infty$ and then $j_0\to\infty$ proves the lemma.
+\end{proof}
+
+\subsection{The theorems}
+The condition (C) is of the form of Lemma~\ref{lem:cong} with $\Psi_2=1$, $P_0=\emptyset$ and $\Phi'_q=\Phi_q$. Put
+$\delta_{\cQ}=\prod_{q\in\cQ}\delta_q(\Phi_q)$. It is positive: $\Phi_q\ge0$, and $\Phi_q(1)=1$, since $\pi\equiv1\pmod
+q$ gives the ratio $1$, which is in no $C_q$. The ideals with $\Nm\fa$ a square and $\Nm\fa\le X$ number at most
+$\sum_{k\le\sqrt X}\tau(k^2)\ll X^{1/2+\varepsilon}$, so they do not matter.
+
+\begin{theorem}\label{thm:KB}
+As $X\to\infty$,
+\[
+\frac{T_{K_B}(X)}{T(X)}\longrightarrow\kappa_B=\frac12\prod_{p\equiv5\,(8)}\frac{p^2-1}{p^2+1}=0.45331\ldots
+\]
+\end{theorem}
+
+\begin{proof}
+By Lemmas~\ref{lem:ideals} and~\ref{lem:admissible}, $T(X)$ is half the number of ideals $\fa$ with $\Nm\fa\le X$,
+$g_A(\fa)=1$, $\Phi(\pi_\fa)=1$ and $\Nm\fa$ not a square; by Lemma~\ref{lem:cong} with $g=g_A$,
+$T(X)=(\tfrac12\delta_{\cQ}+o(1))S_{g_A}(X)$. Likewise $T_{K_B}(X)$ is half the number of $\fa$ with $g_F(\fa)=1$ and
+$\Phi(\pi_\fa)\cdot\frac12(1-\lambda(\pi_\fa))=1$, $\Nm\fa\le X$ not a square. Lemma~\ref{lem:cong} with $g=g_F$,
+$K=3$ and $\Psi_2=\frac12(1-\lambda)$, whose average over $R_3$ is $\frac12$ as $\lambda$ is a non-trivial character of
+$R_3$, gives $T_{K_B}(X)=(\frac14\delta_{\cQ}+o(1))S_{g_F}(X)$. The ratio tends to $\frac12C_{g_F}/C_{g_A}$, which is
+$\kappa_B$ by Lemma~\ref{lem:LMapp}(3).
+\end{proof}
+
+\begin{theorem}\label{thm:KBOP}
+With $\Pi_1,\Pi_2$ as in Theorem~D, as $X\to\infty$,
+\begin{gather*}
+\frac{T_{K_B\cup K_{B'}}(X)}{T(X)}\longrightarrow\kappa_{B'}=\tfrac12\Pi_1=0.47647\ldots,\\
+\frac{T_{K_{OP}}(X)}{T(X)}\longrightarrow\kappa_{OP}=\tfrac12(\Pi_1-\Pi_2)=0.04449\ldots,
+\end{gather*}
+so the share of $K_B\cup K_{B'}\cup K_{OP}$ tends to $\kappa=\kappa_{B'}+\kappa_{OP}=0.52097\ldots$
+\end{theorem}
+
+\begin{proof}
+\emph{The $5$-part.} Every $\fa$ with $g_A(\fa)=1$ factors uniquely as $\fa=\fb\fa'$, where $\fb$, the $5$-part, is a
+product of ideals $\fp^{2k}$ or $\bar\fp^{2k}$ ($k\ge1$) over primes $p\equiv5\pmod8$, at most one of $\fp,\bar\fp$ for
+each $p$, and $g_F(\fa')=1$; conversely every such product has $g_A=1$. Let $S_\fb$ be the set of primes below $\fb$,
+$e_p=v_p(\Nm\fb)$, and $P=\Nm\fb=\prod_{p\in S_\fb}p^{e_p}$. Then $\pi_\fa=\pm\pi_\fb\pi_{\fa'}$, and:
+\begin{itemize}
+\item $\lambda(\pi_\fa)=\lambda(\pi_\fb)\lambda(\pi_{\fa'})$ with $\lambda(\pi_\fb)=(-1)^{\sum_pe_p/2}$ (\S\ref{sec:lambda}), so
+$(-1)^{s/4+\sum e_p/2}=\lambda(\pi_{\fa'})$;
+\item the squarefree part $d$ of $N=P\Nm\fa'$ is that of $\Nm\fa'$, and for $p\in S_\fb$, $\leg dp=\chi_p(\pi_{\fa'})$
+with $\chi_p(\pi)=\leg{\Nm\pi}p$, a function of $\pi\bmod p$;
+\item $\Phi(\pi_\fa)=\Phi(\pi_\fb\pi_{\fa'})$.
+\end{itemize}
+So, for a fixed $\fb\ne(1)$, the class of $\fa=\fb\fa'$ lies in $K_{B'}$ exactly when $\Phi(\pi_\fb\pi_{\fa'})=1$,
+$\chi_p(\pi_{\fa'})=1$ for all $p\in S_\fb$ and $\lambda(\pi_{\fa'})=-1$, and in $K_{OP}$ exactly when
+$\Phi(\pi_\fb\pi_{\fa'})=1$, $\chi_p(\pi_{\fa'})=-1$ for all $p\in S_\fb$ and $\sum e_p/2$ is odd (in both cases with
+$\Nm\fa$ not a square). For $\fb=(1)$ the class lies in $K_B$ exactly when $\Phi(\pi_{\fa'})=1$ and
+$\lambda(\pi_{\fa'})=-1$.
+
+\emph{Fixed $\fb$.} Apply Lemma~\ref{lem:cong} to the sum over $\fa'$ with $g=g_F$, $K=3$, $P_0=S_\fb$,
+$\Phi'_q=\Phi_q(\pi_\fb\,\cdot)$, $\Psi_2=\frac12(1-\lambda)$ or $1$, and
+$\Psi_5=\prod_{p\in S_\fb}\frac12(1\pm\chi_p)$. The function is even. Since $\pi_\fb$ is a unit modulo every $q\in\cQ$,
+$\delta_q(\Phi_q(\pi_\fb\,\cdot))=\delta_q(\Phi_q)$. The norm map $(\Z[i]/p)^\times\to\F_p^\times$ is onto, so
+$\chi_p$ takes each value $\pm1$ on half of $(\Z[i]/p)^\times$, and by the Chinese remainder theorem
+$\langle\Psi_5\rangle=2^{-|S_\fb|}$. So the number of classes with $5$-part $\fb$ or $\bar\fb$ and $N\le X$ is
+$(\frac12w(\fb)\delta_{\cQ}+o(1))S_{g_F}(X/P)$, with $w(\fb)=\frac12\cdot2^{-|S_\fb|}$ for $K_{B'}$ (or $K_B$ when
+$\fb=(1)$), and $w(\fb)=2^{-|S_\fb|}\cdot\mathbf 1[\sum e_p/2\text{ odd}]$ for $K_{OP}$. By Lemma~\ref{lem:LMapp},
+$S_{g_F}(X/P)\sim P^{-1}S_{g_F}(X)$.
+
+\emph{The tail.} The classes whose $5$-part has $P>Y$ number at most
+\begin{align*}
+\sum_{P>Y}2^{\omega(P)}S_{g_F}(X/P)&\ll\frac{X}{\sqrt{\log X}}\sum_{Y<P\le\sqrt X}\frac{2^{\omega(P)}}P
++X\sum_{P>\sqrt X}\frac{2^{\omega(P)}}P\\
+&\ll\frac{X}{\sqrt{\log X}}\,Y^{-1/2+\varepsilon}+X^{3/4+\varepsilon},
+\end{align*}
+where $P$ runs over the squarefull numbers (there are $2^{\omega(P)}$ choices of sides), using $S_{g_F}(Z)\ll
+Z/\sqrt{\log Z}$ for $Z\ge\sqrt X$, $S_{g_F}(Z)\ll Z$ for all $Z\ge1$, and $\sum_{P>Z}2^{\omega(P)}/P\ll
+Z^{-1/2+\varepsilon}$ for squarefull $P$. The last bound holds because every squarefull number is $a^2b^3$, so those
+up to $t$ number at most $\sum_b(t/b^3)^{1/2}\ll t^{1/2}$, and $2^{\omega(P)}\ll_\varepsilon P^\varepsilon$; partial
+summation then gives it. Relative to $T(X)\asymp X/\sqrt{\log X}$ this tends to $0$ as $X\to\infty$ and then
+$Y\to\infty$. So the limits may be computed $\fb$ by $\fb$ and summed.
+
+\emph{The sums.} Group the $5$-parts by $S_\fb$ and the exponents $e_p=2k_p$; each comes with two choices of side at
+each $p$, so it has weight $\prod_{p\in S_\fb}2p^{-2k_p}$ relative to $S_{g_F}(X)$. Put
+\[
+A=\prod_{p\equiv5\,(8)}\Bigl(1+\sum_{k\ge1}p^{-2k}\Bigr)=\prod\frac{p^2}{p^2-1},\qquad
+B=\prod_{p\equiv5\,(8)}\frac{p^2+1}{p^2-1}=\frac{C_{g_A}}{C_{g_F}},
+\]
+and note $\prod_p\bigl(1+\sum_{k\ge1}(-1)^kp^{-2k}\bigr)=\prod_p\bigl(1-\frac1{p^2+1}\bigr)=\Pi_1$. For $K_B\cup K_{B'}$
+the total weight is $\frac12\prod_p(1+\sum_k2p^{-2k}\cdot\frac12)=\frac12A$, and dividing by $T(X)\sim\frac12\delta_{\cQ}
+BS_{g_F}(X)$ gives $\kappa_{B'}=\frac12A/B=\frac12\Pi_1$. For $K_{OP}$ the total weight is
+$\sum_\fb2^{-|S_\fb|}\mathbf 1[\sum k_p\text{ odd}]$ over the weights, which is $\frac12(A-\Pi_1)$; dividing by $B$
+gives $\kappa_{OP}=\frac12(\Pi_1-\Pi_1/B)=\frac12(\Pi_1-\Pi_2)$, as $\Pi_1/B=\prod_p\frac{p^2(p^2-1)}{(p^2+1)^2}=\Pi_2$.
+The constants were computed with all primes $p\equiv5\pmod8$ below $10^7$:
+$\kappa_B=0.4533081$, $\kappa_{B'}=0.4764722$, $\kappa_{OP}=0.0444947$, $\kappa=0.5209669$. The factors with
+$p>10^7$ have logarithms of absolute value at most $3/p^2$, and $\sum_{n>10^7,\,n\equiv5\,(8)}n^{-2}<1/10^{14}+
+1/(8\cdot10^7)<1.3\cdot10^{-8}$, so they change each of $\Pi_1$, $\Pi_2$ and $B$ by a factor within
+$4\cdot10^{-8}$ of $1$, and each printed constant is within $10^{-7}$ of its true value.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~D]
+Theorems~\ref{thm:KB} and~\ref{thm:KBOP}, with the exclusions listed after the definition of the sets.
+\end{proof}
+
+The classes left over, with their limiting shares, are: $(\mathrm{S_F})$ with $s\equiv0\pmod8$ ($0.4533$);
+$S\ne\emptyset$, every $\leg dp=+1$ and the sign of Theorem~\ref{thm:signE} equal to $+1$ ($0.0232$); $S\ne\emptyset$,
+every $\leg dp=-1$ and $\sum e_p/2$ even ($0.0018$); and $S\ne\emptyset$ with mixed symbols ($0.0007$). They add up to
+$0.4790=1-\kappa$.
+
+\begin{remark}[the test (T1)]\label{rem:T1}
+The limits do not depend on the test (T1): the factor $\delta_{\cQ}$ of Lemma~\ref{lem:cong} appears in both counts.
+So the same shares hold among all partner classes with (S) and $N$ not a square, that is, among the classes whose
+forced class lies in $\Sel(E')$ (Theorem~\ref{thm:local}).
+
+The approach to the limits is slow. A direct count of the admissible classes with $N\le X$ gives the shares
+$0.4591$, $0.4818$ and $0.5258$ for $X=10^8$ ($7615$ classes), against $0.4973$, $0.5068$ and
+$0.5531$ for $X=10^7$ ($734$ classes),
+for $K_B$, $K_B\cup K_{B'}$ and all three sets (\S\ref{sec:computations}).
+\end{remark}
+
+\section{Computations and formal checks}\label{sec:computations}
+
+The proofs of this paper do not depend on computations. This section lists the formal statements behind
+\S\ref{sec:forms}, the finite checks quoted in the text, and the programs that check the theorems numerically. The
+first two subsections refer to the repository \cite{Repo} at a fixed release, whose files the supplement does not
+recompute; the third describes the programs of the supplement, which recompute what they check from the definitions.
+
+\subsection{Lean}
+The following statements of \S\ref{sec:forms} are theorems of the Lean~4 library of \cite{Repo} (release v0.9.0,
+commit \texttt{5322aec}), checked by the Lean kernel with Mathlib; the files are in
+\texttt{MagicSquareOfSquares/}.
+{\sloppy
+\begin{itemize}
+\item The predicate $\FS(m,n,t)$ is \texttt{G1.FullSquares} (\texttt{G1Full.lean}); its first three conditions are
+\texttt{G1.DiagonalSquares} (\texttt{G1.lean}), and \texttt{FullSquares.diagonal} is the implication.
+\item Proposition~\ref{prop:bridge} is \texttt{IsMSS.fullSquares} (\texttt{G1Bridge.lean}).
+\item Proposition~\ref{prop:partner} is \texttt{fullSquares\_partner}, \texttt{fullSquares\_partner\_half} and
+\texttt{not\_fullSquares\_one} (\texttt{CensusPartners.lean}).
+\item The obstruction of \S\ref{sec:tests} is \texttt{no\_solution\_of\_certified}, with the table of residue classes
+checked by \texttt{fullTable\_valid} (\texttt{G1FullCertificates.lean}).
+\item The norm conditions used for (T3) and (P5) are \texttt{IsMSS.edge\_norm} and \texttt{G1.isSquare\_norm\_mod}
+(\texttt{G1Norm.lean}).
+\end{itemize}
+}
+None of the results of \S\S\ref{sec:local}--\ref{sec:count} is formalised.
+
+\subsection{The census}
+The census of \cite{Repo} quoted in \S1 is produced by \texttt{scripts/census/g1\_full/gen\_census1000.py}; the
+residue classes of \S\ref{sec:tests} are listed in \texttt{scripts/census/g1\_full/modp\_classes.txt} and in the
+table \texttt{fullTable} of \texttt{G1FullCertificates.lean}.
+
+\subsection{Independent checks}
+Two programs, written for this paper from the definitions and sharing no code with the programs of \cite{Repo}, are
+in the supplement with their outputs. They use Python~3, SymPy and NumPy.
+
+\emph{The pairing.} \texttt{ctp\_check.py} computes $\langle c,s_0\rangle$ by Cassels' formula
+(Theorem~\ref{thm:cassels}) in the model of $E'$ of \S\ref{sec:forms}, with $c=(1,2b,2b)$ and $s_0=(N,1,N)$. It uses
+none of Lemma~\ref{lem:norm}, the factorisation of the tangent form or the local factors of the proof of
+Theorem~\ref{thm:sign}: it finds a rational point on each cone by a ternary-form solver (with a random rescaling),
+finds local points by a $p$-adic search, and evaluates the Hilbert symbols directly. It computes the pairing both as
+$\langle c,s_0\rangle$ and as $\langle s_0,c\rangle$. On the members of $\cF$ with $N=17$, $41$, $73$, $89$, $97$,
+$113$, $137$, $193$, $233$, $241$, $257$, $281$, $313$, $337$, with $N=17^3$ (the ratio $99:5$), with $N=697$ (the
+ratios $35:13$ and $37:5$) and with $N=1241$ (the ratios $39:31$ and $49:9$), the two values agree with each other
+and with both sides of Theorem~\ref{thm:sign}: the product of quartic residue symbols and $(-1)^{s/4}$.
+
+\emph{The finite statements.} \texttt{numbers\_check.py} recomputes the tables $C_q$ of \S\ref{sec:tests} from their
+definition at the $34$ primes used (total size $484$; none contains $0$ or $\pm1$; each is invariant under
+$x\mapsto-x$, $x\mapsto1/x$ and $x\mapsto(x+1)/(x-1)$; every $q$ is $\equiv\pm1\pmod8$); checks the size of
+$q_\alpha$, the factorisation of $q_\alpha-1$ and the Pocklington conditions of \S\ref{sec:sign}, and the primality
+of $q_\alpha$ by an independent test; checks the thirteen seeds of Corollary~\ref{cor:thmC} and that their ratios,
+from $377:337$ to $971:51$, and their partners pass (T1)--(T3); recomputes the constants of Theorem~D from the primes
+$p\equiv5\pmod8$ below $10^7$; and counts the admissible partner classes with $N\le X$ for Remark~\ref{rem:T1}. With
+$X=10^8$ it finds $7615$ classes.
+
+\emph{The supplement.} The two programs and their outputs (for numbers\_check.py with $X=10^7$ and $X=10^8$) form
+the archive \nolinkurl{edge_ratios_supplement.zip}, distributed with the paper, with a \nolinkurl{README.md} that
+gives the commands. The files of the archive other than its \nolinkurl{README.md}, and the archive itself, have the
+following SHA-256 hashes.
+\begin{center}\tiny
+\begin{tabular}{@{}l@{\ \ }l@{}}
+\nolinkurl{ctp_check.py} & \texttt{d5dd90c0953bef835db76a1ae00c61f3ac5e58521f7c08818033fd16538c636a}\\
+\nolinkurl{numbers_check.py} & \texttt{8fbb2c34e05f72fd1f4b337522c5d7aa672aaad2e028e182a2ebb59686626880}\\
+\nolinkurl{ctp_check_output.txt} & \texttt{d1f8daf87048ebe879f53ae6d80ea9c50bf2a60bebe473444d381c005f7754bd}\\
+\nolinkurl{numbers_check_1e7_output.txt} & \texttt{aa1edcae74c025a569b31beab69e3e1d066fe46af6632c72518ea11d6129ee40}\\
+\nolinkurl{numbers_check_1e8_output.txt} & \texttt{047c1b6cb3b8bc0b949759097f1239ef797e6831c4293c2e27fc9ae6cc30fd4b}\\
+\nolinkurl{edge_ratios_supplement.zip} & \texttt{c4078a7e3811de2519f604963ebc417dde22c5302ba7c76948455317bcb834e1}\\
+\end{tabular}
+\end{center}
+
+\section*{Acknowledgements}
+AI tools were used in finding and writing the proofs, in writing the
+programs of the supplement, in the literature search and in writing and editing the text; the
+author takes full responsibility for the paper. The checks use
+SymPy and NumPy, and the Lean formalisation uses Mathlib.
+
+{\sloppy
+\begin{thebibliography}{99}
+
+\bibitem{AS26} A.~Auel and B.~Singer, \emph{The algebraic geometry of 3-by-3 magic squares of squares},
+arXiv:2609.09351v1 (8 September 2026), preprint.
+
+\bibitem{BTV22} N.~Bruin, J.~Thomas and A.~V\'arilly-Alvarado, \emph{Explicit computation of symmetric
+differentials and its application to quasihyperbolicity}, Algebra Number Theory \textbf{16} (2022), no.~6,
+1377--1405, doi:10.2140/ant.2022.16.1377; arXiv:1912.08908.
+
+\bibitem{Car-RC} D.~Carlson, \emph{Rational curves on the surface of $3\times3$ magic squares of squares},
+manuscript, 6 December 2026; an earlier version is aiXiv:2612.00004.
+
+\bibitem{Car-G1} D.~Carlson, \emph{Curves of genus at most one on the surface of $3\times3$ magic squares of
+squares}, manuscript, 6 December 2026.
+
+\bibitem{Cas98} J.~W.~S.~Cassels, \emph{Second descents for elliptic curves}, J.\ Reine Angew.\ Math.\ \textbf{494}
+(1998), 101--127.
+
+\bibitem{Fis22} T.~Fisher, \emph{On binary quartics and the Cassels--Tate pairing}, arXiv:2208.14977 (2022).
+
+\bibitem{FSS10} T.~Fisher, E.~F.~Schaefer and M.~Stoll, \emph{The yoga of the Cassels--Tate pairing}, LMS J.\
+Comput.\ Math.\ \textbf{13} (2010), 451--460; arXiv:0710.2079. Section and theorem numbers cited here are those
+of arXiv:0710.2079v1 (2007); in the journal version the Cassels pairing is \S4 and the main theorem is Theorem~6.3.
+
+\bibitem{Kep26} Kepler71, \emph{magic-square-of-squares}, GitHub repository,
+\url{https://github.com/Kepler71/magic-square-of-squares} (commit \texttt{d18639c}), notes of 12--13 September 2026,
+among them a note on the system $G_1$ of 12 September 2026 (its \S4, on local obstructions) and the files \texttt{RESULT\_G1\_19\_16\_CTP\_EXCLUDED\_2026-09-12.md}
+and \texttt{CTP\_CERT\_11\_4\_19\_5\_2026-09-12.md}; unrefereed.
+
+\bibitem{LX26} K.~Lei and S.~Xu, \emph{Higher reciprocity, Cassels pairings, and Selmer towers for the $3/5$
+congruent number problem}, arXiv:2609.23419v1 (2026), preprint.
+
+\bibitem{LM24} D.~Loughran and L.~Matthiesen, \emph{Frobenian multiplicative functions and rational points in
+fibrations}, J.\ Eur.\ Math.\ Soc.\ \textbf{26} (2024), 4779--4830; arXiv:1904.12845.
+
+\bibitem{Repo} D.~Carlson, \emph{Magic square of squares: what is proved in Lean, what is computed, what is open},
+\url{https://github.com/drew2apps/magic-square-of-squares-lean}, release v0.9.0 (tag v0.9.0, commit
+\texttt{5322aec9036da2e8e88cdb1e300ac5bc059c0f1d}, 6 December 2026), archived on Zenodo, version DOI
+10.5281/zenodo.24885474 (all versions: 10.5281/zenodo.24435351). The files cited are at that commit.
+
+\bibitem{SS23} H.~Shukla and M.~Stoll, \emph{The Cassels--Tate pairing on $2$-Selmer groups of elliptic curves},
+arXiv:2302.01640 (2023).
+
+\bibitem{Sil09} J.~H.~Silverman, \emph{The Arithmetic of Elliptic Curves}, 2nd ed., Grad.\ Texts in Math.\ 106,
+Springer, 2009.
+
+\bibitem{Wan15a} Z.~Wang, \emph{Congruent elliptic curves with non-trivial Shafarevich--Tate groups},
+arXiv:1511.03810 (2015).
+
+\bibitem{Wan15b} Z.~Wang, \emph{Congruent elliptic curves with non-trivial Shafarevich--Tate groups: distribution
+part}, arXiv:1511.03813 (2015).
+
+\bibitem{Xu26} S.~Xu, \emph{Representation defects and Cassels pairings for congruent number curves: R\'edei symbols
+and governing fields}, arXiv:2609.03238v2 (2026), preprint.
+
+\end{thebibliography}
+}
+
+\end{document}

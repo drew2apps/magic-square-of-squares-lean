@@ -31,12 +31,12 @@ classification was not found in the sources searched (MathSciNet and zbMATH were
 INT27: Bruin–Thomas–Várilly-Alvarado's §7, read from the arXiv source (v3) by the conductor, proves only finiteness
 for this surface and says the explicit computation is out of reach; Bruin–Ilten–Xu (arXiv:2312.01722) do not mention
 magic squares: [BTVA_S7.md](../../experiments/curves_on_the_surface/genus1_classification/BTVA_S7.md). A person
-should still check before G1E is called new.]
+should still check before G1E is called new.] Found in 0.9.1, through the papers in `papers/` (known here through their citations): C. Dzoba (24 October 2026; unrefereed, not public) stated the genus-0 part first and bounded the plane degree of a curve of genus 1 by 153 by Miyaoka's inequality on a double cover of `V` (compare G1-B's 152); V. Jandhyala (Zenodo 10.5281/zenodo.24441957, 22 November 2026; unrefereed) shows that the 16 curves are the only curves of geometric genus 1 of degree at most 6 in ℙ⁸. G1E covers all degrees with no degree bound.
 
 ## 2. The 13 special lines
 
 From `G1E.md` §7 (`special_lines.py`, output `special_lines.txt`). Over each special line, `b` is the number of branch
-points, `r` the rank of the parity vectors over `F₂`; the components and their genus follow from `h1/H1.md`
+points, `r` the rank of the parity vectors over `F₂`; the components and their genus follow from `h1/H1.md` (H1: the G1E hardening, release 0.8.5, not task H1 of roadmap H)
 Prop. 2.2 (for a rational plane curve: `2^(8−r)` components of genus `1 + 2^(r−2)(b − 4)`; for a cell line, the eight
 other forms and `2^(7−r)` components).
 

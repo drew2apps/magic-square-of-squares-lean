@@ -1,4 +1,4 @@
-Written by an AI model (i17a; §2 by i17f; §3 by i17i; release and tier wording updated by i21, 3 December 2026), not read by a person.
+Written with Claude (an AI model) for this project (agent i17a; §2 by i17f; §3 by i17i; release and tier wording updated by i21, 3 December 2026).
 
 # The census's counting rule, and the owner's decisions that introduced it
 
@@ -46,7 +46,7 @@ theorem no_mss_223_167 {a b c d e f g h i T : ℤ} (hs : IsMSS a b c d e f g h i
 diagonals of `a², …, i²` have the same sum `T`. The roots are integers of any sign, so every choice of signs is
 covered. In words: no 3×3 magic square of nine distinct squares has `(b + d) : (h + f) = 195 : 28`, resp.
 `223 : 167`, whatever the signs of the roots. This is the *signed* ratio of the labelled square. The census's ratio is
-`|b + d| : |h + f|` in lowest terms, in either order (`docs/archive/OVERVIEW.md`, the README until run 17, "Conditions on the
+`|b + d| : |h + f|` in lowest terms, in either order (`history/docs/OVERVIEW.md`, the README until run 17, "Conditions on the
 edge roots"). Applied to the square with `h, f` negated, and to the square turned through 180°, the two theorems
 exclude `|b + d| : |h + f|` equal to `195 : 28` or `28 : 195`, resp. `223 : 167` or `167 : 223`. When the decision was
 published this step was stated in words only; since run 17 it is in Lean, in
@@ -360,3 +360,37 @@ audit diffs: run 46353241848 (30 November 2026; main AUDIT OK, 2835 theorems; ra
 standard, the counts of that tree; the current build: `LEDGER.md`, "The current build"; the
 forged-claim files `SecondDescent861Forge`, `Descent861Forge`, `NoMSS809Forge`, `Descent809Forge` refused at exactly
 their lines). The edits of the third decision are documents and comments in Lean files.
+
+## 4. 60 rank-0 closures counted on their Lean proofs: 293 / 132 (6 and 7 December 2026, release 0.9.1)
+
+Written with Claude (an AI model), INT33, 7 December 2026. **No ratio is closed or opened by this decision**: the census
+stays 425 listed, 425 closed, 0 open. What changes is what 60 of the closures rest on, so the split of `LEDGER.md`
+("What the 425 closures rest on") changes from 233 with a Lean proof and 192 on computations only (release 0.9.0) to
+**293 and 132**.
+
+**The decision.** On 6 December 2026 the owner decided that the census rows of LR78's 4-descent batches move from
+"computation only" to "Lean" in the census split once they pass their own hostile Lean review and CI; on 7 December 2026
+(01:53 UTC) that they go into release 0.9.1 with the counts 293 / 132, published only after the CI workflow `qf78` is
+green on the release commit (the conductor checks).
+
+**What is counted.** `LeanRank.QF78.Census.no_mss_qf78_census` (`lean_rank/LeanRank/QF78/Census.lean`): no magic square of
+nine distinct squares has census ratio `|b + d| : |h + f|`, in either order, equal to one of the 72 ratios of the batches
+`Rows1`–`Rows11`; 60 of them are census pairs, exactly the 60 that the census closes by rank 0 with PARI's `ellrank`
+(`scripts/checks/check_counts.py` checks this against `scripts/census/g1_full/closing_curves_192.tsv`). Their tier-B
+method stays rank 0; the Lean proof is a second proof. `census_capstone_qf78` sharpens the capstone to the 132 pairs of
+`computationOnly132`.
+
+**What must be trusted.** As in §1–§3: the Lean v4.36.0 kernel, the definitions of Mathlib v4.36.0 and of M. Stoll's
+`EllipticCurves` 2164fb5 (here also its 2-descent map `μ` with `card_range_μ` and `fg_point_of_numberField`), the
+statements as written (`LEDGER.md`, row "60 more census ratios excluded end to end in Lean, by 4-descents").
+
+**Separate Lean review.** REV-LR78, an AI agent that took no part in the build ([reviews/review_revlr78.md](../reviews/review_revlr78.md)):
+statements and the 4-descent hold; its forged witnesses and forged Selmer lists were refused; must-fix items M1–M5
+(wording, the CI's time limit and hand-off, the files whose counts change) applied in 0.9.1.
+
+**CI.** The workflow `.github/workflows/qf78.yml` (two build parts and a job `census`), on the release commit. The Lean
+files pinned since 0.9.0 (`Headline.lean`, `HeadlineCensus.lean`, `lean_rank/scripts/VerifiedTargets.lean`) are not
+changed; their docstrings say 233 / 192 and record the state at release 0.9.0.
+
+**The count without this decision.** 233 with a Lean proof and 192 on computations only, the split of release 0.9.0
+(the 60 rows are then computation-only rank-0 closures, as in `HeadlineCensus.computationOnly192`).

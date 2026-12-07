@@ -34,7 +34,7 @@ covered them): they cover this item and Theorem 9.6 (`../thm96/`, where identica
   `ITEM_REPORT.md` and `FIXES.md` (the same hashes as the writer's `w3/SHA256SUMS`). This README is not listed.
   `sha256sum -c SHA256SUMS` passes.
 - The files name the paths of release 0.8.5 (`experiments/genus2/` is now `experiments/curves_on_the_surface/genus2/`):
-  read them with `docs/MOVED_IN_0.9.0.md`.
+  read them with `history/MOVED_IN_0.9.0.md`.
 - Review trail: `reviews/tier_promotions_0.9.0/r3/` (review r3: both items hold; gaps G1–G8 of wording, citation and
   packaging) and `reviews/tier_promotions_0.9.0/CONFIRM.md` (every gap addressed).
 

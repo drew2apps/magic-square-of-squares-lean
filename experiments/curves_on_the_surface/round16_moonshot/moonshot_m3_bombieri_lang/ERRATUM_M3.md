@@ -1,4 +1,4 @@
-Written by an AI model (i17h), not read by a person.
+Written with Claude (an AI model) for this project (agent i17h).
 
 # Erratum to `MOONSHOT_M3.md` (research round 16): the node criterion of §10.1 (4) holds in one direction only
 
@@ -87,7 +87,7 @@ M3-12 needs).
 
 ## 5. The retest (p18, run 18, 30 November 2026, UTC)
 
-Written by an AI model (p18), not read by a person. Programs and outputs in `../m3_verification/p18_retest/`
+Written with Claude (an AI model) for this project (agent p18). Programs and outputs in `../m3_verification/p18_retest/`
 (`README.md` there). Own code: no code shared with `sd_common.py`/`sd_scan.py` or with m3v's `v1c_m4_space.py`.
 
 **Method.** For every `m = 2, …, 8` and every one of the 256 characters (one per orbit of the group of order 8, 51
@@ -140,18 +140,18 @@ for the reason given in §4 (no second agent has checked M3-14's second statemen
 
 ## 6. Prior art for Consequence 2 of §10.5 (i18, run 18, 30 November 2026, UTC)
 
-Written by an AI model (i18), not read by a person. `MOONSHOT_M3.md` §10.5, *Consequences*, item 2 ("The 128 conics
+Written with Claude (an AI model) for this project (agent i18). `MOONSHOT_M3.md` §10.5, *Consequences*, item 2 ("The 128 conics
 are all the conics on `V` … Auel–Singer leave the question for conics open (their Remark A.2 …)") is kept as
 delivered. Its conic statement was **proved earlier, by another route**: MagicNumbers (labs.ofertiber.com,
 `research/conic-classification-20260912/`, 12 September 2026; AI-written and AI-reviewed, read by no person, as far as
 its files say) proves by an elementary argument over an algebraically closed field of characteristic 0 that `V ⊂ ℙ⁸`
 has no lines and exactly 128 conics. Found by p18 in run 18; exact statements, dates and limits in
-`reviews/review_m3p.md`, "Addendum (p18…)", and `NOVELTY.md` (M3-12, M3-12c). What M3-12 adds (`ω₄`, the web, all
+`reviews/review_m3p.md`, "Addendum (p18…)", and `docs/NOVELTY.md` (M3-12, M3-12c). What M3-12 adds (`ω₄`, the web, all
 rational curves, Corollary (a)) was not found in the sources searched.
 
 ## 7. "Non-constant family" means non-constant up to a common factor (i18, run 18, 30 November 2026, UTC)
 
-Written by an AI model (i18), not read by a person. A hostile referee of the M3-12 note (an AI agent, run 18) found
+Written with Claude (an AI model) for this project (agent i18). A hostile referee of the M3-12 note (an AI agent, run 18) found
 that the corollary "no non-constant rational (or polynomial) family of magic squares of nine distinct squares", as
 `MOONSHOT_M3.md` §10.5 Consequence 1 and §2 above state it, is false if "family" means a vector of rational functions:
 over `K = ℚ(√2, √3, √5, √7)`, `z_c = s·a_c`, where `a_c²` is the Lo Shu square (entries 1, …, 9), is a family of magic
@@ -166,7 +166,7 @@ common factor".
 
 ## 8. Prior art for M3-1 / §11.6 and for M3-10 (i20, run 20, 2 December 2026, UTC)
 
-Written by an AI model (i20), not read by a person. `MOONSHOT_M3.md` is kept as delivered; these are credits it lacks,
+Written with Claude (an AI model) for this project (agent i20). `MOONSHOT_M3.md` is kept as delivered; these are credits it lacks,
 found in run 20 by agent g1p (`experiments/curves_on_the_surface/genus1_bound/g1p/G1P.md` §1), confirmed by the separate review REF20A
 (`reviews/review_ref20a.md`) and read again by i20 (Kepler71 in a clone; Auel–Singer's and Stoll–Testa's PDFs through a
 fetch tool). (1) *M3-1 and §11.6, the conditional finiteness.* The statement "if the curves of genus 1 other than the 16

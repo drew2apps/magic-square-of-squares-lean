@@ -107,7 +107,7 @@ so `Sel⁴` lies in the product of the two genus-1 descent sets, cut down by the
 for both (the fibre product). (The identification of these two sets with cosets of `Sel²` is the standard
 picture and is the map "tuple ↦ `Sel²` of each pair curve" of `AGENT_RULES.md`; not re-checked here.)
 
-**The surface.** The five-form surface is `X5 ≅ V` of Auel–Singer (`NOVELTY.md` DES-24, review z24: holds), fibred
+**The surface.** The five-form surface is `X5 ≅ V` of Auel–Singer (`docs/NOVELTY.md` DES-24, review z24: holds), fibred
 over the line of ratios. Sketch (heuristic, **not checked**): near a generic point of the curve `{γ_j = 0}` on the
 surface `w_j² = γ_j·γ̄_j` with `γ̄_j` a unit, so `γ_j = w_j²·(unit)` and `z² = γ_j` is unramified there; hence the
 tuple torsor is a torsor over the **smooth locus** `V° = V ∖ {nodes}`, not over a resolution (a nodal complete

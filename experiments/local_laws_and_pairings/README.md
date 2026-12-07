@@ -2,30 +2,73 @@ Written with Claude (an AI model) for this project.
 
 # `experiments/local_laws_and_pairings/`: local laws, the Cassels–Tate pairing and the τ± sieve
 
-Added in 0.9.0, when `experiments/` was regrouped by topic; the paths in this folder's notes and programs were updated to the new layout (the old paths: [docs/MOVED_IN_0.9.0.md](../../docs/MOVED_IN_0.9.0.md)). Labels used here (tiers, result names such as G1E or M3-12, agent and review ids such as z15 or REV25-A, run numbers) are explained in [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
+Added in 0.9.0, when `experiments/` was regrouped by topic; the paths in this folder's notes and programs were updated to the new layout (the old paths: [history/MOVED_IN_0.9.0.md](../../history/MOVED_IN_0.9.0.md)). Labels used here (tiers, result names such as G1E or M3-12, agent and review ids such as z15 or REV25-A, run numbers) are explained in [docs/GLOSSARY.md](../../docs/GLOSSARY.md).
 
 The research session's pairing notes and explorations (the pairing on `E_08`, `E_LU` in closed form, explorations 3 to 5 and their corrected text, the pairing conjecture and Theorem E, the good-prime mechanism, the local laws LL-2 and LL-5, the weak form for `τ±`), and the long-running session's strong-form test, smallest killing prime, `τ±` sieve and failure atlas. Tiers C (written proofs, not yet peer-reviewed) and D (computed); LL-2, LL-5 are also in Lean (tier A, `MagicSquareOfSquares/LocalLaw*.lean`). Not counted in the census.
 
 **Kept as delivered (0.9.0).** The exploration scripts of `explore3/`, `explore4/`, `explore5/` and `note2/h2_check.py` read the research session's own `/tmp/rn`, `/tmp/mix`, `/tmp/t10`, `/tmp/z12` folders: they are records that do not run from the tree. CI runs `explore4/pipeline.py` through `five_form_pairing/five.py`, `family_theorem/shapes_family.py` and `pairing_conjecture/family_verify.py`, which rewrite its paths in memory and refuse to run if such a folder exists. `explore5/ghost/f4_open.py` also reads a file from the session's output folder by its machine path (`/mnt/user-data/outputs/…`); it is kept byte for byte because review z16 pins it (`reviews/checks/z16/data/SHA256SUMS.sess`, checked from `explore5/`: `sha256sum -c ../../../reviews/checks/z16/data/SHA256SUMS.sess`).
 
-| Folder | What (from its README) | Tier | Until 0.8.5 |
-|---|---|---|---|
-| [`explore3/`](explore3/README.md) | exploration 3 (research session, run 11) | D. | `experiments/research-pairing/explore3/` |
-| [`explore4/`](explore4/README.md) | exploration 4 (research session, run 11) | D. | `experiments/research-pairing/explore4/` |
-| [`explore5/`](explore5/README.md) | exploration 5 (research session, run 11) | C (Theorem B, §1) and D. | `experiments/research-pairing/explore5/` |
-| [`explore_rev/`](explore_rev/README.md) | explorations 3 to 5, corrected (run 13) | D (with tier C parts as in explore5). | `experiments/research-pairing/explore_rev/` |
-| [`family_theorem/`](family_theorem/README.md) | law (b) and Theorem F (research session, rounds 6–7) | C. | `experiments/research-pairing/family_theorem/` |
-| [`fisher2017_check/`](fisher2017_check/README.md) | a reading of Fisher (2017) (research session) | E (a quoted source, read by AI models through a summarising tool). | `experiments/research-pairing/fisher2017_check/` |
-| [`five_form_pairing/`](five_form_pairing/README.md) | the pairing on the five-form problem (research session) | D. | `experiments/research-pairing/five_form_pairing/` |
-| [`good_prime_mechanism/`](good_prime_mechanism/README.md) | Proposition N and Theorem E over ℤ (research session, round 8) | C (Proposition N, part (c) given Hasse–Weil; Theorem E over ℤ) and D (the model). | `experiments/research-pairing/good_prime_mechanism/` |
-| [`good_prime_removals_and_pairing/`](good_prime_removals_and_pairing/README.md) | good-prime removals against the pairing (run 9) | D. | `experiments/conductor-t10/` |
-| [`local_law_2_5/`](local_law_2_5/README.md) | local laws at 2 and 5 (research session, round 12) | C (written proofs), D (the enumerations); A for the Lean statements. | `experiments/research-pairing/local_law_2_5/` |
-| [`note2/`](note2/README.md) | the local terms of the pairing (research session, run 11) | C. | `experiments/research-pairing/note2/` |
-| [`note4/`](note4/README.md) | the fourth pairing note (research session) | C (given T1–T4). | `experiments/research-pairing/note4/` |
-| [`pairing_conjecture/`](pairing_conjecture/README.md) | Theorem E and the pairing conjecture (research session) | C (Theorem E) and D. | `experiments/research-pairing/pairing_conjecture/` |
-| [`pairing_conjecture_strong_form/`](pairing_conjecture_strong_form/README.md) | the strong form of the pairing conjecture (long-running session, rounds 15, 16) | D. | `experiments/l1-strong-form/` |
-| [`pairing_formula/`](pairing_formula/README.md) | the Cassels–Tate pairing on `E_08`, `E_LU` in closed form (research session, run 10) | D (computed; the closed form a written argument) | experiments/research-pairing/ (its top: NOTES.md, PAIRING_FORMULA.md and the run-10 scripts) |
-| [`smallest_killing_prime/`](smallest_killing_prime/README.md) | the smallest killing good prime (long-running session, round 14) | D. | `experiments/l3-killing-prime/` |
-| [`tau_els_sieve/`](tau_els_sieve/README.md) | the `τ±` sieve (long-running session, rounds 15–18 and 20) | D. | `experiments/l6-els-sieve/` |
-| [`tau_failure_atlas/`](tau_failure_atlas/README.md) | the failure primes of the `τ±` test (long-running session, round 18) | D. | `experiments/l9-failure-atlas/` |
-| [`weak_form_tau/`](weak_form_tau/README.md) | the weak form for `τ±` (research session, rounds 13, 13b) | C (LG-C; LG-H conditional) and D (the sieve). | `experiments/research-pairing/weak_form_tau/` |
+<!-- results:begin -->
+
+## Results
+
+Generated by `scripts/tools/topic_tables.py` from [LEDGER.md](../../LEDGER.md), the tier authority, with the map `scripts/tools/topic_map.tsv`; do not edit by hand (`quick.sh` compares it). One row per LEDGER row of this topic, its label shortened; LEDGER gives the full statement, where the proof or computation is, and what it rests on. Tiers: A Lean kernel; B census closure by computation; C written proof checked by separate AI reviews, not yet peer-reviewed; D computed or experimental (or an AI-written proof resting on quoted theorems).
+
+| Result (LEDGER label) | Tier | LEDGER section |
+|---|---|---|
+| LL-2, LL-5 and LL-S in Lean: for coprime `m, n`, `τ⁺ = (2,1,1,7)` passes the exact local test over `ℤ₂` iff `4 ∣ m`, over `ℤ₅` iff `25 ∣ m² + n²`, … | A | Tier A |
+| The Cassels–Tate pairing on the pair curves `E_08`, `E_LU` in closed form, every local term derived | C | Tier C |
+| Theorem B: on any curve with full rational 2-torsion, the pairing of `(1, d, d)` and `(1, β, β)` with `β = N(π)` a norm from `ℚ(√d)` is … | C | Tier C |
+| Law (b) in all cases, and the local shape laws (Theorem A) | C | Tier C |
+| Theorem F, a family without four-form solutions | C | Tier C |
+| Theorem E: the pair class `δ08 = sqf(mn·d0·d8)` of a four-form solution lies in an explicit set `Cand(m, n)` | C | Tier C |
+| Theorem G: if no element of `Cand(m, n)` lies in the radical of `Θ` on `S′(E_08)` (or the same for the partner), there is no four-form solution | C | Tier C |
+| Proposition N: for coprime `m > n > 0` with `(m, n) ≡ (4, 3)` modulo `M_P = 2³·5³·7²·∏_{p ≤ P, p ∤ 70} p` the tuples `(2,1,1,7)` and `(2,1,14,2)` are … | C | Tier C |
+| Theorem E over ℤ: for an integer solution (`u, v` coprime, `F0, F8, L, U` squares) `H2(m, n)` holds and `m·n·X0·X8 = δk²` with `δ ∈ Cand(m, n)`; … | C | Tier C |
+| LL-2, LL-5: for coprime `m, n`, `τ⁺ = (2,1,1,7)` and `τ⁻ = (2,1,14,2)` pass the exact local test at 2 iff `4 ∣ m`, and at 5 iff `25 ∣ m² + n²` | C | Tier C |
+| LG-C: the exact local test for `τ^±` at every odd prime in closed form | C | Tier C |
+| LG-H: under Schinzel's Hypothesis H there are infinitely many non-degenerate ratios with `τ^±` everywhere locally soluble | C | Tier C |
+| X8, B1/B2: prime-case congruences for `Sel₂ = E[2]` | C | Tier C |
+| X8, step C uniform: rank 0 of `E` or `E(b, a)` ⇒ `t ∈ {0, ±1, ∞}` | C | Tier C |
+| X8, Theorem U: (A) `Cand = {sqf(2mn)}` and (B) ⇒ no magic square of squares (`h + f ≠ 0`, `b ≠ d`) with ratio `m : n` or its partner beyond the … | C | Tier C |
+| Round 13: every failing prime of the τ± test is `≡ 1 (mod 4)` or `≡ 7 (mod 8)` | C | Tier C |
+| Documents | C | Round 16 |
+| Good-prime removals shadowed on the pair curves, by the Cassels–Tate pairing or by rank 0 (a candidate global mechanism for the good-prime removals, … | D | Tier D |
+| On the four mixed pair curves the pairing of classes with first component 1 is a Rédei symbol with third entry `W = m⁸ + 14m⁴n⁴ + n⁸` | D | Tier D |
+| The pairing on all 937 four-form ratios `m ≤ 15000` whose bad primes leave tuples: every tuple killed on a pair curve except 10 tuples at 5 ratios | D | Tier D |
+| The centre in the bad-prime test | D | Tier D |
+| The pairing on the five-form problem | D | Tier D |
+| The good-prime model | D | Tier D |
+| L3: the smallest good prime `P` that, with the bad primes, empties the four-class set, at I2's 3,876 ratios: `P ≤ 229` (the largest at … | D | Tier D |
+| L6: for coprime `1 ≤ n < m ≤ 10⁷`, no tuple τ⁺ = (2,1,1,7) or τ⁻ = (2,1,14,2) of Proposition N is everywhere locally soluble at a non-degenerate … | D | Tier D |
+| (Superseded in run 16 by LL-2, LL-5, tier C, review z42.) | D | Tier D |
+| L1, a stress test of the strong form of the pairing conjecture: in 23,815 tier-A-passing non-degenerate ratios with `30,000 ≤ m ≤ 10⁵` (two samples, … | D | Tier D |
+| τ± sieve to `3·10⁸`: no non-degenerate coprime ratio with `1 ≤ n < m ≤ 3·10⁸` has `τ^±` everywhere locally soluble | D | Tier D |
+| L6 extended (rounds 17, 18, 20): for `10⁷ < m ≤ 3·10⁷` (no rule; 365 survivors → 242 after good primes → 0: 196 at 2, 44 at 5, 1 at 13, 1 at 17), … | D | Tier D |
+| L9: the failure atlas of the τ± test for `m ≤ 2·10⁴` (1,350,269 ratios) | D | Tier D |
+
+<!-- results:end -->
+
+## Folders
+
+| Folder | What (from its README) | Tier |
+|---|---|---|
+| [`explore3/`](explore3/README.md) | exploration 3 (research session, run 11) | D. |
+| [`explore4/`](explore4/README.md) | exploration 4 (research session, run 11) | D. |
+| [`explore5/`](explore5/README.md) | exploration 5 (research session, run 11) | C (Theorem B, §1) and D. |
+| [`explore_rev/`](explore_rev/README.md) | explorations 3 to 5, corrected (run 13) | D (with tier C parts as in explore5). |
+| [`family_theorem/`](family_theorem/README.md) | law (b) and Theorem F (research session, rounds 6–7) | C. |
+| [`fisher2017_check/`](fisher2017_check/README.md) | a reading of Fisher (2017) (research session) | E (a quoted source, read by AI models through a summarising tool). |
+| [`five_form_pairing/`](five_form_pairing/README.md) | the pairing on the five-form problem (research session) | D. |
+| [`good_prime_mechanism/`](good_prime_mechanism/README.md) | Proposition N and Theorem E over ℤ (research session, round 8) | C (Proposition N, part (c) given Hasse–Weil; Theorem E over ℤ) and D (the model). |
+| [`good_prime_removals_and_pairing/`](good_prime_removals_and_pairing/README.md) | good-prime removals against the pairing (run 9) | D. |
+| [`local_law_2_5/`](local_law_2_5/README.md) | local laws at 2 and 5 (research session, round 12) | C (written proofs), D (the enumerations); A for the Lean statements. |
+| [`note2/`](note2/README.md) | the local terms of the pairing (research session, run 11) | C. |
+| [`note4/`](note4/README.md) | the fourth pairing note (research session) | C (given T1–T4). |
+| [`pairing_conjecture/`](pairing_conjecture/README.md) | Theorem E and the pairing conjecture (research session) | C (Theorem E) and D. |
+| [`pairing_conjecture_strong_form/`](pairing_conjecture_strong_form/README.md) | the strong form of the pairing conjecture (long-running session, rounds 15, 16) | D. |
+| [`pairing_formula/`](pairing_formula/README.md) | the Cassels–Tate pairing on `E_08`, `E_LU` in closed form (research session, run 10) | D (computed; the closed form a written argument) |
+| [`smallest_killing_prime/`](smallest_killing_prime/README.md) | the smallest killing good prime (long-running session, round 14) | D. |
+| [`tau_els_sieve/`](tau_els_sieve/README.md) | the `τ±` sieve (long-running session, rounds 15–18 and 20) | D. |
+| [`tau_failure_atlas/`](tau_failure_atlas/README.md) | the failure primes of the `τ±` test (long-running session, round 18) | D. |
+| [`weak_form_tau/`](weak_form_tau/README.md) | the weak form for `τ±` (research session, rounds 13, 13b) | C (LG-C; LG-H conditional) and D (the sieve). |

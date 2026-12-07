@@ -1,0 +1,56 @@
+computationOnly192: 192 distinct 192
+tsv pairs: 192  equal to co192 set: True
+methods per pair: {('Demjanenko-Manin, three curves',): 94, ('rank 0 (ellrank)',): 60, ('Demjanenko-Manin, F0 F8 GL',): 18, ('rank 0 (L-value)',): 18, ('four points',): 2}
+rank0 pairs 78 ellrank 60 L-value 18 both 0
+ratiosQF78 72 distinct 72
+m<=1000: 60  m>1000: 12 [(1031, 217), (1057, 593), (1081, 119), (1103, 529), (1153, 457), (1169, 431), (1279, 47), (1289, 223), (1319, 679), (1343, 113), (1447, 457), (1687, 23)]
+all coprime 0<n<m: True
+census in co192: True  in rank0 ellrank: True  any in L-value: []
+rank0 ellrank pairs not in batches: []
+rank0 L-value pairs: [(112, 15), (127, 97), (240, 161), (260, 69), (288, 175), (329, 191), (352, 135), (401, 79), (463, 113), (487, 217), (527, 336), (544, 33), (575, 48), (577, 511), (623, 527), (697, 696), (863, 191), (943, 576)]
+classes with finrank on curve(-m^4,-n^4): 36
+class curve mismatches: []
+TSV run differs for (40, 9) -> (49, 31) {'40,9'}
+TSV run differs for (144, 17) -> (161, 127) {'144,17'}
+TSV run differs for (840, 41) -> (881, 799) {'840,41'}
+TSV run differs for (80, 39) -> (119, 41) {'80,39'}
+TSV run differs for (257, 49) -> (153, 104) {'257,49'}
+TSV run differs for (511, 271) -> (391, 120) {'511,271'}
+TSV run differs for (312, 25) -> (337, 287) {'312,25'}
+TSV run differs for (617, 433) -> (525, 92) {'617,433'}
+TSV run differs for (103, 7) -> (55, 48) {'103,7'}
+TSV run differs for (527, 23) -> (275, 252) {'527,23'}
+TSV run differs for (313, 103) -> (208, 105) {'313,103'}
+TSV run differs for (480, 31) -> (511, 449) {'480,31'}
+TSV run differs for (929, 497) -> (713, 216) {'929,497'}
+TSV run differs for (105, 88) -> (193, 17) {'105,88'}
+TSV run differs for (837, 116) -> (953, 721) {'837,116'}
+TSV run differs for (791, 311) -> (551, 240) {'791,311'}
+TSV run differs for (364, 27) -> (391, 337) {'364,27'}
+TSV run differs for (497, 47) -> (272, 225) {'497,47'}
+TSV run differs for (391, 71) -> (231, 160) {'391,71'}
+TSV run differs for (263, 73) -> (168, 95) {'263,73'}
+TSV run differs for (456, 217) -> (673, 239) {'456,217'}
+TSV run differs for (651, 260) -> (911, 391) {'651,260'}
+TSV run differs for (924, 43) -> (967, 881) {'924,43'}
+TSV run differs for (999, 320) -> (1319, 679) {'999,320'}
+TSV run differs for (855, 832) -> (1687, 23) {'855,832'}
+TSV run differs for (528, 455) -> (983, 73) {'528,455'}
+TSV run differs for (756, 533) -> (1289, 223) {'756,533'}
+TSV run differs for (816, 287) -> (1103, 529) {'816,287'}
+TSV run differs for (663, 616) -> (1279, 47) {'663,616'}
+via {'direct': 31, 'partner': 29} unmatched []
+big (1153, 457) partner-of-class
+big (1343, 113) partner-of-class
+big (1057, 593) partner-of-class
+big (1169, 431) partner-of-class
+big (1447, 457) partner-of-class
+big (1081, 119) partner-of-class
+big (1031, 217) partner-of-class
+big (1319, 679) class
+big (1687, 23) class
+big (1289, 223) class
+big (1103, 529) class
+big (1279, 47) class
+classes not used by a census ratio: []
+36 classes: [(49, 31), (55, 48), (119, 41), (153, 104), (161, 127), (168, 95), (193, 17), (208, 105), (231, 160), (272, 225), (275, 252), (337, 287), (391, 120), (391, 337), (511, 449), (525, 92), (551, 240), (600, 481), (624, 407), (673, 239), (713, 216), (728, 615), (800, 369), (805, 348), (825, 232), (881, 799), (911, 391), (952, 495), (953, 721), (967, 881), (983, 73), (1103, 529), (1279, 47), (1289, 223), (1319, 679), (1687, 23)]

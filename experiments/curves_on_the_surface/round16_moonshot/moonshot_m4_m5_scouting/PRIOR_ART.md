@@ -5,7 +5,7 @@ claimed for anything in this folder or in the round. **This is a bounded sweep, 
 
 How to read the column "opened": **yes (m45)** = opened by me in this session through the fetch tool (an abstract
 page or a summarised page; I did not read any paper in full); **repo** = recorded as read in `REFERENCES.md`,
-`NOVELTY.md` or `xexc_prior_art/PRIOR_ART.md` by an earlier agent or review of this repository, not re-opened by me;
+`docs/NOVELTY.md` or `xexc_prior_art/PRIOR_ART.md` by an earlier agent or review of this repository, not re-opened by me;
 **no** = named from memory or seen only as a title in a result list. Nothing is quoted; every description is a
 paraphrase.
 
@@ -51,7 +51,7 @@ eight-square problems. The conductor can map topics to lanes.
   étale–Brauer set for the surface or for its fibres; Auel–Singer do geometry; Peschmann's cuboid paper does a
   class step and a 2-descent on an elliptic quotient for the parallel problem and stops at the same kind of gap.
   The negative result M4-H is LG-H (this repository, run 13) moved to the locus; its principle (near a rational
-  point every small prime passes) is in Kepler71's notes (`NOVELTY.md` C4).
+  point every small prime passes) is in Kepler71's notes (`docs/NOVELTY.md` C4).
 - **M5 (density one):** the tools exist only for quadratic twist families (rows 14–16); nothing covers the family
   along the conic. The parity statement is XF-7 of this repository; the heuristic M5-A was not found anywhere
   (a short computation, not claimed as new).

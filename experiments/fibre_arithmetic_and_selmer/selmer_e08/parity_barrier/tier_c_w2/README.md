@@ -43,7 +43,7 @@ this item and `E_08`'s Selmer rule (`../../e08_selmer/tier_c_w2/`, where identic
   `ITEM_REPORT.md` and `FIXES.md`. This README is not listed. `sha256sum -c SHA256SUMS` passes. The `SHA256SUMS` of
   `../` does not list this folder and still passes.
 - The files name the paths of release 0.8.5 (`experiments/selmer_e08/` is now
-  `experiments/fibre_arithmetic_and_selmer/selmer_e08/`): read them with `docs/MOVED_IN_0.9.0.md`.
+  `experiments/fibre_arithmetic_and_selmer/selmer_e08/`): read them with `history/MOVED_IN_0.9.0.md`.
 - PARI: the writer did not run PARI; review r2 ran PARI/GP 2.19.1 per ratio and per place: equal to the closed forms
   and their local factors on 42,881 ratios, 107,362 global and 1,271,390 local root numbers, 0 mismatches (`PROOF.md`
   §7a, the reviewer's data; its programs and outputs in `reviews/tier_promotions_0.9.0/r2/`).

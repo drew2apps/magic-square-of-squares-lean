@@ -53,3 +53,8 @@ Each folder `reviews/checks/<id>/` holds the programs, inputs and outputs that t
 | [`z51/`](z51/README.md) | [`review_z51.md`](../review_z51.md) |
 | [`z52/`](z52/README.md) | [`review_z52.md`](../review_z52.md) |
 | [`rev09t/`](rev09t/README.md) | [`review_rev09t.md`](../review_rev09t.md) (0.9.0; added after the restructure, by DOCS) |
+| [`revb/`](revb/README.md) | [`review_revb.md`](../review_revb.md) (0.9.1; the forced-class research, by INT31) |
+| [`revl/`](revl/README.md) | [`review_revl.md`](../review_revl.md) (0.9.1; the forced-class research, by INT31) |
+| [`revp/`](revp/README.md) | [`review_revp.md`](../review_revp.md) (0.9.1; the forced-class research, by INT31) |
+| [`ref091/`](ref091/README.md) | [`review_ref091.md`](../review_ref091.md) (0.9.1; the referee of the release candidate, by INT31b) |
+| [`independent/`](independent/README.md) | none: independent checks (0.9.1; an AI model, 6 December 2026): a Pocklington–Lehmer proof that the 155-digit prime of the forced class is prime, an ECPP verifier, and a re-implementation of Table 1 and Computation 4.7 of the G1E paper (`papers/genus-one/`) |

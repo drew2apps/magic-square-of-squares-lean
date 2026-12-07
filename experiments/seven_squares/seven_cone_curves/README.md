@@ -1,6 +1,6 @@
 # seven_cone_curves: the 28 cone supports left open, as curves (run 16, research round 14, sub-agent `conegeo`)
 
-Written by an AI model (I16c, the run-16 integrator), not read by a person.
+Written with Claude (an AI model) for this project (agent I16c, the run-16 integrator).
 
 **What.** `CONE_CURVES.md` (statements 7H-G-1 … 7H-G-10) and `NOTES.md`. No support is closed here. The 88 sign
 patterns of the 28 non-separable cone supports give 36 curves in 12 classes over ℚ (7H-G-2), irreducible and smooth in

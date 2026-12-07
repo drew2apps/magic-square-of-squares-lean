@@ -19,7 +19,7 @@ identically and five numbers must be squares: `F0 = m²b² + n²a²`, `F8 = n²b
 | Demjanenko–Manin on three curves of rank 1 (`E04`, `D1`, `E0L`) | `dm.py`, `dm2.py`, `dm3.py`; heights `height_sides.py`, `height_certify.py`; rank bounds `eclib_check.py`, `magma_check.py` | `dm_closures.txt`, `dm_evidence.txt`, `eclib_check.txt`, `magma_check.txt`, `magma_raw.txt` | 122 |
 | Demjanenko–Manin on the curves of `F0·F8·GL` | `dm_sigma.py`, `sigma_certify.py`, `sigma_exact.py` | their `.txt` outputs | 18 |
 | four points on `E0L` | `dm4.py` (with `dm4_identities.py`, `dm4_twist.py`) | `dm4_log.jsonl`, `dm4_pairs.txt` | 6 |
-| Fisher's `Θ₄` (rank exactly 1 without Magma; tier C) | `rank_fisher_theta4.py`, `rank_fisher_theta4_gen.py` | their `.txt` outputs | the 8 pairs named in `README.md`, "Not proved here" |
+| Fisher's `Θ₄` (rank exactly 1 without Magma; tier C) | `rank_fisher_theta4.py`, `rank_fisher_theta4_gen.py` | their `.txt` outputs | the 8 pairs named in `experiments/census/README.md`, "Not proved here" (the README's section until 0.9.1) |
 | the closing curve of each computation-only closure | `closing_curves_192.py` | `closing_curves_192.tsv` | the 192 |
 
 The other programs of the folder are checks, second routes and records of earlier runs; `docs/OUTPUTS.md` gives the
@@ -34,3 +34,10 @@ repository's `requirements.txt` (`pip install -c ../../../requirements.txt cypar
 prints `40 9 CLOSED by ['w*K']` in about two seconds (with cypari2; PARI first prints its stack-size line, and under a
 4 GB memory limit it also prints thread-stack warnings and still finishes). The closing curve is row 4 of
 `closing_curves_192.tsv`. A Demjanenko–Manin row needs more: `CONTRIBUTING.md`, "Check one census row".
+
+**Release 0.9.1 (INT31): `DFull.local_xs`.** `rank_second.py` has an opt-in fallback for local points when two roots of
+the curve are `p`-adically close (round 30's fix): `rank_second.WIDE_LOCAL_XS = True` turns it on; the default is off,
+because one research program (`h7_e04_rank.py`) catches the old assertion and would print other lines. The 107 rows where
+the old sampler fails are `local_xs_reproducers.tsv`, tested by `local_xs_wide_test.py` (research job `research17`);
+the 52 CI commands that import `rank_second.py`, run before and after, are in [LOCAL_XS_0.9.1.md](LOCAL_XS_0.9.1.md).
+No output of this folder changes.

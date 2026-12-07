@@ -1,6 +1,6 @@
 # review_fixes_r12_r13: round 14's fixes to rounds 12–13b (run 16)
 
-Written by an AI model (I16c, the run-16 integrator), not read by a person.
+Written with Claude (an AI model) for this project (agent I16c, the run-16 integrator).
 
 **What.** `NOTES.md`: a one-line patch of `seven_cyclotomic/update_residual.normal_form` (z41's F1: the third sign of a
 2a support; `normal_form.patch`, `check_normal_form.py`) and errata for reviews z41, z47, z48, written from the

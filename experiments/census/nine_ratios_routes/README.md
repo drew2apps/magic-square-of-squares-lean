@@ -1,6 +1,6 @@
 # nine_ratios_routes: the routes for the nine census ratios open in 0.7.0, checked again, and the 45 ratios beyond (run 16, research round 14, sub-agent `nine`)
 
-Written by an AI model (I16c, the run-16 integrator), not read by a person.
+Written with Claude (an AI model) for this project (agent I16c, the run-16 integrator).
 
 **What.** `NINE_RATIOS.md` (one table: ratio, partner, route, curves and ranks, what must be trusted; the NR-1 route
 step by step; second routes; where a step is weaker than claimed; §A step 3 with five classes; §B the 45 ratios with

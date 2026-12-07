@@ -1,0 +1,133 @@
+group	m	n	dimSel	c_in_Sel	pairings(c,basis)	consistent	s0_in_Sel	<c,s0>	B_prime_pred
+CTRL_B2	4	3	3	True	[1, 1, 1]	True	None	None	None
+CTRL_B2	12	5	3	True	[1, 1, 1]	True	None	None	None
+CTRL_B2	15	8	4	True	[1, 1, 1, 1]	True	None	None	None
+CTRL_B2	24	7	4	True	[1, 1, 1, 1]	True	None	None	None
+CTRL_B2	21	20	3	True	[1, 1, 1]	True	None	None	None
+CTRL_B2	40	9	5	True	[1, 1, 1, 1, 1]	True	None	None	None
+CTRL_N2	7	1	3	True	[1, 1, 1]	True	True	1	1
+CTRL_N2	17	7	3	True	[1, 1, 1]	True	True	1	1
+CTRL_N2	23	7	4	True	[1, 1, 1, 1]	True	True	1	1
+CTRL_N2	31	17	4	True	[1, 1, 1, 1]	True	True	1	1
+CTRL_N2	41	1	3	True	[1, 1, 1]	True	True	1	1
+CTRL_N2	49	31	3	True	[1, 1, 1]	True	True	1	1
+E	81	17	4	True	[1, 1, 1, 1]	True	False	None	None
+OPP	368	75	5	True	[1, 1, -1, 1, -1]	True	None	None	None
+E	173	11	5	True	[-1, 1, -1, 1, 1]	True	True	1	1
+OPP	268	223	5	True	[-1, 1, 1, 1, 1]	True	None	None	None
+OPP	284	125	7	True	[-1, 1, -1, 1, -1, 1, -1]	True	None	None	None
+OPP	67	60	7	True	[1, -1, -1, 1, 1, 1, 1]	True	None	None	None
+OPP	5	4	5	True	[1, 1, 1, 1, 1]	True	None	None	None
+OPP	64	25	6	True	[-1, 1, -1, -1, -1, -1]	True	None	None	None
+OPP	336	95	7	True	[1, 1, 1, 1, -1, -1, 1]	True	None	None	None
+OPP	40	11	6	True	[1, 1, 1, 1, 1, 1]	True	None	None	None
+OPP	260	149	4	True	[1, 1, 1, 1]	True	None	None	None
+OPP	208	83	4	True	[1, 1, 1, 1]	True	None	None	None
+OPP	395	164	5	True	[1, 1, 1, -1, 1]	True	None	None	None
+OPP	71	44	4	True	[1, 1, 1, 1]	True	None	None	None
+E	199	143	6	True	[1, 1, 1, 1, 1, 1]	True	True	1	1
+OPP	351	320	5	True	[1, 1, 1, 1, 1]	True	None	None	None
+OPP	181	76	5	True	[1, 1, 1, 1, 1]	True	None	None	None
+OPP	116	1	4	True	[1, 1, 1, 1]	True	None	None	None
+OPP	284	51	6	True	[-1, 1, -1, -1, 1, -1]	True	None	None	None
+E	357	299	4	True	[1, 1, 1, 1]	True	False	None	None
+OPP	328	133	4	True	[1, 1, 1, 1]	True	None	None	None
+E	29	3	4	True	[-1, -1, -1, 1]	True	False	None	None
+OPP	43	24	5	True	[-1, 1, -1, 1, -1]	True	None	None	None
+OPP	33	28	6	True	[-1, 1, 1, -1, -1, -1]	True	None	None	None
+OPP	83	60	5	True	[-1, 1, -1, 1, -1]	True	None	None	None
+OPP	351	116	5	True	[-1, 1, -1, 1, -1]	True	None	None	None
+OPP	56	25	7	True	[1, 1, 1, 1, -1, 1, 1]	True	None	None	None
+OPP	47	8	6	True	[1, 1, -1, -1, 1, 1]	True	None	None	None
+OPP	168	137	6	True	[1, 1, 1, -1, 1, 1]	True	None	None	None
+E	121	47	6	True	[-1, 1, 1, -1, -1, 1]	True	False	None	None
+OPP	12	7	5	True	[1, 1, 1, 1, 1]	True	None	None	None
+OPP	211	124	4	True	[1, 1, 1, 1]	True	None	None	None
+OPP	389	140	6	True	[1, 1, 1, 1, 1, 1]	True	None	None	None
+OPP	124	45	7	True	[1, 1, 1, 1, -1, 1, 1]	True	None	None	None
+OPP	333	200	5	True	[1, 1, 1, 1, 1]	True	None	None	None
+OPP	167	92	5	True	[-1, 1, -1, 1, -1]	True	None	None	None
+OPP	204	91	6	True	[1, 1, 1, -1, -1, 1]	True	None	None	None
+OPP	99	32	5	True	[-1, 1, -1, 1, -1]	True	None	None	None
+OPP	53	32	5	True	[-1, 1, -1, 1, -1]	True	None	None	None
+OPP	165	64	5	True	[-1, 1, -1, -1, -1]	True	None	None	None
+OPP	31	4	4	True	[1, 1, 1, 1]	True	None	None	None
+OPP	37	28	6	True	[1, -1, 1, 1, 1, 1]	True	None	None	None
+OPP	115	64	4	True	[1, 1, 1, 1]	True	None	None	None
+OPP	91	20	4	True	[1, 1, 1, 1]	True	None	None	None
+OPP	136	101	5	True	[1, 1, 1, 1, 1]	True	None	None	None
+OPP	392	375	5	True	[1, 1, 1, 1, 1]	True	None	None	None
+OPP	36	35	7	True	[1, -1, 1, 1, 1, 1, 1]	True	None	None	None
+OPP	121	4	5	True	[-1, 1, -1, -1, -1]	True	None	None	None
+OPP	309	280	5	True	[-1, -1, 1, 1, 1]	True	None	None	None
+OPP	80	63	5	True	[1, 1, 1, 1, 1]	True	None	None	None
+OPP	327	100	5	True	[1, 1, 1, 1, 1]	True	None	None	None
+OPP	100	61	6	True	[-1, 1, -1, -1, -1, -1]	True	None	None	None
+OPP	251	80	5	True	[1, 1, 1, 1, 1]	True	None	None	None
+OPP	47	4	3	True	[1, 1, 1]	True	None	None	None
+OPP	383	268	4	True	[1, 1, 1, 1]	True	None	None	None
+OPP	125	72	5	True	[-1, 1, -1, -1, -1]	True	None	None	None
+OPP	380	59	6	True	[1, 1, 1, 1, 1, 1]	True	None	None	None
+OPP	191	76	6	True	[-1, 1, -1, 1, 1, -1]	True	None	None	None
+OPP	68	3	5	True	[1, 1, 1, 1, 1]	True	None	None	None
+OPP	87	8	5	True	[-1, 1, -1, 1, -1]	True	None	None	None
+OPP	79	64	6	True	[1, 1, -1, -1, 1, 1]	True	None	None	None
+OPP	193	28	5	True	[1, 1, 1, -1, -1]	True	None	None	None
+OPP	288	43	4	True	[1, 1, 1, 1]	True	None	None	None
+OPP	23	20	4	True	[1, 1, 1, 1]	True	None	None	None
+OPP	337	220	6	True	[-1, 1, -1, -1, -1, -1]	True	None	None	None
+OPP	8	5	4	True	[1, 1, 1, 1]	True	None	None	None
+E	29	3	4	True	[-1, -1, -1, 1]	True	False	None	None
+E	273	239	5	True	[-1, 1, 1, 1, 1]	True	False	None	None
+E	379	347	4	True	[-1, -1, 1, 1]	True	True	-1	-1
+E	287	9	5	True	[1, 1, 1, 1, 1]	True	True	1	1
+E	107	51	7	True	[1, -1, -1, 1, -1, 1, 1]	True	True	1	1
+E	175	87	5	True	[1, 1, -1, 1, -1]	True	True	1	1
+E	269	117	4	True	[1, 1, 1, 1]	True	True	1	1
+E	103	57	4	True	[1, 1, 1, 1]	True	False	None	None
+E	371	197	5	True	[1, 1, 1, 1, 1]	True	True	1	1
+E	83	69	5	True	[-1, 1, 1, 1, 1]	True	False	None	None
+E	377	289	3	True	[1, 1, 1]	True	False	None	None
+E	227	211	5	True	[1, -1, -1, -1, 1]	True	True	-1	-1
+E	265	209	6	True	[1, 1, 1, 1, 1, 1]	True	True	1	1
+E	201	169	5	True	[1, 1, -1, -1, 1]	True	False	None	None
+E	63	41	4	True	[1, 1, 1, 1]	True	False	None	None
+E	383	231	6	True	[1, 1, 1, 1, 1, 1]	True	True	1	1
+E	253	179	4	True	[-1, -1, -1, 1]	True	True	-1	-1
+E	297	79	5	True	[1, 1, 1, 1, 1]	True	True	1	1
+E	359	113	5	True	[1, 1, 1, 1, 1]	True	False	None	None
+E	199	143	6	True	[1, 1, 1, 1, 1, 1]	True	True	1	1
+E	169	167	5	True	[-1, -1, -1, -1, 1]	True	True	-1	-1
+E	51	43	6	True	[-1, 1, -1, 1, 1, 1]	True	True	1	1
+E	157	149	5	True	[1, -1, -1, 1, 1]	True	False	None	None
+E	103	71	6	True	[1, 1, -1, -1, 1, 1]	True	False	None	None
+E	267	235	5	True	[-1, 1, 1, 1, 1]	True	False	None	None
+E	227	173	4	True	[-1, -1, -1, 1]	True	False	None	None
+E	381	317	4	True	[1, 1, -1, 1]	True	False	None	None
+E	169	33	6	True	[-1, 1, -1, 1, -1, 1]	True	False	None	None
+E	169	33	6	True	[-1, 1, -1, 1, -1, 1]	True	False	None	None
+E	59	37	3	True	[1, 1, 1]	True	False	None	None
+E	335	297	4	True	[-1, -1, 1, 1]	True	False	None	None
+E	359	137	5	True	[-1, -1, -1, 1, 1]	True	False	None	None
+E	283	19	5	True	[1, 1, 1, 1, 1]	True	True	1	1
+E	163	141	5	True	[-1, -1, -1, -1, 1]	True	True	-1	-1
+E	335	41	6	True	[-1, -1, 1, -1, 1, 1]	True	True	1	1
+E	265	209	6	True	[1, 1, 1, 1, 1, 1]	True	True	1	1
+E	217	169	4	True	[1, 1, 1, 1]	True	False	None	None
+E	39	23	6	True	[1, -1, -1, 1, 1, 1]	True	True	-1	-1
+E	75	11	5	True	[-1, -1, 1, 1, 1]	True	True	-1	-1
+E	229	203	3	True	[1, 1, 1]	True	False	None	None
+E	323	261	6	True	[-1, 1, -1, -1, -1, 1]	True	True	1	1
+E	347	29	5	True	[-1, -1, -1, -1, 1]	True	False	None	None
+E	67	19	3	True	[1, 1, 1]	True	False	None	None
+E	159	145	3	True	[1, 1, 1]	True	False	None	None
+E	367	231	6	True	[-1, 1, -1, 1, 1, 1]	True	True	1	1
+E	347	229	4	True	[1, 1, 1, 1]	True	False	None	None
+E	151	57	6	True	[1, -1, -1, -1, -1, 1]	True	True	-1	-1
+E	113	9	6	True	[-1, -1, 1, -1, -1, 1]	True	False	None	None
+E	323	61	5	True	[-1, -1, 1, 1, 1]	True	True	-1	-1
+E	237	197	3	True	[1, 1, 1]	True	False	None	None
+E	209	137	6	True	[-1, 1, 1, -1, -1, 1]	True	True	1	1
+E	373	85	6	True	[-1, 1, -1, 1, -1, 1]	True	True	-1	-1
+E	277	61	4	True	[1, 1, 1, 1]	True	True	1	1
+E	133	69	4	True	[-1, -1, -1, 1]	True	True	-1	-1

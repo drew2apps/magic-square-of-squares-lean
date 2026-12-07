@@ -1,6 +1,6 @@
 # t11: Fisher's higher descents on the nine I5 curves
 
-Written by an AI model (build agent t11), not read by a person. Experiment, not counted. Nothing here changes the census. Not reviewed by a separate agent; the pre-release maths referee (panel P1, `reviews/panel_p1.md`) read it: holds, with gaps (Fisher's paper read through summaries; the bounds hold up to level 4 only: a level-5 pairing could still lower them). Nothing here changes any row's status.
+Written with Claude (an AI model) for this project (build agent t11). Experiment, not counted. Nothing here changes the census. Not reviewed by a separate agent; the pre-release maths referee (panel P1, `reviews/panel_p1.md`) read it: holds, with gaps (Fisher's paper read through summaries; the bounds hold up to level 4 only: a level-5 pairing could still lower them). Nothing here changes any row's status.
 
 ## Bottom line
 
@@ -173,7 +173,7 @@ Each line prints `# matches` against its committed output.
 
 ## Run 13: the patch of round 12 C
 
-Written by an AI model (the integrator I13), not read by a person. The long-running AI session's patch
+Written with Claude (an AI model) for this project (the integrator I13). The long-running AI session's patch
 `../theta3_18313_120/t11_r12.patch` is applied here (28 November 2026, not released; `patch -p1`): `explore/explore_models.py`
 gets the right repository path (`'..', '..', '..'`), and `t11_lib.py`, `t11_theta.py` and `t11_hints.json` get a tenth
 curve, `Sig+(18313,120)` (`E⁺` of (18313,120)), on which `Θ′₃(2, 4300728497) = −1` gives rank ≤ 1 (`../theta3_18313_120/NOTES.md`;

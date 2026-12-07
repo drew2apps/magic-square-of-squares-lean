@@ -1,6 +1,6 @@
 # seven_cone_residual: the seven-square residual for k, l ≤ 6 after round 14 (run 16)
 
-Written by an AI model (I16c, the run-16 integrator), not read by a person.
+Written with Claude (an AI model) for this project (agent I16c, the run-16 integrator).
 
 **What.** `residual_k6_l6_round14.txt`: **28 supports, 88 sign patterns** (by `k + l` = 7 … 12: 2, 2, 8, 6, 8, 2), one
 line per support with its invariant `m` and the genus of its curve; `closed_round14.txt`: the six supports closed by

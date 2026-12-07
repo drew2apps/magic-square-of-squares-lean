@@ -621,6 +621,9 @@ jobs:
     # Since 0.9.0 (PROMO) a second step reruns review r3's exact m = 4 count for Theorem 9.6 (genus2/tierC/thm96/; about
     # 3-5 minutes on 2 to 3 shared cores here, so perhaps 10-15 minutes on GitHub's runner at the ratio of research; the
     # job stays well under its limit of 120).
+    # Since 0.9.1 (INT31) a third step runs local_xs_wide_test.py and its --negative control, Corollary 3's corollary.py
+    # and check_revb_applied.py (about 5-8 minutes on 2 shared cores here, so perhaps 15-25 minutes on GitHub's runner at
+    # the ratio of research; the job's estimate is then about 95-110 of its 120 minutes).
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
@@ -688,6 +691,25 @@ jobs:
           cd "$W"
           git diff --exit-code
           test -z "$(git status --porcelain)" || { git status --porcelain; exit 1; }   # dry run of this script by PROMO on a fresh clone of 10b5915 (python-flint 0.9.0, Python 3.13, nice 10): exit 0, 194 s, tree clean; a changed h in a copy of the committed output is refused
+      - name: 0.9.1, the forced Cassels-Tate class (experiments/fibre_arithmetic_and_selmer/forced_class/; tiers C and D by the owner's decision of 7 December 2026) and the opt-in fix of DFull.local_xs (scripts/census/g1_full/local_xs_wide_test.py)
+        shell: bash
+        run: |
+          set -e -o pipefail
+          # INT31 (0.9.1). The 107 rows of local_xs_reproducers.tsv (research round 28) where DFull.local_xs of rank_second.py
+          # found no local point: with rank_second.WIDE_LOCAL_XS = True every row gives three points, each checked by the
+          # test's own p-adic square test; --negative: with the default (off) the first three rows still raise, and a planted
+          # non-point is refused. Then Corollary 3 of theorem_b/PROOF.md (corollary.py: the 484 classes, the 155-digit prime,
+          # the 31 census pairs of F, 443 family members), compared with the committed output, and the check that the review
+          # REV-B's replacement texts stand word for word in theorem_b/PROOF.md. The programs only read; -B writes no bytecode.
+          export SYMPY_GROUND_TYPES=gmpy
+          pip install -q -c "$GITHUB_WORKSPACE/requirements.txt" cypari2 sympy python-flint
+          W="$GITHUB_WORKSPACE"; FC=experiments/fibre_arithmetic_and_selmer/forced_class
+          python3 -I -B scripts/census/g1_full/local_xs_wide_test.py | tail -1 | grep -q '^local_xs_wide_test: OK (107 rows, 0 failures)$'
+          python3 -I -B scripts/census/g1_full/local_xs_wide_test.py --negative | tail -1 | grep -q '^local_xs_wide_test --negative: OK'
+          python3 -I -B $FC/theorem_b/corollary.py "$W" "$W/$FC/programs" 40 2>/dev/null | grep -v 'PARI stack' | diff - <(grep -v 'PARI stack' $FC/theorem_b/corollary.out)
+          python3 -I -B $FC/theorem_b/check_revb_applied.py reviews/review_revb.md $FC/theorem_b/PROOF.md | tail -1 | grep -q '^ALL APPLIED$'
+          git diff --exit-code
+          test -z "$(git status --porcelain)" || { git status --porcelain; exit 1; }   # dry run of this step by INT31 on a fresh clone (Python 3.13, the pinned versions, 2 shared cores): exit 0, tree clean; local_xs_wide_test.py 302 s, --negative 8 s, corollary.py 4 s
 
   last-pair:
     # LAST_PAIR.md: the argument for (627,364) and (991,263). An experiment, not counted in the census. This job reruns every

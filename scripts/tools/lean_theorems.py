@@ -239,8 +239,8 @@ def selftest():
     return ok and not bad
 
 
-COUNT_DOCS = ['README.md', 'REPRODUCE.md', 'LEDGER.md', 'MAP.md', 'CITATION.cff', 'CONTRIBUTING.md',
-              'docs/RESULTS_INDEX.md', 'docs/GLOSSARY.md']
+COUNT_DOCS = ['README.md', 'REPRODUCE.md', 'LEDGER.md', 'docs/MAP.md', 'CITATION.cff', 'CONTRIBUTING.md',
+              'docs/RESULTS_INDEX.md', 'docs/GLOSSARY.md', 'docs/LEAN_RESULTS.md']   # 0.9.1: the README's Lean table moved
 ROOTS = (('MagicSquareOfSquares', 'MagicSquareOfSquares.lean'), ('lean_rank/LeanRank', 'lean_rank/LeanRank.lean'))
 
 

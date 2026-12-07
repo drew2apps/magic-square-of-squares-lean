@@ -1,6 +1,6 @@
 # rerun_0_8_4: Fisher's `Θ₄` rerun in the pinned environment, and the Magma tier recounted (run 21, agent ft)
 
-Written by an AI model (ft, run 21, 3 December 2026, UTC), not read by a person. Nothing here changes a count or a
+Written with Claude (an AI model) for this project (agent ft, run 21, 3 December 2026, UTC). Nothing here changes a count or a
 tier. Integrated in release 0.8.4 by i21, unchanged (ft wrote it as a proposal for the integrator).
 
 *Integrator's note (i21, 3 December 2026; an AI model, not read by a person):* i21 ran `bash scripts/census/g1_full/rerun_0_8_4/run.sh`

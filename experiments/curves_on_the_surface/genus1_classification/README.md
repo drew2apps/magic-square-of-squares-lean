@@ -1,4 +1,4 @@
-Written by an AI model (I25, the integrator of release 0.8.5), not read by a person. 4 December 2026 (UTC).
+Written with Claude (an AI model) for this project (agent I25, the integrator of release 0.8.5). 4 December 2026 (UTC).
 
 # The curves of geometric genus ≤ 1 on the resolved surface `Ṽ`: the classification G1E (tier C)
 
@@ -70,7 +70,7 @@ is a cross-check, not a step of the proof.
 ## Prior art (searched; nothing here is claimed as new beyond "not found in the sources searched")
 
 - **Auel–Singer, arXiv:2609.09351** (v1, 8 September 2026, unrefereed; read in full from its source by the prior-art
-  agent PRIOR, `docs/archive/PRIOR_ART_2026-12.md` Part A1): they exhibit the 16 curves of genus 1 over the centre line, each
+  agent PRIOR, `history/docs/PRIOR_ART_2026-12.md` Part A1): they exhibit the 16 curves of genus 1 over the centre line, each
   `≅ y² = x³ − x` over ℚ(i) (Prop. 3.3), and the 128 conics (Prop. 3.1), and prove that `V` contains no lines
   (Prop. A.1); they leave open whether the 128 are all the conics (Remark A.2), **do not classify** the curves of
   genus 0 or 1, and state **no conditional theorem** (they note that Bombieri–Lang would give an open set without
@@ -91,6 +91,7 @@ is a cross-check, not a step of the proof.
   person should check before G1E is called new): a classification of the
   curves of genus ≤ 1 on `Ṽ`; the certificate by Newton-polygon lower bounds and one modular gcd for a rank locus over
   the generic line of a pencil.
+- Found in 0.9.1, through the papers in `papers/` (known here through their citations): C. Dzoba (24 October 2026; unrefereed, not public) stated the genus-0 part first and bounded the plane degree of a curve of genus 1 by 153 by Miyaoka's inequality on a double cover of `V` (compare G1-B's 152); V. Jandhyala (Zenodo 10.5281/zenodo.24441957, 22 November 2026; unrefereed) shows that the 16 curves are the only curves of geometric genus 1 of degree at most 6 in ℙ⁸. G1E covers all degrees with no degree bound.
 
 ## What a person must read (about 8 pages; H1.md §5, `docs/reading/G1E_READER.md` §5)
 
@@ -139,7 +140,9 @@ final code (the same numbers).
 ## How to rerun
 
 Run G1E's scripts only through `g1e_run.py`: run directly, they read the author's machine path (and on a machine
-where that path exists they would read that file, not the repository's copy, without the sha256 check).
+where that path exists they would read that file, not the repository's copy, without the sha256 check). Why the path is
+not fixed in the files (the papers and the 1977 certificates pin them), and how to run `p6_sage.py` or the paper's
+supplement: [RERUN_NOTE.md](RERUN_NOTE.md) (0.9.1).
 
 G1E's scripts read the tensor file from the absolute path of the machine they were written on; they are kept byte for
 byte (the certificates record the sha256 of `line_cert.py` and `g1e_lib.py`), and `g1e_run.py` runs them with that

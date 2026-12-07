@@ -1,6 +1,6 @@
 # seven_cone_symmetric: the three symmetric cone supports of the seven-square residual (run 16, research round 14, sub-agent `conesym`)
 
-Written by an AI model (I16c, the run-16 integrator), not read by a person.
+Written with Claude (an AI model) for this project (agent I16c, the run-16 integrator).
 
 **What.** `CONE_SYMMETRIC.md` (statements 7H-S-1 … 7H-S-9) and `NOTES.md`. On the supports `(k,k),(k,−(k−1)),(k−1,−k)`,
 `k = 4, 5, 6` (12 sign patterns), a non-degenerate solution of relation (E) gives `x ∈ ℚ` with `f1(x)`, `−x`, `x + 4`

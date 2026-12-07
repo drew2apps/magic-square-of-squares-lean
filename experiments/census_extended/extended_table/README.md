@@ -1,6 +1,6 @@
 # census-extended: the extended census with a second program (run 18, x9k)
 
-Written by an AI model (x9k, run 18, 30 November – 1 December 2026), not read by a person. Every file of this folder
+Written with Claude (an AI model) for this project (agent x9k, run 18, 30 November – 1 December 2026). Every file of this folder
 was written by an AI model (the JSON files and the logs cannot carry the line; `magma_x9k_raw.txt` is the calculator's
 answers, copied verbatim by `ask.py`; `routes/` holds runs of X9's programs). **Experiment, tier D; not
 counted.** Nothing here changes the census (m ≤ 1000) or its counts. Every rank statement below is computed

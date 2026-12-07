@@ -1,0 +1,7 @@
+ratios checked: 1216587  max m: 2000
+(direct ELS, law) counts: {('False', False): 962783, ('True', True): 253804}
+mismatches: 0 []
+failing places: {'2': 608087, 'p|b, p=5 mod 8': 1517109}
+undetermined: 0
+census pairs found in the run: 425  ELS among them: 425  satisfying the law: 425
+ELS ratios with b a non-square modulo p (so the mod-p clauses of edge_norm are not implied): {7: 126838, 31: 126989, 17: 111420, 47: 127060}

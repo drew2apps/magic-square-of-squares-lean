@@ -1,4 +1,4 @@
-Written by an AI model (ms), not read by a person. [This line added by I25; the table below is ms's output.]
+Written with Claude (an AI model) for this project (agent ms). [This line added by I25; the table below is ms's output.]
 
 | row | type | E_0L (μ=4) | E_04 (μ=2) | E_L4 (μ=2) | E_08 (μ=1) | E_LU (μ=1) | verdict |
 |---|---|---|---|---|---|---|---|

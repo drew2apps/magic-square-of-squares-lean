@@ -1,0 +1,12 @@
+psi(P) on E: True
+pi(P) on E: True
+2*psi(P) == pi(P): True  2*psi(P) == -pi(P): False
+tau_1 (fixes y_1, negates others): psi(tau P) == psi(P)+T_1: True
+tau_2 (fixes y_2, negates others): psi(tau P) == psi(P)+T_2: True
+tau_3 (fixes y_3, negates others): psi(tau P) == psi(P)+T_3: True
+sigma_1 (cone forgetting y_1): psi(sigma P)+psi(P) == T_1: True ; == other T: [False, False]
+sigma_2 (cone forgetting y_2): psi(sigma P)+psi(P) == T_2: True ; == other T: [False, False]
+sigma_3 (cone forgetting y_3): psi(sigma P)+psi(P) == T_3: True ; == other T: [False, False]
+sigma_z (cone forgetting z): psi(sigma_z P) == -psi(P): True
+parametrised point on conic: True
+tangent form along the parametrisation (homogeneous, deg-2 in t after clearing): -2*(A*U0 + B*V0*t)**2/(A + B*t**2)
