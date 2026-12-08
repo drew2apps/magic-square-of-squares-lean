@@ -355,6 +355,14 @@ jobs:
       - name: 0.9.1, the second routes of census rows by the forced-class sign laws (experiments/fibre_arithmetic_and_selmer/forced_class/check_second_routes.py; Theorems B, B′ and Corollary 4, tier C since the owner's decision of 7 December 2026; no count change), recomputed from the census list and compared with the committed table, with planted faults refused (plain Python; under a second)
         shell: bash
         run: python3 -I -B experiments/fibre_arithmetic_and_selmer/forced_class/check_second_routes.py && python3 -I -B experiments/fibre_arithmetic_and_selmer/forced_class/check_second_routes.py --selftest
+      - name: 0.9.2, the surface W (tier D; LEDGER.md, section "The surface W"), checks C1 and C2 of experiments/exceptional_locus/surface_w/check_surface_w.py - C1 the identities of the rows on W and its fibres and on the corner law (the W square and its corners, the swap, the fibre forms against the census five forms, the one-condition corner law, the two edge-ratio laws agree, the W_k squares) on random integers; C2 Theorem 1(d)'s point counts #D_d(F_p) = p + 1 - a_p(E_core(dm)); each with a planted fault refused (plain Python; under a second each in the dry run of 8 December 2026)
+        shell: bash
+        run: |
+          set -e -o pipefail
+          python3 -I -B experiments/exceptional_locus/surface_w/check_surface_w.py identities
+          python3 -I -B experiments/exceptional_locus/surface_w/check_surface_w.py identities --selftest
+          python3 -I -B experiments/exceptional_locus/surface_w/check_surface_w.py ap
+          python3 -I -B experiments/exceptional_locus/surface_w/check_surface_w.py ap --selftest
       - name: transcript checkers, counts, and a small rerun of each descent program
         shell: bash
         run: |

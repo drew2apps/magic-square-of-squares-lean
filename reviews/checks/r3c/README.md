@@ -1,0 +1,7 @@
+Written with Claude (an AI model), 8 December 2026 (UTC), by the integrator INT010 for release 0.10.0. Not checked by a person.
+
+# `reviews/checks/r3c/`: the programs of the review review_r3c
+
+The report is [../../review_r3c.md](../../review_r3c.md) (verdict: holds with gaps (C0* an estimate, not a bound; uniformity needs a parametric archimedean bound; the non-archimedean sups a sketch)); what it checks is in `LEDGER.md`, section "The surface W", and `experiments/exceptional_locus/surface_w/`. These are the reviewer's programs and outputs, written by the reviewer and run with `python3 -I`, changed only in their paths: the absolute paths of the reviewer's work folder and of the research folders are now relative to this folder (run each from here). The programs that the report cites, and the outputs under 100 KB (JSON) or 200 KB (text) that it cites, are committed; the report's "Scripts" section says what each does and how it was run. No CI job runs them.
+
+Files: `boxK8_summary.json`, `ginf_29_12.log`, `ginf_5_2.log`, `ginf_70_29.log`, `global_cubic_2_1.log`, `global_quad_2_1.log`, `r_box16.py`, `r_boxK.gp`, `r_boxK.py`, `r_boxK_xcheck.py`, `r_cubicpts.py`, `r_fibre.gp`, `r_fibre.json`, `r_fibre.py`, `r_ginf.gp`, `r_ginf.py`, `r_ginf_probe.py`, `r_global.gp`, `r_global.py`, `r_global2.gp`, `r_global2.py`, `r_identities.py`, `r_norm.py`, `r_quadpts.py`, `r_signscan.py`, `r_symG.py`, `r_wash.py`.

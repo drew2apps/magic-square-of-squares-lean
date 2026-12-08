@@ -1,0 +1,6 @@
+# Written with Claude (an AI model): output of the script of the same name (push4_twist).
+PARI stack size set to 400000000 bytes, maximum size set to 400003072
+Z3 Z4 identity: True
+Z1 Z2 identity: True
+(1d^k) #D_d^k(F_p) = p+1-a_p(E_core(dmk)): agree 2576 disagree 0 ; wrong curve E_core(dm) separated on 60 of 60
+(T^k)  #D'_f^k(F_p) = p+1-a_p(F_T^(fk)): agree 2576 disagree 0 ; wrong twist F_T^(f) separated on 60 of 60

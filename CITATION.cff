@@ -12,8 +12,8 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24435351
     description: "Zenodo concept DOI; resolves to the latest archived version"
-version: 0.9.1
-date-released: 2026-12-07
+version: 0.9.2
+date-released: 2026-12-08
 abstract: >-
   Is there a 3x3 magic square whose nine entries are distinct perfect squares? The problem is open, and it is not
   solved here. This repository holds Lean 4 proofs, computations and written proofs about it; each result has a
@@ -42,7 +42,8 @@ abstract: >-
   the forced Cassels-Tate class on an elliptic curve of
   each edge ratio: a sign law that excludes an explicit infinite family of edge ratios passing every congruence test
   of the census, and, ordered by (m^2 + n^2)/2, a positive proportion of the partner classes of such ratios, with no
-  change to the census. Computed or
+  change to the census. Release 0.9.2 adds, at tier D, the surface W (a magic square of squares whose edge ratio obeys
+  the corner law, in Gaussian form), studied fibre by fibre, with negative results; no change to the census. Computed or
   experimental (tier D): an
   extended census beyond m = 1000; a degree bound for curves of genus 1, given a quoted remark of Miyaoka
   (G1-B, tier D); research notes; and partial work on curves of genus 2 to 4 (stopped on 4 December 2026). The

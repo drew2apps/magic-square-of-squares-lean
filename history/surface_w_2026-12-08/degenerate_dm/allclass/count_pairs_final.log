@@ -1,0 +1,12 @@
+# Written with Claude (an AI model). push4_allclass output (Tier D: machine output, not read by a person).
+classes closed modulo C0*: 564
+pair lines (both orientations): 221859 {'no side closed': 61157, 'one side closed': 107122, 'both sides closed': 53580}
+unordered pairs: 111290 {'no side closed': 30762, 'one side closed': 53559, 'both sides closed': 26969}
+removed (>= 1 side closed), lines: 160702 = 72.4%
+status of the remaining lines:
+   ('rank 1, generators missing', 'rank 1, generators missing') 55758
+   ('rank 1, generators missing', 'rank bounds [3, 3]') 3340
+   ('rank 1, generators missing', 'rank bounds [1, 3]') 1930
+   ('rank bounds [1, 3]', 'rank bounds [3, 3]') 60
+   ('rank bounds [3, 3]', 'rank bounds [3, 3]') 55
+   ('rank bounds [1, 3]', 'rank bounds [1, 3]') 14

@@ -1,0 +1,15 @@
+PARI stack size set to 200000000 bytes, maximum size set to 200003584
+thin FibRho2(8/15) vs Fib(4,1): max | |g| - |g| | = 4.440892098500626e-16
+  fail (0.5, 0.504) (0.0015933832438152777+0.9989987292934053j) theta0d
+(0.5, 0.504) last widths {'1': 0.3809, 'i': 0.1551}
+  fail (0.49, 0.51) (-0.9989537016569398+0.009617793192708909j) logabs0
+(0.49, 0.51) last widths {'1': 1.3565, 'i': 0.5146}
+  fail (0.3, 0.32) (0.9989316607305293-0.011684912928509232j) logabs0
+(0.3, 0.32) last widths {'1': 1.3601, 'i': 0.5376}
+(0.7, 0.705) last widths {'1': 0.4898, 'i': 0.2501}
+rho containment checks (T charts) 318 misses 0 box fails 3
+(0.5, 0.504) branch last widths {'1': 0.1463, 'i': 0.13}
+(0.49, 0.51) branch last widths {'1': 0.726, 'i': 0.583}
+(0.3, 0.32) branch last widths {'1': 0.6994, 'i': 0.5849}
+(0.7, 0.705) branch last widths {'1': 0.2231, 'i': 0.197}
+branch-chart containment checks 384 misses 0 box fails 3

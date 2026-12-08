@@ -56,5 +56,9 @@ Each folder `reviews/checks/<id>/` holds the programs, inputs and outputs that t
 | [`revb/`](revb/README.md) | [`review_revb.md`](../review_revb.md) (0.9.1; the forced-class research, by INT31) |
 | [`revl/`](revl/README.md) | [`review_revl.md`](../review_revl.md) (0.9.1; the forced-class research, by INT31) |
 | [`revp/`](revp/README.md) | [`review_revp.md`](../review_revp.md) (0.9.1; the forced-class research, by INT31) |
+| [`closure/`](closure/README.md) | [`review_closure.md`](../review_closure.md) (0.9.2; the surface W, by INT010) |
+| [`r3c/`](r3c/README.md) | [`review_r3c.md`](../review_r3c.md) (0.9.2; the surface W, by INT010) |
+| [`rev010a/`](rev010a/README.md) | [`review_rev010a.md`](../review_rev010a.md) (0.9.2; the surface W, by INT010) |
+| [`rev010b/`](rev010b/README.md) | [`review_rev010b.md`](../review_rev010b.md) (0.9.2; the surface W, by INT010); since 0.9.2 three of its programs read moved paths: `corF_check.py` and `corF_kb.py` read `surface_w/congruent/cong/`, now `history/surface_w_2026-12-08/congruent/cong/` (first `xz -dk` its `fibre_close_*.jsonl.xz`), and `run_twist.py` reads the census files of `corner_law/twist/`, which `run_census.sh` now writes in `experiments/exceptional_locus/surface_w/corner_law/` (`docs/OUTPUTS.md`); change the path at the top of each (the programs are unedited) |
 | [`ref091/`](ref091/README.md) | [`review_ref091.md`](../review_ref091.md) (0.9.1; the referee of the release candidate, by INT31b) |
 | [`independent/`](independent/README.md) | none: independent checks (0.9.1; an AI model, 6 December 2026): a Pocklington–Lehmer proof that the 155-digit prime of the forced class is prime, an ECPP verifier, and a re-implementation of Table 1 and Computation 4.7 of the G1E paper (`papers/genus-one/`) |

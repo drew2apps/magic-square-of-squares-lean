@@ -880,3 +880,35 @@ jobs:
           python3 mut_hint.py | diff - mut_hint_out.txt
           cd "$GITHUB_WORKSPACE/experiments/cuboid_and_related/perfect_triangle"
           python3 pt.py scan 1 200 0.867 | diff - pt_scan_200.txt
+
+  surface-w:
+    # 0.9.2 (INT010 for the candidate first called 0.10.0, R092; 8 December 2026): the surface W (LEDGER.md, section "The
+    # surface W"; experiments/exceptional_locus/surface_w/README.md; tier D, not counted). Checks C3 and C4 of experiments/exceptional_locus/surface_w/check_surface_w.py, each in a temporary
+    # directory, each with a planted fault refused. Dry run of 8 December 2026 on 2 shared cores: twist_local 3.5 s,
+    # its selftest 2.6 s; fibre108 7.6 s, its selftest 30 s (with REF010's containment test). C3 is the twisted-surface census in small (k = 5233, the
+    # fibres with r <= 20) with Lemma P on the killing primes, the k = 1 control and three inadmissible k; C4 certifies the
+    # archimedean sups on the fibre tau = 2 + i at the loose threshold "sampled + 3" by ball arithmetic and checks
+    # C0* < (5/2)(1/2) log(c_h/2) (the archimedean input of Theorem 108 only; the non-archimedean bounds are written proofs); its selftest also checks that the enclosures the certifier accepts contain point values at random points of their boxes (REF010 S3: a midpoint-only evaluation in driver.py is refused).
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: '3.13'
+      - name: C3 twist_local and C4 fibre108, with their selftests; the reviews' replacement texts
+        shell: bash
+        run: |
+          set -e -o pipefail
+          pip install -q -c "$GITHUB_WORKSPACE/requirements.txt" cypari2 python-flint sympy
+          export SYMPY_GROUND_TYPES=gmpy
+          W=experiments/exceptional_locus/surface_w/check_surface_w.py
+          python3 -I -B $W twist_local
+          python3 -I -B $W twist_local --selftest
+          python3 -I -B $W fibre108
+          python3 -I -B $W fibre108 --selftest
+          # the reviews' replacement texts, verbatim in the files they were applied to (plain Python, under a second)
+          python3 -I -B experiments/exceptional_locus/surface_w/check_review_texts_applied.py | tail -1 | grep -q '^ALL APPLIED'
+          python3 -I -B experiments/exceptional_locus/surface_w/check_review_texts_applied.py --selftest
+          git diff --exit-code
+          test -z "$(git status --porcelain)"

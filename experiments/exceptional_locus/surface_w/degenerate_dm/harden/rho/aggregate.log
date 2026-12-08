@@ -1,0 +1,4 @@
+-- all accepted (0 uncovered) intervals:
+certified rho in [0.060000, 0.891125]  (158 intervals): sup|g^(1)| <= 3918.5038, sup|g^(i)| <= 377.8982;  max < 11.42: False;  2log((1+rho)/(1-rho)) at the top = 5.7095
+-- ranges with every interval below 11.42 (usable for the uniform corollary):
+   [0.060000, 0.891125]: sup|g^(1)| <= 10.8729, sup|g^(i)| <= 6.6997

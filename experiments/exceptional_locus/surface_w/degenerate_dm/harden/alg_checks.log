@@ -1,0 +1,14 @@
+(1) alpha is an automorphism of D: True
+(1b) alpha(1/t) = s1*t/s2
+(2) p|c_h: D and D'' reductions equal: True
+    sigma in Aut(D~): True
+(3) p|ab: (i Y1)^2 - A(t^4-1) = 0
+    sigma in Aut(D~): True
+    sigma^2 = (t, -1) * Y1  (hyperelliptic involution)
+(4) mu^2 - mu^-2 - ab*c_h/(s1 s2)^2 = 0
+(5) c=1, alpha=-1: degrees on C+ = [0, 4, 4, 0], m = -8, |g(x+)| = |m| L/4 = 8/4 L
+(5) c=1, alpha=I: degrees on C+ = [2, 2, 2, 2], m = 0, |g(x+)| = |m| L/4 = 0/4 L
+(5) c=1, alpha=-I: degrees on C+ = [2, 2, 2, 2], m = 0, |g(x+)| = |m| L/4 = 0/4 L
+(5) c=I, alpha=-1: degrees on C+ = [2, 2, 2, 2], m = 0, |g(x+)| = |m| L/4 = 0/4 L
+(5) c=I, alpha=I: degrees on C+ = [0, 4, 4, 0], m = -8, |g(x+)| = |m| L/4 = 8/4 L
+(5) c=I, alpha=-I: degrees on C+ = [4, 0, 0, 4], m = 8, |g(x+)| = |m| L/4 = 8/4 L

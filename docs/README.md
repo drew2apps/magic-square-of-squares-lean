@@ -33,6 +33,7 @@ then the topic documents, then run notes and reviews. Labels (G1E, M3-12, REV25-
 | [DECISIONS.md](DECISIONS.md) | The census's counting rule, and the owner's decisions that introduced it |
 | [OUTPUTS.md](OUTPUTS.md) | The committed outputs and how each is made; those that CI does not regenerate |
 | [G1_FULL_SYSTEM.md](G1_FULL_SYSTEM.md) | The five forms, the 34 obstructing primes, the census and its closures |
+| [SURFACE_W.md](SURFACE_W.md) | (0.9.2, tier D) The surface W on one page: what is known unconditionally, under Hypothesis H, given ranks or quoted theorems, and only computed |
 | [FOUR_POINTS.md](FOUR_POINTS.md) | The four-point argument (6 ratios, counted apart) |
 | [UNIFORM_RANK.md](UNIFORM_RANK.md) | Theorems 1 and 2 (rank ≥ 1, ≥ 2 of `E⁺`, `E⁻`), in Lean (`lean_rank/`) |
 | [CLASS.md](CLASS.md), [COMPLETE.md](COMPLETE.md) | The class of a solution; Theorem C, the local information at the bad primes |
@@ -54,6 +55,7 @@ then the topic documents, then run notes and reviews. Labels (G1E, M3-12, REV25-
 | File | What |
 |---|---|
 | [AUDIT_REQUEST.md](AUDIT_REQUEST.md) | What an outside reader is asked to check, with four closures worked out |
+| [REVIEWING.md](REVIEWING.md) | How to check this work: the five claims, where each proof is, what to run, how long it takes, how to report |
 | [reading/](reading/README.md) | Reader packets: a cover page per result (the nine Lean closures, G1E, M3-12, local laws, centre primes, Theorem B (forced class)) |
 | [audit/](audit/) | Checking sheets for the second-descent chain and for Theorem A |
 

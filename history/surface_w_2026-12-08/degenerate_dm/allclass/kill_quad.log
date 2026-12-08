@@ -1,0 +1,12 @@
+# Written with Claude (an AI model). push4_allclass output (Tier D: machine output, not read by a person).
+PARI stack size set to 1400000000 bytes, maximum size set to 1400000512
+== 2+1i: 4 quadratic points
+   pt 1: d=-7: (+0.000000000000, -0.704362709897); d=2: (-0.000000000000, -0.704362709897); d=7: (-0.000000000000, -0.704362709897); d=13: (-0.000000000000, -0.704362709897)  spread 4.1e-76
+   distinct |(8Psi_1, 8Psi_i)| orbits: [(0.0, 0.70436271)]
+== 4+1i: 4 quadratic points
+   pt 1: d=11: (-0.000000000000, -0.746324176689); d=161: (+0.000000000000, -0.746324176689); d=221: (+0.000000000000, -0.746324176689)  spread 9.7e-76
+   distinct |(8Psi_1, 8Psi_i)| orbits: [(0.0, 0.74632418)]
+== 8+3i: 4 quadratic points
+   pt 1: d=574: (+0.000000000000, -0.695662123497); d=721: (+0.000000000000, -0.695662123497); d=2881: (+0.000000000000, -0.695662123497)  spread 5.5e-76
+   distinct |(8Psi_1, 8Psi_i)| orbits: [(0.0, 0.69566212)]
+done

@@ -1,0 +1,34 @@
+# Written with Claude (an AI model) for this project (conductor, 7 December 2026).
+name: Report an error
+description: A step of a proof, a computation, a Lean statement or a document that looks wrong.
+title: "[error] "
+labels: ["error report"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: File and line, theorem name, or paper and section (for example papers/edge-ratios, Theorem B, Step 3).
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong
+      description: The claim as written, and why you think it fails (a counterexample, a gap, a wrong reference, a typo in a number).
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How you checked
+      description: Optional. Commands you ran, outputs, or the source you compared with.
+  - type: dropdown
+    id: credit
+    attributes:
+      label: Credit
+      description: Confirmed errors are credited in LEDGER.md and CHANGES.md.
+      options:
+        - Credit me by my GitHub name
+        - Credit me by another name (say which below)
+        - No credit, please
