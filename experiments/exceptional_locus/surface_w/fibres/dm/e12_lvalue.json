@@ -1,0 +1,62 @@
+{
+ "13,10": {
+  "pair": "C1C2",
+  "conductor": "1213008866160",
+  "analytic_rank": 0,
+  "L": "304945923/100000000",
+  "tors": 8,
+  "npts": 8,
+  "xs": [
+   "-1/1",
+   "0/1",
+   "1/1"
+  ],
+  "nondeg": [],
+  "verdict": "closed (analytic rank 0, numerical)"
+ },
+ "8,7": {
+  "pair": "C1C2",
+  "conductor": "2338638960",
+  "analytic_rank": 0,
+  "L": "10259087/10000000",
+  "tors": 8,
+  "npts": 8,
+  "xs": [
+   "-1/1",
+   "0/1",
+   "1/1"
+  ],
+  "nondeg": [],
+  "verdict": "closed (analytic rank 0, numerical)"
+ },
+ "12,7": {
+  "pair": "C3C4",
+  "conductor": "14784573930",
+  "analytic_rank": 0,
+  "L": "1192406769/100000000",
+  "tors": 8,
+  "npts": 8,
+  "xs": [
+   "-1/1",
+   "0/1",
+   "1/1"
+  ],
+  "nondeg": [],
+  "verdict": "closed (analytic rank 0, numerical)"
+ },
+ "13,8": {
+  "pair": "C3C4",
+  "conductor": "20506905510",
+  "analytic_rank": 0,
+  "L": "39520477/3125000",
+  "tors": 8,
+  "npts": 8,
+  "xs": [
+   "-1/1",
+   "0/1",
+   "1/1"
+  ],
+  "nondeg": [],
+  "verdict": "closed (analytic rank 0, numerical)"
+ }
+}

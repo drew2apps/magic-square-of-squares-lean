@@ -1,0 +1,7 @@
+T = [2753, 1, 2237, 2837]  2-adic odd parts mod 8: (1, 1, 5, 5) in found I_2: True
+  17 1 target 1,1,e,1 -> ('circle chart', 4, '1129663', '673605')
+  41 1 target e,1,1,1 -> ('circle chart', 5, '81947069', '102371016')
+  2237 5 target 1,1,p,1 -> ('near-cancellation point', 38384825991150424440, 116741740810201262587)
+  2753 1 target p,1,e,e -> ('odd-pattern point', 1, 255970908245317575110, 2, 398516620666702991123)
+  2837 5 target 1,1,1,p -> ('near-cancellation point', 495371653839653433505, 263322083475508629529)
+places checked: 2261 with nontrivial target: 996 without witness: []

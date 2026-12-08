@@ -162,6 +162,7 @@ by a newer push, so start them only when no other push is pending.
 | `scan-5000` | `research.yml`; D | the four-class descent on all 20,423 ratios to 5000; the rational-distance scans | about 61 minutes |
 | `scan-15000` | `research.yml`; D | the criterion and the four-class descent for `5000 < m ≤ 15000` | about 49 minutes |
 | `square-section` | `research.yml`; C | `square_section.py --mmax 300` against its two outputs | about 6 minutes |
+| `surface-w` | `research.yml`; D | (0.10.0) the surface W: `check_surface_w.py twist_local` (the twisted-surface census in small, Lemma P, controls) and `fibre108` (the archimedean input of Theorem 108 on `2 + i`, certified by ball arithmetic), each with a planted fault refused; C1 `identities` and C2 `ap` run in `ci.yml`'s `quick` | under a minute (dry run on 2 shared cores: 47 s with the selftests, the containment test of REF010 S3 included) |
 
 The jobs do not regenerate everything: `docs/OUTPUTS.md` lists the committed outputs that no job reruns, with the
 command and time of each (the wide runs, the Magma transcripts and others). No job reruns the folders of

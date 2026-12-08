@@ -50,15 +50,17 @@ More (the second Lean project, everything CI reruns): [REPRODUCE.md](REPRODUCE.m
 | the Lean statements | [docs/LEAN_RESULTS.md](docs/LEAN_RESULTS.md) |
 | the census; the surface; the forced class | [census](experiments/census/README.md) · [curves](experiments/curves_on_the_surface/README.md) · [forced class](experiments/fibre_arithmetic_and_selmer/README.md) |
 | one result, for a mathematician | [docs/reading/](docs/reading/README.md) |
+| the surface W, both ratios of exceptional type (0.10.0, tier D) | [docs/SURFACE_W.md](docs/SURFACE_W.md) |
 | prior art | [docs/NOVELTY.md](docs/NOVELTY.md) |
 | every document; every topic | [docs/](docs/) · [experiments/](experiments/README.md) |
+| how to check us (five claims, where the proofs are) | [docs/REVIEWING.md](docs/REVIEWING.md) |
 | how to help | [CONTRIBUTING.md](CONTRIBUTING.md) |
 
 ## Papers
 
 Three preprints by Drew Carlson, written with AI tools as each paper's acknowledgements say, not peer-reviewed, are in
 [papers/](papers/README.md): rational curves (genus 0; [aiXiv:2612.00004v2](https://aixiv.online/abs/2612.00004)), curves of
-genus at most one (G1E; [aiXiv:2612.02329v1](https://aixiv.online/abs/2612.02329)), and edge ratios (the forced class;
+genus at most one (G1E; [aiXiv:2612.02329v2](https://aixiv.online/abs/2612.02329)), and edge ratios (the forced class;
 [aiXiv:2612.02330v1](https://aixiv.online/abs/2612.02330)), as the author posted them on aiXiv (aixiv.online, not arXiv) on
 7 December 2026. They cite release v0.9.0 (commit `5322aec`,
 Zenodo [10.5281/zenodo.24885474](https://doi.org/10.5281/zenodo.24885474)); no file they cite has changed since.
@@ -73,5 +75,5 @@ through independent peer review, and no person has yet checked them line by line
 
 ## Cite
 
-Last release: v0.9.1 (7 December 2026). [CITATION.cff](CITATION.cff); Zenodo
+Last release: v0.10.0 (8 December 2026). [CITATION.cff](CITATION.cff); Zenodo
 [10.5281/zenodo.24435351](https://doi.org/10.5281/zenodo.24435351) (all versions). Licence: Apache 2.0 ([LICENSE](LICENSE)).

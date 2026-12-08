@@ -1,0 +1,4 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+29 12 c= 1 sign 1 signtest {1: 0.001, -1: 113.419} grid max 0.000523 opt max 0.001311 at log10|t|,arg 0.0 4.7124 claimed 0.001311
+29 12 c= I sign 1 signtest {1: 0.002, -1: 56.709} grid max 14.478427 opt max 14.47843 at log10|t|,arg 9.8 2.2229 claimed 14.47843
+{'s1': 697, 's2': 696, 'ab': 1393, 'ch': 970225, 'hG': 6.892969328210724, 'dup_err': 1.835241881624585e-55}

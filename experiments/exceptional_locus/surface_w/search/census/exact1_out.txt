@@ -1,0 +1,3 @@
+control degenerate (2+i, 3): [True, True, True, True]
+control (2+i, 3+2i): [True, False, False, False]
+pairs 1105631 degenerate 0 hist #corners square 0..4 [1105631, 0, 0, 0, 0] patterns {} W-points [] 8.7s

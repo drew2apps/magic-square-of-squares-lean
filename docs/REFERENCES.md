@@ -273,3 +273,18 @@ opened the source.
 | J. W. S. Cassels, E. V. Flynn, *Prolegomena to a middlebrow arithmetic of curves of genus 2* (1996), ch. 14; R. Kuhn (1988) | `reviews/review_revl.md`; `LEDGER.md` (section "Tier E": the genus-2 splitting) | The splitting of the Jacobian of a genus-2 curve with an extra involution (the partner swap) | Quoted by REV-L; not opened |
 | F. Lemmermeyer, *Reciprocity Laws*, ch. 5 | `forced_class/theorem_b/PROOF.md`; `LEDGER.md` (section "Tier E": Gauss's criterion) | Gauss's criterion for `(2/p)₄` (Theorem B (forced class), second equality) | Not opened |
 | G. Tenenbaum, Theorem II.5.3 | `forced_class/positive_proportion/THEOREM_P.md`; `LEDGER.md` | The Selberg–Delange theorem behind Loughran–Matthiesen's Lemma 2.8 | Not opened |
+
+## Release 0.10.0 (the surface W)
+
+Written with Claude (an AI model), the integrator INT010, 8 December 2026; not read by a person. Sources the research of 7–8 December 2026 and its reviews used (how each was read: `LEDGER.md`, tier E rows, and `docs/NOVELTY.md` §2.19):
+
+- J. H. Silverman, *Advanced Topics in the Arithmetic of Elliptic Curves* (GTM 151), Ch. VI, Thms 1.1, 2.1, 4.1: through secondary sources, not the book.
+- A. Thuillier, thèse (Rennes 2005, HAL tel-00010990), Thm 3.2.10, Prop. 3.2.13: through secondary sources.
+- M. Baker, S. Payne, J. Rabinoff, arXiv:1404.0279 (genus formula; Lemma 5.18(3)): through arXiv:1801.02479 and ABBR.
+- O. Amini, M. Baker, E. Brugallé, J. Rabinoff, Res. Math. Sci. 2 (2015) 7 (arXiv:1303.4812v3, Theorem A = Theorem 1.2): the arXiv v3.
+- S. Chan, arXiv:2004.03331, (2.3), Lemma 2.3, (2.9): the PDF.
+- F. Najman, arXiv:1005.0558 = Math. J. Okayama Univ. 53 (2011) 75–82 (torsion over `ℚ(i)`); arXiv:1005.0560 (complete classification); arXiv:1005.1528 (`x⁴ ± y⁴ = iz²` over `ℤ[i]`; the method of Theorem 1(d)): abstract pages (rev010_B).
+- L. Kulesz, J. Number Theory (1999); Kulesz–Matera–Schost: through the research reports, not opened.
+- O. M. Cain, arXiv:1908.03236 (§4); MathPages kmath417 (images not read): review_closure §8.
+- Cohen–Temkin–Trushin, Adv. Math. (2016) §3: cited by rev010_A for local degrees.
+

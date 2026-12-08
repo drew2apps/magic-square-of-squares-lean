@@ -1,0 +1,8 @@
+# Written with Claude (an AI model). Tier D. Output file (see reports/push2_vt2.md).
+  q 769 r 2273 u = (1747937, 1, 769, 769) target at q ('p', '1', 'p', 'p') found; at r ('p', '1', '1', '1') NOT found
+  q 769 r 4937 u = (3796553, 1, 769, 769) target at q ('p', '1', 'p', 'p') found; at r ('p', '1', '1', '1') found
+CANDIDATE (3796553, 1, 769, 769)
+  q 769 r 11329 u = (8712001, 1, 769, 769) target at q ('pe', '1', 'p', 'p') found; at r ('pe', '1', 'e', 'e') NOT found
+  q 769 r 14249 u = (10957481, 1, 769, 769) target at q ('p', '1', 'p', 'p') found; at r ('p', '1', '1', '1') found
+CANDIDATE (10957481, 1, 769, 769)
+q candidates scanned up to 400000 ; (q, r) pairs tested at q and r: 4 ; candidates: 2

@@ -17,8 +17,8 @@ IDs: `R-<NOVELTY id>` for a row of `docs/NOVELTY.md`; otherwise `R-<doc>-<result
 Result 1b, first statement). Nothing here changes a tier or a count; where this file and `LEDGER.md` differ,
 `LEDGER.md` is right. File:line citations in the rows of v0.8.4 are of `d477b59`; the `docs/NOVELTY.md:NNN` citations
 point at the line of the row's NOVELTY id in this tree (corrected in 0.9.0: 19 rows, R-W-01 … R-W-19, had cited lines
-of `d477b59`); `LEDGER.md` lines after 298 moved down in 0.8.5 (citations of `LEDGER.md:299`, `:310`, `:312`): search by row name. Rows: 309 (261 of v0.8.4, R-SEV-23 added in 0.9.0 and R-LEAN-091-QF78 in 0.9.1 in their topic sections; since release 0.8.5, 24 in the section "Release 0.8.5", added by the integrator I25; since
-release 0.9.0, 7 in the section "Release 0.9.0: tier promotions", added by the integrator PROMO; since release 0.9.1, 15 in the section "Release 0.9.1: the forced Cassels–Tate class", added by the integrator INT31).
+of `d477b59`); `LEDGER.md` lines after 298 moved down in 0.8.5 (citations of `LEDGER.md:299`, `:310`, `:312`): search by row name. Rows: 323 (261 of v0.8.4, R-SEV-23 added in 0.9.0 and R-LEAN-091-QF78 in 0.9.1 in their topic sections; since release 0.8.5, 24 in the section "Release 0.8.5", added by the integrator I25; since
+release 0.9.0, 7 in the section "Release 0.9.0: tier promotions", added by the integrator PROMO; since release 0.9.1, 15 in the section "Release 0.9.1: the forced Cassels–Tate class", added by the integrator INT31; since release 0.10.0, 14 in the section "Release 0.10.0: the surface W", added by the integrator INT010).
 
 ## Contents
 
@@ -38,6 +38,7 @@ release 0.9.0, 7 in the section "Release 0.9.0: tier promotions", added by the i
 - [Release 0.8.5](#release-085-4-december-2026-rows-added-by-the-integrator-i25) (24 rows)
 - [Release 0.9.0: tier promotions](#release-090-tier-promotions-5-december-2026-rows-added-by-the-integrator-promo) (7 rows)
 - [Release 0.9.1: the forced Cassels–Tate class](#release-091-the-forced-cassels-tate-class-6-december-2026-rows-added-by-the-integrator-int31) (15 rows)
+- [Release 0.10.0: the surface W](#release-0100-the-surface-w-8-december-2026-rows-added-by-the-integrator-int010) (14 rows)
 
 ## Definitions, reformulations and elementary necessary conditions
 
@@ -471,6 +472,31 @@ names Theorem 1, Theorem B, Theorem P, Theorem R and Theorem S collide with olde
 | R-091-DFULL | `DFull.local_xs` (`rank_second.py`) finds local points at the 107 rows where two roots are `p`-adically close, with the opt-in `WIDE_LOCAL_XS` (default off). | DFull fix, local_xs, no local point found, `local_xs_wide_test.py`, reproducers | D (a program and its test) | `scripts/census/g1_full/rank_second.py`, `local_xs_wide_test.py` | 0.9.1 |
 | R-091-FC-PROG | A second program for Cassels' pairing on `E′` (conic method, no repository code), agreeing with `DFull` on 3,726 pairings; the norm-equation form (320 pairings). | `cassels_own.py`, second pairing program, r27 item 2, `normform.py`, `compare.py` | D (programs) | `forced_class/programs/` | 0.9.1 |
 
+## Release 0.10.0: the surface W (8 December 2026; rows added by the integrator INT010)
+
+The research of 7–8 December 2026 (an AI research session: the moon-shot note and push rounds 1–4), in
+`experiments/exceptional_locus/surface_w/` (`LEDGER.md`, section "The surface W"; `docs/SURFACE_W.md`). Every row is tier
+D; none counted; no census count changes. Reviews: review_closure, review_r3c, rev010_A, rev010_B (separate AI reviews).
+"SW" in the IDs is "surface W". The names W, Theorem U, Theorem T, Theorem 1, Lemma B, R3, Lemma P, Corollary F and
+L1/L2 collide with older results: section "Names that collide".
+
+| ID | statement (with its hypotheses) | aliases | tier | where | release |
+|---|---|---|---|---|---|
+| R-0100-SW-PARAM | The corner law at one edge ratio puts a magic square of squares on W: `z2 + i·z8 = (1+i)u(τσ)²`, `z4 + i·z6 = (1+i)u′(τσ̄)²`, `z5 = N(τ)N(σ)`, corners `N(Z1..Z4)`; the case `c = 1` of G1_FULL_SYSTEM in Gaussian and angle form. | The surface W (surface W), W, Gaussian form, angle form, reduction, NOTE.md, the case c = 1, exceptional family, both ratios exceptional, τ ↔ σ swap | D (computed identities; review_closure: correct) | `experiments/exceptional_locus/surface_w/reduction/`; `docs/SURFACE_W.md` §1 | 0.10.0 |
+| R-0100-SW-FIBRES | For fixed `τ` the fibre `F_τ` (genus 49) is the census five-form system at `\|s1 − s2\| : \|s1 + s2\|`; the 37 fibres with `r ≤ 13` have only `t1t2 = 0` (13 by Demjanenko–Manin, one by rank 0 of `E12`; census ratios already closed). | The fibres `F_τ` (surface W), F_tau, fibre of W, moon_dm, NOTE2.md, H12, KMS family | D (computed) | `experiments/exceptional_locus/surface_w/fibres/` | 0.10.0 |
+| R-0100-SW-LAWS | Proposition L (local lemmas at bad primes) and laws A (`e = core\|ab\|`), B (`f = 1`) in gcd form; computed on 202,861 fibres `r ≤ 1000`; not uniform (M4-H). | Proposition L and laws A, B (surface W), law A, law B, fibre law, gcd form, push_lawAB | D (AI-written proofs; computation; rev010_B: holds) | `experiments/exceptional_locus/surface_w/fibre_laws/` | 0.10.0 |
+| R-0100-SW-CORNER | The corner law as one condition (`(2e+z2+z8)(2e+z4+z6)` a square or twice a square); Lemma L1 at split primes; Lemma L2 and `T = (p,1,1,1)`: the four-circle descent cannot prove the corner law (given L2, a sketch). | The corner law as one condition; Lemmas L1 and L2 (surface W), one condition, L1 (push_corner), L2 (push_corner), T = (p,1,1,1) | D (rev010_B: one condition and L1 hold) | `experiments/exceptional_locus/surface_w/corner_law/corner/` | 0.10.0 |
+| R-0100-SW-WK | The corner law ⇔ `W_k(ℚ) = ∅` for every admissible `k > 1`; no degenerate points on `W_k`; Lemma P; fake 2-Selmer set empty on 62,513 fibres (not evidence for a uniform law). | The twisted surfaces `W_k`, Lemma P (surface W), W_k, twisted surface, admissible k, Lemma P (surface W), push4_twist, k = 5233 | D (rev010_B: holds with gaps) | `experiments/exceptional_locus/surface_w/corner_law/twist/` | 0.10.0 |
+| R-0100-SW-1D | Theorem 1(d): a `ℚ(i)`-point of `d y² = s1²U⁴ − s2²V⁴`, `UV ≠ 0`, gives a point of infinite order on `E_{dm}`; so a non-congruent `core(dm)` excludes the class `e = d`; 1(d)^k; Theorems A′-1, A′-2; (D1), (D2). | Theorem 1(d) (surface W), Theorem 1(d)^k, Theorems A′-1, A′-2 (surface W), push2_aprime Theorems 1, 2, congruent numbers, descent lemma | D (AI-written proofs; rev010_B: holds) | `experiments/exceptional_locus/surface_w/congruent/cong/`, `congruent/aprime/` | 0.10.0 |
+| R-0100-SW-T | Theorem T: rank 0 of both twists `F_σ^(±g)` excludes `Z1Z2 ∈ g·ℚ(i)*²`; Corollary F (1,889 of 18,281 fibres `r ≤ 300`): special cases of X8's R3 and XF-8 + R3 + XF-1/XF-4 with a stronger hypothesis (78 vs 431 of 737 for `r ≤ 60`). | Theorem T and Corollary F (surface W), Theorem T (surface W), Corollary F (surface W), Theorem E34 (push3_qiq), both twists, either twist | D (special cases; rev010_B: holds, not new, weaker) | `experiments/exceptional_locus/surface_w/congruent/cong/` | 0.10.0 |
+| R-0100-SW-E1234 | Theorem E1234: rank 0 of `G^(±2ef)` and the torsion condition exclude `(e, f)`; `Jac ~` 15 elliptic × one genus 2 over `ℚ(i)`; blind on (1, 1). | Theorem E1234 (surface W), E′_1234, push3_qiq, quotients over Q(i) | D (rev010_B: holds with gaps) | `experiments/exceptional_locus/surface_w/congruent/qiq/` | 0.10.0 |
+| R-0100-SW-108 | R3c; Propositions NA-1..3; Theorem 108 (the 108 rank-1 fibres `r ≤ 40`: the degenerate class is the 8 degenerate points); Theorem 108-ρ (`ρ*` in [0.06, 0.891125] with the per-fibre hypotheses), given quoted theorems. | R3c, Theorem 108 and Theorem 108-ρ (surface W), R3c (surface W), Theorem 108-ρ (surface W), Theorem U (push4_harden), Propositions NA-1..3 (surface W), NONARCH_PROOFS Theorems 1-3, Lemma S, C0*, Ψ_c, degenerate class | D (AI-written proofs resting on quoted theorems; review_r3c, rev010_A: hold with gaps) | `experiments/exceptional_locus/surface_w/degenerate_dm/` | 0.10.0 |
+| R-0100-SW-ALLCLASS | Lemmas AC-A..AC-C; of 575 rank-one classes, 467 closed given Theorem 108-ρ and NA-1..3 (466 of the 574 boxed classes in the interval and the hunted class (1047+644i, 17)), 108 modulo the `C0*` estimate. | Lemmas AC-A..AC-C and the classes of rank one (surface W), Lemmas AC-A..AC-C (surface W), push4_allclass Lemma A/B/C, H-a, H-b | D (rev010_A: lemmas hold) | `experiments/exceptional_locus/surface_w/degenerate_dm/allclass/` | 0.10.0 |
+| R-0100-SW-RANK2 | The rank-2 identity `4(Ψ1 + iΨi) = μ̄·γᵀMγ`; census of 49 rank-2 fibres, conditional on the `C0*` estimate; no finiteness statement. | Rank two (surface W), push4_rank2, thin set | D (computed; conditional) | `experiments/exceptional_locus/surface_w/degenerate_dm/rank2/` | 0.10.0 |
+| R-0100-SW-SEARCH | No non-degenerate point of W with `r, p ≤ 300` and (Census A) `max(r, p) ≤ 1600`: inside L2′'s box; the lattice Censuses B, C are new. | Searches of W (surface W), search_W3, run_300, Census A, Census A′, Census B, Census C, push3_search | D (computed) | `experiments/exceptional_locus/surface_w/search/` | 0.10.0 |
+| R-0100-SW-FERMAT | The Fermat closure: corner law + (3′) ⇒ only degenerate squares; (3′) is false if Schinzel's Hypothesis H holds (four forms, given M4-H's unreviewed inputs; five forms expected); not a route to a proof (a negative result). | The Fermat closure, a remark (surface W), (3′), (3) vs (3′), (ii′), conditional closure, moon_tower, x⁴ − y⁴ = z² | D (a remark; rev010_B FATAL 1) | `experiments/exceptional_locus/surface_w/fibres/tower/` | 0.10.0 |
+| R-0100-SW-NEG | Negative results: Conjecture J false; level-2 law not forced; level-2 descent on `V_T` unobstructed; Cassels–Tate on `E12`, `E34` cannot prove A, B; filter H not established (`Ш[2]`); H3 dead; no box at rank two. | Negative results (surface W), Conjecture J, push2_joint, push2_vt2, push2_ctp, H3, Sha[2] over Q(i) | D | `experiments/exceptional_locus/surface_w/negative/`, `search/joint/`, `corner_law/vt2/` | 0.10.0 |
+
 ## Names that collide (for 0.8.5)
 
 | name | meanings in the tree (and in the notes released in 0.8.5) |
@@ -489,6 +515,15 @@ names Theorem 1, Theorem B, Theorem P, Theorem R and Theorem S collide with olde
 | L1 … L9 | long-runner items L1 (strong form), L2′, L3, L4, L6, L7, L8, L9 (rows of G3, G7, G9); linear forms `L1 … L6`; Lean build agent L4 |
 | R1 | Lemma R1 (R-NSQ-01); local rules R1–R5 (R-LOC-03) |
 | mirror | MS §12.4: the partner map (R-G1-PARTNER); NR-1 (4): the mirror quartic, `mirror_809`; the `σ ↔ π` mirror step in `SevenTwoPrimes*` |
+| W | tier W (withdrawn); the moon-shot "wild" ideas W-1 … W-8 (R-WILD); `docs/NOVELTY.md` §3 ids W-01 … W-19; the surface W (R-0100-SW-PARAM, 0.10.0) |
+| Theorem U | X8's Theorem U (`exceptional_rank/`); push4_harden's Theorem U, renamed Theorem 108-ρ (surface W) (R-0100-SW-108, 0.10.0) |
+| Theorem T, T2, T1 … T5 | Theorem T2 (R-NSQ-05); round 17's T1–T5; Theorem T (surface W) (R-0100-SW-T, 0.10.0) |
+| Theorem 1 (third meaning) | besides the two above: Theorem 1(d) (surface W) and push2_aprime's Theorems 1, 2 = Theorems A′-1, A′-2 (surface W) (R-0100-SW-1D, 0.10.0); `NONARCH_PROOFS.md`'s Theorems 1–3 = Propositions NA-1..3 (surface W) |
+| Lemma B, Lemmas A–C | `UNIFORM_RANK.md`'s Lemma B (R-DES-07); push4_allclass's Lemmas A, B, C = Lemmas AC-A..AC-C (surface W) (R-0100-SW-ALLCLASS, 0.10.0) |
+| R3, R3c | X8's step C (R3); forced-class Proposition R3; R3c (surface W) (R-0100-SW-108, 0.10.0) |
+| Lemma P, Theorem P | X8's Theorem P (R-DES-32); Theorems P, P′, P″ (forced class); Lemma P (surface W) (R-0100-SW-WK, 0.10.0) |
+| Corollary F, Theorem F, Lemma F1 | family Theorem F (R-DES-18); Lemma F1 (forced class); Corollary F (surface W) (R-0100-SW-T, 0.10.0) |
+| L1, L2, L2′ (0.10.0) | besides the long-runner items above (L2′ is the long-runner's search of the exceptional family, which contains W): push_corner's Lemmas L1, L2 (surface W) (R-0100-SW-CORNER) and its "level-2" law (R-0100-SW-NEG) |
 | E_a / E_b | `E_a` here (`f0·g4·f8`) is Kepler71's `E_b` |
 | E0L / E_mix | the same curve (R-G1-4-E0L, R-EMIX) |
 | W-1 … W-8 | moon-shot "wild" ideas (R-WILD); `docs/NOVELTY.md` §3 withdrawn ids W-01 … W-19 |

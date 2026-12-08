@@ -1,0 +1,8 @@
+# Written with Claude (an AI model). Tier D. Output file (see reports/push2_vt2.md).
+  q 89513 r 857 u = (76712641, 1, 89513, 89513) target at q ('pe', '1', 'p', 'p') found; at r ('pe', '1', 'e', 'e') NOT found
+  q 89513 r 1289 u = (115382257, 1, 89513, 89513) target at q ('p', '1', 'p', 'p') found; at r ('p', '1', '1', '1') found
+CANDIDATE (115382257, 1, 89513, 89513)
+  q 89513 r 1321 u = (118246673, 1, 89513, 89513) target at q ('pe', '1', 'p', 'p') found; at r ('pe', '1', 'e', 'e') NOT found
+  q 89513 r 1433 u = (128272129, 1, 89513, 89513) target at q ('p', '1', 'p', 'p') found; at r ('p', '1', '1', '1') found
+CANDIDATE (128272129, 1, 89513, 89513)
+q candidates scanned up to 400000 ; (q, r) pairs tested at q and r: 4 ; candidates: 2

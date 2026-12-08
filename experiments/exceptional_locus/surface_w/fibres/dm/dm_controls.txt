@@ -1,0 +1,23 @@
+refused as expected: E1 (4,1) with 3G -- ('saturation not shown at', [3])
+refused as expected: H12 (9,4) with 3G -- ('saturation not shown at', [3])
+refused as expected: Epq (10,1) with 3G -- ('saturation not shown at', [3])
+refused as expected: Euw (11,2) with 3G -- ('saturation not shown at', [3])
+refused as expected: E1 (5,2), E1w of rank 2 -- rank is not 1 (PARI)
+refused as expected: Epc (5,2), rank 2 -- ('rank not [1,1]', 2, 2)
+refused as expected: Euw (9,4), rank 2 -- ('rank not [1,1]', 2, 2)
+planted H12 (5,2): no t0 in the list gives a twist of rank 1
+planted H12 (9,4): no t0 in the list gives a twist of rank 1
+planted E3 (4,1) twist d=2410 at t0=2: E_d rank 1, amax=16, X1 found: True, X2 found: False
+planted E1 (4,1) twist d=481 at t0=3: E_d rank 1, amax=11, X1 found: True, X2 found: False
+planted H12 (11,8): no t0 in the list gives a twist of rank 1
+x=1 at (4,1): C1 Wt square True, C2 Wt square True, all five square False
+x=-1 at (4,1): C1 Wt square True, C2 Wt square True, all five square False
+x=1 at (8,7): C1 Wt square True, C2 Wt square True, all five square False
+x=-1 at (8,7): C1 Wt square True, C2 Wt square True, all five square False
+negative tests refused: 7 of 7; planted points found: 0 of 2
+
+real	2m55.359s
+user	1m56.947s
+sys	0m0.493s
+
+[exited with code 0]

@@ -135,6 +135,12 @@ RECORDS = (
     'experiments/exceptional_locus/xexc_geometry/',
     'experiments/exceptional_locus/xexc_curves/',
     'experiments/exceptional_locus/xexc_prior_art/',
+    # 0.10.0 (INT010): the research reports of the surface W, copied as delivered (their tables are not edited); their
+    # links are still checked: RECORDS only turns malformed table rows into a report (REF010 N5; a planted broken link in
+    # one of them was refused, 8 December 2026)
+    'experiments/exceptional_locus/surface_w/congruent/aprime/REPORT.md',
+    'experiments/exceptional_locus/surface_w/corner_law/twist/REPORT.md',
+    'experiments/exceptional_locus/surface_w/fibre_laws/REPORT.md',
     'experiments/curves_on_the_surface/round16_moonshot/',
     'experiments/curves_on_the_surface/round17/',
     'experiments/fibre_arithmetic_and_selmer/moonshot_arithmetic/',

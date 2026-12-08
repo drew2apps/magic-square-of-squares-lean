@@ -1,0 +1,15 @@
+# Written with Claude (an AI model): output of the script of the same name (push4_twist).
+PARI stack size set to 600000000 bytes, maximum size set to 600002560
+k 5233 class 1 root numbers of E_core(e m k): {-1: 2056, 1: 2025}
+k 5233 class core|ab| root numbers of E_core(e m k): {1: 2034, -1: 2047}
+k 5233 class k root numbers of E_core(e m k): {-1: 2056, 1: 2025}
+k 5233 class k core|ab| root numbers of E_core(e m k): {1: 2034, -1: 2047}
+k 5233 class 1 Monsky s = dim Sel2 - 2 (r <= 40): {2: 139, 3: 282, 4: 185, 5: 47, 6: 10}
+k 5233 class core|ab| Monsky s = dim Sel2 - 2 (r <= 40): {0: 37, 1: 108, 2: 147, 3: 148, 4: 112, 5: 66, 6: 45}
+PARI stack size set to 600000000 bytes, maximum size set to 600002560
+k 2753 class 1 root numbers of E_core(e m k): {1: 2026, -1: 2055}
+k 2753 class core|ab| root numbers of E_core(e m k): {-1: 2064, 1: 2017}
+k 2753 class k root numbers of E_core(e m k): {1: 2026, -1: 2055}
+k 2753 class k core|ab| root numbers of E_core(e m k): {-1: 2064, 1: 2017}
+k 2753 class 1 Monsky s = dim Sel2 - 2 (r <= 40): {2: 150, 3: 280, 4: 157, 5: 62, 6: 14}
+k 2753 class core|ab| Monsky s = dim Sel2 - 2 (r <= 40): {0: 95, 1: 224, 2: 216, 3: 97, 4: 18, 5: 10, 6: 3}

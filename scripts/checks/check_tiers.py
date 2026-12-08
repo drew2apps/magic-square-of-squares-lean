@@ -37,6 +37,8 @@ import argparse, glob, os, re, sys
 G1C = 'experiments/curves_on_the_surface/genus1_classification'
 FC = 'experiments/fibre_arithmetic_and_selmer/forced_class'
 FCS = 'The forced Cassels–Tate class'
+SWP = 'experiments/exceptional_locus/surface_w'
+SWS = 'The surface W'
 REG = {
     'G1E': ('Genus 1, the classification', r'^\*\*Theorem G1E\.',
             [r'(?<![\w-])(?:Theorem )?G1E(?![\w-])'], ['R-085-G1E'], G1C),
@@ -101,6 +103,21 @@ REG = {
                                         ['R-091-FC-RS'], None),
     'the partner swap': (FCS, r'^\*\*The partner swap\.', [r'partner swap'], ['R-091-FC-SWAP'], None),
     'the cuboid pilot': (FCS, r'^\*\*The cuboid pilot\.', [r'cuboid pilot'], ['R-091-FC-CUBOID'], None),
+    # 0.10.0 (INT010): the surface W; every row tier D (new claims enter at D); the labels carry "(surface W)"
+    'The surface W (surface W)': (SWS, r'^\*\*The surface W \(surface W\)\.', [r'The surface W \(surface W\)'], ['R-0100-SW-PARAM'], SWP + '/reduction'),
+    'The fibres F_tau (surface W)': (SWS, r'^\*\*The fibres `F_τ` \(surface W\)\.', [r'The fibres `?F_τ`? \(surface W\)'], ['R-0100-SW-FIBRES'], SWP + '/fibres'),
+    'Proposition L and laws A, B (surface W)': (SWS, r'^\*\*Proposition L and laws A, B \(surface W\)\.', [r'Proposition L(?: and laws A, B)? \(surface W\)'], ['R-0100-SW-LAWS'], SWP + '/fibre_laws'),
+    'Lemmas L1 and L2 (surface W)': (SWS, r'^\*\*The corner law as one condition; Lemmas L1 and L2 \(surface W\)\.', [r'Lemmas L1 and L2 \(surface W\)'], ['R-0100-SW-CORNER'], SWP + '/corner_law/corner'),
+    'Lemma P (surface W)': (SWS, r'^\*\*The twisted surfaces `W_k`, Lemma P \(surface W\)\.', [r'Lemma P \(surface W\)', r'twisted surfaces `?W_k`?, Lemma P \(surface W\)'], ['R-0100-SW-WK'], SWP + '/corner_law/twist'),
+    'Theorem 1(d) (surface W)': (SWS, r'^\*\*Theorem 1\(d\) \(surface W\)\.', [r'Theorem 1\(d\) \(surface W\)', r"Theorems A′-1, A′-2 \(surface W\)"], ['R-0100-SW-1D'], SWP + '/congruent/cong'),
+    'Theorem T and Corollary F (surface W)': (SWS, r'^\*\*Theorem T and Corollary F \(surface W\)\.', [r'Theorem T (?:and Corollary F )?\(surface W\)', r'Corollary F \(surface W\)'], ['R-0100-SW-T'], None),
+    'Theorem E1234 (surface W)': (SWS, r'^\*\*Theorem E1234 \(surface W\)\.', [r'Theorem E1234 \(surface W\)'], ['R-0100-SW-E1234'], SWP + '/congruent/qiq'),
+    'Theorem 108-rho (surface W)': (SWS, r'^\*\*R3c, Theorem 108 and Theorem 108-ρ \(surface W\)\.', [r'Theorem 108-ρ \(surface W\)', r'R3c \(surface W\)', r'Propositions NA-1\.\.3 \(surface W\)', r'R3c, Theorem 108 and Theorem 108-ρ \(surface W\)'], ['R-0100-SW-108'], SWP + '/degenerate_dm/harden'),
+    'Lemmas AC-A..AC-C (surface W)': (SWS, r'^\*\*Lemmas AC-A\.\.AC-C and the classes of rank one \(surface W\)\.', [r'Lemmas AC-A\.\.AC-C(?: and the classes of rank one)? \(surface W\)'], ['R-0100-SW-ALLCLASS'], SWP + '/degenerate_dm/allclass'),
+    'Rank two (surface W)': (SWS, r'^\*\*Rank two \(surface W\)\.', [r'Rank two \(surface W\)'], ['R-0100-SW-RANK2'], SWP + '/degenerate_dm/rank2'),
+    'Searches of W (surface W)': (SWS, r'^\*\*Searches of W \(surface W\)\.', [r'Searches of W \(surface W\)'], ['R-0100-SW-SEARCH'], SWP + '/search'),
+    'The Fermat closure (surface W)': (SWS, r'^\*\*The Fermat closure, a remark \(surface W\)\.', [r'Fermat closure(?:, a remark)? \(surface W\)'], ['R-0100-SW-FERMAT'], SWP + '/fibres/tower'),
+    'Negative results (surface W)': (SWS, r'^\*\*Negative results \(surface W\)\*\*', [r'Negative results \(surface W\)'], ['R-0100-SW-NEG'], SWP + '/negative'),
 }
 
 FILES = ['README.md', 'docs/RESULTS_INDEX.md', 'CITATION.cff', 'docs/MAP.md', 'docs/GLOSSARY.md',
@@ -304,6 +321,10 @@ def selftest(root):
     # 6. Theorem 9.6 called tier D in CITATION.cff
     cf = open(os.path.join(root, 'CITATION.cff'), encoding='utf-8').read()
     cases.append(('CITATION: Theorem 9.6 (tier D)', {'CITATION.cff': cf + '\n# Theorem 9.6 (tier D)\n'}, True))
+    # 7. 0.10.0 (INT010): Theorem 108-rho (surface W) called tier C in a topic README (LEDGER says D)
+    tr2 = 'experiments/exceptional_locus/README.md'
+    trt2 = open(os.path.join(root, tr2), encoding='utf-8').read()
+    cases.append(('topic README: Theorem 108-ρ (surface W) (tier C)', {tr2: trt2 + '\n\nTheorem 108-ρ (surface W) (tier C) is here.\n'}, True))
     for name, ov, must_fail in cases:
         e = check(root, ov)[0]
         good = bool(e) == must_fail
