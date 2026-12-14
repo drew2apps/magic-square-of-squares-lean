@@ -1,0 +1,9 @@
+(1) pairs 1105475
+   w1=+True w2=+True observed 280729 expected-if-independent 280556
+   w1=+True w2=+False observed 276180 expected-if-independent 276353
+   w1=+False w2=+True observed 276180 expected-if-independent 276353
+   w1=+False w2=+False observed 272386 expected-if-independent 272213
+   Selmer (dim Sel2 - 2, capped 4) marginals {1: 451359, 2: 286275, 3: 94891, 4: 16846, 0: 256104}  chi2 vs independence 9.7 dof 16
+(2) distinct tau with class 1 in the joint data: 1629  w=+1: 821  w=-1: 808
+    all primitive tau with r <= 1000: 202861  w=+1: 101401  w=-1: 101460  fraction w=+1: joint 0.5040 vs all 0.4999
+    class-1 joint fibres with w=+1 and rank 0 proved (Theorem 1 kills the fibre for class 1): 590 of 821

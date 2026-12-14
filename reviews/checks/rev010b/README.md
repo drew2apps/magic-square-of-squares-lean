@@ -1,0 +1,7 @@
+Written with Claude (an AI model), 8 December 2026 (UTC), by the integrator INT010 for release 0.10.0. Not checked by a person.
+
+# `reviews/checks/rev010b/`: the programs of the review rev010_B
+
+The report is [../../review_rev010b.md](../../review_rev010b.md) (verdict: the Fermat closure fails as a release claim (FATAL 1: its hypothesis is false under Hypothesis H); Theorem T and Corollary F not new and weaker than the repository's route (MUST 2); the rest holds or holds with gaps); what it checks is in `LEDGER.md`, section "The surface W", and `experiments/exceptional_locus/surface_w/`. These are the reviewer's programs and outputs, written by the reviewer and run with `python3 -I`, changed only in their paths: the absolute paths of the reviewer's work folder and of the research folders are now relative to this folder (run each from here). The programs that the report cites, and the outputs under 100 KB (JSON) or 200 KB (text) that it cites, are committed; the report's "Scripts" section says what each does and how it was run. No CI job runs them.
+
+Files: `corF_check.py`, `corF_check_out.jsonl`, `corF_isog.py`, `corF_kb.py`, `corF_kb_out.jsonl`, `corner_check.py`, `e1234_ap.py`, `either_count.py`, `either_points.py`, `either_test.py`, `j_check.py`, `lawAB_fibres.py`, `lawAB_fibres_out.jsonl`, `m4_witness.log`, `m4_witness.py`, `mydesc.py`, `plant.py`, `propL_check.py`, `run_twist.py`, `sample_local.py`, `sample_local_out.txt`, `thm1d_check.py`, `thm1dk_check.py`, `twist_identity.py`, `twist_rerun.jsonl`, `wk_local.py`, `wk_local_10000.log`.

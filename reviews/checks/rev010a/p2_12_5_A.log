@@ -1,0 +1,27 @@
+PARI stack size set to 1500000000 bytes, maximum size set to 1500000256
+remainder zero: 1  cubic: x^3 + (-a - 239/57120)*x^2 + (239/28560*a - 1)*x + (-a - 239/57120)
+factor over Q(i): [x^3 + Mod(-a - 239/57120, a^2 + 1)*x^2 + Mod(239/28560*a - 1, a^2 + 1)*x + Mod(-a - 239/57120, a^2 + 1)]
+P6 monic integral: [1, 1] cubic root check: 
+check w^2 = F8(t) in L6: 1
+P12 degree 12 checks: [1, 1, 1]
+polredbest done 0.0 s; P12b = x^12 + 40452897798714214423202*x^10 + 716370452176765798693375329075512471038596001*x^8 + 672890289555221996681155610507
+nfinit done 83.3 s
+y2 on D at 1/t: 1
+c6 = 0 (j = 1728): 1  A = 46592091705600
+on curve: [1, 1, 1]
+8 Psi_1 = -13.6797179383834192544385743253111922048642008062610184147507 15.6 s
+8 Psi_i = 0.670502136969078152067483134205891110183476179537423943560086 27.6 s
+primes: [-1, 2, 3, 5, 7, 13, 17, 239]
+c=1: 8Psi=-13.679717938383  avg g_oo=0.000011968078  nonarch=-13.679729906462  lindep=[3, 0, 0, 0, 0, 0, 16, 0, 0]~  -> coeffs on log p: {-1: '0', 2: '0', 3: '0', 5: '0', 7: '0', 13: '-16/3', 17: '0', 239: '0'}
+    residual after identification: -1.7728598000292645e-58
+c=i: 8Psi=0.670502136969  avg g_oo=-10.282424966894  nonarch=10.952927103863  lindep=[1, 0, 0, 0, 0, 0, 0, 0, -2]~  -> coeffs on log p: {-1: '0', 2: '0', 3: '0', 5: '0', 7: '0', 13: '0', 17: '0', 239: '2'}
+    residual after identification: 2.5489470578119236e-57
+Traceback (most recent call last):
+  File "reviews/checks/rev010a/p2global.py", line 90, in <module>
+    print('valuations: v_p(s1), v_p(s2), v_p(ab), v_p(ch):', {int(p): [int(pari(f'valuation({q},{p})')) for q in ('s1', 's2', 'ab', 'ch')] for p in pr})
+                                                                           ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "cypari2/pari_instance.pyx", line 800, in cypari2.pari_instance.Pari.__call__
+  File "cypari2/gen.pyx", line 4789, in cypari2.gen.objtogen
+  File "cypari2/convert.pyx", line 546, in cypari2.convert.PyObject_AsGEN
+  File "cypari2/handle_error.pyx", line 212, in cypari2.handle_error._pari_err_handle
+cypari2.handle_error.PariError: valuation: domain error in gvaluation: p = -1

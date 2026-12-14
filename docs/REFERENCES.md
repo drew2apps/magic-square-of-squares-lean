@@ -273,3 +273,17 @@ opened the source.
 | J. W. S. Cassels, E. V. Flynn, *Prolegomena to a middlebrow arithmetic of curves of genus 2* (1996), ch. 14; R. Kuhn (1988) | `reviews/review_revl.md`; `LEDGER.md` (section "Tier E": the genus-2 splitting) | The splitting of the Jacobian of a genus-2 curve with an extra involution (the partner swap) | Quoted by REV-L; not opened |
 | F. Lemmermeyer, *Reciprocity Laws*, ch. 5 | `forced_class/theorem_b/PROOF.md`; `LEDGER.md` (section "Tier E": Gauss's criterion) | Gauss's criterion for `(2/p)₄` (Theorem B (forced class), second equality) | Not opened |
 | G. Tenenbaum, Theorem II.5.3 | `forced_class/positive_proportion/THEOREM_P.md`; `LEDGER.md` | The Selberg–Delange theorem behind Loughran–Matthiesen's Lemma 2.8 | Not opened |
+
+## Release 0.9.2 (the surface W)
+
+Written with Claude (an AI model), the integrator INT010 (8 December 2026), condensed by R092; not read by a person. The sources the research of 7–8 December 2026 and its reviews cite; how each was read is in `LEDGER.md` (tier E rows) and `docs/NOVELTY.md` §2.19.
+
+- J. H. Silverman, *Advanced Topics in the Arithmetic of Elliptic Curves* (GTM 151), Ch. VI.
+- A. Thuillier, thèse (Rennes 2005, HAL tel-00010990).
+- M. Baker, S. Payne, J. Rabinoff, arXiv:1404.0279.
+- O. Amini, M. Baker, E. Brugallé, J. Rabinoff, Res. Math. Sci. 2 (2015) 7 (arXiv:1303.4812v3).
+- S. Chan, arXiv:2004.03331.
+- F. Najman, arXiv:1005.0558 = Math. J. Okayama Univ. 53 (2011) 75–82; arXiv:1005.0560; arXiv:1005.1528.
+- L. Kulesz, J. Number Theory (1999); L. Kulesz, G. Matera, É. Schost.
+- O. M. Cain, arXiv:1908.03236; MathPages kmath417.
+- A. Cohen, M. Temkin, D. Trushin, Adv. Math. (2016).

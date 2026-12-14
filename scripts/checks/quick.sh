@@ -23,6 +23,10 @@
 #   cited_files       0.9.1 (INT33): every repository file the papers of papers/ cite is at its path with its SHA-256 of
 #                     5322aec (papers/CITED_FILES.tsv), with planted faults refused (a step of CI's job `quick` since the
 #                     polish of 0.9.1)
+#   surface_w_id      0.9.2 (INT010, R092): the identities of the surface W (LEDGER.md, section "The surface W", tier D) on random
+#                     integers, with a planted sign error refused (experiments/exceptional_locus/surface_w/check_surface_w.py)
+#   surface_w_ap      0.9.2 (INT010, R092): Theorem 1(d) (surface W)'s point counts against a_p of the congruent-number curve, the
+#                     wrong twist refused
 # It does not build Lean or rerun the mathematics: REPRODUCE.md, sections "Lean" and "Full".
 cd "$(dirname "$0")/../.." || exit 2
 fail=0
@@ -62,4 +66,9 @@ run topic_tables     $P scripts/tools/topic_tables.py --check
 run topic_tables_c   $P scripts/tools/topic_tables.py --selftest
 run cited_files      $P scripts/checks/check_cited_files.py
 run cited_files_ctl  $P scripts/checks/check_cited_files.py --selftest
+W=experiments/exceptional_locus/surface_w/check_surface_w.py
+run surface_w_id     $P $W identities
+run surface_w_id_c   $P $W identities --selftest
+run surface_w_ap     $P $W ap
+run surface_w_ap_c   $P $W ap --selftest
 if [ $fail -eq 0 ]; then echo "quick: ALL OK"; else echo "quick: FAILED (above)"; exit 1; fi

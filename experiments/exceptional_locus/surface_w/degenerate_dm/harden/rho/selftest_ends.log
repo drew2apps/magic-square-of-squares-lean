@@ -1,0 +1,8 @@
+PARI stack size set to 200000000 bytes, maximum size set to 200003584
+thin FibRho2(8/15) vs Fib(4,1): max | |g| - |g| | = 4.440892098500626e-16
+(0.06, 0.062) last widths {'1': 0.5639, 'i': 0.2081}
+(0.86, 0.8615) last widths {'1': 0.327, 'i': 0.1727}
+rho containment checks (T charts) 168 misses 0 box fails 0
+(0.06, 0.062) branch last widths {'1': 0.2536, 'i': 0.2061}
+(0.86, 0.8615) branch last widths {'1': 0.0997, 'i': 0.1739}
+branch-chart containment checks 192 misses 0 box fails 0

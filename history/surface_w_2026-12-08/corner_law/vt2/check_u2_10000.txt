@@ -1,0 +1,7 @@
+# Written with Claude (an AI model). Tier D. Output file (see reports/push2_vt2.md).
+2 2 target 1,1,1,1 -> ('l-adic point', 'C', "(2, '8', '121/8')")
+769 1 target e,1,e,e -> None
+5233 1 target e,1,e,e -> ('image at p (split model points, Finding 1)', 16)
+16481 1 target pe,1,p,p -> ('l-adic point', 'S', "(2, 0, '28265844961065861', '57542681401358266')")
+28433 1 target pe,1,e,e -> ('l-adic point', 'S', "(2, -4, '480386355047039456', '203187459286657189')")
+u = (468604273, 1, 16481, 16481), primes of u [16481, 28433]; places checked: 1231 (2, p, primes of u, all l <= 10000); nontrivial targets 453; without witness: [(769, ('e', '1', 'e', 'e'))]

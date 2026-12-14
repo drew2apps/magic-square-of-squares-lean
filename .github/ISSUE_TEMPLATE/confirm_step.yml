@@ -1,0 +1,29 @@
+# Written with Claude (an AI model) for this project (conductor, 7 December 2026).
+name: Confirm a step
+description: You read or reran part of the work and found it correct. This is as useful as an error report.
+title: "[checked] "
+labels: ["review"]
+body:
+  - type: input
+    id: what
+    attributes:
+      label: What you checked
+      description: Claim number from docs/REVIEWING.md, theorem name, or paper and section.
+    validations:
+      required: true
+  - type: dropdown
+    id: depth
+    attributes:
+      label: How
+      options:
+        - Read the proof line by line
+        - Read the Lean statement against its English
+        - Reran the programs or the Lean build
+        - Compared with the literature
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Optional. Anything you would change, or a reference where the result already appears.

@@ -136,6 +136,21 @@ A review is a separate agent's (or person's) report on a piece of work it did no
 [reviews/README.md](reviews/README.md) (what it reviews, its verdict), and apply its findings in separate commits
 that cite it. A review by a person is the most useful contribution of all: say so in its first line.
 
+## Starter tasks
+
+Small first contributions, each useful on its own. [docs/REVIEWING.md](docs/REVIEWING.md) lists the five claims to
+check and how long each takes.
+
+- **Run the quick check on your machine** (`bash scripts/checks/quick.sh`, under a minute) and open a
+  "Confirm a step" issue saying which system you used, or a "Report an error" issue if any line fails.
+- **Read one Lean statement against its English.** Pick a row of [docs/LEAN_RESULTS.md](docs/LEAN_RESULTS.md), read
+  the theorem in its file, and say whether it states what the row says.
+- **Check one census row by hand**, as in [Check one census row](#check-one-census-row) below.
+- **Re-implement one test from its prose,** without reading the program first: for example the local law of
+  Theorem 1 (`LEDGER.md`, section "The forced Cassels–Tate class"), run it on the census pairs and compare.
+- **One of the 18 rank-0 rows not yet in Lean**: find a quotient curve of rank 0 that a 4-descent certifies (see the
+  last task below).
+
 ## Where to help: open tasks
 
 Added in 0.9.0 after the deep review DR26 ([reviews/review_dr26.md](reviews/review_dr26.md)). Each task is open; a

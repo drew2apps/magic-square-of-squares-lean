@@ -1,0 +1,4 @@
+{'points': 2115, 'Rplus_nontors': 1694, 'Rminus_nontors': 1555, 'neither': 0, 'tri_ok': 2115, 'tri_bad': 0}
+example (tau, U, V, d, n, triangle sides): ((2, 1), (-7, 0), (-7, 7), 73, 219, '55/4', '1752/55', '7633/220')
+lambda+ closed form: True  lambda- closed form: True
+x + xbar = 2 d s1^2 Re(sigma^4)/w^2: True

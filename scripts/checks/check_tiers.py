@@ -37,6 +37,8 @@ import argparse, glob, os, re, sys
 G1C = 'experiments/curves_on_the_surface/genus1_classification'
 FC = 'experiments/fibre_arithmetic_and_selmer/forced_class'
 FCS = 'The forced Cassels–Tate class'
+SWP = 'experiments/exceptional_locus/surface_w'
+SWS = 'The surface W'
 REG = {
     'G1E': ('Genus 1, the classification', r'^\*\*Theorem G1E\.',
             [r'(?<![\w-])(?:Theorem )?G1E(?![\w-])'], ['R-085-G1E'], G1C),
@@ -101,6 +103,14 @@ REG = {
                                         ['R-091-FC-RS'], None),
     'the partner swap': (FCS, r'^\*\*The partner swap\.', [r'partner swap'], ['R-091-FC-SWAP'], None),
     'the cuboid pilot': (FCS, r'^\*\*The cuboid pilot\.', [r'cuboid pilot'], ['R-091-FC-CUBOID'], None),
+    # 0.9.2 (INT010 for the candidate first called 0.10.0; R092: six rows): the surface W; every row tier D (new claims
+    # enter at D); the labels carry "(surface W)"; the folder is the one README of the released programs
+    'The surface W and its fibres (surface W)': (SWS, r'^\*\*The surface W and its fibres \(surface W\)\.', [r'The surface W(?: and its fibres)? \(surface W\)', r'The fibres `?F_τ`? \(surface W\)'], ['R-092-SW-W'], SWP),
+    'Theorem 1(d) and 1(d)^k (surface W)': (SWS, r'^\*\*Theorem 1\(d\) and 1\(d\)\^k \(surface W\)\.', [r'Theorem 1\(d\)(?: and 1\(d\)\^k)? \(surface W\)', r"Theorems A′-1, A′-2 \(surface W\)"], ['R-092-SW-1D'], None),
+    'The corner law, W_k and Lemma P (surface W)': (SWS, r'^\*\*The corner law, the twisted surfaces `W_k` and Lemma P \(surface W\)\.', [r'Lemma P \(surface W\)', r'Lemmas L1 and L2 \(surface W\)', r'twisted surfaces `?W_k`? and Lemma P \(surface W\)'], ['R-092-SW-CORNER'], None),
+    'Theorem 108 and Theorem 108-rho (surface W)': (SWS, r'^\*\*Theorem 108 and Theorem 108-ρ \(surface W\)\.', [r'Theorem 108-ρ \(surface W\)', r'R3c \(surface W\)', r'Propositions NA-1\.\.3 \(surface W\)', r'Lemmas AC-A\.\.AC-C \(surface W\)'], ['R-092-SW-108'], None),
+    'Negative results (surface W)': (SWS, r'^\*\*Negative results \(surface W\)\*\*', [r'Negative results \(surface W\)', r'Fermat closure(?:, a remark)? \(surface W\)', r'Theorem E1234 \(surface W\)'], ['R-092-SW-NEG'], None),
+    'Searches and censuses of W (surface W)': (SWS, r'^\*\*Searches and censuses of W \(surface W\)\.', [r'Searches(?: and censuses)? of W \(surface W\)', r'Rank two \(surface W\)'], ['R-092-SW-SEARCH'], None),
 }
 
 FILES = ['README.md', 'docs/RESULTS_INDEX.md', 'CITATION.cff', 'docs/MAP.md', 'docs/GLOSSARY.md',
@@ -304,6 +314,10 @@ def selftest(root):
     # 6. Theorem 9.6 called tier D in CITATION.cff
     cf = open(os.path.join(root, 'CITATION.cff'), encoding='utf-8').read()
     cases.append(('CITATION: Theorem 9.6 (tier D)', {'CITATION.cff': cf + '\n# Theorem 9.6 (tier D)\n'}, True))
+    # 7. 0.9.2 (INT010, R092): Theorem 108-rho (surface W) called tier C in a topic README (LEDGER says D)
+    tr2 = 'experiments/exceptional_locus/README.md'
+    trt2 = open(os.path.join(root, tr2), encoding='utf-8').read()
+    cases.append(('topic README: Theorem 108-ρ (surface W) (tier C)', {tr2: trt2 + '\n\nTheorem 108-ρ (surface W) (tier C) is here.\n'}, True))
     for name, ov, must_fail in cases:
         e = check(root, ov)[0]
         good = bool(e) == must_fail

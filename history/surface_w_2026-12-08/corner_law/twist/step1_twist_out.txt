@@ -1,0 +1,6 @@
+# Written with Claude (an AI model): output of the script of the same name (push4_twist).
+(a) symbolic: corners of the (T,S)-square = {N(Z1..Z4)} with Z_j the W formulas, s1+is2 = T, t1+it2 = S: True ; angle form: True
+(b) random edge pairs: {'pairs': 2599, 'violating': 2023, 'Wk_form': 2023, 'k_odd_all_1mod4': 0} k values: {5: 116, 13: 119, 17: 359, 29: 51, 41: 201, 65: 67, 73: 157, 85: 108, 89: 146, 97: 70, 205: 32, 221: 105, 377: 27, 493: 27, 697: 88, 1105: 44, 1241: 54, 1649: 64, 3485: 34, 3649: 61, 6409: 28, 6497: 65}
+(c) arrays from (pi, pi', tau, sigma, units, c), k in products of 1-2 split primes: 60 built, failures 0
+(d) conj(pi) tau^2 = p * pi * (tau/pi)^2 checked on 65 cases
+TOTAL FAILS 0

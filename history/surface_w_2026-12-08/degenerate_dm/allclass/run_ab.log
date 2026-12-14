@@ -1,0 +1,27 @@
+# Written with Claude (an AI model). push4_allclass output (Tier D: machine output, not read by a person).
+PARI stack size set to 1400000000 bytes, maximum size set to 1400000512
+both-odd classes 1721  with rank [1,1] and generator 563
+0 (2, 1) 7 {'sharp_est': 16, 'brief_est': 32, 'sharp_cert': 16, 'brief_cert': 32} [{'gamma': [-1, 0], 'T': '[21,0]', 'class_ok': 1, 'degenerate': 1}, {'gamma': [0, -1], 'T': '[-21,0]', 'class_ok': 1, 'degenerate': 1}, {'gamma': [0, 1], 'T': '[-21,0]', 'class_ok': 1, 'degenerate': 1}, {'gamma': [1, 0], 'T': '[21,0]', 'class_ok': 1, 'degenerate': 1}] None 0s
+25 (80, 71) 1679 {'sharp_est': 16, 'brief_est': 32} [] None 0s
+50 (132, 65) 1 {'sharp_est': 0, 'brief_est': 32} [] None 0s
+75 (179, 104) 1 {'sharp_est': 0, 'brief_est': 16} [] None 0s
+100 (224, 221) 1 {'sharp_est': 16, 'brief_est': 32} [] None 0s
+125 (265, 186) 119 {'sharp_est': 16, 'brief_est': 32} [] None 0s
+150 (311, 40) 79 {'sharp_est': 16, 'brief_est': 32} [] None 0s
+175 (338, 41) 23 {'sharp_est': 0, 'brief_est': 0} [] None 0s
+200 (364, 339) 1 {'sharp_est': 0, 'brief_est': 0} [] None 0s
+225 (416, 175) 1 {'sharp_est': 16, 'brief_est': 32} [] None 0s
+250 (463, 320) 1 {'sharp_est': 0, 'brief_est': 0} [] None 0s
+275 (500, 149) 1 {'sharp_est': 0, 'brief_est': 32} [] None 0s
+300 (540, 7) 1 {'sharp_est': 0, 'brief_est': 16} [] None 0s
+325 (594, 233) 7 {'sharp_est': 0, 'brief_est': 16} [] None 1s
+350 (637, 432) 1 {'sharp_est': 0, 'brief_est': 16} [] None 1s
+375 (680, 399) 1 {'sharp_est': 0, 'brief_est': 16} [] None 1s
+400 (724, 589) 1 {'sharp_est': 32, 'brief_est': 80} [] None 1s
+425 (757, 88) 1 {'sharp_est': 16, 'brief_est': 48} [] None 1s
+450 (800, 33) 1 {'sharp_est': 0, 'brief_est': 16} [] None 1s
+475 (833, 480) 1 {'sharp_est': 32, 'brief_est': 80} [] None 1s
+500 (884, 321) 1 {'sharp_est': 0, 'brief_est': 16} [] None 1s
+525 (931, 104) 1 {'sharp_est': 0, 'brief_est': 32} [] None 1s
+550 (976, 469) 1 {'sharp_est': 0, 'brief_est': 16} [] None 1s
+done 563 classes; no circle point in the box: 551 ; with circle points: 12 1s

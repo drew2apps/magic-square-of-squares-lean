@@ -1,0 +1,30 @@
+== violations r,p <= 1500 : pairs 156 killed 108 survivors 48 unknown-status pairs 0
+   pattern counts (sorted sides; 0 = proved rank 0, R = upper bound > 0):
+      ('+0', '-R') 60
+      ('-R', '-R') 36
+      ('+0', '+0') 30
+      ('+0', '+R') 18
+      ('+R', '-R') 10
+      ('+R', '+R') 2
+   degenerate class (tau side, sigma side): {(True, False): 3, (False, False): 150, (False, True): 3}
+   class 1 (g == 1, g2 == 1): {(False, False): 156}
+== violations r,p <= 1000 : pairs 56 killed 46 survivors 10 unknown-status pairs 0
+   pattern counts (sorted sides; 0 = proved rank 0, R = upper bound > 0):
+      ('+0', '-R') 20
+      ('+0', '+0') 14
+      ('+0', '+R') 12
+      ('-R', '-R') 8
+      ('+R', '-R') 2
+   degenerate class (tau side, sigma side): {(False, False): 52, (True, False): 2, (False, True): 2}
+   class 1 (g == 1, g2 == 1): {(False, False): 56}
+== joint survivors r,p <= 1000 : pairs 1105475 killed 652328 survivors 453147 unknown-status pairs 0
+   pattern counts (sorted sides; 0 = proved rank 0, R = upper bound > 0):
+      ('+0', '-R') 394666
+      ('-R', '-R') 272386
+      ('+R', '-R') 157694
+      ('+0', '+0') 143300
+      ('+0', '+R') 114362
+      ('+R', '+R') 23067
+   degenerate class (tau side, sigma side): {(True, False): 296, (False, False): 1104883, (False, True): 296}
+   class 1 (g == 1, g2 == 1): {(False, True): 28606, (True, True): 1048207, (False, False): 56, (True, False): 28606}
+   survivors at 1000 by (w, rank-upper-bound==1?) per side: {('-1', '+x'): 77156, ('-1', '-1'): 260851, ('-1', '-x'): 5703, ('+x', '-1'): 77156, ('+x', '+x'): 23067, ('-x', '-1'): 5703, ('-x', '+x'): 1691, ('+x', '-x'): 1691, ('-x', '-x'): 129}

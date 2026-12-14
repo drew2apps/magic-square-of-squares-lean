@@ -7,7 +7,12 @@ Each folder holds a paper of its author's final versions of 6–7 December 2026,
 of those versions (PAPREF) applied by an AI editor (PAPFIX3); the author approved these versions and posted them on
 aiXiv (aixiv.online, not arXiv) on 7 December 2026, as aiXiv:2612.00004v2, aiXiv:2612.02329v1 and aiXiv:2612.02330v1
 (see `CHANGES.md`, 0.9.1; each aiXiv page shows a content hash, the SHA-256 of the posted LaTeX source, and its printed
-digits, `3f655dd3…350c`, `31762ba8…d973` and `b3048f26…28a1`, are those of the SHA-256 of the `.tex` files here). Each folder holds the PDF, its LaTeX source and the
+digits, `3f655dd3…350c`, `31762ba8…d973` and `b3048f26…28a1`, are those of the SHA-256 of the `.tex` files posted).
+The genus-one paper's version 2, posted the same day as aiXiv:2612.02329v2 with two improvements suggested by an
+outside reader, is kept beside version 1, not over it (files listed in a `SHA256SUMS` never change, `CONTRIBUTING.md`
+rule 6): `genus-one/Carlson_genus_one.{pdf,tex}` are version 1 as posted, `genus-one/Carlson_genus_one_v2.{pdf,tex}`
+version 2; v2's record's content hash, `5543705f…830f`, is the SHA-256 of the uploaded source zip (the v2 `.tex` here and
+`anc/G1E_supplement.zip`, the supplement here, unchanged). Each folder holds the PDF, its LaTeX source and the
 supplement archive, byte for byte (SHA-256 in [SHA256SUMS](SHA256SUMS), checked by `scripts/checks/check_sums.py`). They are
 preprints, not peer-reviewed. What this repository says about each result, and how far it can be trusted, is in
 [LEDGER.md](../LEDGER.md); the papers do not change a tier or a count.
@@ -15,7 +20,7 @@ preprints, not peer-reviewed. What this repository says about each result, and h
 | Folder | Title | Date | aiXiv | Pages | Supplement |
 |---|---|---|---|---|---|
 | [rational-curves/](rational-curves/) | Rational curves on the surface of 3×3 magic squares of squares | 6 December 2026 | [aiXiv:2612.00004v2](https://aixiv.online/abs/2612.00004) (v1 of 1 December 2026 is an earlier version) | 31 | `rational_curves_supplement.zip` |
-| [genus-one/](genus-one/) | Curves of genus at most one on the surface of 3×3 magic squares of squares | 6 December 2026 | [aiXiv:2612.02329v1](https://aixiv.online/abs/2612.02329) | 26 | `G1E_supplement.zip` (unpacked: `experiments/curves_on_the_surface/genus1_classification/G1E_supplement/`) |
+| [genus-one/](genus-one/) | Curves of genus at most one on the surface of 3×3 magic squares of squares | 6 December 2026 (v1); revised 7 December 2026 (v2, `Carlson_genus_one_v2.*`) | [aiXiv:2612.02329](https://aixiv.online/abs/2612.02329) v1 and v2 | 26 | `G1E_supplement.zip` (unpacked: `experiments/curves_on_the_surface/genus1_classification/G1E_supplement/`) |
 | [edge-ratios/](edge-ratios/) | Edge ratios of 3×3 magic squares of squares: an infinite family and a positive proportion excluded | 7 December 2026 | [aiXiv:2612.02330v1](https://aixiv.online/abs/2612.02330) | 33 | `edge_ratios_supplement.zip` |
 
 ## What each proves (in the papers' own terms; `V` the surface of 3×3 magic squares of squares in `P⁸`, `Ṽ` its minimal resolution)
@@ -33,6 +38,10 @@ preprints, not peer-reviewed. What this repository says about each result, and h
   curve on the surface carries infinitely many magic squares of nine distinct rational squares up to scaling. Three
   steps rest on verified computation, each done by at least two independently written programs. In this repository:
   Theorem G1E, tier C.
+  An outside reader, Vamshi Jandhyala, found no gap in it and recomputed three of its computations with his own code
+  (`LEDGER.md`, section "Genus 1, the classification"). Version 2 (aiXiv:2612.02329v2, 7 December 2026;
+  `genus-one/Carlson_genus_one_v2.{pdf,tex}`) has his two suggested improvements and a paragraph on his check (§8);
+  version 1 (`genus-one/Carlson_genus_one.{pdf,tex}`) stays beside it, byte for byte as in v0.9.1.
 - **Edge ratios.** For coprime `m > n ≥ 1` the forced 2-descent class `c = (1, 2b, 2b)`, `b = m² + n²`, lies in the
   2-Selmer group of `E′` exactly under a local law; on an explicit family the Cassels–Tate pairing of `c` with a
   second Selmer class is `(−1)^{s/4}`, so for `s ≡ 4 (mod 8)` neither the ratio nor its partner is the edge ratio of a

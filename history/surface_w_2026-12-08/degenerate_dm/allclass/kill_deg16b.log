@@ -1,0 +1,13 @@
+# Written with Claude (an AI model). push4_allclass output (Tier D: machine output, not read by a person).
+PARI stack size set to 1400000000 bytes, maximum size set to 1400000512
+factor degrees [1, 1, 1, 4]
+d=7: 8Psi_1 = -3.115960418243  8Psi_i = +0.000000000000  [L:Q] = 16  14s
+d=13: 8Psi_1 = -3.115960418243  8Psi_i = -0.000000000000  [L:Q] = 16  4s
+PARI stack size set to 1400000000 bytes, maximum size set to 1400000512
+factor degrees [1, 1, 1, 4]
+d=161: 8Psi_1 = -5.503456648175  8Psi_i = +0.000000000000  [L:Q] = 16  64s
+d=11: 8Psi_1 = -5.503456648175  8Psi_i = +0.000000000000  [L:Q] = 16  15s
+PARI stack size set to 1400000000 bytes, maximum size set to 1400000512
+factor degrees [1, 1, 1, 4]
+d=721: 8Psi_1 = -8.524902364975  8Psi_i = -0.000000000000  [L:Q] = 16  128s
+d=574: 8Psi_1 = -8.524902364975  8Psi_i = +0.000000000000  [L:Q] = 16  56s

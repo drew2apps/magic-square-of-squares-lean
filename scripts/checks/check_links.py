@@ -49,6 +49,9 @@ def md_files(root):
 # read from the record's old place (a record that moved), or to a target that moved. Such links are counted and
 # reported, not failed.
 REDIRECT_TABLE = os.path.join('history', 'MOVED_IN_0.9.1.tsv')
+# 0.9.2 (R092): also history/MOVED_IN_0.9.2.tsv, the surface W of the candidate first called 0.10.0 (old -> new; its third
+# column says what), for the links of reviews/checks/ (records) to that candidate's paths
+REDIRECT_TABLES = (REDIRECT_TABLE, os.path.join('history', 'MOVED_IN_0.9.2.tsv'))
 REDIRECTED = []
 _TABLES = {}
 
@@ -56,8 +59,9 @@ _TABLES = {}
 def _tables(root):
     if root not in _TABLES:
         fwd, rev = {}, {}
-        t = os.path.join(root, REDIRECT_TABLE)
-        if os.path.exists(t):
+        for t in (os.path.join(root, x) for x in REDIRECT_TABLES):
+            if not os.path.exists(t):
+                continue
             for line in open(t, encoding='utf-8'):
                 if line.startswith('#') or line.startswith('old_path\t') or not line.strip():
                     continue
@@ -135,6 +139,12 @@ RECORDS = (
     'experiments/exceptional_locus/xexc_geometry/',
     'experiments/exceptional_locus/xexc_curves/',
     'experiments/exceptional_locus/xexc_prior_art/',
+    # 0.9.2 (INT010 for the candidate first called 0.10.0, R092): the research reports of the surface W, copied as
+    # delivered (their tables are not edited), now in the record history/surface_w_2026-12-08/; their links are still
+    # checked: RECORDS only turns malformed table rows into a report (REF010 N5)
+    'history/surface_w_2026-12-08/congruent/aprime/REPORT.md',
+    'history/surface_w_2026-12-08/corner_law/twist/REPORT.md',
+    'history/surface_w_2026-12-08/fibre_laws/REPORT.md',
     'experiments/curves_on_the_surface/round16_moonshot/',
     'experiments/curves_on_the_surface/round17/',
     'experiments/fibre_arithmetic_and_selmer/moonshot_arithmetic/',
@@ -275,7 +285,7 @@ def main(argv):
     print(f'tables: {len(records)} malformed rows in records kept as delivered (the research session\'s folders, '
           f'reviews/checks/: RECORDS), reported, not edited')
     print(f'redirected: {len(set(REDIRECTED))} links of records (history/, reviews/checks/, CHANGES.md) resolve only through '
-          f'{REDIRECT_TABLE} (moved in 0.9.1), reported, not edited')
+          f'{" or ".join(REDIRECT_TABLES)} (moved in 0.9.1, 0.9.2), reported, not edited')
     # negative tests
     mp = read_map(root) or ''
     neg = [run(root, extra_md=('README.md', 'see [x](docs/NO_SUCH_FILE.md)'))[0],

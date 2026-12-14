@@ -15,6 +15,9 @@ written; the paths and counts inside them are those of their time.
 | [restructure_0_9_0/](restructure_0_9_0/README.md) | The 0.9.0 restructure's "nothing lost" test and its move map | `scripts/tools/restructure_0_9_0/` |
 | `MOVED_IN_0.9.1.tsv` | Every file that moved in release 0.9.1, old path → new path (28 files, and the run log's part of `experiments/README.md`) | new in 0.9.1 |
 | `restructure_0_9_1/` | The 0.9.1 moves: the map (`map_0_9_1.tsv`), the tool that applied them and rewrote the paths in editable files (`restructure_1_0_0.py`, POLINV's draft for 1.0.0, with the files the papers cite protected), and every line it edited (`edits_0_9_1.tsv`: file, line, old text, new text); the authorship lines of 0.9.1 (`c9_authorship.py` and its log `c9_edits.tsv`) | new in 0.9.1 |
+| [surface_w_2026-12-08/](surface_w_2026-12-08/README.md) | The research record of the surface W (7–8 December 2026): reports, notes, exploratory and superseded runs, as integrated for the candidate first called 0.10.0; the programs that rerun the released rows are in `experiments/exceptional_locus/surface_w/`; unlike the entries above, it holds programs (285 of its 536 files) | new in 0.9.2 (never released before) |
+| [MOVED_IN_0.9.2.tsv](MOVED_IN_0.9.2.tsv) | Every file of that candidate's `experiments/exceptional_locus/surface_w/`, old path → its place in 0.9.2 (released, record, merged) | new in 0.9.2 |
+| [restructure_0_9_2/](restructure_0_9_2/README.md) | The 0.9.2 split of the surface W: its tools (machine paths now arguments) and every line it edited in the candidate's files (`edits_0_9_2.tsv`) | new in 0.9.2 |
 
 **An old path.** A path of the form `docs/archive/…`, `experiments/archive/…`, `docs/BEYOND_THE_WALL.md`,
 `docs/MOVED_IN_0.9.0.md`, `scripts/tools/restructure_0_9_0/…`, or `NOVELTY.md` and `MAP.md` at the root, is resolved by

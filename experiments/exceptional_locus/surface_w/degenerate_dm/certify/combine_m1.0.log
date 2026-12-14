@@ -1,0 +1,7 @@
+margin 1.0: fibres with results 108, missing 0, errors []
+C0* < 2.5 h(G) (PARI h(G)): 108/108;  C0* < 2.5 * (1/2)log(c_h/2) (proved lower bound): 108/108
+max C0*/h(G) = 0.8758177042954048 at 2+1i ; max C0*/((1/2)log(c_h/2)) = 1.1522486013085589 at 2+1i
+wrote certified_table_m1.0.md
+certified sup minus sampled formula: c=1 in [0.9886, 1.0000], c=i in [0.9446, 1.0000]
+max C0*/h(G) over fibres vs the 110 h(G) threshold of review_r3c: 0.876
+total boxes 1698905, total time 1302 s

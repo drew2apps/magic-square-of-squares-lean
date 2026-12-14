@@ -1,0 +1,11 @@
+{"tau": [12, 7], "error": "PariError(17)"}
+{"tau": [13, 8], "error": "PariError(17)"}
+{"tau": [13, 10], "error": "timeout_or_crash"}
+{"tau": [14, 5], "error": "timeout_or_crash"}
+{"tau": [14, 11], "error": "timeout_or_crash"}
+{"tau": [16, 13], "error": "PariError(17)"}
+{"tau": [18, 1], "error": "timeout_or_crash"}
+{"tau": [18, 13], "error": "PariError(17)"}
+{"tau": [19, 18], "lo": 2, "hi": 2, "skipped": "no independent basis found (ellrank effort <= 8)"}
+{"tau": [22, 15], "error": "timeout_or_crash"}
+{"tau": [22, 21], "error": "PariError(17)"}

@@ -1,0 +1,4 @@
+# Written with Claude (an AI model). Tier D. Output file (see reports/push2_vt2.md).
+16481 1 target p,1,p,p -> ('l-adic point', 'S', "(2, 0, '28265844961065861', '57542681401358266')")
+21569 1 target p,1,1,1 -> ('l-adic point', 'S', "(-2, -4, '8784687795001394', '202055267486580994')")
+u = (355478689, 1, 16481, 16481), primes of u [16481, 21569]; places checked: 3904 (2, p, primes of u, all l <= 50000); nontrivial targets 1457; without witness: []

@@ -1,0 +1,9 @@
+Theorem-1(d) survivors 453147 keys without Theorem-T data 0
+pairs with a degenerate class on some side: 376  killed by Theorem T: 68  (on the degenerate side itself: 12 )
+non-class-1 pairs among Theorem-1(d) survivors: 10  killed by Theorem T: 0
+{'tunnell': 27527, 'thmT': 84690, 'tunnell_or_thmT': 108552, 'D1': 437184, 'any_incl_D1': 440539}
+survivors after Theorem 1(d) + Tunnell + Theorem T: 344595
+   by (g==1, g2==1): {(False, True): 10511, (True, False): 10511, (True, True): 323563, (False, False): 10}
+   by (w, ellrank upper bound): [(('-1', '-1'), 211468), (('+2', '-1'), 106398), (('+2', '+2'), 13716), (('-1', '-3'), 10232), (('+2', '-3'), 2584), (('-3', '-3'), 129), (('+4', '-1'), 52), (('+2', '+4'), 14), (('+4', '-3'), 2)]
+   ... and after also (D1) of push2_aprime: 12608 fibres tau involved 834
+written surv_enum1000_final.json: [tau, sigma, g, g2, n1, n2, w1, w2, [lo,hi,s]1, [lo,hi,s]2]

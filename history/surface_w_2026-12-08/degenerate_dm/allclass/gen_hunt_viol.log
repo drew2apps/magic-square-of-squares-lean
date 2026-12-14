@@ -1,0 +1,30 @@
+# Written with Claude (an AI model). push4_allclass output (Tier D: machine output, not read by a person).
+PARI stack size set to 1400000000 bytes, maximum size set to 1400000512
+classes to hunt: 16 effort 5 alarm 75 s
+{"tau": [182, 75], "g": 199, "n0": 1493938173, "effort": 5, "alarm": 75, "time": 22.792887210845947, "rank": [1, 1], "npoints": 0}
+{"tau": [469, 158], "g": 73, "n0": 527412870831, "effort": 5, "alarm": 75, "time": 34.50234365463257, "rank": [1, 1], "npoints": 0}
+{"tau": [584, 389], "g": 79, "n0": 425644478805, "effort": 5, "alarm": 75, "time": 5.574198007583618, "rank": [1, 1], "npoints": 0}
+{"tau": [622, 191], "g": 7, "n0": 145700020221, "effort": 5, "alarm": 75, "time": 38.09968566894531, "rank": [1, 1], "npoints": 0}
+{"tau": [638, 439], "g": 7, "n0": 210098050701, "effort": 5, "alarm": 75, "time": 42.062522649765015, "rank": [1, 1], "npoints": 0}
+{"tau": [839, 182], "g": 23, "n0": 130881960391, "effort": 5, "alarm": 75, "time": 6.824621200561523, "rank": [1, 1], "npoints": 0}
+{"tau": [983, 68], "g": 161, "n0": 5174663588430, "effort": 5, "alarm": 75, "time": 58.02974843978882, "rank": [1, 1], "npoints": 0}
+{"tau": [1047, 644], "g": 17, "n0": 3905711212494, "effort": 5, "alarm": 75, "time": 0.6250627040863037, "rank": [1, 1], "npoints": 1, "gen": "[764167841502669026679670590541462756113/927700091616368568564004,21124101908195416933086552050330029968689594930442728817447/893534651524866360919987624348692008]", "hhat": 67.31363305593736, "halves": 0, "box": {"bounds": {"sharp_est": 20.39023128102709, 
+{"tau": [1146, 727], "g": 7, "n0": 2288436537639, "effort": 5, "alarm": 75, "time": 28.512741804122925, "rank": [1, 1], "npoints": 0}
+Traceback (most recent call last):
+  File "experiments/exceptional_locus/surface_w/degenerate_dm/allclass/gen_hunt.py", line 27, in <module>
+    res = pari(f'my(E=ellinit([0,0,0,-({n0})^2,0])); iferr(alarm({T}, my(v=ellrank(E,{eff})); '
+               f'if(#v[4]>=1, [v[1],v[2],ellsaturation(E,v[4],200)], [v[1],v[2],[]])), ER, 0)')
+  File "cypari2/pari_instance.pyx", line 800, in cypari2.pari_instance.Pari.__call__
+  File "cypari2/gen.pyx", line 4789, in cypari2.gen.objtogen
+  File "cypari2/convert.pyx", line 546, in cypari2.convert.PyObject_AsGEN
+cysignals.signals.AlarmInterrupt
+PARI stack size set to 1400000000 bytes, maximum size set to 1400000512
+classes to hunt: 7 effort 5 alarm 75 s
+{"tau": [1207, 908], "g": 511, "n0": 19675377500870, "effort": 5, "alarm": 75, "time": 75.0057098865509, "status": "timeout"}
+{"tau": [1211, 1198], "g": 23, "n0": 522491168199, "effort": 5, "alarm": 75, "time": 38.32779049873352, "rank": [1, 1], "npoints": 0}
+{"tau": [1231, 662], "g": 7, "n0": 3072182189559, "effort": 5, "alarm": 75, "time": 34.73027276992798, "rank": [1, 1], "npoints": 0}
+{"tau": [1264, 1031], "g": 161, "n0": 1558252131870, "effort": 5, "alarm": 75, "time": 27.480406761169434, "rank": [1, 1], "npoints": 0}
+{"tau": [1365, 334], "g": 569, "n0": 227202671223255, "effort": 5, "alarm": 75, "time": 52.4850537776947, "rank": [1, 1], "npoints": 0}
+{"tau": [1431, 598], "g": 727, "n0": 1192157655351, "effort": 5, "alarm": 75, "time": 5.809879541397095, "rank": [1, 1], "npoints": 0}
+{"tau": [1454, 941], "g": 119, "n0": 11113513185495, "effort": 5, "alarm": 75, "time": 19.969526529312134, "rank": [1, 1], "npoints": 0}
+done
