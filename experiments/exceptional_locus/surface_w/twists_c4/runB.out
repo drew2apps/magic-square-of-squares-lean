@@ -1,0 +1,66 @@
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+Traceback (most recent call last):
+  File "boxk_qt.py", line 82, in <module>
+    alpha, beta, MU2 = int(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3]); t0 = time.time()
+                       ~~~^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: 'stack'
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+k = 17 pi = (1, 4) N(mu) < 20 cases 48 time 3.3
+identically real: [([1, 0], 0)]
+with rational roots: []
+max degree of e: 80
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+k = 977 pi = (31, 4) N(mu) < 20 cases 48 time 8.4
+identically real: [([1, 0], 0)]
+with rational roots: []
+max degree of e: 80
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+k = 2753 pi = (7, 52) N(mu) < 20 cases 48 time 10.3
+identically real: [([1, 0], 0)]
+with rational roots: []
+max degree of e: 80
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+k = 5233 pi = (7, 72) N(mu) < 20 cases 48 time 10.6
+identically real: [([1, 0], 0)]
+with rational roots: []
+max degree of e: 80
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+k = 617 pi = (19, 16) N(mu) < 20 cases 48 time 7.2
+identically real: [([1, 0], 0)]
+with rational roots: []
+max degree of e: 80
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+k = 1513 pi = (-27, 28) N(mu) < 20 cases 48 time 8.3
+identically real: [([1, 0], 0)]
+with rational roots: []
+max degree of e: 80
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+k = 602809 pi = (525, 572) N(mu) < 20 cases 48 time 19.2
+identically real: [([1, 0], 0)]
+with rational roots: []
+max degree of e: 80
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+k = 67609 pi = (-195, 172) N(mu) < 20 cases 48 time 15.5
+identically real: [([1, 0], 0)]
+with rational roots: []
+max degree of e: 80
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+k = 2713 pi = (3, 52) N(mu) < 20 cases 48 time 9.5
+identically real: [([1, 0], 0)]
+with rational roots: []
+max degree of e: 80
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+k = 4561 pi = (31, 60) N(mu) < 20 cases 48 time 11.5
+identically real: [([1, 0], 0)]
+with rational roots: []
+max degree of e: 80
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+k = 3761 pi = (25, 56) N(mu) < 20 cases 48 time 12.9
+identically real: [([1, 0], 0)]
+with rational roots: []
+max degree of e: 80
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+k = 12377 pi = (91, 64) N(mu) < 20 cases 48 time 15.0
+identically real: [([1, 0], 0)]
+with rational roots: []
+max degree of e: 80

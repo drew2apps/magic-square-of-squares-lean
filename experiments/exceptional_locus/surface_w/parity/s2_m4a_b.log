@@ -1,0 +1,11 @@
+mu = 6 (r+is)^2 ab verified 112 s
+mu = 6*(r + I*s)**2*(r**2 - 2*r*s - s**2)*(r**2 + 2*r*s - s**2)
+x1 = -3*(r**12 - 12*I*r**11*s - 66*r**10*s**2 - 36*I*r**9*s**3 + 495*r**8*s**4 - 24*I*r**7*s**5 - 924*r**6*s**6 + 24*I*r**5*s**7 + 495*r**4*s**8 + 36*I*r**3*s**9 - 66*r**2*s**10 + 12*I*r*s**11 + s**12) 
+y1 = 27*(r - I*s)**2*(r + I*s)**4*(r**6 - 6*I*r**5*s + r**4*s**2 + 20*I*r**3*s**3 - r**2*s**4 - 6*I*r*s**5 - s**6)*(r**6 + 2*I*r**5*s - 15*r**4*s**2 + 4*I*r**3*s**3 + 15*r**2*s**4 + 2*I*r*s**5 - s**6)
+on curve: True 115 s
+re/im split done 115 s
+plus denominator = 4*(r - s)**2*(r + s)**2*(r**2 + s**2)**4
+plus numerator degree 24
+minus denominator = 16*r**2*s**2*(r**2 + s**2)**4
+minus numerator degree 24
+done 115 s

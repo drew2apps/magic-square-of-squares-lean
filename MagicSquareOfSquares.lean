@@ -51,6 +51,7 @@ import MagicSquareOfSquares.NineTwoPrimesEndgame
 import MagicSquareOfSquares.NineTwoPrimesLemmaH
 import MagicSquareOfSquares.NineTwoPrimesPatterns
 import MagicSquareOfSquares.NineTwoPrimesFinal
+import MagicSquareOfSquares.ThreePrimeRelations
 import MagicSquareOfSquares.CensusCertificates
 import MagicSquareOfSquares.CensusPartners
 import MagicSquareOfSquares.CensusLocalStep

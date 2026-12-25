@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "re.py", line 6, in <module>
+    from rb import *
+  File "rb.py", line 4, in <module>
+    import cypari2
+  File "/usr/local/lib/python3.13/site-packages/cypari2/__init__.py", line 3, in <module>
+    from .pari_instance import Pari
+  File "cypari2/pari_instance.pyx", line 1, in init cypari2.pari_instance
+  File "cypari2/gen.pyx", line 1, in init cypari2.gen
+  File "cypari2/closure.pyx", line 46, in init cypari2.closure
+  File "/usr/local/lib/python3.13/inspect.py", line 145, in <module>
+    import ast
+  File "/usr/local/lib/python3.13/ast.py", line 24, in <module>
+    import re
+  File "re.py", line 8, in <module>
+    setup(); maps(); gp('th')
+NameError: name 'setup' is not defined

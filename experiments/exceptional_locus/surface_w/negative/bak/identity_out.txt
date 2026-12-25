@@ -1,0 +1,9 @@
+a/4 == 2 s1 s2 (t1^2 - t2^2): True
+b/4 == 2 t1 t2 (s1^2 - s2^2): True
+nine entries/4 == {E + i D1 + j D2}: True
+N(Z1)=E+D1, N(Z2)=E-D1: True True
+N(Z3)=E+D2, N(Z4)=E-D2: True True
+edges: 4
+D1 = Im(tau^4) Re(sigma^4): True
+D2 = Im(sigma^4) Re(tau^4): True
+units: for all 16 (u, u') the two steps are +-D1, +-D2 (in some order): True

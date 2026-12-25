@@ -1,0 +1,479 @@
+[
+{
+"mu": [
+0,
+0
+],
+"T": 0,
+"point": "O",
+"real": false
+},
+{
+"mu": [
+0,
+0
+],
+"T": 1,
+"identically_real": false,
+"deg": 8,
+"rational_roots": []
+},
+{
+"mu": [
+0,
+0
+],
+"T": 2,
+"identically_real": false,
+"deg": 8,
+"rational_roots": []
+},
+{
+"mu": [
+0,
+0
+],
+"T": 3,
+"identically_real": false,
+"deg": 8,
+"rational_roots": []
+},
+{
+"mu": [
+1,
+0
+],
+"T": 0,
+"identically_real": true
+},
+{
+"mu": [
+1,
+0
+],
+"T": 1,
+"identically_real": false,
+"deg": 8,
+"rational_roots": []
+},
+{
+"mu": [
+1,
+0
+],
+"T": 2,
+"identically_real": false,
+"deg": 8,
+"rational_roots": []
+},
+{
+"mu": [
+1,
+0
+],
+"T": 3,
+"identically_real": false,
+"deg": 8,
+"rational_roots": []
+},
+{
+"mu": [
+1,
+1
+],
+"T": 0,
+"identically_real": false,
+"deg": 8,
+"rational_roots": []
+},
+{
+"mu": [
+1,
+1
+],
+"T": 1,
+"identically_real": false,
+"deg": 16,
+"rational_roots": []
+},
+{
+"mu": [
+1,
+1
+],
+"T": 2,
+"identically_real": false,
+"deg": 16,
+"rational_roots": []
+},
+{
+"mu": [
+1,
+1
+],
+"T": 3,
+"identically_real": false,
+"deg": 16,
+"rational_roots": []
+},
+{
+"mu": [
+2,
+0
+],
+"T": 0,
+"identically_real": false,
+"deg": 16,
+"rational_roots": []
+},
+{
+"mu": [
+2,
+0
+],
+"T": 1,
+"identically_real": false,
+"deg": 24,
+"rational_roots": []
+},
+{
+"mu": [
+2,
+0
+],
+"T": 2,
+"identically_real": false,
+"deg": 8,
+"rational_roots": []
+},
+{
+"mu": [
+2,
+0
+],
+"T": 3,
+"identically_real": false,
+"deg": 8,
+"rational_roots": []
+},
+{
+"mu": [
+2,
+1
+],
+"T": 0,
+"identically_real": false,
+"deg": 24,
+"rational_roots": []
+},
+{
+"mu": [
+2,
+1
+],
+"T": 1,
+"identically_real": false,
+"deg": 24,
+"rational_roots": []
+},
+{
+"mu": [
+2,
+1
+],
+"T": 2,
+"identically_real": false,
+"deg": 24,
+"rational_roots": []
+},
+{
+"mu": [
+2,
+1
+],
+"T": 3,
+"identically_real": false,
+"deg": 24,
+"rational_roots": []
+},
+{
+"mu": [
+2,
+2
+],
+"T": 0,
+"identically_real": false,
+"deg": 32,
+"rational_roots": []
+},
+{
+"mu": [
+2,
+2
+],
+"T": 1,
+"identically_real": false,
+"deg": 40,
+"rational_roots": []
+},
+{
+"mu": [
+2,
+2
+],
+"T": 2,
+"identically_real": false,
+"deg": 40,
+"rational_roots": []
+},
+{
+"mu": [
+2,
+2
+],
+"T": 3,
+"identically_real": false,
+"deg": 40,
+"rational_roots": []
+},
+{
+"mu": [
+3,
+0
+],
+"T": 0,
+"identically_real": false,
+"deg": 40,
+"rational_roots": []
+},
+{
+"mu": [
+3,
+0
+],
+"T": 1,
+"identically_real": false,
+"deg": 40,
+"rational_roots": []
+},
+{
+"mu": [
+3,
+0
+],
+"T": 2,
+"identically_real": false,
+"deg": 8,
+"rational_roots": []
+},
+{
+"mu": [
+3,
+0
+],
+"T": 3,
+"identically_real": false,
+"deg": 8,
+"rational_roots": []
+},
+{
+"mu": [
+3,
+1
+],
+"T": 0,
+"identically_real": false,
+"deg": 40,
+"rational_roots": []
+},
+{
+"mu": [
+3,
+1
+],
+"T": 1,
+"identically_real": false,
+"deg": 48,
+"rational_roots": []
+},
+{
+"mu": [
+3,
+1
+],
+"T": 2,
+"identically_real": false,
+"deg": 48,
+"rational_roots": []
+},
+{
+"mu": [
+3,
+1
+],
+"T": 3,
+"identically_real": false,
+"deg": 48,
+"rational_roots": []
+},
+{
+"mu": [
+3,
+2
+],
+"T": 0,
+"identically_real": false,
+"deg": 56,
+"rational_roots": []
+},
+{
+"mu": [
+3,
+2
+],
+"T": 1,
+"identically_real": false,
+"deg": 56,
+"rational_roots": []
+},
+{
+"mu": [
+3,
+2
+],
+"T": 2,
+"identically_real": false,
+"deg": 56,
+"rational_roots": []
+},
+{
+"mu": [
+3,
+2
+],
+"T": 3,
+"identically_real": false,
+"deg": 56,
+"rational_roots": []
+},
+{
+"mu": [
+3,
+3
+],
+"T": 0,
+"identically_real": false,
+"deg": 72,
+"rational_roots": []
+},
+{
+"mu": [
+3,
+3
+],
+"T": 1,
+"identically_real": false,
+"deg": 80,
+"rational_roots": []
+},
+{
+"mu": [
+3,
+3
+],
+"T": 2,
+"identically_real": false,
+"deg": 80,
+"rational_roots": []
+},
+{
+"mu": [
+3,
+3
+],
+"T": 3,
+"identically_real": false,
+"deg": 80,
+"rational_roots": []
+},
+{
+"mu": [
+4,
+0
+],
+"T": 0,
+"identically_real": false,
+"deg": 64,
+"rational_roots": []
+},
+{
+"mu": [
+4,
+0
+],
+"T": 1,
+"identically_real": false,
+"deg": 72,
+"rational_roots": []
+},
+{
+"mu": [
+4,
+0
+],
+"T": 2,
+"identically_real": false,
+"deg": 8,
+"rational_roots": []
+},
+{
+"mu": [
+4,
+0
+],
+"T": 3,
+"identically_real": false,
+"deg": 8,
+"rational_roots": []
+},
+{
+"mu": [
+4,
+1
+],
+"T": 0,
+"identically_real": false,
+"deg": 72,
+"rational_roots": []
+},
+{
+"mu": [
+4,
+1
+],
+"T": 1,
+"identically_real": false,
+"deg": 72,
+"rational_roots": []
+},
+{
+"mu": [
+4,
+1
+],
+"T": 2,
+"identically_real": false,
+"deg": 72,
+"rational_roots": []
+},
+{
+"mu": [
+4,
+1
+],
+"T": 3,
+"identically_real": false,
+"deg": 72,
+"rational_roots": []
+}
+]

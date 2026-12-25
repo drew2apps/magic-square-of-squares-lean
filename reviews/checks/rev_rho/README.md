@@ -1,0 +1,7 @@
+Written with Claude (an AI model), 24 December 2026 (UTC), by the integrator PACKW (integration INT095). Not checked by a person.
+
+# `reviews/checks/rev_rho/`: the programs of the review rev_rho
+
+The report is [../../review_rev_rho.md](../../review_rev_rho.md) (verdict: rev_rho (the diagonal classes: definition, test and exclusion on 784 + 8,150 + 11,583 fibres agree with rev_pi1; law at 17 holds)); what it checks is census 1, step 3 (the ρ test) of `experiments/exceptional_locus/surface_w/class_census/` (tier D; LEDGER row proposed in integration INT095). At most four of the reviewer's programs, the ones its verdict rests on, changed only by a first authorship line where a program had none and by machine paths written `<workspace>/`. Outputs and logs are not committed. No CI job runs them, except `rev_census.c`, which `class_census/check_window.py` compiles.
+
+`rho_e1.c` (the test: `rho_e1 LMAX [mode]`, one fibre per input line `r s k1 p_1..p_k1 k2 q_1..q_k2`; its mode-0 verdicts on the 784 + 8,150 fibres are the columns `rho_cand`, `rho_last` of the census-1 tables), `mkinput.py` (the candidate primes; cypari2), `rho_ref.py` (its Python reference). Summary of the outputs not copied (41 MB): every verdict EXCL in mode 0 on 784, 8,150 and 11,583 fibres, under four candidate conventions; the same verdict as REV_PI1 on 20,517 fibres; mode 5 (no ρ identity) excludes nothing, as it must.

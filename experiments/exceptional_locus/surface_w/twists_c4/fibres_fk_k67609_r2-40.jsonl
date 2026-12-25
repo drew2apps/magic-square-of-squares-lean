@@ -1,0 +1,662 @@
+{"tau": [2, -1], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [2, 1], "ab_sign": 1}
+{"tau": [3, -2], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [3, 2], "ab_sign": 1}
+{"tau": [4, -3], "ab_sign": -1, "rank": [1, 1], "h": 8.726748593860579, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [4, -1], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [4, 1], "ab_sign": 1}
+{"tau": [4, 3], "ab_sign": 1}
+{"tau": [5, -4], "ab_sign": -1, "rank": [1, 1], "h": 5.491530460256779, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [5, -2], "ab_sign": -1, "rank": [1, 1], "h": 8.925989252272005, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [5, 2], "ab_sign": 1}
+{"tau": [5, 4], "ab_sign": 1}
+{"tau": [6, -5], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [6, -1], "ab_sign": -1, "rank": [1, 1], "h": 9.09783925674483, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [6, 1], "ab_sign": 1}
+{"tau": [6, 5], "ab_sign": 1}
+{"tau": [7, -6], "ab_sign": -1, "rank": [1, 1], "h": 9.913853520061885, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [7, -4], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [7, -2], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [7, 2], "ab_sign": 1}
+{"tau": [7, 4], "ab_sign": 1}
+{"tau": [7, 6], "ab_sign": 1}
+{"tau": [8, -7], "ab_sign": -1, "rank": [1, 1], "h": 10.19192900007418, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [8, -5], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [8, -3], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [8, -1], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [8, 1], "ab_sign": 1}
+{"tau": [8, 3], "ab_sign": 1}
+{"tau": [8, 5], "ab_sign": 1}
+{"tau": [8, 7], "ab_sign": 1}
+{"tau": [9, -8], "ab_sign": -1, "rank": [1, 1], "h": 10.436003878549188, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [9, -4], "ab_sign": -1, "rank": [1, 1], "h": 5.5607120475801715, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [9, -2], "ab_sign": -1, "rank": [1, 1], "h": 7.1239833286956395, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [9, 2], "ab_sign": 1}
+{"tau": [9, 4], "ab_sign": 1}
+{"tau": [9, 8], "ab_sign": 1}
+{"tau": [10, -9], "ab_sign": -1, "rank": [1, 1], "h": 10.65349675144732, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [10, -7], "ab_sign": -1, "rank": [1, 1], "h": 10.526540108578558, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [10, -3], "ab_sign": -1, "rank": [1, 1], "h": 10.23294628878781, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [10, -1], "ab_sign": -1, "rank": [1, 1], "h": 10.0589806695177, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [10, 1], "ab_sign": 1}
+{"tau": [10, 3], "ab_sign": 1}
+{"tau": [10, 7], "ab_sign": 1}
+{"tau": [10, 9], "ab_sign": 1}
+{"tau": [11, -10], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [11, -8], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [11, -6], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [11, -4], "ab_sign": -1, "rank": [1, 1], "h": 10.474576132263048, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [11, -2], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [11, 2], "ab_sign": 1}
+{"tau": [11, 4], "ab_sign": 1}
+{"tau": [11, 6], "ab_sign": 1}
+{"tau": [11, 8], "ab_sign": 1}
+{"tau": [11, 10], "ab_sign": 1}
+{"tau": [12, -11], "ab_sign": -1, "rank": [1, 1], "h": 11.028239695661503, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [12, -7], "ab_sign": -1, "rank": [1, 1], "h": 10.811645659072108, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [12, -5], "ab_sign": -1, "rank": [1, 5]}
+{"tau": [12, -1], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [12, 1], "ab_sign": 1}
+{"tau": [12, 5], "ab_sign": 1}
+{"tau": [12, 7], "ab_sign": 1}
+{"tau": [12, 11], "ab_sign": 1}
+{"tau": [13, -12], "ab_sign": -1, "rank": [1, 1], "h": 11.192191341674611, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [13, -10], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [13, -8], "ab_sign": -1, "rank": [1, 1], "h": 10.994024458765963, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [13, -6], "ab_sign": -1, "rank": [1, 1], "h": 10.88368127264258, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [13, -4], "ab_sign": -1, "rank": [1, 1], "h": 10.763941814251819, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [13, -2], "ab_sign": -1, "rank": [1, 1], "h": 10.63279258329843, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [13, 2], "ab_sign": 1}
+{"tau": [13, 4], "ab_sign": 1}
+{"tau": [13, 6], "ab_sign": 1}
+{"tau": [13, 8], "ab_sign": 1}
+{"tau": [13, 10], "ab_sign": 1}
+{"tau": [13, 12], "ab_sign": 1}
+{"tau": [14, -13], "ab_sign": -1, "rank": [1, 1], "h": 11.343713167135363, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [14, -11], "ab_sign": -1, "rank": [1, 1], "h": 11.25525113498626, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [14, -9], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [14, -5], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [14, -3], "ab_sign": -1, "rank": [1, 1], "h": 7.120476978945939, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [14, -1], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [14, 1], "ab_sign": 1}
+{"tau": [14, 3], "ab_sign": 1}
+{"tau": [14, 5], "ab_sign": 1}
+{"tau": [14, 9], "ab_sign": 1}
+{"tau": [14, 11], "ab_sign": 1}
+{"tau": [14, 13], "ab_sign": 1}
+{"tau": [15, -14], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [15, -8], "ab_sign": -1, "rank": [1, 1], "h": 11.222444603529382, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [15, -4], "ab_sign": -1, "rank": [1, 1], "h": 11.016384493059197, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [15, -2], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [15, 2], "ab_sign": 1}
+{"tau": [15, 4], "ab_sign": 1}
+{"tau": [15, 8], "ab_sign": 1}
+{"tau": [15, 14], "ab_sign": 1}
+{"tau": [16, -15], "ab_sign": -1, "rank": [1, 1], "h": 11.616132297186951, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [16, -13], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [16, -11], "ab_sign": -1, "rank": [1, 1], "h": 11.458232584679127, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [16, -9], "ab_sign": -1, "rank": [1, 1], "h": 11.372330355676116, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [16, -7], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [16, -5], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [16, -3], "ab_sign": -1, "rank": [1, 1], "h": 11.077861632915754, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [16, -1], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [16, 1], "ab_sign": 1}
+{"tau": [16, 3], "ab_sign": 1}
+{"tau": [16, 5], "ab_sign": 1}
+{"tau": [16, 7], "ab_sign": 1}
+{"tau": [16, 9], "ab_sign": 1}
+{"tau": [16, 11], "ab_sign": 1}
+{"tau": [16, 13], "ab_sign": 1}
+{"tau": [16, 15], "ab_sign": 1}
+{"tau": [17, -16], "ab_sign": -1, "rank": [1, 1], "h": 11.739581470968862, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [17, -14], "ab_sign": -1, "rank": [1, 1], "h": 11.667503384292166, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [17, -12], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [17, -10], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [17, -8], "ab_sign": -1, "rank": [1, 1], "h": 11.426943407440765, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [17, -6], "ab_sign": -1, "rank": [1, 1], "h": 11.33676957209953, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [17, -4], "ab_sign": -1, "rank": [1, 1], "h": 11.240321986135472, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [17, -2], "ab_sign": -1, "rank": [1, 1], "h": 11.136522612212438, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [17, 2], "ab_sign": 1}
+{"tau": [17, 4], "ab_sign": 1}
+{"tau": [17, 6], "ab_sign": 1}
+{"tau": [17, 8], "ab_sign": 1}
+{"tau": [17, 10], "ab_sign": 1}
+{"tau": [17, 12], "ab_sign": 1}
+{"tau": [17, 14], "ab_sign": 1}
+{"tau": [17, 16], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [18, -17], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [18, -13], "ab_sign": -1, "rank": [1, 1], "h": 11.71677834382616, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [18, -11], "ab_sign": -1, "rank": [1, 1], "h": 11.641916788345037, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [18, -7], "ab_sign": -1, "rank": [1, 1], "h": 11.479262156396086, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [18, -5], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [18, -1], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [18, 1], "ab_sign": 1}
+{"tau": [18, 5], "ab_sign": 1}
+{"tau": [18, 7], "ab_sign": 1}
+{"tau": [18, 11], "ab_sign": 1}
+{"tau": [18, 13], "ab_sign": 1}
+{"tau": [18, 17], "ab_sign": -1, "rank": [1, 1], "h": 11.808311848510819, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [19, -18], "ab_sign": -1, "rank": [1, 1], "h": 11.965730513176428, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [19, -16], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [19, -14], "ab_sign": -1, "rank": [1, 1], "h": 11.834480475970397, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [19, -12], "ab_sign": -1, "rank": [1, 1], "h": 11.76413718493302, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [19, -10], "ab_sign": -1, "rank": [1, 1], "h": 11.69016975809194, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [19, -8], "ab_sign": -1, "rank": [1, 1], "h": 8.778919295118378, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [19, -6], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [19, -4], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [19, -2], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [19, 2], "ab_sign": 1}
+{"tau": [19, 4], "ab_sign": 1}
+{"tau": [19, 6], "ab_sign": 1}
+{"tau": [19, 8], "ab_sign": 1}
+{"tau": [19, 10], "ab_sign": 1}
+{"tau": [19, 12], "ab_sign": 1}
+{"tau": [19, 14], "ab_sign": 1}
+{"tau": [19, 16], "ab_sign": 1}
+{"tau": [19, 18], "ab_sign": -1, "rank": [1, 1], "h": 11.920761694447725, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [20, -19], "ab_sign": -1, "rank": [1, 1], "h": 12.069885863517987, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [20, -17], "ab_sign": -1, "rank": [1, 1], "h": 12.009069481325271, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [20, -13], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [20, -11], "ab_sign": -1, "rank": [1, 1], "h": 11.809736679569257, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [20, -9], "ab_sign": -1, "rank": [1, 1], "h": 11.736614054772227, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [20, -7], "ab_sign": -1, "rank": [1, 1], "h": 11.659476655221184, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [20, -3], "ab_sign": -1, "rank": [1, 1], "h": 11.490911468170482, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [20, -1], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [20, 1], "ab_sign": 1}
+{"tau": [20, 3], "ab_sign": 1}
+{"tau": [20, 7], "ab_sign": 1}
+{"tau": [20, 9], "ab_sign": 1}
+{"tau": [20, 11], "ab_sign": 1}
+{"tau": [20, 13], "ab_sign": 1}
+{"tau": [20, 17], "ab_sign": 1}
+{"tau": [20, 19], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [21, -20], "ab_sign": -1, "rank": [1, 1], "h": 12.168884117532913, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [21, -16], "ab_sign": -1, "rank": [1, 1], "h": 9.217690615415217, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [21, -10], "ab_sign": -1, "rank": [1, 1], "h": 11.85371429059461, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [21, -8], "ab_sign": -1, "rank": [1, 1], "h": 11.781391786401342, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [21, -4], "ab_sign": -1, "rank": [1, 1], "h": 11.624332214458803, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [21, -2], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [21, 2], "ab_sign": 1}
+{"tau": [21, 4], "ab_sign": 1}
+{"tau": [21, 8], "ab_sign": 1}
+{"tau": [21, 10], "ab_sign": 1}
+{"tau": [21, 16], "ab_sign": 1}
+{"tau": [21, 20], "ab_sign": -1, "rank": [1, 1], "h": 12.12830349416043, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [22, -21], "ab_sign": -1, "rank": [1, 1], "h": 12.263211995766905, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [22, -19], "ab_sign": -1, "rank": [1, 1], "h": 12.208132295148053, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [22, -17], "ab_sign": -1, "rank": [1, 1], "h": 12.1509081166027, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [22, -15], "ab_sign": -1, "rank": [1, 1], "h": 12.091344728606636, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [22, -13], "ab_sign": -1, "rank": [1, 1], "h": 12.029218048609785, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [22, -9], "ab_sign": -1, "rank": [1, 1], "h": 11.896191291477042, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [22, -7], "ab_sign": -1, "rank": [1, 1], "h": 11.82462825024258, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [22, -5], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [22, -3], "ab_sign": -1, "rank": [1, 1], "h": 8.836025695067782, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [22, -1], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [22, 1], "ab_sign": 1}
+{"tau": [22, 3], "ab_sign": 1}
+{"tau": [22, 5], "ab_sign": 1}
+{"tau": [22, 7], "ab_sign": 1}
+{"tau": [22, 9], "ab_sign": 1}
+{"tau": [22, 13], "ab_sign": 1}
+{"tau": [22, 15], "ab_sign": 1}
+{"tau": [22, 17], "ab_sign": 1}
+{"tau": [22, 19], "ab_sign": 1}
+{"tau": [22, 21], "ab_sign": -1, "rank": [1, 1], "h": 12.224519220893452, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [23, -22], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [23, -20], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [23, -18], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [23, -16], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [23, -14], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [23, -12], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [23, -10], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [23, -8], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [23, -6], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [23, -4], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [23, -2], "ab_sign": -1, "rank": [1, 1], "h": 7.999060488799389, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [23, 2], "ab_sign": 1}
+{"tau": [23, 4], "ab_sign": 1}
+{"tau": [23, 6], "ab_sign": 1}
+{"tau": [23, 8], "ab_sign": 1}
+{"tau": [23, 10], "ab_sign": 1}
+{"tau": [23, 12], "ab_sign": 1}
+{"tau": [23, 14], "ab_sign": 1}
+{"tau": [23, 16], "ab_sign": 1}
+{"tau": [23, 18], "ab_sign": 1}
+{"tau": [23, 20], "ab_sign": 1}
+{"tau": [23, 22], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [24, -23], "ab_sign": -1, "rank": [1, 1], "h": 12.439485792716452, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [24, -19], "ab_sign": -1, "rank": [1, 1], "h": 12.33703860999492, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [24, -17], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [24, -13], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [24, -11], "ab_sign": -1, "rank": [1, 1], "h": 5.5607120475801715, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [24, -7], "ab_sign": -1, "rank": [1, 1], "h": 11.977062166307167, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [24, -5], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [24, -1], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [24, 1], "ab_sign": 1}
+{"tau": [24, 5], "ab_sign": 1}
+{"tau": [24, 7], "ab_sign": 1}
+{"tau": [24, 11], "ab_sign": 1}
+{"tau": [24, 13], "ab_sign": 1}
+{"tau": [24, 17], "ab_sign": 1}
+{"tau": [24, 19], "ab_sign": 1}
+{"tau": [24, 23], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [25, -24], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [25, -22], "ab_sign": -1, "rank": [1, 1], "h": 12.47386640433036, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [25, -18], "ab_sign": -1, "rank": [1, 1], "h": 12.372326648542455, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [25, -16], "ab_sign": -1, "rank": [1, 1], "h": 12.318766349310454, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [25, -14], "ab_sign": -1, "rank": [1, 1], "h": 12.26313282967739, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [25, -12], "ab_sign": -1, "rank": [1, 1], "h": 12.205237929036063, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [25, -8], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [25, -6], "ab_sign": -1, "rank": [1, 1], "h": 12.015637922541947, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [25, -4], "ab_sign": -1, "rank": [1, 1], "h": 11.946142321127336, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [25, -2], "ab_sign": -1, "rank": [1, 1], "h": 11.872861207941561, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [25, 2], "ab_sign": 1}
+{"tau": [25, 4], "ab_sign": 1}
+{"tau": [25, 6], "ab_sign": 1}
+{"tau": [25, 8], "ab_sign": 1}
+{"tau": [25, 12], "ab_sign": 1}
+{"tau": [25, 14], "ab_sign": 1}
+{"tau": [25, 16], "ab_sign": 1}
+{"tau": [25, 18], "ab_sign": 1}
+{"tau": [25, 22], "ab_sign": 1}
+{"tau": [25, 24], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [26, -25], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [26, -23], "ab_sign": -1, "rank": [1, 1], "h": 12.555134937715277, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [26, -21], "ab_sign": -1, "rank": [1, 1], "h": 12.507291189596177, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [26, -19], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [26, -17], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [26, -15], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [26, -11], "ab_sign": -1, "rank": [1, 1], "h": 12.240990031597027, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [26, -9], "ab_sign": -1, "rank": [1, 1], "h": 12.181151323164546, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [26, -7], "ab_sign": -1, "rank": [1, 1], "h": 12.118611602681506, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [26, -5], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [26, -3], "ab_sign": -1, "rank": [1, 1], "h": 11.984212198448757, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [26, -1], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [26, 1], "ab_sign": 1}
+{"tau": [26, 3], "ab_sign": 1}
+{"tau": [26, 5], "ab_sign": 1}
+{"tau": [26, 7], "ab_sign": 1}
+{"tau": [26, 9], "ab_sign": 1}
+{"tau": [26, 11], "ab_sign": 1}
+{"tau": [26, 15], "ab_sign": 1}
+{"tau": [26, 17], "ab_sign": 1}
+{"tau": [26, 19], "ab_sign": 1}
+{"tau": [26, 21], "ab_sign": 1}
+{"tau": [26, 23], "ab_sign": 1}
+{"tau": [26, 25], "ab_sign": -1, "rank": [1, 1], "h": 12.568850871710703, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [27, -26], "ab_sign": -1, "rank": [1, 1], "h": 12.677798505267226, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [27, -22], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [27, -20], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [27, -16], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [27, -14], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [27, -10], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [27, -8], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [27, -4], "ab_sign": -1, "rank": [1, 1], "h": 12.089457852985882, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [27, -2], "ab_sign": -1, "rank": [1, 1], "h": 12.021191305502832, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [27, 2], "ab_sign": 1}
+{"tau": [27, 4], "ab_sign": 1}
+{"tau": [27, 8], "ab_sign": 1}
+{"tau": [27, 10], "ab_sign": 1}
+{"tau": [27, 14], "ab_sign": 1}
+{"tau": [27, 16], "ab_sign": 1}
+{"tau": [27, 20], "ab_sign": 1}
+{"tau": [27, 22], "ab_sign": 1}
+{"tau": [27, 26], "ab_sign": -1, "rank": [1, 1], "h": 12.646407301591742, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [28, -27], "ab_sign": -1, "rank": [1, 1], "h": 9.918104270725594, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [28, -25], "ab_sign": -1, "rank": [1, 1], "h": 12.708385831706035, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [28, -23], "ab_sign": -1, "rank": [1, 1], "h": 12.664165933734335, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [28, -19], "ab_sign": -1, "rank": [1, 1], "h": 12.571495602288561, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [28, -17], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [28, -15], "ab_sign": -1, "rank": [1, 1], "h": 12.472463352971516, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [28, -13], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [28, -11], "ab_sign": -1, "rank": [1, 1], "h": 12.366003309221139, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [28, -9], "ab_sign": -1, "rank": [1, 1], "h": 12.309572815015724, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [28, -5], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [28, -3], "ab_sign": -1, "rank": [1, 1], "h": 12.124835206828925, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [28, -1], "ab_sign": -1, "rank": [1, 1], "h": 12.057144886887588, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [28, 1], "ab_sign": 1}
+{"tau": [28, 3], "ab_sign": 1}
+{"tau": [28, 5], "ab_sign": 1}
+{"tau": [28, 9], "ab_sign": 1}
+{"tau": [28, 11], "ab_sign": 1}
+{"tau": [28, 13], "ab_sign": 1}
+{"tau": [28, 15], "ab_sign": 1}
+{"tau": [28, 17], "ab_sign": 1}
+{"tau": [28, 19], "ab_sign": 1}
+{"tau": [28, 23], "ab_sign": 1}
+{"tau": [28, 25], "ab_sign": 1}
+{"tau": [28, 27], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [29, -28], "ab_sign": -1, "rank": [1, 1], "h": 12.822229646791623, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [29, -26], "ab_sign": -1, "rank": [1, 1], "h": 12.780819946154642, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [29, -24], "ab_sign": -1, "rank": [1, 1], "h": 12.738213541768111, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [29, -22], "ab_sign": -1, "rank": [1, 1], "h": 12.694330888844574, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [29, -20], "ab_sign": -1, "rank": [1, 1], "h": 12.649083799511251, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [29, -18], "ab_sign": -1, "rank": [1, 1], "h": 12.602374102340944, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [29, -16], "ab_sign": -1, "rank": [1, 1], "h": 12.554092025680477, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [29, -14], "ab_sign": -1, "rank": [1, 1], "h": 9.670900888347443, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [29, -12], "ab_sign": -1, "rank": [1, 1], "h": 12.452301410288646, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [29, -10], "ab_sign": -1, "rank": [1, 1], "h": 12.398495289611258, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [29, -8], "ab_sign": -1, "rank": [1, 1], "h": 12.342514913462262, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [29, -6], "ab_sign": -1, "rank": [1, 1], "h": 12.284151920071922, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [29, -4], "ab_sign": -1, "rank": [1, 1], "h": 12.223164499485323, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [29, -2], "ab_sign": -1, "rank": [1, 1], "h": 12.15926954209876, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [29, 2], "ab_sign": 1}
+{"tau": [29, 4], "ab_sign": 1}
+{"tau": [29, 6], "ab_sign": 1}
+{"tau": [29, 8], "ab_sign": 1}
+{"tau": [29, 10], "ab_sign": 1}
+{"tau": [29, 12], "ab_sign": 1}
+{"tau": [29, 14], "ab_sign": 1}
+{"tau": [29, 16], "ab_sign": 1}
+{"tau": [29, 18], "ab_sign": 1}
+{"tau": [29, 20], "ab_sign": 1}
+{"tau": [29, 22], "ab_sign": 1}
+{"tau": [29, 24], "ab_sign": 1}
+{"tau": [29, 26], "ab_sign": 1}
+{"tau": [29, 28], "ab_sign": -1, "rank": [1, 1], "h": 12.793041588663515, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [30, -29], "ab_sign": -1, "rank": [1, 1], "h": 12.890713192951221, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [30, -23], "ab_sign": -1, "rank": [1, 1], "h": 12.767322165413317, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [30, -19], "ab_sign": -1, "rank": [1, 1], "h": 12.678854949520678, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [30, -17], "ab_sign": -1, "rank": [1, 1], "h": 12.632495674148286, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [30, -13], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [30, -11], "ab_sign": -1, "rank": [1, 1], "h": 12.483563148165679, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [30, -7], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [30, -1], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [30, 1], "ab_sign": 1}
+{"tau": [30, 7], "ab_sign": 1}
+{"tau": [30, 11], "ab_sign": 1}
+{"tau": [30, 13], "ab_sign": 1}
+{"tau": [30, 17], "ab_sign": 1}
+{"tau": [30, 19], "ab_sign": 1}
+{"tau": [30, 23], "ab_sign": 1}
+{"tau": [30, 29], "ab_sign": -1, "rank": [1, 1], "h": 12.86251466495403, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [31, -30], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [31, -28], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [31, -26], "ab_sign": -1, "rank": [1, 1], "h": 12.87855243383244, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [31, -24], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [31, -22], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [31, -20], "ab_sign": -1, "rank": [1, 1], "h": 12.75250529953289, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [31, -18], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [31, -16], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [31, -14], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [31, -12], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [31, -10], "ab_sign": -1, "rank": [1, 1], "h": 12.514066847116522, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [31, -8], "ab_sign": -1, "rank": [1, 1], "h": 12.46107340987698, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [31, -6], "ab_sign": -1, "rank": [1, 1], "h": 12.405943628124815, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [31, -4], "ab_sign": -1, "rank": [1, 1], "h": 12.348472634810685, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [31, -2], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [31, 2], "ab_sign": 1}
+{"tau": [31, 4], "ab_sign": 1}
+{"tau": [31, 6], "ab_sign": 1}
+{"tau": [31, 8], "ab_sign": 1}
+{"tau": [31, 10], "ab_sign": 1}
+{"tau": [31, 12], "ab_sign": 1}
+{"tau": [31, 14], "ab_sign": 1}
+{"tau": [31, 16], "ab_sign": 1}
+{"tau": [31, 18], "ab_sign": 1}
+{"tau": [31, 20], "ab_sign": 1}
+{"tau": [31, 22], "ab_sign": 1}
+{"tau": [31, 24], "ab_sign": 1}
+{"tau": [31, 26], "ab_sign": 1}
+{"tau": [31, 28], "ab_sign": 1}
+{"tau": [31, 30], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [32, -31], "ab_sign": -1, "rank": [1, 1], "h": 13.021022742945716, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [32, -29], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [32, -27], "ab_sign": -1, "rank": [1, 1], "h": 12.94519100202997, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [32, -25], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [32, -23], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [32, -21], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [32, -19], "ab_sign": -1, "rank": [1, 1], "h": 12.780587684231818, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [32, -17], "ab_sign": -1, "rank": [1, 1], "h": 12.736317950952778, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [32, -15], "ab_sign": -1, "rank": [1, 1], "h": 12.690623251387581, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [32, -13], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [32, -11], "ab_sign": -1, "rank": [1, 1], "h": 12.59451796714061, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [32, -9], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [32, -7], "ab_sign": -1, "rank": [1, 1], "h": 12.491242779712838, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [32, -5], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [32, -3], "ab_sign": -1, "rank": [1, 1], "h": 12.379466462170095, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [32, -1], "ab_sign": 1}
+{"tau": [32, 1], "ab_sign": 1}
+{"tau": [32, 3], "ab_sign": 1}
+{"tau": [32, 5], "ab_sign": 1}
+{"tau": [32, 7], "ab_sign": 1}
+{"tau": [32, 9], "ab_sign": 1}
+{"tau": [32, 11], "ab_sign": 1}
+{"tau": [32, 13], "ab_sign": 1}
+{"tau": [32, 15], "ab_sign": 1}
+{"tau": [32, 17], "ab_sign": 1}
+{"tau": [32, 19], "ab_sign": 1}
+{"tau": [32, 21], "ab_sign": 1}
+{"tau": [32, 23], "ab_sign": 1}
+{"tau": [32, 25], "ab_sign": 1}
+{"tau": [32, 27], "ab_sign": 1}
+{"tau": [32, 29], "ab_sign": 1}
+{"tau": [32, 31], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [33, -32], "ab_sign": -1, "rank": [1, 1], "h": 13.083125952799422, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [33, -28], "ab_sign": -1, "rank": [1, 1], "h": 13.009679004225264, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [33, -26], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [33, -20], "ab_sign": -1, "rank": [1, 1], "h": 12.85069125020621, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [33, -16], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [33, -14], "ab_sign": -1, "rank": [1, 1], "h": 12.718699285063028, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [33, -10], "ab_sign": -1, "rank": [1, 1], "h": 8.909691380805898, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [33, -8], "ab_sign": -1, "rank": [1, 1], "h": 12.572952803640883, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [33, -4], "ab_sign": -1, "rank": [1, 1], "h": 12.466377045162991, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [33, -2], "ab_sign": -1, "rank": [1, 1], "h": 12.40973513135166, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [33, 2], "ab_sign": 1}
+{"tau": [33, 4], "ab_sign": 1}
+{"tau": [33, 8], "ab_sign": 1}
+{"tau": [33, 10], "ab_sign": 1}
+{"tau": [33, 14], "ab_sign": 1}
+{"tau": [33, 16], "ab_sign": 1}
+{"tau": [33, 20], "ab_sign": 1}
+{"tau": [33, 26], "ab_sign": 1}
+{"tau": [33, 28], "ab_sign": 1}
+{"tau": [33, 32], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [34, -33], "ab_sign": -1, "rank": [1, 1], "h": 13.14335864386249, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [34, -31], "ab_sign": -1, "rank": [1, 1], "h": 13.108184073242967, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [34, -29], "ab_sign": -1, "rank": [1, 1], "h": 13.07215101331454, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [34, -27], "ab_sign": -1, "rank": [1, 1], "h": 13.035211566963143, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [34, -25], "ab_sign": -1, "rank": [1, 1], "h": 12.99731349754738, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [34, -23], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [34, -21], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [34, -19], "ab_sign": -1, "rank": [1, 1], "h": 9.163695643607685, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [34, -15], "ab_sign": -1, "rank": [1, 1], "h": 12.791232853309664, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [34, -13], "ab_sign": -1, "rank": [1, 1], "h": 12.746159077319456, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [34, -11], "ab_sign": -1, "rank": [1, 1], "h": 12.699577784076467, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [34, -9], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [34, -7], "ab_sign": -1, "rank": [1, 1], "h": 12.601404088113705, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [34, -5], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [34, -3], "ab_sign": -1, "rank": [1, 1], "h": 12.495562888269044, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [34, -1], "ab_sign": 1}
+{"tau": [34, 1], "ab_sign": 1}
+{"tau": [34, 3], "ab_sign": 1}
+{"tau": [34, 5], "ab_sign": 1}
+{"tau": [34, 7], "ab_sign": 1}
+{"tau": [34, 9], "ab_sign": 1}
+{"tau": [34, 11], "ab_sign": 1}
+{"tau": [34, 13], "ab_sign": 1}
+{"tau": [34, 15], "ab_sign": 1}
+{"tau": [34, 19], "ab_sign": 1}
+{"tau": [34, 21], "ab_sign": 1}
+{"tau": [34, 23], "ab_sign": 1}
+{"tau": [34, 25], "ab_sign": 1}
+{"tau": [34, 27], "ab_sign": 1}
+{"tau": [34, 29], "ab_sign": 1}
+{"tau": [34, 31], "ab_sign": 1}
+{"tau": [34, 33], "ab_sign": -1, "rank": [1, 1], "h": 13.118527393461902, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [35, -34], "ab_sign": -1, "rank": [1, 1], "h": 13.20183021033509, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [35, -32], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [35, -26], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [35, -24], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [35, -22], "ab_sign": -1, "rank": [1, 1], "h": 12.983894222385459, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [35, -18], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [35, -16], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [35, -12], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [35, -8], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [35, -6], "ab_sign": -1, "rank": [1, 1], "h": 12.62923598306379, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [35, -4], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [35, -2], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [35, 2], "ab_sign": 1}
+{"tau": [35, 4], "ab_sign": 1}
+{"tau": [35, 6], "ab_sign": 1}
+{"tau": [35, 8], "ab_sign": 1}
+{"tau": [35, 12], "ab_sign": 1}
+{"tau": [35, 16], "ab_sign": 1}
+{"tau": [35, 18], "ab_sign": 1}
+{"tau": [35, 22], "ab_sign": 1}
+{"tau": [35, 24], "ab_sign": 1}
+{"tau": [35, 26], "ab_sign": 1}
+{"tau": [35, 32], "ab_sign": 1}
+{"tau": [35, 34], "ab_sign": -1, "rank": [1, 1], "h": 13.17771876172077, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [36, -35], "ab_sign": -1, "rank": [1, 1], "h": 13.258640721609797, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [36, -31], "ab_sign": -1, "rank": [1, 1], "h": 13.191525503140177, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [36, -29], "ab_sign": -1, "rank": [1, 1], "h": 13.156784448032237, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [36, -25], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [36, -23], "ab_sign": -1, "rank": [1, 1], "h": 13.047294492547547, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [36, -19], "ab_sign": -1, "rank": [1, 1], "h": 12.969383744346626, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [36, -17], "ab_sign": -1, "rank": [1, 1], "h": 12.928767063345155, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [36, -13], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [36, -11], "ab_sign": -1, "rank": [1, 1], "h": 12.799343001782368, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [36, -7], "ab_sign": -1, "rank": [1, 1], "h": 12.705788311194453, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [36, -5], "ab_sign": -1, "rank": [1, 1], "h": 12.656476965629885, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [36, -1], "ab_sign": 1}
+{"tau": [36, 1], "ab_sign": 1}
+{"tau": [36, 5], "ab_sign": 1}
+{"tau": [36, 7], "ab_sign": 1}
+{"tau": [36, 11], "ab_sign": 1}
+{"tau": [36, 13], "ab_sign": 1}
+{"tau": [36, 17], "ab_sign": 1}
+{"tau": [36, 19], "ab_sign": 1}
+{"tau": [36, 23], "ab_sign": 1}
+{"tau": [36, 25], "ab_sign": 1}
+{"tau": [36, 29], "ab_sign": 1}
+{"tau": [36, 31], "ab_sign": 1}
+{"tau": [36, 35], "ab_sign": -1, "rank": [1, 1], "h": 13.235208518082695, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [37, -36], "ab_sign": -1, "rank": [1, 1], "h": 13.313881952880136, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [37, -34], "ab_sign": -1, "rank": [1, 1], "h": 13.281621779866931, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [37, -32], "ab_sign": -1, "rank": [1, 1], "h": 13.248641418976288, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [37, -30], "ab_sign": -1, "rank": [1, 1], "h": 13.214904221238362, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [37, -28], "ab_sign": -1, "rank": [1, 1], "h": 13.180370518255735, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [37, -26], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [37, -24], "ab_sign": -1, "rank": [1, 1], "h": 13.108737663657484, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [37, -22], "ab_sign": -1, "rank": [1, 1], "h": 13.071540636478232, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [37, -20], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [37, -18], "ab_sign": -1, "rank": [1, 1], "h": 12.9941054862952, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [37, -16], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [37, -14], "ab_sign": -1, "rank": [1, 1], "h": 12.912175207889584, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [37, -12], "ab_sign": -1, "rank": [1, 1], "h": 10.036119247372568, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [37, -10], "ab_sign": -1, "rank": [1, 1], "h": 12.825118717385418, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [37, -8], "ab_sign": -1, "rank": [1, 1], "h": 12.779430606151033, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [37, -6], "ab_sign": -1, "rank": [1, 1], "h": 12.73215248768858, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [37, -4], "ab_sign": -1, "rank": [1, 1], "h": 12.683153512159787, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [37, -2], "ab_sign": -1, "rank": [1, 1], "h": 12.632284911179342, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [37, 2], "ab_sign": 1}
+{"tau": [37, 4], "ab_sign": 1}
+{"tau": [37, 6], "ab_sign": 1}
+{"tau": [37, 8], "ab_sign": 1}
+{"tau": [37, 10], "ab_sign": 1}
+{"tau": [37, 12], "ab_sign": 1}
+{"tau": [37, 14], "ab_sign": 1}
+{"tau": [37, 16], "ab_sign": 1}
+{"tau": [37, 18], "ab_sign": 1}
+{"tau": [37, 20], "ab_sign": 1}
+{"tau": [37, 22], "ab_sign": 1}
+{"tau": [37, 24], "ab_sign": 1}
+{"tau": [37, 26], "ab_sign": 1}
+{"tau": [37, 28], "ab_sign": 1}
+{"tau": [37, 30], "ab_sign": 1}
+{"tau": [37, 32], "ab_sign": 1}
+{"tau": [37, 34], "ab_sign": 1}
+{"tau": [37, 36], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [38, -37], "ab_sign": -1, "rank": [1, 1], "h": 13.367638277183419, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [38, -35], "ab_sign": -1, "rank": [1, 1], "h": 13.336245123785709, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [38, -33], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [38, -31], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [38, -29], "ab_sign": -1, "rank": [1, 1], "h": 13.23783948262382, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [38, -27], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [38, -25], "ab_sign": -1, "rank": [1, 1], "h": 13.168341448653656, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [38, -23], "ab_sign": -1, "rank": [1, 1], "h": 13.132295484575396, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [38, -21], "ab_sign": -1, "rank": [1, 1], "h": 13.095318698223316, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [38, -17], "ab_sign": -1, "rank": [1, 1], "h": 13.018345440913233, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [38, -15], "ab_sign": -1, "rank": [1, 1], "h": 12.978221130698413, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [38, -13], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [38, -11], "ab_sign": -1, "rank": [1, 1], "h": 12.894326030334495, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [38, -9], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [38, -7], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [38, -5], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [38, -3], "ab_sign": -1, "rank": [1, 1], "h": 12.709290285668041, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [38, -1], "ab_sign": 1}
+{"tau": [38, 1], "ab_sign": 1}
+{"tau": [38, 3], "ab_sign": 1}
+{"tau": [38, 5], "ab_sign": 1}
+{"tau": [38, 7], "ab_sign": 1}
+{"tau": [38, 9], "ab_sign": 1}
+{"tau": [38, 11], "ab_sign": 1}
+{"tau": [38, 13], "ab_sign": 1}
+{"tau": [38, 15], "ab_sign": 1}
+{"tau": [38, 17], "ab_sign": 1}
+{"tau": [38, 21], "ab_sign": 1}
+{"tau": [38, 23], "ab_sign": 1}
+{"tau": [38, 25], "ab_sign": 1}
+{"tau": [38, 27], "ab_sign": 1}
+{"tau": [38, 29], "ab_sign": 1}
+{"tau": [38, 31], "ab_sign": 1}
+{"tau": [38, 33], "ab_sign": 1}
+{"tau": [38, 35], "ab_sign": 1}
+{"tau": [38, 37], "ab_sign": -1, "rank": [1, 1], "h": 8.770744895149512, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [39, -38], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [39, -34], "ab_sign": -1, "rank": [1, 1], "h": 13.358198634075066, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [39, -32], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [39, -28], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [39, -22], "ab_sign": -1, "rank": [1, 1], "h": 13.155410771121023, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [39, -20], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [39, -16], "ab_sign": -1, "rank": [1, 1], "h": 13.042123684763348, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [39, -14], "ab_sign": -1, "rank": [1, 1], "h": 13.002235036779211, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [39, -10], "ab_sign": -1, "rank": [1, 1], "h": 12.918836209337757, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [39, -8], "ab_sign": -1, "rank": [1, 1], "h": 12.875153670498499, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [39, -4], "ab_sign": -1, "rank": [1, 1], "h": 12.783312425055822, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [39, -2], "ab_sign": -1, "rank": [1, 1], "h": 12.734910301518351, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [39, 2], "ab_sign": 1}
+{"tau": [39, 4], "ab_sign": 1}
+{"tau": [39, 8], "ab_sign": 1}
+{"tau": [39, 10], "ab_sign": 1}
+{"tau": [39, 14], "ab_sign": 1}
+{"tau": [39, 16], "ab_sign": 1}
+{"tau": [39, 20], "ab_sign": 1}
+{"tau": [39, 22], "ab_sign": 1}
+{"tau": [39, 28], "ab_sign": 1}
+{"tau": [39, 32], "ab_sign": 1}
+{"tau": [39, 34], "ab_sign": 1}
+{"tau": [39, 38], "ab_sign": -1, "rank": [1, 1], "h": 13.39838123899898, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [40, -39], "ab_sign": -1, "rank": [1, 1], "h": 13.47100123884444, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [40, -37], "ab_sign": -1, "rank": [1, 1], "h": 13.441209434507916, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [40, -33], "ab_sign": -1, "rank": [1, 1], "h": 13.379758745245745, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [40, -31], "ab_sign": -1, "rank": [1, 1], "h": 13.348040365159102, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [40, -29], "ab_sign": -1, "rank": [1, 5]}
+{"tau": [40, -27], "ab_sign": -1, "rank": [1, 1], "h": 13.282451141202802, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [40, -23], "ab_sign": -1, "rank": [1, 1], "h": 13.213737597722815, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [40, -21], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [40, -19], "ab_sign": -1, "rank": [1, 1], "h": 13.141546898365599, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [40, -17], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [40, -13], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [40, -11], "ab_sign": -1, "rank": [1, 1], "h": 12.984967795744273, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [40, -9], "ab_sign": -1, "rank": [1, 1], "h": 12.942882980081542, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [40, -7], "ab_sign": -1, "rank": [1, 1], "h": 5.491530460256779, "index_sq": 1.0, "nmax": 2, "torsQi": 4, "one_plus_i_saturated": true, "H": true}
+{"tau": [40, -3], "ab_sign": -1, "rank": [1, 3]}
+{"tau": [40, -1], "ab_sign": 1}
+{"tau": [40, 1], "ab_sign": 1}
+{"tau": [40, 3], "ab_sign": 1}
+{"tau": [40, 7], "ab_sign": 1}
+{"tau": [40, 9], "ab_sign": 1}
+{"tau": [40, 11], "ab_sign": 1}
+{"tau": [40, 13], "ab_sign": 1}
+{"tau": [40, 17], "ab_sign": 1}
+{"tau": [40, 19], "ab_sign": 1}
+{"tau": [40, 21], "ab_sign": 1}
+{"tau": [40, 23], "ab_sign": 1}
+{"tau": [40, 27], "ab_sign": 1}
+{"tau": [40, 29], "ab_sign": 1}
+{"tau": [40, 31], "ab_sign": 1}
+{"tau": [40, 33], "ab_sign": 1}
+{"tau": [40, 37], "ab_sign": 1}
+{"tau": [40, 39], "ab_sign": -1, "rank": [1, 3]}

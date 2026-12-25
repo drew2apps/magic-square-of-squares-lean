@@ -128,6 +128,11 @@ jobs:
           # run 19 (REFK13, H1): nor an ambiguous name, a failed instance synthesis or a non-function applied ("(kernel) application
           # type mismatch" stays a refusal: it is how `decide +kernel` rejects a false claim)
           if grep -qE "unknown (identifier|constant|namespace|tactic)|deep recursion|maximum recursion|deterministic\) timeout|unexpected token|[Aa]mbiguous|failed to synthesize|function expected" LocalLawForge.txt; then echo "LocalLawForge: an error that is not a refusal"; exit 1; fi
+          # 0.9.3 (INT095): the relations at one prime of three primes (ThreePrimeRelations.lean; statements about Gaussian integers):
+          # each of the eight forged claims fails, at its own line, and nothing else fails (the honest examples 6 and 10 are accepted)
+          if lake env lean scripts/checks/ThreePrimeForge.lean > ThreePrimeForge.txt 2>&1; then echo "forged claims accepted in ThreePrimeForge"; exit 1; fi
+          test "$(sed -n 's/^scripts\/checks\/ThreePrimeForge.lean:\([0-9]*\):[0-9]*: error.*/\1/p' ThreePrimeForge.txt | tr '\n' ' ')" = "36 43 49 58 66 76 83 87 "
+          if grep -qE "unknown (identifier|constant|namespace|tactic)|deep recursion|maximum recursion|deterministic\) timeout|unexpected token|[Aa]mbiguous|failed to synthesize|function expected" ThreePrimeForge.txt; then echo "ThreePrimeForge: an error that is not a refusal"; exit 1; fi
       - name: Memory (the peak of the log)
         if: always()
         shell: bash

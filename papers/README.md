@@ -50,6 +50,21 @@ preprints, not peer-reviewed. What this repository says about each result, and h
   does not decide whether a magic square of nine distinct squares exists. In this repository: section "The forced
   Cassels–Tate class" of `LEDGER.md` (tier C for these written proofs since the owner's decision of 7 December 2026).
 
+## Cited by
+
+Work that cites these papers, as found by this project; each entry says which results it uses and how.
+
+- C. D. Long, *Exceptional equations and effective enumeration for magic squares of squares*, Hexagon
+  [hexagon:2612.01455v1](https://hexagonmath.org/2612.01455) (12 December 2026). It cites the genus-one paper
+  (version 2) and uses its Theorem 1.1 twice: as a stated hypothesis of its conditional Theorem 1.2 (an effective
+  enumeration that also assumes the prescribed-constant form of an effective Vojta statement from another preprint),
+  and in its §3.1 to conclude that every curve on the surface meeting the locus of distinct entries has geometric
+  genus at least two. It credits the qualitative finiteness under non-density to Corollary 1.3 (finiteness given
+  Bombieri–Lang). Both uses match the statements as printed in version 2. That preprint says that OpenAI Codex
+  generated most of its text and that its human verification is partial. Theorem 1.1 rests on three verified
+  computations, was written with an AI model, has been checked by separate AI reviews and one outside reader, and is
+  not peer-reviewed (Theorem G1E, tier C, `LEDGER.md`, section "Genus 1, the classification").
+
 ## The repository version they cite, and why that pin stays valid
 
 All three cite this repository at **release v0.9.0, commit `5322aec9036da2e8e88cdb1e300ac5bc059c0f1d`** (6 December

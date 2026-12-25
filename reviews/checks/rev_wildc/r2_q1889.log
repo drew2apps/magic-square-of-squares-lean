@@ -1,0 +1,15 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+q = 1889  least prime = 1 mod 4 with (q/p) = -1: 37
+t=124: q in B-kernel (certified, 9 condition primes; law at 5 ok: True); local witness for (e0,q) at [1889]: {1889: True}; killed at good p = 37 (largest survived: 29)
+t=288: q in B-kernel (certified, 11 condition primes; law at 5 ok: True); local witness for (e0,q) at [1889]: {1889: True}; killed at good p = 37 (largest survived: 29)
+t=308: q in B-kernel (certified, 10 condition primes; law at 5 ok: True); local witness for (e0,q) at [1889, 193937]: {1889: True, 193937: True}; killed at good p = 37 (largest survived: 29)
+t=422: q in B-kernel (certified, 9 condition primes; law at 5 ok: True); local witness for (e0,q) at [1889, 72469]: {1889: True, 72469: True}; killed at good p = 37 (largest survived: 29)
+t=450: q in B-kernel (certified, 7 condition primes; law at 5 ok: True); local witness for (e0,q) at [1613, 1889]: {1613: True, 1889: True}; killed at good p = 41 (largest survived: 37)
+t=506: q in B-kernel (certified, 8 condition primes; law at 5 ok: True); local witness for (e0,q) at [41, 149, 409, 1889]: {41: True, 149: True, 409: True, 1889: True}; killed at good p = 37 (largest survived: 29)
+t=658: q in B-kernel (certified, 10 condition primes; law at 5 ok: True); local witness for (e0,q) at [1889]: {1889: True}; killed at good p = 37 (largest survived: 29)
+t=872: q in B-kernel (certified, 7 condition primes; law at 5 ok: True); local witness for (e0,q) at [1889]: {1889: True}; killed at good p = 37 (largest survived: 29)
+t=1168: q in B-kernel (certified, 7 condition primes; law at 5 ok: True); local witness for (e0,q) at [1889, 315193]: {1889: True, 315193: True}; killed at good p = 37 (largest survived: 29)
+t=1492: q in B-kernel (certified, 9 condition primes; law at 5 ok: True); local witness for (e0,q) at [373, 1889, 19709]: {373: True, 1889: True, 19709: True}; killed at good p = 37 (largest survived: 29)
+t=1578: q in B-kernel (certified, 11 condition primes; law at 5 ok: True); local witness for (e0,q) at [1889]: {1889: True}; killed at good p = 37 (largest survived: 29)
+t=1932: q in B-kernel (certified, 11 condition primes; law at 5 ok: True); local witness for (e0,q) at [1889, 331777]: {1889: True, 331777: True}; killed at good p = 37 (largest survived: 29)
+tried 966 fibres; q in the certified B-kernel on 12

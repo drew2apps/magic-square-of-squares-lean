@@ -1,0 +1,5 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+q = 130841  least prime = 1 mod 4 with (q/p) = -1: 101
+t=170: q in B-kernel (certified, 9 condition primes; law at 5 ok: True); local witness for (e0,q) at [130841]: {130841: True}; killed at good p = 137 (largest survived: 109)
+t=598: q in B-kernel (certified, 6 condition primes; law at 5 ok: True); local witness for (e0,q) at [130841, 26080973]: {130841: True, 26080973: True}; killed at good p = 101 (largest survived: 97)
+tried 299 fibres; q in the certified B-kernel on 2

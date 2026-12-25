@@ -50,7 +50,8 @@ More (the second Lean project, everything CI reruns): [REPRODUCE.md](REPRODUCE.m
 | the Lean statements | [docs/LEAN_RESULTS.md](docs/LEAN_RESULTS.md) |
 | the census; the surface; the forced class | [census](experiments/census/README.md) · [curves](experiments/curves_on_the_surface/README.md) · [forced class](experiments/fibre_arithmetic_and_selmer/README.md) |
 | one result, for a mathematician | [docs/reading/](docs/reading/README.md) |
-| the surface W: what is known, under which hypotheses (0.9.2, tier D; one page) | [docs/SURFACE_W.md](docs/SURFACE_W.md) |
+| the surface W: what is known, under which hypotheses (0.9.2, with §5 since 23 December 2026; tier D; one page) | [docs/SURFACE_W.md](docs/SURFACE_W.md) |
+| what is open on the surface W, stated exactly: three statements that would exclude every square (an implication at tier D; no method is known), and what the theorems claimed in December 2026 would change (quoted, tier E) | [docs/SURFACE_W_OPEN.md](docs/SURFACE_W_OPEN.md) |
 | prior art | [docs/NOVELTY.md](docs/NOVELTY.md) |
 | every document; every topic | [docs/](docs/) · [experiments/](experiments/README.md) |
 | how to check this work (five claims, where the proofs are) | [docs/REVIEWING.md](docs/REVIEWING.md) |
@@ -75,5 +76,5 @@ through independent peer review, and no person has yet checked them line by line
 
 ## Cite
 
-Last release: v0.9.2 (8 December 2026). [CITATION.cff](CITATION.cff); Zenodo
+Last release: v0.9.3 (24 December 2026). [CITATION.cff](CITATION.cff); Zenodo
 [10.5281/zenodo.24435351](https://doi.org/10.5281/zenodo.24435351) (all versions). Licence: Apache 2.0 ([LICENSE](LICENSE)).

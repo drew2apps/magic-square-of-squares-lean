@@ -1,0 +1,15 @@
+# Written with Claude (an AI model) for this project. Census 2 (mixed classes on W, k = 1), the range 1 <= r <= 13,000: one line per chunk of fc3 (fc3.c of this folder, sha256 6b6b7874f594af88..., unchanged; command `./fc3 1 0 r_lo r_hi 1000`), run by the conductor of integration INT095 on 24 December 2026, 20:09 to 20:13 UTC, in a cloud workspace (gcc -O3 -march=native, 2 cores); same columns as mixed_chunks.tsv (CLASS_CENSUS.md, census 2).
+# r_lo	r_hi	fibres	pairs_exact_checked	surviving_classes	fibres_with_nondegenerate_survivor	seconds	SURVIVOR_lines	mixed
+1	1000	202861	209405	0	0	3	0	0
+1001	2000	608294	634954	0	0	4	0	0
+2001	3000	1013076	1064762	0	0	6	0	0
+3001	4000	1418725	1497939	0	0	9	0	0
+4001	5000	1824120	1931526	0	0	10	0	0
+5001	6000	2228737	2368669	0	0	11	0	0
+6001	7000	2634720	2804960	0	0	14	0	0
+7001	8000	3040314	3242140	0	0	16	0	0
+8001	9000	3444095	3679517	0	0	19	0	0
+9001	10000	3850877	4121381	0	0	20	0	0
+10001	11000	4256061	4564779	0	0	22	0	0
+11001	12000	4660062	5000344	0	0	29	0	0
+12001	13000	5066051	5445167	0	0	35	0	0

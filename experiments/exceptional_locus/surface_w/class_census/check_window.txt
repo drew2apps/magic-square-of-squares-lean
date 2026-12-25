@@ -1,0 +1,15 @@
+# Written with Claude (an AI model) for this project. Output of check_window.py (no timings; they go to stderr).
+OK    census 1, window 3e6 < r <= 3.02e6: committed fibres 8
+OK    census 1: c4_census_e1_crt.py finds the same 8 fibres
+OK    census 1: REV_CENSUS sieve (second program) finds the same 8 fibres
+OK    census 1: joint58.py on the 8 fibres: pairs, survivors (0) and Lmin equal the table
+OK    positive control: the fibre tau = 1 (point sigma = 1, e = 1) passes the direct test at all 80 primes
+OK    census 2, chunk 13001..14000: fibres 5473311, pairs 5889563, surviving 0 as committed
+OK    census 2, r = 28843: the SURVIVOR line equals the committed one (swap class, f = 1, not mixed)
+OK    positive control: the degenerate class, exactly checked, survives on all 14421 fibres of r = 28843
+OK    census 3, k = 5233, chunk 10001..11000: fibres 8512122, pairs 36, surviving 0 as committed
+OK    census 3, k = 617, chunk 10001..11000: fibres 8512122, pairs 14, surviving 0 as committed
+OK    planted fault detected: fc3 with l < 100 on r = 28843 gives 2396 SURVIVOR lines, not the committed 1
+OK    planted fault detected: REV_CENSUS sieve without the condition on N(Z3), 3e6 < r <= 3.001e6, gives 62664 fibres, not the committed 0
+OK    planted fault detected: a chunk line with one fibre added no longer matches the rerun
+ALL CHECKS PASS

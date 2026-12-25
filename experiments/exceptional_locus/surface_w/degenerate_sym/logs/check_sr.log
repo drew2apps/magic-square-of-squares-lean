@@ -1,0 +1,11 @@
+(a) theta formula vs PARI lambda, max diff: 2.4424906541753444e-15
+(b) csc^2 formula for wp vs PARI, max rel diff: 5.681974374924284e-16
+(c) rho=0.001 c=1: max f_A=2.0831 <= 2.1203 ; max f_B=2.0831 <= 2.1211 ; sigma(0)=-9.6530 >= -9.7321 ; |z1 PARI - series| <= 8.9e-16 ; |N^A| formula rel err 7.8e-04
+(c) rho=0.001 c=i: max f_A=2.0822 <= 2.1203 ; max f_B=2.0822 <= 2.1211 ; sigma(0)=-9.6548 >= -9.7321 ; |z1 PARI - series| <= 6.3e-16 ; |N^A| formula rel err 1.4e-08
+(c) rho=0.03 c=1: max f_A=2.1870 <= 2.8220 ; max f_B=2.1870 <= 2.8649 ; sigma(0)=-2.7457 >= -3.2977 ; |z1 PARI - series| <= 8.9e-16 ; |N^A| formula rel err 1.7e-06
+(c) rho=0.03 c=i: max f_A=2.1638 <= 2.8184 ; max f_B=2.1638 <= 2.8613 ; sigma(0)=-2.7982 >= -3.3013 ; |z1 PARI - series| <= 6.3e-16 ; |N^A| formula rel err 2.7e-11
+(c) rho=0.06 c=1: max f_A=2.2905 <= 3.5999 ; max f_B=2.2905 <= 3.7370 ; sigma(0)=-1.2532 >= -2.2726 ; |z1 PARI - series| <= 8.9e-16 ; |N^A| formula rel err 1.8e-07
+(c) rho=0.06 c=i: max f_A=2.2523 <= 3.5855 ; max f_B=2.2523 <= 3.7227 ; sigma(0)=-1.3534 >= -2.2870 ; |z1 PARI - series| <= 6.5e-16 ; |N^A| formula rel err 3.5e-11
+(c) rho=0.1 c=1: max f_A=2.4225 <= 4.7376 ; max f_B=2.4225 <= 5.1693 ; sigma(0)=-0.0932 >= -1.7122 ; |z1 PARI - series| <= 8.9e-16 ; |N^A| formula rel err 3.7e-08
+(c) rho=0.1 c=i: max f_A=2.3768 <= 4.6976 ; max f_B=2.3768 <= 5.1297 ; sigma(0)=-0.2497 >= -1.7522 ; |z1 PARI - series| <= 6.7e-16 ; |N^A| formula rel err 4.6e-12
+(d) grid min lambda = 0.693147 (log 2 = 0.693147); elementary lower bound 0.588361; K_W upper bound 0.451360

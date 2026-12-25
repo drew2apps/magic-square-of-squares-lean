@@ -111,6 +111,18 @@ REG = {
     'Theorem 108 and Theorem 108-rho (surface W)': (SWS, r'^\*\*Theorem 108 and Theorem 108-ρ \(surface W\)\.', [r'Theorem 108-ρ \(surface W\)', r'R3c \(surface W\)', r'Propositions NA-1\.\.3 \(surface W\)', r'Lemmas AC-A\.\.AC-C \(surface W\)'], ['R-092-SW-108'], None),
     'Negative results (surface W)': (SWS, r'^\*\*Negative results \(surface W\)\*\*', [r'Negative results \(surface W\)', r'Fermat closure(?:, a remark)? \(surface W\)', r'Theorem E1234 \(surface W\)'], ['R-092-SW-NEG'], None),
     'Searches and censuses of W (surface W)': (SWS, r'^\*\*Searches and censuses of W \(surface W\)\.', [r'Searches(?: and censuses)? of W \(surface W\)', r'Rank two \(surface W\)'], ['R-092-SW-SEARCH'], None),
+    # 23 December 2026 (INT094, after 0.9.2): the section "The surface W, continued"; every row tier D
+    'Theorem 108-sym (surface W)': ('The surface W, continued', r'^\*\*Theorem 108-sym \(surface W\)\.', [r'Theorem 108-sym \(surface W\)'], ['R-SW-1223-SYM'], None),
+    'Theorem 108-f and Theorem P2 (surface W)': ('The surface W, continued', r'^\*\*Theorem 108-f and Theorem P2 \(surface W\)\.', [r'Theorem 108-f and Theorem P2 \(surface W\)'], ['R-SW-1223-108F'], None),
+    'The parity laws R6, R4, R5 (surface W)': ('The surface W, continued', r'^\*\*The parity laws R6, R4, R5, the M4a lower bound and the half-trace points \(surface W\)\.', [r'The parity laws R6, R4, R5, the M4a lower bound and the half-trace points \(surface W\)'], ['R-SW-1223-PAR'], None),
+    'The M4a box (surface W)': ('The surface W, continued', r'^\*\*The M4a box \(surface W\)\*\*', [r'The M4a box \(surface W\)'], ['R-SW-1223-M4A'], None),
+    'The swap and the Fermat closure (surface W)': ('The surface W, continued', r'^\*\*The swap τ ↔ σ and the Fermat closure \(surface W\)\.', [r'The swap τ ↔ σ and the Fermat closure \(surface W\)'], ['R-SW-1223-SWAP'], None),
+    'Theorem C4 (surface W)': ('The surface W, continued', r'^\*\*Theorem C4 \(surface W\)\*\*', [r'Theorem C4 \(surface W\)'], ['R-SW-1223-C4'], None),
+    'Theorem 108-f^k (surface W)': ('The surface W, continued', r'^\*\*Theorem 108-f\^k \(surface W\)\*\*', [r'Theorem 108-f\^k \(surface W\)'], ['R-SW-1223-108FK'], None),
+    # 24 December 2026 (INT095, after 0.9.2): the class censuses (the section above) and three primes, squarefree (tier D)
+    'The class censuses of W (surface W)': ('The surface W, continued', r'^\*\*The class censuses of W \(surface W\)\*\*', [r'The class censuses of W \(surface W\)'], ['R-SW-1224-CC'], SWP + '/class_census'),
+    'The sign law for the twisted surfaces W_k (surface W)': ('The surface W, continued', r'^\*\*The sign law for the twisted surfaces `W_k` \(surface W\)\*\*', [r'The sign law for the twisted surfaces `?W_k`? \(surface W\)'], ['R-SW-1224-SIGN'], SWP + '/twists_sign'),
+    'Three primes, squarefree': ('Tier D: experiments', r'^\*\*Three primes, squarefree \(wall rounds', [r'Three primes, squarefree'], ['R-TRI-03'], 'experiments/centre_primes/nine_three_primes_squarefree'),
 }
 
 FILES = ['README.md', 'docs/RESULTS_INDEX.md', 'CITATION.cff', 'docs/MAP.md', 'docs/GLOSSARY.md',

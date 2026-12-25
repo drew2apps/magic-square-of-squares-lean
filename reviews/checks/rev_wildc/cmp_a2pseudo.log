@@ -1,0 +1,11 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+q = 130841
+t = 24: dim B 1; a, b, N prime: [False, False, False]; (1, q) killed at 101; least good non-residue 101
+t = 34: dim B 3; a, b, N prime: [False, True, True]; (1, q) killed at 101; least good non-residue 101
+t = 72: dim B 1; a, b, N prime: [False, False, False]; (1, q) killed at 101; least good non-residue 101
+t = 76: dim B 2; a, b, N prime: [False, True, False]; (1, q) killed at 173; least good non-residue 101
+t = 88: dim B 1; a, b, N prime: [False, True, False]; (1, q) killed at 101; least good non-residue 101
+t = 170: dim B 3; a, b, N prime: [False, False, False]; (1, q) killed at 137; least good non-residue 101
+t = 210: dim B 1; a, b, N prime: [True, False, False]; (1, q) killed at 101; least good non-residue 101
+t = 268: dim B 1; a, b, N prime: [False, True, False]; (1, q) killed at 109; least good non-residue 101
+tried 134 fibres with q in the B-span: 8

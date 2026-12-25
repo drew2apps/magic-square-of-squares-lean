@@ -1,0 +1,8 @@
+EXTRA = 0 {'SR': (491.55, 0.09880419563814173, 0.1), 'G': (340.13, 0.14141388174807198, 0.1437146529562982), 'LR': (1332.32, 0.9, 0.9033964323404495)}
+SR tail rho=0.0001 margin 3274.9
+SR tail rho=1e-08 margin 6978.6
+SR tail rho=1e-30 margin 27348.9
+SR tail rho=1e-150 margin 138459.3
+LR tail eps=1e-12 margin 11539.3
+LR tail eps=1e-30 margin 28205.9
+LR tail eps=1e-150 margin 139316.3

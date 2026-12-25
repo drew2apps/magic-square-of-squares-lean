@@ -1,0 +1,577 @@
+[
+{
+"mu": [
+0,
+0
+],
+"T": 0,
+"point": "O"
+},
+{
+"mu": [
+0,
+0
+],
+"T": 1,
+"deg": 4,
+"rational_roots": [],
+"how": "mod 7"
+},
+{
+"mu": [
+0,
+0
+],
+"T": 2,
+"deg": 6,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+0,
+0
+],
+"T": 3,
+"deg": 6,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+1,
+0
+],
+"T": 0,
+"identically_real": true
+},
+{
+"mu": [
+1,
+0
+],
+"T": 1,
+"deg": 8,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+1,
+0
+],
+"T": 2,
+"deg": 6,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+1,
+0
+],
+"T": 3,
+"deg": 6,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+1,
+1
+],
+"T": 0,
+"deg": 8,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+1,
+1
+],
+"T": 1,
+"deg": 4,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+1,
+1
+],
+"T": 2,
+"deg": 10,
+"rational_roots": [],
+"how": "mod 23"
+},
+{
+"mu": [
+1,
+1
+],
+"T": 3,
+"deg": 10,
+"rational_roots": [],
+"how": "mod 23"
+},
+{
+"mu": [
+2,
+0
+],
+"T": 0,
+"deg": 8,
+"rational_roots": [],
+"how": "mod 7"
+},
+{
+"mu": [
+2,
+0
+],
+"T": 1,
+"deg": 12,
+"rational_roots": [],
+"how": "mod 7"
+},
+{
+"mu": [
+2,
+0
+],
+"T": 2,
+"deg": 6,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+2,
+0
+],
+"T": 3,
+"deg": 6,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+2,
+1
+],
+"T": 0,
+"deg": 12,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+2,
+1
+],
+"T": 1,
+"deg": 16,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+2,
+1
+],
+"T": 2,
+"deg": 14,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+2,
+1
+],
+"T": 3,
+"deg": 14,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+2,
+2
+],
+"T": 0,
+"deg": 16,
+"rational_roots": [],
+"how": "mod 5"
+},
+{
+"mu": [
+2,
+2
+],
+"T": 1,
+"deg": 20,
+"rational_roots": [],
+"how": "mod 23"
+},
+{
+"mu": [
+2,
+2
+],
+"T": 2,
+"deg": 22,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+2,
+2
+],
+"T": 3,
+"deg": 22,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+3,
+0
+],
+"T": 0,
+"deg": 20,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+3,
+0
+],
+"T": 1,
+"deg": 24,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+3,
+0
+],
+"T": 2,
+"deg": 6,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+3,
+0
+],
+"T": 3,
+"deg": 6,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+3,
+1
+],
+"T": 0,
+"deg": 24,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+3,
+1
+],
+"T": 1,
+"deg": 20,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+3,
+1
+],
+"T": 2,
+"deg": 26,
+"rational_roots": [],
+"how": "mod 11"
+},
+{
+"mu": [
+3,
+1
+],
+"T": 3,
+"deg": 26,
+"rational_roots": [],
+"how": "mod 11"
+},
+{
+"mu": [
+3,
+2
+],
+"T": 0,
+"deg": 28,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+3,
+2
+],
+"T": 1,
+"deg": 32,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+3,
+2
+],
+"T": 2,
+"deg": 30,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+3,
+2
+],
+"T": 3,
+"deg": 30,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+3,
+3
+],
+"T": 0,
+"deg": 40,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+3,
+3
+],
+"T": 1,
+"deg": 36,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+3,
+3
+],
+"T": 2,
+"deg": 42,
+"rational_roots": [],
+"how": "mod 11"
+},
+{
+"mu": [
+3,
+3
+],
+"T": 3,
+"deg": 42,
+"rational_roots": [],
+"how": "mod 11"
+},
+{
+"mu": [
+4,
+0
+],
+"T": 0,
+"deg": 32,
+"rational_roots": [],
+"how": "mod 7"
+},
+{
+"mu": [
+4,
+0
+],
+"T": 1,
+"deg": 36,
+"rational_roots": [],
+"how": "mod 7"
+},
+{
+"mu": [
+4,
+0
+],
+"T": 2,
+"deg": 6,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+4,
+0
+],
+"T": 3,
+"deg": 6,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+4,
+1
+],
+"T": 0,
+"deg": 36,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+4,
+1
+],
+"T": 1,
+"deg": 40,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+4,
+1
+],
+"T": 2,
+"deg": 38,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+},
+{
+"mu": [
+4,
+1
+],
+"T": 3,
+"deg": 38,
+"rational_roots": [
+"1",
+"-1"
+],
+"how": "factor"
+}
+]

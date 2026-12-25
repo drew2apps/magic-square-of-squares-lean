@@ -1,0 +1,81 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+k 41 primes [41] prod (2/p)_4 = -1 r in [2, 30] step 3 fibres 151 time 14
+    111 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]')
+    40 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]', 'minSel w=1 ellrank=[0, 0]')
+   counterexamples: []
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+k 73 primes [73] prod (2/p)_4 = 1 r in [2, 30] step 3 fibres 151 time 15
+    113 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]')
+    27 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]', 'minSel w=1 ellrank=[0, 2]')
+    11 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]', 'minSel w=1 ellrank=[2, 2]')
+   counterexamples: []
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+k 89 primes [89] prod (2/p)_4 = 1 r in [2, 30] step 3 fibres 151 time 15
+    114 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]')
+    29 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]', 'minSel w=1 ellrank=[0, 2]')
+    8 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]', 'minSel w=1 ellrank=[2, 2]')
+   counterexamples: []
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+k 97 primes [97] prod (2/p)_4 = -1 r in [2, 30] step 3 fibres 151 time 13
+    111 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]')
+    40 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]', 'minSel w=1 ellrank=[0, 0]')
+   counterexamples: []
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+k 113 primes [113] prod (2/p)_4 = 1 r in [2, 30] step 3 fibres 151 time 19
+    106 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]')
+    37 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]', 'minSel w=1 ellrank=[0, 2]')
+    8 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]', 'minSel w=1 ellrank=[2, 2]')
+   counterexamples: []
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+k 137 primes [137] prod (2/p)_4 = -1 r in [2, 30] step 3 fibres 151 time 14
+    120 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]')
+    31 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]', 'minSel w=1 ellrank=[0, 0]')
+   counterexamples: []
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+k 5233 primes [5233] prod (2/p)_4 = 1 r in [2, 30] step 3 fibres 151 time 20
+    117 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]')
+    33 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]', 'minSel w=1 ellrank=[0, 2]')
+    1 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]', 'minSel w=1 ellrank=[2, 2]')
+   counterexamples: []
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+k 617 primes [617] prod (2/p)_4 = 1 r in [2, 30] step 3 fibres 151 time 15
+    119 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]')
+    31 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]', 'minSel w=1 ellrank=[0, 2]')
+    1 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]', 'minSel w=1 ellrank=[2, 2]')
+   counterexamples: []
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+k 977 primes [977] prod (2/p)_4 = -1 r in [2, 30] step 3 fibres 151 time 13
+    113 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]')
+    38 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]', 'minSel w=1 ellrank=[0, 0]')
+   counterexamples: []
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+k 50881 primes [17, 41, 73] prod (2/p)_4 = 1 r in [2, 30] step 3 fibres 151 time 16
+    112 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]')
+    37 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]', 'minSel w=1 ellrank=[0, 2]')
+    2 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]', 'minSel w=1 ellrank=[2, 2]')
+   counterexamples: []
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+k 67609 primes [17, 41, 97] prod (2/p)_4 = -1 r in [2, 30] step 3 fibres 151 time 13
+    110 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]')
+    41 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]', 'minSel w=1 ellrank=[0, 0]')
+   counterexamples: []
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+k 110449 primes [17, 73, 89] prod (2/p)_4 = -1 r in [2, 30] step 3 fibres 151 time 14
+    118 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]')
+    33 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]', 'minSel w=1 ellrank=[0, 0]')
+   counterexamples: []
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+k 266377 primes [41, 73, 89] prod (2/p)_4 = -1 r in [2, 30] step 3 fibres 151 time 18
+    113 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]')
+    38 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]', 'minSel w=1 ellrank=[0, 0]')
+   counterexamples: []
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+k 1513 primes [17, 89] prod (2/p)_4 = -1 r in [2, 30] step 3 fibres 151 time 16
+    118 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]')
+    33 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]', 'minSel w=1 ellrank=[0, 0]')
+   counterexamples: []
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+k 602809 primes [617, 977] prod (2/p)_4 = -1 r in [2, 30] step 3 fibres 151 time 19
+    117 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]')
+    34 ('CT=prod', 'loc-ok', 'jac-ok', 'small[]', 'minSel w=1 ellrank=[0, 0]')
+   counterexamples: []

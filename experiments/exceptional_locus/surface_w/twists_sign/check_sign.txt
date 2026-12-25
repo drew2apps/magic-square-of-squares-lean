@@ -1,0 +1,41 @@
+check_sign.py (SIGN_LAW.md): exact checks of the sign law for the twisted surfaces W_k
+== Part 1: exact symbolic identities (own polynomial arithmetic over Q(i), all variables real)
+  1a reduction: for all Gaussian T = s1 + i s2, S = t1 + i t2 (both choices of the factor 1 + i), the nine entries form a magic square with line sum 3e^2, e^2 = N(T)N(S), corners {N(Z1), N(Z2), N(Z4), N(Z3)}, (b + d):(h + f) = m:n: 2/2
+  1b swap Z_j(sigma, tau) = Z_{j+2}(tau, sigma): holds
+  1c trace (proof A; S = u pi' sigma^2/h): Z1Z2 = conj(S)^2 (S1^2 W^4 - s2^2); Q = (d S1^2 W^2, d^2 S1^2 W y) on Y^2 = X^3 - (d S1 s2)^2 X; rho = k lam^2; X' -/+ m = d S1 Z_{2,1}/(conj(S) lam^2); N(S) = k N(sigma)^2/h^2; N(rho) = 1: 4/4 units
+  1d proof B: I1, I2, I4, I5, I3 (eta^2 = d(y3 + X3)(y4 + X4) with eta real), I6, I7 (generic form 2d(y34 + Re(Z4 conj Z3)) = (2d Re xi)^2): all hold
+== Part 2: identity 2.1 and the core identity of Theorem R (quartic symbols in Z[i], exact)
+  fibres: 1118 (13 values of k, r <= 14; random conjugate choice of pi_p per prime)
+  identity 2.1, [q/pi]_4 = chi_q(pi) = (2/q)^[q|s1] (N(tau)/q) for odd q | s1 s2: 3230/3230
+  core identity [f/pi]_4 = (g/f)(N/f) = (f/g)(f/N) (f squarefree, odd primes of s1 s2, (2/q) = 1 at q | s1): 4254/4254
+== Part 3: the local lemmas at sampled local points; Theorem R and the chain on sampled admissible classes
+   (a test, not the proof: local points are found by sampling sigma in Z[i]; a class counts as locally admissible
+   at a place when a sampled point of that class exists there; a point found is a genuine local point)
+  fibres: 80 (8 values of k, r <= 9, at most 10 per k); 400 sampled sigma per fibre; places 2, the primes of s1^2 + s2^2, of s1 s2, and 11 auxiliary primes
+  lemma (a) at 2 (Z3Z4 a square in Q_2(i)): 19241/19241 points
+  lemmas (b, c) at l | s1^2 + s2^2 (class trivial): 34434/34434 points
+  lemma (d) at q | s1 s2 (odd valuation only if (2/q) = 1): 1831/1831 points with odd valuation
+  lemma (e) at auxiliary q (even valuation): 67804/67804 points
+  locally admissible f found by the sample: 106 on sign -1 fibres (26 with |f| > 1), 98 on sign +1 fibres (18 with |f| > 1)
+  Theorem R ((f/p) = 1 and prod (f/p)_4 = +1) violated: 0
+  the chain (C4_d on the sigma-fibre needs prod (2f/p)_4 = +1): contradiction on 106 of 106 sign -1 classes; on 0 of 98 sign +1 classes (positive control: must be 0)
+== Part 4: lemma L_2 of proof B, exhaustion of P^1(Q_2) x P^1(Q_2) into residue cells
+  pi =  31 +  4i (mod 4(1+i): (3, 0)), flag 1: 1632 leaves, max level 6, undecided 0, empty 0, in W_k(Q_2) 1632, values of inv_2 Gamma1 [(1, 1632)]
+  pi =   3 +  8i (mod 4(1+i): (3, 0)), flag 1: 1632 leaves, max level 6, undecided 0, empty 0, in W_k(Q_2) 1632, values of inv_2 Gamma1 [(1, 1632)]
+  pi =   5 +  4i (mod 4(1+i): (1, 0)), flag 0: 1632 leaves, max level 6, undecided 0, empty 0, in W_k(Q_2) 1632, values of inv_2 Gamma1 [(0, 1632)]
+  pi = -27 + 28i (mod 4(1+i): (1, 0)), flag 0: 1632 leaves, max level 6, undecided 0, empty 0, in W_k(Q_2) 1632, values of inv_2 Gamma1 [(0, 1632)]
+  pi =   5 +  8i (mod 4(1+i): (5, 0)), flag 1: 1632 leaves, max level 6, undecided 0, empty 0, in W_k(Q_2) 1632, values of inv_2 Gamma1 [(1, 1632)]
+  pi =   1 +  4i (mod 4(1+i): (5, 0)), flag 1: 1632 leaves, max level 6, undecided 0, empty 0, in W_k(Q_2) 1632, values of inv_2 Gamma1 [(1, 1632)]
+  pi =   7 +  8i (mod 4(1+i): (7, 0)), flag 0: 1632 leaves, max level 6, undecided 0, empty 0, in W_k(Q_2) 1632, values of inv_2 Gamma1 [(0, 1632)]
+  pi =   3 + 52i (mod 4(1+i): (7, 0)), flag 0: 1632 leaves, max level 6, undecided 0, empty 0, in W_k(Q_2) 1632, values of inv_2 Gamma1 [(0, 1632)]
+  L_2 (one value = flag(pi) on every cell, both signs of y3; no cell outside W_k(Q_2)): 8/8
+  mutation control (the term (2, y3) dropped), pi = 31 + 4i: values [(0, 960), (1, 672)] (must take both values): refused as it must be
+== Part 5: the assembly of proof B (S13): flag(pi) + #{p | k: p = 9 mod 16} = #{p | k: (2/p)_4 = -1} mod 2
+  191 values of k (one to three primes = 1 mod 8 below 1200), 1800 admissible pi (every conjugate and sign): 1800/1800
+  (2d/k)_4 (d/k)_4 = (2/k)_4 on 413 pairs (k, d) with (d/p) = 1 for p | k
+== Part 6: step (3) of Theorem C4 at q = 3, 5, 7 (used unchanged by C4_d)
+   for every non-residue kbar, every mbar != 0 and every point Rbar of Q_2: z1^2 - k z3^2 + m z0^2 = 0, some smooth
+   point Pbar of C_A: z1^2 - m = k z2^2, z1^2 + m = k z3^2 (z0 = 1) has H1 H2 != 0, H1 = z2 - z3,
+   H2 = m R0 + R1 z1 - k R3 z3
+  configurations with no good point: []; fewest affine points of C_A mod q: {3: 4, 5: 4, 7: 8}
+ALL CHECKS PASS

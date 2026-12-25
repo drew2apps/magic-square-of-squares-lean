@@ -145,6 +145,12 @@ RECORDS = (
     'history/surface_w_2026-12-08/congruent/aprime/REPORT.md',
     'history/surface_w_2026-12-08/corner_law/twist/REPORT.md',
     'history/surface_w_2026-12-08/fibre_laws/REPORT.md',
+    # 23 December 2026 (INT094, after 0.9.2): the reports of the research of 22-23 December 2026, copied as delivered
+    # under an integrator's note (their tables are not edited); their links are still checked
+    'history/surface_w_2026-12-23/',
+    # 24 December 2026 (INT095, after 0.9.2): the record of the wall rounds, copied as delivered (machine paths written
+    # <workspace>/); their tables are not edited; their links are still checked
+    'history/wall_2026-12-24/',
     'experiments/curves_on_the_surface/round16_moonshot/',
     'experiments/curves_on_the_surface/round17/',
     'experiments/fibre_arithmetic_and_selmer/moonshot_arithmetic/',

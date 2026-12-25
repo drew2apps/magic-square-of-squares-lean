@@ -1,0 +1,5 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+tau = 27745+24234i: dim A 1, dim B 2, adversarial f [2711067463433]; primes [17, 157]; killed
+tau = 7861+7284i: dim A 0, dim B 1, adversarial f [2451673]; primes [137]; killed
+tau = 17560+15137i: dim A 1, dim B 1, adversarial f [7445879]; primes [137]; killed
+adv [1000,30000): tried 113995, kept 3; largest good prime per fibre [157, 137, 137]; open []

@@ -1,0 +1,7 @@
+PARI stack size set to 2000000000 bytes, maximum size set to 2000003072
+absolute degree 16
+primes above 2: e,f = [(8, 2)]
+prime e=8 f=2
+  v2(A0)=1/2 v2(a1/A0)=1/2 v2(a2/A0)=1/2
+  v2(B_j) j=0..4: ['inf', 'inf', 'inf', '0', '0']
+  v2(u^2-1)=1  v2(u - r)=0 by construction

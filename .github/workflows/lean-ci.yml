@@ -226,6 +226,11 @@ jobs:
           # run 19 (REFK13, H1): nor an ambiguous name, a failed instance synthesis or a non-function applied ("(kernel) application
           # type mismatch" stays a refusal: it is how `decide +kernel` rejects a false claim)
           ! grep -qE "unknown (identifier|constant|namespace|tactic)|deep recursion|maximum recursion|deterministic\) timeout|unexpected token|[Aa]mbiguous|failed to synthesize|function expected" ci-logs/LocalLawForge.txt || hard "LocalLawForge: an error that is not a refusal (unknown name, recursion, timeout, parse error, ambiguity, failed synthesis or non-function)"
+          # 0.9.3 (INT095): ThreePrimeForge, as in ci.yml
+          if lake env lean scripts/checks/ThreePrimeForge.lean > ci-logs/ThreePrimeForge.txt 2>&1; then hard "forged claims accepted in ThreePrimeForge"; fi
+          got=$(sed -n 's/^scripts\/checks\/ThreePrimeForge.lean:\([0-9]*\):[0-9]*: error.*/\1/p' ci-logs/ThreePrimeForge.txt | tr '\n' ' ')
+          [ "$got" = "36 43 49 58 66 76 83 87 " ] || hard "ThreePrimeForge: errors at lines '$got', expected '36 43 49 58 66 76 83 87 '"
+          ! grep -qE "unknown (identifier|constant|namespace|tactic)|deep recursion|maximum recursion|deterministic\) timeout|unexpected token|[Aa]mbiguous|failed to synthesize|function expected" ci-logs/ThreePrimeForge.txt || hard "ThreePrimeForge: an error that is not a refusal"
           echo "checks and forges: $(( $(date +%s) - s )) s" >> ci-logs/timing.txt
           [ "$(wc -l < ci-logs/hard.txt)" = "$f0" ]
       - name: Extra files of .lean-ci/run (reported, never fail the job)

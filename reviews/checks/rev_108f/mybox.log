@@ -1,0 +1,24 @@
+PARI stack size set to 3000000000 bytes, maximum size set to 3000000512
+(1+i)G_f == G_Q ? False | == -G_Q ? True
+conj(G_f) == iG_f ? True
+T1 = R(-1,-2N) = (0,0)
+x_D(O + O) = 1
+x_D(O + T1) = -1
+x_D(G + O) = z^2
+x_D(G + T1) = -z^2
+x_D(iG + O) = -z^2
+x_D(iG + T1) = z^2
+x_D((1+i)G + O) = -1
+x_D((1+i)G + T1) = 1
+{"alpha": [-5, 2], "T": "O", "real": false, "deg": 127, "roots": ["-1", "0", "1"], "denroots": [], "xden_roots": null, "sec": 2.7}
+{"alpha": [-1, 5], "T": "(-4ab,0)", "real": false, "deg": 91, "roots": ["-1", "0", "1"], "denroots": [], "xden_roots": null, "sec": 1.2}
+{"alpha": [6, -1], "T": "O", "real": false, "deg": 127, "roots": ["-1", "0", "1"], "denroots": [], "xden_roots": null, "sec": 2.8}
+{"alpha": [-6, -5], "T": "(4ab,0)", "real": false, "deg": 291, "roots": ["-1", "0", "1"], "denroots": [], "xden_roots": null, "sec": 18.9}
+{"alpha": [-5, 6], "T": "O", "real": false, "deg": 239, "roots": ["-1", "0", "1"], "denroots": [], "xden_roots": null, "sec": 3.2}
+{"alpha": [7, 2], "T": "(0,0)", "real": false, "deg": 175, "roots": ["-1", "0", "1"], "denroots": [], "xden_roots": null, "sec": 5.9}
+{"alpha": [4, 0], "T": "(4ab,0)", "real": false, "deg": 51, "roots": ["-1", "0", "1"], "denroots": [], "xden_roots": null, "sec": 0.3}
+{"alpha": [3, 4], "T": "O", "real": false, "deg": 71, "roots": ["-1", "0", "1"], "denroots": [], "xden_roots": null, "sec": 0.7}
+{"alpha": [8, 8], "T": "(4ab,0)", "real": false, "deg": 451, "roots": ["-1", "0", "1"], "denroots": [], "xden_roots": null, "sec": 5.2}
+{"alpha": [-8, 7], "T": "O", "real": false, "deg": 455, "roots": ["-1", "0", "1"], "denroots": [], "xden_roots": null, "sec": 76.5}
+{"alpha": [-7, -8], "T": "(0,0)", "real": false, "deg": 509, "roots": ["-1", "0", "1"], "denroots": [], "xden_roots": null, "sec": 119.9}
+total 237.3 s

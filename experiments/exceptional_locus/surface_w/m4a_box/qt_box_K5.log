@@ -1,0 +1,68 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+2H == P_M identically: 1
+P_M = -1 G+ + G-' + T[0] identically
+setup 0.1 s
+alpha = -5 beta = -5 done 1.4 s
+alpha = -5 beta = -3 done 2.0 s
+alpha = -5 beta = -1 done 2.1 s
+alpha = -5 beta = 1 done 2.8 s
+alpha = -5 beta = 3 done 3.8 s
+alpha = -5 beta = 5 done 6.2 s
+alpha = -4 beta = -4 done 7.1 s
+alpha = -4 beta = -2 done 7.8 s
+alpha = -4 beta = 0 done 8.4 s
+alpha = -4 beta = 2 done 9.7 s
+alpha = -4 beta = 4 done 12.7 s
+alpha = -3 beta = -5 done 13.0 s
+alpha = -3 beta = -3 done 13.2 s
+alpha = -3 beta = -1 done 13.3 s
+alpha = -3 beta = 1 done 13.4 s
+alpha = -3 beta = 3 done 13.6 s
+alpha = -3 beta = 5 done 14.8 s
+alpha = -2 beta = -4 done 15.1 s
+alpha = -2 beta = -2 done 15.2 s
+alpha = -2 beta = 0 done 15.3 s
+alpha = -2 beta = 2 done 15.5 s
+alpha = -2 beta = 4 done 16.2 s
+alpha = -1 beta = -5 done 16.3 s
+alpha = -1 beta = -3 done 16.3 s
+alpha = -1 beta = -1 done 16.4 s
+alpha = -1 beta = 1 done 16.4 s
+alpha = -1 beta = 3 done 16.5 s
+alpha = -1 beta = 5 done 17.3 s
+alpha = 0 beta = -4 done 17.4 s
+alpha = 0 beta = -2 done 17.4 s
+alpha = 0 beta = 0 done 17.4 s
+alpha = 0 beta = 2 done 17.5 s
+alpha = 0 beta = 4 done 18.0 s
+alpha = 1 beta = -5 done 18.1 s
+alpha = 1 beta = -3 done 18.1 s
+alpha = 1 beta = -1 done 18.1 s
+alpha = 1 beta = 1 done 18.1 s
+alpha = 1 beta = 3 done 18.2 s
+alpha = 1 beta = 5 done 18.8 s
+alpha = 2 beta = -4 done 19.0 s
+alpha = 2 beta = -2 done 19.0 s
+alpha = 2 beta = 0 done 19.0 s
+alpha = 2 beta = 2 done 19.1 s
+alpha = 2 beta = 4 done 19.5 s
+alpha = 3 beta = -5 done 19.7 s
+alpha = 3 beta = -3 done 19.7 s
+alpha = 3 beta = -1 done 19.7 s
+alpha = 3 beta = 1 done 19.7 s
+alpha = 3 beta = 3 done 19.9 s
+alpha = 3 beta = 5 done 21.5 s
+alpha = 4 beta = -4 done 21.9 s
+alpha = 4 beta = -2 done 22.1 s
+alpha = 4 beta = 0 done 22.3 s
+alpha = 4 beta = 2 done 22.6 s
+alpha = 4 beta = 4 done 23.8 s
+alpha = 5 beta = -5 done 24.1 s
+alpha = 5 beta = -3 done 24.3 s
+alpha = 5 beta = -1 done 24.4 s
+alpha = 5 beta = 1 done 24.6 s
+alpha = 5 beta = 3 done 24.9 s
+alpha = 5 beta = 5 done 27.3 s
+cases 243 | N(X) = 1 identically: [(-1, -1, 0, '-1'), (-1, 1, 0, '1'), (1, -1, 0, '1'), (1, 1, 0, '-1')]
+rational roots of N(X) - 1 outside {0, 1, -1}: []
+max degree of numerator: 160

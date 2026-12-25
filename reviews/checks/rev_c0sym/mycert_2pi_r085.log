@@ -1,0 +1,18 @@
+K_W <= [0.4567275836036035730034283719 +/- 2.87e-29]   min lambda_z >= [0.5829931872363143911224198103 +/- 4.81e-29]
+Traceback (most recent call last):
+  File "mycert.py", line 203, in <module>
+    _main()
+    ~~~~~^^
+  File "mycert.py", line 147, in _main
+    B, ne = B_upper(rho, r, nth, KW, c)
+            ~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "mycert.py", line 130, in B_upper
+    v = (Fmax_ball2 if USE2 else Fmax_ball)(rho, r, th, c).real
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "mycert.py", line 102, in Fmax_ball2
+    z[(e1, e2)] = comb_series(rho, t, e1, cc*I*e2) + Kc
+                  ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "mycert.py", line 83, in comb_series
+    assert m < 0.95
+           ^^^^^^^^
+AssertionError

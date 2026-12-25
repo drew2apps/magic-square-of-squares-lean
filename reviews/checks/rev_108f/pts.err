@@ -1,0 +1,38 @@
+Traceback (most recent call last):
+  File "mypts.py", line 171, in <module>
+    print(json.dumps(run(r, s, d, m0, m1)), flush=True)
+                     ~~~^^^^^^^^^^^^^^^^^
+  File "mypts.py", line 64, in run
+    pr = predict(B, r, s)
+  File "mypts.py", line 42, in predict
+    sc = w/(2*a*b*(X - beta2))
+         ~^^~~~~~~~~~~~~~~~~~~
+  File "cypari2/gen.pyx", line 572, in cypari2.gen.Gen.__truediv__
+  File "cypari2/handle_error.pyx", line 212, in cypari2.handle_error._pari_err_handle
+cypari2.handle_error.PariError: impossible inverse in gdiv: 0
+Traceback (most recent call last):
+  File "mypts.py", line 171, in <module>
+    print(json.dumps(run(r, s, d, m0, m1)), flush=True)
+                     ~~~^^^^^^^^^^^^^^^^^
+  File "mypts.py", line 88, in run
+    K = pari.nfinit(P); n = int(pari.poldegree(P))
+  File "cypari2/auto_instance.pxi", line 28471, in cypari2.pari_instance.Pari_auto.nfinit
+  File "cypari2/handle_error.pyx", line 212, in cypari2.handle_error._pari_err_handle
+cypari2.handle_error.PariError: not an irreducible polynomial in nfinit: x^16 + 39208*x^14 + 1825906824*x^12 - 4715855589536*x^10 + 68972084629396144*x^8 - 19939645868206998041472*x^6 + 412325998331753976580150656*x^4 - 3217269407621904235559630131200*x^2 + 9523820774214960773602515334560000
+Traceback (most recent call last):
+  File "mypts.py", line 171, in <module>
+    print(json.dumps(run(r, s, d, m0, m1)), flush=True)
+                     ~~~^^^^^^^^^^^^^^^^^
+  File "mypts.py", line 88, in run
+    K = pari.nfinit(P); n = int(pari.poldegree(P))
+  File "cypari2/auto_instance.pxi", line 28471, in cypari2.pari_instance.Pari_auto.nfinit
+  File "cypari2/handle_error.pyx", line 212, in cypari2.handle_error._pari_err_handle
+cypari2.handle_error.PariError: not an irreducible polynomial in nfinit: x^16 + 239717416*x^14 + 21493346046375352968*x^12 - 1285069013075833561289424032*x^10 + 172503806433311734294484658362500384432*x^8 - 34541759931534710491425902276685931477447365504*x^6 + 622638161761012066739341182369339271081590902063882265984*x^4 - 111211364792615970055777109366064957008507651751076472132908142592*x^2 + 830297242289128807461804091206991018469089368742262808134322546967969446144
+Traceback (most recent call last):
+  File "mypts.py", line 171, in <module>
+    print(json.dumps(run(r, s, d, m0, m1)), flush=True)
+                     ~~~^^^^^^^^^^^^^^^^^
+  File "mypts.py", line 148, in run
+    up = abs(ic - 1j) < 1e-9; assert up or abs(ic + 1j) < 1e-9
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

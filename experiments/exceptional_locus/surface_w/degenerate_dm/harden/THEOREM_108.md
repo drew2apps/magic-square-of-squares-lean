@@ -88,7 +88,8 @@ and g_oo depends on tau only through rho* = min(s1, s2)/max(s1, s2):
   (rev010_A checked it with its own evaluator: |g(t; rho)| = |g(t; 1/rho)| at 72 points, rho in {3/4, 0.07, 0.2, 0.45,
   0.6, 0.8, 0.89}, max difference 1.8e-15; the base-point independence (a) also holds numerically.)
 Threshold actually needed (with c_h >= 25 for every primitive tau and |ab| < c_h): C0* < (5/2) h(G) follows from
-    max(X_1, X_i) < 5.0711 log c_h - 4.9013, in particular from max(X_1, X_i) < 11.42 for every tau.
+    max(X_1, X_i) < [rev_c0sym SHOULD-3, applied by INT094 on 23 December 2026; it replaces "5.0711 log c_h - 4.9013",
+    which is 3.2e-5 log c_h - 9e-6 too generous] (5 sqrt2 - 2) log c_h - 5 sqrt2 log 2, in particular from max(X_1, X_i) < 11.42 for every tau.
 So a certified bound max(X_1, X_i) < 11.42 on a rho*-interval I proves: **for every primitive tau with rho*(tau) in I,
 rank E_n(Q) = 1 and S(Q(i)) = Z[i] G + E[2], the degenerate class is exactly the 8 degenerate points**
 ([rev010_A MUST-3, applied by INT010; it replaces "(an infinite family when I has interior)"] Theorem 108-rho (surface W)
@@ -106,7 +107,7 @@ the certifier is AI-written and reviewed only by AI cross-checks, as in row 9 of
 [0.8795, 0.881], passes with the c = 1 bound 10.873 (margin 0.55), and on finer cuts its bound is 1.46 (rev010_A's re-run)),
 the threshold 11.42 (above), and the
 rho <-> 1/rho symmetry (above). Inputs 1-2 are hypotheses.
-Open for the full uniform statement: rho* outside I. Targets (sufficient): sup|g_oo| < 5.0711 log c_h - 4.9013 with
+Open for the full uniform statement: rho* outside I. [23 December 2026, after 0.9.2: done at tier D by Theorem 108-sym, which bounds the archimedean term in closed form for every rho (LEDGER.md, section "The surface W, continued"; `surface_w/degenerate_sym/`); the targets below are kept as written.] Targets (sufficient): sup|g_oo| < (5 sqrt2 - 2) log c_h - 5 sqrt2 log 2 [rev_c0sym SHOULD-3] with
 c_h >= (1 + rho*^2) max(rho*^-2, (1 - rho*)^-2, 25/(1 + rho*^2)); near rho* = 0 this allows ~10.1 log(1/rho*),
 near rho* = 1 about 10.1 log(1/(1 - rho*)).
 

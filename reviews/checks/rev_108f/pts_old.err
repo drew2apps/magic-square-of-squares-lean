@@ -1,0 +1,19 @@
+  ***   Warning: nonmonic polynomial. Result of the form [nf,c].
+Traceback (most recent call last):
+  File "mypts.py", line 163, in <module>
+    print(json.dumps(run(r, s, d, m0, m1)), flush=True)
+                     ~~~^^^^^^^^^^^^^^^^^
+  File "mypts.py", line 87, in run
+    assert pari.lift(V2**2 - (2*a*a*x2**4 + 2*b*b)) == 0
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+  ***   Warning: nonmonic polynomial. Result of the form [nf,c].
+Traceback (most recent call last):
+  File "mypts.py", line 163, in <module>
+    print(json.dumps(run(r, s, d, m0, m1)), flush=True)
+                     ~~~^^^^^^^^^^^^^^^^^
+  File "mypts.py", line 85, in run
+    assert pari.lift(x1**4 - XK) == 0 and pari.lift(V1**2 - (2*a*a*x1**4 + 2*b*b)) == 0
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+  ***   Warning: nonmonic polynomial. Result of the form [nf,c].

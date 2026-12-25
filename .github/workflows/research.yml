@@ -488,6 +488,19 @@ jobs:
           # no program of this job may rewrite a committed file, or leave a new file (git diff does not see untracked files)
           git diff --exit-code
           test -z "$(git status --porcelain)" || { git status --porcelain; exit 1; }
+      - name: Three primes, squarefree (0.9.3, INT095; tier D, not counted) check_all.py, its SHA256SUMS, four planted faults (about 7 s)
+        shell: bash
+        run: |
+          # experiments/centre_primes/nine_three_primes_squarefree (LEDGER.md, row "Three primes, squarefree"): standard library only.
+          # Dry run of 24 December 2026 on 2 shared cores: 7 s. The ranks of the nine curve models are read from a committed
+          # PARI transcript; the rerun with cypari2 (--pari) is in docs/OUTPUTS.md, not here.
+          set -e -o pipefail
+          F3=experiments/centre_primes/nine_three_primes_squarefree
+          python3 -I -B $F3/check_all.py | diff - $F3/check_all.txt
+          (cd $F3 && sha256sum -c --quiet SHA256SUMS)
+          for k in cert2 cert3 cert4 link; do if python3 -I -B $F3/check_all.py --plant $k > /dev/null; then echo "planted fault $k not refused"; exit 1; fi; done
+          git diff --exit-code
+          test -z "$(git status --porcelain)" || { git status --porcelain; exit 1; }
 
   research16:
     # Run 16 (tiers C and D, not counted): research rounds 12, 13, 13b, the long-running session's rounds 17 and 18,
@@ -889,8 +902,13 @@ jobs:
     # fibres with r <= 20) with Lemma P on the killing primes, the k = 1 control and three inadmissible k; C4 certifies the
     # archimedean sups on the fibre tau = 2 + i at the loose threshold "sampled + 3" by ball arithmetic and checks
     # C0* < (5/2)(1/2) log(c_h/2) (the archimedean input of Theorem 108 only; the non-archimedean bounds are written proofs); its selftest also checks that the enclosures the certifier accepts contain point values at random points of their boxes (REF010 S3: a midpoint-only evaluation in driver.py is refused).
+    # 0.9.3 (INT095, 24 December 2026): two more steps. The window check of the class censuses
+    # (experiments/exceptional_locus/surface_w/class_census/check_window.py; LEDGER.md, row "The class censuses of W (surface W)"; windows of
+    # all three censuses, two positive controls, three planted faults; it compiles fc3.c and reviews/checks/rev_census/rev_census.c with the
+    # runner's gcc in a temporary directory; dry run 40 to 52 s on 2 shared cores). And the short reruns of the folders of 23 December 2026
+    # (LEDGER.md, section "The surface W, continued"; dry run 85 s); not run here: the 9-minute K = 8 box of degenerate_f and the long runs (docs/OUTPUTS.md).
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
@@ -910,5 +928,52 @@ jobs:
           # the reviews' replacement texts, verbatim in the files they were applied to (plain Python, under a second)
           python3 -I -B experiments/exceptional_locus/surface_w/check_review_texts_applied.py | tail -1 | grep -q '^ALL APPLIED'
           python3 -I -B experiments/exceptional_locus/surface_w/check_review_texts_applied.py --selftest
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
+      - name: The class censuses of W, window rerun (0.9.3, INT095; about 50 s on 2 cores; gcc and numpy)
+        shell: bash
+        run: |
+          set -e -o pipefail
+          pip install -q -c "$GITHUB_WORKSPACE/requirements.txt" numpy
+          python3 -I -B experiments/exceptional_locus/surface_w/class_census/check_window.py | tail -1 | grep -q '^check_window: output equals check_window.txt'
+          (cd experiments/exceptional_locus/surface_w/class_census && sha256sum -c --quiet SHA256SUMS)
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
+      - name: The folders of 23 December 2026, short reruns (0.9.3, INT095; about 85 s) degenerate_sym, degenerate_f, parity, m4a_box, negative/swap, negative/bak, twists_c4
+        shell: bash
+        run: |
+          set -e -o pipefail
+          export SYMPY_GROUND_TYPES=gmpy
+          S=experiments/exceptional_locus/surface_w
+          (cd $S/degenerate_sym && sh run_all.sh > /dev/null && python3 -I -B check_lemmaN.py | grep -q 'mismatches = 0')
+          # logs/check_sr.log prints differences of the order of 1e-15 between two evaluations (a formula and PARI's value);
+          # their last digits depend on the platform (seen on this runner on 24 December 2026, run 51677208204). That log is
+          # compared with the committed one up to those numbers and then restored, so that the diff at the end of this step
+          # compares every other rewritten log exactly
+          python3 -I -B scripts/checks/compare_float_log.py --selftest
+          python3 -I -B scripts/checks/compare_float_log.py $S/degenerate_sym/logs/check_sr.log
+          git checkout -- $S/degenerate_sym/logs/check_sr.log
+          (cd $S/degenerate_f && python3 -I -B cert_f.py | diff - cert_f.log && python3 -I -B boxf_qt.py 3 > /dev/null && cd p2 && python3 -I -B goodmodel.py | diff - goodmodel.log)
+          (cd $S/parity/inputs && python3 -I -B sym46.py > /dev/null && python3 -I -B sym46b.py > /dev/null && cd .. && python3 -I -B s1_sym.py > /dev/null && python3 -I -B s1_check.py > /dev/null && python3 -I -B r45_proofcheck.py > /dev/null && cd pari_caveat && python3 -I -B conductor_pbug_stab.py > /dev/null)
+          (cd $S/m4a_box && python3 -I -B qt_box.py 3 > /dev/null && python3 -I -B cov.py > /dev/null)
+          (cd $S/negative/swap && python3 -I -B swap_sym.py > /dev/null)
+          (cd $S/negative/bak && python3 -I -B identity.py > /dev/null && python3 -I -B fibre_check.py 300 > /dev/null)
+          (cd $S/twists_c4 && python3 -I -B c4check.py 17 2 30 3 60 | grep -q 'counterexamples: \[\]' && python3 -I -B allq.py > /dev/null && python3 -I -B smallq.py > /dev/null && python3 -I -B cert_fk.py 17 | diff - cert_fk17_rerun.log)
+          # run_all.sh and boxf_qt.py 3 rewrite committed logs in place: the diff below is their comparison
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
+      - name: The sign law for W_k (0.9.3, INT095; about 35 s on 2 cores with the planted faults; standard library)
+        shell: bash
+        run: |
+          set -e -o pipefail
+          D=experiments/exceptional_locus/surface_w/twists_sign
+          python3 -I -B $D/check_sign.py > "$RUNNER_TEMP/check_sign.txt"
+          diff "$RUNNER_TEMP/check_sign.txt" $D/check_sign.txt
+          for p in id21 reduction l2 admissible; do
+            if python3 -I -B $D/check_sign.py --plant $p > "$RUNNER_TEMP/plant_$p.txt"; then
+              echo "planted fault $p was not refused"; exit 1
+            fi
+            tail -1 "$RUNNER_TEMP/plant_$p.txt" | grep -q '^REFUSED'
+          done
           git diff --exit-code
           test -z "$(git status --porcelain)"

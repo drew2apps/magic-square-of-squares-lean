@@ -1,0 +1,10 @@
+rho=0.850000 c=1: max_{|t|=r} F = 3.9328, max over plane of f_r = 3.9311 (<= ?), B_r numeric (K_W=0) = 5.6637 <= Lemma LR bound 19.9612
+rho=0.850000 c=i: max_{|t|=r} F = 6.3251, max over plane of f_r = 6.3249 (<= ?), B_r numeric (K_W=0) = 10.5793 <= Lemma LR bound 16.3391
+rho=0.891125 c=1: max_{|t|=r} F = 4.2843, max over plane of f_r = 4.2827 (<= ?), B_r numeric (K_W=0) = 5.6628 <= Lemma LR bound 17.0383
+rho=0.891125 c=i: max_{|t|=r} F = 7.0363, max over plane of f_r = 7.0361 (<= ?), B_r numeric (K_W=0) = 11.2633 <= Lemma LR bound 16.5124
+rho=0.950000 c=1: max_{|t|=r} F = 5.1028, max over plane of f_r = 5.1012 (<= ?), B_r numeric (K_W=0) = 5.6621 <= Lemma LR bound 13.9211
+rho=0.950000 c=i: max_{|t|=r} F = 8.6893, max over plane of f_r = 8.6891 (<= ?), B_r numeric (K_W=0) = 12.8803 <= Lemma LR bound 17.4115
+rho=0.990000 c=1: max_{|t|=r} F = 6.7371, max over plane of f_r = 6.7354 (<= ?), B_r numeric (K_W=0) = 5.6619 <= Lemma LR bound 11.8347
+rho=0.990000 c=i: max_{|t|=r} F = 11.9713, max over plane of f_r = 11.9711 (<= ?), B_r numeric (K_W=0) = 16.1396 <= Lemma LR bound 20.1177
+rho=0.999000 c=1: max_{|t|=r} F = 9.0450, max over plane of f_r = 9.0434 (<= ?), B_r numeric (K_W=0) = 5.6619 <= Lemma LR bound 11.0848
+rho=0.999000 c=i: max_{|t|=r} F = 16.5905, max over plane of f_r = 16.5902 (<= ?), B_r numeric (K_W=0) = 20.7538 <= Lemma LR bound 24.5276

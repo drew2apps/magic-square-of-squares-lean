@@ -1,0 +1,10 @@
+# PARI/GP 2.19.1 via cypari2: ellinit, ellglobalred (conductor), ellrank (2-descent; [r, R, s, L] with lower bound r, upper bound R), elltors
+curve ainvs=[0,-1,1,0,0] conductor=11 ellrank_lower=0 ellrank_upper=0 torsion=5
+curve ainvs=[0,0,0,-1,0] conductor=32 ellrank_lower=0 ellrank_upper=0 torsion=4
+curve ainvs=[0,1,0,-4,-4] conductor=48 ellrank_lower=0 ellrank_upper=0 torsion=4
+curve ainvs=[0,1,0,-4,-4] conductor=48 ellrank_lower=0 ellrank_upper=0 torsion=4
+curve ainvs=[0,0,0,-19,30] conductor=56 ellrank_lower=0 ellrank_upper=0 torsion=4
+curve ainvs=[0,0,0,-7,6] conductor=80 ellrank_lower=0 ellrank_upper=0 torsion=4
+curve ainvs=[0,0,0,13,34] conductor=80 ellrank_lower=0 ellrank_upper=0 torsion=4
+curve ainvs=[0,0,0,-107,426] conductor=80 ellrank_lower=0 ellrank_upper=0 torsion=4
+curve ainvs=[0,1,0,-32,-12] conductor=528 ellrank_lower=0 ellrank_upper=0 torsion=2

@@ -37,10 +37,10 @@ they are up to date). In all:
 | [census/](census/README.md) | A 27 · B 3 · C 7 · D 14 |
 | [census_extended/](census_extended/README.md) | C 2 · D 13 |
 | [local_laws_and_pairings/](local_laws_and_pairings/README.md) | A 1 · C 16 · D 13 |
-| [exceptional_locus/](exceptional_locus/README.md) | C 6 · D 11 |
+| [exceptional_locus/](exceptional_locus/README.md) | C 6 · D 20 |
 | [curves_on_the_surface/](curves_on_the_surface/README.md) | A 4 · C 9 · D 18 |
 | [fibre_arithmetic_and_selmer/](fibre_arithmetic_and_selmer/README.md) | C 17 · D 9 |
-| [centre_primes/](centre_primes/README.md) | A 1 · C 5 |
+| [centre_primes/](centre_primes/README.md) | A 2 · C 5 · D 1 |
 | [seven_squares/](seven_squares/README.md) | A 2 · C 10 · D 14 |
 | [cuboid_and_related/](cuboid_and_related/README.md) | none |
 

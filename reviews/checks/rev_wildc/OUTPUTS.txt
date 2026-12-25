@@ -1,0 +1,9 @@
+Written with Claude (an AI model). Key printed lines of r6_fiveclass.py, r7_qimage.py, r8_newq.py (23 Dec 2026).
+r6: q=1889 t=124, 288: candidates kappa0*(1,1,q,1,1), kappa0*(1,1,1,q,1) (and kappa0' versions) realized at p = q.
+r6: q=130841 t=170: no candidate realized at p = q (60000 samples); t=598: none at q; at 26080973 indices [0,1,4,5] realized.
+r7: q=1889 (q mod 16 = 1, chi_q(1+i) = 1) t=124: 12 local five-classes, 4 with odd v_q(f), all with (d1,d2,d5) classes (0,1).
+r7: q=130841 (q mod 16 = 9, chi_q(1+i) = -1) t=170, 598: 12 local five-classes, 4 with odd v_q(f), all with (d1,d2,d5) = (0,-1).
+r8: q = 259169 (q mod 16 = 1, chi = +1, residue mod every p = 1 mod 4 up to 89; least non-residue 97):
+    t = 6, 104, 174: q in the certified B-kernel; five-class witnesses for kappa0*(1,1,q,1,1), kappa0*(1,1,1,q,1) at q;
+    pair (e0, q) killed at good p = 97, 101, 149.
+r5: wildC's 8 fibres (q = 130841): 7 of 8 have a prime p = 1 mod 4 of W+ or W- with (q/p) = -1; only t = 170 certified.

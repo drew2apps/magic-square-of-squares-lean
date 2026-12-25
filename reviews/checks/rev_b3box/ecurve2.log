@@ -1,0 +1,12 @@
+PARI stack size set to 1500000000 bytes, maximum size set to 1500000256
+built 0.2
+checks: Re PO == 0: 1  Im PT == 0: 1
+PO1 deg th 8 deg t 20
+   factor: mult 1 deg_th 1 deg_t 0 : th - 1
+   factor: mult 1 deg_th 1 deg_t 0 : th + 1
+   factor: mult 1 deg_th 1 deg_t 2 : 2*t*th + (t^2 - 1)
+   factor: mult 1 deg_th 1 deg_t 2 : (t^2 - 1)*th + 2*t
+   factor: mult 1 deg_th 4 deg_t 16 : (t^16 + 8*t^14 + 28*t^12 + 56*t^10 + 70*t^8 + 56*t^6 + 28*t^4 + 8*t^2 + 1)*th^4 + (2*t^16 + 16*t^14 + 1080*t^12 - 3984*t^10 + 6284*t^8 - 3984*t^6 + 1080*t^4 + 1
+PT0 deg th 8 deg t 32
+   factor: mult 1 deg_th 8 deg_t 32 : (3*t^32 - 80*t^30 + 1128*t^28 - 12016*t^26 + 29524*t^24 + 22192*t^22 - 144680*t^20 + 39056*t^18 + 326354*t^16 + 39056*t^14 - 144680*t^12 + 22192*t^10 + 29524*t^
+done 0.9

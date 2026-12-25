@@ -1,0 +1,18 @@
+Written with Claude (an AI model) | output of l2_indep.py (own independent L_2 exhaustion), one line per pi
+{'leaves': 1632, 'empty': 0, 'root': 416, 'undec': 0, 'maxn': 6, 'vals': {1: 1632}, 'W': 1632, 'pi': (31, 4), 'flag': 1, 'mut': False, 'secs': 3}
+{'leaves': 1632, 'empty': 0, 'root': 416, 'undec': 0, 'maxn': 6, 'vals': {1: 1632}, 'W': 1632, 'pi': (3, 8), 'flag': 1, 'mut': False, 'secs': 3}
+{'leaves': 1632, 'empty': 0, 'root': 416, 'undec': 0, 'maxn': 6, 'vals': {1: 1632}, 'W': 1632, 'pi': (19, 16), 'flag': 1, 'mut': False, 'secs': 3}
+{'leaves': 1632, 'empty': 0, 'root': 416, 'undec': 0, 'maxn': 6, 'vals': {0: 1632}, 'W': 1632, 'pi': (5, 4), 'flag': 0, 'mut': False, 'secs': 3}
+{'leaves': 1632, 'empty': 0, 'root': 416, 'undec': 0, 'maxn': 6, 'vals': {0: 1632}, 'W': 1632, 'pi': (53, 28), 'flag': 0, 'mut': False, 'secs': 3}
+{'leaves': 1632, 'empty': 0, 'root': 416, 'undec': 0, 'maxn': 6, 'vals': {0: 1632}, 'W': 1632, 'pi': (1, 0), 'flag': 0, 'mut': False, 'secs': 2}
+{'leaves': 1632, 'empty': 0, 'root': 416, 'undec': 0, 'maxn': 6, 'vals': {0: 1632}, 'W': 1632, 'pi': (-27, 28), 'flag': 0, 'mut': False, 'secs': 3}
+{'leaves': 1632, 'empty': 0, 'root': 416, 'undec': 0, 'maxn': 6, 'vals': {1: 1632}, 'W': 1632, 'pi': (5, 8), 'flag': 1, 'mut': False, 'secs': 3}
+{'leaves': 1632, 'empty': 0, 'root': 416, 'undec': 0, 'maxn': 6, 'vals': {1: 1632}, 'W': 1632, 'pi': (1, 4), 'flag': 1, 'mut': False, 'secs': 3}
+{'leaves': 1632, 'empty': 0, 'root': 416, 'undec': 0, 'maxn': 6, 'vals': {0: 1632}, 'W': 1632, 'pi': (7, 8), 'flag': 0, 'mut': False, 'secs': 3}
+{'leaves': 1632, 'empty': 0, 'root': 416, 'undec': 0, 'maxn': 6, 'vals': {0: 1632}, 'W': 1632, 'pi': (3, 52), 'flag': 0, 'mut': False, 'secs': 3}
+{'leaves': 1632, 'empty': 0, 'root': 416, 'undec': 0, 'maxn': 6, 'vals': {0: 1632}, 'W': 1632, 'pi': (7, 72), 'flag': 0, 'mut': False, 'secs': 3}
+{'leaves': 1632, 'empty': 0, 'root': 416, 'undec': 0, 'maxn': 6, 'vals': {0: 1632}, 'W': 1632, 'pi': (37, 12), 'flag': 0, 'mut': False, 'secs': 3}
+{'leaves': 1632, 'empty': 0, 'root': 416, 'undec': 0, 'maxn': 6, 'vals': {1: 1632}, 'W': 1632, 'pi': (31, 60), 'flag': 1, 'mut': False, 'secs': 3}
+{'leaves': 1632, 'empty': 0, 'root': 416, 'undec': 0, 'maxn': 6, 'vals': {0: 1632}, 'W': 1632, 'pi': (55, 8), 'flag': 0, 'mut': False, 'secs': 3}
+{'leaves': 1632, 'empty': 0, 'root': 416, 'undec': 0, 'maxn': 6, 'vals': {1: 672, 0: 960}, 'W': 1632, 'pi': (31, 4), 'flag': 1, 'mut': True, 'secs': 3}
+{'leaves': 1632, 'empty': 0, 'root': 416, 'undec': 0, 'maxn': 6, 'vals': {0: 672, 1: 960}, 'W': 1632, 'pi': (3, 52), 'flag': 0, 'mut': True, 'secs': 3}

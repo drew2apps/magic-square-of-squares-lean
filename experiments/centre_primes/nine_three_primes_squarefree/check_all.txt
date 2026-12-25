@@ -1,0 +1,23 @@
+check_all.py: three distinct primes 1 mod 4 in the centre root (tier D)
+(i) rows allowed: 48; matrices K: 67968; orbits: 384 (rank 3: 356, rank 2: 28); classes of the rank-3 orbits: 39
+    supports (unordered sets of four columns up to sign): 177, of rank 2: 6; matrices = supports x 4! x 2^4: True
+    rank-2 orbits written as two-block systems K = B C, C with entries in {-1,0,1} and the four columns of the p q system: 28 of 28
+    committed list orbits_356.json equals the enumerated rank-3 orbits: True; class labels agree: True
+(ii) orbits per link: 1: 202, 2: 74, 3: 54, 4: 26; disjoint, union = the 356; link 1 = 12 whole classes, links 2-4 = 154 orbits in 27 classes, no class shared: True
+(iii) certificates checked: link 2: 74 of 74; link 3: 54 of 54; link 4: 26 of 26 (24 cycles; 2 substitutions, pairs of Gaussian primes tested: 17292 + 17292, passing (A) and (B): 0)
+(iv) link 1: Jacobians equal to the stated curves: 9 of 9; quartic substitutions: 6 of 6; discriminant identity: 250 of 250; P12 = t^6 h(s) and s + 2 = (t + 1/t)^2: 2 of 2
+     Lemma D recomputed from K: (1,1,2,2) D = 16k^2 - 15k + 3 and (2,2,1,1) D = 4k^2 at class level, and the two orbits of (1,1,1,1): 4 of 4
+     link-1 orbits by condition: (1 - s^2, 1 - 4 s^2) or (1 - s^2, 4 - s^2): conductor 48       44
+     link-1 orbits by condition: Disc = 0 + 0 s^2                                               12
+     link-1 orbits by condition: Disc = 0 + 3 s^2                                               30
+     link-1 orbits by condition: Disc = 1 + 7 s^2                                               18
+     link-1 orbits by condition: Disc = 4 - 5 s^2                                               27
+     link-1 orbits by condition: Disc = 4 - 8 s^2                                               9
+     link-1 orbits by condition: addition formula                                               44
+     link-1 orbits by condition: full support ((1, 1, 1, 1), 0)                                 2
+     link-1 orbits by condition: full support ((1, 1, 2, 2), 0)                                 8
+     link-1 orbits by condition: full support ((2, 2, 1, 1), 0)                                 8
+     ranks read from data/ranks_transcript.txt (PARI ellrank): [0,-1,1,0,0] N=11 rank 0..0; [0,0,0,-1,0] N=32 rank 0..0; [0,1,0,-4,-4] N=48 rank 0..0; [0,1,0,-4,-4] N=48 rank 0..0; [0,0,0,-19,30] N=56 rank 0..0; [0,0,0,-7,6] N=80 rank 0..0; [0,0,0,13,34] N=80 rank 0..0; [0,0,0,-107,426] N=80 rank 0..0; [0,1,0,-32,-12] N=528 rank 0..0
+(v) planted faults refused: 4 of 4 (corrupted certificate of links 2, 3, 4; wrong link assignment)
+    positive controls: dictionary C(M) = pattern values for 2 of 2 values of M; level-1 pairs of Gaussian primes found for the link-4 cycles: 84, size inequalities violated on them: 0
+ALL CHECKS PASS

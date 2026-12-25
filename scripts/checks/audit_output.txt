@@ -1173,6 +1173,36 @@ MagicSquareOfSquares.SevenTwoPrimes.sum_three
 MagicSquareOfSquares.SevenTwoPrimes.third3
 MagicSquareOfSquares.SevenTwoPrimes.two_lines_refuted
 MagicSquareOfSquares.SevenTwoPrimes.two_others3
+MagicSquareOfSquares.ThreePrimes.Vr_of_neg
+MagicSquareOfSquares.ThreePrimes.Vr_of_pos
+MagicSquareOfSquares.ThreePrimes.acol_cong
+MagicSquareOfSquares.ThreePrimes.bk_neg_one
+MagicSquareOfSquares.ThreePrimes.bk_norm
+MagicSquareOfSquares.ThreePrimes.bk_one
+MagicSquareOfSquares.ThreePrimes.bk_zero
+MagicSquareOfSquares.ThreePrimes.col_split
+MagicSquareOfSquares.ThreePrimes.col_twoI
+MagicSquareOfSquares.ThreePrimes.half_gauss
+MagicSquareOfSquares.ThreePrimes.half_gauss'
+MagicSquareOfSquares.ThreePrimes.half_gauss_gen
+MagicSquareOfSquares.ThreePrimes.half_int
+MagicSquareOfSquares.ThreePrimes.half_int_dvd
+MagicSquareOfSquares.ThreePrimes.half_int_dvd'
+MagicSquareOfSquares.ThreePrimes.int_of_star_eq
+MagicSquareOfSquares.ThreePrimes.lemmaI_int
+MagicSquareOfSquares.ThreePrimes.lemmaR_a
+MagicSquareOfSquares.ThreePrimes.lemmaR_a_E1
+MagicSquareOfSquares.ThreePrimes.lemmaR_a_E2
+MagicSquareOfSquares.ThreePrimes.lemmaR_a_bound
+MagicSquareOfSquares.ThreePrimes.lemmaR_b
+MagicSquareOfSquares.ThreePrimes.norm_Vr
+MagicSquareOfSquares.ThreePrimes.phi_eq_int_mul
+MagicSquareOfSquares.ThreePrimes.relation_identity3
+MagicSquareOfSquares.ThreePrimes.star_bk
+MagicSquareOfSquares.ThreePrimes.sub_star_eq
+MagicSquareOfSquares.ThreePrimes.two_sq_of_steps
+MagicSquareOfSquares.ThreePrimes.zero_col_dvd
+MagicSquareOfSquares.ThreePrimes.zero_col_dvd_gauss
 MagicSquareOfSquares.TwoDescent.Eplus_cubic
 MagicSquareOfSquares.TwoDescent.Eplus_isElliptic
 MagicSquareOfSquares.TwoDescent.Eplus_Δ
@@ -1531,4 +1561,4 @@ MagicSquareOfSquares.two_lines_exhaust
 MagicSquareOfSquares.two_mul_odd_mul_odd_ne_sq
 MagicSquareOfSquares.two_mul_two_odd_ne_sq
 axioms used: [Classical.choice, Quot.sound, propext]
-AUDIT OK: 2835 theorems (including auxiliary ones), standard axioms only
+AUDIT OK: 2876 theorems (including auxiliary ones), standard axioms only

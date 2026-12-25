@@ -1,0 +1,17 @@
+# Written with Claude (an AI model), 22-23 December 2026 (UTC), research on the surface W (tier D); a program of the review rev_b3box. INT094 added this line and made the machine paths relative; nothing else changed.
+import cypari2; gp = cypari2.Pari(); gp.allocatemem(400*10**6)
+gp('r = t; s = 1; a = t^2+2*t-1; b = t^2-2*t-1')
+gp('P16 = r^16-72*r^14*s^2+124*r^12*s^4-888*r^10*s^6+1926*r^8*s^8-888*r^6*s^10+124*r^4*s^12-72*r^2*s^14+s^16')
+gp('MA = -108*P16*(a*b)^2; e0 = -12*(a*b)^3; B = 3*e0^2 + MA; A = 3*e0')   # y^2 = x(x^2 + A x + B) after x -> x + e0
+print('B =', gp('factor(B)'), ' content', gp('content(B)'))
+gp('Q = 4*(a*b)^4 - P16')
+print('Q palindromic/even:', gp('polrecip(Q) == Q'), gp('subst(Q,t,-t) == Q'))
+# quotient: Q(t) = t^12 * S(z), z = t^2 + 1/t^2  (if even palindromic of degree 24? check degree)
+print('deg Q', gp('poldegree(Q)'))
+gp('P8a = t^8 - 4*t^7 + 4*t^6 + 28*t^5 + 6*t^4 - 28*t^3 + 4*t^2 + 4*t + 1; Q16 = P8a*subst(P8a, t, -t)')
+print('Q16 even, palindromic:', gp('subst(Q16,t,-t) == Q16'), gp('polrecip(Q16) == Q16'))
+gp('R8 = substpol(Q16, t^2, u)')       # Q16(t) = R8(t^2)
+# R8 palindromic of degree 8: R8(u) = u^4 S4(u + 1/u)
+gp('S4 = 0; my(R = R8, v = varhigher("v")); S4 = 0')
+gp('Rp = R8; S = 0; for(k = 0, 4, my(c = polcoef(Rp, 8 - k, u)/1); S += c*v^(4-k); Rp -= c*u^(4-k)*(u^2+1)^(4-k)*(1)); S4 = S')
+print('R8 =', gp('R8'))

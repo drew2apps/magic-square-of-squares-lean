@@ -1,0 +1,32 @@
+PARI stack size set to 1000000000 bytes, maximum size set to 1000001536
+2H == P_M identically: 1
+P_M = -1 G+ + G-' + T[0] identically
+setup 0.1 s
+alpha = -3 beta = -3 done 0.2 s
+alpha = -3 beta = -1 done 0.2 s
+alpha = -3 beta = 1 done 0.3 s
+alpha = -3 beta = 3 done 0.5 s
+alpha = -2 beta = -2 done 0.6 s
+alpha = -2 beta = 0 done 0.6 s
+alpha = -2 beta = 2 done 0.8 s
+alpha = -1 beta = -3 done 0.8 s
+alpha = -1 beta = -1 done 0.8 s
+alpha = -1 beta = 1 done 0.8 s
+alpha = -1 beta = 3 done 0.9 s
+alpha = 0 beta = -2 done 0.9 s
+alpha = 0 beta = 0 done 0.9 s
+alpha = 0 beta = 2 done 0.9 s
+alpha = 1 beta = -3 done 0.9 s
+alpha = 1 beta = -1 done 0.9 s
+alpha = 1 beta = 1 done 0.9 s
+alpha = 1 beta = 3 done 1.0 s
+alpha = 2 beta = -2 done 1.0 s
+alpha = 2 beta = 0 done 1.0 s
+alpha = 2 beta = 2 done 1.0 s
+alpha = 3 beta = -3 done 1.0 s
+alpha = 3 beta = -1 done 1.1 s
+alpha = 3 beta = 1 done 1.1 s
+alpha = 3 beta = 3 done 1.1 s
+cases 99 | N(X) = 1 identically: [(-1, -1, 0, '-1'), (-1, 1, 0, '1'), (1, -1, 0, '1'), (1, 1, 0, '-1')]
+rational roots of N(X) - 1 outside {0, 1, -1}: []
+max degree of numerator: 64

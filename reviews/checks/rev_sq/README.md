@@ -1,0 +1,5 @@
+Written with Claude (an AI model) for this project (INT095, agent PACK3, 24 December 2026).
+
+# `reviews/checks/rev_sq/`: main programs of the review REV_SQ
+
+The report is [../../review_rev_sq.md](../../review_rev_sq.md). Files: rq_core.py (binomials from leading terms, lattice, inequalities, exact certificate checker), rq_propQ.py (Proposition Q on all 356 orbits), rq_certfile.py (standalone check of the 74 certificates), rq_lemma_tests.py (Lemma I, Z, Z′ on integers), rq_endtoend.py (the true relations against the binomials, formula-free). They are the programs its verdicts rest on, copied unedited apart from an authorship line and machine paths; they were run in the review's own folder and read inputs that are not committed here, so they do not run from the tree as they stand. The full record of the review (logs, outputs, further scripts) is not in the repository. The checker of the folder they bear on, `experiments/centre_primes/nine_three_primes_squarefree/check_all.py`, does not import them.
